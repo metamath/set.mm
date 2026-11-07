@@ -584861,6 +584861,21 @@ $)
       JBXAXBWHWIWJCXBKZWRXTKAYIWQXSJCXBBWKWIWJUBUCUAWLWNABCDEFGWOWP $.
   $}
 
+  ${
+    gldopcgt1sslem.1 $e |- ( ph ->
+        ( N e. S \/ ( ~F ` <. N , A , B >. ) C_ A ) ) $.
+    gldopcgt1sslem.2 $e |- ( ph -> ( ~F ` <. P , A , B >. ) = C ) $.
+    gldopcgt1sslem.3 $e |- C C_ A $.
+    gldopcgt1sslem.4 $e |- S = suc P $.
+    $( Lemma for ~ gldopcgt1ss .  (Contributed by BTernaryTau, 7-Nov-2026.) $)
+    gldopcgt1sslem $p |- ( ph -> ( N e. P \/ ( ~F ` <. N , A , B >. ) C_ A ) )
+        $=
+      ( wcel cotp cgdlopc cfv wss wo wceq csuc elsuci eleq2s wa oteq1 sylan9eqr
+      fveq2d eqsstrdi ex orim2d syl5 wi olc a1i mpjaod ) AGFLZGELZGBCMZNOZBPZQZ
+      URUNUOGERZQZAUSVAGESFGETKUAAUTURUOAUTURAUTUBUQDBUTAUQEBCMZNODUTUPVBNGEBCU
+      CUEIUDJUFUGUHUIURUSUJAURUOUKULHUM $.
+  $}
+
 
 $(
 -.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
