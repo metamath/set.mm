@@ -584876,6 +584876,26 @@ $)
       CUEIUDJUFUGUHUIURUSUJAURUOUKULHUM $.
   $}
 
+  ${
+    gldopcgt1ss.1 $e |- ( ph -> 1o e. N ) $.
+    gldopcgt1ss.2 $e |- ( ph -> N e. 9o ) $.
+    gldopcgt1ss.3 $e |- ( ph -> A e. V ) $.
+    gldopcgt1ss.4 $e |- ( ph -> B e. W ) $.
+    $( The value of the combined G&ouml;del operations function is a subset of
+       its second argument when its first argument is greater than 1.
+       (Contributed by BTernaryTau, 7-Nov-2026.) $)
+    gldopcgt1ss $p |- ( ph -> ( ~F ` <. N , A , B >. ) C_ A ) $=
+      ( c2o wcel cfv cep cin c3o c4o inss1 gldopcgt1sslem c1o cotp cgdlopc cdif
+      wss cres c5o cdm c6o ccnv c7o ccnv2 ccnv3 gdlopcfv8 df-9o gdlopcfv7 df-8o
+      c8o gdlopcfv6 df-7o gdlopcfv5 df-6o gdlopcfv4 resss df-5o gdlopcfv3 difss
+      c9o orcd df-4o gdlopcfv2 df-3o csuc wn con0 wa onnbtwn ax-mp imnani df-2o
+      1on syl eleq2i sylnibr orcnd ) ADKLZDBCUAUBMBUDZABCBNOKPDABCBCUCPQDABCBCU
+      EQUFDABCBCUGZOUFUHDABCBCUIZOUHUJDABCBCUKMZOUJUQDABCBCULMZOUQVGDADVGLWFHVH
+      ABCEFIJUMBWJRUNSABCEFIJUOBWIRUPSABCEFIJURBWHRUSSABCEFIJUTBWGRVASABCEFIJVB
+      BCVCVDSABCEFIJVEBCVFVISABCEFIJVJBNRVKSADTVLZLZWEATDLZWLVMGWMWLTVNLWMWLVOV
+      MVTTDVPVQVRWAKWKDVSWBWCWD $.
+  $}
+
 
 $(
 -.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
