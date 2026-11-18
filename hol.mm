@@ -7,7 +7,8 @@ $( Metamath is a formal language and associated computer program for
    https://github.com/metamath/set.mm, and feel free to ask questions at
    https://groups.google.com/g/metamath. $)
 
-$( The database hol.mm was created by Mario Carneiro on 7-Oct-2014. $)
+$( The database hol.mm was created by Mario Carneiro on 7-Oct-2014.
+   This is the version of 30-Sep-2023. $)
 
 
 $( !
