@@ -16006,10 +16006,17 @@ $)
 
   ${
     $d x ph $.
-    $( A rephrasing of ~ ax-5 using the existential quantifier.  (Contributed
-       by Wolf Lammen, 4-Dec-2017.) $)
+    $( Dual statement of ~ ax-5 (using the existential quantifier).
+       (Contributed by Wolf Lammen, 4-Dec-2017.) $)
     ax5e $p |- ( E. x ph -> ph ) $=
       ( wex wi wn wal ax-5 eximal mpbir ) ABCADAEZJBFDJBGAABHI $.
+  $}
+
+  ${
+    $d x ps $.
+    $( Dual statement of ~ ax5d .  (Contributed by BJ, 19-Nov-2026.) $)
+    ax5ed $p |- ( ph -> ( E. x ps -> ps ) ) $=
+      ( wex wi ax5e a1i ) BCDBEABCFG $.
   $}
 
   ${
@@ -613384,10 +613391,10 @@ $( *** ax-gen required *** $)
     bj-cbveximdv.maj $e |- ( ( ph /\ ps ) -> ( ch -> th ) ) $.
     $( A lemma for alpha-renaming of variables bound by an existential
        quantifier.  Version of ~ bj-cbveximdlem with DV conditions, from which
-       Hypothesis bj-cbveximdlem.nfth follows by ~ ax5e .  (Contributed by BJ,
+       Hypothesis bj-cbveximdlem.nfth follows by ~ ax5ed .  (Contributed by BJ,
        4-Apr-2026.)  (Proof modification is discouraged.) $)
     bj-cbveximdv $p |- ( ph -> ( E. x ch -> E. y th ) ) $=
-      ( wex wi ax5e a1i bj-cbveximdlem ) ABCDEFGHIDFLZELQMAQENOJKP $.
+      ( wex ax5ed bj-cbveximdlem ) ABCDEFGHIADFLEMJKN $.
     $( $j usage 'bj-cbveximdv' avoids 'ax-6' 'ax-7' 'ax-10' 'ax-11' 'ax-12'; $)
   $}
 
@@ -613421,9 +613428,9 @@ $)
   ${
     $d x ph $.
     $( An equivalent expression for universal quantification over a
-       non-occurring variable proved over ~ ax-1 -- ~ ax-5 .  The forward
+       non-occurring variable proved from ~ ax-1 -- ~ ax-5 .  The forward
        implication can be strengthened when ~ ax-6 is posited (which implies
-       that models are non-empty), see ~ spvw .  The reverse implication can be
+       that models are nonempty), see ~ spvw .  The reverse implication can be
        seen as a strengthening of ~ ax-5 (since the antecedent of the
        implication is weakened).  See ~ bj-exextruan for a dual statement.
 
@@ -613432,23 +613439,22 @@ $)
        in nonempty universes.  (Contributed by BJ, 14-Mar-2026.)
        (Proof modification is discouraged.) $)
     bj-alextruim $p |- ( A. x ph <-> ( E. x T. -> ph ) ) $=
-      ( wal wtru wi bj-spvw biimprcd ax-5 imim2i 19.38 pm2.27 mptru sylg impbii
-      wex syl ) ABCZDBOZAEZRAQDABFGSRQEZQAQRABHITDAEZABDABJUAAEDAKLMPN $.
+      ( wal wtru wi wex trut albii 19.23v bitri ) ABCDAEZBCDBFAEAKBAGHDABIJ $.
+    $( $j usage 'bj-alextruim' avoids 'ax-6' 'ax-7' 'ax-10' 'ax-11' 'ax-12'; $)
 
     $( An equivalent expression for existential quantification over a
-       non-occurring variable proved over ~ ax-1 -- ~ ax-5 .  The forward
+       non-occurring variable proved from ~ ax-1 -- ~ ax-5 .  The forward
        implication can be seen as a strengthening of ~ ax-5 (a conjunct is
        added to the consequent of the implication).  The reverse implication
        can be strengthened when ~ ax-6 is posited (which implies that models
-       are non-empty), see ~ 19.8v .  See ~ bj-alextruim for a dual statement.
+       are nonempty), see ~ 19.8v .  See ~ bj-alextruim for a dual statement.
 
        An approximate meaning is: the existential quantification of a
        proposition over a non-occurring variable holds if and only if the
        proposition holds and the universe is nonempty.  (Contributed by BJ,
        14-Mar-2026.)  (Proof modification is discouraged.) $)
     bj-exextruan $p |- ( E. x ph <-> ( E. x T. /\ ph ) ) $=
-      ( wex wtru wa trud eximi ax5e jca bj-spvew biimpa impbii ) ABCZDBCZAEMNAA
-      DBAFGABHINAMDABJKL $.
+      ( wex wtru wa truan exbii 19.41v bitr3i ) ABCDAEZBCDBCAEJABAFGDABHI $.
   $}
 
   ${
@@ -613458,14 +613464,14 @@ $)
        See ~ bj-cbvaw for a strengthening.  (Contributed by BJ, 8-Mar-2026.)
        (Proof modification is discouraged.) $)
     bj-cbvalvv $p |- ( E. x ph -> ( A. x ps -> A. y ps ) ) $=
-      ( wex wal bj-spvw biimprd ax-5 syl6 ) ACEZBCFZBBDFKBLABCGHBDIJ $.
+      ( wex wal bj-spvw ax-5 biimtrrdi ) ACEBCFBBDFABCGBDHI $.
 
     $( Existentially quantifying over a non-occurring variable is independent
        of that variable, over ~ ax-1 -- ~ ax-5 and the existence axiom
        ~ extru .  See ~ bj-cbvew for a strengthening.  (Contributed by BJ,
        8-Mar-2026.)  (Proof modification is discouraged.) $)
     bj-cbvexvv $p |- ( E. x ph -> ( E. y ps -> E. x ps ) ) $=
-      ( wex ax5e bj-spvew biimpd syl5 ) BDEBACEZBCEZBDFJBKABCGHI $.
+      ( wex ax5e bj-spvew imbitrid ) BDEBACEBCEBDFABCGH $.
   $}
 
   ${
@@ -613490,29 +613496,29 @@ $)
        ` T. ` is substituted for ` ph ` , then the statement reads:
        "existentially quantifying over a non-occurring variable is independent
        from the variable as soon as that result is true for the True truth
-       constant.  The label "cbvew" means "'change bound variable' theorem,
+       constant".  The label "cbvew" means "'change bound variable' theorem,
        'exists' quantifier, weak version".  (Contributed by BJ, 14-Mar-2026.)
        This proof is intuitionistic.  (Proof modification is discouraged.) $)
     bj-cbvew $p |- ( ( E. x T. -> E. y ph ) -> ( E. x ps -> E. y ps ) ) $=
-      ( wex wtru wi trud eximi pm3.35 sylan bj-cbvexvv impcom syldan expcom ) B
-      CEZFCEZADEZGZBDEZPSRTPQSRBFCBHIQRJKRPTABDCLMNO $.
+      ( wex wtru wi trud eximi imim1i bj-cbvexvv syli ) BCEZFCEZADEZGOBDEMNOBFC
+      BHIJABDCKL $.
 
     $( Universally quantifying over a non-occurring variable is independent
        from the variable, under a weaker condition than in ~ bj-cbvalvv .
        (Contributed by BJ, 14-Mar-2026.)
        (Proof modification is discouraged.) $)
     bj-cbveaw $p |- ( ( E. x T. -> E. y ph ) -> ( A. y ps -> A. x ps ) ) $=
-      ( wtru wex wal wi wn wfal empty falim alimi a1d sylbi bj-cbvalvv ja ) ECF
-      ZADFBDGZBCGZHZRIJCGZUACKUBTSJBCBLMNOABDCPQ $.
+      ( wtru wex wal wi wn pm2.21 bj-alextruim sylibr a1d bj-cbvalvv ja ) ECFZA
+      DFBDGZBCGZHPIZRQSPBHRPBJBCKLMABDCNO $.
 
-    $( Exixtentially quantifying over a non-occurring variable is independent
+    $( Existentially quantifying over a non-occurring variable is independent
        from the variable, under a weaker condition than in ~ bj-cbvexvv .
        (Contributed by BJ, 14-Mar-2026.)
        (Proof modification is discouraged.) $)
     bj-cbvaew $p |- ( ( A. x ph -> A. y F. ) -> ( E. y ps -> E. x ps ) ) $=
-      ( wal wfal wi wtru wex wn notnotb albii df-fal imbi12i bj-exexalal bitr4i
-      bj-cbvew sylbi ) ACEZFDEZGZHDIAJZCIGZBDIBCIGUAUBJZCEZHJZDEZGUCSUETUGAUDCA
-      KLFUFDMLNHUBDCOPUBBDCQR $.
+      ( wal wfal wex wi exnal bj-cbvexvv sylbir falim alimi alnex sylib pm2.21d
+      wn ja ) ACEZFDEZBDGZBCGZHZSQAQZCGUCACIUDBCDJKTUAUBTBQZDEUAQFUEDUELMBDNOPR
+      $.
   $}
 
   ${
@@ -613539,9 +613545,9 @@ $)
        BJ, 12-Mar-2023.)  Proved from ~ ax-1 -- ~ ax-5 .
        (Proof modification is discouraged.) $)
     bj-cbval $p |- ( ph -> ( A. x ps <-> A. y ch ) ) $=
-      ( wal weq wex wi ax5e a1i wa biimpd bj-cbvalimdv biimprd sylan2 impbid )
-      ABDLCELADEMZBCDEIJCDNCOACDPQUDDNELAFQAUDRZBCKSTAEDMZCBEDJIBENBOABEPQUFEND
-      LAGQUFAUDCBOHUEBCKUAUBTUC $.
+      ( wal weq ax5ed wex a1i wa biimpd bj-cbvalimdv wi biimprd sylan2 impbid )
+      ABDLCELADEMZBCDEIJACDNUDDOELAFPAUDQZBCKRSAEDMZCBEDJIABENUFEODLAGPUFAUDCBT
+      HUEBCKUAUBSUC $.
 
     $( Changing a bound variable (existential quantification case) in a weak
        axiomatization that assumes that all variables denote (which is valid in
@@ -613549,9 +613555,8 @@ $)
        BJ, 12-Mar-2023.)  Proved from ~ ax-1 -- ~ ax-5 .
        (Proof modification is discouraged.) $)
     bj-cbvex $p |- ( ph -> ( E. x ps <-> E. y ch ) ) $=
-      ( wex weq ax5d wal a1i wa wb sylan2 bj-cbveximdv biimpd biimprd impbid )
-      ABDLCELAEDMZBCDEIJABENUDELDOAGPAUDQBCUDADEMZBCRHKSUATAUECBEDJIACDNUEDLEOA
-      FPAUEQBCKUBTUC $.
+      ( wn wal wex weq wa notbid bj-cbval df-ex 3bitr4g ) ABLZDMZLCLZEMZLBDNCEN
+      AUBUDAUAUCDEFGHIJADEOPBCKQRQBDSCEST $.
   $}
 
   $( Symbol for BJ's version of the uniqueness quantifier. $)
