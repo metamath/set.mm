@@ -613595,18 +613595,22 @@ $)
        statement could therefore replace ~ df-clab .
 
        This definition is equivalent to ~ df-sb when a setvar is substituted
-       for the class, since, as soon as, ~ ax6ev is posited, all variables
+       for the class, since, as soon as ~ ax6ev is posited, all variables
        "exist".  (Contributed by BJ, 19-Feb-2026.) $)
     bj-df-sb $p
             |- ( [. A / x ]. ph <-> E. y ( y = A /\ A. x ( x = y -> ph ) ) ) $=
-  ( wsbc cv wceq wa wex weq wi wal sbc7 wsb sbsbc sb6 bitr3i anbi2i exbii bitri
-  ) ABDECFZDGZABUAEZHZCIUBBCJAKBLZHZCIABCDMUDUFCUCUEUBUCABCNUEABCOABCPQRST $.
+  ( wsbc cab wcel cv wceq wa wex weq wi wal df-sbc dfclel wsb df-clab sb6 bitri
+  anbi2i exbii 3bitri ) ABDEDABFZGCHZDIZUEUDGZJZCKUFBCLAMBNZJZCKABDOCDUDPUHUJCU
+  GUIUFUGABCQUIACBRABCSTUAUBUC $.
+    $( $j usage 'bj-df-sb' avoids 'ax-9' 'ax-10' 'ax-11' 'ax-12' 'ax-ext'
+       'df-cleq'; $)
   $}
 
   ${
     $d y x $.  $d y A $.  $d y ph $.
     $( Proof of ~ sbcex when taking ~ bj-df-sb as definition.  (Contributed by
-       BJ, 19-Feb-2026.)  (Proof modification is discouraged.)
+       BJ, 19-Feb-2026.)  Do not depend on ~ sbcex ; do not use ~ df-sbc
+       directly.  (Proof modification is discouraged.)
        (New usage is discouraged.) $)
     bj-sbcex $p |- ( [. A / x ]. ph -> A e. _V ) $=
       ( vy cv wceq weq wi wal wex wsbc cvv wcel exsimpl bj-df-sb isset 3imtr4i
@@ -613616,26 +613620,36 @@ $)
   ${
     $d y x $.  $d y A $.  $d y ph $.
     $( Proof of ~ df-sbc when taking ~ bj-df-sb as definition.  (Contributed by
-       BJ, 19-Feb-2026.)  (Proof modification is discouraged.)
-       (New usage is discouraged.) $)
+       BJ, 19-Feb-2026.)  Do not use ~ df-sbc directly.
+       (Proof modification is discouraged.)  (New usage is discouraged.) $)
     bj-dfsbc $p |- ( A e. { x | ph } <-> [. A / x ]. ph ) $=
       ( vy cv wceq cab wcel wa wex weq wi wal wsbc wsb df-clab sb6 bitri anbi2i
       exbii dfclel bj-df-sb 3bitr4i ) DEZCFZUDABGZHZIZDJUEBDKALBMZIZDJCUFHABCNU
       HUJDUGUIUEUGABDOUIADBPABDQRSTDCUFUAABDCUBUC $.
+    $( $j usage 'bj-dfsbc' avoids 'ax-9' 'ax-10' 'ax-11' 'ax-12' 'ax-ext'
+       'df-cleq'; $)
   $}
 
   ${
     $d y x u $.  $d z x u $.  $d u t $.
     $( Substitution in an equality, disjoint variables case.  Uses only ~ ax-1
-       through ~ ax-6 .  It might be shorter to prove the result about
-       composition of two substitutions and prove ~ bj-ssbeq first with a DV
-       condition on ` x , t ` , and then in the general case.  (Contributed by
-       BJ, 22-Dec-2020.)  (Proof modification is discouraged.) $)
+       through ~ ax-7 .  (Contributed by BJ, 22-Dec-2020.)  Use ~ df-sb only
+       through ~ dfsb .  (Proof modification is discouraged.) $)
     bj-ssbeq $p |- ( [ t / x ] y = z <-> y = z ) $=
-      ( vu weq wsb wi wal dfsb wex 19.23v ax6ev pm2.27 ax-mp ax-1 impbii imbi2i
-      bitri albii ) BCFZADGEDFZAEFZUAHAIZHZEIZUAUAAEDJUFUBUAHZEIZUAUEUGEUDUAUBU
-      DUCAKZUAHZUAUCUAALUJUAUIUJUAHAEMUIUANOUAUIPQSRTUHUBEKZUAHZUAUBUAELULUAUKU
-      LUAHEDMUKUANOUAUKPQSSS $.
+      ( vu weq wsb wi wal dfsb equsv imbi2i albii bitri ) BCFZADGEDFZAEFOHAIZHZ
+      EIZOOAEDJSPOHZEIORTEQOPOAEKLMOEDKNN $.
+  $}
+
+  ${
+    $d y x u v $.  $d z x u v $.  $d u v t $.
+    $( Alternate proof of ~ bj-ssbeq that uses ~ df-sb directly and avoids
+       ~ ax-7 .  (Contributed by BJ, 22-Dec-2020.)
+       (Proof modification is discouraged.)  (New usage is discouraged.) $)
+    bj-ssbeqALT $p |- ( [ t / x ] y = z <-> y = z ) $=
+      ( vu vv weq wsb wi wal equsv imbi2i albii bitri bitr4i df-sb ) BCGZADHEDG
+      ZAEGQIAJZIZEJZQQAEFDUAQFDGZAFGQIAJZIZFJZUARQIZEJQTUFESQRQAEKLMQEDKNZUEUBQ
+      IZFJQUDUHFUCQUBQAFKLMQFDKNOPUGN $.
+    $( $j usage 'bj-ssbeqALT' avoids 'ax-7'; $)
   $}
 
   ${
@@ -613653,9 +613667,9 @@ $)
   ${
     $d x y z t $.  $d y z ph $.
     $( An instance of ~ ax-11 proved without it.  The converse may not be
-       provable without ~ ax-11 (since using ~ alcomimw would require a DV on
-       ` ph , x ` , which defeats the purpose).  (Contributed by BJ,
-       22-Dec-2020.)  (Proof modification is discouraged.) $)
+       provable without ~ ax-11 (since using ~ alcomimw would require a DV
+       condition on ` ph , x ` , which defeats the purpose).  (Contributed by
+       BJ, 22-Dec-2020.)  (Proof modification is discouraged.) $)
     bj-ssblem2 $p |- ( A. x A. y ( y = t -> ( x = y -> ph ) ) ->
                                    A. y A. x ( y = t -> ( x = y -> ph ) ) ) $=
       ( vz weq wi equequ1 equequ2 imbi1d imbi12d alcomimw ) CDFZBCFZAGZGEDFZBEF
@@ -613675,29 +613689,32 @@ $)
   ${
     $d y x t $.  $d y ph $.
     $( Remove a DV condition from ~ bj-ax12v (using core axioms only).
-       (Contributed by BJ, 26-Dec-2020.)
+       (Contributed by BJ, 26-Dec-2020.)  Use ~ ax-12 only through ~ bj-ax12v .
        (Proof modification is discouraged.) $)
     bj-ax12 $p |- A. x ( x = t -> ( ph -> A. x ( x = t -> ph ) ) ) $=
-      ( vy weq wi wal bj-ax12v equequ2 imbi1d albidv imbi2d imbi12d mpbii ax6ev
-      exlimiiv ) DCEZBCEZARAFZBGZFZFZBGZDQBDEZAUDAFZBGZFZFZBGUCABDHQUHUBBQUDRUG
-      UADCBIZQUFTAQUESBQUDRAUIJKLMKNDCOP $.
+      ( vy weq wi wal equequ2 imbi1d albidv imbi2d imbi12d bj-ax12v chvarvv ) B
+      DEZAOAFZBGZFZFZBGBCEZATAFZBGZFZFZBGDCDCEZSUDBUEOTRUCDCBHZUEQUBAUEPUABUEOT
+      AUFIJKLJABDMN $.
   $}
 
   ${
     $d x t $.
-    $( Axiom ~ bj-ax12 expressed using substitution.  (Contributed by BJ,
-       26-Dec-2020.)  (Proof modification is discouraged.) $)
+    $( Axiom ~ bj-ax12 expressed using substitution.  Also provable as ~ mpgbir
+       ( ~ sb6 , ~ sbequ1 ) but the latter depends on ~ ax-12 .  (Contributed
+       by BJ, 26-Dec-2020.)  Use ~ ax-12 only through ~ bj-ax12v .
+       (Proof modification is discouraged.) $)
     bj-ax12ssb $p |- [ t / x ] ( ph -> [ t / x ] ph ) $=
-      ( wsb wi weq wal bj-ax12 sb6 imbi2i albii mpbir ) AABCDZEZBCDBCFZNEZBGZQO
-      AOAEBGZEZEZBGABCHPTBNSOMRAABCIJJKLNBCIL $.
+      ( wsb wi weq wal bj-ax12 sb6 mpbir imbi2i sbbii ) AABCDZEZBCDABCFZAEBGZEZ
+      BCDZROQEBGABCHQBCIJNQBCMPAABCIKLJ $.
   $}
 
-  $( Special case of ~ 19.41 proved from core axioms, ~ ax-10 (modal5), and
-     ~ hba1 (modal4).  (Contributed by BJ, 29-Dec-2020.)
+  $( Special case of ~ 19.41 proved from core axioms, ~ ax-10 (modal5) in the
+     form of ~ hbe1a , and ~ hba1 (modal4).  (Contributed by BJ, 29-Dec-2020.)
+     Depend only on core axioms, except direct uses of ~ hbe1a and ~ hba1 .
      (Proof modification is discouraged.) $)
   bj-19.41al $p |- ( E. x ( ph /\ A. x ps ) <-> ( E. x ph /\ A. x ps ) ) $=
-    ( wal wa wex 19.40 hbe1a anim2i syl hba1 19.29r impbii ) ABCDZECFZACFZNEZOP
-    NCFZEQANCGRNPBCHIJQPNCDZEONSPBCKIANCLJM $.
+    ( wal wa wex 19.40 hbe1a anim2i syl hba1 19.29r sylan2 impbii ) ABCDZECFZAC
+    FZOEZPQOCFZERAOCGSOQBCHIJOQOCDPBCKAOCLMN $.
 
   ${
     $d x y $.
@@ -613722,7 +613739,9 @@ $)
 
   ${
     $d y x $.  $d y ph $.
-    $( A special case of ~ sbequ2 .  (Contributed by BJ, 22-Dec-2020.) $)
+    $( A special case of ~ sbequ2 .  The forward implication of ~ sbid .
+       (Contributed by BJ, 22-Dec-2020.)
+       (Proof modification is discouraged.) $)
     bj-ssbid2 $p |- ( [ x / x ] ph -> ph ) $=
       ( weq wsb wi equid sbequ2 ax-mp ) BBCABBDAEBFABBGH $.
 
@@ -613730,15 +613749,15 @@ $)
        BJ, 22-Dec-2020.)  (Proof modification is discouraged.)
        (New usage is discouraged.) $)
     bj-ssbid2ALT $p |- ( [ x / x ] ph -> ph ) $=
-      ( vy wsb weq wi wal dfsb sp imim2i alimi wex pm2.21 equcomi imim1i 19.23v
-      ja ax6ev biimpi mpisyl syl sylbi ) ABBDCBEZBCEZAFZBGZFZCGZAABCBHUHUCUEFZC
-      GZAUGUICUFUEUCUEBIJKUJUCAFZCGZUCCLZAUIUKCUCUEUKUCAMUCUDACBNOQKCBRULUMAFUC
-      ACPSTUAUB $.
+      ( vy wsb weq wi wal dfsb equcomi sp syl5com a2i alimi equsv sylib sylbi )
+      ABBDCBEZBCEZAFZBGZFZCGZAABCBHUBQAFZCGAUAUCCQTAQRTACBISBJKLMACBNOP $.
   $}
 
   ${
     $d y x $.  $d y ph $.
-    $( A special case of ~ sbequ1 .  (Contributed by BJ, 22-Dec-2020.) $)
+    $( A special case of ~ sbequ1 .  The reverse implication of ~ sbid .
+       (Contributed by BJ, 22-Dec-2020.)
+       (Proof modification is discouraged.) $)
     bj-ssbid1 $p |- ( ph -> [ x / x ] ph ) $=
       ( weq wsb wi equid sbequ1 ax-mp ) BBCAABBDEBFABBGH $.
 
@@ -613752,7 +613771,7 @@ $)
 
   ${
     $d x z $.
-    $( Lemma for ~ bj-ax6e .  (Contributed by BJ, 22-Dec-2020.)
+    $( Lemma for ~ bj-ax6eALT .  (Contributed by BJ, 22-Dec-2020.)
        (Proof modification is discouraged.) $)
     bj-ax6elem1 $p |- ( -. A. x x = y -> ( y = z -> A. x y = z ) ) $=
       ( weq wal wn wi axc9 axc16 pm2.61d2 ) ABDAEFACDAEBCDZKAEGBCAHKACIJ $.
@@ -613760,7 +613779,7 @@ $)
 
   ${
     $d x z $.
-    $( Lemma for ~ bj-ax6e .  (Contributed by BJ, 22-Dec-2020.)
+    $( Lemma for ~ bj-ax6eALT .  (Contributed by BJ, 22-Dec-2020.)
        (Proof modification is discouraged.) $)
     bj-ax6elem2 $p |- ( A. x y = z -> E. x x = y ) $=
       ( weq wi ax6ev equeucl eximii 19.35i ) BCDZABDZAACDJKEAACFABCGHI $.
@@ -613768,11 +613787,12 @@ $)
 
   ${
     $d x z $.  $d y z $.
-    $( Proof of ~ ax6e (hence ~ ax6 ) from Tarski's system, ~ ax-c9 ,
-       ~ ax-c16 .  Remark: ~ ax-6 is used only via its principal (unbundled)
-       instance ~ ax6v .  (Contributed by BJ, 22-Dec-2020.)
-       (Proof modification is discouraged.)  (New usage is discouraged.) $)
-    bj-ax6e $p |- E. x x = y $=
+    $( Proof of ~ ax6e (hence ~ ax6 ) from Tarski's system, ~ ax-c9 , ~ ax-c16
+       (through ~ axc9 and ~ axc16 respectively).  Remark: ~ ax-6 is used only
+       via its principal (unbundled) instance ~ ax6v .  (Contributed by BJ,
+       22-Dec-2020.)  (Proof modification is discouraged.)
+       (New usage is discouraged.) $)
+    bj-ax6eALT $p |- E. x x = y $=
       ( vz weq wex wal wi 19.2 wn bj-ax6elem1 bj-ax6elem2 syl6 pm2.61i exlimiiv
       a1d ax6evr ) BCDZABDZAEZCRAFZQSGTSQRAHOTIQQAFSABCJABCKLMCBPN $.
   $}
@@ -613848,10 +613868,9 @@ $)
   ${
     $d x y $.  $d x ph $.
     $( A lemma for substitutions, proved from Tarski's FOL. The version without
-       DV ` ( x , y ) ` is true but requires ~ ax-13 .  The disjoint variable
-       condition DV ` ( x , ph ) ` is necessary for both directions: consider
-       substituting ` x = z ` for ` ph ` .  (Contributed by BJ,
-       25-May-2021.) $)
+       DV ` ( x , y ) ` is true but requires ~ ax-13 .  The DV condition on
+       ` x , ph ` is necessary for both directions: consider substituting
+       ` x = z ` for ` ph ` .  (Contributed by BJ, 25-May-2021.) $)
     bj-eqs $p |- ( ph <-> A. x ( x = y -> ph ) ) $=
       ( weq wi wal ax-1 alrimiv wex exim ax6ev pm2.27 ax-mp ax5e 3syl impbii )
       ABCDZAEZBFZARBAQGHSQBIZABIZEZUAAQABJTUBUAEBCKTUALMABNOP $.
@@ -614264,7 +614283,7 @@ $(
 $)
 
   $( Equivalent form of the axiom of substitution ~ bj-ax12 .  Although both
-     sides need a DV condition on ` x , t ` (or as in ~ bj-ax12v3 on
+     sides need a DV condition on ` x , t ` (or, as in ~ bj-ax12v3 , on
      ` t , ph ` ) to hold, their equivalence holds without DV conditions.  The
      forward implication is proved in modal (K4) while the reverse implication
      is proved in modal (T5).  The LHS has the advantage of not involving

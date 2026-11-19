@@ -14924,7 +14924,7 @@ New usage of "bj-1" is discouraged (0 uses).
 New usage of "bj-abvALT" is discouraged (0 uses).
 New usage of "bj-aleximiALT" is discouraged (0 uses).
 New usage of "bj-ax12v3ALT" is discouraged (0 uses).
-New usage of "bj-ax6e" is discouraged (0 uses).
+New usage of "bj-ax6eALT" is discouraged (0 uses).
 New usage of "bj-axc11nv" is discouraged (0 uses).
 New usage of "bj-axc4" is discouraged (0 uses).
 New usage of "bj-axd2d" is discouraged (0 uses).
@@ -14969,6 +14969,7 @@ New usage of "bj-sbceqgALT" is discouraged (0 uses).
 New usage of "bj-sbcex" is discouraged (0 uses).
 New usage of "bj-sbeqALT" is discouraged (0 uses).
 New usage of "bj-sbidmOLD" is discouraged (0 uses).
+New usage of "bj-ssbeqALT" is discouraged (0 uses).
 New usage of "bj-ssbid1ALT" is discouraged (0 uses).
 New usage of "bj-ssbid2ALT" is discouraged (0 uses).
 New usage of "bj-stdpc5t" is discouraged (0 uses).
@@ -19794,7 +19795,7 @@ Proof modification of "bj-0" is discouraged (5 steps).
 Proof modification of "bj-1" is discouraged (5 steps).
 Proof modification of "bj-19.12" is discouraged (35 steps).
 Proof modification of "bj-19.21t0" is discouraged (39 steps).
-Proof modification of "bj-19.41al" is discouraged (51 steps).
+Proof modification of "bj-19.41al" is discouraged (46 steps).
 Proof modification of "bj-ab0" is discouraged (39 steps).
 Proof modification of "bj-abex" is discouraged (32 steps).
 Proof modification of "bj-abf" is discouraged (13 steps).
@@ -19811,12 +19812,12 @@ Proof modification of "bj-alcomexcom" is discouraged (45 steps).
 Proof modification of "bj-aleximiALT" is discouraged (25 steps).
 Proof modification of "bj-alextruim" is discouraged (24 steps).
 Proof modification of "bj-animbi" is discouraged (37 steps).
-Proof modification of "bj-ax12" is discouraged (72 steps).
-Proof modification of "bj-ax12ssb" is discouraged (54 steps).
+Proof modification of "bj-ax12" is discouraged (66 steps).
+Proof modification of "bj-ax12ssb" is discouraged (50 steps).
 Proof modification of "bj-ax12v" is discouraged (17 steps).
 Proof modification of "bj-ax12v3" is discouraged (20 steps).
 Proof modification of "bj-ax12v3ALT" is discouraged (44 steps).
-Proof modification of "bj-ax6e" is discouraged (43 steps).
+Proof modification of "bj-ax6eALT" is discouraged (43 steps).
 Proof modification of "bj-ax6elem1" is discouraged (27 steps).
 Proof modification of "bj-ax6elem2" is discouraged (23 steps).
 Proof modification of "bj-axadj" is discouraged (38 steps).
@@ -20027,9 +20028,12 @@ Proof modification of "bj-spimnfe" is discouraged (27 steps).
 Proof modification of "bj-spimtv" is discouraged (52 steps).
 Proof modification of "bj-spvew" is discouraged (25 steps).
 Proof modification of "bj-spvw" is discouraged (25 steps).
-Proof modification of "bj-ssbeq" is discouraged (100 steps).
+Proof modification of "bj-ssbeq" is discouraged (50 steps).
+Proof modification of "bj-ssbeqALT" is discouraged (92 steps).
+Proof modification of "bj-ssbid1" is discouraged (16 steps).
 Proof modification of "bj-ssbid1ALT" is discouraged (42 steps).
-Proof modification of "bj-ssbid2ALT" is discouraged (84 steps).
+Proof modification of "bj-ssbid2" is discouraged (16 steps).
+Proof modification of "bj-ssbid2ALT" is discouraged (55 steps).
 Proof modification of "bj-ssblem1" is discouraged (51 steps).
 Proof modification of "bj-ssblem2" is discouraged (43 steps).
 Proof modification of "bj-sscon" is discouraged (48 steps).
