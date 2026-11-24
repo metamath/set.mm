@@ -585466,6 +585466,17 @@ $)
   $}
 
   ${
+    k3j.1 $e |- ( ph -> A e. On ) $.
+    k3j.2 $e |- ( ph -> B e. On ) $.
+    k3j.3 $e |- ( ph -> N e. 9o ) $.
+    $( Identity law for the ` _K3 ` function.  Corollary 15.9(3) of
+       [TakeutiZaring] p. 156.  (Contributed by BTernaryTau, 24-Nov-2026.) $)
+    k3j $p |- ( ph -> ( _K3 ` ( _J ` <. A , B , N >. ) ) = N ) $=
+      ( cotp cj cfv ck1 wceq ck2 ck3 k1k2k3j simp3d ) ABCDHIJZKJBLQMJCLQNJDLABC
+      DEFGOP $.
+  $}
+
+  ${
     $d A n x y $.
     $( An upper bound on the value of ` _J0 ` .  (Contributed by BTernaryTau,
        12-Oct-2026.) $)
