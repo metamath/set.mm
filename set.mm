@@ -585624,6 +585624,21 @@ $)
       $.
   $}
 
+  ${
+    $d A x y $.
+    $( The image of an ordinal under ` _FL ` is transitive.  Proposition
+       15.21(1) of [TakeutiZaring] p. 160.  (Contributed by BTernaryTau,
+       23-Nov-2026.) $)
+    trfnlima $p |- ( Ord A -> Tr ( _FL " A ) ) $=
+      ( vx vy vz word cv cfnl cima wss wral wtr wcel cfv wceq wrex con0 wfn cvv
+      wb syl cdm ck3 c0 crn ck1 ck2 cotp cgdlopc cif cmpt tfr1 ordsson fvelimab
+      df-fnl sylancr wa ordelon fnlssima imass2 sstrd sseq1 syl5ibcom rexlimdva
+      ordelss sylbid ralrimiv dftr3 sylibr ) AEZBFZGAHZIZBVKJVKKVIVLBVKVIVJVKLZ
+      CFZGMZVJNZCAOZVLVIGPQAPIVMVQSGDRDFZUAZUBMZUCNVRUDVTVSUEMVRMVSUFMVRMUGUHMU
+      IUJDUNUKAULCPAVJGUMUOVIVPVLCAVIVNALUPZVOVKIVPVLWAVOGVNHZVKWAVNPLVOWBIAVNU
+      QVNURTWAVNAIWBVKIAVNVDVNAGUSTUTVOVJVKVAVBVCVEVFBVKVGVH $.
+  $}
+
 
 $(
 -.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
