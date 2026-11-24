@@ -585285,6 +585285,22 @@ $)
   $}
 
   ${
+    $d ph n x y $.  $d A n x y $.  $d N n x y $.
+    jval2.1 $e |- ( ph -> A e. ( On X. On ) ) $.
+    jval2.2 $e |- ( ph -> N e. 9o ) $.
+    $( The value of ` _J ` at an ordered pair.  (Contributed by BTernaryTau,
+       24-Nov-2026.) $)
+    jval2 $p |- ( ph -> ( _J ` <. A , N >. ) = ( ( 9o .o ( _J0 ` A ) ) +o N ) )
+        $=
+      ( vx vy vn con0 c9o cv cop ccj0 cfv comu co coa cj cvv wceq opelxpd ovexd
+      cxp cotp df-ot eqeq2i vex opth2 simplbi fveq2 oveq2d oveq1d syl simplbiim
+      opex oveq2 eqtrd sylbi adantl df-j mpt3fvd ) AFGHIIJJFKZGKZLZMNZOPZHKZQPZ
+      RSBCLZJBMNZOPZCQPZABCIIUCJDEUAAVKCQUBVIVBVCVGUDZTZVLVHTZAVNVIVDVGLZTZVOVM
+      VPVIVBVCVGUEUFVQVLVFCQPZVHVQBVDTZVLVRTVQVSCVGTZBCVDVGVBVCUOHUGUHZUIVSVKVF
+      CQVSVJVEJOBVDMUJUKULUMVQVSVTVRVHTWACVGVFQUPUNUQURUSFGHUTVA $.
+  $}
+
+  ${
     $d w z $.  $d n w x y $.
     $( ` _J ` is a one-to-one function.  Part of Proposition 15.3 of
        [TakeutiZaring] p. 155.  (Contributed by BTernaryTau, 6-Oct-2026.) $)
