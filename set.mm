@@ -495292,6 +495292,9 @@ htmldef "_FL" as "&#x1D439;<SUB>&#x1D43F;</SUB>";
 htmldef "_L" as "&#x1D43F;";
   althtmldef "_L" as "&#x1D43F;";
   latexdef "_L" as "L";
+htmldef "OdL" as "Od<SUB>&#x1D43F;</SUB>";
+  althtmldef "OdL" as "Od<SUB>&#x1D43F;</SUB>";
+  latexdef "OdL" as "\mathrm{Od}_L";
 htmldef "AcyclicGraph" as "AcyclicGraph";
   althtmldef "AcyclicGraph" as "AcyclicGraph";
   latexdef "AcyclicGraph" as "\mathrm{AcyclicGraph}";
@@ -584912,6 +584915,7 @@ $)
   $c _K3 $.  $( Third argument of the ` _J ` function $)
   $c _FL $.  $( Constructible sets function $)
   $c _L $.  $( Class of constructible sets $)
+  $c OdL $.  $( Order of a constructible set $)
 
   $( Extend the definition of a class to include the lexicographical ordering
      of ` On X. On ` . $)
@@ -584948,6 +584952,10 @@ $)
   $( Extend the definition of a class to include the class of all constructible
      sets. $)
   cl $a class _L $.
+
+  $( Extend the definition of a class to include the order of a constructible
+     set function. $)
+  codl $a class OdL $.
 
   ${
     $d x y $.
@@ -585029,6 +585037,18 @@ $)
   $( Define the class of all constructible sets.  Definition 15.15 of
      [TakeutiZaring] p. 158.  (Contributed by BTernaryTau, 3-Sep-2026.) $)
   df-l $a |- _L = ( _FL " On ) $.
+
+  ${
+    $d x y $.
+    $( Define the order function on the class of constructible sets.  This
+       function takes a constructible set and returns the least ordinal at
+       which that set is the value of the constructible sets function ` _FL `
+       (see ~ df-fnl ).  This ordinal is the first stage at which the set is
+       constructed and is referred to as the order of that set.  Based on
+       Definition 15.18(1) of [TakeutiZaring] p. 159.  (Contributed by
+       BTernaryTau, 24-Nov-2026.) $)
+    df-odl $a |- OdL = ( x e. _L |-> |^| { y e. On | ( _FL ` y ) = x } ) $.
+  $}
 
   ${
     $d x y $.
