@@ -583388,6 +583388,12 @@ $)
     ( c1o c2o wcel c9o csuc con0 sucidg ax-mp df-2o eleqtrri 2olt9o wa wi ontr1
     1on 9on mp2an ) ABCZBDCZADCZAAEZBAFCAUACOAFGHIJKDFCRSLTMPABDNHQ $.
 
+  $( Ordinal 0 is less than ordinal 9.  (Contributed by BTernaryTau,
+     24-Nov-2026.) $)
+  0lt9o $p |- (/) e. 9o $=
+    ( c0 c9o wcel wne c8o csuc df-9o nsuceq0 eqnetri wb 9on on0eln0 ax-mp mpbir
+    con0 ) ABCZBADZBEFAGEHIBOCPQJKBLMN $.
+
 
 $(
 -.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
