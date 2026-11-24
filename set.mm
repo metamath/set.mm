@@ -585428,6 +585428,24 @@ $)
   $}
 
   ${
+    kj.1 $e |- ( ph -> A e. On ) $.
+    kj.2 $e |- ( ph -> B e. On ) $.
+    kj.3 $e |- ( ph -> N e. 9o ) $.
+    $( Identity laws for the ` _K1 ` , ` _K2 ` , and ` _K3 ` functions.
+       Corollary 15.9 of [TakeutiZaring] p. 156.  (Contributed by BTernaryTau,
+       23-Nov-2026.) $)
+    k1k2k3j $p |- ( ph -> ( ( _K1 ` ( _J ` <. A , B , N >. ) ) = A /\
+        ( _K2 ` ( _J ` <. A , B , N >. ) ) = B /\
+        ( _K3 ` ( _J ` <. A , B , N >. ) ) = N ) ) $=
+      ( cotp cj cfv ck1 ck2 ck3 wceq con0 cxp c9o wcel otelxp fvex w3a mpbir3an
+      syl3anbrc k1on k2on k39o wf1 wa jf1 wf ax-mp 0elon f0cli jk1k2k3 f1veqaeq
+      f1f mpi mpan sylancl eqcomd otth sylib ) ABCDHZIJZKJZVDLJZVDMJZHZVCNVEBNV
+      FCNVGDNUAAVCVHAVCOOPQPZRZVHVIRZVCVHNZABORCORDQRVJEFGBCDOOQSUCVKVEORVFORVG
+      QRVDUDVDUEVDUFVEVFVGOOQSUBVIOIUGZVJVKUHZVLUIVMVNUHVDVHIJNZVLVDORVOVIOVCIV
+      MVIOIUJUIVIOIUPUKULUMVDUNUKVIOVCVHIUOUQURUSUTVEVFBCVGDVDKTVDLTVDMTVAVB $.
+  $}
+
+  ${
     $d A n x y $.
     $( An upper bound on the value of ` _J0 ` .  (Contributed by BTernaryTau,
        12-Oct-2026.) $)
