@@ -585631,6 +585631,20 @@ $)
   $}
 
   ${
+    $d A x y $.
+    $( The order of a constructible set.  (Contributed by BTernaryTau,
+       24-Nov-2026.) $)
+    odlval $p |- ( A e. _L -> ( OdL ` A ) = |^| { x e. On | ( _FL ` x ) = A } )
+        $=
+      ( vy vz cv cfnl cfv wceq con0 crab cint cl codl eqeq2 rabbidv inteqd wcel
+      df-odl wrex cima wfun wfn cvv cdm ck3 crn ck1 ck2 cotp cgdlopc cif df-fnl
+      c0 cmpt tfr1 fnfun ax-mp fvelima mpan df-l eleq2s onintrab2 sylib fvmpt3
+      ) CBAEFGZCEZHZAIJZKZVEBHZAIJZKLMIVFBHZVHVKVLVGVJAIVFBVENOPCARVFLQVGAISZVI
+      IQVMVFFITZLFUAZVFVNQVMFIUBVOFDUCDEZUDZUEGZUMHVPUFVRVQUGGVPGVQUHGVPGUIUJGU
+      KUNDULUOIFUPUQAVFIFURUSUTVAVGAVBVCVD $.
+  $}
+
+  ${
     $d x y $.  $d A x $.
     $( The value of ` _FL ` at an ordinal is a subset of the image of that
        ordinal under ` _FL ` .  Proposition 15.20(1) of [TakeutiZaring] p. 160.
