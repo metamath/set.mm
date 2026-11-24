@@ -585639,6 +585639,12 @@ $)
       QVNURTWAVNAIWBVKIAVNVDVNAGUSTUTVOVJVKVAVBVCVEVFBVKVGVH $.
   $}
 
+  $( The class of constructible sets is transitive.  Proposition 15.22(1) of
+     [TakeutiZaring] p. 161.  (Contributed by BTernaryTau, 23-Nov-2026.) $)
+  trl $p |- Tr _L $=
+    ( cl wtr cfnl con0 cima word ordon trfnlima ax-mp wceq wb df-l treq mpbir )
+    ABZCDEZBZDFQGDHIAPJOQKLAPMIN $.
+
 
 $(
 -.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
