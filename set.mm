@@ -585288,7 +585288,8 @@ $)
     $d ph n x y $.  $d A n x y $.  $d N n x y $.
     jval2.1 $e |- ( ph -> A e. ( On X. On ) ) $.
     jval2.2 $e |- ( ph -> N e. 9o ) $.
-    $( The value of ` _J ` at an ordered pair.  (Contributed by BTernaryTau,
+    $( The value of ` _J ` at an ordered pair.  See ~ jval for a version where
+       the argument is an ordered triple.  (Contributed by BTernaryTau,
        24-Nov-2026.) $)
     jval2 $p |- ( ph -> ( _J ` <. A , N >. ) = ( ( 9o .o ( _J0 ` A ) ) +o N ) )
         $=
@@ -585298,6 +585299,19 @@ $)
       RSBCLZJBMNZOPZCQPZABCIIUCJDEUAAVKCQUBVIVBVCVGUDZTZVLVHTZAVNVIVDVGLZTZVOVM
       VPVIVBVCVGUEUFVQVLVFCQPZVHVQBVDTZVLVRTVQVSCVGTZBCVDVGVBVCUOHUGUHZUIVSVKVF
       CQVSVJVEJOBVDMUJUKULUMVQVSVTVRVHTWACVGVFQUPUNUQURUSFGHUTVA $.
+  $}
+
+  ${
+    jval.1 $e |- ( ph -> A e. On ) $.
+    jval.2 $e |- ( ph -> B e. On ) $.
+    jval.3 $e |- ( ph -> N e. 9o ) $.
+    $( The value of ` _J ` at an ordered triple.  See ~ jval2 for a version
+       where the argument is an ordered pair.  (Contributed by BTernaryTau,
+       24-Nov-2026.) $)
+    jval $p |- ( ph -> ( _J ` <. A , B , N >. ) =
+        ( ( 9o .o ( _J0 ` <. A , B >. ) ) +o N ) ) $=
+      ( cotp cj cfv cop c9o ccj0 comu co coa df-ot fveq2i con0 opelxpd eqtrid
+      jval2 ) ABCDHZIJBCKZDKZIJLUDMJNODPOUCUEIBCDQRAUDDABCSSEFTGUBUA $.
   $}
 
   ${
