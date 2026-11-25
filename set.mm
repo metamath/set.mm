@@ -585361,6 +585361,20 @@ $)
     ( con0 cxp c9o cj jf1 f1imfi 0elon f0cli ) BBCDCZBAEJBEFGHI $.
 
   ${
+    maxssj.1 $e |- ( ph -> A e. On ) $.
+    maxssj.2 $e |- ( ph -> B e. On ) $.
+    maxssj.3 $e |- ( ph -> N e. 9o ) $.
+    $( The value of ` _J ` is at least the maximum of its first two arguments.
+       (Contributed by BTernaryTau, 25-Nov-2026.) $)
+    maxssj $p |- ( ph -> ( A u. B ) C_ ( _J ` <. A , B , N >. ) ) $=
+      ( cun c9o cop ccj0 cfv comu co con0 wcel wss 9on mp2an sylancr cj maxssj0
+      coa cotp syl2anc j0on wa c0 0lt9o omword2 mpan2 omcl onelon oaword1 sstrd
+      sstrid jval sseqtrrd ) ABCHZIBCJZKLZMNZDUCNZBCDUDUALAUSVAVCABOPCOPUSVAQEF
+      BCUBUEAVAVBVCVAOPZIOPZVAVBQZUTUFZRVDVEUGUHIPVFUIVAIUJUKSAVBOPZDOPZVBVCQVE
+      VDVHRVGIVAULSAVEDIPVIRGIDUMTVBDUNTUPUOABCDEFGUQUR $.
+  $}
+
+  ${
     $d n x y z $.
     $( Alternate definition of ` _K1 ` using maps-to notation.  (Contributed by
        BTernaryTau, 9-Oct-2026.) $)
