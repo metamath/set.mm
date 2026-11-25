@@ -585869,6 +585869,31 @@ $)
       $.
   $}
 
+  ${
+    $d ph y $.  $d v w $.  $d A x $.  $d A y $.  $d A z $.
+    sslssell.1 $e |- ( ph -> A C_ _L ) $.
+    sslssell.2 $e |- ( ph -> A e. V ) $.
+    $( Every set of constructible sets has a constructible superset.
+       Proposition 15.26(1) of [TakeutiZaring] p. 162.  (Contributed by
+       BTernaryTau, 25-Nov-2026.) $)
+    sslssell $p |- ( ph -> E. x e. _L A C_ x ) $=
+      ( vu vz c0 codl cfv cfnl cl wcel wss cv con0 cvv wceq a1i vy vw cima cuni
+      vv csuc cotp cj wrex wfn cdm ck3 crn ck1 ck2 cgdlopc cif cmpt df-fnl tfr1
+      ssid fnfvima mp3an df-l eleqtrri wa onssi 0elon word wtru nftru wfun crab
+      jon cint df-odl funmpt2 odlon funimassd mptru ssorduni ax-mp wb funimaexg
+      sylancr uniexd elong syl mpbiri onsuc 0lt9o maxssj unssbd adantr onsucuni
+      odlfn simpr mp3an2ani sselid sseldd mp3an12i sselda fnlodl sylib fnlfvk30
+      c9o k3j 3eltr4d ex ssrdv sseq2 rspcev ) AIJCUCZUDZUFZIUGZUHKZLKZMNCXROZCB
+      PZOZBMUIXRLQUCZMLQUJZQQOXQQNZXRYBNLGRGPZUKZULKZISYEUMYGYFUNKYEKYFUOKYEKUG
+      UPKUQURGUSUTZQVAXPVNZQQLXQVBVCVDVEAUACXRAUAPZCNZYJXRNAYKVFZYJJKZLKZLXQUCZ
+      YJXRYCXQQOYLYMXQNYNYONYHXQYIVGYLXOXQYMAXOXQOYKAIXOXQAIXOIIQNAVHTZAXNQNZXO
+      QNAYQXNVIZXMQOZYRYSVJHCQJHVKJVLZVJUBMUEPLKUBPSUEQVMVOJUBUEVPVQZTHPZJKQNVJ
+      UUBCNVFUUBVRTVSVTZXMWAWBAXNRNYQYRWCAXMRAYTCDNXMRNUUAFJCDWDWEWFXNRWGWHWIXN
+      WJWHZIXFNAWKTZWLWMWNYLXMXOYMYSXMXOOUUCXMWOWBJMUJACMOYKYKYMXMNWPEAYKWQMCJY
+      JVBWRWSWTQXQLYMVBXAYLYJMNYJYNSACMYJEXBYJXCXDAXRYOSZYKAYDXQULKISUUFYIAIXOI
+      YPUUDUUEXGXQXEWEWNXHXIXJYAXSBXRMXTXRCXKXLWE $.
+  $}
+
 
 $(
 -.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
