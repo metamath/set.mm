@@ -585759,6 +585759,28 @@ $)
     ( cl wtr cfnl con0 cima word ordon trfnlima ax-mp wceq wb df-l treq mpbir )
     ABZCDEZBZDFQGDHIAPJOQKLAPMIN $.
 
+  ${
+    gdlopcl.1 $e |- ( ph -> (/) e. N ) $.
+    gdlopcl.2 $e |- ( ph -> N e. 9o ) $.
+    gdlopcl.3 $e |- ( ph -> A e. _L ) $.
+    gdlopcl.4 $e |- ( ph -> B e. _L ) $.
+    $( Every G&ouml;del operation returns a constructible set when its last two
+       arguments are constructible.  Proposition 15.25(1) of [TakeutiZaring]
+       p. 161.  (Contributed by BTernaryTau, 25-Nov-2026.) $)
+    gdlopcl $p |- ( ph -> ( ~F ` <. N , A , B >. ) e. _L ) $=
+      ( vx cotp cgdlopc cfv cj cfnl cl con0 wcel c0 wceq fveq2d ck3 ck1 ck2 wne
+      codl cxp c9o wf1 wf jf1 f1f ax-mp 0elon f0cli odlon a1i eqnetrd fnlfvk3n0
+      k3j ne0d sylancr fnlodl sylib eqtr4d oteq3d oteq1d oteq2d 3eqtr3rd eqtr2d
+      k2j k1j cima wfn wss cvv cv cdm crn cif cmpt tfr1 ssid fnfvima mp3an df-l
+      df-fnl eleqtrri eqeltrdi ) ADBCJZKLZBUELZCUELZDJZMLZNLZOAWOWNUALZWNUBLZNL
+      ZWNUCLZNLZJZKLZWJAWNPQZWPRUDWOXBSPPUFUGUFZPWMMXDPMUHXDPMUIUJXDPMUKULUMUNZ
+      AWPDRAWKWLDWKPQABUOUPZWLPQACUOUPZFUSZADREUTUQWNURVAAXAWIKAWPBCJWPBWTJWIXA
+      ACWTWPBACWLNLZWTACOQCXISHCVBVCAWSWLNAWKWLDXFXGFVJTVDVEAWPDBCXHVFABWRWPWTA
+      BWKNLZWRABOQBXJSGBVBVCAWQWKNAWKWLDXFXGFVKTVDVGVHTVIWONPVLZONPVMPPVNXCWOXK
+      QNIVOIVPZVQZUALZRSXLVRXNXMUBLXLLXMUCLXLLJKLVSVTIWFWAPWBXEPPNWNWCWDWEWGWH
+      $.
+  $}
+
 
 $(
 -.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
