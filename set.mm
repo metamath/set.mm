@@ -585720,6 +585720,18 @@ $)
   $}
 
   ${
+    $d x y $.
+    $( The order of a constructible set function is a function on the class of
+       constructible sets.  (Contributed by BTernaryTau, 25-Nov-2026.) $)
+    odlfn $p |- OdL Fn _L $=
+      ( vx vy vz cv cfnl cfv wceq con0 crab cint wcel codl cl df-odl fnmpt wrex
+      wfn cima wfun cvv cdm ck3 c0 crn ck1 ck2 cotp cgdlopc cif cmpt tfr1 fnfun
+      df-fnl ax-mp fvelima mpan df-l eleq2s onintrab2 sylib mprg ) ADEFBDZGZAHI
+      JZHKZLMQBMBMVDLHBANOVBMKVCAHPZVEVFVBEHRZMESZVBVGKVFEHQVHECTCDZUAZUBFZUCGV
+      IUDVKVJUEFVIFVJUFFVIFUGUHFUIUJCUMUKHEULUNAVBHEUOUPUQURVCAUSUTVA $.
+  $}
+
+  ${
     $d A x y $.
     $( The order of a constructible set.  (Contributed by BTernaryTau,
        24-Nov-2026.) $)
