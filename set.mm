@@ -585816,6 +585816,27 @@ $)
     ABZCDEZBZDFQGDHIAPJOQKLAPMIN $.
 
   ${
+    $d ph x $.  $d B x $.  $d A x y $.
+    odlltodl.1 $e |- ( ph -> A e. _L ) $.
+    odlltodl.2 $e |- ( ph -> B e. _L ) $.
+    odlltodl.3 $e |- ( ph -> A e. B ) $.
+    $( If one constructible set is a member of another, then its order is less
+       than the other constructible set's order.  Proposition 15.23(1) of
+       [TakeutiZaring] p. 161.  (Contributed by BTernaryTau, 25-Nov-2026.) $)
+    odlltodl $p |- ( ph -> ( OdL ` A ) e. ( OdL ` B ) ) $=
+      ( vx vz vy cv cfnl cfv wceq codl wcel con0 wss odlon wa wi fnlssima ax-mp
+      cima wrex cl fnlodl sylib eleqtrd sselid wfn cvv cdm ck3 crn ck1 ck2 cotp
+      wb c0 cgdlopc cif cmpt df-fnl tfr1 onssi fvelimab mp2an crab cint fveqeq2
+      oneli onintss adantl odlval syl sseq1d adantr sylibrd sylan2 simprl ontr2
+      impr syl2anc rexlimddv ) AGJZKLBMZBNLZCNLZOZGWHABKWHUCZOZWFGWHUDZAWHKLZWJ
+      BWHPOZWMWJQCRZWHUAUBABCWMFACUEOCWMMECUFUGUHUIKPUJWHPQWKWLURKHUKHJZULZUMLZ
+      USMWPUNWRWQUOLWPLWQUPLWPLUQUTLVAVBHVCVDWHWOVEGPWHBKVFVGUGAWEWHOZWFSSWGWEQ
+      ZWSWIAWSWFWTWSAWEPOZWFWTTWHWEWOVKAXASWFIJZKLBMZIPVHVIZWEQZWTXAWFXETAXCWFI
+      WEXBWEBKVJVLVMAWTXEURXAAWGXDWEABUEOWGXDMDIBVNVOVPVQVRVSWBAWSWFVTWGPOWNWTW
+      SSWITBRWOWGWEWHWAVGWCWD $.
+  $}
+
+  ${
     gdlopcl.1 $e |- ( ph -> (/) e. N ) $.
     gdlopcl.2 $e |- ( ph -> N e. 9o ) $.
     gdlopcl.3 $e |- ( ph -> A e. _L ) $.
