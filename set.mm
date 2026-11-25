@@ -585658,6 +585658,22 @@ $)
   $}
 
   ${
+    $d A x $.
+    $( Identity law for the order of a constructible set function.  Proposition
+       15.19(1) of [TakeutiZaring] p. 160.  (Contributed by BTernaryTau,
+       24-Nov-2026.) $)
+    fnlodl $p |- ( A e. _L <-> A = ( _FL ` ( OdL ` A ) ) ) $=
+      ( vx vy cl wcel codl cfv cfnl wceq con0 crab cint odlval fveq2d wrex cima
+      cv df-l crn mp2an eleq2i wfn wss wb cvv cdm ck3 ck1 ck2 cotp cgdlopc cmpt
+      c0 df-fnl tfr1 ssid fvelimab sylbb nfcv nfrab1 nfint nffv fveqeq2 onminsb
+      cif nfeq1 syl eqtr2d odlon fnima ax-mp eqtr2i eleqtri eleq1 mpbiri impbii
+      fnfvelrn ) ADEZAAFGZHGZIZVRVTBQZHGAIZBJKZLZHGZAVRVSWEHBAMNVRWCBJOZWFAIZVR
+      AHJPZEZWGDWIARUAHJUBZJJUCWJWGUDHCUECQZUFZUGGZUMIWLSWNWMUHGWLGWMUIGWLGUJUK
+      GVEULCUNUOZJUPBJJAHUQTURWCWHBBWFABWEHBHUSBWDWCBJUTVAVBVFWBWEAHVCVDVGVHWAV
+      RVTDEVTHSZDWKVSJEVTWPEWOAVIJVSHVQTDWIWPRWKWIWPIWOJHVJVKVLVMAVTDVNVOVP $.
+  $}
+
+  ${
     $d x y $.  $d A x $.
     $( The value of ` _FL ` at an ordinal is a subset of the image of that
        ordinal under ` _FL ` .  Proposition 15.20(1) of [TakeutiZaring] p. 160.
