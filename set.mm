@@ -585894,6 +585894,15 @@ $)
       YPUUDUUEXGXQXEWEWNXHXIXJYAXSBXRMXTXRCXKXLWE $.
   $}
 
+  ${
+    $d x y $.
+    $( The class of constructible sets is almost universal.  (Contributed by
+       BTernaryTau, 25-Nov-2026.) $)
+    lalmuni $p |- A. x ( x C_ _L -> E. y e. _L x C_ y ) $=
+      ( cv cl wss wrex wi cvv id wcel vex a1i sslssell ax-gen ) ACZDEZOBCEBDFGA
+      PBOHPIOHJPAKLMN $.
+  $}
+
 
 $(
 -.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
