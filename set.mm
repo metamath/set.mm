@@ -131012,7 +131012,7 @@ $)
   ${
     $d c y $.
     $( ` 0 ` is its own additive identity.  (Contributed by Scott Fenton,
-       3-Jan-2013.) $)
+       3-Jan-2013.)  Reduce dependencies on axioms. $)
     00id $p |- ( 0 + 0 ) = 0 $=
       ( vc vy cc0 cr wcel cv caddc co wceq wrex 0re wa cmul c1 recnd a1i eqtr3d
       oveq1d mulcomd syl2anc ax-rnegex wi oveq2 eqeq1d biimpd adantld ax-rrecex
@@ -131030,6 +131030,29 @@ $)
       MWSXMDEZWOWRWSCXBWSVKYCVLVFZOXAXCXAWKYBXCDEZXFYDWFXBVDZTOXJVMVNXAXDDEZYFX
       PXQVSZXAWKWSYJXFXHWKWSLZXCCWSWKYBYHYCYIVOYLVKVHTYGYJWEYFYKKXDCXMVPVQTVRQV
       TWAWBWCWD $.
+    $( $j usage '00id' avoids 'ax-icn' 'ax-addcl' 'ax-mulcl' 'ax-i2m1'; $)
+  $}
+
+  ${
+    $d c y $.
+    $( Obsolete version of ~ 00id as of 28-Nov-2026.  (Contributed by Scott
+       Fenton, 3-Jan-2013.)  (Proof modification is discouraged.)
+       (New usage is discouraged.) $)
+    00idOLD $p |- ( 0 + 0 ) = 0 $=
+      ( vc vy cc0 cr wcel cv caddc co wceq 0re wa cmul c1 cc 0cn syl2anc eqtr3d
+      recnd oveq1d remulcl wrex ax-rnegex oveq2 eqeq1d biimpd adantld ax-rrecex
+      wi wne adantlr simplll simprl mulass mp3an3 oveq1 mullidi eqtrdi ad2antll
+      simpllr mpan2 adddir mp3an2i sylancr addass eqtr2d sylan2 readdcl sylancl
+      ad2antrl readdcan mp3an2 mpbid rexlimddv expcom pm2.61ine rexlimiva mp2b
+      wb ) CDEZCAFZGHZCIZADUACCGHZCIZJACUBWBWDADVTDEZWBKZWDUHVTCVTCIZWBWDWEWGWB
+      WDWGWAWCCVTCCGUCUDUEUFWFVTCUIZWDWFWHKZVTBFZLHZMIZWDBDWEWHWLBDUAWBBVTUGUJW
+      IWJDEZWLKZKZVTWJCLHZLHZCGHZWCCWOWQCCGWOWKCLHZWQCWOVTNEZWJNEZWSWQIZWOVTWEW
+      BWHWNUKZRZWOWJWIWMWLULZRWTXACNEZXBOVTWJCUMUNPWLWSCIWIWMWLWSMCLHCWKMCLUOCO
+      UPUQURQSWOCWPLHZWRGHZXGCGHZIZWRCIZWOXIXGWQGHZCGHZXHWOXGXLCGWOWAWPLHZXGXLW
+      OWACWPLWEWBWHWNUSSXFWOWTWPNEXNXLIOXDWOWPWMWPDEZWIWLWMVSXOJWJCTUTZVIZRCVTW
+      PVAVBQSWOXGNEZWQNEZXMXHIZWOXGWMXGDEZWIWLWMVSXOYAJXPCWPTVCVIZRWOWQWOWEXOWQ
+      DEZXCXQVTWPTZPRXRXSXFXTOXGWQCVDUNPVEWOWRDEZYAXJXKVRZWOWEWMYEXCXEWEWMKYCVS
+      YEWMWEXOYCXPYDVFJWQCVGVHPYBYEVSYAYFJWRCXGVJVKPVLQVMVNVOVPVQ $.
   $}
 
   ${
