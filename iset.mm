@@ -29455,6 +29455,19 @@ $)
       ( eqcomd eqsstrdi ) ABCDACBEGFH $.
   $}
 
+  ${
+    eqimssd.1 $e |- ( ph -> A = B ) $.
+    $( Equality implies inclusion, deduction version.  (Contributed by SN,
+       6-Nov-2024.) $)
+    eqimssd $p |- ( ph -> A C_ B ) $=
+      ( ssid eqsstrdi ) ABCCDCEF $.
+
+    $( Equality implies inclusion, deduction version.  (Contributed by SN,
+       15-Feb-2025.) $)
+    eqimsscd $p |- ( ph -> B C_ A ) $=
+      ( ssid eqsstrrdi ) ACBBDBEF $.
+  $}
+
   $( Equality implies the subclass relation.  (Contributed by NM, 5-Aug-1993.)
      (Proof shortened by Andrew Salmon, 21-Jun-2011.) $)
   eqimss $p |- ( A = B -> A C_ B ) $=
