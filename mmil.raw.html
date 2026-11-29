@@ -19879,6 +19879,28 @@ intuitionistic and it is lightly used in set.mm</TD>
 </tr>
 
 <tr>
+  <td>irrapxlem3</td>
+  <td><i>none</i></td>
+  <td>the set.mm proof uses irrapxlem2 . It uses flcl which
+  can presumably be replaced by ~ flapcl .  It uses flword2 ,
+  modfrac and modcl for which we probably want analogues to
+  ~ flqword2 , ~ modqfrac and ~ modqcl which accept arguments which
+  are rational or irrational.</td>
+</tr>
+
+<tr>
+  <td>irrapxlem4</td>
+  <td><i>none</i></td>
+  <td>The set.mm proof uses irrapxlem3 . It uses flge0nn0
+  for which we probably want an analogue to
+  ~ flqge0nn0 which accepts arguments which
+  are rational or irrational. It uses fllep1 which can be
+  replaced by ~ flaplelt .  The use of max2 can be changed
+  to ~ maxle2 with similar changes throughout for the
+  maximum of two real numbers.</td>
+</tr>
+
+<tr>
   <td>irrapx1 and lemmas</td>
   <td><i>none</i></td>
   <td>There are parts about the maximum of two real numbers
