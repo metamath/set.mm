@@ -51759,7 +51759,7 @@ $)
       VCUOVDUMVBCMUMVBDMNOVEVAEVCVAVDEABCDPVDUOUNHZURKZBLZAIVAEABDCPVHUTAVGUSBU
       PVFURUNUOQUARUBUCUKUDUEUQTZUTAVIUTKAVIUPTZBLUTUPBUFVJUSBUPURUGRUHULUIUJ
       $.
-    $( $j usage 'axprg' avoids 'ax-sep' 'ax-nul'; $)
+    $( $j usage 'axprg' avoids 'ax-8' 'ax-sep' 'ax-nul' 'df-clel'; $)
   $}
 
   ${
@@ -131012,7 +131012,8 @@ $)
   ${
     $d c y $.
     $( ` 0 ` is its own additive identity.  (Contributed by Scott Fenton,
-       3-Jan-2013.)  Reduce dependencies on axioms. $)
+       3-Jan-2013.)  Reduce dependencies on axioms.  (Revised by Beckett
+       Kaplinski, 21-Nov-2026.) $)
     00id $p |- ( 0 + 0 ) = 0 $=
       ( vc vy cc0 cr wcel cv caddc co wceq wrex 0re wa cmul c1 recnd a1i eqtr3d
       oveq1d mulcomd syl2anc ax-rnegex wi oveq2 eqeq1d biimpd adantld ax-rrecex
@@ -247033,6 +247034,7 @@ $)
       JWFBLJLBVRVTWAWAPUKWFBVRLVRLOVPSZCVQTZWHWGCLVMUNZTZWJLGHIZSZVMGHIZSZWKGLU
       LGUMUOAUPWGWLWNCLVMVEWBVOLOVPWKVOLGHUQURVOVMOVPWMVOVMGHUQURUSUTWGCVQWIAVA
       VBRVPCVQVCRVDWFBVFVGWAVHWCWEVIBVRVTVJWAVKQRVL $.
+    $( $j usage 'pmtrsn' avoids 'ax-un'; $)
   $}
 
   ${
