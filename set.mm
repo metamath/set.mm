@@ -427963,20 +427963,20 @@ $)
     $( Old sets are preserved under negation.  (Contributed by Scott Fenton,
        28-Nov-2026.) $)
     negold $p |- ( -us " ( _Old ` A ) ) = ( _Old ` A ) $=
-       ( vx vy con0 wcel cnegs cold cfv cima wceq cv csur wi wa a1i oldno cbday
-       wb negsfn c0 crn imassrn wfo negsfo dffo2 mpbi simpri sseqtri sseli wrex
-       wf wss oldssno wfn fvelimab mpan mp1i negbday syl oldbdayim fveq2 eleq1d
-       eqeltrd syl5ibcom rexlimiv biimtrdi simplr negnegs negscld negscl sylan2
-       oldbday adantl bitrd biimpar fnfvimad eqeltrrd ex impbid pm5.21ndd eqrdv
-       bitr4d wn ima0 cdm cpw oldf eleq2i ndmfv sylnbir imaeq2d 3eqtr4a pm2.61i
-       fdmi ) ADEZFAGHZIZWPJWOBWQWPWOBKZLEZWRWQEZWRWPEZWTWSMWOWQLWRWQFUAZLFWPUB
-       LLFUKZXBLJZLLFUCXCXDNUDLLFUEUFUGUHUIOXAWSMWOWRAPOWOWSWTXARWOWSNZWTWRQHZA
-       EZXAXEWTXGXEWTCKZFHZWRJZCWPUJZXGWPLULZWTXKRZXEAUMFLUNZXLXMSCLWPWRFUOUPUQ
-       XJXGCWPXHWPEZXIQHZAEXJXGXOXPXHQHZAXOXHLEXPXQJXHAPXHURUSAXHUTVCXJXPXFAXIW
-       RQVAVBVDVEVFXEXGWTXEXGNZWRFHZFHZWRWQXRWSXTWRJWOWSXGVGZWRVHUSXRLXSWPFXNXR
-       SOXRWRYAVIXEXSWPEZXGXEYBXSQHZAEZXGWSWOXSLEYBYDRWRVJAXSVLVKXEYCXFAWSYCXFJ
-       WOWRURVMVBVNVOVPVQVRVSAWRVLWBVRVTWAWOWCZFTITWQWPFWDYEWPTFWOAGWEZEWPTJYFD
-       ADLWFGWGWNWHAGWIWJZWKYGWLWM $.
+      ( vx vy con0 wcel cnegs cold cfv cima wceq cv csur wi wa a1i oldno negsfn
+      wb cbday c0 crn imassrn wf wfo negsfo dffo2 mpbi simpri sseqtri sseli wss
+      wrex oldssno wfn fvelimab mpan negbday syl oldbdayim eqeltrd fveq2 eleq1d
+      mp1i rexlimiv biimtrdi simplr negnegs negscld negscl oldbday sylan2 bitrd
+      syl5ibcom adantl biimpar fnfvimad eqeltrrd ex impbid pm5.21ndd eqrdv ima0
+      bitr4d wn cdm cpw oldf fdmi eleq2i ndmfv sylnbir imaeq2d 3eqtr4a pm2.61i
+      ) ADEZFAGHZIZWPJWOBWQWPWOBKZLEZWRWQEZWRWPEZWTWSMWOWQLWRWQFUAZLFWPUBLLFUCZ
+      XBLJZLLFUDXCXDNUELLFUFUGUHUIUJOXAWSMWOWRAPOWOWSWTXARWOWSNZWTWRSHZAEZXAXEW
+      TXGXEWTCKZFHZWRJZCWPULZXGWPLUKZWTXKRZXEAUMFLUNZXLXMQCLWPWRFUOUPVCXJXGCWPX
+      HWPEZXISHZAEXJXGXOXPXHSHZAXOXHLEXPXQJXHAPXHUQURAXHUSUTXJXPXFAXIWRSVAVBVMV
+      DVEXEXGWTXEXGNZWRFHZFHZWRWQXRWSXTWRJWOWSXGVFZWRVGURXRLXSWPFXNXRQOXRWRYAVH
+      XEXSWPEZXGXEYBXSSHZAEZXGWSWOXSLEYBYDRWRVIAXSVJVKXEYCXFAWSYCXFJWOWRUQVNVBV
+      LVOVPVQVRVSAWRVJWCVRVTWAWOWDZFTITWQWPFWBYEWPTFWOAGWEZEWPTJYFDADLWFGWGWHWI
+      AGWJWKZWLYGWMWN $.
   $}
 
   ${
@@ -428008,21 +428008,22 @@ $)
          negative, then its negation's sign is positive.  (Contributed by Scott
          Fenton, 28-Nov-2026.) $)
       negsval3lem1 $p |- ( ph -> ( ( -us ` A ) ` X ) = 2o ) $=
-      ( vx cfv wcel wceq syl clts wbr wne con0 c1o c0 c2o wa wn negscld negbday
-      cnegs cbday csur eleqtrrd cres negapprox cv crab cint cop ctp eqid pm3.2i
-      w3o 3mix1i 1oex 0ex brtp mpbir a1i cdm bdayon onelon sylancr eloni ordirr
-      word resdmss sseli nsyl ndmfv 3brtr4d wss fveq2 neeq12d 1n0 elrabd intss1
-      3netr4d wi wral wb ontri1 sylan fvres eqcomd biimtrrdi necon1ad ralrimiva
-      con2bid ssintrab sylibr eqssd fveq2d noreson syl2anc ltsval2 mpbird mpbid
-      ltnegsd eqbrtrrd nogtapprox ) ABUCHZCABDUAACBUDHZXEUDHZEABUEIZXGXFJDBUBKU
-      FABCUGZUCHZXECUGXELABCDEUHABXILMZXJXELMAXKGUIZBHZXLXIHZNZGOUJZUKZBHZXQXIH
-      ZPQULPRULQRULUMZMZACBHZCXIHZXRXSXTAPQYBYCXTPQXTMZAYDPPJZQQJZSZYEQRJZSZPQJ
-      YHSZUPYGYIYJYEYFPUNQUNUOUQPQPRQRPQURUSUTVAVBFACXIVCZIZTYCQJACCIZYLACVIZYM
-      TACOIZYNAXFOICXFIYOBVDEXFCVEVFZCVGKCVHKYKCCBCVJVKVLCXIVMKZVNAXQCBAXQCACXP
-      IXQCVOAXOYBYCNGCOXLCJXMYBXNYCXLCBVPXLCXIVPVQYPAPQYBYCPQNAVRVBFYQWAVSCXPVT
-      KAXOCXLVOZWBZGOWCCXQVOAYSGOAXLOIZSZYRXMXNUUAYRTXLCIZXMXNJUUAYRUUBAYOYTYRU
-      UBTWDYPCXLWEWFWLUUBXNXMXLCBWGWHWIWJWKXOGCOWMWNWOZWPAXQCXIUUCWPVNAXHXIUEIZ
-      XKYAWDDAXHYOUUDDYPBCWQWRZBXIGWSWRWTABXIDUUEXBXAXCXD $.
+        ( vx cfv wcel wceq syl clts wbr wne con0 c1o c0 c2o wa wn cnegs negscld
+        cbday csur negbday eleqtrrd cres negapprox crab cint cop ctp w3o pm3.2i
+        cv eqid 3mix1i 1oex 0ex brtp mpbir a1i word bdayon onelon sylancr eloni
+        cdm ordirr resdmss sseli ndmfv 3brtr4d wss fveq2 neeq12d 3netr4d elrabd
+        nsyl 1n0 intss1 wi wral wb ontri1 sylan fvres eqcomd biimtrrdi necon1ad
+        con2bid ralrimiva ssintrab sylibr fveq2d noreson syl2anc ltsval2 mpbird
+        eqssd ltnegsd mpbid eqbrtrrd nogtapprox ) ABUAHZCABDUBACBUCHZXEUCHZEABU
+        DIZXGXFJDBUEKUFABCUGZUAHZXECUGXELABCDEUHABXILMZXJXELMAXKGUOZBHZXLXIHZNZ
+        GOUIZUJZBHZXQXIHZPQUKPRUKQRUKULZMZACBHZCXIHZXRXSXTAPQYBYCXTPQXTMZAYDPPJ
+        ZQQJZSZYEQRJZSZPQJYHSZUMYGYIYJYEYFPUPQUPUNUQPQPRQRPQURUSUTVAVBFACXIVHZI
+        ZTYCQJACCIZYLACVCZYMTACOIZYNAXFOICXFIYOBVDEXFCVEVFZCVGKCVIKYKCCBCVJVKVS
+        CXIVLKZVMAXQCBAXQCACXPIXQCVNAXOYBYCNGCOXLCJXMYBXNYCXLCBVOXLCXIVOVPYPAPQ
+        YBYCPQNAVTVBFYQVQVRCXPWAKAXOCXLVNZWBZGOWCCXQVNAYSGOAXLOIZSZYRXMXNUUAYRT
+        XLCIZXMXNJUUAYRUUBAYOYTYRUUBTWDYPCXLWEWFWKUUBXNXMXLCBWGWHWIWJWLXOGCOWMW
+        NWTZWOAXQCXIUUCWOVMAXHXIUDIZXKYAWDDAXHYOUUDDYPBCWPWQZBXIGWRWQWSABXIDUUE
+        XAXBXCXD $.
     $}
 
     ${
@@ -428058,21 +428059,21 @@ $)
        28-Nov-2026.) $)
     negsval3 $p |- ( A e. No -> ( -us ` A ) =
      ( { <. 1o , 2o >. , <. 2o , 1o >. } o. A ) ) $=
-       ( vx csur wcel cfv c1o c2o cop cpr wceq cdm cbday syl 2oex eqtr4d 1one2o
-       1oex wa ax-mp wfun cnegs ccom cv wral negbday negscl bdayval 3eqtr3d crn
-       wss dmprop sseqtrrdi dmcosseq eleq2d simpll simplr eleqtrrd negsval3lem1
-       norn simpr fveq2 adantl fvpr1 eqtrdi negsval3lem2 fvpr2 wo wf con0 elno3
-       wne simplbi ffvelcdmda fvex elpr sylib mpjaodan nofun fvco sylan sylbida
-       ralrimiva wb funpr funco sylancr eqfunfv syl2anc mpbir2and ) ACDZAUAEZFG
-       HGFHIZAUBZJZWKKZWMKZJZBUCZWKEZWRWMEZJZBWOUDZWJWOAKZWPWJWKLEZALEZWOXCAUEW
-       JWKCDZXDWOJAUFZWKUGMAUGZUHZWJAUIZWLKZUJWPXCJWJXJFGIZXKAUSFGGFNQUKULWLAUM
-       MOWJXABWOWJWRWODWRXCDZXAWJWOXCWRXIUNWJXMRZWSWRAEZWLEZWTXNXOFJZWSXPJXOGJZ
-       XNXQRZWSGXPXSAWRWJXMXQUOZXSWRXCXEWJXMXQUPXSWJXEXCJZXTXHMUQXNXQUTURXSXPFW
-       LEZGXQXPYBJXNXOFWLVAVBFGVKZYBGJPFGGFQNVCSVDOXNXRRZWSFXPYDAWRWJXMXRUOZYDW
-       RXCXEWJXMXRUPYDWJYAYEXHMUQXNXRUTVEYDXPGWLEZFXRXPYFJXNXOGWLVAVBYCYFFJPFGG
-       FNQVFSVDOXNXOXLDXQXRVGWJXCXLWRAWJXCXLAVHXCVIDAVJVLVMXOFGWRAVNVOVPVQWJATZ
-       XMWTXPJAVRZWRWLAVSVTOWAWBWJWKTZWMTZWNWQXBRWCWJXFYIXGWKVRMWJWLTZYGYJYCYKP
-       FGGFQNNQWDSYHWLAWEWFBWKWMWGWHWI $.
+      ( vx csur wcel cfv c1o c2o cop cpr wceq cdm cbday syl 2oex 1oex eqtr4d wa
+      1one2o ax-mp wfun cnegs ccom wral negbday negscl bdayval 3eqtr3d crn norn
+      cv wss dmprop sseqtrrdi dmcosseq eleq2d eleqtrrd simpr negsval3lem1 fveq2
+      simpll simplr adantl wne fvpr1 eqtrdi negsval3lem2 fvpr2 wo wf con0 elno3
+      simplbi ffvelcdmda fvex elpr sylib mpjaodan nofun sylan sylbida ralrimiva
+      fvco wb funpr funco sylancr eqfunfv syl2anc mpbir2and ) ACDZAUAEZFGHGFHIZ
+      AUBZJZWKKZWMKZJZBUJZWKEZWRWMEZJZBWOUCZWJWOAKZWPWJWKLEZALEZWOXCAUDWJWKCDZX
+      DWOJAUEZWKUFMAUFZUGZWJAUHZWLKZUKWPXCJWJXJFGIZXKAUIFGGFNOULUMWLAUNMPWJXABW
+      OWJWRWODWRXCDZXAWJWOXCWRXIUOWJXMQZWSWRAEZWLEZWTXNXOFJZWSXPJXOGJZXNXQQZWSG
+      XPXSAWRWJXMXQUTZXSWRXCXEWJXMXQVAXSWJXEXCJZXTXHMUPXNXQUQURXSXPFWLEZGXQXPYB
+      JXNXOFWLUSVBFGVCZYBGJRFGGFONVDSVEPXNXRQZWSFXPYDAWRWJXMXRUTZYDWRXCXEWJXMXR
+      VAYDWJYAYEXHMUPXNXRUQVFYDXPGWLEZFXRXPYFJXNXOGWLUSVBYCYFFJRFGGFNOVGSVEPXNX
+      OXLDXQXRVHWJXCXLWRAWJXCXLAVIXCVJDAVKVLVMXOFGWRAVNVOVPVQWJATZXMWTXPJAVRZWR
+      WLAWBVSPVTWAWJWKTZWMTZWNWQXBQWCWJXFYIXGWKVRMWJWLTZYGYJYCYKRFGGFONNOWDSYHW
+      LAWEWFBWKWMWGWHWI $.
   $}
 
   ${
