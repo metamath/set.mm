@@ -634,6 +634,9 @@
 "ac3" is used by "axac2".
 "ad11antr" is used by "simp-12l".
 "ad11antr" is used by "simp-12r".
+"adcnellaz" is used by "bru3sqezOLD".
+"adcnmulzlaz" is used by "adcnellaz".
+"adcnmulzlaz" is used by "lazmulcl".
 "addassnq" is used by "addasspr".
 "addassnq" is used by "ltaddnq".
 "addassnq" is used by "ltexprlem7".
@@ -2976,6 +2979,7 @@
 "braval" is used by "kbass6".
 "braval" is used by "rnbra".
 "brprcneuALT" is used by "fvprcALT".
+"bru3sqezOLD" is used by "ezsubrgOLD".
 "c-bnj14" is used by "bnj1000".
 "c-bnj14" is used by "bnj1006".
 "c-bnj14" is used by "bnj1020".
@@ -4929,6 +4933,7 @@
 "df-itv" is used by "itvid".
 "df-itv" is used by "itvndx".
 "df-kb" is used by "kbfval".
+"df-laz" is used by "lazval".
 "df-leop" is used by "leopg".
 "df-lnfn" is used by "ellnfn".
 "df-lng" is used by "lngid".
@@ -6165,6 +6170,19 @@
 "elimphu" is used by "ajfun".
 "elimphu" is used by "dipass".
 "elimphu" is used by "dipdir".
+"ellaz" is used by "adcnlaz".
+"ellaz" is used by "adcnmulzlaz".
+"ellaz" is used by "ellazim".
+"ellaz" is used by "gzilazALT".
+"ellaz" is used by "lazcn".
+"ellaz" is used by "lazlinz".
+"ellaz" is used by "zellaz".
+"ellazim" is used by "lazaddcl".
+"ellazim" is used by "lazcjcl".
+"ellazim" is used by "lazmulcl".
+"ellazim" is used by "lazmulzcl".
+"ellazim" is used by "laznegcl".
+"ellazim" is used by "lazssazALT".
 "ellnfn" is used by "0lnfn".
 "ellnfn" is used by "bralnfn".
 "ellnfn" is used by "cnlnadjlem2".
@@ -6415,9 +6433,14 @@
 "erngset-rN" is used by "erngbase-rN".
 "erngset-rN" is used by "erngfmul-rN".
 "erngset-rN" is used by "erngfplus-rN".
+"eu6wOLD" is used by "euabsn2wOLD".
 "eufndx" is used by "basendxneufndx".
 "eufndx" is used by "cnfldfunALT".
 "eufndx" is used by "cnfldstr".
+"eufndx" is used by "mulrndxneufndx".
+"eufndx" is used by "plusgndxneufndx".
+"eufndx" is used by "scandxneufndx".
+"eufndx" is used by "vscandxneufndx".
 "euxfr2" is used by "euxfr".
 "exatleN" is used by "cdlema2N".
 "exdistrf" is used by "oprabid".
@@ -6433,6 +6456,8 @@
 "exinst11" is used by "vk15.4jVD".
 "exlimexi" is used by "exinst".
 "exlimexi" is used by "sb5ALT".
+"ezsubrgOLD" is used by "ezidomOLD".
+"ezsubrgOLD" is used by "ezsscnOLD".
 "fh1" is used by "chirredlem3".
 "fh1" is used by "cm2j".
 "fh1" is used by "fh1i".
@@ -6459,6 +6484,8 @@
 "funadj" is used by "adjeq".
 "funadj" is used by "funcnvadj".
 "funcnvadj" is used by "adj1o".
+"funcnvprOLD" is used by "funcnvqpOLD".
+"funcnvprOLD" is used by "funcnvtpOLD".
 "funcringcsetcALTV2lem1" is used by "funcringcsetcALTV2lem2".
 "funcringcsetcALTV2lem1" is used by "funcringcsetcALTV2lem7".
 "funcringcsetcALTV2lem1" is used by "funcringcsetcALTV2lem8".
@@ -6804,6 +6831,8 @@
 "gt0srpr" is used by "mulgt0sr".
 "gt0srpr" is used by "recexsrlem".
 "gte-lteh" is used by "ex-gte".
+"gzilazALT" is used by "gzmulclALTALT".
+"gzsubrgALT" is used by "gzmulclALT".
 "h0elch" is used by "atcv0eq".
 "h0elch" is used by "atcvat2".
 "h0elch" is used by "atcveq0".
@@ -9261,6 +9290,23 @@
 "latmassOLD" is used by "lhp2at0".
 "latmassOLD" is used by "omlfh1N".
 "latmmdiN" is used by "omlfh1N".
+"lazaddcl" is used by "ezsubrgOLD".
+"lazaddcl" is used by "lazcjcl".
+"lazaddcl" is used by "lazmulcl".
+"lazaddcl" is used by "lazsubcl".
+"lazcn" is used by "ezsubrgOLD".
+"lazcn" is used by "lazsubcl".
+"lazlinz" is used by "lazaddcl".
+"lazlinz" is used by "lazmulzcl".
+"lazlinz" is used by "laznegcl".
+"lazmulcl" is used by "ezsubrgOLD".
+"lazmulcl" is used by "gzmulclALTALT".
+"lazmulzcl" is used by "lazcjcl".
+"lazmulzcl" is used by "lazmulcl".
+"laznegcl" is used by "ezsubrgOLD".
+"laznegcl" is used by "lazsubcl".
+"lazsubcl" is used by "bru3sqezOLD".
+"lazval" is used by "ellaz".
 "lecm" is used by "chirredlem2".
 "lecmi" is used by "lecm".
 "lecmi" is used by "lecmii".
@@ -10252,6 +10298,7 @@
 "mulrndx" is used by "cnfldfunALT".
 "mulrndx" is used by "dsndxnmulrndx".
 "mulrndx" is used by "ipndxnmulrndx".
+"mulrndx" is used by "mulrndxneufndx".
 "mulrndx" is used by "plendxnmulrndx".
 "mulrndx" is used by "plusgndxnmulrndx".
 "mulrndx" is used by "rngstr".
@@ -12298,6 +12345,7 @@
 "plusgndx" is used by "ipndxnplusgndx".
 "plusgndx" is used by "lmodstr".
 "plusgndx" is used by "plendxnplusgndx".
+"plusgndx" is used by "plusgndxneufndx".
 "plusgndx" is used by "plusgndxnmulrndx".
 "plusgndx" is used by "plusgndxnn".
 "plusgndx" is used by "rngstr".
@@ -13008,6 +13056,7 @@
 "scandx" is used by "plendxnscandx".
 "scandx" is used by "psrvalstr".
 "scandx" is used by "scandxnbasendx".
+"scandx" is used by "scandxneufndx".
 "scandx" is used by "scandxnmulrndx".
 "scandx" is used by "scandxnplusgndx".
 "scandx" is used by "slotsdifipndx".
@@ -13979,6 +14028,7 @@
 "vscandx" is used by "slotslnbpsd".
 "vscandx" is used by "slotstnscsi".
 "vscandx" is used by "vscandxnbasendx".
+"vscandx" is used by "vscandxneufndx".
 "vscandx" is used by "vscandxnmulrndx".
 "vscandx" is used by "vscandxnplusgndx".
 "vscandx" is used by "vscandxnscandx".
@@ -14282,6 +14332,11 @@
 "wvhc3" is used by "dfvd3an".
 "wvhc3" is used by "dfvd3ani".
 "wvhc3" is used by "dfvd3anir".
+"zellaz" is used by "adcnlaz".
+"zellaz" is used by "bru3sqezOLD".
+"zellaz" is used by "ezsubrgOLD".
+"zellaz" is used by "lazcjcl".
+"zellaz" is used by "lazmulcl".
 "zerdivemp1x" is used by "isdrngo2".
 "zexALT" is used by "qexALT".
 "zfac" is used by "axacndlem4".
@@ -14480,6 +14535,9 @@ New usage of "ad5ant124OLD" is discouraged (0 uses).
 New usage of "ad5ant125OLD" is discouraged (0 uses).
 New usage of "ad5ant134OLD" is discouraged (0 uses).
 New usage of "ad5ant135OLD" is discouraged (0 uses).
+New usage of "adcnellaz" is discouraged (1 uses).
+New usage of "adcnlaz" is discouraged (0 uses).
+New usage of "adcnmulzlaz" is discouraged (2 uses).
 New usage of "addassnq" is discouraged (4 uses).
 New usage of "addasspi" is discouraged (1 uses).
 New usage of "addasspr" is discouraged (17 uses).
@@ -15377,6 +15435,7 @@ New usage of "branmfn" is discouraged (1 uses).
 New usage of "braval" is discouraged (10 uses).
 New usage of "brfi1indALT" is discouraged (0 uses).
 New usage of "brprcneuALT" is discouraged (1 uses).
+New usage of "bru3sqezOLD" is discouraged (1 uses).
 New usage of "c-bnj14" is discouraged (131 uses).
 New usage of "c-bnj18" is discouraged (59 uses).
 New usage of "c0exALT" is discouraged (0 uses).
@@ -15998,6 +16057,7 @@ New usage of "df-ip" is discouraged (2 uses).
 New usage of "df-ipo" is discouraged (1 uses).
 New usage of "df-itv" is discouraged (2 uses).
 New usage of "df-kb" is discouraged (1 uses).
+New usage of "df-laz" is discouraged (1 uses).
 New usage of "df-leop" is discouraged (1 uses).
 New usage of "df-lnfn" is discouraged (1 uses).
 New usage of "df-lng" is discouraged (2 uses).
@@ -16555,6 +16615,8 @@ New usage of "elimphu" is discouraged (3 uses).
 New usage of "elirrvALT" is discouraged (0 uses).
 New usage of "elirrvOLD" is discouraged (0 uses).
 New usage of "elirrvOLDOLD" is discouraged (0 uses).
+New usage of "ellaz" is discouraged (7 uses).
+New usage of "ellazim" is discouraged (6 uses).
 New usage of "ellnfn" is discouraged (5 uses).
 New usage of "ellnop" is discouraged (9 uses).
 New usage of "elmaprdOLD" is discouraged (0 uses).
@@ -16664,8 +16726,11 @@ New usage of "erngplus2-rN" is discouraged (0 uses).
 New usage of "erngring-rN" is discouraged (0 uses).
 New usage of "erngset-rN" is discouraged (3 uses).
 New usage of "et-ltneverrefl" is discouraged (0 uses).
-New usage of "eufndx" is discouraged (3 uses).
+New usage of "eu6wOLD" is discouraged (1 uses).
+New usage of "euabsn2wOLD" is discouraged (0 uses).
+New usage of "eufndx" is discouraged (7 uses).
 New usage of "eujustALT" is discouraged (0 uses).
+New usage of "eusnOLD" is discouraged (0 uses).
 New usage of "euxfr" is discouraged (0 uses).
 New usage of "euxfr2" is discouraged (1 uses).
 New usage of "ex-decpmul" is discouraged (0 uses).
@@ -16704,6 +16769,9 @@ New usage of "exlimexi" is discouraged (2 uses).
 New usage of "exor" is discouraged (0 uses).
 New usage of "expcomdg" is discouraged (0 uses).
 New usage of "exptOLD" is discouraged (0 uses).
+New usage of "ezidomOLD" is discouraged (0 uses).
+New usage of "ezsscnOLD" is discouraged (0 uses).
+New usage of "ezsubrgOLD" is discouraged (2 uses).
 New usage of "f1cofveqaeqALT" is discouraged (0 uses).
 New usage of "f1funOLD" is discouraged (0 uses).
 New usage of "f1odmOLD" is discouraged (0 uses).
@@ -16747,6 +16815,9 @@ New usage of "fuconuniqlem" is discouraged (1 uses).
 New usage of "fuconuniqvalslem" is discouraged (1 uses).
 New usage of "funadj" is discouraged (4 uses).
 New usage of "funcnvadj" is discouraged (1 uses).
+New usage of "funcnvprOLD" is discouraged (2 uses).
+New usage of "funcnvqpOLD" is discouraged (0 uses).
+New usage of "funcnvtpOLD" is discouraged (0 uses).
 New usage of "funcocnv2OLD" is discouraged (0 uses).
 New usage of "funcringcsetcALTV" is discouraged (0 uses).
 New usage of "funcringcsetcALTV2" is discouraged (0 uses).
@@ -16872,7 +16943,10 @@ New usage of "gt-lth" is discouraged (1 uses).
 New usage of "gt0srpr" is discouraged (2 uses).
 New usage of "gte-lte" is discouraged (0 uses).
 New usage of "gte-lteh" is discouraged (1 uses).
+New usage of "gzilazALT" is discouraged (1 uses).
 New usage of "gzmulclALT" is discouraged (0 uses).
+New usage of "gzmulclALTALT" is discouraged (0 uses).
+New usage of "gzsubrgALT" is discouraged (1 uses).
 New usage of "h0elch" is discouraged (44 uses).
 New usage of "h0elsh" is discouraged (10 uses).
 New usage of "h1da" is discouraged (3 uses).
@@ -17567,6 +17641,16 @@ New usage of "largei" is discouraged (0 uses).
 New usage of "latmassOLD" is discouraged (17 uses).
 New usage of "latmmdiN" is discouraged (1 uses).
 New usage of "lautcnvclN" is discouraged (0 uses).
+New usage of "lazaddcl" is discouraged (4 uses).
+New usage of "lazcjcl" is discouraged (0 uses).
+New usage of "lazcn" is discouraged (2 uses).
+New usage of "lazlinz" is discouraged (3 uses).
+New usage of "lazmulcl" is discouraged (2 uses).
+New usage of "lazmulzcl" is discouraged (2 uses).
+New usage of "laznegcl" is discouraged (2 uses).
+New usage of "lazssazALT" is discouraged (0 uses).
+New usage of "lazsubcl" is discouraged (1 uses).
+New usage of "lazval" is discouraged (1 uses).
 New usage of "lcd0vvalN" is discouraged (0 uses).
 New usage of "lcdlkreq2N" is discouraged (0 uses).
 New usage of "lcdlkreqN" is discouraged (0 uses).
@@ -17981,7 +18065,7 @@ New usage of "mulpipq2" is discouraged (6 uses).
 New usage of "mulpqf" is discouraged (5 uses).
 New usage of "mulpqnq" is discouraged (7 uses).
 New usage of "mulresr" is discouraged (4 uses).
-New usage of "mulrndx" is discouraged (12 uses).
+New usage of "mulrndx" is discouraged (13 uses).
 New usage of "mulsrpr" is discouraged (9 uses).
 New usage of "mxidlprmALT" is discouraged (0 uses).
 New usage of "n0lpligALT" is discouraged (0 uses).
@@ -18644,7 +18728,7 @@ New usage of "pl42lem3N" is discouraged (1 uses).
 New usage of "pl42lem4N" is discouraged (1 uses).
 New usage of "plendx" is discouraged (20 uses).
 New usage of "plpv" is discouraged (1 uses).
-New usage of "plusgndx" is discouraged (21 uses).
+New usage of "plusgndx" is discouraged (22 uses).
 New usage of "pm10.252" is discouraged (0 uses).
 New usage of "pm11.07" is discouraged (0 uses).
 New usage of "pm2.21ddALT" is discouraged (0 uses).
@@ -19032,7 +19116,7 @@ New usage of "sbtALT" is discouraged (0 uses).
 New usage of "sbtT" is discouraged (0 uses).
 New usage of "sbtr" is discouraged (0 uses).
 New usage of "sbtrt" is discouraged (1 uses).
-New usage of "scandx" is discouraged (12 uses).
+New usage of "scandx" is discouraged (13 uses).
 New usage of "scmateALT" is discouraged (0 uses).
 New usage of "scott0OLD" is discouraged (4 uses).
 New usage of "scott0bOLD" is discouraged (0 uses).
@@ -19484,7 +19568,7 @@ New usage of "vn0OLD" is discouraged (0 uses).
 New usage of "vnexOLD" is discouraged (0 uses).
 New usage of "vonf1owevOLD" is discouraged (0 uses).
 New usage of "vprcOLD" is discouraged (0 uses).
-New usage of "vscandx" is discouraged (14 uses).
+New usage of "vscandx" is discouraged (15 uses).
 New usage of "vsfval" is discouraged (4 uses).
 New usage of "vtxdusgr0edgnelALT" is discouraged (0 uses).
 New usage of "w-bnj13" is discouraged (5 uses).
@@ -19548,6 +19632,7 @@ New usage of "xp0OLD" is discouraged (0 uses).
 New usage of "xpexgALT" is discouraged (0 uses).
 New usage of "xrge0tmdALT" is discouraged (0 uses).
 New usage of "zaddablx" is discouraged (0 uses).
+New usage of "zellaz" is discouraged (5 uses).
 New usage of "zerdivemp1x" is discouraged (1 uses).
 New usage of "zexALT" is discouraged (1 uses).
 New usage of "zfac" is discouraged (1 uses).
@@ -20050,6 +20135,7 @@ Proof modification of "bj-xpnzex" is discouraged (71 steps).
 Proof modification of "brfi1indALT" is discouraged (741 steps).
 Proof modification of "brfvidRP" is discouraged (93 steps).
 Proof modification of "brprcneuALT" is discouraged (247 steps).
+Proof modification of "bru3sqezOLD" is discouraged (68 steps).
 Proof modification of "c0exALT" is discouraged (15 steps).
 Proof modification of "cardprcALT" is discouraged (59 steps).
 Proof modification of "cases2ALT" is discouraged (88 steps).
@@ -20404,7 +20490,10 @@ Proof modification of "equncomiVD" is discouraged (19 steps).
 Proof modification of "equs5aALT" is discouraged (25 steps).
 Proof modification of "equs5eALT" is discouraged (39 steps).
 Proof modification of "equsexALT" is discouraged (37 steps).
+Proof modification of "eu6wOLD" is discouraged (342 steps).
+Proof modification of "euabsn2wOLD" is discouraged (42 steps).
 Proof modification of "eujustALT" is discouraged (188 steps).
+Proof modification of "eusnOLD" is discouraged (34 steps).
 Proof modification of "ex-decpmul" is discouraged (304 steps).
 Proof modification of "ex-natded5.13" is discouraged (67 steps).
 Proof modification of "ex-natded5.13-2" is discouraged (21 steps).
@@ -20435,6 +20524,9 @@ Proof modification of "exinst01" is discouraged (16 steps).
 Proof modification of "exinst11" is discouraged (21 steps).
 Proof modification of "exlimexi" is discouraged (15 steps).
 Proof modification of "exptOLD" is discouraged (20 steps).
+Proof modification of "ezidomOLD" is discouraged (13 steps).
+Proof modification of "ezsscnOLD" is discouraged (16 steps).
+Proof modification of "ezsubrgOLD" is discouraged (105 steps).
 Proof modification of "f1cofveqaeqALT" is discouraged (124 steps).
 Proof modification of "f1funOLD" is discouraged (17 steps).
 Proof modification of "f1odmOLD" is discouraged (19 steps).
@@ -20629,6 +20721,9 @@ Proof modification of "frege98" is discouraged (116 steps).
 Proof modification of "frgrwopreglem5ALT" is discouraged (519 steps).
 Proof modification of "fsetprcnexALT" is discouraged (190 steps).
 Proof modification of "fuco11bALT" is discouraged (199 steps).
+Proof modification of "funcnvprOLD" is discouraged (131 steps).
+Proof modification of "funcnvqpOLD" is discouraged (211 steps).
+Proof modification of "funcnvtpOLD" is discouraged (183 steps).
 Proof modification of "funcocnv2OLD" is discouraged (62 steps).
 Proof modification of "funcrngcsetcALT" is discouraged (765 steps).
 Proof modification of "fundcmpsurinjALT" is discouraged (221 steps).
@@ -20660,7 +20755,10 @@ Proof modification of "grpokerinj" is discouraged (463 steps).
 Proof modification of "grpomndo" is discouraged (207 steps).
 Proof modification of "grposnOLD" is discouraged (291 steps).
 Proof modification of "grpsubfvalALT" is discouraged (176 steps).
-Proof modification of "gzmulclALT" is discouraged (47 steps).
+Proof modification of "gzilazALT" is discouraged (347 steps).
+Proof modification of "gzmulclALT" is discouraged (26 steps).
+Proof modification of "gzmulclALTALT" is discouraged (47 steps).
+Proof modification of "gzsubrgALT" is discouraged (19 steps).
 Proof modification of "had0OLD" is discouraged (45 steps).
 Proof modification of "had1OLD" is discouraged (38 steps).
 Proof modification of "hadifpOLD" is discouraged (20 steps).
@@ -20711,7 +20809,7 @@ Proof modification of "idlval" is discouraged (255 steps).
 Proof modification of "idn1" is discouraged (5 steps).
 Proof modification of "idn2" is discouraged (7 steps).
 Proof modification of "idn3" is discouraged (15 steps).
-Proof modification of "idrefALT" is discouraged (126 steps).
+Proof modification of "idrefALT" is discouraged (92 steps).
 Proof modification of "idrval" is discouraged (37 steps).
 Proof modification of "ifpdfbiOLD" is discouraged (36 steps).
 Proof modification of "igenidl" is discouraged (88 steps).
@@ -20830,6 +20928,7 @@ Proof modification of "kardenOLD" is discouraged (354 steps).
 Proof modification of "kardexOLD" is discouraged (88 steps).
 Proof modification of "keridl" is discouraged (862 steps).
 Proof modification of "latmassOLD" is discouraged (309 steps).
+Proof modification of "lazssazALT" is discouraged (282 steps).
 Proof modification of "lcmftp" is discouraged (1057 steps).
 Proof modification of "lediv2aALT" is discouraged (264 steps).
 Proof modification of "lidl0ALT" is discouraged (48 steps).
@@ -20916,7 +21015,7 @@ Proof modification of "mobidvALT" is discouraged (48 steps).
 Proof modification of "mof0ALT" is discouraged (67 steps).
 Proof modification of "mopickr" is discouraged (77 steps).
 Proof modification of "mpteleeOLD" is discouraged (202 steps).
-Proof modification of "mptssALT" is discouraged (57 steps).
+Proof modification of "mptssALT" is discouraged (23 steps).
 Proof modification of "mrelatglbALT" is discouraged (66 steps).
 Proof modification of "mrelatlubALT" is discouraged (76 steps).
 Proof modification of "mulgfvalALT" is discouraged (317 steps).
@@ -21501,6 +21600,7 @@ Proof modification of "xpexgALT" is discouraged (84 steps).
 Proof modification of "xrge0tmdALT" is discouraged (166 steps).
 Proof modification of "zerdivemp1x" is discouraged (364 steps).
 Proof modification of "zexALT" is discouraged (34 steps).
+Proof modification of "zfac2" is discouraged (787 steps).
 Proof modification of "zfausclOLD" is discouraged (62 steps).
 Proof modification of "zfcndac" is discouraged (256 steps).
 Proof modification of "zfcndext" is discouraged (19 steps).
