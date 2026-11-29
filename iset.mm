@@ -171984,6 +171984,20 @@ $)
   $}
 
   ${
+    ringassd.b $e |- B = ( Base ` R ) $.
+    ringassd.t $e |- .x. = ( .r ` R ) $.
+    ringassd.r $e |- ( ph -> R e. Ring ) $.
+    ringassd.x $e |- ( ph -> X e. B ) $.
+    ringassd.y $e |- ( ph -> Y e. B ) $.
+    ringassd.z $e |- ( ph -> Z e. B ) $.
+    $( Associative law for multiplication in a ring.  (Contributed by SN,
+       14-Aug-2024.) $)
+    ringassd $p |- ( ph -> ( ( X .x. Y ) .x. Z ) = ( X .x. ( Y .x. Z ) ) ) $=
+      ( crg wcel co wceq ringass syl13anc ) ACNOEBOFBOGBOEFDPGDPEFGDPDPQJKLMBCD
+      EFGHIRS $.
+  $}
+
+  ${
     ringdi.b $e |- B = ( Base ` R ) $.
     ringdi.p $e |- .+ = ( +g ` R ) $.
     ringdi.t $e |- .x. = ( .r ` R ) $.
