@@ -393603,8 +393603,9 @@ $)
 
   ${
     bru3eq.w $e |- W = ( bRoU ` 3 ) $.
-    $( An alternate way to express the basic 3rd root of unity.  (Contributed
-       by AV, 24-Oct-2026.) $)
+    $( An alternate way to express the basic 3rd root of unity (called "basic
+       cube root of unity" in the following).  (Contributed by AV,
+       24-Oct-2026.) $)
     bru3val $p |- W = ( ( -u 1 + ( _i x. ( sqrt ` 3 ) ) ) / 2 ) $=
       ( c3 cfv c2 cpi cmul co cdiv ccos ci csin caddc wceq 2cn 2ne0 oveq2i cmin
       c1 3eqtri cbru cneg csqrt cn wcel 3nn bruval3 ax-mp ax-icn 3pos sqrtpclii
@@ -393624,7 +393625,7 @@ $)
       YHYIVSUUDUUFNVFYGXIXTYFGWKUHQUUFUUGEGUUGUUFXIEXDEXKOPVBZOPWLWEQXIEUUHOPWM
       TTQWNWOT $.
 
-    $( The complex conjugate of the basic 3rd root of unity.  (Contributed by
+    $( The complex conjugate of the basic cube root of unity.  (Contributed by
        AV, 24-Oct-2026.) $)
     bru3cj $p |- ( * ` W ) = ( W ^ 2 ) $=
       ( ccj cfv c1 cneg c2 c3 co cexp wcel wceq ax-mp eqtri fveq2i cc wa pm3.2i
@@ -393634,7 +393635,7 @@ $)
       APKZQVKVLVMUGGHUHUIUJUKRUTVAUMMVBULMTOVGEUNKZQVJVELVGVNSUOREHUPMNVBAVDGJA
       VBVHTUQURUS $.
 
-    $( The square of the basic 3rd root of unity.  (Contributed by AV,
+    $( The square of the basic cube root of unity.  (Contributed by AV,
        24-Oct-2026.) $)
     bru3sq $p |- ( W ^ 2 ) = ( ( -u 1 / 2 )
                                - ( _i x. ( ( sqrt ` 3 ) / 2 ) ) ) $=
@@ -393645,7 +393646,7 @@ $)
       AVJCABUENVJVKCVJVDVIEIGZMGVKVCVIEUFJVEOVEKVAUJUGZUHZUIPQUKVMVGVDMJVEEOVOP
       QULUMUNNVDSRVFSRVLVHUOVCUPTVEVNTVDVFUQURUSUT $.
 
-    $( The basic 3rd root of unity ` _om ` satisfies the equation
+    $( The basic cube root of unity ` _om ` satisfies the equation
        ` _om ^ 2 + _om + 1 = 0 ` .  (Contributed by AV, 24-Oct-2026.) $)
     bru3eq $p |- ( ( ( W ^ 2 ) + W ) + 1 ) = 0 $=
       ( c2 co caddc c1 cneg cdiv ci cmul cc0 oveq1i wcel ax-1cn 2cn 2ne0 oveq2i
@@ -393659,7 +393660,7 @@ $)
       VKUTVBVCZVDOPVEWPVTVQEIVRCTWQOPVFQSQVQRMZVTRMWRWOWHUIWMIVSTVRCWQOPUQVDWMV
       QVTVQVGUKSLFFNNVHVIWGKGKWFKVLUOVJSVM $.
 
-    $( The square of the basic 3rd root of unity expressed by the basic 3rd
+    $( The square of the basic cube root of unity expressed by the basic cube
        root of unity.  (Contributed by AV, 24-Oct-2026.) $)
     bru3sqbru $p |- ( W ^ 2 ) = ( -u 1 - W ) $=
       ( c2 cexp co c1 caddc cneg cmin cc0 wceq ax-1cn c3 cbru cfv cc wcel mp2an
@@ -393667,10 +393668,7 @@ $)
       addcli addeq0 mpbi negdi2 eqtri ) ACDEZFAGEZHZFHAIEZUPUQGEZJKZUPURKZUTUPA
       FGEZGEUPAGEFGEJUQVCUPGFALAMNOZPBMSQVDPQTMUAUBUCZUDUEUPAFAVEUFZVELUGABUHUI
       UPPQUQPQVAVBUJVFFALVEUKUPUQULRUMFPQAPQURUSKLVEFAUNRUO $.
-  $}
 
-  ${
-    bru3sqbru2.w $e |- W = ( bRoU ` 3 ) $.
     $( The square of the basic cube root of unity expressed by the basic cube
        root of unity.  (Contributed by AV, 21-Nov-2026.) $)
     bru3sqbru2 $p |- ( W ^ 2 ) = ( ( -u 1 x. W ) + -u 1 ) $=
@@ -393678,6 +393676,26 @@ $)
       cn 3nn brucn eqeltri negsubi negcli mulm1i eqcomi oveq1i addcomli 3eqtr2i
       ax-mp ) ACDEFGZAHEUJAGZIEUJAJEZUJIEZABKUJALAMNOZPBMRQUNPQSMTUIUAZUBUKUJUM
       AUOUCLUKULUJIULUKAUOUDUEUFUGUH $.
+
+    $( The basic cubic root of unity plus its conjugate is minus 1.
+       (Contributed by AV, 27-Nov-2026.) $)
+    bru3cjadd $p |- ( W + ( * ` W ) ) = -u 1 $=
+      ( ccj caddc co c1 cneg cmin c2 cexp bru3cj bru3sqbru eqtri oveq2i c3 cbru
+      cfv cc cn wcel 3nn brucn ax-mp eqeltri neg1cn pncan3i ) AACQZDEAFGZAHEZDE
+      UHUGUIADUGAIJEUIABKABLMNAUHAOPQZRBOSTUJRTUAOUBUCUDUEUFM $.
+
+    $( The basic cubic root of unity multiplied by its conjugate is 1.
+       (Contributed by AV, 27-Nov-2026.) $)
+    bru3cjmul $p |- ( W x. ( * ` W ) ) = 1 $=
+      ( cfv cmul co c1 c2 c3 ccxp wcel wceq eqtri cexp oveq1i cc neg1cn 2cn 3cn
+      mp3an caddc ccj cneg cdiv cbru cn 3nn bruval2 bru3cj cn0 3ne0 divcli 2nn0
+      ax-mp cxpmul2 3eqtr4i oveq12i mulridi eqcomi 1p2e3 oveq2i ax-1cn divcan1i
+      adddii 3eqtr3i cc0 wa neg1ne0 pm3.2i mulcli cxpadd cz 2z cxpexpz neg1sqe1
+      wne ) AAUACZDEFUBZGHUCEZIEZVQVRGDEZIEZDEZFAVSVPWADAHUDCZVSBHUEJWCVSKUFHUG
+      UMLZAGMEVSGMEZVPWAAVSGMWDNABUHVQOJZVROJZGUIJWAWEKPGHQRUJUKZULVQVRGUNSUOUP
+      VQVRVTTEZIEZVQGIEZWBFWIGVQIWIVRFDEZVTTEZGVRWLVTTWLVRVRWHUQURNVRFGTEZDEVRH
+      DEWMGWNHVRDUSUTVRFGWHVAQVCGHQRUJVBVDLUTWFVQVEVOZVFWGVTOJWJWBKWFWOPVGVHWHV
+      RGWHQVIVQVRVTVJSWKVQGMEZFWFWOGVKJWKWPKPVGVLVQGVMSVNLVDL $.
   $}
 
 
