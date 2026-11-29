@@ -172069,6 +172069,23 @@ $)
   $}
 
   ${
+    ringlidmd.b $e |- B = ( Base ` R ) $.
+    ringlidmd.t $e |- .x. = ( .r ` R ) $.
+    ringlidmd.u $e |- .1. = ( 1r ` R ) $.
+    ringlidmd.r $e |- ( ph -> R e. Ring ) $.
+    ringlidmd.x $e |- ( ph -> X e. B ) $.
+    $( The unity element of a ring is a left multiplicative identity.
+       (Contributed by SN, 14-Aug-2024.) $)
+    ringlidmd $p |- ( ph -> ( .1. .x. X ) = X ) $=
+      ( crg wcel co wceq ringlidm syl2anc ) ACLMFBMEFDNFOJKBCDEFGHIPQ $.
+
+    $( The unity element of a ring is a right multiplicative identity.
+       (Contributed by SN, 14-Aug-2024.) $)
+    ringridmd $p |- ( ph -> ( X .x. .1. ) = X ) $=
+      ( crg wcel co wceq ringridm syl2anc ) ACLMFBMFEDNFOJKBCDEFGHIPQ $.
+  $}
+
+  ${
     $d B u $.  $d R u $.  $d X u $.  $d .x. u $.
     ringid.b $e |- B = ( Base ` R ) $.
     ringid.t $e |- .x. = ( .r ` R ) $.
