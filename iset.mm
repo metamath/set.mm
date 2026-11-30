@@ -24367,6 +24367,17 @@ $)
       ( nfcv nfv cbvrab ) ABCDECEGDEGADHBCHFI $.
   $}
 
+  ${
+    $d x A $.  $d x ph $.
+    rabeqcda.1 $e |- ( ( ph /\ x e. A ) -> ps ) $.
+    $( When ` ps ` is always true in a context, a restricted class abstraction
+       is equal to the restricting class.  Deduction form of ~ rabeqc .
+       (Contributed by Steven Nguyen, 7-Jun-2023.) $)
+    rabeqcda $p |- ( ph -> { x e. A | ps } = A ) $=
+      ( crab cv wcel wa cab df-rab ex pm4.71d eqabdv eqtr4id ) ABCDFCGDHZBIZCJD
+      BCDKAQCDAPBAPBELMNO $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
