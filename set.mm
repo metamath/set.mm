@@ -872903,17 +872903,6 @@ $)
       df1o2 mosn sylbi jaoi ax-mp fveq1d eleq2d mobidv mpbiri ) ABGZEDHZIZBJUKE
       CKLMZHZIZBJZUONOZUOKOZPUQCKEUOQUORSURUQUSBUOTUSUONLZOUQKUTUOUBUABUONUCUDU
       EUFAUMUPBAULUOUKAEDUNFUGUHUIUJ $.
-
-    $( Obsolete version of ~ f1omo as of 24-Nov-2025.  (Contributed by Zhi
-       Wang, 19-Sep-2024.)  (Proof modification is discouraged.)
-       (New usage is discouraged.) $)
-    f1omoOLD $p |- ( ph -> E* y y e. ( F ` X ) ) $=
-      ( vx cv cfv wcel wmo c1o csn cxp c0 wceq wal el1o mobidv mpbiri 1oex eqid
-      wo fvconst0ci mo0 wa wi eqtr3 syl2anb gen2 eleq1w mo4 mpbir eleq2w2 ax-mp
-      jaoi fveq1d eleq2d ) ABHZEDIZJZBKUSECLMNZIZJZBKZVCOPZVCLPZUCVECLEVCUAVCUB
-      UDVFVEVGBVCUEVGVEUSLJZBKZVIVHGHZLJZUFUSVJPZUGZGQBQVMBGVHUSOPVJOPVLVKUSRVJ
-      RUSVJOUHUIUJVHVKBGBGLUKULUMVGVDVHBBVCLUNSTUPUOAVAVDBAUTVCUSAEDVBFUQURST
-      $.
   $}
 
   ${
