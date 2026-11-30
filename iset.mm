@@ -157568,15 +157568,20 @@ $)
   $}
 
   ${
-    $d G j $.
     slotm.e $e |- ( E = Slot ( E ` ndx ) /\ ( E ` ndx ) e. NN ) $.
+    $( A structure with an inhabited slot is a set.  (Contributed by Jim
+       Kingdon, 29-Nov-2026.) $)
+    slotmex $p |- ( A e. ( E ` G ) -> G e. _V ) $=
+      ( cfv wcel cdm wrel cvv wfn slotslfn fnrel ax-mp relelfvdm mpan elexd ) A
+      CBEFZCBGZBHZQCRFBIJSBDKIBLMACBNOP $.
+
+    $d G j $.
     $( A structure with an inhabited slot is inhabited.  (Contributed by Jim
        Kingdon, 24-Jul-2026.) $)
     slotm $p |- ( A e. ( E ` G ) -> E. j j e. G ) $=
-      ( cfv wcel cnx cv wex id cdm cslot wceq cn simpli wrel cvv wfn slotslfn
-      fnrel ax-mp relelfvdm mpan simpri a1i strnfvnd eleqtrd elfvm syl ) ADCFZG
-      ZAHCFZDFZGBIDGBJULAUKUNULKULDCUMCLZCUMMNZUMOGZEPCQZULDUOGCRSURCETRCUAUBAD
-      CUCUDUQULUPUQEUEUFUGUHAUMBDUIUJ $.
+      ( cfv wcel cnx cv wex id cvv cslot wceq cn simpli slotmex simpri strnfvnd
+      a1i eleqtrd elfvm syl ) ADCFZGZAHCFZDFZGBIDGBJUEAUDUGUEKUEDCUFLCUFMNZUFOG
+      ZEPACDEQUIUEUHUIERTSUAAUFBDUBUC $.
   $}
 
   ${
