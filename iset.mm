@@ -178896,6 +178896,20 @@ $)
       UHWDCHWAUIUJUKULUMWBVPHJNKJPZLMUNWHQURMWHKPUORSTRQUPMWHUQMZSTRQUSMWISTRUT
       UDVTDJKVAVBULVCAVPVRVSVDAVPVEZVNVOVQWJBCDNABWGVFVPEVGACVNVHVPFVGAVPVIVKUH
       VLVJVM $.
+
+    $( Multiplicative operation of a subring algebra.  (Contributed by Stefan
+       O'Rear, 27-Nov-2014.)  (Revised by Mario Carneiro, 4-Oct-2015.)
+       (Revised by Thierry Arnoux, 16-Jun-2019.)  (Revised by AV,
+       29-Oct-2024.) $)
+    sramulr $p |- ( ph -> ( .r ` W ) = ( .r ` A ) ) $=
+      ( vx vv vu vw vs cmulr cfv cvv wcel cv cnx co cop csts wi slotmex a1i wex
+      mulrslid csra slotm eleq2d elfvm biimtrdi com12 exlimiv syl cbs cpw cress
+      csca cvsca cip cmpt df-sra mptrcl syl6com wb wa adantr wss simpr sramulrg
+      wceq ex pm5.21ndd eqrdv ) AGDLMZBLMZADNOZGPZVNOZVQVOOZVRVPUAAVQLDUEUBUCVS
+      AHPZDUFMZOZHUDZVPVSIPZBOZIUDAWCUAZVQILBUEUGWEWFIAWEWCAWEWDCWAMZOWCABWGWDE
+      UHWDCHWAUIUJUKULUMWBVPHJNKJPZUNMUOWHQUQMWHKPUPRSTRQURMWHLMZSTRQUSMWISTRUT
+      UFVTDJKVAVBULVCAVPVRVSVDAVPVEZVNVOVQWJBCDNABWGVJVPEVFACDUNMVGVPFVFAVPVHVI
+      UHVKVLVM $.
   $}
 
   ${
