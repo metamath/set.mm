@@ -182044,6 +182044,18 @@ $)
   $}
 
   ${
+    sraassa.a $e |- A = ( ( subringAlg ` W ) ` S ) $.
+    $( The subring algebra over a commutative ring is an associative algebra.
+       (Contributed by Mario Carneiro, 6-Oct-2015.)  (Proof shortened by SN,
+       21-Mar-2025.) $)
+    sraassa $p |- ( ( W e. CRing /\ S e. ( SubRing ` W ) ) -> A e. AssAlg ) $=
+      ( ccrg wcel csubrg cfv wa casa cmgp ccntr wss cbs eqid adantl crngbascntr
+      subrgss wceq adantr sseqtrd crg crngring simpr sraassab mpbird ) CEFZBCGH
+      FZIZAJFBCKHLHZMUIBCNHZUJUHBUKMUGBUKCUKOZRPUGUKUJSUHUKCUJULUJOZQTUAUIABCUJ
+      DUMUGCUBFUHCUCTUGUHUDUEUF $.
+  $}
+
+  ${
     $d r w x y z K $.  $d r w x y z L $.  $d r w x y z P $.  $d r w x y z ph $.
     $d w x y z B $.
     assapropd.1 $e |- ( ph -> B = ( Base ` K ) ) $.
