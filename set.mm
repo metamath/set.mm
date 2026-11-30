@@ -421724,8 +421724,8 @@ $)
 
   ${
     bdayvald.1 $e |- ( ph -> A e. No ) $.
-    $( The value of the birthday function within the surreals.  Deduction
-       form.  (Contributed by Scott Fenton, 29-Nov-2026.) $)
+    $( The value of the birthday function within the surreals.  Deduction form.
+       (Contributed by Scott Fenton, 29-Nov-2026.) $)
     bdayvald $p |- ( ph -> ( bday ` A ) = dom A ) $=
       ( csur wcel cbday cfv cdm wceq bdayval syl ) ABDEBFGBHICBJK $.
   $}
@@ -429691,8 +429691,8 @@ $)
   ${
     negsval3d.1 $e |- ( ph -> A e. No ) $.
     $( The negation of a surreal is the surreal obtained by flipping all its
-       signs.  Definition of [Gonshor] p. 16.  Deduction form.  (Contributed
-       by Scott Fenton, 29-Nov-2026.) $)
+       signs.  Definition of [Gonshor] p. 16.  Deduction form.  (Contributed by
+       Scott Fenton, 29-Nov-2026.) $)
     negsval3d $p |- ( ph -> ( -us ` A ) =
      ( { <. 1o , 2o >. , <. 2o , 1o >. } o. A ) ) $=
       ( csur wcel cnegs cfv c1o c2o cop cpr ccom wceq negsval3 syl ) ABDEBFGHIJ
@@ -434867,20 +434867,25 @@ $)
   $}
 
   ${
-    $d A x y $.
+    $d A x y $.  $d ph y $.
     onsapprox.1 $e |- ( ph -> A e. No ) $.
     $( The approximation of ` A ` that only contains positive signs is an
        ordinal.  (Contributed by Scott Fenton, 29-Nov-2026.) $)
     onsapprox $p |- ( ph ->
     ( A |` |^| { x e. On | ( A ` x ) =/= 2o } ) e. On_s ) $=
-      ( vy cv cfv c2o wne con0 crab csur wcel a1i wceq syl syl2anc sylib df-ral
-      c0 cint cres crn csn cons wrex cbday bdayon fvnobday necomi eqnetrd fveq2
-      wss 2on0 neeq1d rspcev onintrab2 noreson cdm wfn wral wfun nofun funfn wi
-      wal 3bitr4i sylibr fnfvrnss elons4 sylanbrc ) ACBFZCGZHIZBJKUAZUBZLMZVPUC
-      HUDZUMZVPUEMACLMZVOJMZVQDAVNBJUFZWAACUGGZJMZWCCGZHIZWBWDACUHNAWETHAVTWETO
-      DCUIPTHIAHTUNUJNUKVNWFBWCJVLWCOVMWEHVLWCCULUOUPQVNBUQRCVOURQZAVPVPUSZUTZE
-      FZVPGVRMZEWHVAZVSAVPVBZWIAVQWMWGVPVCPVPVDRA?WL?WJWHMWKVEEVF?WL??WKEWHS?B?
-      SVGVHEWHVRVPVIQVPVJVK $.
+      ( vy cv cfv c2o wne con0 csur wcel wss a1i wceq syl fveq2 neeq1d syl2anc
+      c0 crab cint cres crn cons wrex cbday bdayon fvnobday 2on0 necomi eqnetrd
+      csn rspcev onintrab2 sylib noreson wfn wral cdm nofun dmres elrabd intss1
+      wfun bdayvald sseqtrd dfss2 eqtrid df-fn sylanbrc wa fvres adantl wn onss
+      cin sselda weq onnminsb adantld mpcom df-ne con2bii sylibr fvex ralrimiva
+      eqtrd elsn fnfvrnss elons4 ) ACBFZCGZHIZBJUAZUBZUCZKLZWQUDHUMZMZWQUELACKL
+      ZWPJLZWRDAWNBJUFZXBACUGGZJLZXDCGZHIZXCXEACUHNZAXFTHAXAXFTODCUIPTHIAHTUJUK
+      NULZWNXGBXDJWLXDOWMXFHWLXDCQRZUNSWNBUOUPZCWPUQSZAWQWPURZEFZWQGZWSLZEWPUSW
+      TAWQVEZWQUTZWPOXMAWRXQXLWQVAPAXRWPCUTZVQZWPCWPVBAWPXSMXTWPOAWPXDXSAXDWOLW
+      PXDMAWNXGBXDJXJXHXIVCXDWOVDPACDVFVGWPXSVHUPVIWQWPVJVKAXPEWPAXNWPLZVLZXOHO
+      XPYBXOXNCGZHYAXOYCOAXNWPCVMVNYBYCHIZVOZYCHOZXNJLZYBYEAWPJXNAXBWPJMXKWPVPP
+      VRYGYAYEAWNYDBXNBEVSWMYCHWLXNCQRVTWAWBYDYFYCHWCWDWEWHXOHXNWQWFWIWEWGEWPWS
+      WQWJSWQWKVK $.
   $}
 
 $(
@@ -438859,17 +438864,51 @@ $)
   $}
 
   ${
-    $d A a b c d e $.  $d ph a b c $.
+    $d A a b c d e m n x y $.  $d ph a b c m n x y $.
     elreno3lem2.1 $e |- ( ph -> A e. No ) $.
     elreno3lem2.2 $e |- ( ph -> ( bday ` A ) = _om ) $.
     elreno3lem2.3 $e |- ( ph ->
     A. a e. _om ( E. b e. _om ( a e. b /\ ( A ` b ) = 1o ) /\
                   E. c e. _om ( a e. c /\ ( A ` c ) = 2o ) ) ) $.
     elreno3lem2.4 $e |- ( ph -> 0s <_s A ) $.
-    $( Lemma for elreno3 (future).  A non-negative surreal satisfying
-       Gonshor's condition is bounded above by a natural.  (Contributed by
-       Scott Fenton, 29-Nov-2026.) $)
-    elreno3lem2 $p |- ( ph -> E. n e. NN_s ( abs_s ` A ) <s n ) $= ? $.
+    $( Lemma for elreno3 (future).  A non-negative surreal satisfying Gonshor's
+       condition is bounded above by a natural.  (Contributed by Scott Fenton,
+       29-Nov-2026.) $)
+    elreno3lem2 $p |- ( ph -> E. n e. NN_s ( abs_s ` A ) <s n ) $=
+      ( vx cfv c2o con0 wcel com wceq c0 c1o wa vy cabss clts wbr wne crab cint
+      cv cres c1s cadds co cnns breq2 cn0s cons cbday onsapprox csur wrex fveq2
+      cdm neeq1d bdayon a1i fvnobday syl 2on0 eqnetrd rspcedvdw onintrab2 sylib
+      necomi noreson syl2anc bdayvald cin dmres wss elrabd intss1 sseqtrd dfss2
+      eqtrid eqtrd wel anbi1d rexbidv anbi12d peano1 rspcdva simpld simprl nnon
+      eleq1 weq simprrr 1one2o wi adantr omelon ontr2 sylancl rexlimddv eqeltrd
+      mp2and eln0s2 sylanbrc n0p1nns c0s cles abssid peano2no cop raleq breq12d
+      wral ctp w3o eqid pm3.2i 3mix1i 1oex 0ex brtp mpbir cpr wo simplbi eqtr3d
+      wf elno3 eleqtrd ffvelcdmd fvex elpr nfcv nfrab1 nfint wn nffv nfne olcnd
+      onminsb neneqd word eloni ordirr resdmss sseli ndmfv 3brtr4d fvres eqcomd
+      3syl nsyl rgen jctil wb ltsval mpbird eqbrtrd ltsp1d ltstrd ) ABUBLZCUHZU
+      CUDUVEBKUHZBLZMUEZKNUFZUGZUIZUJUKULZUCUDCUVMUMUVFUVMUVEUCUNAUVLUOOZUVMUMO
+      AUVLUPOUVLUQLZPOUVNAKBGURAUVOUVKPAUVOUVLVBZUVKAUVLABUSOZUVKNOZUVLUSOZGAUV
+      IKNUTZUVRAUVIBUQLZBLZMUEZKUWANUVGUWAQUVHUWBMUVGUWABVAVCZUWANOABVDVEZAUWBR
+      MAUVQUWBRQGBVFVGRMUEAMRVHVMVEVIZVJZUVIKVKVLZBUVKVNVOZVPAUVPUVKBVBZVQZUVKB
+      UVKVRAUVKUWJVSUWKUVKQAUVKUWAUWJAUWAUVJOUVKUWAVSAUVIUWCKUWANUWDUWEUWFVTUWA
+      UVJWAVGABGVPZWBUVKUWJWCVLWDWEAREUHZOZUWMBLZSQZTZUVKPOZEPAUWQEPUTZRFUHZOZU
+      WTBLMQZTZFPUTZADEWFZUWPTZEPUTZDFWFZUXBTZFPUTZTUWSUXDTDPRDUHZRQZUXGUWSUXJU
+      XDUXLUXFUWQEPUXLUXEUWNUWPUXKRUWMWOWGWHUXLUXIUXCFPUXLUXHUXAUXBUXKRUWTWOWGW
+      HWIIRPOAWJVEWKWLAUWMPOZUWQTZTZUVKUWMVSZUXMUWRUXOUWMUVJOUXPUXOUVIUWOMUEKUW
+      MNKEWPUVHUWOMUVGUWMBVAVCUXOUXMUWMNOAUXMUWQWMZUWMWNVGUXOUWOSMAUXMUWNUWPWQS
+      MUEUXOWRVEVIVTUWMUVJWAVGUXQUXOUVRPNOUXPUXMTUWRWSAUVRUXNUWHWTXAUVKUWMPXBXC
+      XFXDZXEUVLXGXHUVLXIVGAUVEUVLUVMAUVEBUSAUVQXJBXKUDUVEBQGJBXLVOZGXEUWIAUVSU
+      VMUSOUWIUVLXMVGAUVEBUVLUCUXSABUVLUCUDZUAUHZBLZUYAUVLLZQZUAUWMXQZUWOUWMUVL
+      LZSRXNSMXNRMXNXRZUDZTZENUTZAUYIUYDUAUVKXQZUVKBLZUVKUVLLZUYGUDZTEUVKNUWMUV
+      KQZUYEUYKUYHUYNUYDUAUWMUVKXOUYOUWOUYLUYFUYMUYGUWMUVKBVAUWMUVKUVLVAXPWIUWH
+      AUYNUYKASRUYLUYMUYGSRUYGUDZAUYPSSQZRRQZTZUYQRMQZTZSRQUYTTZXSUYSVUAVUBUYQU
+      YRSXTRXTYAYBSRSMRMSRYCYDYEYFVEAUYLSQZUYLMQZAUYLSMYGZOVUCVUDYHAUWJVUEUVKBA
+      UVQUWJVUEBYKZGUVQVUFUWJNOBYLYIVGAUVKPUWJUXRAUWAPUWJHUWLYJYMYNUYLSMUVKBYOY
+      PVLAUYLMAUVTUYLMUEZUWGUVIVUGKKUYLMKUVKBKBYQKUVJUVIKNYRYSUUAKMYQUUBUVGUVKQ
+      UVHUYLMUVGUVKBVAVCUUDVGUUEUUCAUVKUVPOZYTUYMRQAUVKUVKOZVUHAUVRUVKUUFVUIYTU
+      WHUVKUUGUVKUUHUUOUVPUVKUVKBUVKUUIUUJUUPUVKUVLUUKVGUULUYDUAUVKUYAUVKOUYCUY
+      BUYAUVKBUUMUUNUUQUURVJAUVQUVSUXTUYJUUSGUWIEUABUVLUUTVOUVAUVBAUVLUWIUVCUVD
+      VJ $.
   $}
 
 
