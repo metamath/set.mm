@@ -171977,6 +171977,18 @@ $)
   $}
 
   ${
+    crngcomd.b $e |- B = ( Base ` R ) $.
+    crngcomd.t $e |- .x. = ( .r ` R ) $.
+    crngcomd.r $e |- ( ph -> R e. CRing ) $.
+    crngcomd.1 $e |- ( ph -> X e. B ) $.
+    crngcomd.2 $e |- ( ph -> Y e. B ) $.
+    $( Multiplication is commutative in a commutative ring.  (Contributed by
+       SN, 8-Mar-2025.) $)
+    crngcomd $p |- ( ph -> ( X .x. Y ) = ( Y .x. X ) ) $=
+      ( ccrg wcel co wceq crngcom syl3anc ) ACLMEBMFBMEFDNFEDNOIJKBCDEFGHPQ $.
+  $}
+
+  ${
     ringcld.b $e |- B = ( Base ` R ) $.
     ringcld.t $e |- .x. = ( .r ` R ) $.
     ringcld.r $e |- ( ph -> R e. Ring ) $.
