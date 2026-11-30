@@ -179077,6 +179077,17 @@ $)
       ( va wcel cbs cfv csra cvv crglmod df-rgmod wceq fveq2 fveq12d elex eqidd
       cv ssidd id sraex fvmptd3 ) BADZCBCPZEFZUBGFZFBEFZBGFZFZHIHCJUBBKUCUEUDUF
       UBBGLUBBELMBANUAUGUEBAUAUGOUAUEQUARST $.
+
+    $d W b $.  $d s w $.
+    $( Value of the ring module.  (Contributed by Stefan O'Rear,
+       31-Mar-2015.) $)
+    rlmval $p |- ( ringLMod ` W ) = ( ( subringAlg ` W ) ` ( Base ` W ) ) $=
+      ( va vb vw vs crglmod cfv cbs csra cv wcel cvv cdm wrel wfn rlmfn cnx cop
+      co csts fnrel ax-mp relelfvdm mpan elexd wex elfvm csca cress cvsca cmulr
+      cpw cip cmpt df-sra mptrcl exlimiv syl rlmvalg eleq2d pm5.21nii eqriv ) B
+      AFGZAHGZAIGZGZBJZVCKZALKZVGVFKZVHAFMZFNZVHAVKKFLOVLPLFUAUBVGAFUCUDUEVJCJZ
+      VEKZCUFVIVGVDCVEUGVNVICDLEDJZHGULVOQUHGVOEJUISRTSQUJGVOUKGZRTSQUMGVPRTSUN
+      IVMADEUOUPUQURVIVCVFVGLAUSUTVAVB $.
   $}
 
   $( Base set of the ring module.  (Contributed by Stefan O'Rear,
