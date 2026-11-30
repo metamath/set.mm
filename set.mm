@@ -13646,6 +13646,41 @@ $)
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+  Prove equivalence with axiom system L
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+$)
+
+  $( Axiom A3 of [Mendelson] p. 31.  Mendelson presents a system he calls L
+     that is similar to ours but has this statement as an axiom instead of
+     ~ ax-3 .  This theorem and the following ~ mend-ax3 show that these two
+     systems are equivalent.  (Contributed by Jarvin Udandy, 7-Feb-2015.)
+     (Proof shortened by Eric Schmidt, 29-Nov-2026.) $)
+  mend-3 $p |- ( ( -. ps -> -. ph ) -> ( ( -. ps -> ph ) -> ps ) ) $=
+    ( wn wi pm2.65 notnotr syl6com ) BCZADHACDHCBHAEBFG $.
+
+  $( Obsolete version of ~ mend-3 as of 29-Nov-2026.  (Contributed by Jarvin
+     Udandy, 7-Feb-2015.)  (Proof modification is discouraged.)
+     (New usage is discouraged.) $)
+  mend-3OLD $p |- ( ( -. ph -> -. ps ) -> ( ( -. ph -> ps ) -> ph ) ) $=
+    ( wn wi wo pm4.64 pm4.66 pm2.64 com12 sylbi biimtrid ) ACZBDABEZLBCZDZAABFO
+    ANEZMADABGMPAABHIJK $.
+
+  $( Rederive ~ ax-3 from ~ ax-1 , ~ ax-2 , and ~ mend-3 .  (Contributed by
+     Jarvin Udandy, 3-Jul-2015.)  (Proof shortened by Eric Schmidt,
+     29-Nov-2026.)  (Proof modification is discouraged.)
+     (New usage is discouraged.) $)
+  mend-ax3 $p |- ( ( -. ph -> -. ps ) -> ( ps -> ph ) ) $=
+    ( wn wi ax-1 mend-3 syl5 ) BACZBDHBCDABHEBAFG $.
+
+  $( Obsolete version of ~ mend-3 as of 29-Nov-2026.  (Contributed by Jarvin
+     Udandy, 3-Jul-2015.)  (Proof modification is discouraged.)
+     (New usage is discouraged.) $)
+  mend-ax3OLD $p |- ( ( -. ph -> -. ps ) -> ( ps -> ph ) ) $=
+    ( wn wi mend-3OLD jarr syl ) ACZBCDHBDADBADABEHBAFG $.
+
+
+$(
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
   Derive Nicod's axiom from the standard axioms
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
 
@@ -836024,20 +836059,6 @@ $)
   wjmu $f wff jmu $.
   $( Let variable ` jla ` be a wff. $)
   wjla $f wff jla $.
-
-  $( The third axiom of a system called "L" but proven to be a theorem since
-     set.mm uses a different third axiom.  This is named hirst after Holly P.
-     Hirst and Jeffry L. Hirst.  Axiom A3 of [Mendelson] p. 35.  (Contributed
-     by Jarvin Udandy, 7-Feb-2015.)  (Proof modification is discouraged.) $)
-  hirstL-ax3 $p |- ( ( -. ph -> -. ps ) -> ( ( -. ph -> ps ) -> ph ) ) $=
-    ( wn wi wo pm4.64 pm4.66 pm2.64 com12 sylbi biimtrid ) ACZBDABEZLBCZDZAABFO
-    ANEZMADABGMPAABHIJK $.
-
-  $( Recover ~ ax-3 from ~ hirstL-ax3 .  (Contributed by Jarvin Udandy,
-     3-Jul-2015.)  (Proof modification is discouraged.)
-     (New usage is discouraged.) $)
-  ax3h $p |- ( ( -. ph -> -. ps ) -> ( ps -> ph ) ) $=
-    ( wn wi hirstL-ax3 jarr syl ) ACZBCDHBDADBADABEHBAFG $.
 
   $( A closed form showing (a implies b and b implies a) same-as (a same-as b).
      (Contributed by Jarvin Udandy, 3-Sep-2016.) $)
