@@ -178875,6 +178875,25 @@ $)
   $}
 
   ${
+    $d A u $.  $d A x $.  $d W u v $.  $d W x $.  $d ph u $.  $d ph x $.
+    $d s w $.
+    srabase.a $e |- ( ph -> A = ( ( subringAlg ` W ) ` S ) ) $.
+    srabase.s $e |- ( ph -> S C_ ( Base ` W ) ) $.
+    $( Base set of a subring algebra.  (Contributed by Stefan O'Rear,
+       27-Nov-2014.)  (Revised by Mario Carneiro, 4-Oct-2015.)  (Revised by
+       Thierry Arnoux, 16-Jun-2019.)  (Revised by AV, 29-Oct-2024.) $)
+    srabase $p |- ( ph -> ( Base ` W ) = ( Base ` A ) ) $=
+      ( vx vv vu vw vs cbs cfv cvv wcel cv cnx co cop csts eqid basmex a1i csra
+      wi wex basm eleq2d elfvm biimtrdi com12 exlimiv syl cpw cress cvsca cmulr
+      csca cip cmpt df-sra mptrcl syl6com wb wa wceq adantr wss simpr pm5.21ndd
+      srabaseg ex eqrdv ) AGDLMZBLMZADNOZGPZVNOZVQVOOZVRVPUEAVQVNDVNUAUBUCVSAHP
+      ZDUDMZOZHUFZVPVSIPZBOZIUFAWCUEZVQVOIBVOUAUGWEWFIAWEWCAWEWDCWAMZOWCABWGWDE
+      UHWDCHWAUIUJUKULUMWBVPHJNKJPZLMUNWHQURMWHKPUORSTRQUPMWHUQMZSTRQUSMWISTRUT
+      UDVTDJKVAVBULVCAVPVRVSVDAVPVEZVNVOVQWJBCDNABWGVFVPEVGACVNVHVPFVGAVPVIVKUH
+      VLVJVM $.
+  $}
+
+  ${
     $d A x y $.  $d B x y $.  $d R x y $.  $d V x y $.
     sraring.1 $e |- A = ( ( subringAlg ` R ) ` V ) $.
     sraring.2 $e |- B = ( Base ` R ) $.
