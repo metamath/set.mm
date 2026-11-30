@@ -178910,6 +178910,20 @@ $)
       UHWDCHWAUIUJUKULUMWBVPHJNKJPZUNMUOWHQUQMWHKPUPRSTRQURMWHLMZSTRQUSMWISTRUT
       UFVTDJKVAVBULVCAVPVRVSVDAVPVEZVNVOVQWJBCDNABWGVJVPEVFACDUNMVGVPFVFAVPVHVI
       UHVKVLVM $.
+
+    $( The scalar product operation of a subring algebra.  (Contributed by
+       Stefan O'Rear, 27-Nov-2014.)  (Revised by Mario Carneiro, 4-Oct-2015.)
+       (Revised by Thierry Arnoux, 16-Jun-2019.)  (Proof shortened by AV,
+       12-Nov-2024.) $)
+    sravsca $p |- ( ph -> ( .r ` W ) = ( .s ` A ) ) $=
+      ( vv vu vw vs cmulr cfv cvsca cvv wcel cv cnx co cop csts vx mulrslid a1i
+      wi slotmex wex vscaslid slotm eleq2d elfvm biimtrdi com12 exlimiv syl cbs
+      csra cpw csca cress cip cmpt df-sra mptrcl syl6com wb wa adantr wss simpr
+      wceq sravscag ex pm5.21ndd eqrdv ) AUADKLZBMLZADNOZUAPZVOOZVRVPOZVSVQUDAV
+      RKDUBUEUCVTAGPZDUPLZOZGUFZVQVTHPZBOZHUFAWDUDZVRHMBUGUHWFWGHAWFWDAWFWECWBL
+      ZOWDABWHWEEUIWECGWBUJUKULUMUNWCVQGINJIPZUOLUQWIQURLWIJPUSRSTRQMLWIKLZSTRQ
+      UTLWJSTRVAUPWADIJVBVCUMVDAVQVSVTVEAVQVFZVOVPVRWKBCDNABWHVJVQEVGACDUOLVHVQ
+      FVGAVQVIVKUIVLVMVN $.
   $}
 
   ${
