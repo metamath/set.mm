@@ -167586,6 +167586,20 @@ $)
   $}
 
   ${
+    $d G x y $.  $d B x y $.
+    cmnbascntr.b $e |- B = ( Base ` G ) $.
+    cmnbascntr.z $e |- Z = ( Cntr ` G ) $.
+    $( The base set of a commutative monoid is its center.  (Contributed by SN,
+       21-Mar-2025.) $)
+    cmnbascntr $p |- ( G e. CMnd -> B = Z ) $=
+      ( vx vy ccmn wcel cv cplusg cfv wceq wral crab ccntr ccntz eqid cntrval
+      co wss ssid cntzval ax-mp 3eqtr2i cmncom 3expa ralrimiva rabeqcda eqtr2id
+      wa ) BHIZCFJZGJZBKLZTUNUMUOTMZGANZFAOZACBPLABQLZLZUREABUSDUSRZSAAUAUTURMA
+      UBFGAUOABUSDUORZVAUCUDUEULUQFAULUMAIZUKUPGAULVCUNAIUPAUOBUMUNDVBUFUGUHUIU
+      J $.
+  $}
+
+  ${
     $d H x y $.  $d ph x y $.
     cmnsubm.s $e |- ( ph -> S e. ( SubMnd ` G ) ) $.
     cmnsubm.g $e |- ( ph -> G e. CMnd ) $.
