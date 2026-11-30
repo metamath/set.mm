@@ -24378,6 +24378,17 @@ $)
       BCDKAQCDAPBAPBELMNO $.
   $}
 
+  ${
+    $d A x $.
+    rabeqc.1 $e |- ( x e. A -> ph ) $.
+    $( A restricted class abstraction equals the restricting class if its
+       condition follows from the membership of the free setvar variable in the
+       restricting class.  (Contributed by AV, 20-Apr-2022.)  (Proof shortened
+       by SN, 15-Jan-2025.) $)
+    rabeqc $p |- { x e. A | ph } = A $=
+      ( crab wceq wtru cv wcel adantl rabeqcda mptru ) ABCECFGABCBHCIAGDJKL $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
