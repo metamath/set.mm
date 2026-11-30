@@ -182066,6 +182066,12 @@ $)
       DUMUGCUBFUHCUCTUGUHUDUEUF $.
   $}
 
+  $( The ring module over a commutative ring is an associative algebra.
+     (Contributed by Mario Carneiro, 6-Oct-2015.) $)
+  rlmassa $p |- ( R e. CRing -> ( ringLMod ` R ) e. AssAlg ) $=
+    ( ccrg wcel cbs cfv csubrg crglmod casa crg crngring subrgid rlmval sraassa
+    eqid syl mpdan ) ABCZADEZAFECZAGEZHCQAICSAJRARNKOTRAALMP $.
+
   ${
     $d r w x y z K $.  $d r w x y z L $.  $d r w x y z P $.  $d r w x y z ph $.
     $d w x y z B $.
