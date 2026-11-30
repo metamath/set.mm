@@ -438911,6 +438911,27 @@ $)
       VJ $.
   $}
 
+  ${
+    $d A a b c d e n $.  $d ph a b c d e n $.
+    elreno3lem3.1 $e |- ( ph -> A e. No ) $.
+    elreno3lem3.2 $e |- ( ph -> ( bday ` A ) = _om ) $.
+    elreno3lem3.3 $e |- ( ph ->
+    A. a e. _om ( E. b e. _om ( a e. b /\ ( A ` b ) = 1o ) /\
+                  E. c e. _om ( a e. c /\ ( A ` c ) = 2o ) ) ) $.
+    $( Lemma for elreno3 (future).  Remove the non-negative condition from
+       ~ elreno3lem2 .  (Contributed by Scott Fenton, 30-Nov-2026.) $)
+    elreno3lem3 $p |- ( ph -> E. n e. NN_s ( abs_s ` A ) <s n ) $=
+      ( vd ve c0s wbr cfv clts wrex wa adantr com wceq cles cabss cv cnns cnegs
+      csur wcel cbday wel c1o wral simpr elreno3lem2 negscld elreno3lem1 simpld
+      c2o simprd absnegs syl breq1d rexbidv mpbid 0no a1i ltnegsd breq1i bitrdi
+      wb wn neg0s ltnles sylancl bitr3d ltlesd ex sylbird orrd mpjaodan ) ALBUA
+      MZBUBNZCUCZOMZCUDPZLBUENZUAMZAVTQBCDEFABUFUGZVTGRABUHNSTVTHRADEUIEUCBNUJT
+      QESPDFUIFUCBNUQTQFSPQDSUKVTIRAVTULUMAWFQZWEUBNZWBOMZCUDPZWDWHWECDJKAWEUFU
+      GZWFABGUNZRAWEUHNSTZWFAWNDJUIJUCWENUJTQJSPDKUIKUCWENUQTQKSPQDSUKZABKDEFJG
+      HIUOZUPRAWOWFAWNWOWPURRAWFULUMAWKWDVIWFAWJWCCUDAWIWAWBOAWGWIWATGBUSUTVAVB
+      RVCAVTWFAVTVJZLWEOMZWFABLOMZWRWQAWSLUENZWEOMWRABLGLUFUGZAVDVEVFWTLWEOVKVG
+      VHAWGXAWSWQVIGVDBLVLVMVNAWRWFAWRQZLWEXAXBVDVEAWLWRWMRAWRULVOVPVQVRVS $.
+  $}
 
 $( End $[ set-surreals.mm $] $)
 
