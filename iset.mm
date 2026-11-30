@@ -181147,6 +181147,18 @@ $)
       zlmbasg $p |- ( G e. V -> B = ( Base ` W ) ) $=
         ( wcel cbs cfv baseid basendxnn cnx csca scandxnbasendx vscandxnbasendx
         necomi cvsca zlmlemg eqtrid ) BCGABHIDHIFHBCDEJKLMILHIZNPLQITOPRS $.
+
+      ${
+        $d B x $.  $d G a $.  $d W a $.  $d W x $.
+        $( Base set of a ` ZZ ` -module.  (Contributed by Mario Carneiro,
+           2-Oct-2015.)  (Revised by AV, 3-Nov-2024.) $)
+        zlmbas $p |- B = ( Base ` W ) $=
+          ( vx va vg cbs cfv cv wcel cvv basmex wex czlm cnx cop csts co czring
+          eqid basm csca cmg df-zlm mptrcl eleq2s exlimiv syl zlmbasg pm5.21nii
+          cvsca eleq2d eqriv ) FACIJZFKZALBMLZUQUPLZUQABENUSGKZCLZGOURUQUPGCUPU
+          BUCVAURGURUTBPJCHMHKZQUDJUARSTQUMJVBUEJRSTPUTBHUFUGDUHUIUJURAUPUQABMC
+          DEUKUNULUO $.
+      $}
     $}
 
     ${
