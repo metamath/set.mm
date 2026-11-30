@@ -172025,6 +172025,16 @@ $)
   $}
 
   ${
+    crngbascntr.b $e |- B = ( Base ` G ) $.
+    crngbascntr.z $e |- Z = ( Cntr ` ( mulGrp ` G ) ) $.
+    $( The base set of a commutative ring is its center.  (Contributed by SN,
+       21-Mar-2025.) $)
+    crngbascntr $p |- ( G e. CRing -> B = Z ) $=
+      ( ccrg wcel cmgp cfv ccmn wceq eqid crngmgp mgpbas cmnbascntr syl ) BFGBH
+      IZJGACKBQQLZMAQCABQRDNEOP $.
+  $}
+
+  ${
     ringcld.b $e |- B = ( Base ` R ) $.
     ringcld.t $e |- .x. = ( .r ` R ) $.
     ringcld.r $e |- ( ph -> R e. Ring ) $.
