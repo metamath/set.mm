@@ -181951,6 +181951,41 @@ $)
   $}
 
   ${
+    $d A x y z $.  $d S x y z $.  $d W x y z $.  $d Z x y z $.  $d ph x y z $.
+    sraassab.a $e |- A = ( ( subringAlg ` W ) ` S ) $.
+    sraassab.z $e |- Z = ( Cntr ` ( mulGrp ` W ) ) $.
+    sraassab.w $e |- ( ph -> W e. Ring ) $.
+    sraassab.s $e |- ( ph -> S e. ( SubRing ` W ) ) $.
+    $( A subring algebra is an associative algebra if and only if the subring
+       is included in the ring's center.  (Contributed by SN, 21-Mar-2025.) $)
+    sraassab $p |- ( ph -> ( A e. AssAlg <-> S C_ Z ) ) $=
+      ( vx wcel wa cbs cfv co wceq eqid syl adantr sselda vy vz casa cmulr wral
+      wss csubrg subrgss cur cvsca csca simpllr cress subrgbas crg csra srascag
+      cv a1i eqtrd eqimssd ad4ant13 srabase ad2antrr ringidcl eleqtrd ad3antrrr
+      fveq2d assaassr syl13anc sramulr sravsca ringridmd eqtr3d oveq2d 3eqtr3rd
+      oveqd simpr ralrimiva cmgp mgpbas mgpplusg elcntr sylanbrc ex ssrdv clmod
+      sralmod sraring syl2anc w3a 3ad2antr1 simpr2 simpr3 ringassd ssel2 simprr
+      ad2ant2lr cntri 3adantr3 oveq1d isassad impbida ) ABUCKZCEUFZAXDLZUACEXFU
+      AURZCKZXGEKZXFXHLZXGDMNZKZXGJURZDUDNZOZXMXGXNOZPZJXKUEXIXFCXKXGACXKUFZXDA
+      CDUGNKZXRICXKDXKQZUHRZSTZXJXQJXKXJXMXKKZLZXMXGDUINZBUJNZOZBUDNZOZXGXMYEYH
+      OZYFOZXPXOYDXDXGBUKNZMNZKZXMBMNZKYEYOKZYIYKPAXDXHYCULAXHYNXDYCACYMXGACYMA
+      CDCUMOZMNZYMAXSCYRPZICDYQYQQUNRZAYQYLMABCDUOBCDUPNNPAFUSZYAHUQZVHUTVATVBX
+      JXKYOXMAXKYOUFXDXHAXKYOABCDUUAYAVCZVAVDTAYPXDXHYCAYEXKYOADUOKZYEXKKHXKDYE
+      XTYEQZVERUUCVFVGXGYMYFYHYLYOBXMYEYOQYLQYMQYFQYHQVIVJYDXMYGXNOYIXPYDXNYHXM
+      YGAXNYHPZXDXHYCABCDUUAYAVKZVGZVQYDYGXGXMXNYDXGYEXNOYGXGYDXNYFXGYEAXNYFPZX
+      DXHYCABCDUUAYAVLZVGZVQYDXKDXNYEXGXTXNQZUUEAUUDXDXHYCHVGZXJXLYCYBSVMVNVOVN
+      YDXGYJXNOYKXOYDXNYFXGYJUUKVQYDYJXMXGXNYDXMYEXNOYJXMYDXNYHXMYEUUHVQYDXKDXN
+      YEXMXTUULUUEUUMXJYCVRVMVNVOVNVPVSJXGXKXNDVTNZEXKDUUNUUNQZXTWAZDXNUUNUUOUU
+      LWBZGWCWDWEWFAXELZUAUBCXNXNYQXKBJAXKYOPXEUUCSAYQYLPXEUUBSAYSXEYTSAUUIXEUU
+      JSAUUFXEUUGSABWGKZXEAXSUUSIBCDFWHRSABUOKZXEAUUDXRUUTHYABXKDCFXTWIWJSUURXM
+      CKZXLUBURZXKKZWKZLZXKDXNXMXGUVBXTUULAUUDXEUVDHVDZUURXLUVAYCUVCUURCXKXMAXR
+      XEYASTWLZUURUVAXLUVCWMZUURUVAXLUVCWNZWOZUVEXPUVBXNOXOUVBXNOXMXGUVBXNOXNOX
+      GXMUVBXNOXNOUVEXPXOUVBXNUURUVAXLXPXOPZUVCUURUVAXLLLXMEKZXLUVKXEUVAUVLAXLC
+      EXMWPWRUURUVAXLWQXKXNUUNXMXGEUUPUUQGWSWJWTXAUVJUVEXKDXNXGXMUVBXTUULUVFUVH
+      UVGUVIWOVPXBXC $.
+  $}
+
+  ${
     $d r w x y z K $.  $d r w x y z L $.  $d r w x y z P $.  $d r w x y z ph $.
     $d w x y z B $.
     assapropd.1 $e |- ( ph -> B = ( Base ` K ) ) $.
