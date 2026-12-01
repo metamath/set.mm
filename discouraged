@@ -9914,6 +9914,7 @@
 "measdivcstALTV" is used by "probfinmeasbALTV".
 "measdivcstALTV" is used by "probmeasb".
 "meetcomALT" is used by "meetcom".
+"mend-3OLD" is used by "mend-ax3OLD".
 "merco1" is used by "merco1lem1".
 "merco1" is used by "merco1lem10".
 "merco1" is used by "merco1lem11".
@@ -14785,7 +14786,6 @@ New usage of "ax1ne0" is discouraged (0 uses).
 New usage of "ax1rid" is discouraged (0 uses).
 New usage of "ax2" is discouraged (0 uses).
 New usage of "ax3" is discouraged (0 uses).
-New usage of "ax3h" is discouraged (0 uses).
 New usage of "ax4fromc4" is discouraged (0 uses).
 New usage of "ax5ALT" is discouraged (0 uses).
 New usage of "ax5el" is discouraged (1 uses).
@@ -17951,6 +17951,9 @@ New usage of "mdsymlem7" is discouraged (1 uses).
 New usage of "mdsymlem8" is discouraged (1 uses).
 New usage of "measdivcstALTV" is discouraged (2 uses).
 New usage of "meetcomALT" is discouraged (1 uses).
+New usage of "mend-3OLD" is discouraged (1 uses).
+New usage of "mend-ax3" is discouraged (0 uses).
+New usage of "mend-ax3OLD" is discouraged (0 uses).
 New usage of "merco1" is discouraged (16 uses).
 New usage of "merco1lem1" is discouraged (2 uses).
 New usage of "merco1lem10" is discouraged (1 uses).
@@ -19796,7 +19799,6 @@ Proof modification of "ax13ALT" is discouraged (54 steps).
 Proof modification of "ax13fromc9" is discouraged (54 steps).
 Proof modification of "ax2" is discouraged (46 steps).
 Proof modification of "ax3" is discouraged (24 steps).
-Proof modification of "ax3h" is discouraged (21 steps).
 Proof modification of "ax4fromc4" is discouraged (45 steps).
 Proof modification of "ax5ALT" is discouraged (3 steps).
 Proof modification of "ax5el" is discouraged (30 steps).
@@ -20783,7 +20785,6 @@ Proof modification of "hfsnOLD" is discouraged (44 steps).
 Proof modification of "hfunOLD" is discouraged (162 steps).
 Proof modification of "hfuniOLD" is discouraged (93 steps).
 Proof modification of "hhssbnOLD" is discouraged (39 steps).
-Proof modification of "hirstL-ax3" is discouraged (34 steps).
 Proof modification of "htaOLD" is discouraged (106 steps).
 Proof modification of "iaaOLD" is discouraged (311 steps).
 Proof modification of "icccmpALT" is discouraged (71 steps).
@@ -20954,6 +20955,9 @@ Proof modification of "maxidln1" is discouraged (61 steps).
 Proof modification of "maxidlnr" is discouraged (48 steps).
 Proof modification of "maxidlval" is discouraged (135 steps).
 Proof modification of "meetcomALT" is discouraged (83 steps).
+Proof modification of "mend-3OLD" is discouraged (34 steps).
+Proof modification of "mend-ax3" is discouraged (17 steps).
+Proof modification of "mend-ax3OLD" is discouraged (21 steps).
 Proof modification of "merco1" is discouraged (57 steps).
 Proof modification of "merco1lem1" is discouraged (191 steps).
 Proof modification of "merco1lem10" is discouraged (59 steps).

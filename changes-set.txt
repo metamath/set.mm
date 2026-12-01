@@ -93,6 +93,8 @@ make a github issue.)
 
 DONE:
 Date      Old         New         Notes
+29-Nov-26 hirstL-ax3  mend-3      Moved from JU's mathbox to main set.mm
+29-Nov-26 ax3h        mend-ax3    Moved from JU's mathbox to main set.mm
 23-Nov-26 ---         ---         Moved section "Polynomial quotient and
                                   polynomial remainder" from TA's mathbox
                                   to main set.mm
