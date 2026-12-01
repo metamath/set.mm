@@ -93,6 +93,7 @@ make a github issue.)
 
 DONE:
 Date      Old         New         Notes
+ 1-Dec-26 nnuni       [same]      Moved from SF's mathbox to main
 23-Nov-26 ---         ---         Moved section "Polynomial quotient and
                                   polynomial remainder" from TA's mathbox
                                   to main set.mm
