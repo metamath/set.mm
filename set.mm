@@ -886459,8 +886459,8 @@ $(
   ~ df-bom .  Liouville's function ` lam ` is defined on all rationals in
   ~ df-liou , with value zero at zero.  The section develops their rational
   identities, positive-integer properties, and Goldbach applications.
-  Characterizations are given in ~ bomuniq , ~ bomuniq2 , ~ liouuniq , and
-  ~ liouuniq2 .
+  Characterizations are given in ~ bomuniq , ~ bomuniq2 , ~ bomghmuniq ,
+  ~ liouuniq , and ~ liouuniq2 .
 
   In the Goldbach results, a pair consists of two positive integers summing to
   the target.  A positive-positive pair has both Liouville values equal to
@@ -888156,7 +888156,7 @@ $)
        Acta Arithmetica 205 (2022), no. 4, 341-370,
        ~ https://arxiv.org/abs/2111.01012v2 .  It is the unique homomorphism
        from the nonzero rationals under multiplication to the integers under
-       addition that maps every prime to one; see ~ bomuniq2 .
+       addition that maps every prime to one; see ~ bomghmuniq .
 
        The signed prime Omega function can equivalently be obtained by
        extending the prime Omega function first to nonzero integers by absolute
@@ -888720,10 +888720,8 @@ $)
        one on primes.  Prime factorization determines the values on positive
        integers.  Squaring a nonzero numerator makes it positive and doubles
        its function value.  The numerator and denominator then determine the
-       value at any nonzero rational.  For the alternate version restricted to
-       integer-valued functions, which is the homomorphism characterization
-       stated in ~ df-bom , see ~ bomuniq2 .  (Contributed by Zhi Wang,
-       20-Nov-2026.) $)
+       value at any nonzero rational.  For the integer-valued version see
+       ~ bomuniq2 .  (Contributed by Zhi Wang, 20-Nov-2026.) $)
     bomuniq $p |- ( F = Omega <->
       ( F : ( QQ \ { 0 } ) --> CC /\
         A. a e. ( QQ \ { 0 } ) A. b e. ( QQ \ { 0 } )
@@ -888771,12 +888769,11 @@ $)
     $d F a b $.  $d F p $.
     $( Characterize the signed prime Omega function among integer-valued
        functions on the nonzero rationals by complete additivity and the value
-       one on primes.  This proves the homomorphism characterization stated in
-       ~ df-bom .  Alternate version of ~ bomuniq , which admits complex-valued
-       functions.  It follows from that theorem because an integer-valued
-       function is complex-valued by ~ zsscn , and the signed prime Omega
-       function is integer-valued by ~ bomf .  (Contributed by Zhi Wang,
-       27-Oct-2026.) $)
+       one on primes.  See ~ bomghmuniq for the group homomorphism form.
+       Alternate version of ~ bomuniq , which admits complex-valued functions.
+       It follows from that theorem because an integer-valued function is
+       complex-valued by ~ zsscn , and the signed prime Omega function is
+       integer-valued by ~ bomf .  (Contributed by Zhi Wang, 27-Oct-2026.) $)
     bomuniq2 $p |- ( F = Omega <->
       ( F : ( QQ \ { 0 } ) --> ZZ /\
         A. a e. ( QQ \ { 0 } ) A. b e. ( QQ \ { 0 } )
@@ -888787,6 +888784,27 @@ $)
       c1 syl3an1 impbii ) AEFZGHIJZKALZCMDMNOAPCMAPDMAPQOFDURRCURRZBMAPUNFBUARZ
       SUQUSUTVAUQUSURKELUBURKAEUCUDUQURTALZUTVAABCDUEZUFUQVBUTVAVCUGUHUSVBUTVAU
       QUSKTUIVBUJURKTAUKULUQVBUTVASVCUMUOUP $.
+  $}
+
+  ${
+    $d F p $.  $d F a b $.  $d G a b $.
+    bomghmuniq.q $e |- Q = ( CCfld |`s QQ ) $.
+    bomghmuniq.g $e |- G = ( ( mulGrp ` Q ) |`s ( QQ \ { 0 } ) ) $.
+    $( The signed prime Omega function is the unique group homomorphism from
+       the nonzero rationals under multiplication to the integers under
+       addition that maps every prime to one.  Group homomorphism form of
+       ~ bomuniq2 .  (Contributed by Zhi Wang, 2-Dec-2026.) $)
+    bomghmuniq $p |- ( F = Omega <->
+      ( F e. ( G GrpHom ZZring ) /\ A. p e. Prime ( F ` p ) = 1 ) ) $=
+      ( va vb wceq cq cv cmul co cfv wral wa czring wcel ax-mp cvv cbom cc0 csn
+      cdif cz wf caddc cprime cghm w3a bomuniq2 df-3an bitri cgrp qdrng qrngbas
+      cdr qrng0 drngmgp zringgrp pm3.2i wss cbs difss cmgp eqid mgpbas ressbas2
+      c1 zringbas cplusg qex ssexi ccnfld cnfldmul ressmulr mgpplusg zringplusg
+      cmulr ressplusg isghm mpbiran anbi1i bitr4i ) BUAIZJUBUCZUDZUEBUFZGKZHKZL
+      MBNWIBNWJBNUGMIHWGOGWGOZPZDKBNVIIDUHOZPZBCQUIMRZWMPWEWHWKWMUJWNBDGHUKWHWK
+      WMULUMWOWLWMWOCUNRZQUNRZPWLWPWQAUQRWPAEUOJACUBAEUPZAEURFUSSUTVAHGLUGCQBWG
+      UEWGJVBWGCVCNIJWFVDZWGJCAVENZFJAWTWTVFZWRVGVHSVJWGTRLCVKNIWGJVLWSVMWGLWTC
+      TFALWTXAJTRLAVSNIVLJVNALTEVOVPSVQVTSVRWAWBWCWD $.
   $}
 
   $c lam $.
