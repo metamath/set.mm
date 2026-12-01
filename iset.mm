@@ -59143,6 +59143,35 @@ $)
     caofass.4 $e |- ( ph -> H : A --> S ) $.
 
     ${
+      $d O x y w z $.  $d P x y w z $.  $d W x y $.  $d V x y $.
+      caofassg.r $e |- ( ( ph /\ ( x e. S /\ y e. S ) ) ->
+        ( x R y ) e. V ) $.
+      caofassg.p $e |- ( ( ph /\ ( x e. S /\ y e. S ) ) ->
+        ( x P y ) e. W ) $.
+      caofass.5 $e |- ( ( ph /\ ( x e. S /\ y e. S /\ z e. S ) ) ->
+                        ( ( x R y ) T z ) = ( x O ( y P z ) ) ) $.
+      $( Transfer an associative law to the function operation.  (Contributed
+         by Mario Carneiro, 26-Jul-2014.) $)
+      caofassg $p |- ( ph ->
+        ( ( F oF R G ) oF T H ) = ( F oF O ( G oF P H ) ) ) $=
+        ( vw cv cfv co cmpt cof wcel wa wceq wral ralrimivvva adantr ffvelcdmda
+        oveq1 oveq1d eqeq12d oveq2d rspc3v syl3anc mpd mpteq2dva eleq1d ralbidv
+        wi oveq2 ralrimivva rspcdva feqmptd offval2 3eqtr4d ) AUCEUCUDZJUEZVMKU
+        EZGUFZVMLUEZIUFZUGUCEVNVOVQFUFZMUFZUGJKGUHUFZLIUHUFJKLFUHUFZMUHUFAUCEVR
+        VTAVMEUIZUJZBUDZCUDZGUFZDUDZIUFZWEWFWHFUFZMUFZUKZDHULCHULBHULZVRVTUKZAW
+        MWCAWLBCDHHHUBUMUNWDVNHUIVOHUIVQHUIWMWNVFAEHVMJQUOZAEHVMKRUOZAEHVMLSUOZ
+        WLWNVNWFGUFZWHIUFZVNWJMUFZUKVPWHIUFZVNVOWHFUFZMUFZUKBCDVNVOVQHHHWEVNUKZ
+        WIWSWKWTXDWGWRWHIWEVNWFGUPZUQWEVNWJMUPURWFVOUKZWSXAWTXCXFWRVPWHIWFVOVNG
+        VGZUQXFWJXBVNMWFVOWHFUPUSURWHVQUKZXAVRXCVTWHVQVPIVGXHXBVSVNMWHVQVOFVGUS
+        URUTVAVBVCAUCEVPVQIWALNNHPWDWRNUIZVPNUICHVOXFWRVPNXGVDWDWGNUIZCHULZXICH
+        ULBHVNXDXJXICHXDWGWRNXEVDVEAXKBHULWCAXJBCHHTVHUNWOVIWPVIWQAUCEVNVOGJKNH
+        HPWOWPAUCEHJQVJZAUCEHKRVJZVKAUCEHLSVJZVKAUCEVNVSMJWBNHOPWOWDVOWFFUFZOUI
+        ZVSOUICHVQWFVQUKXOVSOWFVQVOFVGVDWDWEWFFUFZOUIZCHULZXPCHULBHVOWEVOUKZXRX
+        PCHXTXQXOOWEVOWFFUPVDVEAXSBHULWCAXRBCHHUAVHUNWPVIWQVIXLAUCEVOVQFKLNHHPW
+        PWQXMXNVKVKVL $.
+    $}
+
+    ${
       caoftrn.5 $e |- ( ( ph /\ ( x e. S /\ y e. S /\ z e. S ) ) ->
                         ( ( x R y /\ y T z ) -> x U z ) ) $.
       $( Transfer a transitivity law to the function relation.  (Contributed by
