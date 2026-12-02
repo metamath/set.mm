@@ -860368,20 +860368,18 @@ $)
     AYOUUOYQHXAUUOYOXAYOUUMWJWKUJXAWSDHGZYOFGUUPUUQXAWSDYOXAWLUUNUUMWMXAUURSYOF
     UURSNXADWSSWHWNWOWPQUJWQXAXRSUUJUUKUULWGWRPRVPWRWR $.
 
-  ${
-    $( The square of the basic cube root of unity is an Eisenstein integer.
-       Proof prepared with AI assistance from OpenAI Codex.  (Contributed by
-       Beckett Kaplinski, 28-Nov-2026.) $)
-    ezbrusqcl $p |- ( ( bRoU ` 3 ) ^ 2 ) e. ( Z[] ` ( bRoU ` 3 ) ) $=
-      ( c3 cbru c2 cexp co c1 cneg cmul caddc neg1cn wcel ax-mp neg1z wa ccnfld
-      cfv syl zelaz syl2anc syl3anc caz eqid bru3sqbru2 cn cc 3nn brucn addcomi
-      mulcli eqtri cz wi csubrg simpl azsubrg simprl adcnelaz cnfldmul subrgmcl
-      simprr cnfldadd subrgacl ex mp2an eqeltri ) ABPZCDEZFGZVHVFHEZIEZVFUAPZVG
-      VIVHIEVJVFVFUBUCVIVHVHVFJAUDKVFUEKZUFAUGLZUIJUHUJVHUKKZVNVJVKKZMMVLVNVNNZ
-      VOULVMVLVPVOVLVPNZVKOUMPKZVHVKKZVIVKKZVOVQVLVRVLVPUNZVFUOQZVQVLVNVSWAVLVN
-      VNUPVHVFRSVQVRVSVFVKKZVTWBVQVLVNVSWAVLVNVNUTVHVFRSVQVLWCWAVFUQQVKOHVHVFUR
-      USTVKIOVHVIVAVBTVCLVDVE $.
-  $}
+  $( The square of the basic cube root of unity is an Eisenstein integer.
+     Proof prepared with AI assistance from OpenAI Codex.  (Contributed by
+     Beckett Kaplinski, 28-Nov-2026.) $)
+  ezbrusqcl $p |- ( ( bRoU ` 3 ) ^ 2 ) e. ( Z[] ` ( bRoU ` 3 ) ) $=
+    ( c3 cbru cfv c2 cexp co cneg cmul caddc neg1cn wcel ax-mp neg1z ccnfld syl
+    c1 wa zelaz syl2anc syl3anc caz eqid bru3sqbru2 cn 3nn brucn mulcli addcomi
+    cc eqtri cz csubrg simpl azsubrg simprl adcnelaz cnfldmul subrgmcl cnfldadd
+    wi simprr subrgacl ex mp2an eqeltri ) ABCZDEFZPGZVHVFHFZIFZVFUACZVGVIVHIFVJ
+    VFVFUBUCVIVHVHVFJAUDKVFUIKZUEAUFLZUGJUHUJVHUKKZVNVJVKKZMMVLVNVNQZVOUTVMVLVP
+    VOVLVPQZVKNULCKZVHVKKZVIVKKZVOVQVLVRVLVPUMZVFUNOZVQVLVNVSWAVLVNVNUOVHVFRSVQ
+    VRVSVFVKKZVTWBVQVLVNVSWAVLVNVNVAVHVFRSVQVLWCWAVFUPOVKNHVHVFUQURTVKINVHVIUSV
+    BTVCLVDVE $.
 
   ${
     $d a b A $.  $d a b R $.  $d a b $.
@@ -861313,8 +861311,7 @@ $)
 
   ${
     $d g h j m n u $.  $d g h j m n u ph $.  $d g h j m n u I $.
-    $d g h j m n
- u A $.
+    $d g h j m n u A $.
     ezleastnorm.s $e |- ( ph -> I C_ ( Z[] ` ( bRoU ` 3 ) ) ) $.
     ezleastnorm.a $e |- ( ph -> A e. ( I \ { 0 } ) ) $.
     $( A set of Eisenstein integers with a nonzero element has a nonzero
@@ -861586,8 +861583,7 @@ $)
 
   ${
     $d k l m n $.  $d k l m n ph $.  $d k l m n R $.  $d k l m n S $.
-    $d k l m
- n A $.  $d k l m n B $.  $d k l m n D $.  $d k l m n F $.
+    $d k l m n A $.  $d k l m n B $.  $d k l m n D $.  $d k l m n F $.
     $d k l m n G $.
     ezcomaxquot.s $e |- S = ( Z[] ` ( bRoU ` 3 ) ) $.
     ezcomaxquot.r $e |- R = ( CCfld |`s S ) $.
@@ -861759,14 +861755,11 @@ $)
 
   ${
     $d R S $.  $d d f g h j k l m n q u v w x y $.
-    $d d f g h j k l m n q u v
- w x y ph $.
+    $d d f g h j k l m n q u v w x y ph $.
     $d d f g h j k l m n q u v w x y R $.
-    $d d f g h j k l m n q
- u v w x y S $.
+    $d d f g h j k l m n q u v w x y S $.
     $d d f g h j k l m n q u v w x y A $.
-    $d d f g h j k l m n
- q u v w x y B $.
+    $d d f g h j k l m n q u v w x y B $.
     $d d f g h j k l m n q u v w x y C $.
     ezcubefactornz.s $e |- S = ( Z[] ` ( bRoU ` 3 ) ) $.
     ezcubefactornz.r $e |- R = ( CCfld |`s S ) $.
@@ -861814,14 +861807,11 @@ $)
 
   ${
     $d R S $.  $d d f g h j k l m n q u v w x y $.
-    $d d f g h j k l m n q u v
- w x y ph $.
+    $d d f g h j k l m n q u v w x y ph $.
     $d d f g h j k l m n q u v w x y R $.
-    $d d f g h j k l m n q
- u v w x y S $.
+    $d d f g h j k l m n q u v w x y S $.
     $d d f g h j k l m n q u v w x y A $.
-    $d d f g h j k l m n
- q u v w x y B $.
+    $d d f g h j k l m n q u v w x y B $.
     $d d f g h j k l m n q u v w x y C $.
     ezcubefactor.s $e |- S = ( Z[] ` ( bRoU ` 3 ) ) $.
     ezcubefactor.r $e |- R = ( CCfld |`s S ) $.
@@ -865180,8 +865170,7 @@ $)
   ${
     $d a b c i j k l m n q r s t x y $.  $d a b c i j k l m n q r s t x y A $.
     $d a b c i j k l m n q r s t x y B $.
-    $d a b c i j k l m n q r s t x y C
- $.
+    $d a b c i j k l m n q r s t x y C $.
     flt3ofdescent.s $e |- ( ( ( a e. ( ZZ \ { 0 } ) /\ b e. ( ZZ \ { 0 } ) /\ c
       e. ( ZZ \ { 0 } ) ) /\ ( ( ( ( a ^ 3 ) + ( b ^ 3 ) ) + ( c ^ 3 ) ) = 0 /\
       2 || c /\ ( ( c gcd a ) = 1 /\ ( c gcd b ) = 1 /\ ( a gcd b ) = 1 ) ) )
@@ -865247,10 +865236,8 @@ $)
 
   ${
     $d a b c d f g h i j k l m n q r s t u v w x y $.
-    $d a b c d f g h i j k l
- m n q r s t u v w x y A $.
-    $d a b c d f g h i j k l m n q r s t u v w x y
- B $.
+    $d a b c d f g h i j k l m n q r s t u v w x y A $.
+    $d a b c d f g h i j k l m n q r s t u v w x y B $.
     $d a b c d f g h i j k l m n q r s t u v w x y C $.
     $( Fermat's Last Theorem for exponent three, in the form of a sum of three
        nonzero integer cubes.  Proof prepared with AI assistance from OpenAI
