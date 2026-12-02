@@ -15918,6 +15918,7 @@ New usage of "csbingVD" is discouraged (0 uses).
 New usage of "csbnestg" is discouraged (1 uses).
 New usage of "csbnestgf" is discouraged (1 uses).
 New usage of "csbresgVD" is discouraged (0 uses).
+New usage of "csbrnOLD" is discouraged (0 uses).
 New usage of "csbrngVD" is discouraged (0 uses).
 New usage of "csbsngVD" is discouraged (0 uses).
 New usage of "csbunigVD" is discouraged (0 uses).
@@ -19082,6 +19083,8 @@ New usage of "sbcbi" is discouraged (2 uses).
 New usage of "sbcbiVD" is discouraged (0 uses).
 New usage of "sbcco" is discouraged (1 uses).
 New usage of "sbcco3g" is discouraged (0 uses).
+New usage of "sbcfgOLD" is discouraged (0 uses).
+New usage of "sbcfngOLD" is discouraged (0 uses).
 New usage of "sbcfungOLD" is discouraged (0 uses).
 New usage of "sbcim2g" is discouraged (2 uses).
 New usage of "sbcim2gVD" is discouraged (0 uses).
@@ -20196,6 +20199,7 @@ Proof modification of "csbfv12gALTVD" is discouraged (322 steps).
 Proof modification of "csbima12gALTVD" is discouraged (148 steps).
 Proof modification of "csbingVD" is discouraged (256 steps).
 Proof modification of "csbresgVD" is discouraged (195 steps).
+Proof modification of "csbrnOLD" is discouraged (98 steps).
 Proof modification of "csbrngVD" is discouraged (266 steps).
 Proof modification of "csbsngVD" is discouraged (204 steps).
 Proof modification of "csbunigVD" is discouraged (301 steps).
@@ -21340,6 +21344,8 @@ Proof modification of "sbc5ALT" is discouraged (76 steps).
 Proof modification of "sbc8g" is discouraged (55 steps).
 Proof modification of "sbcbi" is discouraged (33 steps).
 Proof modification of "sbcbiVD" is discouraged (59 steps).
+Proof modification of "sbcfgOLD" is discouraged (116 steps).
+Proof modification of "sbcfngOLD" is discouraged (106 steps).
 Proof modification of "sbcfungOLD" is discouraged (222 steps).
 Proof modification of "sbcim2g" is discouraged (83 steps).
 Proof modification of "sbcim2gVD" is discouraged (139 steps).

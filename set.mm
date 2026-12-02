@@ -59942,8 +59942,17 @@ $)
   $}
 
   $( Distribute proper substitution through the range of a class.  (Contributed
-     by Alan Sare, 10-Nov-2012.) $)
+     by Alan Sare, 10-Nov-2012.)  Shorten and remove dependency on ~ ax-sep and
+     ~ ax-pr .  (Revised by Eric Schmidt, 1-Dec-2026.) $)
   csbrn $p |- [_ A / x ]_ ran B = ran [_ A / x ]_ B $=
+    ( ccnv cdm csb crn csbdm csbcnv dmeqi eqtr4i df-rn csbeq2i 3eqtr4i ) ABCDZE
+    ZFZABCFZDZEZABCGZFRGQABOFZETABOHSUBABCIJKABUAPCLMRLN $.
+  $( $j usage 'csbrn' avoids 'ax-rep' 'ax-sep' 'ax-nul' 'ax-pr'; $)
+
+  $( Obsolete version of ~ csbrn as of 1-Dec-2026.  (Contributed by Alan Sare,
+     10-Nov-2012.)  (Proof modification is discouraged.)
+     (New usage is discouraged.) $)
+  csbrnOLD $p |- [_ A / x ]_ ran B = ran [_ A / x ]_ B $=
     ( cvv cima csb crn csbima12 wcel wceq csbconstg imaeq2d wn c0 eqcomi csbprc
     0ima imaeq1d eqtrdi dfrn4 3eqtr4a pm2.61i eqtri csbeq2i 3eqtr4i ) ABCDEZFZA
     BCFZDEZABCGZFUHGUGUHABDFZEZUIABDCHBDIZULUIJUMUKDUHABDDKLUMMZNNDEZULUIUONDQO
@@ -64750,21 +64759,43 @@ $)
       SUAAABDEFNATCADEOGPQR $.
   $}
 
+  $( Distribute proper substitution through the function predicate with a
+     domain.  (Contributed by Alexander van der Vekens, 15-Jul-2018.)  Shorten
+     and remove DV conditions.  (Revised by Eric Schmidt, 1-Dec-2026.) $)
+  sbcfng $p |- ( X e. V -> ( [. X / x ]. F Fn A
+                            <-> [_ X / x ]_ F Fn [_ X / x ]_ A ) ) $=
+    ( wfn wsbc wfun cdm wceq wcel csb df-fn sbcbii sbcfung sbceqg eqeq1i bitrdi
+    wa csbdm anbi12d sbcan 3bitr4g bitrid ) CBFZAEGCHZCIZBJZSZAEGZEDKZAECLZAEBL
+    ZFZUEUIAECBMNUKUFAEGZUHAEGZSULHZULIZUMJZSUJUNUKUOUQUPUSAECDOUKUPAEUGLZUMJUS
+    AEUGBDPUTURUMAECTQRUAUFUHAEUBULUMMUCUD $.
+
+  $( Distribute proper substitution through the function predicate with domain
+     and codomain.  (Contributed by Alexander van der Vekens, 15-Jul-2018.)
+     Shorten and remove DV conditions.  (Revised by Eric Schmidt,
+     1-Dec-2026.) $)
+  sbcfg $p |- ( X e. V -> ( [. X / x ]. F : A --> B
+               <-> [_ X / x ]_ F : [_ X / x ]_ A --> [_ X / x ]_ B ) ) $=
+    ( wf wsbc wfn crn wss wa wcel csb df-f sbcbii sbcfng sbcssg csbrn sseq1i
+    bitrdi anbi12d sbcan 3bitr4g bitrid ) BCDGZAFHDBIZDJZCKZLZAFHZFEMZAFBNZAFCN
+    ZAFDNZGZUFUJAFBCDOPULUGAFHZUIAFHZLUOUMIZUOJZUNKZLUKUPULUQUSURVAABDEFQULURAF
+    UHNZUNKVAAFUHCERVBUTUNAFDSTUAUBUGUIAFUCUMUNUOOUDUE $.
+
   ${
     $d V x $.  $d X x $.
-    $( Distribute proper substitution through the function predicate with a
-       domain.  (Contributed by Alexander van der Vekens, 15-Jul-2018.) $)
-    sbcfng $p |- ( X e. V -> ( [. X / x ]. F Fn A
+    $( Obsolete version of ~ sbcfng as of 1-Dec-2026.  (Contributed by
+       Alexander van der Vekens, 15-Jul-2018.)
+       (Proof modification is discouraged.)  (New usage is discouraged.) $)
+    sbcfngOLD $p |- ( X e. V -> ( [. X / x ]. F Fn A
                               <-> [_ X / x ]_ F Fn [_ X / x ]_ A ) ) $=
       ( wcel wfn wsbc wfun cdm wa csb wb df-fn a1i sbcbidv sbcfung sbceqg csbdm
       wceq eqeq1i bitrdi anbi12d sbcan 3bitr4g bitrd ) EDFZCBGZAEHCIZCJZBTZKZAE
       HZAECLZAEBLZGZUGUHULAEUHULMUGCBNOPUGUIAEHZUKAEHZKUNIZUNJZUOTZKUMUPUGUQUSU
       RVAAECDQUGURAEUJLZUOTVAAEUJBDRVBUTUOAECSUAUBUCUIUKAEUDUNUONUEUF $.
 
-    $( Distribute proper substitution through the function predicate with
-       domain and codomain.  (Contributed by Alexander van der Vekens,
-       15-Jul-2018.) $)
-    sbcfg $p |- ( X e. V -> ( [. X / x ]. F : A --> B
+    $( Obsolete version of ~ sbcfg as of 1-Dec-2026.  (Contributed by Alexander
+       van der Vekens, 15-Jul-2018.)  (Proof modification is discouraged.)
+       (New usage is discouraged.) $)
+    sbcfgOLD $p |- ( X e. V -> ( [. X / x ]. F : A --> B
                  <-> [_ X / x ]_ F : [_ X / x ]_ A --> [_ X / x ]_ B ) ) $=
       ( wcel wf wsbc wfn crn wss wa csb wb df-f a1i sbcbidv sbcfng sbcssg csbrn
       sseq1i bitrdi anbi12d sbcan 3bitr4g bitrd ) FEGZBCDHZAFIDBJZDKZCLZMZAFIZA
@@ -164187,7 +164218,7 @@ $)
   $}
 
   ${
-    $d S l w x $.  $d V l w x $.
+    $d S l w $.  $d V l w $.  $d x l w $.
     $( Class substitution for the symbols of a word.  (Contributed by Alexander
        van der Vekens, 15-Jul-2018.) $)
     csbwrdg $p |- ( S e. V -> [_ S / x ]_ Word x = Word S ) $=
