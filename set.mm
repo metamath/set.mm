@@ -13646,6 +13646,41 @@ $)
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+  Prove equivalence with axiom system L
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+$)
+
+  $( Axiom A3 of [Mendelson] p. 31.  Mendelson presents a system he calls L
+     that is similar to ours but has this statement as an axiom instead of
+     ~ ax-3 .  This theorem and the following ~ mend-ax3 show that these two
+     systems are equivalent.  (Contributed by Jarvin Udandy, 7-Feb-2015.)
+     (Proof shortened by Eric Schmidt, 29-Nov-2026.) $)
+  mend-3 $p |- ( ( -. ps -> -. ph ) -> ( ( -. ps -> ph ) -> ps ) ) $=
+    ( wn wi pm2.65 notnotr syl6com ) BCZADHACDHCBHAEBFG $.
+
+  $( Obsolete version of ~ mend-3 as of 29-Nov-2026.  (Contributed by Jarvin
+     Udandy, 7-Feb-2015.)  (Proof modification is discouraged.)
+     (New usage is discouraged.) $)
+  mend-3OLD $p |- ( ( -. ph -> -. ps ) -> ( ( -. ph -> ps ) -> ph ) ) $=
+    ( wn wi wo pm4.64 pm4.66 pm2.64 com12 sylbi biimtrid ) ACZBDABEZLBCZDZAABFO
+    ANEZMADABGMPAABHIJK $.
+
+  $( Rederive ~ ax-3 from ~ ax-1 , ~ ax-2 , and ~ mend-3 .  (Contributed by
+     Jarvin Udandy, 3-Jul-2015.)  (Proof shortened by Eric Schmidt,
+     29-Nov-2026.)  (Proof modification is discouraged.)
+     (New usage is discouraged.) $)
+  mend-ax3 $p |- ( ( -. ph -> -. ps ) -> ( ps -> ph ) ) $=
+    ( wn wi ax-1 mend-3 syl5 ) BACZBDHBCDABHEBAFG $.
+
+  $( Obsolete version of ~ mend-3 as of 29-Nov-2026.  (Contributed by Jarvin
+     Udandy, 3-Jul-2015.)  (Proof modification is discouraged.)
+     (New usage is discouraged.) $)
+  mend-ax3OLD $p |- ( ( -. ph -> -. ps ) -> ( ps -> ph ) ) $=
+    ( wn wi mend-3OLD jarr syl ) ACZBCDHBDADBADABEHBAFG $.
+
+
+$(
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
   Derive Nicod's axiom from the standard axioms
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
 
@@ -16024,10 +16059,17 @@ $)
 
   ${
     $d x ph $.
-    $( A rephrasing of ~ ax-5 using the existential quantifier.  (Contributed
-       by Wolf Lammen, 4-Dec-2017.) $)
+    $( Dual statement of ~ ax-5 (using the existential quantifier).
+       (Contributed by Wolf Lammen, 4-Dec-2017.) $)
     ax5e $p |- ( E. x ph -> ph ) $=
       ( wex wi wn wal ax-5 eximal mpbir ) ABCADAEZJBFDJBGAABHI $.
+  $}
+
+  ${
+    $d x ps $.
+    $( Dual statement of ~ ax5d .  (Contributed by BJ, 19-Nov-2026.) $)
+    ax5ed $p |- ( ph -> ( E. x ps -> ps ) ) $=
+      ( wex wi ax5e a1i ) BCDBEABCFG $.
   $}
 
   ${
@@ -59942,8 +59984,17 @@ $)
   $}
 
   $( Distribute proper substitution through the range of a class.  (Contributed
-     by Alan Sare, 10-Nov-2012.) $)
+     by Alan Sare, 10-Nov-2012.)  Shorten and remove dependency on ~ ax-sep and
+     ~ ax-pr .  (Revised by Eric Schmidt, 1-Dec-2026.) $)
   csbrn $p |- [_ A / x ]_ ran B = ran [_ A / x ]_ B $=
+    ( ccnv cdm csb crn csbdm csbcnv dmeqi eqtr4i df-rn csbeq2i 3eqtr4i ) ABCDZE
+    ZFZABCFZDZEZABCGZFRGQABOFZETABOHSUBABCIJKABUAPCLMRLN $.
+  $( $j usage 'csbrn' avoids 'ax-rep' 'ax-sep' 'ax-nul' 'ax-pr'; $)
+
+  $( Obsolete version of ~ csbrn as of 1-Dec-2026.  (Contributed by Alan Sare,
+     10-Nov-2012.)  (Proof modification is discouraged.)
+     (New usage is discouraged.) $)
+  csbrnOLD $p |- [_ A / x ]_ ran B = ran [_ A / x ]_ B $=
     ( cvv cima csb crn csbima12 wcel wceq csbconstg imaeq2d wn c0 eqcomi csbprc
     0ima imaeq1d eqtrdi dfrn4 3eqtr4a pm2.61i eqtri csbeq2i 3eqtr4i ) ABCDEZFZA
     BCFZDEZABCGZFUHGUGUHABDFZEZUIABDCHBDIZULUIJUMUKDUHABDDKLUMMZNNDEZULUIUONDQO
@@ -64750,21 +64801,43 @@ $)
       SUAAABDEFNATCADEOGPQR $.
   $}
 
+  $( Distribute proper substitution through the function predicate with a
+     domain.  (Contributed by Alexander van der Vekens, 15-Jul-2018.)  Shorten
+     and remove DV conditions.  (Revised by Eric Schmidt, 1-Dec-2026.) $)
+  sbcfng $p |- ( X e. V -> ( [. X / x ]. F Fn A
+                            <-> [_ X / x ]_ F Fn [_ X / x ]_ A ) ) $=
+    ( wfn wsbc wfun cdm wceq wcel csb df-fn sbcbii sbcfung sbceqg eqeq1i bitrdi
+    wa csbdm anbi12d sbcan 3bitr4g bitrid ) CBFZAEGCHZCIZBJZSZAEGZEDKZAECLZAEBL
+    ZFZUEUIAECBMNUKUFAEGZUHAEGZSULHZULIZUMJZSUJUNUKUOUQUPUSAECDOUKUPAEUGLZUMJUS
+    AEUGBDPUTURUMAECTQRUAUFUHAEUBULUMMUCUD $.
+
+  $( Distribute proper substitution through the function predicate with domain
+     and codomain.  (Contributed by Alexander van der Vekens, 15-Jul-2018.)
+     Shorten and remove DV conditions.  (Revised by Eric Schmidt,
+     1-Dec-2026.) $)
+  sbcfg $p |- ( X e. V -> ( [. X / x ]. F : A --> B
+               <-> [_ X / x ]_ F : [_ X / x ]_ A --> [_ X / x ]_ B ) ) $=
+    ( wf wsbc wfn crn wss wa wcel csb df-f sbcbii sbcfng sbcssg csbrn sseq1i
+    bitrdi anbi12d sbcan 3bitr4g bitrid ) BCDGZAFHDBIZDJZCKZLZAFHZFEMZAFBNZAFCN
+    ZAFDNZGZUFUJAFBCDOPULUGAFHZUIAFHZLUOUMIZUOJZUNKZLUKUPULUQUSURVAABDEFQULURAF
+    UHNZUNKVAAFUHCERVBUTUNAFDSTUAUBUGUIAFUCUMUNUOOUDUE $.
+
   ${
     $d V x $.  $d X x $.
-    $( Distribute proper substitution through the function predicate with a
-       domain.  (Contributed by Alexander van der Vekens, 15-Jul-2018.) $)
-    sbcfng $p |- ( X e. V -> ( [. X / x ]. F Fn A
+    $( Obsolete version of ~ sbcfng as of 1-Dec-2026.  (Contributed by
+       Alexander van der Vekens, 15-Jul-2018.)
+       (Proof modification is discouraged.)  (New usage is discouraged.) $)
+    sbcfngOLD $p |- ( X e. V -> ( [. X / x ]. F Fn A
                               <-> [_ X / x ]_ F Fn [_ X / x ]_ A ) ) $=
       ( wcel wfn wsbc wfun cdm wa csb wb df-fn a1i sbcbidv sbcfung sbceqg csbdm
       wceq eqeq1i bitrdi anbi12d sbcan 3bitr4g bitrd ) EDFZCBGZAEHCIZCJZBTZKZAE
       HZAECLZAEBLZGZUGUHULAEUHULMUGCBNOPUGUIAEHZUKAEHZKUNIZUNJZUOTZKUMUPUGUQUSU
       RVAAECDQUGURAEUJLZUOTVAAEUJBDRVBUTUOAECSUAUBUCUIUKAEUDUNUONUEUF $.
 
-    $( Distribute proper substitution through the function predicate with
-       domain and codomain.  (Contributed by Alexander van der Vekens,
-       15-Jul-2018.) $)
-    sbcfg $p |- ( X e. V -> ( [. X / x ]. F : A --> B
+    $( Obsolete version of ~ sbcfg as of 1-Dec-2026.  (Contributed by Alexander
+       van der Vekens, 15-Jul-2018.)  (Proof modification is discouraged.)
+       (New usage is discouraged.) $)
+    sbcfgOLD $p |- ( X e. V -> ( [. X / x ]. F : A --> B
                  <-> [_ X / x ]_ F : [_ X / x ]_ A --> [_ X / x ]_ B ) ) $=
       ( wcel wf wsbc wfn crn wss wa csb wb df-f a1i sbcbidv sbcfng sbcssg csbrn
       sseq1i bitrdi anbi12d sbcan 3bitr4g bitrd ) FEGZBCDHZAFIDBJZDKZCLZMZAFIZA
@@ -164198,7 +164271,7 @@ $)
   $}
 
   ${
-    $d S l w x $.  $d V l w x $.
+    $d S l w $.  $d V l w $.  $d x l w $.
     $( Class substitution for the symbols of a word.  (Contributed by Alexander
        van der Vekens, 15-Jul-2018.) $)
     csbwrdg $p |- ( S e. V -> [_ S / x ]_ Word x = Word S ) $=
@@ -426803,21 +426876,21 @@ $)
       nogtapprox $p |- ( ph -> ( A ` X ) = 2o ) $=
         ( vx cfv wne con0 c2o wcel wss c0 wn wceq syl c1o wa cop cres crab cint
         cbday word bdayon onordi ordelon sylancr cdm eloni ordirr resdmss sseli
-        cv nsyl ndmfv cpr nosgnn0 wi csur elno3 sylib simpld bdayvald ffvelcdmd
-        wf eleqtrd eleq1a mtoi neqned eqnetrd fveq2 neeq12d elrab sylanbrc wral
-        intss1 ontri1 sylan con2bid fvres biimtrrdi necon1ad ralrimiva ssintrab
-        wb sylibr eqssd fveq2d eqtrd 1n0 necomi a1i neneqd intnanrd ctp wbr w3o
-        clts noreson syl2anc ltsval2 mpbid fvex brtp ecase33d simprd eqtr3d ) A
-        GUOZBCUAZHZXJBHZIZGJUBZUCZBHZCBHZKAXPCBAXPCACXOLZXPCMACJLZCXKHZXRIZXSAB
-        UDHZUECYCLXTYCBUFUGEYCCUHUIZAYANXRACXKUJZLZOYANPACCLZYFACUEZYGOAXTYHYDC
-        UKQCULQYECCBCUMUNUPCXKUQQZANXRANXRPZNRKURZLZUSAXRYKLYJYLUTABUJZYKCBAYMY
-        KBVGZYMJLZABVALZYNYOSDBVBVCVDACYCYMEABDVEVHVFXRYKNVIQVJVKVLXNYBGCJXJCPX
-        LYAXMXRXJCXKVMXJCBVMVNVOVPCXOVRQAXNCXJMZUTZGJVQCXPMAYRGJAXJJLZSZYQXLXMY
-        TYQOXJCLZXLXMPYTYQUUAAXTYSYQUUAOWGYDCXJVSVTWAXJCBWBWCWDWEXNGCJWFWHWIZWJ
-        AXPXKHZNPZXQKPZAUUCRPZXQNPZSZUUFUUESZUUDUUESZAUUFUUGAUUCRAUUCNRAUUCYANA
-        XPCXKUUBWJYIWKNRIARNWLWMWNVLWOZWPAUUFUUEUUKWPAUUCXQRNTRKTNKTWQWRZUUHUUI
-        UUJWSAXKBWTWRZUULFAXKVALZYPUUMUULWGAYPXTUUNDYDBCXAXBDXKBGXCXBXDRNRKNKUU
-        CXQXPXKXEXPBXEXFVCXGXHXI $.
+        cv nsyl ndmfv cpr nosgnn0 wi wf csur elno3 sylib simpld bdayval eleqtrd
+        ffvelcdmd eleq1a mtoi neqned eqnetrd fveq2 neeq12d sylanbrc intss1 wral
+        elrab wb ontri1 sylan con2bid fvres biimtrrdi necon1ad ralrimiva sylibr
+        ssintrab eqssd fveq2d eqtrd 1n0 necomi a1i neneqd intnanrd ctp wbr clts
+        w3o noreson syl2anc ltsval2 mpbid fvex brtp ecase33d simprd eqtr3d ) AG
+        UOZBCUAZHZXJBHZIZGJUBZUCZBHZCBHZKAXPCBAXPCACXOLZXPCMACJLZCXKHZXRIZXSABU
+        DHZUECYCLXTYCBUFUGEYCCUHUIZAYANXRACXKUJZLZOYANPACCLZYFACUEZYGOAXTYHYDCU
+        KQCULQYECCBCUMUNUPCXKUQQZANXRANXRPZNRKURZLZUSAXRYKLYJYLUTABUJZYKCBAYMYK
+        BVAZYMJLZABVBLZYNYOSDBVCVDVEACYCYMEAYPYCYMPDBVFQVGVHXRYKNVIQVJVKVLXNYBG
+        CJXJCPXLYAXMXRXJCXKVMXJCBVMVNVRVOCXOVPQAXNCXJMZUTZGJVQCXPMAYRGJAXJJLZSZ
+        YQXLXMYTYQOXJCLZXLXMPYTYQUUAAXTYSYQUUAOVSYDCXJVTWAWBXJCBWCWDWEWFXNGCJWH
+        WGWIZWJAXPXKHZNPZXQKPZAUUCRPZXQNPZSZUUFUUESZUUDUUESZAUUFUUGAUUCRAUUCNRA
+        UUCYANAXPCXKUUBWJYIWKNRIARNWLWMWNVLWOZWPAUUFUUEUUKWPAUUCXQRNTRKTNKTWQWR
+        ZUUHUUIUUJWTAXKBWSWRZUULFAXKVBLZYPUUMUULVSAYPXTUUNDYDBCXAXBDXKBGXCXBXDR
+        NRKNKUUCXQXPXKXEXPBXEXFVDXGXHXI $.
     $}
 
     ${
@@ -426826,32 +426899,32 @@ $)
          sign of ` A ` at ` X ` is negative.  (Contributed by Scott Fenton,
          27-Nov-2026.) $)
       noltapprox $p |- ( ph -> ( A ` X ) = 1o ) $=
-        ( vx cfv wne con0 c1o wcel wss wceq c0 c2o wa wn syl cop cres crab cint
+        ( vx cfv wne con0 c1o wcel wss wceq c0 c2o wa syl wn cop cres crab cint
         cv fveq2 neeq12d cbday bdayon onordi ordelon sylancr cpr nosgnn0 cdm wf
-        word csur elno3 sylib simpld bdayvald eleqtrd ffvelcdmd eleq1 syl5ibcom
-        mtoi neqned eloni ordirr resdmss sseli nsyl neeqtrrd elrabd intss1 wral
-        ndmfv wi ontri1 sylan con2bid fvres eqcomd biimtrrdi necon1ad ralrimiva
-        wb ssintrab sylibr eqssd fveq2d wo w3o eqnetrd neneqd intnanrd ctp clts
-        wbr noreson syl2anc ltsval2 mpbid fvex brtp 3orel3 sylc andi eqtr3d ) A
-        GUDZBHZXJBCUAZHZIZGJUBZUCZBHZCBHZKAXPCBAXPCACXOLXPCMAXNXRCXLHZIGCJXJCNX
-        KXRXMXSXJCBUEXJCXLUEUFABUGHZUPCXTLCJLZXTBUHUIEXTCUJUKZAXROXSAXROAXRONZO
-        KPULZLZUMAXRYDLYCYEABUNZYDCBAYFYDBUOZYFJLZABUQLZYGYHQDBURUSUTACXTYFEABD
-        VAVBVCXROYDVDVEVFVGZACXLUNZLZRXSONACCLZYLACUPZYMRAYAYNYBCVHSCVISYKCCBCV
-        JVKVLCXLVQSVMVNCXOVOSAXNCXJMZVRZGJVPCXPMAYPGJAXJJLZQZYOXKXMYRYORXJCLZXK
-        XMNYRYOYSAYAYQYOYSRWGYBCXJVSVTWAYSXMXKXJCBWBWCWDWEWFXNGCJWHWIWJWKZAXQKN
-        ZXPXLHZONZUUBPNZWLZAUUAUUCQZUUAUUDQZWLZUUAUUEQAXQONZUUDQZRUUFUUGUUJWMZU
-        UHAUUIUUDAXQOAXQXROYTYJWNWOWPAXQUUBKOTKPTOPTWQWSZUUKABXLWRWSZUULFAYIXLU
-        QLZUUMUULWGDAYIYAUUNDYBBCWTXABXLGXBXAXCKOKPOPXQUUBXPBXDXPXLXDXEUSUUFUUG
-        UUJXFXGUUAUUCUUDXHWIUTXI $.
+        word csur elno3 sylib simpld bdayval eleqtrd ffvelcdmd syl5ibcom neqned
+        eleq1 mtoi eloni ordirr resdmss sseli nsyl ndmfv neeqtrrd elrabd intss1
+        wi wb ontri1 sylan con2bid eqcomd biimtrrdi necon1ad ralrimiva ssintrab
+        wral fvres sylibr eqssd fveq2d w3o eqnetrd neneqd intnanrd ctp wbr clts
+        wo noreson syl2anc ltsval2 mpbid fvex brtp 3orel3 sylc andi eqtr3d ) AG
+        UDZBHZXJBCUAZHZIZGJUBZUCZBHZCBHZKAXPCBAXPCACXOLXPCMAXNXRCXLHZIGCJXJCNXK
+        XRXMXSXJCBUEXJCXLUEUFABUGHZUPCXTLCJLZXTBUHUIEXTCUJUKZAXROXSAXROAXRONZOK
+        PULZLZUMAXRYDLYCYEABUNZYDCBAYFYDBUOZYFJLZABUQLZYGYHQDBURUSUTACXTYFEAYIX
+        TYFNDBVARVBVCXROYDVFVDVGVEZACXLUNZLZSXSONACCLZYLACUPZYMSAYAYNYBCVHRCVIR
+        YKCCBCVJVKVLCXLVMRVNVOCXOVPRAXNCXJMZVQZGJWGCXPMAYPGJAXJJLZQZYOXKXMYRYOS
+        XJCLZXKXMNYRYOYSAYAYQYOYSSVRYBCXJVSVTWAYSXMXKXJCBWHWBWCWDWEXNGCJWFWIWJW
+        KZAXQKNZXPXLHZONZUUBPNZWSZAUUAUUCQZUUAUUDQZWSZUUAUUEQAXQONZUUDQZSUUFUUG
+        UUJWLZUUHAUUIUUDAXQOAXQXROYTYJWMWNWOAXQUUBKOTKPTOPTWPWQZUUKABXLWRWQZUUL
+        FAYIXLUQLZUUMUULVRDAYIYAUUNDYBBCWTXABXLGXBXAXCKOKPOPXQUUBXPBXDXPXLXDXEU
+        SUUFUUGUUJXFXGUUAUUCUUDXHWIUTXI $.
     $}
 
     $( The birthday of an approximation is the level of the approximation.
        (Contributed by Scott Fenton, 28-Nov-2026.) $)
     bdayapprox $p |- ( ph -> ( bday ` ( A |` X ) ) = X ) $=
-      ( cres cbday cfv cdm cin csur wcel con0 bdayon oneli syl noreson bdayvald
-      syl2anc wss dmres eqtrdi wceq onelssi sseqtrd dfss2 sylib eqtrd ) ABCFZGH
-      ZCBIZJZCAUJUIIULAUIABKLCMLZUIKLDACBGHZLZUMEUNCBNZOPBCQSRBCUAUBACUKTULCUCA
-      CUNUKAUOCUNTEUNCUPUDPABDRUECUKUFUGUH $.
+      ( cres cbday cfv cdm cin csur wcel wceq con0 bdayon oneli noreson bdayval
+      syl wss syl2anc dmres eqtrdi onelssi sseqtrd dfss2 sylib eqtrd ) ABCFZGHZ
+      CBIZJZCAUJUIIZULAUIKLZUJUMMABKLZCNLZUNDACBGHZLZUPEUQCBOZPSBCQUAUIRSBCUBUC
+      ACUKTULCMACUQUKAURCUQTEUQCUSUDSAUOUQUKMDBRSUECUKUFUGUH $.
 
     $d A x a b c $.  $d X x a b c $.  $d ph x a b c $.
     $( The left set of an approximation is the intersection of a left set and
@@ -426859,116 +426932,116 @@ $)
        Fenton, 28-Nov-2026.) $)
     leftapprox $p |- ( ph -> ( _Left ` ( A |` X ) ) =
     ( ( _Left ` A ) i^i ( _Old ` X ) ) ) $=
-      ( vb va vc cfv wcel wa wss wceq con0 syl adantr c1o c0 c2o ad4antlr cleft
+      ( vb va vc cfv wcel wa wss wceq syl con0 adantr c1o c0 c2o ad4antlr cleft
       vx cres cold cin cbday clts wbr bdayapprox fveq2d eleq2d anbi1d wrel csur
-      cdm wfun oldno adantl nofun funrel bdayvald bdayon oneli oldbdayim onelss
-      cv 3syl syl2an eqsstrrd relssres syl2anc breq1d wi ltsres syl3anc sylbird
-      imp wral cop ctp wrex w3o wel weq fveq2 eqeq12d simpllr simpr rspcdva wne
-      simprl 1n0 a1i eqnetrd ndmfv necon1ai eqeltrrd ontr1 mp2and sselda fvresd
-      sylc eqtr4d ralrimiva wn nosgnn0 simplrr wf elno3 sylib simpld ffvelcdmda
-      cpr mtoi dmresss sseli nsyl jca 3mix1d simprr eqtrd 3mix2d simplbi nodmon
-      ex wo 2on0 ffvelcdmd eleq1 syl5ibcom neqned ssrdv wb onsseleq fvex anbi2i
-      brtp ltsval bitrd elleft mpbid mt2d orcnd eqeltrd 3mix3d 3jaodan reximdva
-      3imtr4g noreson 3imtr4d onelssi oldss sylancr biantrurd pm5.32da biancomd
-      expl impbid elin bianbi 3bitr4g eqrdv ) AUBBCUCZUAIZBUAIZCUDIZUEZAUBVFZUV
-      CUFIZUDIZJZUVHUVCUGUHZKZUVHBUFIZUDIZJZUVHBUGUHZKZUVHUVFJZKZUVHUVDJUVHUVGJ
-      ZAUVMUVSUVLKZUVTAUVKUVSUVLAUVJUVFUVHAUVICUDABCDEUIUJUKULAUWBUVRUVSAUVSUVL
-      UVRAUVSKZUVLUVQUVRUWCUVLUVQUWCUVLUVHCUCZUVCUGUHZUVQUWCUWDUVHUVCUGUWCUVHUM
-      ZUVHUOZCLUWDUVHMUWCUVHUNJZUVHUPUWFUVSUWHAUVHCUQZURZUVHUSUVHUTVGUWCUWGUVHU
-      FIZCUWCUVHUWJVAACNJZUWKCJZUWKCLZUVSACUVNJZUWLEUVNCBVBZVCOZCUVHVDZUWLUWMUW
-      NCUWKVEVQVHVIUVHCVJVKVLUWCUWHBUNJZUWLUWEUVQVMUWJAUWSUVSDPZAUWLUVSUWQPZUVH
-      BCVNVOVPUWCFVFZUVHIZUXBBIZMZFGVFZVRZUXFUVHIZUXFBIZQRVSQSVSRSVSVTZUHZKZGNW
-      AZHVFZUVHIZUXNUVCIZMZHUXFVRZUXHUXFUVCIZUXJUHZKZGNWAZUVQUVLUWCUXLUYAGNUWCU
-      XFNJZKZUXGUXHQMZUXIRMZKZUYEUXISMZKZUXHRMZUYHKZWBZKUXRUYEUXSRMZKZUYEUXSSMZ
-      KZUYJUYOKZWBZKZUXLUYAUYDUXGUYLUYSUYDUXGKZUYGUYSUYIUYKUYTUYGKZUXRUYRVUAUXQ
-      HUXFVUAHGWCZKZUXOUXNBIZUXPVUCUXEUXOVUDMZFUXFUXNFHWDUXCUXOUXDVUDUXBUXNUVHW
-      EUXBUXNBWEWFZUYDUXGUYGVUBWGVUAVUBWHWIVUCUXNCBVUAUXFCUXNVUAUWLUXFCJZUXFCLZ
-      UYTUWLUYGUYDUWLUXGUWCUWLUYCUXAPPZPZVUAUXFUWGJZUWGCJZVUGVUAUXHRWJZVUKVUAUX
-      HQRUYTUYEUYFWKZQRWJZVUAWLWMWNVUKUXHRUXFUVHWOWPZOVUAUWKUWGCVUAUVHUVSUWHAUY
-      CUXGUYGUWITVAUVSUWMAUYCUXGUYGUWRTWQVUAUWLVUKVULKVUGVMZVUJUXFUWGCWRZOWSCUX
-      FVEZXBWTXAXCXDVUAUYNUYPUYQVUAUYEUYMVUNVUAUXFUVCUOZJZXEUYMVUAUXFBUOZJZVVAV
-      UAVVCRQSXMZJZXFVUAVVCVVEVUAVVCKUXIRVVDUYTUYEUYFVVCXGVUAVVBVVDUXFBVUAVVBVV
-      DBXHZVVBNJZVUAUWSVVFVVGKUYTUWSUYGUYDUWSUXGUWCUWSUYCUWTPPZPBXIZXJXKXLWQYEX
-      NVUTVVBUXFBCXOXPXQUXFUVCWOOXRXSXRUYTUYIKZUXRUYRVVJUXQHUXFVVJVUBKZUXOVUDUX
-      PVVKUXEVUEFUXFUXNVUFUYDUXGUYIVUBWGVVJVUBWHWIVVKUXNCBVVJUXFCUXNVVJUWLVUGVU
-      HUYTUWLUYIVUIPZVVJVUKVULVUGVVJVUMVUKVVJUXHQRUYTUYEUYHWKZVUOVVJWLWMWNVUPOV
-      VJUWKUWGCVVJUVHUVSUWHAUYCUXGUYIUWITVAUVSUWMAUYCUXGUYIUWRTWQVVJUWLVUQVVLVU
-      ROWSZVUSXBWTXAXCXDVVJUYPUYNUYQVVJUYEUYOVVMVVJUXSUXISVVJUXFCBVVNXAUYTUYEUY
-      HXTYAXRYBXRUYTUYKKZUXRUYRVVOUXQHUXFVVOVUBKZUXOVUDUXPVVPUXEVUEFUXFUXNVUFUY
-      DUXGUYKVUBWGVVOVUBWHWIZVVPUXNCBVVOUXFCUXNVVOUWLVUGVUHUYTUWLUYKVUIPVVOUXFU
-      WGCVVOVUKUXFUWGMZVVOUXFUWGLZVUKVVRYFZVVOHUXFUWGVVOVUBUXNUWGJZVVPUXORWJVWA
-      VVPUXOVUDRVVQVVPVUDRVVPVUDRMZVVEXFVVPVUDVVDJVWBVVEVVPVVBVVDUXNBVVPUWSVVFV
-      VOUWSVUBUYTUWSUYKVVHPZPUWSVVFVVGVVIYCOVVOUXFVVBUXNVVOVVGVVCUXFVVBLVVOUWSV
-      VGVWCBYDOVVOUXIRWJVVCVVOUXISRUYTUYJUYHXTZSRWJVVOYGWMWNVVCUXIRUXFBWOWPOVVB
-      UXFVEXBWTYHVUDRVVDYIYJXNYKWNVWAUXORUXNUVHWOWPOYEYLVVOUYCUWGNJZVVSVVTYMUWC
-      UYCUXGUYKWGVVOUWHVWEUVSUWHAUYCUXGUYKUWITZUVHYDOUXFUWGYNVKUUAVVOVUKUYJUYTU
-      YJUYHWKZVVOVUKUYJXEVVOVUKKZUYJVVEXFVWHUXHVVDJUYJVVEVWHUWGVVDUXFUVHVWHUWHU
-      WGVVDUVHXHZVVOUWHVUKVWFPUWHVWIVWEUVHXIYCOVVOVUKWHYHUXHRVVDYIYJXNYEUUBUUCV
-      VOUWKUWGCVVOUVHVWFVAUVSUWMAUYCUXGUYKUWRTWQUUDZVUSXBWTXAXCXDVVOUYQUYNUYPVV
-      OUYJUYOVWGVVOUXSUXISVVOUXFCBVWJXAVWDYAXRUUEXRUUFUUQUXKUYLUXGQRQSRSUXHUXIU
-      XFUVHYOZUXFBYOYQYPUXTUYRUXRQRQSRSUXHUXSVWKUXFUVCYOYQYPUUHUUGUWCUWHUWSUVQU
-      XMYMUWJUWTGFUVHBYRVKUWCUWHUVCUNJZUVLUYBYMUWJAVWLUVSAUWSUWLVWLDUWQBCUUIVKP
-      GHUVHUVCYRVKUUJUURUWCUVPUVQAUVFUVOUVHAUVNNJCUVNLZUVFUVOLUWPAUWOVWMEUVNCUW
-      PUUKOCUVNUULUUMWTUUNYSUUOUUPYSUVHUVCYTUWAUVHUVEJUVSUVRUVHUVEUVFUUSUVHBYTU
-      UTUVAUVB $.
+      cv cdm wfun oldno adantl nofun funrel 3syl bdayval bdayon oneli oldbdayim
+      onelss imp syl2an eqsstrrd relssres syl2anc breq1d ltsres syl3anc sylbird
+      wi wral cop ctp wrex w3o wel weq fveq2 eqeq12d simpllr rspcdva wne simprl
+      simpr 1n0 eqnetrd ndmfv necon1ai eqeltrrd ontr1 mp2and sylc sselda fvresd
+      a1i eqtr4d ralrimiva wn cpr nosgnn0 simplrr elno3 sylib simpld ffvelcdmda
+      wf ex mtoi dmresss sseli jca 3mix1d simprr eqtrd 3mix2d wo simplbi nodmon
+      nsyl 2on0 ffvelcdmd eleq1 syl5ibcom neqned wb onsseleq fvex anbi2i ltsval
+      ssrdv brtp bitrd elleft mpbid mt2d orcnd eqeltrd 3jaodan 3imtr4g reximdva
+      3mix3d noreson 3imtr4d impbid onelssi sylancr biantrurd pm5.32da biancomd
+      expl oldss elin bianbi 3bitr4g eqrdv ) AUBBCUCZUAIZBUAIZCUDIZUEZAUBUOZUVC
+      UFIZUDIZJZUVHUVCUGUHZKZUVHBUFIZUDIZJZUVHBUGUHZKZUVHUVFJZKZUVHUVDJUVHUVGJZ
+      AUVMUVSUVLKZUVTAUVKUVSUVLAUVJUVFUVHAUVICUDABCDEUIUJUKULAUWBUVRUVSAUVSUVLU
+      VRAUVSKZUVLUVQUVRUWCUVLUVQUWCUVLUVHCUCZUVCUGUHZUVQUWCUWDUVHUVCUGUWCUVHUMZ
+      UVHUPZCLUWDUVHMUWCUVHUNJZUVHUQUWFUVSUWHAUVHCURZUSZUVHUTUVHVAVBUWCUWGUVHUF
+      IZCUWCUWHUWKUWGMZUWJUVHVCZNACOJZUWKCJZUWKCLZUVSACUVNJZUWNEUVNCBVDZVENZCUV
+      HVFZUWNUWOUWPCUWKVGVHVIVJUVHCVKVLVMUWCUWHBUNJZUWNUWEUVQVQUWJAUXAUVSDPZAUW
+      NUVSUWSPZUVHBCVNVOVPUWCFUOZUVHIZUXDBIZMZFGUOZVRZUXHUVHIZUXHBIZQRVSQSVSRSV
+      SVTZUHZKZGOWAZHUOZUVHIZUXPUVCIZMZHUXHVRZUXJUXHUVCIZUXLUHZKZGOWAZUVQUVLUWC
+      UXNUYCGOUWCUXHOJZKZUXIUXJQMZUXKRMZKZUYGUXKSMZKZUXJRMZUYJKZWBZKUXTUYGUYARM
+      ZKZUYGUYASMZKZUYLUYQKZWBZKZUXNUYCUYFUXIUYNVUAUYFUXIKZUYIVUAUYKUYMVUBUYIKZ
+      UXTUYTVUCUXSHUXHVUCHGWCZKZUXQUXPBIZUXRVUEUXGUXQVUFMZFUXHUXPFHWDUXEUXQUXFV
+      UFUXDUXPUVHWEUXDUXPBWEWFZUYFUXIUYIVUDWGVUCVUDWKWHVUEUXPCBVUCUXHCUXPVUCUWN
+      UXHCJZUXHCLZVUBUWNUYIUYFUWNUXIUWCUWNUYEUXCPPZPZVUCUXHUWGJZUWGCJZVUIVUCUXJ
+      RWIZVUMVUCUXJQRVUBUYGUYHWJZQRWIZVUCWLXBWMVUMUXJRUXHUVHWNWOZNVUCUWKUWGCVUC
+      UWHUWLUVSUWHAUYEUXIUYIUWITUWMNUVSUWOAUYEUXIUYIUWTTWPVUCUWNVUMVUNKVUIVQZVU
+      LUXHUWGCWQZNWRCUXHVGZWSWTXAXCXDVUCUYPUYRUYSVUCUYGUYOVUPVUCUXHUVCUPZJZXEUY
+      OVUCUXHBUPZJZVVCVUCVVERQSXFZJZXGVUCVVEVVGVUCVVEKUXKRVVFVUBUYGUYHVVEXHVUCV
+      VDVVFUXHBVUCVVDVVFBXMZVVDOJZVUCUXAVVHVVIKVUBUXAUYIUYFUXAUXIUWCUXAUYEUXBPP
+      ZPBXIZXJXKXLWPXNXOVVBVVDUXHBCXPXQYFUXHUVCWNNXRXSXRVUBUYKKZUXTUYTVVLUXSHUX
+      HVVLVUDKZUXQVUFUXRVVMUXGVUGFUXHUXPVUHUYFUXIUYKVUDWGVVLVUDWKWHVVMUXPCBVVLU
+      XHCUXPVVLUWNVUIVUJVUBUWNUYKVUKPZVVLVUMVUNVUIVVLVUOVUMVVLUXJQRVUBUYGUYJWJZ
+      VUQVVLWLXBWMVURNVVLUWKUWGCVVLUWHUWLUVSUWHAUYEUXIUYKUWITUWMNUVSUWOAUYEUXIU
+      YKUWTTWPVVLUWNVUSVVNVUTNWRZVVAWSWTXAXCXDVVLUYRUYPUYSVVLUYGUYQVVOVVLUYAUXK
+      SVVLUXHCBVVPXAVUBUYGUYJXTYAXRYBXRVUBUYMKZUXTUYTVVQUXSHUXHVVQVUDKZUXQVUFUX
+      RVVRUXGVUGFUXHUXPVUHUYFUXIUYMVUDWGVVQVUDWKWHZVVRUXPCBVVQUXHCUXPVVQUWNVUIV
+      UJVUBUWNUYMVUKPVVQUXHUWGCVVQVUMUXHUWGMZVVQUXHUWGLZVUMVVTYCZVVQHUXHUWGVVQV
+      UDUXPUWGJZVVRUXQRWIVWCVVRUXQVUFRVVSVVRVUFRVVRVUFRMZVVGXGVVRVUFVVFJVWDVVGV
+      VRVVDVVFUXPBVVRUXAVVHVVQUXAVUDVUBUXAUYMVVJPZPUXAVVHVVIVVKYDNVVQUXHVVDUXPV
+      VQVVIVVEUXHVVDLVVQUXAVVIVWEBYENVVQUXKRWIVVEVVQUXKSRVUBUYLUYJXTZSRWIVVQYGX
+      BWMVVEUXKRUXHBWNWONVVDUXHVGWSWTYHVUFRVVFYIYJXOYKWMVWCUXQRUXPUVHWNWONXNYQV
+      VQUYEUWGOJZVWAVWBYLUWCUYEUXIUYMWGVVQUWHVWGUVSUWHAUYEUXIUYMUWITZUVHYENUXHU
+      WGYMVLUUAVVQVUMUYLVUBUYLUYJWJZVVQVUMUYLXEVVQVUMKZUYLVVGXGVWJUXJVVFJUYLVVG
+      VWJUWGVVFUXHUVHVWJUWHUWGVVFUVHXMZVVQUWHVUMVWHPUWHVWKVWGUVHXIYDNVVQVUMWKYH
+      UXJRVVFYIYJXOXNUUBUUCVVQUWKUWGCVVQUWHUWLVWHUWMNUVSUWOAUYEUXIUYMUWTTWPUUDZ
+      VVAWSWTXAXCXDVVQUYSUYPUYRVVQUYLUYQVWIVVQUYAUXKSVVQUXHCBVWLXAVWFYAXRUUHXRU
+      UEUUQUXMUYNUXIQRQSRSUXJUXKUXHUVHYNZUXHBYNYRYOUYBUYTUXTQRQSRSUXJUYAVWMUXHU
+      VCYNYRYOUUFUUGUWCUWHUXAUVQUXOYLUWJUXBGFUVHBYPVLUWCUWHUVCUNJZUVLUYDYLUWJAV
+      WNUVSAUXAUWNVWNDUWSBCUUIVLPGHUVHUVCYPVLUUJUUKUWCUVPUVQAUVFUVOUVHAUVNOJCUV
+      NLZUVFUVOLUWRAUWQVWOEUVNCUWRUULNCUVNUURUUMWTUUNYSUUOUUPYSUVHUVCYTUWAUVHUV
+      EJUVSUVRUVHUVEUVFUUSUVHBYTUUTUVAUVB $.
 
     $( The right set of an approximation is the intersection of a right set and
        the old set at the level of the approximation.  (Contributed by Scott
        Fenton, 28-Nov-2026.) $)
     rightapprox $p |- ( ph -> ( _Right ` ( A |` X ) ) =
     ( ( _Right ` A ) i^i ( _Old ` X ) ) ) $=
-      ( vb va vc cfv wcel wa wceq con0 adantr c1o c0 c2o syl ad4antlr jca vx cv
+      ( vb va vc cfv wcel wa wceq con0 adantr syl c1o c0 c2o ad4antlr jca vx cv
       cres cright cold cin cbday clts wbr bdayapprox fveq2d eleq2d wrel cdm wss
-      anbi1d csur wfun oldno nofun funrel adantl bdayon onelon sylancr bdayvald
-      3syl oldbdayim eqeltrrd onelss relssres syl2anc breq2d wi syl3anc sylbird
-      sylc ltsres wral cop ctp wrex w3o fvex brtp wel wne fveq2 eqeq12d simpllr
-      wo weq simpr rspcdva cpr nosgnn0 wf elno3 simplbi simprl 1n0 a1i necon1ai
-      eqnetrd ndmfv nodmon ontr1 mpan2d ffvelcdmd eleq1 syl5ibcom mtoi eqnetrrd
-      neqned ex ssrdv wb onsseleq mpbid simprr wn ffvelcdmda mt2d orcnd eqeltrd
-      imp sselda fvresd eqtrd ralrimiva 3mix1d sylibr 2on0 mp2and 3mix2d ltsval
-      dmresss syl2an bitrd elright sseli nsyl 3jaodan biimtrid expimpd reximdva
-      3mix3d noreson 3imtr4d impbid onelssi oldss biantrurd pm5.32da elin bitri
-      anbi2ci 3bitr4g eqrdv ) AUABCUCZUDIZBUDIZCUEIZUFZAUAUBZUUTUGIZUEIZJZUUTUV
-      EUHUIZKZUVEUVCJZUVEBUGIZUEIZJZBUVEUHUIZKZKZUVEUVAJUVEUVDJZAUVJUVKUVIKUVQA
-      UVHUVKUVIAUVGUVCUVEAUVFCUEABCDEUJUKULUPAUVKUVIUVPAUVKKZUVIUVOUVPUVSUVIUVO
-      UVSUVIUUTUVECUCZUHUIZUVOUVSUVTUVEUUTUHUVSUVEUMZUVEUNZCUOZUVTUVELUVKUWBAUV
-      KUVEUQJZUVEURUWBUVECUSZUVEUTUVEVAVGVBUVSCMJZUWCCJZUWDAUWGUVKAUVLMJZCUVLJZ
-      UWGBVCZEUVLCVDVEZNZUVSUVEUGIZUWCCUVSUVEUVKUWEAUWFVBZVFUVKUWNCJZACUVEVHZVB
-      VICUWCVJVQUVECVKVLVMUVSBUQJZUWEUWGUWAUVOVNAUWRUVKDNZUWOUWMBUVECVRVOVPUVSF
-      UBZBIZUWTUVEIZLZFGUBZVSZUXDBIZUXDUVEIZOPVTOQVTPQVTWAZUIZKZGMWBZHUBZUUTIZU
-      XLUVEIZLZHUXDVSZUXDUUTIZUXGUXHUIZKZGMWBZUVOUVIUVSUXJUXSGMUVSUXDMJZKZUXEUX
-      IUXSUXIUXFOLZUXGPLZKZUYCUXGQLZKZUXFPLZUYFKZWCZUYBUXEKZUXSOPOQPQUXFUXGUXDB
-      WDUXDUVEWDZWEUYKUYJUXSUYKUYEUXSUYGUYIUYKUYEKZUXPUXRUYMUXOHUXDUYMHGWFZKZUX
-      MUXLBIZUXNUYOUXLCBUYMUXDCUXLUYMUWGUXDCJZUXDCUOZUYKUWGUYEUYBUWGUXEUVSUWGUY
-      AUWMNNZNUYMUXDUWCCUYMUXDUWCJZUXDUWCLZUYMUXDUWCUOZUYTVUAWKZUYMHUXDUWCUYMUY
-      NUXLUWCJZUYOUXNPWGVUDUYOUYPUXNPUYOUXCUYPUXNLZFUXDUXLFHWLUXAUYPUXBUXNUWTUX
-      LBWHUWTUXLUVEWHWIZUYBUXEUYEUYNWJUYMUYNWMWNZUYOUYPPUYOUYPPLZPOQWOZJZWPUYOU
-      YPVUIJVUHVUJUYOBUNZVUIUXLBUYOUWRVUKVUIBWQZUYMUWRUYNUYKUWRUYEUYBUWRUXEUVSU
-      WRUYAUWSNNZNZNUWRVULVUKMJZBWRWSZRUYMUYNUXLVUKJZUYMUYNUXDVUKJZVUQUYMUXFPWG
-      VURUYMUXFOPUYKUYCUYDWTZOPWGUYMXAXBXDVURUXFPUXDBXEXCRUYMUWRVUOUYNVURKVUQVN
-      VUNBXFUXLUXDVUKXGVGXHYFXIUYPPVUIXJXKXLXNXMVUDUXNPUXLUVEXEXCRXOXPUYMUYAUWC
-      MJZVUBVUCXQUVSUYAUXEUYEWJUYMUWEVUTUVKUWEAUYAUXEUYEUWFSZUVEXFRUXDUWCXRVLXS
-      UYMUYTUYDUYKUYCUYDXTZUYMUYTUYDYAUYMUYTKZUYDVUJWPVVCUXGVUIJUYDVUJUYMUWCVUI
-      UXDUVEUYMUWEUWCVUIUVEWQZVVAUWEVVDVUTUVEWRWSRYBUXGPVUIXJXKXLXOYCYDUYMUWNUW
-      CCUYMUVEVVAVFUVKUWPAUYAUXEUYEUWQSVIYEZCUXDVJZVQYGYHVUGYIYJUYMUXQOLZUYDKZV
-      VGUYFKZUXQPLZUYFKZWCZUXRUYMVVHVVIVVKUYMVVGUYDUYMUXQUXFOUYMUXDCBVVEYHVUSYI
-      VVBTYKOPOQPQUXQUXGUXDUUTWDUYLWEZYLTUYKUYGKZUXPUXRVVNUXOHUXDVVNUYNKZUXMUYP
-      UXNVVOUXLCBVVNUXDCUXLVVNUWGUYQUYRUYKUWGUYGUYSNZVVNUYTUWHUYQVVNUXGPWGZUYTV
-      VNUXGQPUYKUYCUYFXTZQPWGZVVNYMXBXDUYTUXGPUXDUVEXEXCZRVVNUWNUWCCVVNUVEUVKUW
-      EAUYAUXEUYGUWFSVFUVKUWPAUYAUXEUYGUWQSVIVVNUWGUYTUWHKUYQVNZVVPUXDUWCCXGZRY
-      NZVVFVQYGYHVVOUXCVUEFUXDUXLVUFUYBUXEUYGUYNWJVVNUYNWMWNYIYJVVNVVLUXRVVNVVI
-      VVHVVKVVNVVGUYFVVNUXQUXFOVVNUXDCBVWCYHUYKUYCUYFWTYIVVRTYOVVMYLTUYKUYIKZUX
-      PUXRVWDUXOHUXDVWDUYNKZUXMUYPUXNVWEUXLCBVWDUXDCUXLVWDUWGUYQUYRUYKUWGUYIUYS
-      NZVWDUYTUWHUYQVWDVVQUYTVWDUXGQPUYKUYHUYFXTZVVSVWDYMXBXDVVTRVWDUWNUWCCVWDU
-      VEUVKUWEAUYAUXEUYIUWFSVFUVKUWPAUYAUXEUYIUWQSVIVWDUWGVWAVWFVWBRYNVVFVQYGYH
-      VWEUXCVUEFUXDUXLVUFUYBUXEUYIUYNWJVWDUYNWMWNYIYJVWDVVLUXRVWDVVKVVHVVIVWDVV
-      JUYFVWDUXDUUTUNZJZYAVVJVWDVURVWIVWDVURUYHUYKUYHUYFWTVWDVURUYHYAVWDVURKZUY
-      HVUJWPVWJUXFVUIJUYHVUJVWDVUKVUIUXDBVWDUWRVULUYKUWRUYIVUMNVUPRYBUXFPVUIXJX
-      KXLXOYCVWHVUKUXDBCYQUUAUUBUXDUUTXERVWGTUUGVVMYLTUUCXOUUDUUEUUFAUWRUWEUVOU
-      XKXQUVKDUWFGFBUVEYPYRAUUTUQJZUWEUVIUXTXQUVKAUWRUWGVWKDUWLBCUUHVLUWFGHUUTU
-      VEYPYRUUIUUJUVSUVNUVOAUVCUVMUVEAUWICUVLUOZUVCUVMUOUWKAUWJVWLEUVLCUWKUUKRC
-      UVLUULVEYGUUMYSUUNYSUVEUUTYTUVRUVEUVBJZUVKKUVQUVEUVBUVCUUOVWMUVPUVKUVEBYT
-      UUQUUPUURUUS $.
+      anbi1d csur wfun oldno funrel 3syl adantl bdayon onelon sylancr oldbdayim
+      nofun bdayval eqeltrrd onelss sylc relssres syl2anc breq2d ltsres syl3anc
+      wi sylbird wral cop ctp wrex w3o fvex brtp wel wo wne weq eqeq12d simpllr
+      fveq2 simpr rspcdva cpr nosgnn0 wf elno3 simplbi simprl 1n0 eqnetrd ndmfv
+      a1i necon1ai nodmon ontr1 mpan2d imp ffvelcdmd eleq1 mtoi neqned eqnetrrd
+      syl5ibcom ex ssrdv wb onsseleq mpbid simprr ffvelcdmda mt2d orcnd eqeltrd
+      wn sselda fvresd eqtrd ralrimiva 3mix1d sylibr 2on0 mp2and 3mix2d dmresss
+      ltsval syl2an bitrd elright nsyl 3mix3d 3jaodan biimtrid expimpd reximdva
+      sseli noreson 3imtr4d onelssi oldss biantrurd pm5.32da elin anbi2ci bitri
+      impbid 3bitr4g eqrdv ) AUABCUCZUDIZBUDIZCUEIZUFZAUAUBZUUTUGIZUEIZJZUUTUVE
+      UHUIZKZUVEUVCJZUVEBUGIZUEIZJZBUVEUHUIZKZKZUVEUVAJUVEUVDJZAUVJUVKUVIKUVQAU
+      VHUVKUVIAUVGUVCUVEAUVFCUEABCDEUJUKULUPAUVKUVIUVPAUVKKZUVIUVOUVPUVSUVIUVOU
+      VSUVIUUTUVECUCZUHUIZUVOUVSUVTUVEUUTUHUVSUVEUMZUVEUNZCUOZUVTUVELUVKUWBAUVK
+      UVEUQJZUVEURUWBUVECUSZUVEVGUVEUTVAVBUVSCMJZUWCCJZUWDAUWGUVKAUVLMJZCUVLJZU
+      WGBVCZEUVLCVDVEZNZUVSUVEUGIZUWCCUVSUWEUWNUWCLZUVKUWEAUWFVBZUVEVHZOUVKUWNC
+      JZACUVEVFZVBVICUWCVJVKUVECVLVMVNUVSBUQJZUWEUWGUWAUVOVQAUWTUVKDNZUWPUWMBUV
+      ECVOVPVRUVSFUBZBIZUXBUVEIZLZFGUBZVSZUXFBIZUXFUVEIZPQVTPRVTQRVTWAZUIZKZGMW
+      BZHUBZUUTIZUXNUVEIZLZHUXFVSZUXFUUTIZUXIUXJUIZKZGMWBZUVOUVIUVSUXLUYAGMUVSU
+      XFMJZKZUXGUXKUYAUXKUXHPLZUXIQLZKZUYEUXIRLZKZUXHQLZUYHKZWCZUYDUXGKZUYAPQPR
+      QRUXHUXIUXFBWDUXFUVEWDZWEUYMUYLUYAUYMUYGUYAUYIUYKUYMUYGKZUXRUXTUYOUXQHUXF
+      UYOHGWFZKZUXOUXNBIZUXPUYQUXNCBUYOUXFCUXNUYOUWGUXFCJZUXFCUOZUYMUWGUYGUYDUW
+      GUXGUVSUWGUYCUWMNNZNUYOUXFUWCCUYOUXFUWCJZUXFUWCLZUYOUXFUWCUOZVUBVUCWGZUYO
+      HUXFUWCUYOUYPUXNUWCJZUYQUXPQWHVUFUYQUYRUXPQUYQUXEUYRUXPLZFUXFUXNFHWIUXCUY
+      RUXDUXPUXBUXNBWLUXBUXNUVEWLWJZUYDUXGUYGUYPWKUYOUYPWMWNZUYQUYRQUYQUYRQLZQP
+      RWOZJZWPUYQUYRVUKJVUJVULUYQBUNZVUKUXNBUYQUWTVUMVUKBWQZUYOUWTUYPUYMUWTUYGU
+      YDUWTUXGUVSUWTUYCUXANNZNZNUWTVUNVUMMJZBWRWSZOUYOUYPUXNVUMJZUYOUYPUXFVUMJZ
+      VUSUYOUXHQWHVUTUYOUXHPQUYMUYEUYFWTZPQWHUYOXAXDXBVUTUXHQUXFBXCXEOUYOUWTVUQ
+      UYPVUTKVUSVQVUPBXFUXNUXFVUMXGVAXHXIXJUYRQVUKXKXOXLXMXNVUFUXPQUXNUVEXCXEOX
+      PXQUYOUYCUWCMJZVUDVUEXRUVSUYCUXGUYGWKUYOUWEVVBUVKUWEAUYCUXGUYGUWFSZUVEXFO
+      UXFUWCXSVMXTUYOVUBUYFUYMUYEUYFYAZUYOVUBUYFYFUYOVUBKZUYFVULWPVVEUXIVUKJUYF
+      VULUYOUWCVUKUXFUVEUYOUWEUWCVUKUVEWQZVVCUWEVVFVVBUVEWRWSOYBUXIQVUKXKXOXLXP
+      YCYDUYOUWNUWCCUYOUWEUWOVVCUWQOUVKUWRAUYCUXGUYGUWSSVIYEZCUXFVJZVKYGYHVUIYI
+      YJUYOUXSPLZUYFKZVVIUYHKZUXSQLZUYHKZWCZUXTUYOVVJVVKVVMUYOVVIUYFUYOUXSUXHPU
+      YOUXFCBVVGYHVVAYIVVDTYKPQPRQRUXSUXIUXFUUTWDUYNWEZYLTUYMUYIKZUXRUXTVVPUXQH
+      UXFVVPUYPKZUXOUYRUXPVVQUXNCBVVPUXFCUXNVVPUWGUYSUYTUYMUWGUYIVUANZVVPVUBUWH
+      UYSVVPUXIQWHZVUBVVPUXIRQUYMUYEUYHYAZRQWHZVVPYMXDXBVUBUXIQUXFUVEXCXEZOVVPU
+      WNUWCCVVPUWEUWOUVKUWEAUYCUXGUYIUWFSUWQOUVKUWRAUYCUXGUYIUWSSVIVVPUWGVUBUWH
+      KUYSVQZVVRUXFUWCCXGZOYNZVVHVKYGYHVVQUXEVUGFUXFUXNVUHUYDUXGUYIUYPWKVVPUYPW
+      MWNYIYJVVPVVNUXTVVPVVKVVJVVMVVPVVIUYHVVPUXSUXHPVVPUXFCBVWEYHUYMUYEUYHWTYI
+      VVTTYOVVOYLTUYMUYKKZUXRUXTVWFUXQHUXFVWFUYPKZUXOUYRUXPVWGUXNCBVWFUXFCUXNVW
+      FUWGUYSUYTUYMUWGUYKVUANZVWFVUBUWHUYSVWFVVSVUBVWFUXIRQUYMUYJUYHYAZVWAVWFYM
+      XDXBVWBOVWFUWNUWCCVWFUWEUWOUVKUWEAUYCUXGUYKUWFSUWQOUVKUWRAUYCUXGUYKUWSSVI
+      VWFUWGVWCVWHVWDOYNVVHVKYGYHVWGUXEVUGFUXFUXNVUHUYDUXGUYKUYPWKVWFUYPWMWNYIY
+      JVWFVVNUXTVWFVVMVVJVVKVWFVVLUYHVWFUXFUUTUNZJZYFVVLVWFVUTVWKVWFVUTUYJUYMUY
+      JUYHWTVWFVUTUYJYFVWFVUTKZUYJVULWPVWLUXHVUKJUYJVULVWFVUMVUKUXFBVWFUWTVUNUY
+      MUWTUYKVUONVUROYBUXHQVUKXKXOXLXPYCVWJVUMUXFBCYPUUGUUAUXFUUTXCOVWITUUBVVOY
+      LTUUCXPUUDUUEUUFAUWTUWEUVOUXMXRUVKDUWFGFBUVEYQYRAUUTUQJZUWEUVIUYBXRUVKAUW
+      TUWGVWMDUWLBCUUHVMUWFGHUUTUVEYQYRUUIUUQUVSUVNUVOAUVCUVMUVEAUWICUVLUOZUVCU
+      VMUOUWKAUWJVWNEUVLCUWKUUJOCUVLUUKVEYGUULYSUUMYSUVEUUTYTUVRUVEUVBJZUVKKUVQ
+      UVEUVBUVCUUNVWOUVPUVKUVEBYTUUOUUPUURUUS $.
 
     $( A cut restricted to old sets yields an approximation.  (Contributed by
        Scott Fenton, 28-Nov-2026.) $)
@@ -434836,6 +434909,7 @@ $)
        from [Gonshor] p. 41.  (Contributed by Scott Fenton, 27-Nov-2026.) $)
     elons4 $p |- ( A e. On_s <-> ( A e. No /\ ran A C_ { 2o } ) ) $=
       ( vx va wcel csur c2o wss wa cbday cfv syl wceq adantr wbr syl2anc c0 c1o
+<<<<<<< HEAD
       con0 wo fveq2 cons crn csn onno wfn wral cdm nofun funfnd bdayvald fneq2d
       cv wfun mpbird simpr cres cold clts bdayon oneli noreson syl2an cin dmres
       inss1 a1i eqtrdi eqeltrrdi ontr2 eqeltrid eqeltrd oldbday sylancr onssbnd
@@ -434897,6 +434971,47 @@ $)
       XPYBXOXNCGZHYAXOYCOAXNWPCVMVNYBYCHIZVOZYCHOZXNJLZYBYEAWPJXNAXBWPJMXKWPVPP
       VRYGYAYEAWNYDBXNBEVSWMYCHWLXNCQRVTWAWBYDYFYCHWCWDWEWHXOHXNWQWFWIWEWGEWPWS
       WQWJSWQWKVK $.
+=======
+      con0 wo fveq2 cons crn csn onno wfn cv wral cdm wfun nofun funfnd bdayval
+      fneq2d mpbird simpr cres cold bdayon oneli noreson syl2an cin dmres inss1
+      clts wi eqtrdi eqeltrrdi ontr2 mp2and eqeltrid eqeltrd wb oldbday sylancr
+      a1i onssbnd syldan nogtapprox fvex sylibr ralrimiva fnfvrnss cright cleft
+      elsn jca cdif oldno adantl mpbid ad2antrr 3eltr3d wne crab cop ctp wn w3o
+      cint wrex neeq12d word eloni ordirr ndmfv 3syl cpr nosgnn0 wf elno3 sylib
+      simplll simpld ffvelcdmd eleq1 syl5ibrcom neqned eqnetrd rspcedvdw nfrab1
+      mtoi nfcv nffv nfne onminsb simpllr elrabd intss1 onintrab2 fvelrn sseldd
+      nfint elsnd neeqtrd neneqd nofv 3orel3 sylc ex orcomd 2oex 3orass biantru
+      brtp eqid 2on0 neii intnan biorfi 3bitrri 3bitri breqtrrd ltsval2 pm4.71d
+      andir mpdan elleft bitr4di eqrdv difeq1d olddifl 3eqtr3g imdistani impbii
+      difid elons ) AUADZAEDZAUBZFUCZGZHZUVHUVIUVLAUDZUVHAAIJZUEZBUFZAJZUVKDZBU
+      VOUGUVLUVHUVPAAUHZUEUVHAUVHUVIAUIZUVNAUJZKUKUVHUVOUVTAUVHUVIUVOUVTLZUVNAU
+      LZKUMUNUVHUVSBUVOUVHUVQUVODZHZUVRFLUVSUWFAUVQUVHUVIUWEUVNMUVHUWEUOZUVHUWE
+      AUVQUPZUVOUQJZDZUWHAVENUWFUWJUWHIJZUVODZUWFUWKUWHUHZUVOUWFUWHEDZUWKUWMLUV
+      HUVIUVQRDUWNUWEUVNUVOUVQAURZUSAUVQUTVAZUWHULKZUWFUWMUVQUVTVBZUVOAUVQVCZUW
+      FUWRUVQGZUWEUWRUVODZUWTUWFUVQUVTVDVPUWGUWFUWRRDUVORDZUWTUWEHUXAVFUWFUWRUW
+      KRUWFUWKUWMUWRUWQUWSVGUWHURVHUXBUWFUWOVPUWRUVQUVOVIOVJVKVLUWFUXBUWNUWJUWL
+      VMUWOUWPUVOUWHVNVOUNAUWHVQVRVSUVRFUVQAVTWFWAWBBUVOUVKAWCOWGUVMUVIAWDJZPLZ
+      HUVHUVIUVLUXDUVIUVLUXDUVMUWIAWEJZWHUXEUXEWHUXCPUVMUWIUXEUXEUVMBUWIUXEUVMU
+      VQUWIDZUXFUVQAVENZHUVQUXEDUVMUXFUXGUVMUXFUXGUVMUXFHZUVQUHZUVTDZUXGUXHUVQI
+      JZUVOUXIUVTUXHUXFUXKUVODZUVMUXFUOUXHUXBUVQEDZUXFUXLVMUWOUXFUXMUVMUVQUVOWI
+      WJZUVOUVQVNVOWKUXHUXMUXKUXILZUXNUVQULKZUVIUWCUVLUXFUWDWLZWMUXHUXJHZUXGCUF
+      ZUVQJZUXSAJZWNZCRWOZWTZUVQJZUYDAJZQPWPQFWPPFWPWQZNZUXRUYEFUYFUYGUXRUYEQLZ
+      UYEPLZSZUYEFUYGNZUXRUYJUYIUXRUYEFLZWRUYJUYIUYMWSZUYJUYISUXRUYEFUXRUYEUYFF
+      UXRUYBCRXAZUYEUYFWNZUXRUYBUXIUVQJZUXIAJZWNZCUXIRUXSUXILUXTUYQUYAUYRUXSUXI
+      UVQTUXSUXIATXBZUXRUXIUXKRUXHUXOUXJUXPMUVQURVHZUXRUYQPUYRUXRUXIXCZUXIUXIDW
+      RUYQPLUXRUXIRDVUBVUAUXIXDKUXIXEUXIUVQXFXGUXRPUYRUXRPUYRLZPQFXHZDZXIUXRVUE
+      VUCUYRVUDDUXRUVTVUDUXIAUXRUVTVUDAXJZUVTRDZUXRUVIVUFVUGHUVIUVLUXFUXJXMZAXK
+      XLXNUXHUXJUOZXOPUYRVUDXPXQYBXRXSZXTZUYBUYPCCUYEUYFCUYDUVQCUVQYCCUYCUYBCRY
+      AYMZYDCUYDACAYCVULYDYEUXSUYDLUXTUYEUYAUYFUXSUYDUVQTUXSUYDATXBYFKUXRUYFFUX
+      RUVJUVKUYFUVIUVLUXFUXJYGUXRUWAUYDUVTDZUYFUVJDUXRUVIUWAVUHUWBKUXRUYDUXIGZU
+      XJVUMUXRUXIUYCDVUNUXRUYBUYSCUXIRUYTVUAVUJYHUXIUYCYIKVUIUXRUYDRDZVUGVUNUXJ
+      HVUMVFUXRUYOVUOVUKUYBCYJXLUXRUVTUVORUXHUWCUXJUXQMUWOVHUYDUXIUVTVIOVJUYDAY
+      KOYLYNZYOYPUXRUXMUYNUXHUXMUXJUXNMZUVQUYDYQKUYJUYIUYMYRYSUUAUYLUYIFPLZHZUY
+      IFFLZHZUYJVUTHZWSVUSVVAVVBSZSZUYKQPQFPFUYEFUYDUVQVTUUBUUEVUSVVAVVBUUCUYKU
+      YKVUTHVVCVVDVUTUYKFUUFUUDUYIUYJVUTUUPVUSVVCVURUYIFPUUGUUHUUIUUJUUKUULWAVU
+      PUUMUXRUXMUVIUXGUYHVMVUQVUHUVQACUUNOUNUUQYTUUOUVQAUURUUSUUTUVAAUVBUXEUVFU
+      VCYTUVDAUVGWAUVE $.
+>>>>>>> origin/develop
   $}
 
 $(
@@ -615363,7 +615478,7 @@ $( *** ax-gen required *** $)
     $( A quantified form of ~ mpi .  See also ~ barbara , ~ bj-ala1i ,
        ~ bj-almp .  (Contributed by BJ, 19-Mar-2026.) $)
     bj-almpi $p |- A. x ( ph -> ps ) $=
-      ( wi wal pm2.04 alimi ax-mp bj-almp ) ABGZCDACBGGZDHCMGZDHENODACBIJKFL $.
+      ( wi pm2.04 bj-alimii bj-almp ) ABGZCDCKGACBGGDACBHEIFJ $.
   $}
 
   ${
@@ -615372,12 +615487,11 @@ $( *** ax-gen required *** $)
     $( A partially quantified form of ~ mpi similar to ~ bj-almpi .
        (Contributed by BJ, 19-Mar-2026.) $)
     bj-almpig $p |- A. x ( ph -> ps ) $=
-      ( wi ax-gen bj-almpi ) ABCDACBGGDEHFI $.
+      ( wi com12 bj-alimii ) ABGCDACBEHFI $.
   $}
 
-  $( Syllogism under the universal quantifier, in the curried form appearing as
-     Theorem *10.3 of [WhiteheadRussell] p. 145.  See ~ alsyl for the uncurried
-     form.  (Contributed by BJ, 28-Mar-2026.) $)
+  $( Syllogism under the universal quantifier, in curried form.  See ~ alsyl
+     for the uncurried form.  (Contributed by BJ, 28-Mar-2026.) $)
   bj-alsyl $p |- ( A. x ( ph -> ps ) ->
                                 ( A. x ( ps -> ch ) -> A. x ( ph -> ch ) ) ) $=
     ( wi imim1 al2imi ) ABEBCEACEDABCFG $.
@@ -615416,7 +615530,7 @@ $( *** ax-gen required *** $)
        substituted for ` ps ` and ` ch ` substituted for ` th ` , giving a form
        closer to ~ alrimd .  (Contributed by BJ, 25-Dec-2023.) $)
     bj-alrimd $p |- ( ph -> ( ch -> A. x ta ) ) $=
-      ( wal wi sylg bj-alrimg sylc ) ACDFJKDEKZFJCEFJKHABOFGILCDEFMN $.
+      ( wal bj-alimdh syld ) ACDFJEFJHABDEFGIKL $.
   $}
 
   ${
@@ -615424,14 +615538,15 @@ $( *** ax-gen required *** $)
     $( Add an antecedent in an existentially quantified formula.  Inference
        associated with ~ exa1 .  (Contributed by BJ, 6-Oct-2018.) $)
     bj-exa1i $p |- E. x ( ps -> ph ) $=
-      ( wex wi exa1 ax-mp ) ACEBAFCEDABCGH $.
+      ( wi ax-1 eximii ) ABAECDABFG $.
   $}
 
-  $( Closed form of ~ alanimi .  (Contributed by BJ, 6-May-2019.) $)
+  $( Closed form of ~ alanimi .  Its proof uses ~ 19.26 , which is itself
+     proved from ~ alimi and ~ alanimi : proving ~ alanimi from the present
+     theorem instead would be longer.  (Contributed by BJ, 6-May-2019.) $)
   bj-alanim $p |- ( A. x ( ( ph /\ ps ) -> ch ) ->
                                      ( ( A. x ph /\ A. x ps ) -> A. x ch ) ) $=
-    ( wa wi wal pm3.3 alimi al2im syl impd ) ABECFZDGZADGZBDGZCDGZNABCFFZDGOPQF
-    FMRDABCHIABCDJKL $.
+    ( wal wa wi 19.26 alim biimtrrid ) ADEBDEFABFZDEKCGDECDEABDHKCDIJ $.
 
   $( Closed form of ~ 2albii .  (Contributed by BJ, 6-May-2019.) $)
   bj-2albi $p |- ( A. x A. y ( ph <-> ps ) ->
@@ -615440,9 +615555,10 @@ $( *** ax-gen required *** $)
 
   ${
     bj-notalbii.1 $e |- ( ph <-> ps ) $.
-    $( Equivalence of universal quantification of negation of equivalent
-       formulas.  Shortens ~ ab0 (103>94), ~ ballotlem2 (2655>2648), ~ bnj1143
-       (522>519), ~ hausdiag (2119>2104).  (Contributed by BJ, 17-Jul-2021.) $)
+    $( Equivalence of the universal quantifications of the negations of
+       equivalent formulas.  Shortens ~ ballotlem2 (2586>2582), ~ hausdiag
+       (2036>2023), ~ bnj1143 (180>177 steps, same size).  (Contributed by BJ,
+       17-Jul-2021.) $)
     bj-notalbii $p |- ( A. x -. ph <-> A. x -. ps ) $=
       ( wn notbii albii ) AEBECABDFG $.
   $}
@@ -615460,8 +615576,7 @@ $( *** ax-gen required *** $)
   $( Closed form of ~ 3exbii .  (Contributed by BJ, 6-May-2019.) $)
   bj-3exbi $p |- ( A. x A. y A. z ( ph <-> ps ) ->
                                ( E. x E. y E. z ph <-> E. x E. y E. z ps ) ) $=
-    ( wb wal wex exbi 2alimi bj-2exbi syl ) ABFEGZDGCGAEHZBEHZFZDGCGNDHCHODHCHF
-    MPCDABEIJNOCDKL $.
+    ( wb wal wex bj-2exbi alexbii ) ABFEGDGAEHDHBEHDHCABDEIJ $.
 
   $( Dual statement of ~ sylgt .  Closed form of ~ bj-sylge .  (Contributed by
      BJ, 2-May-2019.) $)
@@ -615480,8 +615595,8 @@ $( *** ax-gen required *** $)
      nonfreeness of ` x ` in ` ph ` , so the theorem means that under a
      nonfreeness condition in a consequent, one can deduce from the universally
      quantified implication an implication where the antecedent is
-     existentially quantified.  Dual of ~ bj-alrimg .  (Contributed by BJ,
-     9-Dec-2023.) $)
+     existentially quantified.  It is ~ bj-sylget with antecedents swapped.
+     Dual of ~ bj-alrimg .  (Contributed by BJ, 9-Dec-2023.) $)
   bj-exlimg $p |-
          ( ( E. x ph -> ps ) -> ( A. x ( ch -> ph ) -> ( E. x ch -> ps ) ) ) $=
     ( wi wal wex bj-sylget com12 ) CAEDFADGBECDGBEABCDHI $.
@@ -615490,8 +615605,8 @@ $( *** ax-gen required *** $)
     bj-sylge.nf $e |- ( E. x ph -> ps ) $.
     bj-sylge.maj $e |- ( ch -> ph ) $.
     $( Dual statement of ~ sylg (the final "e" in the label stands for
-       "existential (version of ~ sylg )".  Variant of ~ exlimih .
-       (Contributed by BJ, 25-Dec-2023.) $)
+       "existential").  Variant of ~ exlimih .  (Contributed by BJ,
+       25-Dec-2023.) $)
     bj-sylge $p |- ( E. x ch -> ps ) $=
       ( wex eximi syl ) CDGADGBCADFHEI $.
   $}
@@ -615504,10 +615619,10 @@ $( *** ax-gen required *** $)
        substituted for ` ps ` and ` th ` substituted for ` ta ` , giving a form
        closer to ~ exlimd .  (Contributed by BJ, 25-Dec-2023.) $)
     bj-exlimd $p |- ( ph -> ( E. x ch -> ta ) ) $=
-      ( wex wi wal sylg bj-exlimg sylc ) ADFJEKCDKZFLCFJEKHABPFGIMDECFNO $.
+      ( wex wal wi aleximi syl syld ) ACFJZDFJZEABFKPQLGBCDFIMNHO $.
   $}
 
-  $( A weak from of nonfreeness in either an antecedent or a consequent implies
+  $( A weak form of nonfreeness in either an antecedent or a consequent implies
      that a universally quantified implication is equivalent to the associated
      implication where the antecedent is existentially quantified and the
      consequent is universally quantified.  The forward implication always
@@ -615522,15 +615637,17 @@ $( *** ax-gen required *** $)
 
   $( Theorem 19.22 of [Margaris] p. 90.  (Contributed by NM, 10-Jan-1993.)
      (Proof shortened by Wolf Lammen, 4-Jul-2014.)  Prove it directly from
-     ~ alim to allow use in ~ bj-alexim .  (Revised by BJ, 9-Dec-2023.)
+     ~ alim to allow use in ~ bj-alexim (although the overall proof would be
+     longer).  (Revised by BJ, 9-Dec-2023.)
      (Proof modification is discouraged.)  (New usage is discouraged.) $)
   bj-exim $p |- ( A. x ( ph -> ps ) -> ( E. x ph -> E. x ps ) ) $=
-    ( wi wal wn wex con3 alimi alim 3syl df-ex 3imtr4g ) ABDZCEZAFZCEZFZBFZCEZF
-    ZACGBCGOSPDZCETQDRUADNUBCABHISPCJTQHKACLBCLM $.
+    ( wi wal wn wex con3 alimi alim syl con3d df-ex 3imtr4g ) ABDZCEZAFZCEZFBFZ
+    CEZFACGBCGPTRPSQDZCETRDOUACABHISQCJKLACMBCMN $.
 
-  $( Closed form of ~ aleximi .  Note: this proof is shorter, so ~ aleximi
-     could be deduced from it ( ~ exim would have to be proved first, see
-     ~ bj-exim ).  (Contributed by BJ, 8-Nov-2021.) $)
+  $( Closed form of ~ aleximi .  Its proof is shorter than that of ~ aleximi ,
+     but deducing ~ aleximi from it would require a direct proof of ~ exim (see
+     ~ bj-exim ) and would be longer overall.  (Contributed by BJ,
+     8-Nov-2021.) $)
   bj-alexim $p |-
     ( A. x ( ph -> ( ps -> ch ) ) -> ( A. x ph -> ( E. x ps -> E. x ch ) ) ) $=
     ( wi wal wex alim exim syl6 ) ABCEZEDFADFKDFBDGCDGEAKDHBCDIJ $.
@@ -615538,7 +615655,8 @@ $( *** ax-gen required *** $)
   ${
     bj-aleximiALT.1 $e |- ( ph -> ( ps -> ch ) ) $.
     $( Alternate proof of ~ aleximi from ~ exim , which is sometimes used as an
-       axiom in instuitionistic modal logic.  (Contributed by BJ, 9-Dec-2023.)
+       axiom in intuitionistic modal logic.  Also provable as ~ mpg
+       ( ~ bj-alexim ).  (Contributed by BJ, 9-Dec-2023.)
        (Proof modification is discouraged.)  (New usage is discouraged.) $)
     bj-aleximiALT $p |- ( A. x ph -> ( E. x ps -> E. x ch ) ) $=
       ( wal wi wex alimi exim syl ) ADFBCGZDFBDHCDHGALDEIBCDJK $.
@@ -615566,7 +615684,7 @@ $( *** ax-gen required *** $)
      This and the following theorems are the general instances of already
      proved theorems.  They could be moved to the main part, before ~ ax-5 .  I
      propose to move to the main part: ~ bj-exalim , ~ bj-exalimi ,
-     ~ bj-eximcom ~ bj-exalims , ~ bj-exalimsi , ~ bj-ax12i , ~ bj-ax12wlem ,
+     ~ bj-eximcom , ~ bj-exalims , ~ bj-exalimsi , ~ bj-ax12i , ~ bj-ax12wlem ,
      ~ bj-ax12w .  A new label is needed for ~ bj-ax12i and label suggestions
      are welcome for the others.  I also propose to change ` -. A. x -. ` to
      ` E. x ` in ~ speimfw and ~ spimfw (other spim* theorems use ` E. x ` and
@@ -615574,8 +615692,8 @@ $( *** ax-gen required *** $)
      8-Nov-2021.) $)
   bj-exalim $p |- ( A. x ( ph -> ( ps -> ch ) ) ->
                                    ( E. x ph -> ( A. x ps -> E. x ch ) ) ) $=
-    ( wi wal wex pm2.04 alimi bj-alexim 3syl ) ABCEEZDFBACEEZDFBDFZADGZCDGZEEON
-    PEELMDABCHIBACDJNOPHK $.
+    ( wi wal wex pm2.04 alimi bj-alexim syl com23 ) ABCEEZDFZBDFZADGZCDGZNBACEE
+    ZDFOPQEEMRDABCHIBACDJKL $.
 
   ${
     bj-exalimi.1 $e |- ( ph -> ( ps -> ch ) ) $.
@@ -615589,10 +615707,10 @@ $( *** ax-gen required *** $)
   $}
 
   $( A commuted form of ~ exim which is sometimes posited as an axiom in
-     instuitionistic modal logic.  Forward implication of ~ 19.35 .  Its
+     intuitionistic modal logic.  Forward implication of ~ 19.35 .  Its
      converse is not intuitionistic.  (Contributed by BJ, 9-Dec-2023.) $)
   bj-eximcom $p |- ( E. x ( ph -> ps ) -> ( A. x ph -> E. x ps ) ) $=
-    ( wal wi wex pm2.27 aleximi com12 ) ACDABEZCFBCFAJBCABGHI $.
+    ( wi id bj-exalimi ) ABDZABCGEF $.
 
   ${
     bj-exalims.1 $e |- ( E. x ph -> ( -. ch -> A. x -. ch ) ) $.
@@ -615628,8 +615746,8 @@ $( *** ax-gen required *** $)
     $( A lemma used to prove a weak form of the axiom of substitution.  A
        generalization of ~ bj-ax12i .  (Contributed by BJ, 19-Dec-2020.) $)
     bj-ax12ig $p |- ( ph -> ( ps -> A. x ( ph -> ps ) ) ) $=
-      ( wi wal wa pm5.32i imp biimprcd sylg sylbi ex ) ABABGZDHZABIACIZQABCEJRC
-      PDACCDHFKABCELMNO $.
+      ( wal wi biimpd syld biimprcd alimi syl6 ) ABCDGZABHZDGABCNABCEIFJCODABCE
+      KLM $.
   $}
 
   ${
@@ -615653,7 +615771,7 @@ $( *** ax-gen required *** $)
   $( A universal specification result: if ` ph ` is true for all values of
      ` x ` and implies ` ps ` for at least one value, and if furthermore ` x `
      is ` E. ` -weakly nonfree in ` ps ` , then ` ps ` follows.  An
-     intermediate result on the way to prove ~ 19.36i , ~ bj-19.36im ,
+     intermediate result on the way to proving ~ 19.36i , ~ bj-19.36im ,
      ~ 19.36imv , ~ spimfw ...  (Contributed by BJ, 3-Apr-2026.)  Proof should
      not use ~ 19.35 .  (Proof modification is discouraged.) $)
   bj-spimnfe $p |- ( ( E. x ps -> ps ) ->
@@ -615707,9 +615825,37 @@ $( *** ax-gen required *** $)
        will prove Hypothesis bj-cbvalimd0.denote.  When ~ ax6ev is not
        available but only its universal closure is, then ~ bj-cbvalimd or
        ~ bj-cbvalimdv should be used (see ~ bj-cbvalimdlem , ~ bj-cbval ).
+       This theorem is a special case of ~ bj-cbvalimd (Hypotheses
+       bj-cbvalimd0.nf1 and bj-cbvalimd0.denote imply Hypothesis
+       bj-cbvalimd.denote by ~ sylg ), but its proof is more direct:
+       specialization by ~ bj-spim followed by generalization by ~ bj-alrimd .
        (Contributed by BJ, 4-Apr-2026.) $)
     bj-cbvalimd0 $p |- ( ph -> ( A. x ch -> A. y th ) ) $=
       ( wal hbald bj-spim bj-alrimd ) AACEMZQDFHACFEGINABCDEGJKLOP $.
+    $( $j usage 'bj-cbvalimd0' avoids 'ax-5' 'ax-6' 'ax-7' 'ax-10' 'ax-12'; $)
+  $}
+
+  ${
+    bj-cbveximd0.nf0 $e |- ( ph -> A. x ph ) $.
+    bj-cbveximd0.nf1 $e |- ( ph -> A. y ph ) $.
+    bj-cbveximd0.nfch $e |- ( ph -> ( ch -> A. y ch ) ) $.
+    bj-cbveximd0.nfth $e |- ( ph -> ( E. x th -> th ) ) $.
+    bj-cbveximd0.denote $e |- ( ph -> E. y ps ) $.
+    bj-cbveximd0.maj $e |- ( ( ph /\ ps ) -> ( ch -> th ) ) $.
+    $( A lemma for alpha-renaming of variables bound by an existential
+       quantifier.  In applications, ` x = y ` will be substituted for ` ps `
+       and ~ ax6evr will prove Hypothesis bj-cbveximd0.denote.  When ~ ax6evr
+       is not available but only its universal closure is, then ~ bj-cbveximd
+       or ~ bj-cbveximdv should be used (see ~ bj-cbveximdlem , ~ bj-cbvex ).
+       This theorem is a special case of ~ bj-cbveximd (Hypotheses
+       bj-cbveximd0.nf0 and bj-cbveximd0.denote imply Hypothesis
+       bj-cbveximd.denote by ~ sylg ), but its proof is more direct:
+       existential generalization by ~ bj-spime followed by existential
+       elimination by ~ bj-exlimd .  (Contributed by BJ, 18-Nov-2026.) $)
+    bj-cbveximd0 $p |- ( ph -> ( E. x ch -> E. y th ) ) $=
+      ( wex excomim eximdh syl5 bj-spime bj-exlimd ) AACDFMZSEGSEMDEMZFMASDEFNA
+      TDFHJOPABCDFHIKLQR $.
+    $( $j usage 'bj-cbveximd0' avoids 'ax-5' 'ax-6' 'ax-7' 'ax-10' 'ax-12'; $)
   $}
 
   ${
@@ -615721,15 +615867,18 @@ $( *** ax-gen required *** $)
     bj-cbvalimdlem.maj $e |- ( ( ph /\ ps ) -> ( ch -> th ) ) $.
     $( A lemma for alpha-renaming of variables bound by a universal quantifier.
        Hypothesis bj-cbvalimdlem.nfch can be proved either from DV conditions
-       as in ~ bj-cbvalimdv or from a nonfreeness condition and ~ alcom as in
-       ~ bj-cbvalimd .  Hypothesis bj-cbvalimdlem.denote is weaker than the
-       corresponding hypothesis of ~ bj-cbvalimd0 , and this proof is therefore
-       a bit longer, not using ~ bj-spim but ~ bj-eximcom .  (Contributed by
-       BJ, 12-Mar-2023.)  Proof should not use ~ 19.35 .
-       (Proof modification is discouraged.) $)
+       and ~ ax-5 as in ~ bj-cbvalimdv or from a nonfreeness condition and
+       ~ ax-11 (through ~ hbald ) as in ~ bj-cbvalimd .  Hypothesis
+       bj-cbvalimdlem.denote is weaker than the corresponding hypothesis of
+       ~ bj-cbvalimd0 (in applications, it only requires the universal closure
+       of ~ ax6ev ), and this proof is therefore a bit longer, not using
+       ~ bj-spim but ~ bj-eximcom .  (Contributed by BJ, 12-Mar-2023.)  Proof
+       should not use ~ 19.35 .  (Proof modification is discouraged.) $)
     bj-cbvalimdlem $p |- ( ph -> ( A. x ch -> A. y th ) ) $=
       ( wal wex wi ex eximdh alimdh mpd bj-alrimd bj-eximcom ) AACEMZDENZDFHACD
       OZENZUBUBUCFABENZFMUEFMKAUFUEFHABUDEGABUDLPQRSICDEUATJT $.
+    $( $j usage 'bj-cbvalimdlem' avoids 'ax-5' 'ax-6' 'ax-7' 'ax-10' 'ax-11'
+       'ax-12'; $)
   $}
 
   ${
@@ -615741,15 +615890,19 @@ $( *** ax-gen required *** $)
     bj-cbveximdlem.maj $e |- ( ( ph /\ ps ) -> ( ch -> th ) ) $.
     $( A lemma for alpha-renaming of variables bound by an existential
        quantifier.  Hypothesis bj-cbveximdlem.nfth can be proved either from DV
-       conditions as in ~ bj-cbveximdv or from a nonfreeness condition and
-       ~ excom as in ~ bj-cbveximd .  Hypothesis bj-cbveximdlem.denote is
-       weaker than the corresponding hypothesis of ~~ bj-cbveximd0 , and this
-       proof is therefore a bit longer, not using ~ bj-spime but ~ bj-eximcom .
-       (Contributed by BJ, 12-Mar-2023.)  Proof should not use ~ 19.35 .
+       conditions and ~ ax-5 as in ~ bj-cbveximdv or from a nonfreeness
+       condition and ~ ax-11 (through ~ excomim ) as in ~ bj-cbveximd .
+       Hypothesis bj-cbveximdlem.denote is weaker than the corresponding
+       hypothesis of ~ bj-cbveximd0 (in applications, it only requires the
+       universal closure of ~ ax6evr ), and this proof is therefore a bit
+       longer, not using ~ bj-spime but ~ bj-eximcom .  (Contributed by BJ,
+       12-Mar-2023.)  Proof should not use ~ 19.35 .
        (Proof modification is discouraged.) $)
     bj-cbveximdlem $p |- ( ph -> ( E. x ch -> E. y th ) ) $=
       ( wal wex wi ex eximdh alimdh mpd bj-exlimd bj-eximcom ) AACCFMZDFNZEGACD
       OZFNZUBUCUCEABFNZEMUEEMKAUFUEEGABUDFHABUDLPQRSJCDFUATIT $.
+    $( $j usage 'bj-cbveximdlem' avoids 'ax-5' 'ax-6' 'ax-7' 'ax-10' 'ax-11'
+       'ax-12'; $)
   $}
 
   ${
@@ -615760,10 +615913,13 @@ $( *** ax-gen required *** $)
     bj-cbvalimd.denote $e |- ( ph -> A. y E. x ps ) $.
     bj-cbvalimd.maj $e |- ( ( ph /\ ps ) -> ( ch -> th ) ) $.
     $( A lemma for alpha-renaming of variables bound by a universal quantifier.
+       Version of ~ bj-cbvalimdlem with a nonfreeness hypothesis on ` ch ` ,
+       from which Hypothesis bj-cbvalimdlem.nfch follows by ~ hbald .
        (Contributed by BJ, 4-Apr-2026.)
        (Proof modification is discouraged.) $)
     bj-cbvalimd $p |- ( ph -> ( A. x ch -> A. y th ) ) $=
       ( hbald bj-cbvalimdlem ) ABCDEFGHACFEGIMJKLN $.
+    $( $j usage 'bj-cbvalimd' avoids 'ax-5' 'ax-6' 'ax-7' 'ax-10' 'ax-12'; $)
   $}
 
   ${
@@ -615774,11 +615930,14 @@ $( *** ax-gen required *** $)
     bj-cbveximd.denote $e |- ( ph -> A. x E. y ps ) $.
     bj-cbveximd.maj $e |- ( ( ph /\ ps ) -> ( ch -> th ) ) $.
     $( A lemma for alpha-renaming of variables bound by an existential
-       quantifier.  (Contributed by BJ, 4-Apr-2026.)
+       quantifier.  Version of ~ bj-cbveximdlem with a nonfreeness hypothesis
+       on ` th ` , from which Hypothesis bj-cbveximdlem.nfth follows by
+       ~ excomim and ~ eximdh .  (Contributed by BJ, 4-Apr-2026.)
        (Proof modification is discouraged.) $)
     bj-cbveximd $p |- ( ph -> ( E. x ch -> E. y th ) ) $=
       ( wex excomim eximdh syl5 bj-cbveximdlem ) ABCDEFGHIDFMZEMDEMZFMARDEFNASD
       FHJOPKLQ $.
+    $( $j usage 'bj-cbveximd' avoids 'ax-5' 'ax-6' 'ax-7' 'ax-10' 'ax-12'; $)
   $}
 
   ${
@@ -615789,24 +615948,28 @@ $( *** ax-gen required *** $)
     bj-cbvalimdv.denote $e |- ( ph -> A. y E. x ps ) $.
     bj-cbvalimdv.maj $e |- ( ( ph /\ ps ) -> ( ch -> th ) ) $.
     $( A lemma for alpha-renaming of variables bound by a universal quantifier.
-       (Contributed by BJ, 4-Apr-2026.)
-       (Proof modification is discouraged.) $)
+       Version of ~ bj-cbvalimdlem with DV conditions, from which Hypothesis
+       bj-cbvalimdlem.nfch follows by ~ ax5d .  (Contributed by BJ,
+       4-Apr-2026.)  (Proof modification is discouraged.) $)
     bj-cbvalimdv $p |- ( ph -> ( A. x ch -> A. y th ) ) $=
       ( wal ax5d bj-cbvalimdlem ) ABCDEFGHACELFMIJKN $.
+    $( $j usage 'bj-cbvalimdv' avoids 'ax-6' 'ax-7' 'ax-10' 'ax-11' 'ax-12'; $)
   $}
 
   ${
     $d y x $.  $d x th $.
     bj-cbveximdv.nf0 $e |- ( ph -> A. x ph ) $.
     bj-cbveximdv.nf1 $e |- ( ph -> A. y ph ) $.
-    bj-cbveximdv.nfth $e |- ( ph -> ( ch -> A. y ch ) ) $.
+    bj-cbveximdv.nfch $e |- ( ph -> ( ch -> A. y ch ) ) $.
     bj-cbveximdv.denote $e |- ( ph -> A. x E. y ps ) $.
     bj-cbveximdv.maj $e |- ( ( ph /\ ps ) -> ( ch -> th ) ) $.
     $( A lemma for alpha-renaming of variables bound by an existential
-       quantifier.  (Contributed by BJ, 4-Apr-2026.)
-       (Proof modification is discouraged.) $)
+       quantifier.  Version of ~ bj-cbveximdlem with DV conditions, from which
+       Hypothesis bj-cbveximdlem.nfth follows by ~ ax5ed .  (Contributed by BJ,
+       4-Apr-2026.)  (Proof modification is discouraged.) $)
     bj-cbveximdv $p |- ( ph -> ( E. x ch -> E. y th ) ) $=
-      ( wex wi ax5e a1i bj-cbveximdlem ) ABCDEFGHIDFLZELQMAQENOJKP $.
+      ( wex ax5ed bj-cbveximdlem ) ABCDEFGHIADFLEMJKN $.
+    $( $j usage 'bj-cbveximdv' avoids 'ax-6' 'ax-7' 'ax-10' 'ax-11' 'ax-12'; $)
   $}
 
 
@@ -615839,9 +616002,9 @@ $)
   ${
     $d x ph $.
     $( An equivalent expression for universal quantification over a
-       non-occurring variable proved over ~ ax-1 -- ~ ax-5 .  The forward
+       non-occurring variable proved from ~ ax-1 -- ~ ax-5 .  The forward
        implication can be strengthened when ~ ax-6 is posited (which implies
-       that models are non-empty), see ~ spvw .  The reverse implication can be
+       that models are nonempty), see ~ spvw .  The reverse implication can be
        seen as a strengthening of ~ ax-5 (since the antecedent of the
        implication is weakened).  See ~ bj-exextruan for a dual statement.
 
@@ -615850,23 +616013,22 @@ $)
        in nonempty universes.  (Contributed by BJ, 14-Mar-2026.)
        (Proof modification is discouraged.) $)
     bj-alextruim $p |- ( A. x ph <-> ( E. x T. -> ph ) ) $=
-      ( wal wtru wi bj-spvw biimprcd ax-5 imim2i 19.38 pm2.27 mptru sylg impbii
-      wex syl ) ABCZDBOZAEZRAQDABFGSRQEZQAQRABHITDAEZABDABJUAAEDAKLMPN $.
+      ( wal wtru wi wex trut albii 19.23v bitri ) ABCDAEZBCDBFAEAKBAGHDABIJ $.
+    $( $j usage 'bj-alextruim' avoids 'ax-6' 'ax-7' 'ax-10' 'ax-11' 'ax-12'; $)
 
     $( An equivalent expression for existential quantification over a
-       non-occurring variable proved over ~ ax-1 -- ~ ax-5 .  The forward
+       non-occurring variable proved from ~ ax-1 -- ~ ax-5 .  The forward
        implication can be seen as a strengthening of ~ ax-5 (a conjunct is
        added to the consequent of the implication).  The reverse implication
        can be strengthened when ~ ax-6 is posited (which implies that models
-       are non-empty), see ~ 19.8v .  See ~ bj-alextruim for a dual statement.
+       are nonempty), see ~ 19.8v .  See ~ bj-alextruim for a dual statement.
 
        An approximate meaning is: the existential quantification of a
        proposition over a non-occurring variable holds if and only if the
        proposition holds and the universe is nonempty.  (Contributed by BJ,
        14-Mar-2026.)  (Proof modification is discouraged.) $)
     bj-exextruan $p |- ( E. x ph <-> ( E. x T. /\ ph ) ) $=
-      ( wex wtru wa trud eximi ax5e jca bj-spvew biimpa impbii ) ABCZDBCZAEMNAA
-      DBAFGABHINAMDABJKL $.
+      ( wex wtru wa truan exbii 19.41v bitr3i ) ABCDAEZBCDBCAEJABAFGDABHI $.
   $}
 
   ${
@@ -615876,14 +616038,14 @@ $)
        See ~ bj-cbvaw for a strengthening.  (Contributed by BJ, 8-Mar-2026.)
        (Proof modification is discouraged.) $)
     bj-cbvalvv $p |- ( E. x ph -> ( A. x ps -> A. y ps ) ) $=
-      ( wex wal bj-spvw biimprd ax-5 syl6 ) ACEZBCFZBBDFKBLABCGHBDIJ $.
+      ( wex wal bj-spvw ax-5 biimtrrdi ) ACEBCFBBDFABCGBDHI $.
 
     $( Existentially quantifying over a non-occurring variable is independent
        of that variable, over ~ ax-1 -- ~ ax-5 and the existence axiom
        ~ extru .  See ~ bj-cbvew for a strengthening.  (Contributed by BJ,
        8-Mar-2026.)  (Proof modification is discouraged.) $)
     bj-cbvexvv $p |- ( E. x ph -> ( E. y ps -> E. x ps ) ) $=
-      ( wex ax5e bj-spvew biimpd syl5 ) BDEBACEZBCEZBDFJBKABCGHI $.
+      ( wex ax5e bj-spvew imbitrid ) BDEBACEBCEBDFABCGH $.
   $}
 
   ${
@@ -615908,29 +616070,29 @@ $)
        ` T. ` is substituted for ` ph ` , then the statement reads:
        "existentially quantifying over a non-occurring variable is independent
        from the variable as soon as that result is true for the True truth
-       constant.  The label "cbvew" means "'change bound variable' theorem,
+       constant".  The label "cbvew" means "'change bound variable' theorem,
        'exists' quantifier, weak version".  (Contributed by BJ, 14-Mar-2026.)
        This proof is intuitionistic.  (Proof modification is discouraged.) $)
     bj-cbvew $p |- ( ( E. x T. -> E. y ph ) -> ( E. x ps -> E. y ps ) ) $=
-      ( wex wtru wi trud eximi pm3.35 sylan bj-cbvexvv impcom syldan expcom ) B
-      CEZFCEZADEZGZBDEZPSRTPQSRBFCBHIQRJKRPTABDCLMNO $.
+      ( wex wtru wi trud eximi imim1i bj-cbvexvv syli ) BCEZFCEZADEZGOBDEMNOBFC
+      BHIJABDCKL $.
 
     $( Universally quantifying over a non-occurring variable is independent
        from the variable, under a weaker condition than in ~ bj-cbvalvv .
        (Contributed by BJ, 14-Mar-2026.)
        (Proof modification is discouraged.) $)
     bj-cbveaw $p |- ( ( E. x T. -> E. y ph ) -> ( A. y ps -> A. x ps ) ) $=
-      ( wtru wex wal wi wn wfal empty falim alimi a1d sylbi bj-cbvalvv ja ) ECF
-      ZADFBDGZBCGZHZRIJCGZUACKUBTSJBCBLMNOABDCPQ $.
+      ( wtru wex wal wi wn pm2.21 bj-alextruim sylibr a1d bj-cbvalvv ja ) ECFZA
+      DFBDGZBCGZHPIZRQSPBHRPBJBCKLMABDCNO $.
 
-    $( Exixtentially quantifying over a non-occurring variable is independent
+    $( Existentially quantifying over a non-occurring variable is independent
        from the variable, under a weaker condition than in ~ bj-cbvexvv .
        (Contributed by BJ, 14-Mar-2026.)
        (Proof modification is discouraged.) $)
     bj-cbvaew $p |- ( ( A. x ph -> A. y F. ) -> ( E. y ps -> E. x ps ) ) $=
-      ( wal wfal wi wtru wex wn notnotb albii df-fal imbi12i bj-exexalal bitr4i
-      bj-cbvew sylbi ) ACEZFDEZGZHDIAJZCIGZBDIBCIGUAUBJZCEZHJZDEZGUCSUETUGAUDCA
-      KLFUFDMLNHUBDCOPUBBDCQR $.
+      ( wal wfal wex wi exnal bj-cbvexvv sylbir falim alimi alnex sylib pm2.21d
+      wn ja ) ACEZFDEZBDGZBCGZHZSQAQZCGUCACIUDBCDJKTUAUBTBQZDEUAQFUEDUELMBDNOPR
+      $.
   $}
 
   ${
@@ -615957,9 +616119,9 @@ $)
        BJ, 12-Mar-2023.)  Proved from ~ ax-1 -- ~ ax-5 .
        (Proof modification is discouraged.) $)
     bj-cbval $p |- ( ph -> ( A. x ps <-> A. y ch ) ) $=
-      ( wal weq wex wi ax5e a1i wa biimpd bj-cbvalimdv biimprd sylan2 impbid )
-      ABDLCELADEMZBCDEIJCDNCOACDPQUDDNELAFQAUDRZBCKSTAEDMZCBEDJIBENBOABEPQUFEND
-      LAGQUFAUDCBOHUEBCKUAUBTUC $.
+      ( wal weq ax5ed wex a1i wa biimpd bj-cbvalimdv wi biimprd sylan2 impbid )
+      ABDLCELADEMZBCDEIJACDNUDDOELAFPAUDQZBCKRSAEDMZCBEDJIABENUFEODLAGPUFAUDCBT
+      HUEBCKUAUBSUC $.
 
     $( Changing a bound variable (existential quantification case) in a weak
        axiomatization that assumes that all variables denote (which is valid in
@@ -615967,9 +616129,8 @@ $)
        BJ, 12-Mar-2023.)  Proved from ~ ax-1 -- ~ ax-5 .
        (Proof modification is discouraged.) $)
     bj-cbvex $p |- ( ph -> ( E. x ps <-> E. y ch ) ) $=
-      ( wex weq ax5d wal a1i wa wb sylan2 bj-cbveximdv biimpd biimprd impbid )
-      ABDLCELAEDMZBCDEIJABENUDELDOAGPAUDQBCUDADEMZBCRHKSUATAUECBEDJIACDNUEDLEOA
-      FPAUEQBCKUBTUC $.
+      ( wn wal wex weq wa notbid bj-cbval df-ex 3bitr4g ) ABLZDMZLCLZEMZLBDNCEN
+      AUBUDAUAUCDEFGHIJADEOPBCKQRQBDSCEST $.
   $}
 
   $( Symbol for BJ's version of the uniqueness quantifier. $)
@@ -616008,18 +616169,22 @@ $)
        statement could therefore replace ~ df-clab .
 
        This definition is equivalent to ~ df-sb when a setvar is substituted
-       for the class, since, as soon as, ~ ax6ev is posited, all variables
+       for the class, since, as soon as ~ ax6ev is posited, all variables
        "exist".  (Contributed by BJ, 19-Feb-2026.) $)
     bj-df-sb $p
             |- ( [. A / x ]. ph <-> E. y ( y = A /\ A. x ( x = y -> ph ) ) ) $=
-  ( wsbc cv wceq wa wex weq wi wal sbc7 wsb sbsbc sb6 bitr3i anbi2i exbii bitri
-  ) ABDECFZDGZABUAEZHZCIUBBCJAKBLZHZCIABCDMUDUFCUCUEUBUCABCNUEABCOABCPQRST $.
+  ( wsbc cab wcel cv wceq wa wex weq wi wal df-sbc dfclel wsb df-clab sb6 bitri
+  anbi2i exbii 3bitri ) ABDEDABFZGCHZDIZUEUDGZJZCKUFBCLAMBNZJZCKABDOCDUDPUHUJCU
+  GUIUFUGABCQUIACBRABCSTUAUBUC $.
+    $( $j usage 'bj-df-sb' avoids 'ax-9' 'ax-10' 'ax-11' 'ax-12' 'ax-ext'
+       'df-cleq'; $)
   $}
 
   ${
     $d y x $.  $d y A $.  $d y ph $.
     $( Proof of ~ sbcex when taking ~ bj-df-sb as definition.  (Contributed by
-       BJ, 19-Feb-2026.)  (Proof modification is discouraged.)
+       BJ, 19-Feb-2026.)  Do not depend on ~ sbcex ; do not use ~ df-sbc
+       directly.  (Proof modification is discouraged.)
        (New usage is discouraged.) $)
     bj-sbcex $p |- ( [. A / x ]. ph -> A e. _V ) $=
       ( vy cv wceq weq wi wal wex wsbc cvv wcel exsimpl bj-df-sb isset 3imtr4i
@@ -616029,26 +616194,36 @@ $)
   ${
     $d y x $.  $d y A $.  $d y ph $.
     $( Proof of ~ df-sbc when taking ~ bj-df-sb as definition.  (Contributed by
-       BJ, 19-Feb-2026.)  (Proof modification is discouraged.)
-       (New usage is discouraged.) $)
+       BJ, 19-Feb-2026.)  Do not use ~ df-sbc directly.
+       (Proof modification is discouraged.)  (New usage is discouraged.) $)
     bj-dfsbc $p |- ( A e. { x | ph } <-> [. A / x ]. ph ) $=
       ( vy cv wceq cab wcel wa wex weq wi wal wsbc wsb df-clab sb6 bitri anbi2i
       exbii dfclel bj-df-sb 3bitr4i ) DEZCFZUDABGZHZIZDJUEBDKALBMZIZDJCUFHABCNU
       HUJDUGUIUEUGABDOUIADBPABDQRSTDCUFUAABDCUBUC $.
+    $( $j usage 'bj-dfsbc' avoids 'ax-9' 'ax-10' 'ax-11' 'ax-12' 'ax-ext'
+       'df-cleq'; $)
   $}
 
   ${
     $d y x u $.  $d z x u $.  $d u t $.
     $( Substitution in an equality, disjoint variables case.  Uses only ~ ax-1
-       through ~ ax-6 .  It might be shorter to prove the result about
-       composition of two substitutions and prove ~ bj-ssbeq first with a DV
-       condition on ` x , t ` , and then in the general case.  (Contributed by
-       BJ, 22-Dec-2020.)  (Proof modification is discouraged.) $)
+       through ~ ax-7 .  (Contributed by BJ, 22-Dec-2020.)  Use ~ df-sb only
+       through ~ dfsb .  (Proof modification is discouraged.) $)
     bj-ssbeq $p |- ( [ t / x ] y = z <-> y = z ) $=
-      ( vu weq wsb wi wal dfsb wex 19.23v ax6ev pm2.27 ax-mp ax-1 impbii imbi2i
-      bitri albii ) BCFZADGEDFZAEFZUAHAIZHZEIZUAUAAEDJUFUBUAHZEIZUAUEUGEUDUAUBU
-      DUCAKZUAHZUAUCUAALUJUAUIUJUAHAEMUIUANOUAUIPQSRTUHUBEKZUAHZUAUBUAELULUAUKU
-      LUAHEDMUKUANOUAUKPQSSS $.
+      ( vu weq wsb wi wal dfsb equsv imbi2i albii bitri ) BCFZADGEDFZAEFOHAIZHZ
+      EIZOOAEDJSPOHZEIORTEQOPOAEKLMOEDKNN $.
+  $}
+
+  ${
+    $d y x u v $.  $d z x u v $.  $d u v t $.
+    $( Alternate proof of ~ bj-ssbeq that uses ~ df-sb directly and avoids
+       ~ ax-7 .  (Contributed by BJ, 22-Dec-2020.)
+       (Proof modification is discouraged.)  (New usage is discouraged.) $)
+    bj-ssbeqALT $p |- ( [ t / x ] y = z <-> y = z ) $=
+      ( vu vv weq wsb wi wal equsv imbi2i albii bitri bitr4i df-sb ) BCGZADHEDG
+      ZAEGQIAJZIZEJZQQAEFDUAQFDGZAFGQIAJZIZFJZUARQIZEJQTUFESQRQAEKLMQEDKNZUEUBQ
+      IZFJQUDUHFUCQUBQAFKLMQFDKNOPUGN $.
+    $( $j usage 'bj-ssbeqALT' avoids 'ax-7'; $)
   $}
 
   ${
@@ -616066,9 +616241,9 @@ $)
   ${
     $d x y z t $.  $d y z ph $.
     $( An instance of ~ ax-11 proved without it.  The converse may not be
-       provable without ~ ax-11 (since using ~ alcomimw would require a DV on
-       ` ph , x ` , which defeats the purpose).  (Contributed by BJ,
-       22-Dec-2020.)  (Proof modification is discouraged.) $)
+       provable without ~ ax-11 (since using ~ alcomimw would require a DV
+       condition on ` ph , x ` , which defeats the purpose).  (Contributed by
+       BJ, 22-Dec-2020.)  (Proof modification is discouraged.) $)
     bj-ssblem2 $p |- ( A. x A. y ( y = t -> ( x = y -> ph ) ) ->
                                    A. y A. x ( y = t -> ( x = y -> ph ) ) ) $=
       ( vz weq wi equequ1 equequ2 imbi1d imbi12d alcomimw ) CDFZBCFZAGZGEDFZBEF
@@ -616088,29 +616263,32 @@ $)
   ${
     $d y x t $.  $d y ph $.
     $( Remove a DV condition from ~ bj-ax12v (using core axioms only).
-       (Contributed by BJ, 26-Dec-2020.)
+       (Contributed by BJ, 26-Dec-2020.)  Use ~ ax-12 only through ~ bj-ax12v .
        (Proof modification is discouraged.) $)
     bj-ax12 $p |- A. x ( x = t -> ( ph -> A. x ( x = t -> ph ) ) ) $=
-      ( vy weq wi wal bj-ax12v equequ2 imbi1d albidv imbi2d imbi12d mpbii ax6ev
-      exlimiiv ) DCEZBCEZARAFZBGZFZFZBGZDQBDEZAUDAFZBGZFZFZBGUCABDHQUHUBBQUDRUG
-      UADCBIZQUFTAQUESBQUDRAUIJKLMKNDCOP $.
+      ( vy weq wi wal equequ2 imbi1d albidv imbi2d imbi12d bj-ax12v chvarvv ) B
+      DEZAOAFZBGZFZFZBGBCEZATAFZBGZFZFZBGDCDCEZSUDBUEOTRUCDCBHZUEQUBAUEPUABUEOT
+      AUFIJKLJABDMN $.
   $}
 
   ${
     $d x t $.
-    $( Axiom ~ bj-ax12 expressed using substitution.  (Contributed by BJ,
-       26-Dec-2020.)  (Proof modification is discouraged.) $)
+    $( Axiom ~ bj-ax12 expressed using substitution.  Also provable as ~ mpgbir
+       ( ~ sb6 , ~ sbequ1 ) but the latter depends on ~ ax-12 .  (Contributed
+       by BJ, 26-Dec-2020.)  Use ~ ax-12 only through ~ bj-ax12v .
+       (Proof modification is discouraged.) $)
     bj-ax12ssb $p |- [ t / x ] ( ph -> [ t / x ] ph ) $=
-      ( wsb wi weq wal bj-ax12 sb6 imbi2i albii mpbir ) AABCDZEZBCDBCFZNEZBGZQO
-      AOAEBGZEZEZBGABCHPTBNSOMRAABCIJJKLNBCIL $.
+      ( wsb wi weq wal bj-ax12 sb6 mpbir imbi2i sbbii ) AABCDZEZBCDABCFZAEBGZEZ
+      BCDZROQEBGABCHQBCIJNQBCMPAABCIKLJ $.
   $}
 
-  $( Special case of ~ 19.41 proved from core axioms, ~ ax-10 (modal5), and
-     ~ hba1 (modal4).  (Contributed by BJ, 29-Dec-2020.)
+  $( Special case of ~ 19.41 proved from core axioms, ~ ax-10 (modal5) in the
+     form of ~ hbe1a , and ~ hba1 (modal4).  (Contributed by BJ, 29-Dec-2020.)
+     Depend only on core axioms, except direct uses of ~ hbe1a and ~ hba1 .
      (Proof modification is discouraged.) $)
   bj-19.41al $p |- ( E. x ( ph /\ A. x ps ) <-> ( E. x ph /\ A. x ps ) ) $=
-    ( wal wa wex 19.40 hbe1a anim2i syl hba1 19.29r impbii ) ABCDZECFZACFZNEZOP
-    NCFZEQANCGRNPBCHIJQPNCDZEONSPBCKIANCLJM $.
+    ( wal wa wex 19.40 hbe1a anim2i syl hba1 19.29r sylan2 impbii ) ABCDZECFZAC
+    FZOEZPQOCFZERAOCGSOQBCHIJOQOCDPBCKAOCLMN $.
 
   ${
     $d x y $.
@@ -616135,7 +616313,9 @@ $)
 
   ${
     $d y x $.  $d y ph $.
-    $( A special case of ~ sbequ2 .  (Contributed by BJ, 22-Dec-2020.) $)
+    $( A special case of ~ sbequ2 .  The forward implication of ~ sbid .
+       (Contributed by BJ, 22-Dec-2020.)
+       (Proof modification is discouraged.) $)
     bj-ssbid2 $p |- ( [ x / x ] ph -> ph ) $=
       ( weq wsb wi equid sbequ2 ax-mp ) BBCABBDAEBFABBGH $.
 
@@ -616143,15 +616323,15 @@ $)
        BJ, 22-Dec-2020.)  (Proof modification is discouraged.)
        (New usage is discouraged.) $)
     bj-ssbid2ALT $p |- ( [ x / x ] ph -> ph ) $=
-      ( vy wsb weq wi wal dfsb sp imim2i alimi wex pm2.21 equcomi imim1i 19.23v
-      ja ax6ev biimpi mpisyl syl sylbi ) ABBDCBEZBCEZAFZBGZFZCGZAABCBHUHUCUEFZC
-      GZAUGUICUFUEUCUEBIJKUJUCAFZCGZUCCLZAUIUKCUCUEUKUCAMUCUDACBNOQKCBRULUMAFUC
-      ACPSTUAUB $.
+      ( vy wsb weq wi wal dfsb equcomi sp syl5com a2i alimi equsv sylib sylbi )
+      ABBDCBEZBCEZAFZBGZFZCGZAABCBHUBQAFZCGAUAUCCQTAQRTACBISBJKLMACBNOP $.
   $}
 
   ${
     $d y x $.  $d y ph $.
-    $( A special case of ~ sbequ1 .  (Contributed by BJ, 22-Dec-2020.) $)
+    $( A special case of ~ sbequ1 .  The reverse implication of ~ sbid .
+       (Contributed by BJ, 22-Dec-2020.)
+       (Proof modification is discouraged.) $)
     bj-ssbid1 $p |- ( ph -> [ x / x ] ph ) $=
       ( weq wsb wi equid sbequ1 ax-mp ) BBCAABBDEBFABBGH $.
 
@@ -616165,7 +616345,7 @@ $)
 
   ${
     $d x z $.
-    $( Lemma for ~ bj-ax6e .  (Contributed by BJ, 22-Dec-2020.)
+    $( Lemma for ~ bj-ax6eALT .  (Contributed by BJ, 22-Dec-2020.)
        (Proof modification is discouraged.) $)
     bj-ax6elem1 $p |- ( -. A. x x = y -> ( y = z -> A. x y = z ) ) $=
       ( weq wal wn wi axc9 axc16 pm2.61d2 ) ABDAEFACDAEBCDZKAEGBCAHKACIJ $.
@@ -616173,7 +616353,7 @@ $)
 
   ${
     $d x z $.
-    $( Lemma for ~ bj-ax6e .  (Contributed by BJ, 22-Dec-2020.)
+    $( Lemma for ~ bj-ax6eALT .  (Contributed by BJ, 22-Dec-2020.)
        (Proof modification is discouraged.) $)
     bj-ax6elem2 $p |- ( A. x y = z -> E. x x = y ) $=
       ( weq wi ax6ev equeucl eximii 19.35i ) BCDZABDZAACDJKEAACFABCGHI $.
@@ -616181,11 +616361,12 @@ $)
 
   ${
     $d x z $.  $d y z $.
-    $( Proof of ~ ax6e (hence ~ ax6 ) from Tarski's system, ~ ax-c9 ,
-       ~ ax-c16 .  Remark: ~ ax-6 is used only via its principal (unbundled)
-       instance ~ ax6v .  (Contributed by BJ, 22-Dec-2020.)
-       (Proof modification is discouraged.)  (New usage is discouraged.) $)
-    bj-ax6e $p |- E. x x = y $=
+    $( Proof of ~ ax6e (hence ~ ax6 ) from Tarski's system, ~ ax-c9 , ~ ax-c16
+       (through ~ axc9 and ~ axc16 respectively).  Remark: ~ ax-6 is used only
+       via its principal (unbundled) instance ~ ax6v .  (Contributed by BJ,
+       22-Dec-2020.)  (Proof modification is discouraged.)
+       (New usage is discouraged.) $)
+    bj-ax6eALT $p |- E. x x = y $=
       ( vz weq wex wal wi 19.2 wn bj-ax6elem1 bj-ax6elem2 syl6 pm2.61i exlimiiv
       a1d ax6evr ) BCDZABDZAEZCRAFZQSGTSQRAHOTIQQAFSABCJABCKLMCBPN $.
   $}
@@ -616261,10 +616442,9 @@ $)
   ${
     $d x y $.  $d x ph $.
     $( A lemma for substitutions, proved from Tarski's FOL. The version without
-       DV ` ( x , y ) ` is true but requires ~ ax-13 .  The disjoint variable
-       condition DV ` ( x , ph ) ` is necessary for both directions: consider
-       substituting ` x = z ` for ` ph ` .  (Contributed by BJ,
-       25-May-2021.) $)
+       DV ` ( x , y ) ` is true but requires ~ ax-13 .  The DV condition on
+       ` x , ph ` is necessary for both directions: consider substituting
+       ` x = z ` for ` ph ` .  (Contributed by BJ, 25-May-2021.) $)
     bj-eqs $p |- ( ph <-> A. x ( x = y -> ph ) ) $=
       ( weq wi wal ax-1 alrimiv wex exim ax6ev pm2.27 ax-mp ax5e 3syl impbii )
       ABCDZAEZBFZARBAQGHSQBIZABIZEZUAAQABJTUBUAEBCKTUALMABNOP $.
@@ -616677,7 +616857,7 @@ $(
 $)
 
   $( Equivalent form of the axiom of substitution ~ bj-ax12 .  Although both
-     sides need a DV condition on ` x , t ` (or as in ~ bj-ax12v3 on
+     sides need a DV condition on ` x , t ` (or, as in ~ bj-ax12v3 , on
      ` t , ph ` ) to hold, their equivalence holds without DV conditions.  The
      forward implication is proved in modal (K4) while the reverse implication
      is proved in modal (T5).  The LHS has the advantage of not involving
@@ -702985,7 +703165,7 @@ $)
       $d h K $.  $d h T $.  $d h W $.
       dihglbb.o $e |- O = ( h e. T |-> ( _I |` B ) ) $.
       $( Isomorphism H of a lattice glb when the glb is under the
-         fiduial hyperplane ` W ` . $)
+         fiducial hyperplane ` W ` . $)
 $(
       dihglbb $p |- ( ( ( K e. HL /\ W e. H ) /\ ( S C_ B /\ S =/= (/) )
           /\ ( G ` S ) .<_ W )
@@ -836747,20 +836927,6 @@ $)
   $( Let variable ` jla ` be a wff. $)
   wjla $f wff jla $.
 
-  $( The third axiom of a system called "L" but proven to be a theorem since
-     set.mm uses a different third axiom.  This is named hirst after Holly P.
-     Hirst and Jeffry L. Hirst.  Axiom A3 of [Mendelson] p. 35.  (Contributed
-     by Jarvin Udandy, 7-Feb-2015.)  (Proof modification is discouraged.) $)
-  hirstL-ax3 $p |- ( ( -. ph -> -. ps ) -> ( ( -. ph -> ps ) -> ph ) ) $=
-    ( wn wi wo pm4.64 pm4.66 pm2.64 com12 sylbi biimtrid ) ACZBDABEZLBCZDZAABFO
-    ANEZMADABGMPAABHIJK $.
-
-  $( Recover ~ ax-3 from ~ hirstL-ax3 .  (Contributed by Jarvin Udandy,
-     3-Jul-2015.)  (Proof modification is discouraged.)
-     (New usage is discouraged.) $)
-  ax3h $p |- ( ( -. ph -> -. ps ) -> ( ps -> ph ) ) $=
-    ( wn wi hirstL-ax3 jarr syl ) ACZBCDHBDADBADABEHBAFG $.
-
   $( A closed form showing (a implies b and b implies a) same-as (a same-as b).
      (Contributed by Jarvin Udandy, 3-Sep-2016.) $)
   aibandbiaiffaiffb $p |- ( ( ( ph -> ps ) /\ ( ps -> ph ) ) <->
@@ -873625,17 +873791,6 @@ $)
       df1o2 mosn sylbi jaoi ax-mp fveq1d eleq2d mobidv mpbiri ) ABGZEDHZIZBJUKE
       CKLMZHZIZBJZUONOZUOKOZPUQCKEUOQUORSURUQUSBUOTUSUONLZOUQKUTUOUBUABUONUCUDU
       EUFAUMUPBAULUOUKAEDUNFUGUHUIUJ $.
-
-    $( Obsolete version of ~ f1omo as of 24-Nov-2025.  (Contributed by Zhi
-       Wang, 19-Sep-2024.)  (Proof modification is discouraged.)
-       (New usage is discouraged.) $)
-    f1omoOLD $p |- ( ph -> E* y y e. ( F ` X ) ) $=
-      ( vx cv cfv wcel wmo c1o csn cxp c0 wceq wal el1o mobidv mpbiri 1oex eqid
-      wo fvconst0ci mo0 wa wi eqtr3 syl2anb gen2 eleq1w mo4 mpbir eleq2w2 ax-mp
-      jaoi fveq1d eleq2d ) ABHZEDIZJZBKUSECLMNZIZJZBKZVCOPZVCLPZUCVECLEVCUAVCUB
-      UDVFVEVGBVCUEVGVEUSLJZBKZVIVHGHZLJZUFUSVJPZUGZGQBQVMBGVHUSOPVJOPVLVKUSRVJ
-      RUSVJOUHUIUJVHVKBGBGLUKULUMVGVDVHBBVCLUNSTUPUOAVAVDBAUTVCUSAEDVBFUQURST
-      $.
   $}
 
   ${

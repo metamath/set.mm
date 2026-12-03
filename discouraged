@@ -9914,6 +9914,7 @@
 "measdivcstALTV" is used by "probfinmeasbALTV".
 "measdivcstALTV" is used by "probmeasb".
 "meetcomALT" is used by "meetcom".
+"mend-3OLD" is used by "mend-ax3OLD".
 "merco1" is used by "merco1lem1".
 "merco1" is used by "merco1lem10".
 "merco1" is used by "merco1lem11".
@@ -14785,7 +14786,6 @@ New usage of "ax1ne0" is discouraged (0 uses).
 New usage of "ax1rid" is discouraged (0 uses).
 New usage of "ax2" is discouraged (0 uses).
 New usage of "ax3" is discouraged (0 uses).
-New usage of "ax3h" is discouraged (0 uses).
 New usage of "ax4fromc4" is discouraged (0 uses).
 New usage of "ax5ALT" is discouraged (0 uses).
 New usage of "ax5el" is discouraged (1 uses).
@@ -14979,7 +14979,7 @@ New usage of "bj-1" is discouraged (0 uses).
 New usage of "bj-abvALT" is discouraged (0 uses).
 New usage of "bj-aleximiALT" is discouraged (0 uses).
 New usage of "bj-ax12v3ALT" is discouraged (0 uses).
-New usage of "bj-ax6e" is discouraged (0 uses).
+New usage of "bj-ax6eALT" is discouraged (0 uses).
 New usage of "bj-axc11nv" is discouraged (0 uses).
 New usage of "bj-axc4" is discouraged (0 uses).
 New usage of "bj-axd2d" is discouraged (0 uses).
@@ -15024,6 +15024,7 @@ New usage of "bj-sbceqgALT" is discouraged (0 uses).
 New usage of "bj-sbcex" is discouraged (0 uses).
 New usage of "bj-sbeqALT" is discouraged (0 uses).
 New usage of "bj-sbidmOLD" is discouraged (0 uses).
+New usage of "bj-ssbeqALT" is discouraged (0 uses).
 New usage of "bj-ssbid1ALT" is discouraged (0 uses).
 New usage of "bj-ssbid2ALT" is discouraged (0 uses).
 New usage of "bj-stdpc5t" is discouraged (0 uses).
@@ -15918,6 +15919,7 @@ New usage of "csbingVD" is discouraged (0 uses).
 New usage of "csbnestg" is discouraged (1 uses).
 New usage of "csbnestgf" is discouraged (1 uses).
 New usage of "csbresgVD" is discouraged (0 uses).
+New usage of "csbrnOLD" is discouraged (0 uses).
 New usage of "csbrngVD" is discouraged (0 uses).
 New usage of "csbsngVD" is discouraged (0 uses).
 New usage of "csbunigVD" is discouraged (0 uses).
@@ -16777,7 +16779,6 @@ New usage of "f1funOLD" is discouraged (0 uses).
 New usage of "f1odmOLD" is discouraged (0 uses).
 New usage of "f1oiOLD" is discouraged (0 uses).
 New usage of "f1omoALT" is discouraged (0 uses).
-New usage of "f1omoOLD" is discouraged (0 uses).
 New usage of "f1oweALT" is discouraged (0 uses).
 New usage of "f1oweOLD" is discouraged (0 uses).
 New usage of "f1relOLD" is discouraged (0 uses).
@@ -17952,6 +17953,9 @@ New usage of "mdsymlem7" is discouraged (1 uses).
 New usage of "mdsymlem8" is discouraged (1 uses).
 New usage of "measdivcstALTV" is discouraged (2 uses).
 New usage of "meetcomALT" is discouraged (1 uses).
+New usage of "mend-3OLD" is discouraged (1 uses).
+New usage of "mend-ax3" is discouraged (0 uses).
+New usage of "mend-ax3OLD" is discouraged (0 uses).
 New usage of "merco1" is discouraged (16 uses).
 New usage of "merco1lem1" is discouraged (2 uses).
 New usage of "merco1lem10" is discouraged (1 uses).
@@ -19083,6 +19087,8 @@ New usage of "sbcbi" is discouraged (2 uses).
 New usage of "sbcbiVD" is discouraged (0 uses).
 New usage of "sbcco" is discouraged (1 uses).
 New usage of "sbcco3g" is discouraged (0 uses).
+New usage of "sbcfgOLD" is discouraged (0 uses).
+New usage of "sbcfngOLD" is discouraged (0 uses).
 New usage of "sbcfungOLD" is discouraged (0 uses).
 New usage of "sbcim2g" is discouraged (2 uses).
 New usage of "sbcim2gVD" is discouraged (0 uses).
@@ -19797,7 +19803,6 @@ Proof modification of "ax13ALT" is discouraged (54 steps).
 Proof modification of "ax13fromc9" is discouraged (54 steps).
 Proof modification of "ax2" is discouraged (46 steps).
 Proof modification of "ax3" is discouraged (24 steps).
-Proof modification of "ax3h" is discouraged (21 steps).
 Proof modification of "ax4fromc4" is discouraged (45 steps).
 Proof modification of "ax5ALT" is discouraged (3 steps).
 Proof modification of "ax5el" is discouraged (30 steps).
@@ -19872,7 +19877,7 @@ Proof modification of "bj-0" is discouraged (5 steps).
 Proof modification of "bj-1" is discouraged (5 steps).
 Proof modification of "bj-19.12" is discouraged (35 steps).
 Proof modification of "bj-19.21t0" is discouraged (39 steps).
-Proof modification of "bj-19.41al" is discouraged (51 steps).
+Proof modification of "bj-19.41al" is discouraged (46 steps).
 Proof modification of "bj-ab0" is discouraged (39 steps).
 Proof modification of "bj-abex" is discouraged (32 steps).
 Proof modification of "bj-abf" is discouraged (13 steps).
@@ -19887,14 +19892,14 @@ Proof modification of "bj-adjg1" is discouraged (63 steps).
 Proof modification of "bj-aecomsv" is discouraged (18 steps).
 Proof modification of "bj-alcomexcom" is discouraged (45 steps).
 Proof modification of "bj-aleximiALT" is discouraged (25 steps).
-Proof modification of "bj-alextruim" is discouraged (48 steps).
+Proof modification of "bj-alextruim" is discouraged (24 steps).
 Proof modification of "bj-animbi" is discouraged (37 steps).
-Proof modification of "bj-ax12" is discouraged (72 steps).
-Proof modification of "bj-ax12ssb" is discouraged (54 steps).
+Proof modification of "bj-ax12" is discouraged (66 steps).
+Proof modification of "bj-ax12ssb" is discouraged (50 steps).
 Proof modification of "bj-ax12v" is discouraged (17 steps).
 Proof modification of "bj-ax12v3" is discouraged (20 steps).
 Proof modification of "bj-ax12v3ALT" is discouraged (44 steps).
-Proof modification of "bj-ax6e" is discouraged (43 steps).
+Proof modification of "bj-ax6eALT" is discouraged (43 steps).
 Proof modification of "bj-ax6elem1" is discouraged (27 steps).
 Proof modification of "bj-ax6elem2" is discouraged (23 steps).
 Proof modification of "bj-axadj" is discouraged (38 steps).
@@ -19922,27 +19927,27 @@ Proof modification of "bj-cbv1hv" is discouraged (62 steps).
 Proof modification of "bj-cbv2hv" is discouraged (67 steps).
 Proof modification of "bj-cbv2v" is discouraged (47 steps).
 Proof modification of "bj-cbv3hv2" is discouraged (10 steps).
-Proof modification of "bj-cbvaew" is discouraged (61 steps).
-Proof modification of "bj-cbval" is discouraged (86 steps).
+Proof modification of "bj-cbvaew" is discouraged (51 steps).
+Proof modification of "bj-cbval" is discouraged (74 steps).
 Proof modification of "bj-cbval2vv" is discouraged (20 steps).
 Proof modification of "bj-cbvaldv" is discouraged (20 steps).
 Proof modification of "bj-cbvaldvav" is discouraged (22 steps).
 Proof modification of "bj-cbvalimd" is discouraged (19 steps).
 Proof modification of "bj-cbvalimdlem" is discouraged (57 steps).
 Proof modification of "bj-cbvalimdv" is discouraged (18 steps).
-Proof modification of "bj-cbvalvv" is discouraged (22 steps).
+Proof modification of "bj-cbvalvv" is discouraged (18 steps).
 Proof modification of "bj-cbvaw" is discouraged (40 steps).
-Proof modification of "bj-cbveaw" is discouraged (38 steps).
-Proof modification of "bj-cbvew" is discouraged (42 steps).
-Proof modification of "bj-cbvex" is discouraged (76 steps).
+Proof modification of "bj-cbveaw" is discouraged (36 steps).
+Proof modification of "bj-cbvew" is discouraged (30 steps).
+Proof modification of "bj-cbvex" is discouraged (48 steps).
 Proof modification of "bj-cbvex2vv" is discouraged (20 steps).
 Proof modification of "bj-cbvex4vv" is discouraged (61 steps).
 Proof modification of "bj-cbvexdv" is discouraged (55 steps).
 Proof modification of "bj-cbvexdvav" is discouraged (22 steps).
 Proof modification of "bj-cbveximd" is discouraged (36 steps).
 Proof modification of "bj-cbveximdlem" is discouraged (57 steps).
-Proof modification of "bj-cbveximdv" is discouraged (24 steps).
-Proof modification of "bj-cbvexvv" is discouraged (22 steps).
+Proof modification of "bj-cbveximdv" is discouraged (18 steps).
+Proof modification of "bj-cbvexvv" is discouraged (18 steps).
 Proof modification of "bj-ceqsal" is discouraged (23 steps).
 Proof modification of "bj-ceqsalg" is discouraged (28 steps).
 Proof modification of "bj-ceqsalg0" is discouraged (31 steps).
@@ -19995,8 +20000,8 @@ Proof modification of "bj-equsal" is discouraged (31 steps).
 Proof modification of "bj-equsalhv" is discouraged (10 steps).
 Proof modification of "bj-equsexval" is discouraged (38 steps).
 Proof modification of "bj-evaleq" is discouraged (37 steps).
-Proof modification of "bj-exextruan" is discouraged (30 steps).
-Proof modification of "bj-exim" is discouraged (55 steps).
+Proof modification of "bj-exextruan" is discouraged (24 steps).
+Proof modification of "bj-exim" is discouraged (53 steps).
 Proof modification of "bj-exlimmpbi" is discouraged (11 steps).
 Proof modification of "bj-exlimmpbir" is discouraged (11 steps).
 Proof modification of "bj-exlimmpi" is discouraged (11 steps).
@@ -20105,9 +20110,12 @@ Proof modification of "bj-spimnfe" is discouraged (27 steps).
 Proof modification of "bj-spimtv" is discouraged (52 steps).
 Proof modification of "bj-spvew" is discouraged (25 steps).
 Proof modification of "bj-spvw" is discouraged (25 steps).
-Proof modification of "bj-ssbeq" is discouraged (100 steps).
+Proof modification of "bj-ssbeq" is discouraged (50 steps).
+Proof modification of "bj-ssbeqALT" is discouraged (92 steps).
+Proof modification of "bj-ssbid1" is discouraged (16 steps).
 Proof modification of "bj-ssbid1ALT" is discouraged (42 steps).
-Proof modification of "bj-ssbid2ALT" is discouraged (84 steps).
+Proof modification of "bj-ssbid2" is discouraged (16 steps).
+Proof modification of "bj-ssbid2ALT" is discouraged (55 steps).
 Proof modification of "bj-ssblem1" is discouraged (51 steps).
 Proof modification of "bj-ssblem2" is discouraged (43 steps).
 Proof modification of "bj-sscon" is discouraged (48 steps).
@@ -20197,6 +20205,7 @@ Proof modification of "csbfv12gALTVD" is discouraged (322 steps).
 Proof modification of "csbima12gALTVD" is discouraged (148 steps).
 Proof modification of "csbingVD" is discouraged (256 steps).
 Proof modification of "csbresgVD" is discouraged (195 steps).
+Proof modification of "csbrnOLD" is discouraged (98 steps).
 Proof modification of "csbrngVD" is discouraged (266 steps).
 Proof modification of "csbsngVD" is discouraged (204 steps).
 Proof modification of "csbunigVD" is discouraged (301 steps).
@@ -20532,7 +20541,6 @@ Proof modification of "f1funOLD" is discouraged (17 steps).
 Proof modification of "f1odmOLD" is discouraged (19 steps).
 Proof modification of "f1oiOLD" is discouraged (30 steps).
 Proof modification of "f1omoALT" is discouraged (39 steps).
-Proof modification of "f1omoOLD" is discouraged (124 steps).
 Proof modification of "f1oweALT" is discouraged (805 steps).
 Proof modification of "f1oweOLD" is discouraged (116 steps).
 Proof modification of "f1relOLD" is discouraged (17 steps).
@@ -20785,7 +20793,6 @@ Proof modification of "hfsnOLD" is discouraged (44 steps).
 Proof modification of "hfunOLD" is discouraged (162 steps).
 Proof modification of "hfuniOLD" is discouraged (93 steps).
 Proof modification of "hhssbnOLD" is discouraged (39 steps).
-Proof modification of "hirstL-ax3" is discouraged (34 steps).
 Proof modification of "htaOLD" is discouraged (106 steps).
 Proof modification of "iaaOLD" is discouraged (311 steps).
 Proof modification of "icccmpALT" is discouraged (71 steps).
@@ -20956,6 +20963,9 @@ Proof modification of "maxidln1" is discouraged (61 steps).
 Proof modification of "maxidlnr" is discouraged (48 steps).
 Proof modification of "maxidlval" is discouraged (135 steps).
 Proof modification of "meetcomALT" is discouraged (83 steps).
+Proof modification of "mend-3OLD" is discouraged (34 steps).
+Proof modification of "mend-ax3" is discouraged (17 steps).
+Proof modification of "mend-ax3OLD" is discouraged (21 steps).
 Proof modification of "merco1" is discouraged (57 steps).
 Proof modification of "merco1lem1" is discouraged (191 steps).
 Proof modification of "merco1lem10" is discouraged (59 steps).
@@ -21342,6 +21352,8 @@ Proof modification of "sbc5ALT" is discouraged (76 steps).
 Proof modification of "sbc8g" is discouraged (55 steps).
 Proof modification of "sbcbi" is discouraged (33 steps).
 Proof modification of "sbcbiVD" is discouraged (59 steps).
+Proof modification of "sbcfgOLD" is discouraged (116 steps).
+Proof modification of "sbcfngOLD" is discouraged (106 steps).
 Proof modification of "sbcfungOLD" is discouraged (222 steps).
 Proof modification of "sbcim2g" is discouraged (83 steps).
 Proof modification of "sbcim2gVD" is discouraged (139 steps).
