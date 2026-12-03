@@ -4071,9 +4071,8 @@ that we are evaluating functions within their domains.
 
 <tr>
   <td>caofass</td>
-  <td><i>none</i></td>
-  <td>presumably provable with added conditions similar to those
-  in ~ ofvalg</td>
+  <td>~ caofassg</td>
+  <td>adds set existence conditions</td>
 </tr>
 
 <tr>
@@ -4084,8 +4083,8 @@ that we are evaluating functions within their domains.
 
 <tr>
   <td>caofdir</td>
-  <td><i>none</i></td>
-  <td>this should be directly analogous to caofdi and ~ caofdig</td>
+  <td>~ caofdirg</td>
+  <td>adds set existence conditions</td>
 </tr>
 
 <tr>
@@ -14230,32 +14229,14 @@ intuitionistic and it is lightly used in set.mm</TD>
 </tr>
 
 <tr>
-  <td>srabase</td>
-  <td>~ srabaseg</td>
-  <td>adds set existence condition</td>
-</tr>
-
-<tr>
   <td>sraaddg</td>
   <td>~ sraaddgg</td>
   <td>adds set existence condition</td>
 </tr>
 
 <tr>
-  <td>sramulr</td>
-  <td>~ sramulrg</td>
-  <td>adds set existence condition</td>
-</tr>
-
-<tr>
   <td>srasca</td>
   <td>~ srascag</td>
-  <td>adds set existence condition</td>
-</tr>
-
-<tr>
-  <td>sravsca</td>
-  <td>~ sravscag</td>
   <td>adds set existence condition</td>
 </tr>
 
@@ -14286,12 +14267,6 @@ intuitionistic and it is lightly used in set.mm</TD>
 <tr>
   <td>sralmod0</td>
   <td>~ sralmod0g</td>
-  <td>adds set existence condition</td>
-</tr>
-
-<tr>
-  <td>rlmval</td>
-  <td>~ rlmvalg</td>
   <td>adds set existence condition</td>
 </tr>
 
@@ -14605,12 +14580,6 @@ intuitionistic and it is lightly used in set.mm</TD>
 </tr>
 
 <tr>
-  <td>zlmbas</td>
-  <td>~ zlmbasg</td>
-  <td>adds set existence condition</td>
-</tr>
-
-<tr>
   <td>zlmplusg</td>
   <td>~ zlmplusgg</td>
   <td>adds set existence condition</td>
@@ -14713,24 +14682,6 @@ intuitionistic and it is lightly used in set.mm</TD>
 </tr>
 
 <tr>
-  <td>sraassab</td>
-  <td><i>none</i></td>
-  <td>presumably provable if we define Cntr</td>
-</tr>
-
-<tr>
-  <td>sraassa</td>
-  <td><i>none</i></td>
-  <td>the set.mm proof uses sraassab</td>
-</tr>
-
-<tr>
-  <td>rlmassa</td>
-  <td><i>none</i></td>
-  <td>the set.mm proof uses sraassa</td>
-</tr>
-
-<tr>
   <td>asclval</td>
   <td>~ asclvald</td>
   <td>requires that ` W ` is a left module and a ring</td>
@@ -14751,9 +14702,7 @@ intuitionistic and it is lightly used in set.mm</TD>
 <tr>
   <td>zlmassa</td>
   <td><i>none</i></td>
-  <td>The set.mm proof uses zlmlmod . It also uses zlmbas
-  in a way which might not be possible to replace with
-  ~ zlmbasg .</td>
+  <td>The set.mm proof uses zlmlmod .</td>
 </tr>
 
 <tr>
@@ -14862,16 +14811,6 @@ intuitionistic and it is lightly used in set.mm</TD>
 </tr>
 
 <tr>
-  <td>psrlmod</td>
-  <td><i>none</i></td>
-  <td>The set.mm proof uses caofdir and caofass . Adding
-  set existence conditions, as ~ caofdig does, would not
-  seem to need a change to the statement of psrlmod .
-  There would appear to be no need for ` I ` to be
-  finite.</td>
-</tr>
-
-<tr>
   <td>psr1cl</td>
   <td>~ psr1clfi</td>
   <td>requires a finite index set</td>
@@ -14910,8 +14849,7 @@ intuitionistic and it is lightly used in set.mm</TD>
 <tr>
   <td>psrass23l</td>
   <td><i>none</i></td>
-  <td>depends on a variety of ` mPwSer ` and ` gsum ` theorems,
-  as well as scalar field theorems like psrvscaval</td>
+  <td>the set.mm proof uses gsummulc2</td>
 </tr>
 
 <tr>
@@ -14923,8 +14861,7 @@ intuitionistic and it is lightly used in set.mm</TD>
 <tr>
   <td>psrass23</td>
   <td><i>none</i></td>
-  <td>depends on a variety of ` mPwSer ` and ` gsum ` theorems,
-  as well as scalar field theorems like psrvscaval</td>
+  <td>the set.mm proof uses gsummulc2 and psrass23l</td>
 </tr>
 
 <tr>
@@ -14950,7 +14887,7 @@ intuitionistic and it is lightly used in set.mm</TD>
 <tr>
   <td>psrassa</td>
   <td><i>none</i></td>
-  <td>the set.mm proof uses psrlmod and psrass23</td>
+  <td>the set.mm proof uses psrass23</td>
 </tr>
 
 <tr>
@@ -15116,7 +15053,7 @@ intuitionistic and it is lightly used in set.mm</TD>
 <tr>
   <td>mpllmod , mpllmodd</td>
   <td><i>none</i></td>
-  <td>the set.mm proof uses psrlmod and mpllss</td>
+  <td>may be possible now that we have ~ psrlmod and ~ mpllssfi</td>
 </tr>
 
 <tr>
