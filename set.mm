@@ -95936,7 +95936,7 @@ $)
        ` B ` and vice-versa, then ` A ` and ` B ` are equinumerous (have the
        same cardinality).  The interesting thing is that this can be proved
        without invoking the Axiom of Choice, as we do here.  The theorem can
-       also be proved from the axiom of choice and the linear order of the
+       also be proved from the Axiom of Choice and the linear order of the
        cardinal numbers, but our development does not provide the linear order
        of cardinal numbers until much later and in ways that depend on
        Schroeder-Bernstein.
