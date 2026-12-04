@@ -393328,6 +393328,154 @@ $)
       VTVTUVQUWCVQSUVJUXTUYAYQUXFUYIUWCUUHUUAXGUUBYTVTWMWN $.
   $}
 
+  ${
+    $d x y A $.
+    $( An upper bound on the logarithm.  (Contributed by Mario Carneiro,
+       2-May-2016.)  (Proof shortened by AV, 2-Aug-2021.) $)
+    loglesqrt $p |- ( ( A e. RR /\ 0 <_ A ) ->
+        ( log ` ( A + 1 ) ) <_ ( sqrt ` A ) ) $=
+      ( vx vy cr wcel cc0 cle wbr wa c1 caddc co clog cfv csqrt cmin a1i crp cc
+      cmpt cv cdiv c2 cmul 0re simpl cicc cres w3a elicc2 sylancr biimpa simp1d
+      ccncf simp2d ge0p1rpd fvresd mpteq2dva ccnfld ctopn crest ccn ctopon eqid
+      wb wss cnfldtopon ex ssrdv ax-resscn sstrdi resttopon fmpttd rpssre sstri
+      wf ctx addcn ssid cncfmptid sylancl 1cnd syl3anc cncfmpt2f cncfcdm mpbird
+      cncfmptc wceq cncfcn eleqtrd relogcn mp2an eleqtri cnmpt11f eleqtrrd cioo
+      eqeltrrd crn ctg cpr reelprrecn simpr 1rp rpaddcl relogcld recnd rpreccld
+      relogcl adantl rpreccl peano2re sselda dvmptid 0cnd dvmptc dvmptadd 1p0e1
+      mpteq2i eqtrdi tgioo4 cpnf ioorp iooretop eqeltrri dvmptres wf1o relogf1o
+      cdv fveq2 rpcnd eqtrd clt cexp rpred oveq1d mpbid cxr 0xr mp3an1 sylan
+      f1of feqmptd fvres mpteq2ia oveq2d dvrelog eqtr3di oveq2 dvmptco ioossicc
+      mp1i mulridd sseli sylan2 eliooord simpld elrpd elrege0 sylanbrc resabs1d
+      cico sqrtf feqresmpt resqrtcn rescncf mpisyl sqrtcld 2rp rpsqrtcl rpmulcl
+      rpcn dvsqrt 1re resubcl sqge0d sqsqrtd binom2sub1 addsubd 3eqtr4d breqtrd
+      syl subge0d lerecd syldan rexr lbicc2 ubicc2 fv0p1e1 log1 fvoveq1 ge0p1rp
+      sqrt0 dvle resqrtcl lesub1d ) ADEZFAGHZIZAJKLZMNZAONZGHUWTFPLUXAFPLGHUWRB
+      BUAZJKLZMNZJUXCUBLZUXBONZJUCUXFUDLZUBLZFFUWTUXAFAFAFDEZUWRUEQZUWPUWQUFZUW
+      RBFAUGLZUXCMRUHZNZTZBUXLUXDTUXLDUNLZUWRBUXLUXNUXDUWRUXBUXLEZIZUXCRMUXRUXB
+      UXRUXBDEZFUXBGHZUXBAGHZUWRUXQUXSUXTUYAUIZUWRUXIUWPUXQUYBVEUEUXKFAUXBUJUKU
+      LZUMZUXRUXSUXTUYAUYCUOZUPZUQURUWRUXOUSUTNZUXLVALZUYGDVALZVBLZUXPUWRBUXCUX
+      MUYHUYGRVALZUYIUXLUWRUYGSVCNEUXLSVFZUYHUXLVCNEUYGUYGVDZVGUWRUXLDSUWRBUXLD
+      UWRUXQUXSUYDVHVIVJVKZUXLUYGSVLUKUWRBUXLUXCTZUXLRUNLZUYHUYKVBLZUWRUYOUYPEZ
+      UXLRUYOVPZUWRBUXLUXCRUYFVMUWRRSVFZUYOUXLSUNLZEUYRUYSVERDSVNVJVOZUWRBUXBJK
+      UYGUXLUYMKUYGUYGVQLUYGVBLEUWRUYGUYMVRQUWRUYLSSVFZBUXLUXBTVUAEUYNSVSZBUXLS
+      VTWAUWRJSEUYLVUCBUXLJTVUAEUWRWBZUYNVUCUWRVUDQBJUXLSWGWCWDUXLSRUYOWEUKWFUW
+      RUYLUYTUYPUYQWHUYNVUBUXLRUYGUYHUYKUYMUYHVDZUYKVDZWIWAWJUXMUYKUYIVBLZEUWRU
+      XMRDUNLZVUHWKUYTDSVFZVUIVUHWHVUBVJRDUYGUYKUYIUYMVUGUYIVDZWIWLWMQWNUWRUYLV
+      UJUXPUYJWHUYNVJUXLDUYGUYHUYIUYMVUFVUKWIWAWOWQUWRBUXDUXEDWPWRWSNZUYGRRFAWP
+      LZDDSWTEUWRXAQZUWRUXBREZIZUXDVUPUXCVUPVUOJREUXCREUWRVUOXBXCUXBJXDWAZXEXFV
+      UPUXCVUQXGZUWRDBRUXDTYHLBRUXEJUDLZTBRUXETUWRBCUXCJCUAZMNZJVUTUBLZDDUXDUXE
+      SRRRVUNVUNVUQVUPWBZUWRVUTREZIVVAVVDVVADEUWRVUTXHXIXFVVDVVBREUWRVUTXJXIUWR
+      BUXCJDVULUYGSDRVUNUWRUXSIZUXCUXSUXCDEUWRUXBXKXIXFVVEWBZUWRDBDUXCTYHLBDJFK
+      LZTBDJTUWRBUXBJJFDSSDVUNUWRDSUXBVUJUWRVJQXLVVFUWRBDVUNXMVVFVVEXNUWRBJDVUN
+      VUEXOXPBDVVGJXQXRXSRDVFUWRVNQXTUYMRVULEUWRFYAWPLRVULYBFYAYCYDQYEUWRDUXMYH
+      LDCRVVATZYHLCRVVBTUWRUXMVVHDYHUWRUXMCRVUTUXMNZTVVHUWRCRDUXMRDUXMYFRDUXMVP
+      UWRYGRDUXMUUAUUKUUBCRVVIVVAVUTRMUUCUUDXSUUECUUFUUGVUTUXCMYIVUTUXCJUBUUHUU
+      IUWRBRVUSUXEVUPUXEVUPUXEVURYJUULURYKUWRBVUMRUWRUXBVUMEZVUOUWRVVJIUXBVVJUW
+      RUXQUXSVUMUXLUXBFAUUJUUMUYDUUNVVJFUXBYLHZUWRVVJVVKUXBAYLHUXBFAUUOUUPXIUUQ
+      ZVHVIZXTUYMVUMVULEUWRFAYCQZYEUWROFYAUVALZUHZUXLUHZBUXLUXFTZUXPUWRVVQOUXLU
+      HVVRUWROUXLVVOUWRBUXLVVOUWRUXQUXBVVOEZUXRUXSUXTVVSUYDUYEUXBUURUUSVHVIZUUT
+      UWRBSSUXLOSSOVPUWRUVBQUYNUVCYKUWRUXLVVOVFVVPVVODUNLEVVQUXPEVVTUVDVVODUXLV
+      VPUVEUVFWQUWRBUXFUXHDVULUYGRRVUMVUNVUPUXBVUOUXBSEUWRUXBUVKXIZUVGZVUPUXGVU
+      PUCREUXFREZUXGREUVHVUOVWCUWRUXBUVIXIZUCUXFUVJUKZXGDBRUXFTYHLBRUXHTWHUWRBU
+      VLQVVMXTUYMVVNYEUWRVVJVUOUXEUXHGHZVVLVUPUXGUXCGHZVWFVUPFUXCUXGPLZGHVWGVUP
+      FUXFJPLZUCYMLZVWHGVUPVWIVUPUXFDEJDEVWIDEVUPUXFVWDYNUVMUXFJUVNWAUVOVUPUXFU
+      CYMLZUXGPLZJKLZUXBUXGPLZJKLVWJVWHVUPVWLVWNJKVUPVWKUXBUXGPVUPUXBVWAUVPYOYO
+      VUPUXFSEVWJVWMWHVWBUXFUVQUWAVUPUXBJUXGVWAVVCVUPUXGVWEYJUVRUVSUVTVUPUXCUXG
+      VUPUXCVUQYNVUPUXGVWEYNUWBYPVUPUXGUXCVWEVUQUWCYPUWDUWPAYQEZUWQFUXLEZAUWEZF
+      YQEZVWOUWQVWPYRFAUWFYSYTUWPVWOUWQAUXLEZVWQVWRVWOUWQVWSYRFAUWGYSYTUWPUWQXB
+      UXBFWHZUXDJMNFMUXBUWHUWIXSVWTUXFFONFUXBFOYIUWLXSUXBAJMKUWJUXBAOYIUWMUWRUW
+      TUXAFUWRUWSAUWKXEAUWNUXJUWOWF $.
+  $}
+
+  $( Symmetry of the natural logarithm range by negation.  Lemma for ~ logrec .
+     (Contributed by Saveliy Skresanov, 27-Dec-2016.) $)
+  logreclem $p |- ( ( A e. ran log /\ -. ( Im ` A ) = _pi ) ->
+                                                           -u A e. ran log ) $=
+    ( wcel cim cpi wceq cneg wo wa cc clt wbr cle adantr cr wi pire biimpd sylc
+    syl wb clog crn cfv wn w3a logrncn negcld ellogrn biimpi imcl leneg sylancl
+    simp3d renegcli a1i renegcld leloed orcomd orcanai simp2d ltnegcon1 sylancr
+    ltle imneg breq2d breq1d anbi12d mpbir2and 3anass sylanbrc sylibr orrd recn
+    mpd ex anim12i neg11 eqcom bitrdi orbi1d mpbid ) AUAUBZBZACUCZDEZAFZWBBZWCD
+    FZWDFZEZWGGWEWGGWCWJWGWCWJUDZWGWCWKHZWFIBZWHWFCUCZJKZWNDLKZUEZWGWLWMWOWPHZW
+    QWLAWCAIBZWKAUFZMZUGWLWRWHWIJKZWIDLKZWCWJXBWCXBWJWCWSWHWILKZXBWJGZWTWCWSWDD
+    LKZXDWTWCWSWHWDJKZXFWCWSXGXFUEAUHUIZUMWSWDNBZDNBZXFXDOAUJZPXIXJHXFXDWDDUKQU
+    LRWSXDXEWSWHWIWHNBWSDPUNUOWSWDXKUPZUQQRURUSWLWIDJKZXCWCXMWKWCWSXGXMWTWCWSXG
+    XFXHUTWSXJXIXGXMOPXKXJXIHXGXMDWDVAQVBRMWCXMXCOZWKWCWSXNWTWSWINBXJXNXLPWIDVC
+    ULSMVNWLWOXBWPXCWLWSWOXBTXAWSWNWIWHJAVDZVESWLWSWPXCTXAWSWNWIDLXOVFSVGVHWMWO
+    WPVIVJWFUHVKVOVLWCWJWEWGWCDIBZWDIBZHZWJWETWCWSXRWTWSXJXIXRPXKXJXPXIXQDVMWDV
+    MVPVBSXRWJDWDEWEDWDVQDWDVRVSSVTWAUS $.
+
+  $( Logarithm of a reciprocal changes sign.  (Contributed by Saveliy
+     Skresanov, 28-Dec-2016.) $)
+  logrec $p |- ( ( A e. CC /\ A =/= 0 /\ ( Im ` ( log ` A ) ) =/= _pi ) ->
+                                      ( log ` A ) = -u ( log ` ( 1 / A ) ) ) $=
+    ( cc wcel cc0 wne clog cfv cim cpi ce c1 cdiv co cneg wceq wa eflog syl2anc
+    syl crp w3a reccl recne0 eqcomd oveq2d recrec eqtr4d logcld 3eqtr4d 3adant3
+    efneg fveq2d logrncl logef wn df-ne wb lognegb biimprd ax-1cn mp3an1 eleq1d
+    crn divneg2 sylibd wi negcl negeq0 necon3bid rpreccl imbitrid syl2an2r syld
+    biimpa con3d 3impia syl3an3b logreclem stoic3 syld3an3 3eqtr3d ) ABCZADEZAF
+    GZHGZIEZUAZWDJGZFGZKALMZFGZNZJGZFGZWDWLWGWHWMFWBWCWHWMOWFWBWCPZKWJLMZKWKJGZ
+    LMZWHWMWOWJWQKLWOWQWJWOWJBCZWJDEZWQWJOAUBZAUCZWJQRUDUEWOWHAWPAQAUFUGWOWKBCW
+    MWROWOWJXAXBUHWKUKSUIUJULWGWDFVCZCZWIWDOWBWCXDWFAUMUJWDUNSWGWLXCCZWNWLOWBWC
+    WFWKHGIOZUOZXEWFWBWCWEIOZUOZXGWEIUPWBWCXIXGWOXFXHWOXFANZTCZXHWOXFKXJLMZTCZX
+    KWOXFWJNZTCZXMWOXOXFWOWSWTXOXFUQXAXBWJURRUSWOXNXLTKBCWBWCXNXLOUTKAVDVAVBVEW
+    BXJBCZWCXJDEZXMXKVFAVGWBWCXQWBADXJDAVHVIVNXMKXLLMZTCXPXQPZXKXLVJXSXRXJTXJUF
+    VBVKVLVMAURVEVOVPVQWBWCWKXCCZXGXEWOWSWTXTXAXBWJUMRWKVRVSVTWLUNSWA $.
+
+  $( If the ` N ` -th root of an integer ` A ` is rational, that root must be
+     an integer.  Generalization of ~ zsqrtelqelz to positive integer roots.
+     (Contributed by Steven Nguyen, 6-Apr-2023.) $)
+  zrtelqelz $p |- ( ( A e. ZZ /\ N e. NN /\ ( A ^c ( 1 / N ) ) e. QQ ) ->
+                    ( A ^c ( 1 / N ) ) e. ZZ ) $=
+    ( cz wcel cn c1 cdiv co ccxp cdenom cfv wceq 3ad2ant3 cexp 3ad2ant1 syl2anc
+    cq syl wb qden1elz w3a qdencl nnrpd crp 1rp a1i simp2 nnzd 1exp zcn cxproot
+    cc fveq2d zq ibir eqtrd cn0 simp3 nnnn0d denexp 3eqtr2rd exp11nnd mpbid ) A
+    CDZBEDZAFBGHIHZQDZUAZVFJKZFLZVFCDZVHVIFBVHVIVGVDVIEDVEVFUBMUCFUDDVHUEUFVDVE
+    VGUGZVHFBNHZFVFBNHZJKZVIBNHZVHBCDVMFLVHBVLUHBUIRVHVOAJKZFVHVNAJVHAULDZVEVNA
+    LVDVEVRVGAUJOVLABUKPUMVDVEVQFLZVGVDVSVDAQDVSVDSAUNATRUOOUPVHVGBUQDVOVPLVDVE
+    VGURVHBVLUSVFBUTPVAVBVGVDVJVKSVEVFTMVC $.
+
+  $( A positive integer root divides its integer.  (Contributed by Steven
+     Nguyen, 6-Apr-2023.) $)
+  zrtdvds $p |- ( ( A e. ZZ /\ N e. NN /\ ( A ^c ( 1 / N ) ) e. NN ) ->
+                    ( A ^c ( 1 / N ) ) || A ) $=
+    ( cz wcel cn c1 cdiv ccxp w3a cexp cdvds wbr nnz 3ad2ant3 iddvdsexp syl2anc
+    co simp2 cc wceq zcn 3ad2ant1 cxproot breqtrd ) ACDZBEDZAFBGQHQZEDZIZUGUGBJ
+    QZAKUIUGCDZUFUGUJKLUHUEUKUFUGMNUEUFUHRZUGBOPUIASDZUFUJATUEUFUMUHAUAUBULABUC
+    PUD $.
+
+  $( NB: With more infrastructure, the prime ` P ` in ~ rtprmirr could be
+     generalized to any positive integer ` A ` where ` N ` does not divide the
+     greatest common divisor of the exponents in the prime factorization of
+     ` A ` . $)
+  $( The root of a prime number is irrational.  (Contributed by Steven Nguyen,
+     6-Apr-2023.) $)
+  rtprmirr $p |- ( ( P e. Prime /\ N e. ( ZZ>= ` 2 ) ) ->
+                      ( P ^c ( 1 / N ) ) e. ( RR \ QQ ) ) $=
+    ( wcel c2 wa c1 co ccxp cn adantr cc0 adantl wbr wn clt w3a 3ad2ant1 3expia
+    3ad2ant2 mtod cprime cuz cfv cdiv cr prmnn nnred 0red nngt0d ltled eluzelre
+    cq wne eluz2n0 rereccld recxpcld cdvds wceq eluz2gt1 recgt1i syl2anc simprd
+    cz prmgt1 1red cxpltd mpbid nncnd cxp1d breqtrd ltned neneqd cxp0d eqbrtrrd
+    wi simpld gtned wo wb dvdsprime adantlr biimpd mtord nan mpbir prmz eluz2nn
+    simp3 zrtdvds syl3anc ancld nnrpd cxpgt0d elnnz imbitrrdi zrtelqelz eldifd
+    crp ) AUACZBDUBUCCZEZAFBUDGZHGZUEULXAAXBXAAWSAICWTAUFZJZUGZXAKAXAUHZXFXAAXE
+    UIUJXABWTBUECZWSDBUKZLWTBKUMZWSBUNZLUOZUPZXAXCULCZXCVCCZXAXOXCICZXAXPXPXCAU
+    QMZEZXAXRNVOXAXPEZXQNVOXSXQXCAURZXCFURZXAXTNXPXAXCAXAXCAXMXAXCAFHGZAOXAXBFO
+    MZXCYBOMWTYCWSWTKXBOMZYCWTXHFBOMYDYCEXIBUSBUTVAZVBLXAAXBFXFWSFAOMWTAVDJZXLX
+    AVEZVFVGXAAXAAXEVHZVIVJVKVLJXAYANXPXAXCFXAFXCYGXAAKHGZFXCOXAAYHVMXAYDYIXCOM
+    WTYDWSWTYDYCYEVPLXAAKXBXFYFXGXLVFVGVNVQVLJXSXQXTYAVRZWSXPXQYJVSWTAXCVTWAWBW
+    CXAXPXQWDWEXAXPXQWSWTXPXQWSWTXPPAVCCZBICZXPXQWSWTYKXPAWFZQWTWSYLXPBWGZSWSWT
+    XPWHABWIWJRWKTXAXOXOKXCOMZEXPXAXOYOWSWTXOYOWSWTXOPZAXBWSWTAWRCXOWSAXDWLQYPB
+    WTWSXHXOXISWTWSXJXOXKSUOWMRWKXCWNWOTWSWTXNXOWSWTXNPYKYLXNXOWSWTYKXNYMQWTWSY
+    LXNYNSWSWTXNWHABWPWJRTWQ $.
+
+
+$(
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+  Basic ` N ` -th root of unity
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+$)
+
   $( Property of an ` N ` -th root of unity.  (Contributed by Mario Carneiro,
      23-Apr-2015.) $)
   root1id $p |- ( N e. NN -> ( ( -u 1 ^c ( 2 / N ) ) ^ N ) = 1 ) $=
@@ -393382,8 +393530,8 @@ $)
     $d m n A $.  $d m n B $.  $d m n N $.
     $( Solve an equation involving an ` N ` -th power.  The expression
        ` -u 1 ^c ( 2 / N ) = exp ( 2 _pi _i / N ) ` is a way to write the
-       primitive ` N ` -th root of unity with the smallest positive argument.
-       (Contributed by Mario Carneiro, 23-Apr-2015.) $)
+       primitive ` N ` -th root of unity with the smallest positive argument,
+       see also ~ bruval2 .  (Contributed by Mario Carneiro, 23-Apr-2015.) $)
     cxpeq $p |- ( ( A e. CC /\ N e. NN /\ B e. CC ) -> ( ( A ^ N ) = B <->
       E. n e. ( 0 ... ( N - 1 ) ) A = ( ( B ^c ( 1 / N ) ) x.
         ( ( -u 1 ^c ( 2 / N ) ) ^ n ) ) ) ) $=
@@ -393528,8 +393676,9 @@ $)
 
   ${
     bru3eq.w $e |- W = ( bRoU ` 3 ) $.
-    $( An alternate way to express the basic 3rd root of unity.  (Contributed
-       by AV, 24-Oct-2026.) $)
+    $( An alternate way to express the basic 3rd root of unity (called "basic
+       cube root of unity" in the following).  (Contributed by AV,
+       24-Oct-2026.) $)
     bru3val $p |- W = ( ( -u 1 + ( _i x. ( sqrt ` 3 ) ) ) / 2 ) $=
       ( c3 cfv c2 cpi cmul co cdiv ccos ci csin caddc wceq 2cn 2ne0 oveq2i cmin
       c1 3eqtri cbru cneg csqrt cn wcel 3nn bruval3 ax-mp ax-icn 3pos sqrtpclii
@@ -393549,7 +393698,7 @@ $)
       YHYIVSUUDUUFNVFYGXIXTYFGWKUHQUUFUUGEGUUGUUFXIEXDEXKOPVBZOPWLWEQXIEUUHOPWM
       TTQWNWOT $.
 
-    $( The complex conjugate of the basic 3rd root of unity.  (Contributed by
+    $( The complex conjugate of the basic cube root of unity.  (Contributed by
        AV, 24-Oct-2026.) $)
     bru3cj $p |- ( * ` W ) = ( W ^ 2 ) $=
       ( ccj cfv c1 cneg c2 c3 co cexp wcel wceq ax-mp eqtri fveq2i cc wa pm3.2i
@@ -393559,7 +393708,7 @@ $)
       APKZQVKVLVMUGGHUHUIUJUKRUTVAUMMVBULMTOVGEUNKZQVJVELVGVNSUOREHUPMNVBAVDGJA
       VBVHTUQURUS $.
 
-    $( The square of the basic 3rd root of unity.  (Contributed by AV,
+    $( The square of the basic cube root of unity.  (Contributed by AV,
        24-Oct-2026.) $)
     bru3sq $p |- ( W ^ 2 ) = ( ( -u 1 / 2 )
                                - ( _i x. ( ( sqrt ` 3 ) / 2 ) ) ) $=
@@ -393570,7 +393719,7 @@ $)
       AVJCABUENVJVKCVJVDVIEIGZMGVKVCVIEUFJVEOVEKVAUJUGZUHZUIPQUKVMVGVDMJVEEOVOP
       QULUMUNNVDSRVFSRVLVHUOVCUPTVEVNTVDVFUQURUSUT $.
 
-    $( The basic 3rd root of unity ` _om ` satisfies the equation
+    $( The basic cube root of unity ` _om ` satisfies the equation
        ` _om ^ 2 + _om + 1 = 0 ` .  (Contributed by AV, 24-Oct-2026.) $)
     bru3eq $p |- ( ( ( W ^ 2 ) + W ) + 1 ) = 0 $=
       ( c2 co caddc c1 cneg cdiv ci cmul cc0 oveq1i wcel ax-1cn 2cn 2ne0 oveq2i
@@ -393584,7 +393733,7 @@ $)
       VKUTVBVCZVDOPVEWPVTVQEIVRCTWQOPVFQSQVQRMZVTRMWRWOWHUIWMIVSTVRCWQOPUQVDWMV
       QVTVQVGUKSLFFNNVHVIWGKGKWFKVLUOVJSVM $.
 
-    $( The square of the basic 3rd root of unity expressed by the basic 3rd
+    $( The square of the basic cube root of unity expressed by the basic cube
        root of unity.  (Contributed by AV, 24-Oct-2026.) $)
     bru3sqbru $p |- ( W ^ 2 ) = ( -u 1 - W ) $=
       ( c2 cexp co c1 caddc cneg cmin cc0 wceq ax-1cn c3 cbru cfv cc wcel mp2an
@@ -393592,10 +393741,7 @@ $)
       addcli addeq0 mpbi negdi2 eqtri ) ACDEZFAGEZHZFHAIEZUPUQGEZJKZUPURKZUTUPA
       FGEZGEUPAGEFGEJUQVCUPGFALAMNOZPBMSQVDPQTMUAUBUCZUDUEUPAFAVEUFZVELUGABUHUI
       UPPQUQPQVAVBUJVFFALVEUKUPUQULRUMFPQAPQURUSKLVEFAUNRUO $.
-  $}
 
-  ${
-    bru3sqbru2.w $e |- W = ( bRoU ` 3 ) $.
     $( The square of the basic cube root of unity expressed by the basic cube
        root of unity.  (Contributed by AV, 21-Nov-2026.) $)
     bru3sqbru2 $p |- ( W ^ 2 ) = ( ( -u 1 x. W ) + -u 1 ) $=
@@ -393603,148 +393749,27 @@ $)
       cn 3nn brucn eqeltri negsubi negcli mulm1i eqcomi oveq1i addcomli 3eqtr2i
       ax-mp ) ACDEFGZAHEUJAGZIEUJAJEZUJIEZABKUJALAMNOZPBMRQUNPQSMTUIUAZUBUKUJUM
       AUOUCLUKULUJIULUKAUOUDUEUFUGUH $.
+
+    $( The basic cubic root of unity plus its conjugate is minus 1.
+       (Contributed by AV, 27-Nov-2026.) $)
+    bru3cjadd $p |- ( W + ( * ` W ) ) = -u 1 $=
+      ( ccj caddc co c1 cneg cmin c2 cexp bru3cj bru3sqbru eqtri oveq2i c3 cbru
+      cfv cc cn wcel 3nn brucn ax-mp eqeltri neg1cn pncan3i ) AACQZDEAFGZAHEZDE
+      UHUGUIADUGAIJEUIABKABLMNAUHAOPQZRBOSTUJRTUAOUBUCUDUEUFM $.
+
+    $( The basic cubic root of unity multiplied by its conjugate is 1.
+       (Contributed by AV, 27-Nov-2026.) $)
+    bru3cjmul $p |- ( W x. ( * ` W ) ) = 1 $=
+      ( cfv cmul co c1 c2 c3 ccxp wcel wceq eqtri cexp oveq1i cc neg1cn 2cn 3cn
+      mp3an caddc ccj cneg cdiv cbru cn 3nn bruval2 bru3cj cn0 3ne0 divcli 2nn0
+      ax-mp cxpmul2 3eqtr4i oveq12i mulridi eqcomi 1p2e3 oveq2i ax-1cn divcan1i
+      adddii 3eqtr3i cc0 wa neg1ne0 pm3.2i mulcli cxpadd cz 2z cxpexpz neg1sqe1
+      wne ) AAUACZDEFUBZGHUCEZIEZVQVRGDEZIEZDEZFAVSVPWADAHUDCZVSBHUEJWCVSKUFHUG
+      UMLZAGMEVSGMEZVPWAAVSGMWDNABUHVQOJZVROJZGUIJWAWEKPGHQRUJUKZULVQVRGUNSUOUP
+      VQVRVTTEZIEZVQGIEZWBFWIGVQIWIVRFDEZVTTEZGVRWLVTTWLVRVRWHUQURNVRFGTEZDEVRH
+      DEWMGWNHVRDUSUTVRFGWHVAQVCGHQRUJVBVDLUTWFVQVEVOZVFWGVTOJWJWBKWFWOPVGVHWHV
+      RGWHQVIVQVRVTVJSWKVQGMEZFWFWOGVKJWKWPKPVGVLVQGVMSVNLVDL $.
   $}
-
-  $( If the ` N ` -th root of an integer ` A ` is rational, that root must be
-     an integer.  Generalization of ~ zsqrtelqelz to positive integer roots.
-     (Contributed by Steven Nguyen, 6-Apr-2023.) $)
-  zrtelqelz $p |- ( ( A e. ZZ /\ N e. NN /\ ( A ^c ( 1 / N ) ) e. QQ ) ->
-                    ( A ^c ( 1 / N ) ) e. ZZ ) $=
-    ( cz wcel cn c1 cdiv co ccxp cdenom cfv wceq 3ad2ant3 cexp 3ad2ant1 syl2anc
-    cq syl wb qden1elz w3a qdencl nnrpd crp 1rp a1i simp2 nnzd 1exp zcn cxproot
-    cc fveq2d zq ibir eqtrd cn0 simp3 nnnn0d denexp 3eqtr2rd exp11nnd mpbid ) A
-    CDZBEDZAFBGHIHZQDZUAZVFJKZFLZVFCDZVHVIFBVHVIVGVDVIEDVEVFUBMUCFUDDVHUEUFVDVE
-    VGUGZVHFBNHZFVFBNHZJKZVIBNHZVHBCDVMFLVHBVLUHBUIRVHVOAJKZFVHVNAJVHAULDZVEVNA
-    LVDVEVRVGAUJOVLABUKPUMVDVEVQFLZVGVDVSVDAQDVSVDSAUNATRUOOUPVHVGBUQDVOVPLVDVE
-    VGURVHBVLUSVFBUTPVAVBVGVDVJVKSVEVFTMVC $.
-
-  $( A positive integer root divides its integer.  (Contributed by Steven
-     Nguyen, 6-Apr-2023.) $)
-  zrtdvds $p |- ( ( A e. ZZ /\ N e. NN /\ ( A ^c ( 1 / N ) ) e. NN ) ->
-                    ( A ^c ( 1 / N ) ) || A ) $=
-    ( cz wcel cn c1 cdiv ccxp w3a cexp cdvds wbr nnz 3ad2ant3 iddvdsexp syl2anc
-    co simp2 cc wceq zcn 3ad2ant1 cxproot breqtrd ) ACDZBEDZAFBGQHQZEDZIZUGUGBJ
-    QZAKUIUGCDZUFUGUJKLUHUEUKUFUGMNUEUFUHRZUGBOPUIASDZUFUJATUEUFUMUHAUAUBULABUC
-    PUD $.
-
-  $( NB: With more infrastructure, the prime ` P ` in ~ rtprmirr could be
-     generalized to any positive integer ` A ` where ` N ` does not divide the
-     greatest common divisor of the exponents in the prime factorization of
-     ` A ` . $)
-  $( The root of a prime number is irrational.  (Contributed by Steven Nguyen,
-     6-Apr-2023.) $)
-  rtprmirr $p |- ( ( P e. Prime /\ N e. ( ZZ>= ` 2 ) ) ->
-                      ( P ^c ( 1 / N ) ) e. ( RR \ QQ ) ) $=
-    ( wcel c2 wa c1 co ccxp cn adantr cc0 adantl wbr wn clt w3a 3ad2ant1 3expia
-    3ad2ant2 mtod cprime cuz cfv cdiv cr prmnn nnred 0red nngt0d ltled eluzelre
-    cq wne eluz2n0 rereccld recxpcld cdvds wceq eluz2gt1 recgt1i syl2anc simprd
-    cz prmgt1 1red cxpltd mpbid nncnd cxp1d breqtrd ltned neneqd cxp0d eqbrtrrd
-    wi simpld gtned wo wb dvdsprime adantlr biimpd mtord nan mpbir prmz eluz2nn
-    simp3 zrtdvds syl3anc ancld nnrpd cxpgt0d elnnz imbitrrdi zrtelqelz eldifd
-    crp ) AUACZBDUBUCCZEZAFBUDGZHGZUEULXAAXBXAAWSAICWTAUFZJZUGZXAKAXAUHZXFXAAXE
-    UIUJXABWTBUECZWSDBUKZLWTBKUMZWSBUNZLUOZUPZXAXCULCZXCVCCZXAXOXCICZXAXPXPXCAU
-    QMZEZXAXRNVOXAXPEZXQNVOXSXQXCAURZXCFURZXAXTNXPXAXCAXAXCAXMXAXCAFHGZAOXAXBFO
-    MZXCYBOMWTYCWSWTKXBOMZYCWTXHFBOMYDYCEXIBUSBUTVAZVBLXAAXBFXFWSFAOMWTAVDJZXLX
-    AVEZVFVGXAAXAAXEVHZVIVJVKVLJXAYANXPXAXCFXAFXCYGXAAKHGZFXCOXAAYHVMXAYDYIXCOM
-    WTYDWSWTYDYCYEVPLXAAKXBXFYFXGXLVFVGVNVQVLJXSXQXTYAVRZWSXPXQYJVSWTAXCVTWAWBW
-    CXAXPXQWDWEXAXPXQWSWTXPXQWSWTXPPAVCCZBICZXPXQWSWTYKXPAWFZQWTWSYLXPBWGZSWSWT
-    XPWHABWIWJRWKTXAXOXOKXCOMZEXPXAXOYOWSWTXOYOWSWTXOPZAXBWSWTAWRCXOWSAXDWLQYPB
-    WTWSXHXOXISWTWSXJXOXKSUOWMRWKXCWNWOTWSWTXNXOWSWTXNPYKYLXNXOWSWTYKXNYMQWTWSY
-    LXNYNSWSWTXNWHABWPWJRTWQ $.
-
-  ${
-    $d x y A $.
-    $( An upper bound on the logarithm.  (Contributed by Mario Carneiro,
-       2-May-2016.)  (Proof shortened by AV, 2-Aug-2021.) $)
-    loglesqrt $p |- ( ( A e. RR /\ 0 <_ A ) ->
-        ( log ` ( A + 1 ) ) <_ ( sqrt ` A ) ) $=
-      ( vx vy cr wcel cc0 cle wbr wa c1 caddc co clog cfv csqrt cmin a1i crp cc
-      cmpt cv cdiv c2 cmul 0re simpl cicc cres w3a elicc2 sylancr biimpa simp1d
-      ccncf simp2d ge0p1rpd fvresd mpteq2dva ccnfld ctopn crest ccn ctopon eqid
-      wb wss cnfldtopon ex ssrdv ax-resscn sstrdi resttopon fmpttd rpssre sstri
-      wf ctx addcn ssid cncfmptid sylancl 1cnd syl3anc cncfmpt2f cncfcdm mpbird
-      cncfmptc wceq cncfcn eleqtrd relogcn mp2an eleqtri cnmpt11f eleqtrrd cioo
-      eqeltrrd crn ctg cpr reelprrecn simpr 1rp rpaddcl relogcld recnd rpreccld
-      relogcl adantl rpreccl peano2re sselda dvmptid 0cnd dvmptc dvmptadd 1p0e1
-      mpteq2i eqtrdi tgioo4 cpnf ioorp iooretop eqeltrri dvmptres wf1o relogf1o
-      cdv fveq2 rpcnd eqtrd clt cexp rpred oveq1d mpbid cxr 0xr mp3an1 sylan
-      f1of feqmptd fvres mpteq2ia oveq2d dvrelog eqtr3di oveq2 dvmptco ioossicc
-      mp1i mulridd sseli sylan2 eliooord simpld elrpd elrege0 sylanbrc resabs1d
-      cico sqrtf feqresmpt resqrtcn rescncf mpisyl sqrtcld 2rp rpsqrtcl rpmulcl
-      rpcn dvsqrt 1re resubcl sqge0d sqsqrtd binom2sub1 addsubd 3eqtr4d breqtrd
-      syl subge0d lerecd syldan rexr lbicc2 ubicc2 fv0p1e1 log1 fvoveq1 ge0p1rp
-      sqrt0 dvle resqrtcl lesub1d ) ADEZFAGHZIZAJKLZMNZAONZGHUWTFPLUXAFPLGHUWRB
-      BUAZJKLZMNZJUXCUBLZUXBONZJUCUXFUDLZUBLZFFUWTUXAFAFAFDEZUWRUEQZUWPUWQUFZUW
-      RBFAUGLZUXCMRUHZNZTZBUXLUXDTUXLDUNLZUWRBUXLUXNUXDUWRUXBUXLEZIZUXCRMUXRUXB
-      UXRUXBDEZFUXBGHZUXBAGHZUWRUXQUXSUXTUYAUIZUWRUXIUWPUXQUYBVEUEUXKFAUXBUJUKU
-      LZUMZUXRUXSUXTUYAUYCUOZUPZUQURUWRUXOUSUTNZUXLVALZUYGDVALZVBLZUXPUWRBUXCUX
-      MUYHUYGRVALZUYIUXLUWRUYGSVCNEUXLSVFZUYHUXLVCNEUYGUYGVDZVGUWRUXLDSUWRBUXLD
-      UWRUXQUXSUYDVHVIVJVKZUXLUYGSVLUKUWRBUXLUXCTZUXLRUNLZUYHUYKVBLZUWRUYOUYPEZ
-      UXLRUYOVPZUWRBUXLUXCRUYFVMUWRRSVFZUYOUXLSUNLZEUYRUYSVERDSVNVJVOZUWRBUXBJK
-      UYGUXLUYMKUYGUYGVQLUYGVBLEUWRUYGUYMVRQUWRUYLSSVFZBUXLUXBTVUAEUYNSVSZBUXLS
-      VTWAUWRJSEUYLVUCBUXLJTVUAEUWRWBZUYNVUCUWRVUDQBJUXLSWGWCWDUXLSRUYOWEUKWFUW
-      RUYLUYTUYPUYQWHUYNVUBUXLRUYGUYHUYKUYMUYHVDZUYKVDZWIWAWJUXMUYKUYIVBLZEUWRU
-      XMRDUNLZVUHWKUYTDSVFZVUIVUHWHVUBVJRDUYGUYKUYIUYMVUGUYIVDZWIWLWMQWNUWRUYLV
-      UJUXPUYJWHUYNVJUXLDUYGUYHUYIUYMVUFVUKWIWAWOWQUWRBUXDUXEDWPWRWSNZUYGRRFAWP
-      LZDDSWTEUWRXAQZUWRUXBREZIZUXDVUPUXCVUPVUOJREUXCREUWRVUOXBXCUXBJXDWAZXEXFV
-      UPUXCVUQXGZUWRDBRUXDTYHLBRUXEJUDLZTBRUXETUWRBCUXCJCUAZMNZJVUTUBLZDDUXDUXE
-      SRRRVUNVUNVUQVUPWBZUWRVUTREZIVVAVVDVVADEUWRVUTXHXIXFVVDVVBREUWRVUTXJXIUWR
-      BUXCJDVULUYGSDRVUNUWRUXSIZUXCUXSUXCDEUWRUXBXKXIXFVVEWBZUWRDBDUXCTYHLBDJFK
-      LZTBDJTUWRBUXBJJFDSSDVUNUWRDSUXBVUJUWRVJQXLVVFUWRBDVUNXMVVFVVEXNUWRBJDVUN
-      VUEXOXPBDVVGJXQXRXSRDVFUWRVNQXTUYMRVULEUWRFYAWPLRVULYBFYAYCYDQYEUWRDUXMYH
-      LDCRVVATZYHLCRVVBTUWRUXMVVHDYHUWRUXMCRVUTUXMNZTVVHUWRCRDUXMRDUXMYFRDUXMVP
-      UWRYGRDUXMUUAUUKUUBCRVVIVVAVUTRMUUCUUDXSUUECUUFUUGVUTUXCMYIVUTUXCJUBUUHUU
-      IUWRBRVUSUXEVUPUXEVUPUXEVURYJUULURYKUWRBVUMRUWRUXBVUMEZVUOUWRVVJIUXBVVJUW
-      RUXQUXSVUMUXLUXBFAUUJUUMUYDUUNVVJFUXBYLHZUWRVVJVVKUXBAYLHUXBFAUUOUUPXIUUQ
-      ZVHVIZXTUYMVUMVULEUWRFAYCQZYEUWROFYAUVALZUHZUXLUHZBUXLUXFTZUXPUWRVVQOUXLU
-      HVVRUWROUXLVVOUWRBUXLVVOUWRUXQUXBVVOEZUXRUXSUXTVVSUYDUYEUXBUURUUSVHVIZUUT
-      UWRBSSUXLOSSOVPUWRUVBQUYNUVCYKUWRUXLVVOVFVVPVVODUNLEVVQUXPEVVTUVDVVODUXLV
-      VPUVEUVFWQUWRBUXFUXHDVULUYGRRVUMVUNVUPUXBVUOUXBSEUWRUXBUVKXIZUVGZVUPUXGVU
-      PUCREUXFREZUXGREUVHVUOVWCUWRUXBUVIXIZUCUXFUVJUKZXGDBRUXFTYHLBRUXHTWHUWRBU
-      VLQVVMXTUYMVVNYEUWRVVJVUOUXEUXHGHZVVLVUPUXGUXCGHZVWFVUPFUXCUXGPLZGHVWGVUP
-      FUXFJPLZUCYMLZVWHGVUPVWIVUPUXFDEJDEVWIDEVUPUXFVWDYNUVMUXFJUVNWAUVOVUPUXFU
-      CYMLZUXGPLZJKLZUXBUXGPLZJKLVWJVWHVUPVWLVWNJKVUPVWKUXBUXGPVUPUXBVWAUVPYOYO
-      VUPUXFSEVWJVWMWHVWBUXFUVQUWAVUPUXBJUXGVWAVVCVUPUXGVWEYJUVRUVSUVTVUPUXCUXG
-      VUPUXCVUQYNVUPUXGVWEYNUWBYPVUPUXGUXCVWEVUQUWCYPUWDUWPAYQEZUWQFUXLEZAUWEZF
-      YQEZVWOUWQVWPYRFAUWFYSYTUWPVWOUWQAUXLEZVWQVWRVWOUWQVWSYRFAUWGYSYTUWPUWQXB
-      UXBFWHZUXDJMNFMUXBUWHUWIXSVWTUXFFONFUXBFOYIUWLXSUXBAJMKUWJUXBAOYIUWMUWRUW
-      TUXAFUWRUWSAUWKXEAUWNUXJUWOWF $.
-  $}
-
-  $( Symmetry of the natural logarithm range by negation.  Lemma for ~ logrec .
-     (Contributed by Saveliy Skresanov, 27-Dec-2016.) $)
-  logreclem $p |- ( ( A e. ran log /\ -. ( Im ` A ) = _pi ) ->
-                                                           -u A e. ran log ) $=
-    ( wcel cim cpi wceq cneg wo wa cc clt wbr cle adantr cr wi pire biimpd sylc
-    syl wb clog crn cfv wn w3a logrncn negcld ellogrn biimpi imcl leneg sylancl
-    simp3d renegcli a1i renegcld leloed orcomd orcanai simp2d ltnegcon1 sylancr
-    ltle imneg breq2d breq1d anbi12d mpbir2and 3anass sylanbrc sylibr orrd recn
-    mpd ex anim12i neg11 eqcom bitrdi orbi1d mpbid ) AUAUBZBZACUCZDEZAFZWBBZWCD
-    FZWDFZEZWGGWEWGGWCWJWGWCWJUDZWGWCWKHZWFIBZWHWFCUCZJKZWNDLKZUEZWGWLWMWOWPHZW
-    QWLAWCAIBZWKAUFZMZUGWLWRWHWIJKZWIDLKZWCWJXBWCXBWJWCWSWHWILKZXBWJGZWTWCWSWDD
-    LKZXDWTWCWSWHWDJKZXFWCWSXGXFUEAUHUIZUMWSWDNBZDNBZXFXDOAUJZPXIXJHXFXDWDDUKQU
-    LRWSXDXEWSWHWIWHNBWSDPUNUOWSWDXKUPZUQQRURUSWLWIDJKZXCWCXMWKWCWSXGXMWTWCWSXG
-    XFXHUTWSXJXIXGXMOPXKXJXIHXGXMDWDVAQVBRMWCXMXCOZWKWCWSXNWTWSWINBXJXNXLPWIDVC
-    ULSMVNWLWOXBWPXCWLWSWOXBTXAWSWNWIWHJAVDZVESWLWSWPXCTXAWSWNWIDLXOVFSVGVHWMWO
-    WPVIVJWFUHVKVOVLWCWJWEWGWCDIBZWDIBZHZWJWETWCWSXRWTWSXJXIXRPXKXJXPXIXQDVMWDV
-    MVPVBSXRWJDWDEWEDWDVQDWDVRVSSVTWAUS $.
-
-  $( Logarithm of a reciprocal changes sign.  (Contributed by Saveliy
-     Skresanov, 28-Dec-2016.) $)
-  logrec $p |- ( ( A e. CC /\ A =/= 0 /\ ( Im ` ( log ` A ) ) =/= _pi ) ->
-                                      ( log ` A ) = -u ( log ` ( 1 / A ) ) ) $=
-    ( cc wcel cc0 wne clog cfv cim cpi ce c1 cdiv co cneg wceq wa eflog syl2anc
-    syl crp w3a reccl recne0 eqcomd oveq2d recrec eqtr4d logcld 3eqtr4d 3adant3
-    efneg fveq2d logrncl logef wn df-ne wb lognegb biimprd ax-1cn mp3an1 eleq1d
-    crn divneg2 sylibd wi negcl negeq0 necon3bid rpreccl imbitrid syl2an2r syld
-    biimpa con3d 3impia syl3an3b logreclem stoic3 syld3an3 3eqtr3d ) ABCZADEZAF
-    GZHGZIEZUAZWDJGZFGZKALMZFGZNZJGZFGZWDWLWGWHWMFWBWCWHWMOWFWBWCPZKWJLMZKWKJGZ
-    LMZWHWMWOWJWQKLWOWQWJWOWJBCZWJDEZWQWJOAUBZAUCZWJQRUDUEWOWHAWPAQAUFUGWOWKBCW
-    MWROWOWJXAXBUHWKUKSUIUJULWGWDFVCZCZWIWDOWBWCXDWFAUMUJWDUNSWGWLXCCZWNWLOWBWC
-    WFWKHGIOZUOZXEWFWBWCWEIOZUOZXGWEIUPWBWCXIXGWOXFXHWOXFANZTCZXHWOXFKXJLMZTCZX
-    KWOXFWJNZTCZXMWOXOXFWOWSWTXOXFUQXAXBWJURRUSWOXNXLTKBCWBWCXNXLOUTKAVDVAVBVEW
-    BXJBCZWCXJDEZXMXKVFAVGWBWCXQWBADXJDAVHVIVNXMKXLLMZTCXPXQPZXKXLVJXSXRXJTXJUF
-    VBVKVLVMAURVEVOVPVQWBWCWKXCCZXGXEWOWSWTXTXAXBWJUMRWKVRVSVTWLUNSWA $.
 
 
 $(
