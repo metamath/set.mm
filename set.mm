@@ -51878,12 +51878,12 @@ $)
     $( Lemma for ~ axprg .  (Contributed by GG, 11-Mar-2026.) $)
     axprglem $p |- ( x = A -> E. z A. w ( ( w = A \/ w = B ) -> w e. z ) ) $=
       ( vy cv wceq weq wo wal wex ax-pr eqtr3 expcom imim1d alimdv eximdv mpi
-      wi wel iseqsetv-clel orim2d exlimiv sylbir wn alnex orel2 pm2.67-2 al2imi
-      syl9 pm2.61i orim1d ) AGZDHZCAIZCGZEHZJZCBUAZTZCKZBLZUQDHZURJZUTTZCKZBLUR
-      CLZVCVHFGZEHZFLVCFCEUBVJVCFVJUPCFIZJZUTTZCKZBLVCAFBCMVJVNVBBVJVMVACVJUSVL
-      UTVJURVKUPURVJVKUQVIENOUCPQRSUDUEVHUFZUPUPJUTTZCKZBLVCAABCMVOVQVBBVOURUFZ
-      CKVQVBTURCUGVRVPVACVRUSUPVPUTURUPUHUPUTUPUIUKUJUERSULUOVBVGBUOVAVFCUOVEUS
-      UTUOVDUPURVDUOUPUQUNDNOUMPQRS $.
+      wi wel iseqsetvlem orim2d exlimiv sylbir alnex orel2 pm2.67-2 syl9 al2imi
+      wn pm2.61i orim1d ) AGZDHZCAIZCGZEHZJZCBUAZTZCKZBLZUQDHZURJZUTTZCKZBLURCL
+      ZVCVHFGZEHZFLVCFCEUBVJVCFVJUPCFIZJZUTTZCKZBLVCAFBCMVJVNVBBVJVMVACVJUSVLUT
+      VJURVKUPURVJVKUQVIENOUCPQRSUDUEVHUKZUPUPJUTTZCKZBLVCAABCMVOVQVBBVOURUKZCK
+      VQVBTURCUFVRVPVACVRUSUPVPUTURUPUGUPUTUPUHUIUJUERSULUOVBVGBUOVAVFCUOVEUSUT
+      UOVDUPURVDUOUPUQUNDNOUMPQRS $.
 
     $( Derive The Axiom of Pairing with class variables.  (Contributed by GG,
        6-Mar-2026.) $)
@@ -51894,7 +51894,7 @@ $)
       VCUOVDUMVBCMUMVBDMNOVEVAEVCVAVDEABCDPVDUOUNHZURKZBLZAIVAEABDCPVHUTAVGUSBU
       PVFURUNUOQUARUBUCUKUDUEUQTZUTAVIUTKAVIUPTZBLUTUPBUFVJUSBUPURUGRUHULUIUJ
       $.
-    $( $j usage 'axprg' avoids 'ax-sep' 'ax-nul'; $)
+    $( $j usage 'axprg' avoids 'ax-8' 'ax-sep' 'ax-nul' 'df-clel'; $)
   $}
 
   ${
@@ -131262,8 +131262,34 @@ $)
   ${
     $d c y $.
     $( ` 0 ` is its own additive identity.  (Contributed by Scott Fenton,
-       3-Jan-2013.) $)
+       3-Jan-2013.)  Reduce dependencies on axioms.  (Revised by Beckett
+       Kaplinski, 21-Nov-2026.) $)
     00id $p |- ( 0 + 0 ) = 0 $=
+      ( vc vy cc0 cr wcel cv caddc co wceq wrex 0re wa cmul c1 recnd a1i eqtr3d
+      oveq1d mulcomd syl2anc ax-rnegex wi oveq2 eqeq1d biimpd adantld ax-rrecex
+      wne adantlr simplll simprl recni mulassd oveq1 ax-1cn mulcomi ax-mp eqtri
+      cc ax-1rid eqtrdi ad2antll simpllr remulcl mpan2 ad2antrl adddid readdcld
+      oveq12d 3eqtr4d 0red remulcld addassd eqtr2d sylan2 readdcan mp3an2 mpbid
+      wb rexlimddv expcom pm2.61ine rexlimiva mp2b ) CDEZCAFZGHZCIZADJCCGHZCIZK
+      ACUAWHWJADWFDEZWHLZWJUBWFCWFCIZWHWJWKWMWHWJWMWGWICWFCCGUCUDUEUFWLWFCUHZWJ
+      WLWNLZWFBFZMHZNIZWJBDWKWNWRBDJWHBWFUGUIWOWPDEZWRLZLZWFWPCMHZMHZCGHZWICXAX
+      CCCGXAWQCMHZXCCXAWFWPCXAWFWKWHWNWTUJZOZXAWPWOWSWRUKZOCUSEXACKULZPZUMWRXEC
+      IWOWSWRXENCMHZCWQNCMUNXKCNMHZCNCUOXIUPWEXLCIKCUTUQURVAVBQRXACXBMHZXDGHZXM
+      CGHZIZXDCIZXAXOXMXCGHZCGHXNXAXMXRCGXAWGXBMHZXMXRXAWGCXBMWKWHWNWTVCRXAXBWG
+      MHXBCMHZXBWFMHZGHXSXRXAXBCWFXAXBWSXBDEZWOWRWSWEYBKWPCVDVEZVFZOZXJXGVGXAWG
+      XBXAWGXACWFWEXAKPXFVHOYESXAXMXTXCYAGXACXBXJYESXAWFXBXGYESVIVJQRXAXMXCCXAX
+      MWSXMDEZWOWRWSCXBWSVKYCVLVFZOXAXCXAWKYBXCDEZXFYDWFXBVDZTOXJVMVNXAXDDEZYFX
+      PXQVSZXAWKWSYJXFXHWKWSLZXCCWSWKYBYHYCYIVOYLVKVHTYGYJWEYFYKKXDCXMVPVQTVRQV
+      TWAWBWCWD $.
+    $( $j usage '00id' avoids 'ax-icn' 'ax-addcl' 'ax-mulcl' 'ax-i2m1'; $)
+  $}
+
+  ${
+    $d c y $.
+    $( Obsolete version of ~ 00id as of 28-Nov-2026.  (Contributed by Scott
+       Fenton, 3-Jan-2013.)  (Proof modification is discouraged.)
+       (New usage is discouraged.) $)
+    00idOLD $p |- ( 0 + 0 ) = 0 $=
       ( vc vy cc0 cr wcel cv caddc co wceq 0re wa cmul c1 cc 0cn syl2anc eqtr3d
       recnd oveq1d remulcl wrex ax-rnegex oveq2 eqeq1d biimpd adantld ax-rrecex
       wi wne adantlr simplll simprl mulass mp3an3 oveq1 mullidi eqtrdi ad2antll
@@ -247377,14 +247403,14 @@ $)
        ` ( pmTrsp `` (/) ) = (/) ` .  (Contributed by AV, 6-Aug-2019.) $)
     pmtrsn $p |- ( pmTrsp ` { A } ) = (/) $=
       ( vp vy vz csn cv c2o cen wbr crab cmpt c0 cvv wcel wceq eqid ax-mp mpbir
-      wn wral cpmtr cfv cpw wel cdif cuni cif snex pmtrfval cdm cpr 2on0 ensymb
-      dmmpt en0 bitri nemtbir snnen2o breq1 notbid ralpr mpbir2an raleqi rabeq0
-      0ex pwsn rabeqi rab0 3eqtri wrel wb mptrel reldm0 eqtri ) AEZUAUBZBCFZGHI
-      ZCVOUCZJZDVODBUDBFDFZEUEUFWAUGKZKZLVOMNVPWCOAUHZCDVOVPMBVPPUIQWCLOZWCUJZL
-      OZWFWBMNZBVTJWHBLJLBVTWBWCWCPUNWHBVTLVTLOVRSZCVSTZWJWICLVOUKZTZWLLGHIZSZV
-      OGHIZSZWMGLULWMGLHIGLOLGUMGUOUPUQAURWIWNWPCLVOVEWDVQLOVRWMVQLGHUSUTVQVOOV
-      RWOVQVOGHUSUTVAVBWICVSWKAVFVCRVRCVSVDRVGWHBVHVIWCVJWEWGVKBVTWBVLWCVMQRVN
-      $.
+      wn wral cpmtr cfv cpw wel cdif cuni cif snex pmtrfval cdm dmmpt 2on0 en0r
+      cpr nemtbir snnen2o breq1 notbid ralpr mpbir2an pwsn raleqi rabeq0 rabeqi
+      0ex rab0 3eqtri wrel wb mptrel reldm0 eqtri ) AEZUAUBZBCFZGHIZCVMUCZJZDVM
+      DBUDBFDFZEUEUFVSUGKZKZLVMMNVNWAOAUHZCDVMVNMBVNPUIQWALOZWAUJZLOZWDVTMNZBVR
+      JWFBLJLBVRVTWAWAPUKWFBVRLVRLOVPSZCVQTZWHWGCLVMUNZTZWJLGHIZSZVMGHIZSZWKGLU
+      LGUMUOAUPWGWLWNCLVMVEWBVOLOVPWKVOLGHUQURVOVMOVPWMVOVMGHUQURUSUTWGCVQWIAVA
+      VBRVPCVQVCRVDWFBVFVGWAVHWCWEVIBVRVTVJWAVKQRVL $.
+    $( $j usage 'pmtrsn' avoids 'ax-un'; $)
   $}
 
   ${
