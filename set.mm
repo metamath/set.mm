@@ -598704,7 +598704,7 @@ $)
        the rest of the construction).  (Contributed by Adrian Ducourtial,
        17-Nov-2026.) $)
     df-sgm0 $a |- Sgm0 = ( j e. Top |-> recs ( ( s e. _V |-> if ( dom s C_ 1o ,
-               j , { x | E. y e. ~P U. ran s ( z ~<_ _om /\ x = U_ z e. y ( U.
+               j , { x | E. y e. ~P U. ran s ( y ~<_ _om /\ x = U_ z e. y ( U.
                j \ z ) ) } ) ) ) ) $.
   $}
 
