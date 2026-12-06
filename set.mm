@@ -886496,16 +886496,18 @@ $)
   $( The equations ` ( F `` ( A G C ) ) = ( ( F `` A ) H D ) ` and
      ` ( F `` ( B G C ) ) = ( ( F `` B ) H D ) ` are equivalent when
      ` A = B ` .  (Contributed by Zhi Wang, 4-Nov-2026.) $)
-  fvoveqeq1 $p |- ( A = B -> ( ( F ` ( A G C ) ) = ( ( F ` A ) H D ) <->
-    ( F ` ( B G C ) ) = ( ( F ` B ) H D ) ) ) $=
+  fvoveqeq1 $p |- ( A = B ->
+    ( ( F ` ( A G C ) ) = ( ( F ` A ) H D ) <->
+      ( F ` ( B G C ) ) = ( ( F ` B ) H D ) ) ) $=
     ( wceq co cfv fvoveq1 fveq2 oveq1d eqeq12d ) ABHZACFIEJBCFIEJAEJZDGIBEJZDGI
     ABCEFKOPQDGABELMN $.
 
   $( The equations ` ( F `` ( C G A ) ) = ( D H ( F `` A ) ) ` and
      ` ( F `` ( C G B ) ) = ( D H ( F `` B ) ) ` are equivalent when
      ` A = B ` .  (Contributed by Zhi Wang, 20-Oct-2026.) $)
-  fvoveqeq2 $p |- ( A = B -> ( ( F ` ( C G A ) ) = ( D H ( F ` A ) ) <->
-    ( F ` ( C G B ) ) = ( D H ( F ` B ) ) ) ) $=
+  fvoveqeq2 $p |- ( A = B ->
+    ( ( F ` ( C G A ) ) = ( D H ( F ` A ) ) <->
+      ( F ` ( C G B ) ) = ( D H ( F ` B ) ) ) ) $=
     ( wceq co cfv oveq2 fveq2d fveq2 oveq2d eqeq12d ) ABHZCAFIZEJCBFIZEJDAEJZGI
     DBEJZGIPQREABCFKLPSTDGABEMNO $.
 
@@ -886527,8 +886529,8 @@ $)
   $}
 
   ${
-    $d C x $.  $d D x y $.  $d F x y $.  $d G x y $.  $d H x y $.  $d P x y $.
-    $d R x y $.  $d A x y $.  $d B y $.
+    $d A x y $.  $d B y $.  $d C x $.  $d D x y $.  $d F x y $.  $d G x y $.
+    $d H x y $.  $d P x y $.  $d R x y $.
     rspc2fvovd.1 $e |- ( ph -> A. x e. C A. y e. D ( -. P R y ->
       ( F ` ( x G y ) ) = ( ( F ` x ) H ( F ` y ) ) ) ) $.
     rspc2fvovd.2 $e |- ( ph -> A e. C ) $.
@@ -886593,7 +886595,7 @@ $)
   $}
 
   ${
-    halfpre2p1d.1 $e |- ( ph -> A e. CC ) $.
+    addsubdiv3d.1 $e |- ( ph -> A e. CC ) $.
     $( For a complex number ` A ` , adding one to ` ( ( A - 1 ) / 2 ) ` and
        then doubling gives ` ( A + 1 ) ` .  (Contributed by Zhi Wang,
        17-Oct-2026.) $)
@@ -886603,23 +886605,8 @@ $)
       co a1i divcan2d mulridd oveq12d subadd23d 2m1e1 oveq2i eqtrdi 3eqtrd ) AD
       BEFRZDGRZEHRIRDUIIRZDEIRZHRUHDHRZBEHRZADUIEAJAUHABECAKLZMAKNAUJUHUKDHAUHD
       UNAJDOPAQSTADAJUAUBAULBDEFRZHRUMABEDCAKAJUCUOEBHUDUEUFUG $.
-  $}
 
-  ${
-    addsubdiv3d.1 $e |- ( ph -> A e. CC ) $.
     addsubdiv3d.2 $e |- ( ph -> B e. CC ) $.
-    ${
-      addsubdiv3d.3 $e |- ( ph -> M e. CC ) $.
-      $( Adding the same complex number to two complex numbers and dividing
-         both sums by three divides their difference by three.  (Contributed by
-         Zhi Wang, 17-Oct-2026.) $)
-      addsubdiv3d $p |- ( ph ->
-        ( ( ( M + B ) / 3 ) - ( ( M + A ) / 3 ) ) = ( ( B - A ) / 3 ) ) $=
-        ( caddc co cmin c3 cdiv addcld cc wcel 3cn a1i cc0 wne 3ne0 divsubdird
-        pnpcand oveq1d eqtr3d ) ADCHIZDBHIZJIZKLIUEKLIUFKLIJICBJIZKLIAUEUFKADCG
-        FMADBGEMKNOAPQKRSATQUAAUGUHKLADCBGFEUBUCUD $.
-    $}
-
     $( The products at coefficients ` ( A + 1 ) ` and ` ( A - 1 ) ` differ by
        twice ` B ` ; those at ` A ` and ` ( A - 1 ) ` differ by ` B ` .
        (Contributed by Zhi Wang, 20-Oct-2026.) $)
@@ -886630,6 +886617,16 @@ $)
       1p1e2 oveq1d eqtr3d nncand mullidd 3eqtr3d jca ) ABFGHZCIHBFJHZCIHZJHZKCI
       HZLBCIHUHJHZCLAUFUGJHZCIHUIUJAUFUGCABFDAMNABFDAMOZEPAULKCIAULFFGHKABFFDAM
       AMQSRTUAABUGJHZCIHFCIHUKCAUNFCIABFDAMUBTABUGCDUMEPACEUCUDUE $.
+
+    addsubdiv3d.3 $e |- ( ph -> M e. CC ) $.
+    $( Adding the same complex number to two complex numbers and dividing both
+       sums by three divides their difference by three.  (Contributed by Zhi
+       Wang, 17-Oct-2026.) $)
+    addsubdiv3d $p |- ( ph ->
+      ( ( ( M + B ) / 3 ) - ( ( M + A ) / 3 ) ) = ( ( B - A ) / 3 ) ) $=
+      ( caddc co cmin c3 cdiv addcld cc wcel 3cn a1i cc0 wne 3ne0 oveq1d eqtr3d
+      divsubdird pnpcand ) ADCHIZDBHIZJIZKLIUEKLIUFKLIJICBJIZKLIAUEUFKADCGFMADB
+      GEMKNOAPQKRSATQUCAUGUHKLADCBGFEUDUAUB $.
   $}
 
   ${
@@ -886651,37 +886648,17 @@ $)
     mul3sub2d $p |- ( ph -> ( ( 3 x. A ) - ( 2 x. A ) ) = A ) $=
       ( c3 cmul co c2 2cnd mulcld caddc df-3 oveq1i adddirp1d eqtrid mvrladdd
       c1 ) ADBEFZGBEFZBAGBAHZCICAQGPJFZBEFRBJFDTBEKLAGBSCMNO $.
-  $}
 
-  ${
-    mul3splitd.1 $e |- ( ph -> C e. CC ) $.
-    ${
-      mul3splitd.2 $e |- ( ph -> B e. CC ) $.
-      mul3splitd.3 $e |- ( ph -> M = ( ( 3 x. C ) + B ) ) $.
-      $( Splitting a triple summand into one copy and two copies preserves the
-         sum.  (Contributed by Zhi Wang, 17-Oct-2026.) $)
-      mul3splitd $p |- ( ph -> M = ( C + ( ( 2 x. C ) + B ) ) ) $=
-        ( c3 cmul co caddc c2 2cnd mulcld df-3 oveq1i adddirp1d eqtrid comraddd
-        c1 oveq1d addassd 3eqtrd ) ADHCIJZBKJCLCIJZKJZBKJCUEBKJKJGAUDUFBKAUDUEC
-        ALCAMENZEAUDLTKJZCIJUECKJHUHCIOPALCAMEQRSUAACUEBEUGFUBUC $.
-    $}
+    $( Multiplying the twice-divided-by-three quotient by eighteen gives the
+       double of the original complex number.  (Contributed by Zhi Wang,
+       20-Oct-2026.) $)
+    mul33div2d $p |- ( ph -> ( ; 1 8 x. ( ( A / 3 ) / 3 ) ) = ( 2 x. A ) ) $=
+      ( c1 c8 cdc c3 cdiv co cmul c6 c2 6t3e18 oveq1i cc wcel a1i divcld oveq2d
+      divcan2d 6cn 3cn cc0 wne 3ne0 mulassd eqtrd eqtr3id mul23d 3eqtr2d ) ADEF
+      ZBGHIZGHIZJIZKULJIZLGULJIZJILBJIAUNKGJIZUMJIZUOUQUKUMJMNAURKGUMJIZJIUOAKG
+      UMKOPAUAQGOPAUBQZAULGABGCUTGUCUDAUEQZRZUTVARUFAUSULKJAULGVBUTVATSUGUHAULV
+      BUIAUPBLJABGCUTVATSUJ $.
 
-    mul3sum4d.2 $e |- ( ph -> D e. CC ) $.
-    mul3sum4d.3 $e |- ( ph -> M = ( C + D ) ) $.
-    mul3sum4d.4 $e |- ( ph -> A = ( 3 x. C ) ) $.
-    $( If ` M = ( C + D ) ` and ` A = ( 3 x. C ) ` , then ` ( 3 x. D ) ` and
-       ` ( M + A ) ` sum to four times ` M ` .  (Contributed by Zhi Wang,
-       17-Oct-2026.) $)
-    mul3sum4d $p |- ( ph -> ( 4 x. M ) = ( ( 3 x. D ) + ( M + A ) ) ) $=
-      ( c3 cmul co caddc c4 cc comraddd oveq2d 3eqtr4d eqeltrd mulcld adddid c1
-      wcel 3cn a1i addcld df-4 oveq1i adddirp1d eqtrid add12d ) AEJEKLZMLEJDKLZ
-      BMLZMLNEKLZUMEBMLMLAULUNEMAJDCMLZKLUMJCKLZMLULUNAJDCJOUCAUDUEZGFUAAEUPJKA
-      ECDFGHPQABUQUMMIQRQAUOULEAJEURAECDMLOHACDFGUFSZTUSAUOJUBMLZEKLULEMLNUTEKU
-      GUHAJEURUSUIUJPAUMEBAJDURGTUSABUQOIAJCURFTSUKR $.
-  $}
-
-  ${
-    sub32lincombd.1 $e |- ( ph -> A e. CC ) $.
     sub32lincombd.2 $e |- ( ph -> B e. CC ) $.
     $( The linear combination of ` ( A - ( 2 x. B ) ) ` and
        ` ( ( 3 x. B ) - A ) ` with coefficients three and two equals ` A ` .
@@ -886704,19 +886681,28 @@ $)
       IUQAULUTBJAFBUKFTKALMZDAGCANEOZPQAURUSBAFBVBDOAFUKVBVCODRAVAUNUSUPJAURUNB
       AGBANDODAURGUASIZBHIUNBSIFVDBHUBUCAGBANDUDUEUFAFGCVBANEUGUHUIAGBUOANDAFCV
       BEOPUJ $.
-  $}
 
-  ${
-    mul33div2d.1 $e |- ( ph -> A e. CC ) $.
-    $( Multiplying the twice-divided-by-three quotient by eighteen gives the
-       double of the original complex number.  (Contributed by Zhi Wang,
-       20-Oct-2026.) $)
-    mul33div2d $p |- ( ph -> ( ; 1 8 x. ( ( A / 3 ) / 3 ) ) = ( 2 x. A ) ) $=
-      ( c1 c8 cdc c3 cdiv co cmul c6 c2 6t3e18 oveq1i cc wcel a1i divcld oveq2d
-      divcan2d 6cn 3cn cc0 wne 3ne0 mulassd eqtrd eqtr3id mul23d 3eqtr2d ) ADEF
-      ZBGHIZGHIZJIZKULJIZLGULJIZJILBJIAUNKGJIZUMJIZUOUQUKUMJMNAURKGUMJIZJIUOAKG
-      UMKOPAUAQGOPAUBQZAULGABGCUTGUCUDAUEQZRZUTVARUFAUSULKJAULGVBUTVATSUGUHAULV
-      BUIAUPBLJABGCUTVATSUJ $.
+    ${
+      mul3splitd.3 $e |- ( ph -> M = ( ( 3 x. A ) + B ) ) $.
+      $( Splitting a triple summand into one copy and two copies preserves the
+         sum.  (Contributed by Zhi Wang, 17-Oct-2026.) $)
+      mul3splitd $p |- ( ph -> M = ( A + ( ( 2 x. A ) + B ) ) ) $=
+        ( c3 cmul co caddc c2 2cnd mulcld df-3 oveq1i adddirp1d eqtrid comraddd
+        c1 oveq1d addassd 3eqtrd ) ADHBIJZCKJBLBIJZKJZCKJBUECKJKJGAUDUFCKAUDUEB
+        ALBAMENZEAUDLTKJZBIJUEBKJHUHBIOPALBAMEQRSUAABUECEUGFUBUC $.
+    $}
+
+    mul3sum4d.3 $e |- ( ph -> M = ( A + B ) ) $.
+    mul3sum4d.4 $e |- ( ph -> C = ( 3 x. A ) ) $.
+    $( If ` M = ( A + B ) ` and ` C = ( 3 x. A ) ` , then ` ( 3 x. B ) ` and
+       ` ( M + C ) ` sum to four times ` M ` .  (Contributed by Zhi Wang,
+       17-Oct-2026.) $)
+    mul3sum4d $p |- ( ph -> ( 4 x. M ) = ( ( 3 x. B ) + ( M + C ) ) ) $=
+      ( c3 cmul co caddc c4 cc comraddd oveq2d 3eqtr4d eqeltrd mulcld adddid c1
+      wcel 3cn a1i addcld df-4 oveq1i adddirp1d eqtrid add12d ) AEJEKLZMLEJCKLZ
+      DMLZMLNEKLZUMEDMLMLAULUNEMAJCBMLZKLUMJBKLZMLULUNAJCBJOUCAUDUEZGFUAAEUPJKA
+      EBCFGHPQADUQUMMIQRQAUOULEAJEURAEBCMLOHABCFGUFSZTUSAUOJUBMLZEKLULEMLNUTEKU
+      GUHAJEURUSUIUJPAUMEDAJCURGTUSADUQOIAJBURFTSUKR $.
   $}
 
   $( The square of either integer sign is one.  (Contributed by Zhi Wang,
@@ -886773,7 +886759,7 @@ $)
   $}
 
   ${
-    $d S x y $.  $d M x y $.  $d ph x y $.
+    $d M x y $.  $d S x y $.  $d ph x y $.
     uzdesc0d.1 $e |- ( ph -> S C_ ( ZZ>= ` M ) ) $.
     uzdesc0d.2 $e |- ( ( ph /\ x e. S ) -> E. y e. S y < x ) $.
     $( A subset of an upper-integer ray admitting strict descent from every
@@ -886813,8 +886799,9 @@ $)
        the number ` A ` lies strictly between twice and three times
        ` ( A - ( 2 x. B ) ) ` .  The hypothesis ` A e. RR ` is retained to
        avoid ~ ax-cnex .  (Contributed by Zhi Wang, 20-Oct-2026.) $)
-    sub2bndd $p |- ( ph -> ( ( 2 x. ( A - ( 2 x. B ) ) ) < A /\
-      A < ( 3 x. ( A - ( 2 x. B ) ) ) ) ) $=
+    sub2bndd $p |- ( ph ->
+      ( ( 2 x. ( A - ( 2 x. B ) ) ) < A /\
+        A < ( 3 x. ( A - ( 2 x. B ) ) ) ) ) $=
       ( c2 cmul co cmin clt wbr c3 c4 cr wcel a1i recnd remulcld 2re subdid 4re
       mul22d oveq2d eqtrd ltsub2dd eqbrtrd 2timesd breqtrd mul3sub2d 3re mul12d
       mvrraddd crp 2rp ltmul2dd breq1dd breqtrrd jca ) AHBHCIJZKJZIJZBLMBNVBIJZ
@@ -886846,6 +886833,19 @@ $)
       $( $j usage 'ltmultrd' avoids 'ax-cnex'; $)
     $}
 
+    ${
+      sub3ltnd.3 $e |- ( ph -> ( 2 x. A ) < B ) $.
+      $( For a nonnegative real number ` A ` and a real number ` B ` with
+         ` ( 2 x. A ) < B ` , the difference ` ( ( 3 x. A ) - B ) ` is less
+         than ` A ` , and ` A < B ` .  (Contributed by Zhi Wang,
+         20-Oct-2026.) $)
+      sub3ltnd $p |- ( ph -> ( ( ( 3 x. A ) - B ) < A /\ A < B ) ) $=
+        ( c3 cmul co cmin clt wbr c2 cr wcel 2re a1i cc0 remulcld c1 cle simpld
+        3re ltsub2dd recnd mul3sub2d breqtrd mullidd 1re 1le2 ltmultrd breq1dd
+        jca ) AGBHIZCJIZBKLBCKLAUOUNMBHIZJIBKAUPCUNAMBMNOAPQABNORBUALDUBZSEAGBG
+        NOAUCQUQSFUDABABUQUEZUFUGATBHIBCKABURUHABCTMDEFUIPUJUKULUM $.
+    $}
+
     ltmul23d.3 $e |- ( ph -> C e. RR ) $.
     ltmul23d.4 $e |- ( ph -> C < ( 4 x. A ) ) $.
     ltmul23d.5 $e |- ( ph -> ( 3 x. B ) < C ) $.
@@ -886864,20 +886864,6 @@ $)
       VBRVCVDAMJCAMWAUOZWMACFUOVEAMMKLZBKLVOVRAMMBWOWOWNUPWPNBKVFUTURVGAVLVMMAJ
       CVTFSAMBWAWFSMUKQAVKRVHVI $.
     $( $j usage 'ltmul23d' avoids 'ax-cnex'; $)
-  $}
-
-  ${
-    sub3ltnd.1 $e |- ( ph -> A e. RR ) $.
-    sub3ltnd.2 $e |- ( ph -> ( B e. RR /\ 0 <_ B ) ) $.
-    sub3ltnd.3 $e |- ( ph -> ( 2 x. B ) < A ) $.
-    $( For a nonnegative real number ` B ` and a real number ` A ` with
-       ` ( 2 x. B ) < A ` , the difference ` ( ( 3 x. B ) - A ) ` is less than
-       ` B ` , and ` B < A ` .  (Contributed by Zhi Wang, 20-Oct-2026.) $)
-    sub3ltnd $p |- ( ph -> ( ( ( 3 x. B ) - A ) < B /\ B < A ) ) $=
-      ( c3 cmul co cmin clt wbr c2 cr wcel 2re a1i cc0 remulcld c1 cle ltsub2dd
-      simpld 3re recnd mul3sub2d breqtrd mullidd 1re 1le2 ltmultrd breq1dd jca
-      ) AGCHIZBJIZCKLCBKLAUOUNMCHIZJICKAUPBUNAMCMNOAPQACNORCUALEUCZSDAGCGNOAUDQ
-      UQSFUBACACUQUEZUFUGATCHICBKACURUHACBTMEDFUIPUJUKULUM $.
   $}
 
   ${
@@ -886964,8 +886950,8 @@ $)
     $( A positive integer less than half of the positive integer ` P ` belongs
        to ` ( 1 ..^ P ) ` .  (Contributed by Zhi Wang, 20-Oct-2026.) $)
     nn2ltfzod $p |- ( ph -> N e. ( 1 ..^ P ) ) $=
-      ( cn wcel clt wbr c1 cfzo co c3 cmul cmin nnred nnrpd rprege0d sub3ltnd
-      simprd elfzo1 syl3anbrc ) ACGHBGHCBIJZCKBLMHEDANCOMBPMCIJUDABCABDQACACERS
+      ( cn wcel clt wbr c1 cfzo co c3 cmul cmin nnrpd rprege0d nnred sub3ltnd
+      simprd elfzo1 syl3anbrc ) ACGHBGHCBIJZCKBLMHEDANCOMBPMCIJUDACBACACEQRABDS
       FTUABCUBUC $.
 
     nn2ltfzod2.4 $e |- ( ph -> R e. NN ) $.
@@ -887056,8 +887042,10 @@ $)
        integer lower bound and a real upper bound has a positive integer floor
        at least the lower bound and below the upper bound.  (Contributed by Zhi
        Wang, 20-Oct-2026.) $)
-    fldivbndd $p |- ( ph -> ( ( |_ ` ( A / B ) ) e. NN /\
-      N <_ ( |_ ` ( A / B ) ) /\ ( |_ ` ( A / B ) ) < C ) ) $=
+    fldivbndd $p |- ( ph ->
+      ( ( |_ ` ( A / B ) ) e. NN /\
+        N <_ ( |_ ` ( A / B ) ) /\
+        ( |_ ` ( A / B ) ) < C ) ) $=
       ( co cn wcel cle wbr clt cr c1 cxr syl cdiv cfl cfv cmul wa simpld simprd
       ltrelxr brel xrre2 syl32anc rerpdivcld nnred nnge1d ltmuldivd mpbid ltled
       1red letrd flge1nn syl2anc cz wb nnzd flge flle ltdivmul2d mpbird lelttrd
@@ -887244,8 +887232,10 @@ $)
     $( For positive integers ` R < N ` , the difference ` ( N - R ) ` is an
        integer with positive integer absolute value strictly less than ` N ` .
        (Contributed by Zhi Wang, 20-Oct-2026.) $)
-    nnsubabsbndd $p |- ( ph -> ( ( N - R ) e. ZZ /\
-      ( abs ` ( N - R ) ) e. NN /\ ( abs ` ( N - R ) ) < N ) ) $=
+    nnsubabsbndd $p |- ( ph ->
+      ( ( N - R ) e. ZZ /\
+        ( abs ` ( N - R ) ) e. NN /\
+        ( abs ` ( N - R ) ) < N ) ) $=
       ( cmin co cz wcel cabs cfv cn clt wbr nnsubd nnzd cn0 wceq nnnn0d eqeltrd
       nn0absid syl nnred nnrpd ltsubrpd eqbrtrd 3jca ) ACBGHZIJUIKLZMJUJCNOAUIA
       BCDFEPZQAUJUIMAUIRJUJUISAUIUKTUIUBUCZUKUAAUJUICNULACBACFUDABDUEUFUGUH $.
@@ -887643,9 +887633,10 @@ $)
          with ` N ` is congruent to ` -u R ` modulo ` P ` .  This signed
          representative is a nonzero integer of absolute value below ` N ` .
          (Contributed by Zhi Wang, 20-Oct-2026.) $)
-      mod2mulnegd $p |- ( ph -> ( ( ( T / 2 ) e. NN /\ ( T / 2 ) < Q ) /\
-        ( -u R e. ZZ /\ ( abs ` -u R ) e. NN /\ ( abs ` -u R ) < N ) /\
-        ( ( ( 2 x. ( T / 2 ) ) x. N ) mod P ) = ( -u R mod P ) ) ) $=
+      mod2mulnegd $p |- ( ph ->
+        ( ( ( T / 2 ) e. NN /\ ( T / 2 ) < Q ) /\
+          ( -u R e. ZZ /\ ( abs ` -u R ) e. NN /\ ( abs ` -u R ) < N ) /\
+          ( ( ( 2 x. ( T / 2 ) ) x. N ) mod P ) = ( -u R mod P ) ) ) $=
         ( c2 co cn wcel cmul cmo cdiv clt wbr wa cneg cabs cfv w3a wceq 2nn a1i
         cz nnred c1 cmin nnmulcld 1red resubcld ltm1d lttrd nndivmulbndd 3simpa
         syl nnnegabsbndd nncnd mvrraddd oveq1d crp caddc nnaddcld eqeltrd nnrpd
@@ -887985,8 +887976,9 @@ $)
     $d F k m n p $.  $d G k m n p $.  $d N k $.  $d k m n p ph $.
     prmindeqd.1 $e |- ( ph -> ( F ` 1 ) = ( G ` 1 ) ) $.
     prmindeqd.2 $e |- ( ( ph /\ p e. Prime ) -> ( F ` p ) = ( G ` p ) ) $.
-    prmindeqd.3 $e |- ( ( ph /\ ( m e. ( ZZ>= ` 2 ) /\ n e. ( ZZ>= ` 2 ) ) /\
-      ( ( F ` m ) = ( G ` m ) /\ ( F ` n ) = ( G ` n ) ) ) ->
+    prmindeqd.3 $e |- ( ( ph /\
+        ( m e. ( ZZ>= ` 2 ) /\ n e. ( ZZ>= ` 2 ) ) /\
+        ( ( F ` m ) = ( G ` m ) /\ ( F ` n ) = ( G ` n ) ) ) ->
       ( F ` ( m x. n ) ) = ( G ` ( m x. n ) ) ) $.
     prmindeqd.4 $e |- ( ph -> N e. NN ) $.
     $( Extend agreement of values at one and primes to any positive integer,
@@ -888711,7 +888703,7 @@ $)
     IUJUK $.
 
   ${
-    $d u v z $.  $d F k u v y $.  $d F k x y z $.  $d J k x y z $.
+    $d F k u v y z $.  $d F k x y z $.  $d J k x y z $.
     $( The signed prime Omega function maps finite products of nonzero
        rationals to sums.  (Contributed by Zhi Wang, 27-Oct-2026.) $)
     bomprod $p |- ( ( J e. Fin /\ F : J --> ( QQ \ { 0 } ) ) ->
@@ -889436,7 +889428,7 @@ $)
   $}
 
   ${
-    $d u v z $.  $d F k u v y $.  $d F k x y z $.  $d J k x y z $.
+    $d F k u v y z $.  $d F k x y z $.  $d J k x y z $.
     $( Liouville's function maps finite products of rationals to products.
        (Contributed by Zhi Wang, 27-Oct-2026.) $)
     liouprod $p |- ( ( J e. Fin /\ F : J --> QQ ) ->
@@ -889525,7 +889517,7 @@ $)
   $}
 
   ${
-    $d m y $.  $d N k x $.  $d N m x $.  $d d j k w x y $.  $d m w x $.
+    $d N k x $.  $d N m x $.  $d d j k w x y $.  $d m w x y $.
     $( On positive integers, the divisor sum of Liouville's function is the
        indicator of perfect squares.  Theorem 2.19 in [ApostolNT] p. 38.  The
        proof cancels the contributions of divisors paired by a prime factor and
@@ -889629,7 +889621,7 @@ $)
   $}
 
   ${
-    $d a b $.  $d a x $.  $d b x $.  $d p x $.
+    $d a b x $.  $d p x $.
     lioununiq.1 $e |- F = ( x e. QQ |-> ( ( sgn ` x ) x. ( lam ` x ) ) ) $.
     $( Multiplying Liouville's function by signum gives a distinct completely
        multiplicative function with the same prime values.  This demonstrates
@@ -889732,7 +889724,7 @@ $)
   $}
 
   ${
-    $d F x $.  $d F a b $.  $d p F $.  $d p a $.  $d p b $.  $d p x $.
+    $d F a b p $.  $d F p x $.
     $( Characterize Liouville's function by complex-valued complete
        multiplicativity on rationals and its evaluation formula on
        ` dom Omega ` (see ~ bomdm and ~ liouval ).  Alternate version of
@@ -889962,7 +889954,7 @@ $)
   $}
 
   ${
-    $d N a b u v $.  $d ph u v $.  $d P a b u v $.
+    $d N a b u v $.  $d P a b u v $.  $d ph u v $.
     liou2npairm1d.1 $e |- ( ph -> N e. NN ) $.
     ${
       liou2npairm1d.2 $e |- ( ph -> -. E. a e. NN E. b e. NN
@@ -890205,15 +890197,15 @@ $)
       3syl eqcomd negeqd eqtrd addsum2d liougb4summ1d lioupairlem1 pm2.18da ) A
       UADUBLZEUCZFUCZUDLMVTNOPUEZMWANOWBMUIFQUFEQUFZAWCUGZUHZRUJCUBLZBUDLZUBLZD
       RCUBLZUDLZWBVSEFWERWGRQSWEUKULZWEWFBWEUJCUJQSWEUTULACQSZWDGTZUMABQSWDHTZU
-      NZUMWEDWIWEDWIBUDLZQADWPMWDITZWEWIBWERCWKWMUMZWNUNUOZWRUNZWEWICWGDWECWMUP
-      ZWEWGWOUPWEBCDXAWEBWNUPZWQUQZWEWIURUSWEWHNOZWGNOZUEZWBWEWGQSWGVASXDXFMWOW
+      NZUMWEDWIWEDWIBUDLZQADWPMWDITZWEWIBWERCWKWMUMZWNUNUOZWRUNZWECWGWIDWECWMUP
+      ZWEWGWOUPWECBDXAWEBWNUPZWQUQZWEWIURUSWEWHNOZWGNOZUEZWBWEWGQSWGVASXDXFMWOW
       GVBWGVCVKWEXEPWECWGDEFWMWOAWDVDZXCACNOZWBMWDAWBXHAXHPAWLXHVESGCVFVGAWINOZ
       XHUEZPAWLCVASXIXJMGCVBCVCVKJVHVIVLTVJVMVNWEBWJDEFWNWTXGWEDWSUPWEWIBDWEWIW
       RUPXBWQVOABNOPMWDKTVPVQVR $.
   $}
 
   ${
-    $d B a b $.  $d M a b $.  $d A b $.
+    $d A b $.  $d B a b $.  $d M a b $.
     liougb4n3d.1 $e |- ( ph -> A e. NN ) $.
     liougb4n3d.2 $e |- ( ph -> B e. NN ) $.
     liougb4n3d.3 $e |- ( ph -> M = ( A + B ) ) $.
@@ -890221,21 +890213,6 @@ $)
       ( ( 4 x. M ) = ( a + b ) /\
         ( lam ` a ) = -u 1 /\ ( lam ` b ) = -u 1 ) ) $.
     liougb4descsignd.5 $e |- ( ph -> ( lam ` B ) = 1 ) $.
-    ${
-      $d A a $.
-      liougb4n3d.6 $e |- ( ph -> ( lam ` A ) = 1 ) $.
-      $( A positive-positive pair cannot have a summand divisible by three if
-         its quadrupled target has no negative-negative pair for Liouville's
-         function.  (Contributed by Zhi Wang, 17-Oct-2026.) $)
-      liougb4n3d $p |- ( ph -> -. 3 || A ) $=
-        ( c3 co caddc wceq cliou cfv c1 cn cdvds wbr c4 cmul cneg w3a wrex cdiv
-        cv wa wcel wb 3nn nndivdvds sylancl biimpa adantr nncnd nnne0d divcan2d
-        a1i oveq1d eqtr4d fveq2d eqtrd liougb4trid mtand ) AMBUAUBZUCDUDNEUIZFU
-        IZONPVIQRSUEZPVJQRVKPUFFTUGETUGJAVHUJCBMUHNZDEFAVHVLTUKZABTUKMTUKZVHVMU
-        LGUMBMUNUOUPACTUKVHHUQADMVLUDNZCONZPVHADBCONVPIAVOBCOABMABGURAMVNAUMVAZ
-        URAMVQUSUTZVBVCUQAVOQRZSPVHAVSBQRSAVOBQVRVDLVEUQACQRSPVHKUQVFVG $.
-    $}
-
     $( Under the displayed assumptions, Liouville's function has value one at
        ` ( ( M + A ) / 3 ) ` .  See ~ liougb4gap0d for the ternary descent.
        (Contributed by Zhi Wang, 17-Oct-2026.) $)
@@ -890244,6 +890221,19 @@ $)
       3prm eqeltrd nnq lioudivprmd 1cnd addsum2d liougb4summ1d eqcomd negcon1ad
       syl eqtrd ) ADBLMZNUAMOPUROPZQRAURNNUBSAUGUCAURUDSURUESADBADBCLMUDIABCGHU
       FUHZGUFZURUIUPUJARUSAUKAUSRQACURDEFHVAJADUTTABCDABGTACHTIULKUMUNUOUQ $.
+
+    $d A a $.
+    liougb4n3d.6 $e |- ( ph -> ( lam ` A ) = 1 ) $.
+    $( A positive-positive pair cannot have a summand divisible by three if its
+       quadrupled target has no negative-negative pair for Liouville's
+       function.  (Contributed by Zhi Wang, 17-Oct-2026.) $)
+    liougb4n3d $p |- ( ph -> -. 3 || A ) $=
+      ( c3 co caddc wceq cliou cfv c1 cn cdvds wbr c4 cmul cv cneg wrex wa cdiv
+      w3a wcel wb 3nn nndivdvds sylancl biimpa adantr nncnd a1i nnne0d divcan2d
+      oveq1d eqtr4d fveq2d eqtrd liougb4trid mtand ) AMBUAUBZUCDUDNEUEZFUEZONPV
+      IQRSUFZPVJQRVKPUJFTUGETUGJAVHUHCBMUINZDEFAVHVLTUKZABTUKMTUKZVHVMULGUMBMUN
+      UOUPACTUKVHHUQADMVLUDNZCONZPVHADBCONVPIAVOBCOABMABGURAMVNAUMUSZURAMVQUTVA
+      ZVBVCUQAVOQRZSPVHAVSBQRSAVOBQVRVDLVEUQACQRSPVHKUQVFVG $.
   $}
 
   ${
@@ -890770,26 +890760,6 @@ $)
       ( ( 4 x. P ) = ( a + b ) /\
         ( lam ` a ) = -u 1 /\ ( lam ` b ) = -u 1 ) ) $.
     lioumodprmnqrd.3 $e |- ( ph -> -. 3 || P ) $.
-    ${
-      $d Q x $.
-      lioumodprmnqrd.4 $e |- ( ph -> Q e. Prime ) $.
-      lioumodprmnqrd.5 $e |- ( ph -> Q < P ) $.
-      $( If an odd prime is not divisible by three and its quadruple has no
-         negative-negative pair, no smaller prime is a quadratic residue modulo
-         it.  Combine the smaller prime's value minus one under Liouville's
-         function with ~ lioumodlgs1d .  (Contributed by Zhi Wang,
-         17-Oct-2026.) $)
-      lioumodprmnqrd $p |- ( ph -> -. ( Q /L P ) = 1 ) $=
-        ( vx co c1 wceq cn wcel cv cliou cfv adantr clgs wne 1nn nnneneg neneqd
-        cneg mp1i wa cz cmo cmpt eqid clt wbr cfzo cprime syl gausslemma2dlem0a
-        prmnn elfzo1 syl3anbrc lioumodfzod liouprm eqtr2d c4 cmul caddc wrex wn
-        w3a c3 cdvds c2 csn cdif nnzd simpr lioumodlgs1d mtand ) ACBUALMNZMMUFZ
-        NAMWAMOPMWAUBAUCMUDUGUEAVTUHZWACKUIKQBUJLRSUKZSZMAWAWDNVTAWDCRSZWAAKCBW
-        CWCULZACOPZBOPCBUMUNCMBUOLPACUPPZWGICUSUQZABFURJBCUTVAVBAWHWEWANICVCUQV
-        DTWBKCBWCDEWFAVEBVFLDQEQVGLNDQRSWANEQRSWANVJEOVHDOVHVIVTGTAVKBVLUNVIVTH
-        TABUPVMVNVOPVTFTWBCAWGVTWITVPAVTVQVRVDVS $.
-    $}
-
     $( If four times the odd prime has no negative-negative pair for
        Liouville's function, then ` ( ( P - 1 ) / 2 ) ` is odd.  Here three
        does not divide the prime.  (Contributed by Zhi Wang, 17-Oct-2026.) $)
@@ -890803,6 +890773,24 @@ $)
       SZBUTVGFGVAAWHJAHBWFWIWKVBVCVDTWEHWDBWFCDWIAVHBVEKCQDQVFKNCQRSWDNDQRSWDNV
       IDOVJCOVJUPWCFTAVKBLMUPWCGTABUOWJVLPWCETWDUJPWEVTVMAWCWDBVNKWDWBVOKJABEVP
       WBVQVRVSVDWA $.
+
+    $d Q x $.
+    lioumodprmnqrd.4 $e |- ( ph -> Q e. Prime ) $.
+    lioumodprmnqrd.5 $e |- ( ph -> Q < P ) $.
+    $( If an odd prime is not divisible by three and its quadruple has no
+       negative-negative pair, no smaller prime is a quadratic residue modulo
+       it.  Combine the smaller prime's value minus one under Liouville's
+       function with ~ lioumodlgs1d .  (Contributed by Zhi Wang,
+       17-Oct-2026.) $)
+    lioumodprmnqrd $p |- ( ph -> -. ( Q /L P ) = 1 ) $=
+      ( vx co c1 wceq cn wcel cv cliou cfv adantr clgs cneg wne 1nn mp1i neneqd
+      nnneneg wa cz cmo cmpt eqid clt wbr cprime prmnn gausslemma2dlem0a elfzo1
+      cfzo syl syl3anbrc lioumodfzod liouprm eqtr2d c4 cmul caddc wrex wn cdvds
+      w3a c3 c2 csn cdif nnzd simpr lioumodlgs1d mtand ) ACBUALMNZMMUBZNAMWAMOP
+      MWAUCAUDMUGUEUFAVTUHZWACKUIKQBUJLRSUKZSZMAWAWDNVTAWDCRSZWAAKCBWCWCULZACOP
+      ZBOPCBUMUNCMBUSLPACUOPZWGICUPUTZABFUQJBCURVAVBAWHWEWANICVCUTVDTWBKCBWCDEW
+      FAVEBVFLDQEQVGLNDQRSWANEQRSWANVKEOVHDOVHVIVTGTAVLBVJUNVIVTHTABUOVMVNVOPVT
+      FTWBCAWGVTWITVPAVTVQVRVDVS $.
   $}
 
 
@@ -890821,7 +890809,7 @@ $)
       ( ( 2 x. P ) = ( a + b ) /\
         ( lam ` a ) = 1 /\ ( lam ` b ) = 1 ) ) $.
     ${
-      $d P a b u v $.  $d A u v $.  $d ph u v $.
+      $d A u v $.  $d P a b u v $.  $d ph u v $.
       liou2refl1d.5 $e |- ( ph -> ( lam ` A ) = -u 1 ) $.
       $( If twice ` P ` has no positive-positive pair and a positive integer
          ` A < P ` has Liouville value minus one, its complement ` ( P - A ) `
@@ -890963,7 +890951,7 @@ $)
         QAWKADUDRZDUERZWKUIRIDUJZDUFUGZUHZAEUDREUERWMUIRLEUJEUFUGZAWJACUDRCUERW
         JUIRKCUJCUFUGZUHAWNBEUKSZOUAZWMPAXFVADTSZOUAZWNAXEXGONULAWRWSXHWNUBIWTD
         UMUGUNAEBFGHLJAEDBAELUOADIUOZABHUOZAEXGBUPSZDUQABEXGABHURZAELURNUSZAXKD
-        UQQZDBUQQZABDXJADADIUTVBAVLDTSZBUQQVCBXPUPSZUQQAVCCXQUQACKVDMVEAXPBAVLD
+        UQQZDBUQQZADBADADIUTVBXJAVLDTSZBUQQVCBXPUPSZUQQAVCCXQUQACKVDMVEAXPBAVLD
         VLUIRAVFVGXIVHXJVIVJZVKZVMVNAXNXOXSVOVPVQVNZABCEFGKLAVACTSZVLETSZUKSVAX
         QTSZVLXKTSZUKSBAYAYCYBYDUKACXQVATMVRAEXKVLTXMVRVSABDXLADIURVTUNJWAZWBAW
         JWKXDXAWCVJAWKXQOUAWJPADBFGHIJXRWDACXQOMULWEAWJWKXDXAWIWFZAWOWMWNPQWNWM
@@ -890982,8 +890970,9 @@ $)
          terminology and ~ liou2refl3eqd for the version with named arguments.
          The identity ~ sub32lincombd relates the two positive arguments.
          (Contributed by Zhi Wang, 20-Oct-2026.) $)
-      liou2refl3d $p |- ( ph -> ( ( lam ` ( P - ( 2 x. N ) ) ) = ( lam ` N ) /\
-        ( lam ` ( ( 3 x. N ) - P ) ) = -u ( lam ` N ) ) ) $=
+      liou2refl3d $p |- ( ph ->
+        ( ( lam ` ( P - ( 2 x. N ) ) ) = ( lam ` N ) /\
+          ( lam ` ( ( 3 x. N ) - P ) ) = -u ( lam ` N ) ) ) $=
         ( c2 cmul co cmin c3 cn wcel a1i nnmulcld nnsubd 2nn 3nn eqidd pncan3d
         nncnd liou2refl3eqd ) ABBKCLMZNMZCOCLMZBNMDEFGHAUGBAKCKPQAUARGSFITABUIF
         AOCOPQAUBRGSZJTAUHUCABUIABFUEAUIUJUEUDUF $.
@@ -891013,7 +891002,8 @@ $)
   ${
     $d A x $.  $d P x $.
     liouoddval.1 $e |- F = ( x e. ZZ |->
-      if ( ( x mod P ) < ( P / 2 ) , ( lam ` ( x mod P ) ) ,
+      if ( ( x mod P ) < ( P / 2 ) ,
+        ( lam ` ( x mod P ) ) ,
         -u ( lam ` ( P - ( x mod P ) ) ) ) ) $.
     liouoddmulnegcongd.2 $e |- ( ph -> A e. ZZ ) $.
     ${
@@ -891035,8 +891025,10 @@ $)
          positive-positive pair, the odd completion is multiplicative away from
          multiples of the prime by ~ liouoddmuld .  (Contributed by Zhi Wang,
          20-Oct-2026.) $)
-      liouoddval $p |- ( ph -> ( F ` A ) = if ( ( A mod P ) < ( P / 2 ) ,
-        ( lam ` ( A mod P ) ) , -u ( lam ` ( P - ( A mod P ) ) ) ) ) $=
+      liouoddval $p |- ( ph ->
+        ( F ` A ) = if ( ( A mod P ) < ( P / 2 ) ,
+          ( lam ` ( A mod P ) ) ,
+          -u ( lam ` ( P - ( A mod P ) ) ) ) ) $=
         ( cz cfv cmo co clt wbr cliou cmin cneg cif wceq cv fveq2d wcel c2 cdiv
         oveq1 breq1d oveq2d negeqd ifbieq12d fvex negex ifex fvmpt syl ) ACHUAC
         EICDJKZDUBUCKZLMZUNNIZDUNOKZNIZPZQZRGBCBSDJKZUOLMZVBNIZDVBOKZNIZPZQVAHE
@@ -891087,7 +891079,8 @@ $)
   ${
     $d P x $.
     liouoddval1d.1 $e |- F = ( x e. ZZ |->
-      if ( ( x mod P ) < ( P / 2 ) , ( lam ` ( x mod P ) ) ,
+      if ( ( x mod P ) < ( P / 2 ) ,
+        ( lam ` ( x mod P ) ) ,
         -u ( lam ` ( P - ( x mod P ) ) ) ) ) $.
     ${
       ${
@@ -891194,7 +891187,8 @@ $)
   ${
     $d A x $.  $d P x $.
     liouoddnegd.1 $e |- F = ( x e. ZZ |->
-      if ( ( x mod P ) < ( P / 2 ) , ( lam ` ( x mod P ) ) ,
+      if ( ( x mod P ) < ( P / 2 ) ,
+        ( lam ` ( x mod P ) ) ,
         -u ( lam ` ( P - ( x mod P ) ) ) ) ) $.
     liouoddnegd.2 $e |- ( ph -> P e. NN ) $.
     ${
@@ -891268,7 +891262,8 @@ $)
   ${
     $d N x $.  $d P a b $.  $d P x $.
     liouodd2led.1 $e |- F = ( x e. ZZ |->
-      if ( ( x mod P ) < ( P / 2 ) , ( lam ` ( x mod P ) ) ,
+      if ( ( x mod P ) < ( P / 2 ) ,
+        ( lam ` ( x mod P ) ) ,
         -u ( lam ` ( P - ( x mod P ) ) ) ) ) $.
     liouodd2lerd.2 $e |- ( ph -> -. 2 || P ) $.
     liouodd2lerd.3 $e |- ( ph -> -. E. a e. NN E. b e. NN
@@ -891332,7 +891327,8 @@ $)
   ${
     $d N x $.  $d P a b $.  $d P x $.
     liouodd3led.1 $e |- F = ( x e. ZZ |->
-      if ( ( x mod P ) < ( P / 2 ) , ( lam ` ( x mod P ) ) ,
+      if ( ( x mod P ) < ( P / 2 ) ,
+        ( lam ` ( x mod P ) ) ,
         -u ( lam ` ( P - ( x mod P ) ) ) ) ) $.
     liouodd3eq2d.2 $e |- ( ph -> N e. NN ) $.
     liouodd3eq2d.3 $e |- ( ph -> -. E. a e. NN E. b e. NN
@@ -891412,7 +891408,8 @@ $)
   ${
     $d N a b $.  $d N x $.  $d P a b $.  $d P x $.
     liouodd23halfd.1 $e |- F = ( x e. ZZ |->
-      if ( ( x mod P ) < ( P / 2 ) , ( lam ` ( x mod P ) ) ,
+      if ( ( x mod P ) < ( P / 2 ) ,
+        ( lam ` ( x mod P ) ) ,
         -u ( lam ` ( P - ( x mod P ) ) ) ) ) $.
     liouodd23halfd.2 $e |- ( ph -> N e. NN ) $.
     liouodd23halfd.3 $e |- ( ph -> -. E. a e. NN E. b e. NN
@@ -891471,7 +891468,8 @@ $)
   ${
     $d P a b $.  $d P x $.
     liouodd23eqd.1 $e |- F = ( x e. ZZ |->
-      if ( ( x mod P ) < ( P / 2 ) , ( lam ` ( x mod P ) ) ,
+      if ( ( x mod P ) < ( P / 2 ) ,
+        ( lam ` ( x mod P ) ) ,
         -u ( lam ` ( P - ( x mod P ) ) ) ) ) $.
     liouodd23eqd.2 $e |- ( ph -> P e. Prime ) $.
     liouodd23eqd.3 $e |- ( ph -> 3 < P ) $.
@@ -891521,7 +891519,8 @@ $)
   ${
     $d P a b $.  $d P x $.
     liouodd2nebndd.1 $e |- F = ( x e. ZZ |->
-      if ( ( x mod P ) < ( P / 2 ) , ( lam ` ( x mod P ) ) ,
+      if ( ( x mod P ) < ( P / 2 ) ,
+        ( lam ` ( x mod P ) ) ,
         -u ( lam ` ( P - ( x mod P ) ) ) ) ) $.
     liouodd2nebndd.2 $e |- ( ph -> P e. Prime ) $.
     liouodd2nebndd.3 $e |- ( ph -> 3 < P ) $.
@@ -891565,8 +891564,9 @@ $)
          ~ liouoddval for the construction and ~ liouodd23eqd for the
          doubling/tripling identity used in the proof.  (Contributed by Zhi
          Wang, 20-Oct-2026.) $)
-      liouodd2congd $p |- ( ph -> ( ( F ` ( 2 x. Z ) ) = ( F ` N ) /\
-        ( F ` -u ( 2 x. ( 2 x. Z ) ) ) = ( F ` -u ( 2 x. N ) ) ) ) $=
+      liouodd2congd $p |- ( ph ->
+        ( ( F ` ( 2 x. Z ) ) = ( F ` N ) /\
+          ( F ` -u ( 2 x. ( 2 x. Z ) ) ) = ( F ` -u ( 2 x. N ) ) ) ) $=
         ( c2 cmul co c3 cfv wceq cneg liouodd23eqd cz wcel zmulcld liouoddcongd
         3z a1i eqtrd 2z znegcld cdvds wbr wn gt3ndvds23d simpld prmndvdsmuld wb
         cprime cn prmnn nnzd dvdsnegb syl2anc mtbid zcnd mulneg2d fveq2d mul12d
@@ -891609,7 +891609,8 @@ $)
   ${
     $d N a b $.  $d N x $.  $d P a b $.  $d P x $.
     liouodd2fzod.1 $e |- F = ( x e. ZZ |->
-      if ( ( x mod P ) < ( P / 2 ) , ( lam ` ( x mod P ) ) ,
+      if ( ( x mod P ) < ( P / 2 ) ,
+        ( lam ` ( x mod P ) ) ,
         -u ( lam ` ( P - ( x mod P ) ) ) ) ) $.
     liouodd2fzod.2 $e |- ( ph -> P e. Prime ) $.
     liouodd2fzod.3 $e |- ( ph -> 3 < P ) $.
@@ -891679,7 +891680,8 @@ $)
   ${
     $d A a b $.  $d A x $.  $d P a b $.  $d P x $.
     liouodd23muld.1 $e |- F = ( x e. ZZ |->
-      if ( ( x mod P ) < ( P / 2 ) , ( lam ` ( x mod P ) ) ,
+      if ( ( x mod P ) < ( P / 2 ) ,
+        ( lam ` ( x mod P ) ) ,
         -u ( lam ` ( P - ( x mod P ) ) ) ) ) $.
     liouodd23muld.2 $e |- ( ph -> P e. Prime ) $.
     liouodd23muld.3 $e |- ( ph -> 3 < P ) $.
@@ -891692,8 +891694,9 @@ $)
        positive-positive pair, doubling and tripling negate the value of the
        odd completion of ~ liouoddval at every integer not divisible by ` P ` .
        (Contributed by Zhi Wang, 20-Oct-2026.) $)
-    liouodd23muld $p |- ( ph -> ( ( F ` ( 2 x. A ) ) = -u ( F ` A ) /\
-      ( F ` ( 3 x. A ) ) = -u ( F ` A ) ) ) $=
+    liouodd23muld $p |- ( ph ->
+      ( ( F ` ( 2 x. A ) ) = -u ( F ` A ) /\
+        ( F ` ( 3 x. A ) ) = -u ( F ` A ) ) ) $=
       ( c2 cmul co cfv wceq cmo wcel c3 cprime prmnn syl zmodfzo1d liouodd2fzod
       cneg cn cz a1i zmodcld nn0zd zmulcld nnrpd eqidd crp zred modabs2 syl2anc
       2z cr modmul12d liouoddcongd negeqd 3eqtr3d liouodd23eqd eqtr3d jca ) ANC
@@ -891706,7 +891709,8 @@ $)
   ${
     $d P x $.
     liouoddmulcongd.1 $e |- F = ( x e. ZZ |->
-      if ( ( x mod P ) < ( P / 2 ) , ( lam ` ( x mod P ) ) ,
+      if ( ( x mod P ) < ( P / 2 ) ,
+        ( lam ` ( x mod P ) ) ,
         -u ( lam ` ( P - ( x mod P ) ) ) ) ) $.
     ${
       $d Q x $.
@@ -891777,7 +891781,7 @@ $)
          ` ( 2 x. D ) ` .  (Contributed by Zhi Wang, 20-Oct-2026.) $)
       liouoddmul2bid $p |- ( ph ->
         ( ( F ` ( Q x. ( 2 x. D ) ) ) = ( ( F ` Q ) x. ( F ` ( 2 x. D ) ) ) <->
-        ( F ` ( Q x. D ) ) = ( ( F ` Q ) x. ( F ` D ) ) ) ) $=
+          ( F ` ( Q x. D ) ) = ( ( F ` Q ) x. ( F ` D ) ) ) ) $=
         ( cmul co cfv wceq c2 cneg zcnd 2cnd mul12d fveq2d zmulcld prmndvdsmuld
         c3 liouodd23muld simpld eqtrd oveq2d cprime wcel prmnn syl liouoddclred
         cn recnd mulneg2d eqeq12d mulcld neg11ad bitrd ) AEUACQRZQRZFSZEFSZVFFS
@@ -891801,8 +891805,10 @@ $)
        ` P ` , and twice ` P ` has no positive-positive pair.  (Contributed by
        Zhi Wang, 20-Oct-2026.) $)
     liouodd23prodmuld $p |- ( ph ->
-      ( ( F ` ( ( 2 x. K ) x. Z ) ) = ( ( F ` ( 2 x. K ) ) x. ( F ` Z ) ) /\
-      ( F ` ( ( 3 x. K ) x. Z ) ) = ( ( F ` ( 3 x. K ) ) x. ( F ` Z ) ) ) ) $=
+      ( ( F ` ( ( 2 x. K ) x. Z ) ) =
+          ( ( F ` ( 2 x. K ) ) x. ( F ` Z ) ) /\
+        ( F ` ( ( 3 x. K ) x. Z ) ) =
+          ( ( F ` ( 3 x. K ) ) x. ( F ` Z ) ) ) ) $=
       ( cmul co cfv c2 wceq c3 cneg cprime wcel cn prmnn syl liouoddclred recnd
       liouodd23muld simpld oveq1d 2cnd zcnd mulassd fveq2d zmulcld prmndvdsmuld
       mulneg1d negeqd 3eqtrd 3eqtr4rd simprd cc 3cn a1i jca ) AUAERSZFRSZDTZVJD
@@ -891817,7 +891823,8 @@ $)
   ${
     $d D x $.  $d P x $.  $d Q x $.
     liouoddmulnegbid.1 $e |- F = ( x e. ZZ |->
-      if ( ( x mod P ) < ( P / 2 ) , ( lam ` ( x mod P ) ) ,
+      if ( ( x mod P ) < ( P / 2 ) ,
+        ( lam ` ( x mod P ) ) ,
         -u ( lam ` ( P - ( x mod P ) ) ) ) ) $.
     liouoddmulnegbid.2 $e |- ( ph -> P e. NN ) $.
     liouoddmulnegbid.3 $e |- ( ph -> -. 2 || P ) $.
@@ -891828,7 +891835,7 @@ $)
        are equivalent.  (Contributed by Zhi Wang, 20-Oct-2026.) $)
     liouoddmulnegbid $p |- ( ph ->
       ( ( F ` ( Q x. -u D ) ) = ( ( F ` Q ) x. ( F ` -u D ) ) <->
-      ( F ` ( Q x. D ) ) = ( ( F ` Q ) x. ( F ` D ) ) ) ) $=
+        ( F ` ( Q x. D ) ) = ( ( F ` Q ) x. ( F ` D ) ) ) ) $=
       ( cneg cmul co cfv wceq zcnd mulneg2d liouoddclred recnd zmulcld eqeq12d
       fveq2d liouoddnegd eqtrd oveq2d mulcld neg11ad bitrd ) AECLMNZFOZEFOZCLFO
       ZMNZPECMNZFOZLZULCFOZMNZLZPUPUSPAUKUQUNUTAUKUOLZFOUQAUJVAFAECAEJQACKQRUCA
@@ -891853,7 +891860,8 @@ $)
     $d F r $.  $d N a b $.  $d N r $.  $d N x $.  $d P a b $.  $d P x $.
     $d Q a b $.  $d Q r $.  $d Q x $.
     liouoddmuldlem1.1 $e |- F = ( x e. ZZ |->
-      if ( ( x mod P ) < ( P / 2 ) , ( lam ` ( x mod P ) ) ,
+      if ( ( x mod P ) < ( P / 2 ) ,
+        ( lam ` ( x mod P ) ) ,
         -u ( lam ` ( P - ( x mod P ) ) ) ) ) $.
     liouoddmuldlem1.2 $e |- ( ph -> P e. Prime ) $.
     liouoddmuldlem1.3 $e |- ( ph -> 3 < P ) $.
@@ -891938,9 +891946,9 @@ $)
         LAWCFUEWEWFVMAFUAAFOVNAVOUAVPVQAVRVSVTWCFDWDETTUIUTWA $.
     $}
 
-    $d F k z $.  $d N z $.  $d P k z $.  $d Q k z $.  $d F w y $.  $d N w y $.
-    $d P w y $.  $d Q w y $.  $d a w y $.  $d b w y $.  $d k w $.  $d ph w y $.
-    $d r y $.  $d w x y $.  $d w z $.
+    $d F k w z $.  $d F w y $.  $d N w y $.  $d N w z $.  $d P k w z $.
+    $d P w y $.  $d Q k w z $.  $d Q w y $.  $d a w y $.  $d b w y $.
+    $d ph w y $.  $d r y $.  $d w x y $.
     liouoddmuldlem3.10 $e |- ( ph -> 1 < Q ) $.
     liouoddmuldlem3.11 $e |- ( ph -> -. 3 || Q ) $.
     liouoddmuldlem3.12 $e |- ( ph -> 1 < N ) $.
@@ -891982,7 +891990,8 @@ $)
   ${
     $d F k z $.  $d P k z $.  $d Q k z $.
     liouoddmuldlem4.1 $e |- F = ( x e. ZZ |->
-      if ( ( x mod P ) < ( P / 2 ) , ( lam ` ( x mod P ) ) ,
+      if ( ( x mod P ) < ( P / 2 ) ,
+        ( lam ` ( x mod P ) ) ,
         -u ( lam ` ( P - ( x mod P ) ) ) ) ) $.
     liouoddmuldlem4.2 $e |- ( ph -> P e. Prime ) $.
     liouoddmuldlem4.3 $e |- ( ph -> 3 < P ) $.
@@ -892084,7 +892093,8 @@ $)
   ${
     $d P x $.  $d Q x $.
     liouoddmulrefld.1 $e |- F = ( x e. ZZ |->
-      if ( ( x mod P ) < ( P / 2 ) , ( lam ` ( x mod P ) ) ,
+      if ( ( x mod P ) < ( P / 2 ) ,
+        ( lam ` ( x mod P ) ) ,
         -u ( lam ` ( P - ( x mod P ) ) ) ) ) $.
     liouoddmulrefld.2 $e |- ( ph -> P e. NN ) $.
     liouoddmulrefld.3 $e |- ( ph -> Q e. ZZ ) $.
@@ -892123,7 +892133,8 @@ $)
 
   ${
     liouoddmulhalfd.1 $e |- F = ( x e. ZZ |->
-      if ( ( x mod P ) < ( P / 2 ) , ( lam ` ( x mod P ) ) ,
+      if ( ( x mod P ) < ( P / 2 ) ,
+        ( lam ` ( x mod P ) ) ,
         -u ( lam ` ( P - ( x mod P ) ) ) ) ) $.
     liouoddmulhalfd.2 $e |- ( ph -> P e. Prime ) $.
     liouoddmulhalfd.3 $e |- ( ph -> 3 < P ) $.
@@ -892220,7 +892231,8 @@ $)
   ${
     $d A x $.  $d B x $.  $d P a b $.  $d P x $.
     liouoddmuld.1 $e |- F = ( x e. ZZ |->
-      if ( ( x mod P ) < ( P / 2 ) , ( lam ` ( x mod P ) ) ,
+      if ( ( x mod P ) < ( P / 2 ) ,
+        ( lam ` ( x mod P ) ) ,
         -u ( lam ` ( P - ( x mod P ) ) ) ) ) $.
     liouoddmuld.2 $e |- ( ph -> P e. Prime ) $.
     liouoddmuld.3 $e |- ( ph -> 3 < P ) $.
@@ -892266,7 +892278,8 @@ $)
   ${
     $d P a b $.
     liouoddnqrd.1 $e |- F = ( x e. ZZ |->
-      if ( ( x mod P ) < ( P / 2 ) , ( lam ` ( x mod P ) ) ,
+      if ( ( x mod P ) < ( P / 2 ) ,
+        ( lam ` ( x mod P ) ) ,
         -u ( lam ` ( P - ( x mod P ) ) ) ) ) $.
     liouoddnqrd.2 $e |- ( ph -> P e. Prime ) $.
     liouoddnqrd.3 $e |- ( ph -> 3 < P ) $.
@@ -892355,7 +892368,7 @@ $)
   $}
 
   ${
-    $d P c $.  $d a c $.  $d b c $.  $d c ph $.  $d P a b $.
+    $d P a b c $.  $d c ph $.
     liougbprmd.1 $e |- ( ph -> P e. Prime ) $.
     liougbprmd.2 $e |- ( ph -> 3 < P ) $.
     $( Twice every prime above three is the sum of two positive integers at
@@ -892388,12 +892401,13 @@ $)
        with an outer restricted universal quantifier.  (Contributed by Zhi
        Wang, 21-Oct-2026.) $)
     liougbprm $p |- ( ( P e. Prime /\ 3 < P ) ->
-      E. a e. NN E. b e. NN ( ( 2 x. P ) = ( a + b ) /\
-        ( lam ` a ) = 1 /\ ( lam ` b ) = 1 ) ) $=
+      E. a e. NN E. b e. NN
+        ( ( 2 x. P ) = ( a + b ) /\
+          ( lam ` a ) = 1 /\ ( lam ` b ) = 1 ) ) $=
       ( cprime wcel c3 clt wbr wa simpl simpr liougbprmd ) ADEZFAGHZIABCMNJMNKL
       $.
 
-    $d p a b $.
+    $d a b p $.
     $( The double of every prime other than two and three is a sum of two
        positive integers, each with an even number of prime factors counted
        with multiplicity.  Equivalently, Liouville's function takes the value
@@ -892402,8 +892416,9 @@ $)
        the primes other than two and three are exactly the primes greater than
        three.  (Contributed by Zhi Wang, 21-Oct-2026.) $)
     liougbprm2 $p |- A. p e. ( Prime \ { 2 , 3 } )
-      E. a e. NN E. b e. NN ( ( 2 x. p ) = ( a + b ) /\
-        ( lam ` a ) = 1 /\ ( lam ` b ) = 1 ) $=
+      E. a e. NN E. b e. NN
+        ( ( 2 x. p ) = ( a + b ) /\
+          ( lam ` a ) = 1 /\ ( lam ` b ) = 1 ) $=
       ( c2 cv cmul co caddc wceq cliou cfv c1 cn wrex cprime cdif wcel cuz wne
       c3 w3a cpr eldifi cz clt wbr 3z csn wo eldifpr simp2bi eldifsnd oddprmge3
       uzp1 3syl simp3bi neneqd orcnd eluzp1l sylancr liougbprmd rgen ) DAEFGBEC
@@ -892524,8 +892539,9 @@ $)
        ~ lioueqm1 ).  Apply ~ liougb4nnd to the positive integer
        ` ( N / 4 ) ` .  (Contributed by Zhi Wang, 19-Oct-2026.) $)
     liougb4dvds $p |- ( ( N e. NN /\ 4 || N ) ->
-      E. a e. NN E. b e. NN ( N = ( a + b ) /\
-        ( lam ` a ) = -u 1 /\ ( lam ` b ) = -u 1 ) ) $=
+      E. a e. NN E. b e. NN
+        ( N = ( a + b ) /\
+          ( lam ` a ) = -u 1 /\ ( lam ` b ) = -u 1 ) ) $=
       ( cn wcel c4 cdvds wbr co cv wceq cliou cfv c1 cneg w3a wrex wb 4nn nncnd
       wa cdiv caddc nndivdvds mpan2 biimpa liougb4nnd simpl a1i nnne0d divcan2d
       cmul lioupairlem2 syl mpbid ) ADEZFAGHZUAZFAFUBIZULIZBJCJUCIZKBJLMNOKZCJL
@@ -892601,8 +892617,7 @@ $)
         BWCVFWDWEWF $.
     $}
 
-    $d N a b $.  $d P a b $.  $d N w z $.  $d P w z $.  $d a w z $.
-    $d b w z $.  $d ph w z $.
+    $d N a b w z $.  $d P a b w z $.  $d ph w z $.
     liougb2prmdivd.3 $e |- ( ph -> P e. Prime ) $.
     liougb2prmdivd.4 $e |- ( ph -> P || N ) $.
     $( If a positive integer ` N ` has Liouville value one and a prime divisor
@@ -892627,7 +892642,7 @@ $)
   $}
 
   ${
-    $d N p $.  $d a p $.  $d b p $.  $d p ph $.  $d N a b $.
+    $d N a b p $.  $d p ph $.
     liougb2nnd.1 $e |- ( ph -> N e. NN ) $.
     liougb2nnd.2 $e |- ( ph -> 1 < N ) $.
     $( The double of every positive integer ` N ` greater than one is a sum of
@@ -892693,8 +892708,9 @@ $)
        multiples-of-four special case.  (Contributed by Zhi Wang,
        20-Oct-2026.) $)
     liougb $p |- ( ( N e. NN /\ 2 || N /\ 2 < N ) ->
-      E. a e. NN E. b e. NN ( N = ( a + b ) /\
-        ( lam ` a ) = -u 1 /\ ( lam ` b ) = -u 1 ) ) $=
+      E. a e. NN E. b e. NN
+        ( N = ( a + b ) /\
+          ( lam ` a ) = -u 1 /\ ( lam ` b ) = -u 1 ) ) $=
       ( cn wcel c2 cdvds wbr clt w3a simp2 simp3 liougbd ) ADEZFAGHZFAIHZJABCNO
       PKNOPLM $.
 
@@ -892706,8 +892722,9 @@ $)
        version of ~ liougb follows by restricted generalization.  (Contributed
        by Zhi Wang, 20-Oct-2026.) $)
     liougbral $p |- A. n e. NN ( ( 2 || n /\ 2 < n ) ->
-      E. a e. NN E. b e. NN ( n = ( a + b ) /\
-        ( lam ` a ) = -u 1 /\ ( lam ` b ) = -u 1 ) ) $=
+      E. a e. NN E. b e. NN
+        ( n = ( a + b ) /\
+          ( lam ` a ) = -u 1 /\ ( lam ` b ) = -u 1 ) ) $=
       ( c2 cv cdvds wbr clt wa caddc co wceq cliou cfv c1 cneg w3a cn wrex wi
       wcel liougb 3expib rgen ) DAEFGZDAEHGZIAEBECEJKLBEMNOPLCEMNOPLQCRSBRSZTAR
       AERUAUEUFUGAEBCUBUCUD $.
