@@ -888144,15 +888144,16 @@ $)
     $d p q x $.
     $( Define the signed prime Omega function on nonzero rational numbers by
        summing the nonzero prime valuations ` pCnt ` defined in ~ df-pc .  The
-       support is finite by ~ pcqfi .  Denominator factors contribute
-       negatively.  Its value is the prime-factor count of the absolute
-       numerator minus that of the positive denominator, with multiplicity; see
-       ~ bomnumden .  Its restriction to the positive integers is the prime
-       Omega function, which counts prime factors with multiplicity; see
-       ~ bomzval .  Changing the sign of the input does not change the value
-       ( ~ bomneg ), and a reciprocal prime has value minus one ( ~ bomrec and
-       ~ bomprm ).  Thus "signed" describes the denominator contributions, not
-       the sign of the input.
+       support is finite by ~ pcqfi .  For the equivalent sum over all primes,
+       see ~ dfbom2 .  Denominator factors contribute negatively.  Its value is
+       the prime-factor count of the absolute numerator minus that of the
+       positive denominator, with multiplicity; see ~ bomnumden .  Its
+       restriction to the positive integers is the prime Omega function, which
+       counts prime factors with multiplicity; see ~ bomzval .  Changing the
+       sign of the input does not change the value ( ~ bomneg ), and a
+       reciprocal prime has value minus one ( ~ bomrec and ~ bomprm ).  Thus
+       "signed" describes the denominator contributions, not the sign of the
+       input.
 
        The label fragment "bom" abbreviates "big omega", a name for the prime
        Omega function.  See "Big Omega Function" in M. Billal and A. Parvardi,
@@ -888330,6 +888331,25 @@ $)
       EUGHAEJVORZTVPVSEJORZBQRBMNTZVPUHRAVNDEJOUIAVRWAFBQMUJUKEJBULUMUNAEJCVOUD
       RZTZVPMNZURVPMSWCVSWDWBVSURAEJCVOUOUPWCVTVSWDUSWBAEJCRVTEJCVOUQACOEJGUTVA
       VNWDDEJODJEJSVMVPMDJEJBKVBVCVDUEVEVPMVJUKACOUGVKIGVFVGVHVI $.
+  $}
+
+  ${
+    $d p q x $.
+    $( Express the signed prime Omega function as a sum over all primes.  On
+       positive integers this gives the familiar sum of the exponents in the
+       prime factorization; see ~ bomzval .  For a nonzero rational, ~ pcqfi
+       shows that only finitely many prime valuations are nonzero, so every
+       term added to the sum in ~ df-bom is zero.
+
+       The finite sum in ~ df-bom may be easier to use in iset.mm.  Its
+       analogue of ~ sumss requires proofs that membership in the two index
+       sets is decidable.  (Contributed by Thierry Arnoux, 6-Dec-2026.) $)
+    dfbom2 $p |- Omega = ( x e. ( QQ \ { 0 } ) |->
+      sum_ p e. Prime ( p pCnt x ) ) $=
+      ( vq cbom cq cc0 csn cdif cv cfv cmpt cprime cpc csu wfn wceq bomfn dffn5
+      co mpbi wcel id ssidd wne crab wss ssrab2 a1i bomss mpteq2ia eqtri ) DAEF
+      GHZAIDJZKZAULLBIAIMSBNZKDULODUNPQAULDRTAULUMUOAIULUAZAILCBUPUBUPLUCCIAIMS
+      FUDZCLUELUFUPUQCLUGUHUIUJUK $.
   $}
 
   ${
