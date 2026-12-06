@@ -886649,8 +886649,8 @@ $)
       ( c3 cmul co c2 2cnd mulcld caddc df-3 oveq1i adddirp1d eqtrid mvrladdd
       c1 ) ADBEFZGBEFZBAGBAHZCICAQGPJFZBEFRBJFDTBEKLAGBSCMNO $.
 
-    $( Multiplying the twice-divided-by-three quotient by eighteen gives the
-       double of the original complex number.  (Contributed by Zhi Wang,
+    $( Divide a complex number by three twice, then multiply by eighteen.  The
+       result is twice the original number.  (Contributed by Zhi Wang,
        20-Oct-2026.) $)
     mul33div2d $p |- ( ph -> ( ; 1 8 x. ( ( A / 3 ) / 3 ) ) = ( 2 x. A ) ) $=
       ( c1 c8 cdc c3 cdiv co cmul c6 c2 6t3e18 oveq1i cc wcel a1i divcld oveq2d
@@ -886912,7 +886912,7 @@ $)
     ( c1 cneg cpr cr wcel wss neg1rr 1re prssi mp2an sseli ) BCZBDZEAMEFBEFNEGH
     IMBEJKL $.
 
-  $( A number equal to minus one or one lies between these two values.
+  $( Both integer signs lie in the closed interval from minus one to one.
      (Contributed by Zhi Wang, 20-Oct-2026.) $)
   m1p1bnd $p |- ( A e. { -u 1 , 1 } -> ( -u 1 <_ A /\ A <_ 1 ) ) $=
     ( c1 cneg cle wbr wa wceq neg1rr leidi breqtrrid wcel 1nn0 nn0negleid ax-mp
@@ -887460,8 +887460,9 @@ $)
     mod3sumndvdsd.3 $e |- ( ph -> B e. ZZ ) $.
     mod3sumndvdsd.4 $e |- ( ph -> -. 3 || B ) $.
     mod3sumndvdsd.5 $e |- ( ph -> -. 3 || ( A + B ) ) $.
-    $( Two integers and their sum all nondivisible by three force equality of
-       the two remainders.  (Contributed by Zhi Wang, 17-Oct-2026.) $)
+    $( If two integers and their sum all have nonzero remainders modulo three,
+       the two integers have the same remainder.  (Contributed by Zhi Wang,
+       17-Oct-2026.) $)
     mod3sumndvdsd $p |- ( ph -> ( A mod 3 ) = ( B mod 3 ) ) $=
       ( c3 cmo co c1 wceq c2 wo wa a1i caddc cc0 wcel mod3ndvdsd wi eqtr3 cdvds
       wbr cn cz wb 3nn zaddcld dvdsval3 sylancr mtbid cr crp zred 3rp modaddabs
@@ -887478,8 +887479,9 @@ $)
     mod3eqsumd.1 $e |- ( ph -> A e. ZZ ) $.
     mod3eqsumd.2 $e |- ( ph -> B e. ZZ ) $.
     mod3eqsumd.3 $e |- ( ph -> ( A mod 3 ) = ( B mod 3 ) ) $.
-    $( Equal remainders modulo three yield a divisible sum with one argument
-       repeated.  (Contributed by Zhi Wang, 17-Oct-2026.) $)
+    $( If two integers have the same remainder modulo three, adding the first
+       integer to their sum gives a multiple of three.  (Contributed by Zhi
+       Wang, 17-Oct-2026.) $)
     mod3eqsumd $p |- ( ph -> 3 || ( ( A + B ) + A ) ) $=
       ( c3 cmul co caddc cdvds cz wcel 3z wbr cmo c2 zcnd oveq1d 3eqtrd zmulcld
       cmin a1i zsubcld dvdsmul1 sylancr wceq eqcomd cn wb moddvds mp3an2i mpbid
@@ -888273,8 +888275,8 @@ $)
 
   ${
     $d p q x $.
-    $( The signed prime Omega function is defined on exactly the nonzero
-       rationals.  (Contributed by Zhi Wang, 17-Oct-2026.) $)
+    $( Signed prime Omega is single-valued and has the nonzero rationals as its
+       domain.  (Contributed by Zhi Wang, 17-Oct-2026.) $)
     bomfn $p |- Omega Fn ( QQ \ { 0 } ) $=
       ( vx vq vp cq cc0 csn cdif cv cpc wne cprime crab csu sumex df-bom fnmpti
       co cbom ) ADEFGBHAHIQEJBKLZCHAHIQZCMRSTCNABCOP $.
@@ -888395,8 +888397,8 @@ $)
       UTVAVPVMBADBMAAHVBVCTSVKVNAAHVKAVKAAPVDVEVGVKJOEVOJRVKVHJAVITVJ $.
 
     $d N p q $.
-    $( The prime Omega function takes nonnegative integer values.  (Contributed
-       by Zhi Wang, 17-Oct-2026.) $)
+    $( At every positive integer, the prime Omega function has a nonnegative
+       integer value.  (Contributed by Zhi Wang, 17-Oct-2026.) $)
     bomnncl $p |- ( N e. NN -> ( Omega ` N ) e. NN0 ) $=
       ( vq vp cn wcel cbom cfv cv cdvds wbr cprime crab cpc co csu cn0 cc0 cdif
       cz csn wceq nnznz bomzval prmdvdsfi elrabi sylan ancoms fsumnn0cl eqeltrd
@@ -888910,8 +888912,8 @@ $)
   df-liou $a |- lam = ( x e. QQ |->
     if ( x = 0 , 0 , ( -u 1 ^ ( Omega ` x ) ) ) ) $.
 
-  $( Liouville's function is defined on exactly the rationals.  (Contributed by
-     Zhi Wang, 17-Oct-2026.) $)
+  $( Liouville's function is single-valued and has the rationals as its domain.
+     (Contributed by Zhi Wang, 17-Oct-2026.) $)
   lioufn $p |- lam Fn QQ $=
     ( vx cq cv cc0 wceq c1 cneg cbom cfv cexp co cliou c0ex ovex df-liou fnmpti
     cif ifex ) ABACDEZDFGACHIZJKZQLSDUAMFGTJNRAOP $.
@@ -888997,8 +888999,8 @@ $)
     AGUOUPUQURUS $.
 
   $( Liouville's function takes integer values on the rationals.  By ~ liouf
-     its values are minus one, zero, and one.  (Contributed by Zhi Wang,
-     7-Dec-2026.) $)
+     each value is one of the integers minus one, zero, and one.  (Contributed
+     by Zhi Wang, 7-Dec-2026.) $)
   liouclz $p |- ( A e. QQ -> ( lam ` A ) e. ZZ ) $=
     ( cq wcel c1 cneg cc0 ctp cz cliou cfv neg1z 0z tpssi mp3an liouf ffvelcdmi
     wss 1z sselid ) ABCDEFDGZHAIJDEHCFHCDHCTHQKLRDEFDHMNBTAIOPS $.
@@ -889086,8 +889088,8 @@ $)
     ( cq wcel cliou cfv c1 cneg cc0 ctp cabs cle wbr liouf ffvelcdmi cz liouclz
     wb zabsle1 syl mpbid ) ABCZADEZFGHFIZCZUBJEFKLZBUCADMNUAUBOCUDUEQAPUBRST $.
 
-  $( At every rational input, Liouville's function has value between minus one
-     and one.  (Contributed by Zhi Wang, 20-Oct-2026.) $)
+  $( At each rational input, the value of Liouville's function is at least
+     minus one and at most one.  (Contributed by Zhi Wang, 20-Oct-2026.) $)
   lioubnd $p |- ( A e. QQ -> ( -u 1 <_ ( lam ` A ) /\ ( lam ` A ) <_ 1 ) ) $=
     ( cq wcel cliou cfv cabs c1 cle wbr cneg lioule1 liouclre 1red absled mpbid
     wa ) ABCZADEZFEGHIGJRHIRGHIPAKQRGALQMNO $.
@@ -889325,9 +889327,9 @@ $)
     lioudivprm1d.3 $e |- ( ph -> P || N ) $.
     ${
       lioudivprm1d.4 $e |- ( ph -> ( lam ` N ) = -u 1 ) $.
-      $( A prime divisor of a positive integer at which Liouville's function is
-         negative leaves a positive integer quotient at which the function is
-         one.  (Contributed by Zhi Wang, 17-Oct-2026.) $)
+      $( If a positive integer has Liouville value minus one, its quotient by a
+         prime divisor is a positive integer with Liouville value one.
+         (Contributed by Zhi Wang, 17-Oct-2026.) $)
       lioudivprm1d $p |- ( ph ->
         ( ( N / P ) e. NN /\ ( lam ` ( N / P ) ) = 1 ) ) $=
         ( cdiv co cn wcel cliou cfv c1 wceq cdvds wbr wb syl cneg prmnn syl2anc
@@ -890213,9 +890215,11 @@ $)
       ( ( 4 x. M ) = ( a + b ) /\
         ( lam ` a ) = -u 1 /\ ( lam ` b ) = -u 1 ) ) $.
     liougb4descsignd.5 $e |- ( ph -> ( lam ` B ) = 1 ) $.
-    $( Under the displayed assumptions, Liouville's function has value one at
-       ` ( ( M + A ) / 3 ) ` .  See ~ liougb4gap0d for the ternary descent.
-       (Contributed by Zhi Wang, 17-Oct-2026.) $)
+    $( Suppose the positive integers ` A ` and ` B ` sum to ` M ` and ` B ` has
+       Liouville value one.  If four times ` M ` has no negative-negative pair,
+       then ` ( ( M + A ) / 3 ) ` also has Liouville value one.  See
+       ~ liougb4gap0d for the ternary descent.  (Contributed by Zhi Wang,
+       17-Oct-2026.) $)
     liougb4descsignd $p |- ( ph -> ( lam ` ( ( M + A ) / 3 ) ) = 1 ) $=
       ( caddc co c3 cliou cfv cneg c1 wcel nncnd cdiv cprime a1i cn cq nnaddcld
       3prm eqeltrd nnq lioudivprmd 1cnd addsum2d liougb4summ1d eqcomd negcon1ad
