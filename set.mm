@@ -889102,7 +889102,7 @@ $)
   $( The absolute value of Liouville's function at a nonzero rational is one.
      Thierry Arnoux suggested splitting into the two signs.  Apply ~ elprcasei
      to the pair in ~ liounzcl .  See ~ liouabs1ALT for the square-root proof.
-     (Contributed by Zhi Wang, 27-Oct-2026.) $)
+     (Contributed by Zhi Wang, 7-Dec-2026.) $)
   liouabs1 $p |- ( A e. ( QQ \ { 0 } ) -> ( abs ` ( lam ` A ) ) = 1 ) $=
     ( cq cc0 csn cdif wcel cliou cfv cabs cneg cpr wceq liounzcl ax-1cn absnegi
     c1 fveq2 eqtrdi elprcasei syl abs1 ) ABCDEFZAGHZIHZPIHZPUBUCPJPKFUDUELZAMUF
@@ -889178,19 +889178,43 @@ $)
     QGZWPXIQGZWPXJQGZFGZWRWFXFXITDZXJTDZXLXOJZXGXATAPVCVEXATBPVCVEWPSDWPKOXPXQE
     XRVFVGWPXIXJVHVIMXHWQXKWPQABVJVKXFXGWDXMWEXNFAUSBUSVNVOVLVMVPVQVR $.
 
+  ${
+    liouprmmuld.1 $e |- ( ph -> A e. QQ ) $.
+    liouprmmuld.2 $e |- ( ph -> P e. Prime ) $.
+    $( A prime left factor negates the Liouville value of a rational number.
+       See ~ lioumulprmd for a prime right factor and ~ liou2mul and ~ liou3mul
+       for the cases of two and three.  (Contributed by Zhi Wang,
+       7-Dec-2026.) $)
+    liouprmmuld $p |- ( ph -> ( lam ` ( P x. A ) ) = -u ( lam ` A ) ) $=
+      ( cmul co cliou cfv c1 cneg cq wcel wceq cn cprime prmnn syl nnq lioumul
+      syl2anc liouprm oveq1d cz liouclz zcnd mulm1d 3eqtrd ) ACBFGHIZCHIZBHIZFG
+      ZJKUKFGUKKACLMZBLMZUIULNACOMZUMACPMZUOECQRCSRDCBTUAAUJJKUKFAUPUJJKNECUBRU
+      CAUKAUKAUNUKUDMDBUERUFUGUH $.
+  $}
+
+  ${
+    lioumulprmd.1 $e |- ( ph -> A e. QQ ) $.
+    lioumulprmd.2 $e |- ( ph -> P e. Prime ) $.
+    $( A prime right factor negates the Liouville value of a rational number.
+       See ~ liouprmmuld for a prime left factor.  (Contributed by Zhi Wang,
+       7-Dec-2026.) $)
+    lioumulprmd $p |- ( ph -> ( lam ` ( A x. P ) ) = -u ( lam ` A ) ) $=
+      ( cmul co cliou cfv cneg cq wcel cc qcn syl cprime cn prmnn nncnd mulcomd
+      fveq2d liouprmmuld eqtrd ) ABCFGZHICBFGZHIBHIJAUDUEHABCABKLBMLDBNOACACPLC
+      QLECROSTUAABCDEUBUC $.
+  $}
+
   $( Multiplication by two negates the value of Liouville's function at a
-     rational input.  (Contributed by Zhi Wang, 27-Oct-2026.) $)
+     rational input.  Special case of ~ liouprmmuld .  (Contributed by Zhi
+     Wang, 27-Oct-2026.) $)
   liou2mul $p |- ( A e. QQ -> ( lam ` ( 2 x. A ) ) = -u ( lam ` A ) ) $=
-    ( cq wcel c2 cmul co cliou cfv c1 cneg wceq cz 2z ax-mp lioumul mpan oveq1i
-    zq liou2 eqtrdi liouclz zcnd mulm1d eqtrd ) ABCZDAEFGHZIJAGHZEFZUGJUEUFDGHU
-    GEFZUHDBCUEUFUIKDLCDBCMDRNDAOPDGHIJUGESQTUEUGUEUGAUAUBUCUD $.
+    ( cq wcel c2 id cprime 2prm a1i liouprmmuld ) ABCZADJEDFCJGHI $.
 
   $( Multiplication by three negates the value of Liouville's function at a
-     rational input.  (Contributed by Zhi Wang, 27-Oct-2026.) $)
+     rational input.  Special case of ~ liouprmmuld .  (Contributed by Zhi
+     Wang, 27-Oct-2026.) $)
   liou3mul $p |- ( A e. QQ -> ( lam ` ( 3 x. A ) ) = -u ( lam ` A ) ) $=
-    ( cq wcel c3 cmul co cliou cfv c1 cneg wceq cn 3nn ax-mp lioumul mpan liou3
-    nnq oveq1i eqtrdi liouclz zcnd mulm1d eqtrd ) ABCZDAEFGHZIJAGHZEFZUGJUEUFDG
-    HUGEFZUHDBCUEUFUIKDLCDBCMDRNDAOPDGHIJUGEQSTUEUGUEUGAUAUBUCUD $.
+    ( cq wcel c3 id cprime 3prm a1i liouprmmuld ) ABCZADJEDFCJGHI $.
 
   $( Liouville's function at six is one.  (Contributed by Zhi Wang,
      17-Oct-2026.) $)
@@ -889273,26 +889297,36 @@ $)
     nnqnz syl liouexp sylan liouprm eqidd oveqan12d eqtrd ) ACDZBEDZFABGHIJZAIJ
     BGHZKLBGHUHAMNOPDZUIUJUKQUHARDULASATUAABUBUCUHUIAIJKLBBGAUDUIBUEUFUG $.
 
+  $( The quotient and product of two rational numbers have the same Liouville
+     value when the second number is nonzero.  Multiplying the quotient by the
+     square of the denominator gives the product and preserves the value by
+     ~ lioumulsq .  (Contributed by Zhi Wang, 7-Dec-2026.) $)
+  lioudivmul $p |- ( ( A e. QQ /\ B e. ( QQ \ { 0 } ) ) ->
+    ( lam ` ( A / B ) ) = ( lam ` ( A x. B ) ) ) $=
+    ( cq wcel cc0 csn cdif wa cdiv co c2 cexp cmul cliou cfv wceq adantl cc qcn
+    syl wne simpl eldifi eldifsni qdivcl syl3anc lioumulsq sqcld div32d sqdivid
+    sylancom syl2anc oveq2d eqtrd fveq2d eqtr3d ) ACDZBCEFGDZHZABIJZBKLJZMJZNOZ
+    UTNOZABMJZNOUQURUTCDZVCVDPUSUQBCDZBEUAZVFUQURUBZURVGUQBCEFUCQZURVHUQBCEUDQZ
+    ABUEUFUTBUGUKUSVBVENUSVBAVABIJZMJVEUSABVAUSUQARDVIASTUSVGBRDZVJBSTZUSBVNUHV
+    KUIUSVLBAMUSVMVHVLBPVNVKBUJULUMUNUOUP $.
+
   $( Liouville's function of a rational quotient with nonzero denominator is
-     the product of its values at the numerator and denominator.  (Contributed
-     by Zhi Wang, 27-Oct-2026.) $)
+     the product of its values at the numerator and denominator.  Apply
+     ~ lioumul to the product in ~ lioudivmul .  (Contributed by Zhi Wang,
+     27-Oct-2026.) $)
   lioudiv $p |- ( ( A e. QQ /\ B e. ( QQ \ { 0 } ) ) ->
     ( lam ` ( A / B ) ) = ( ( lam ` A ) x. ( lam ` B ) ) ) $=
-    ( cq wcel cc0 csn cdif wa cdiv co c2 cmul cliou cfv cc qcn syl wceq syl2anc
-    adantl cexp simpl eldifi sqcld eldifsni div32d sqdivid oveq2d fveq2d qdivcl
-    wne eqtrd syl3anc lioumulsq sylancom lioumul 3eqtr3d ) ACDZBCEFGDZHZABIJZBK
-    UAJZLJZMNZABLJZMNZVAMNZAMNBMNLJZUTVCVEMUTVCAVBBIJZLJVEUTABVBUTURAODURUSUBZA
-    PQUTBCDZBODZUSVKURBCEFUCTZBPQZUTBVNUDUSBEUKZURBCEUETZUFUTVIBALUTVLVOVIBRVNV
-    PBUGSUHULUIURUSVACDZVDVGRUTURVKVOVQVJVMVPABUJUMVABUNUOUTURVKVFVHRVJVMABUPSU
-    Q $.
+    ( cq wcel cc0 csn cdif wa cdiv co cliou cmul lioudivmul wceq eldifi lioumul
+    cfv sylan2 eqtrd ) ACDZBCEFGDZHABIJKQABLJKQZAKQBKQLJZABMUATBCDUBUCNBCEFOABP
+    RS $.
 
   $( Liouville's function is unchanged by reciprocation of a nonzero rational.
-     (Contributed by Zhi Wang, 27-Oct-2026.) $)
+     Special case of ~ lioudivmul with numerator one.  (Contributed by Zhi
+     Wang, 27-Oct-2026.) $)
   liourec $p |- ( A e. ( QQ \ { 0 } ) -> ( lam ` ( 1 / A ) ) = ( lam ` A ) ) $=
-    ( cq cc0 csn cdif wcel c1 cdiv co cliou cfv cmul wceq 1q lioudiv mpan liou1
-    oveq1i eqtrdi eldifi liouclz zcnd mullidd syl eqtrd ) ABCDEFZGAHIJKZGAJKZLI
-    ZUHUFUGGJKUHLIZUIGBFUFUGUJMNGAOPGJKGUHLQRSUFABFZUIUHMABCDTUKUHUKUHAUAUBUCUD
-    UE $.
+    ( cq cc0 csn cdif wcel c1 cdiv co cliou cfv cmul wceq 1q lioudivmul mpan cc
+    eldifi qcn syl mullidd fveq2d eqtrd ) ABCDEFZGAHIJKZGALIZJKZAJKGBFUDUEUGMNG
+    AOPUDUFAJUDAUDABFAQFABCDRASTUAUBUC $.
 
   $( For a rational numerator and a nonzero rational denominator, Liouville's
      function of their quotient is one exactly when its values at the two
@@ -889303,43 +889337,54 @@ $)
     co c1 bitrd ) ACDBCEFGDHZABIQJKZRLAJKZBJKZMQZRLUBUCLTUAUDRABNOABPS $.
 
   ${
-    liouprmdivd.1 $e |- ( ph -> A e. QQ ) $.
+    liouprmdivd.1 $e |- ( ph -> A e. ( QQ \ { 0 } ) ) $.
     liouprmdivd.2 $e |- ( ph -> P e. Prime ) $.
-    $( Division of a rational number by a prime changes the sign of Liouville's
-       function.  (Contributed by Zhi Wang, 20-Oct-2026.) $)
-    liouprmdivd $p |- ( ph -> ( lam ` ( A / P ) ) = -u ( lam ` A ) ) $=
-      ( cdiv co cliou cfv cmul c1 cneg cq wcel cc0 csn cdif wceq cn syl lioudiv
-      cprime prmnn nnqnz syl2anc liouprm oveq2d cr liouclre 1cnd negcld mulcomd
-      recnd mulm1d eqtrd 3eqtrd ) ABCFGHIZBHIZCHIZJGZURKLJGZURLZABMNZCMOPQNZUQU
-      TRDACSNVDACUBNZCSNECUCTCUDTBCUAUEAUSKLURJAVEUSKLRECUFTUGAVAKLURJGVBAURKLA
-      URAVCURUHNDBUITUMZAKAUJUKULAURVFUNUOUP $.
+    $( Dividing a prime by a nonzero rational number negates the Liouville
+       value of the denominator.  See ~ lioudivprmd for division by a prime.
+       (Contributed by Zhi Wang, 7-Dec-2026.) $)
+    liouprmdivd $p |- ( ph -> ( lam ` ( P / A ) ) = -u ( lam ` A ) ) $=
+      ( cdiv co cliou cfv cmul cneg cq wcel cc0 csn cdif wceq cprime cn prmnn
+      nnq 3syl lioudivmul syl2anc eldifad liouprmmuld eqtrd ) ACBFGHIZCBJGHIZBH
+      IKACLMZBLNOPMUHUIQACRMCSMUJECTCUAUBDCBUCUDABCABLNODUEEUFUG $.
   $}
 
   ${
-    liouprmdiv1d.1 $e |- ( ph -> N e. NN ) $.
-    liouprmdiv1d.2 $e |- ( ph -> P e. Prime ) $.
-    liouprmdiv1d.3 $e |- ( ph -> P || N ) $.
+    lioudivprmd.1 $e |- ( ph -> A e. QQ ) $.
+    lioudivprmd.2 $e |- ( ph -> P e. Prime ) $.
+    $( Dividing a rational number by a prime negates its Liouville value.  See
+       ~ liouprmdivd for a prime numerator.  (Contributed by Zhi Wang,
+       20-Oct-2026.) $)
+    lioudivprmd $p |- ( ph -> ( lam ` ( A / P ) ) = -u ( lam ` A ) ) $=
+      ( cdiv co cliou cfv cmul cneg cq wcel cc0 csn cdif wceq cprime cn prmnn
+      nnqnz 3syl lioudivmul syl2anc lioumulprmd eqtrd ) ABCFGHIZBCJGHIZBHIKABLM
+      CLNOPMZUGUHQDACRMCSMUIECTCUAUBBCUCUDABCDEUEUF $.
+  $}
+
+  ${
+    lioudivprm1d.1 $e |- ( ph -> N e. NN ) $.
+    lioudivprm1d.2 $e |- ( ph -> P e. Prime ) $.
+    lioudivprm1d.3 $e |- ( ph -> P || N ) $.
     ${
-      liouprmdiv1d.4 $e |- ( ph -> ( lam ` N ) = -u 1 ) $.
+      lioudivprm1d.4 $e |- ( ph -> ( lam ` N ) = -u 1 ) $.
       $( A prime divisor of a positive integer at which Liouville's function is
          negative leaves a positive integer quotient at which the function is
          one.  (Contributed by Zhi Wang, 17-Oct-2026.) $)
-      liouprmdiv1d $p |- ( ph ->
+      lioudivprm1d $p |- ( ph ->
         ( ( N / P ) e. NN /\ ( lam ` ( N / P ) ) = 1 ) ) $=
         ( cdiv co cn wcel cliou cfv c1 wceq cdvds wbr wb syl cneg prmnn syl2anc
-        cprime nndivdvds mpbid cq nnq liouprmdivd negeqd eqtrd negneg1e1 eqtrdi
+        cprime nndivdvds mpbid cq nnq lioudivprmd negeqd eqtrd negneg1e1 eqtrdi
         jca ) ACBHIZJKZUNLMZNOABCPQZUOFACJKZBJKZUQUORDABUCKUSEBUASCBUDUBUEAUPNT
         TZNAUPCLMZTUTACBAURCUFKDCUGSEUHAVANTGUIUJUKULUM $.
     $}
 
-    liouprmdivm1d.4 $e |- ( ph -> ( lam ` N ) = 1 ) $.
+    lioudivprmm1d.4 $e |- ( ph -> ( lam ` N ) = 1 ) $.
     $( If a positive integer has Liouville value one, its quotient by a prime
        divisor is a positive integer with Liouville value minus one.
        (Contributed by Zhi Wang, 20-Oct-2026.) $)
-    liouprmdivm1d $p |- ( ph ->
+    lioudivprmm1d $p |- ( ph ->
       ( ( N / P ) e. NN /\ ( lam ` ( N / P ) ) = -u 1 ) ) $=
       ( cdiv co cn wcel cliou cfv c1 cneg wceq cdvds wbr wb syl prmnn nndivdvds
-      cprime syl2anc mpbid cq nnq liouprmdivd negeqd eqtrd jca ) ACBHIZJKZULLMZ
+      cprime syl2anc mpbid cq nnq lioudivprmd negeqd eqtrd jca ) ACBHIZJKZULLMZ
       NOPABCQRZUMFACJKZBJKZUOUMSDABUCKUQEBUATCBUBUDUEAUNCLMZONOACBAUPCUFKDCUGTE
       UHAURNGUIUJUK $.
   $}
@@ -889487,31 +889532,29 @@ $)
        ` N ` , the divisor sums of Liouville's function at ` N ` and
        ` ( N / P ) ` add to the sum over divisors of ` N ` not divisible by
        ` P ` .  The bijection ~ dvdsquotf1o pairs the remaining divisors with
-       those of the quotient.  By ~ liouprm and ~ lioumul , the paired divisors
-       have opposite values.  (Contributed by Zhi Wang, 5-Nov-2026.) $)
+       those of the quotient.  By ~ liouprmmuld , the paired divisors have
+       opposite values.  (Contributed by Zhi Wang, 5-Nov-2026.) $)
     liousumlem $p |- ( ( N e. NN /\ P e. Prime /\ P || N ) ->
       ( sum_ d e. { k e. NN | k || N } ( lam ` d ) +
         sum_ d e. { k e. NN | k || ( N / P ) } ( lam ` d ) ) =
       sum_ d e. { j e. { k e. NN | k || N } | -. P || j } ( lam ` d ) ) $=
-      ( vu vx cn wcel cv cliou cfv csu co syl elrabi adantl cneg wceq cmul crab
-      cprime cdvds wbr w3a wn cfn simp1 dvdsfi rabfi cc liounnclcn fsumcl simp3
-      cdiv wb prmnn 3ad2ant2 nndivdvds syl2anc mpbid caddc cin c0 rabnc a1i cun
-      cmin rabxm fsumsplit cmpt fveq2 wf1o dvdsquotf1o syl3an2 oveq2 eqid fvmpt
-      fsumf1o wa c1 cq simpl2 nnq lioumul liouprm oveq1d mulm1d 3eqtrd sumeq2dv
-      ovex fsumneg cbvsumv negeqi eqtrdi negcld addcomd negsubd eqtrd mvrrsubd
-      ) DHIZAUBIZADUCUDZUEZCJDUCUDZCHUAZEJKLZEMZABJUCUDZUFZBXFUAZXGEMZCJDAUONZU
-      CUDZCHUAZXGEMZXDXKXGEXDXFUGIXKUGIXDXAXFUGIXAXBXCUHZCDUIOZXJBXFUJOEJXKIZXG
-      UKIZXDXSEJXFIZXTXJBEJXFPYAEJHIXTXECEJHPEJULOZOQUMZXDXOXGEXDXMHIZXOUGIXDXC
-      YDXAXBXCUNXDXAAHIXCYDUPXQXBXAAHIXCAUQURDAUSUTVACXMUIOZEJXOIXTXDEJXOIEJHIX
-      TXNCEJHPEJULOQUMZXDXHXIBXFUAZXGEMZXLVBNXPRZXLVBNZXLXPVHNZXDYGXKXGXFEYGXKV
-      CVDSXDXIBXFVEVFXFYGXKVGSXDXIBXFVIVFXRYAXTXDYBQVJXDYHYIXLVBXDYHXOFJKLZFMZR
-      YIXDYHXOAFJTNZKLZFMXOYLRFMYMRXDYGXGXOYOEFGXOAGJTNZVKZYNEJYNKVLYEXBXAAHIXC
-      XOYGYQVMAUQABCDGVNVOFJXOIZFJYQLYNSXDGFJYPYNXOYQGJFJATVPYQVQAFJTWKVRQEJYGI
-      ZXTXDYSYAXTXIBEJXFPYBOQVSXDXOYOYLRFXDYRVTZYOAKLYLTNZWARYLTNYLRYTAWBIZFJWB
-      IZYOUUASYTXBUUBXAXBXCYRWCZXBAHIUUBAUQAWDOOYTFJHIZUUCYRUUEXDXNCFJHPQZFJWDO
-      AFJWEUTYTAKLWARYLTYTXBAKLWARSUUDAWFOWGYTYLYTUUEYLUKIUUFFJULOZWHWIWJXDXOYL
-      FYEUUGWLWIYMXPXOYLXGFEFJEJKVLWMWNWOWGXDYJXLYIVBNYKXDYIXLXDXPYFWPYCWQXDXLX
-      PYCYFWRWSWIWT $.
+      ( vu vx cn wcel cdvds wbr cv crab cliou cfv csu co syl elrabi adantl cdiv
+      cprime wn simp1 dvdsfi rabfi cc liounnclcn fsumcl simp3 wb prmnn 3ad2ant2
+      w3a cfn nndivdvds syl2anc mpbid caddc cneg cmin cin c0 wceq rabnc a1i cun
+      rabxm fsumsplit cmul cmpt fveq2 wf1o dvdsquotf1o syl3an2 oveq2 eqid fvmpt
+      ovex fsumf1o wa cq nnq simpl2 liouprmmuld sumeq2dv fsumneg 3eqtrd cbvsumv
+      negeqi eqtrdi oveq1d negcld addcomd negsubd eqtrd mvrrsubd ) DHIZAUBIZADJ
+      KZUNZCLDJKZCHMZELNOZEPZABLJKZUCZBXCMZXDEPZCLDAUAQZJKZCHMZXDEPZXAXHXDEXAXC
+      UOIZXHUOIXAWRXNWRWSWTUDZCDUERZXGBXCUFRELXHIZXDUGIZXAXQELXCIZXRXGBELXCSXSE
+      LHIXRXBCELHSELUHRZRTUIZXAXLXDEXAXJHIZXLUOIXAWTYBWRWSWTUJXAWRAHIZWTYBUKXOW
+      SWRYCWTAULUMDAUPUQURCXJUERZELXLIZXRXAYEELHIXRXKCELHSELUHRTUIZXAXEXFBXCMZX
+      DEPZXIUSQXMUTZXIUSQZXIXMVAQZXAYGXHXDXCEYGXHVBVCVDXAXFBXCVEVFXCYGXHVGVDXAX
+      FBXCVHVFXPXSXRXAXTTVIXAYHYIXIUSXAYHXLFLNOZFPZUTZYIXAYHXLAFLVJQZNOZFPXLYLU
+      TZFPYNXAYGXDXLYPEFGXLAGLVJQZVKZYOELYONVLYDWSWRYCWTXLYGYSVMAULABCDGVNVOFLX
+      LIZFLYSOYOVDXAGFLYRYOXLYSGLFLAVJVPYSVQAFLVJVSVRTELYGIZXRXAUUAXSXRXFBELXCS
+      XTRTVTXAXLYPYQFXAYTWAZFLAUUBFLHIZFLWBIYTUUCXAXKCFLHSTZFLWCRWRWSWTYTWDWEWF
+      XAXLYLFYDUUBUUCYLUGIUUDFLUHRWGWHYMXMXLYLXDFEFLELNVLWIWJWKWLXAYJXIYIUSQYKX
+      AYIXIXAXMYFWMYAWNXAXIXMYAYFWOWPWHWQ $.
   $}
 
   ${
@@ -889986,7 +890029,7 @@ $)
     liougbprmdivd $p |- ( ph -> E. a e. NN E. b e. NN
       ( ( 2 x. N ) = ( a + b ) /\
         ( lam ` a ) = -u 1 /\ ( lam ` b ) = -u 1 ) ) $=
-      ( c2 cmul co cv wceq cliou cn wrex cdiv caddc cfv cneg wcel liouprmdivm1d
+      ( c2 cmul co cv wceq cliou cn wrex cdiv caddc cfv cneg wcel lioudivprmm1d
       c1 w3a simpld liounnclcn mullidd syl simprd eqtrd lioupairmulimd mpd 2cnd
       wb cprime prmnn nncnd mulassd nnne0d divcan2d oveq2d lioupaireq mpbid ) A
       MDNOZEDUAOZNOZFPGPUBOZQFPRUCUGUDZQZGPRUCVLQZUHGSTFSTZMENOZVKQVMVNUHGSTFST
@@ -890247,7 +890290,7 @@ $)
        (Contributed by Zhi Wang, 17-Oct-2026.) $)
     liougb4descsignd $p |- ( ph -> ( lam ` ( ( M + A ) / 3 ) ) = 1 ) $=
       ( caddc co c3 cliou cfv cneg c1 wcel nncnd cn cq nnaddcld eqeltrd nnq syl
-      cdiv cprime 3prm liouprmdivd 1cnd addsum2d liougb4summ1d eqcomd negcon1ad
+      cdiv cprime 3prm lioudivprmd 1cnd addsum2d liougb4summ1d eqcomd negcon1ad
       a1i eqtrd ) ADBLMZNUGMOPUROPZQRAURNAURUASURUBSADBADBCLMUAIABCGHUCUDZGUCZU
       RUEUFNUHSAUIUPUJARUSAUKAUSRQACURDEFADUTTHVAABCDABGTACHTIULJKUMUNUOUQ $.
   $}
@@ -892629,7 +892672,7 @@ $)
         ( lam ` a ) = -u 1 /\ ( lam ` b ) = -u 1 ) ) $=
       ( vv vu cliou cfv c1 wceq c4 cmul co cv cn wrex wa wcel c3 cneg caddc w3a
       vp cdvds wbr cprime adantr nnzd simpr liounegprmexd cdiv simpl adantl syl
-      prmnn nncnd liouprmdiv1d simpld simprd c2 c5 cuz c8 liougb8 oveq2d eqtrdi
+      prmnn nncnd lioudivprm1d simpld simprd c2 c5 cuz c8 liougb8 oveq2d eqtrdi
       4t2e8 lioupaireq mpbiri cdc liougb12 4t3e12 clt 3re a1i 5re eluzelre 3lt5
       wb eluzle ltletrd liougb4prmgt3d prm23ge5 mpjao3dan liougb4mulposd nnne0d
       cr divcan2d mpbid rexlimddv liougb4pos sylan liounncl elpri 3syl mpjaodan
@@ -892717,7 +892760,7 @@ $)
       ( ( 2 x. N ) = ( a + b ) /\
         ( lam ` a ) = -u 1 /\ ( lam ` b ) = -u 1 ) ) $=
       ( vx vy c1 c3 co cmul cv wceq cliou cfv cn wrex c8 cdc cdiv caddc cneg c2
-      liougb18 wcel cprime 3prm liouprmdivm1d simpld simprd liouprmdiv1d oveq2d
+      liougb18 wcel cprime 3prm lioudivprmm1d simpld simprd lioudivprm1d oveq2d
       w3a a1i neg1cn mulridi eqtrdi lioupairmulimd mpi wb mul33div2d lioupaireq
       nncnd syl mpbid ) AKUAUBZBLUCMZLUCMZNMZCODOUDMZPCOQRKUEZPZDOQRVNPZUPDSTCS
       TZUFBNMZVMPVOVPUPDSTCSTZAVIIOJOUDMPIOQRVNPJOQRVNPUPJSTISTVQIJUGAJIVNVNVKV
@@ -892739,7 +892782,7 @@ $)
       ( ( 2 x. N ) = ( a + b ) /\
         ( lam ` a ) = -u 1 /\ ( lam ` b ) = -u 1 ) ) $=
       ( vq c3 cdvds wbr c2 cv wceq cliou cfv cn wcel cprime vw vz cdiv co caddc
-      cmul c1 cneg wrex wa adantr simpr liougb3sqd wn 3prm liouprmdivm1d simpld
+      cmul c1 cneg wrex wa adantr simpr liougb3sqd wn 3prm lioudivprmm1d simpld
       w3a a1i nnzd simprd liounegprmexd ad2antrr simprl prmz syl simprr cc0 wne
       3ne0 divconjdvds sylancl dvdstrd cpr cdif nbrne2 syl2anc simplr syl3anbrc
       cz eldifpr liougbprm2 rspec liougbprmdivd rexlimddv pm2.61dan ) AJBJUCUDZ
