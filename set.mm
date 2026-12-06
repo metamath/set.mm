@@ -888300,7 +888300,8 @@ $)
 
   ${
     $d A p q x $.
-    $( Evaluate the signed prime Omega function as its defining valuation sum.
+    $( Evaluate the signed prime Omega function as a finite sum over its
+       nonzero valuations.  See ~ bomval2 for the sum over all primes.
        (Contributed by Zhi Wang, 17-Oct-2026.) $)
     bomval $p |- ( A e. ( QQ \ { 0 } ) -> ( Omega ` A ) =
       sum_ p e. { q e. Prime | ( q pCnt A ) =/= 0 } ( p pCnt A ) ) $=
@@ -888321,8 +888322,9 @@ $)
     bomss.2 $e |- ( ph -> B C_ Prime ) $.
     bomss.3 $e |- ( ph -> { q e. Prime | ( q pCnt A ) =/= 0 } C_ B ) $.
     $( Evaluate the signed prime Omega function by summing valuations over a
-       set of primes containing its nonzero valuation support.  (Contributed by
-       Zhi Wang, 5-Nov-2026.) $)
+       set of primes containing its nonzero valuation support.  Taking
+       ` B = Prime ` gives ~ bomval2 .  (Contributed by Zhi Wang,
+       5-Nov-2026.) $)
     bomss $p |- ( ph -> ( Omega ` A ) = sum_ p e. B ( p pCnt A ) ) $=
       ( cfv cv cpc co cc0 wne cprime csu cq wcel wceq wa cbom crab csn cdif syl
       bomval c2 cz elrabi eldifsn sylib pcqcl syl2anr zcnd eldifn adantl eldifi
@@ -888334,22 +888336,34 @@ $)
   $}
 
   ${
-    $d p q x $.
-    $( Express the signed prime Omega function as a sum over all primes.  On
-       positive integers this gives the familiar sum of the exponents in the
-       prime factorization; see ~ bomzval .  For a nonzero rational, ~ pcqfi
-       shows that only finitely many prime valuations are nonzero, so every
-       term added to the sum in ~ df-bom is zero.
+    $d A p q $.
+    $( Evaluate the signed prime Omega function of a nonzero rational by
+       summing its valuations over all primes, as in ~ dfbom2 .  For the finite
+       sum over its nonzero valuations, see ~ bomval .  (Contributed by Zhi
+       Wang, 7-Dec-2026.) $)
+    bomval2 $p |- ( A e. ( QQ \ { 0 } ) ->
+      ( Omega ` A ) = sum_ p e. Prime ( p pCnt A ) ) $=
+      ( vq cq cc0 csn cdif wcel cprime id ssidd cv cpc co wne crab ssrab2 bomss
+      wss a1i ) ADEFGHZAICBUAJUAIKCLAMNEOZCIPISUAUBCIQTR $.
+  $}
+
+  ${
+    $d p x $.
+    $( Express the signed prime Omega function as a sum over all primes.  See
+       ~ bomval2 for the value at a nonzero rational.  On positive integers
+       this gives the familiar sum of the exponents in the prime factorization;
+       see ~ bomzval .  For a nonzero rational, ~ pcqfi shows that only
+       finitely many prime valuations are nonzero, so every term added to the
+       sum in ~ df-bom is zero.
 
        The finite sum in ~ df-bom may be easier to use in iset.mm.  Its
        analogue of ~ sumss requires proofs that membership in the two index
        sets is decidable.  (Contributed by Thierry Arnoux, 6-Dec-2026.) $)
     dfbom2 $p |- Omega = ( x e. ( QQ \ { 0 } ) |->
       sum_ p e. Prime ( p pCnt x ) ) $=
-      ( vq cbom cq cc0 csn cdif cv cfv cmpt cprime cpc csu wfn wceq bomfn dffn5
-      co mpbi wcel id ssidd wne crab wss ssrab2 a1i bomss mpteq2ia eqtri ) DAEF
-      GHZAIDJZKZAULLBIAIMSBNZKDULODUNPQAULDRTAULUMUOAIULUAZAILCBUPUBUPLUCCIAIMS
-      FUDZCLUELUFUPUQCLUGUHUIUJUK $.
+      ( cbom cq cc0 csn cdif cv cfv cmpt cprime cpc co csu wfn wceq bomfn dffn5
+      mpbi bomval2 mpteq2ia eqtri ) CADEFGZAHCIZJZAUCKBHAHLMBNZJCUCOCUEPQAUCCRS
+      AUCUDUFAHBTUAUB $.
   $}
 
   ${
