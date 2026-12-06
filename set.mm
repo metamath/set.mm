@@ -888267,7 +888267,7 @@ $)
        For the domain and integer-valued function property see ~ bomdm and
        ~ bomf .  Complete additivity on nonzero rationals is ~ bommul .
        Examples are ~ bom1 , ~ bomprm , and ~ bom4 .  For positive-integer
-       closure and characterization of primes see ~ bomnncl and ~ bomnn1 .
+       closure and characterization of primes see ~ bomnncl and ~ bomeq1 .
        (Contributed by Zhi Wang, 17-Oct-2026.) $)
     df-bom $a |- Omega = ( x e. ( QQ \ { 0 } ) |->
       sum_ p e. { q e. Prime | ( q pCnt x ) =/= 0 } ( p pCnt x ) ) $.
@@ -888538,7 +888538,7 @@ $)
     $( The restriction of the signed prime Omega function to nonzero integers
        is the prime multiplicity sum.  (Contributed by Zhi Wang,
        27-Oct-2026.) $)
-    bomres $p |- ( Omega |` ( ZZ \ { 0 } ) ) = ( n e. ( ZZ \ { 0 } ) |->
+    bomzres $p |- ( Omega |` ( ZZ \ { 0 } ) ) = ( n e. ( ZZ \ { 0 } ) |->
       sum_ p e. { q e. Prime | q || n } ( p pCnt n ) ) $=
       ( cbom cz cc0 csn cdif cres cq cv cfv cmpt cdvds wbr cprime crab cpc wceq
       wss co csu wfn bomfn dffn5 mpbi reseq1i zssq resmpt mp2b bomzval mpteq2ia
@@ -888550,7 +888550,7 @@ $)
   $( The signed prime Omega function restricted to a class of nonzero integers
      takes nonnegative integer values.  (Contributed by Zhi Wang,
      27-Oct-2026.) $)
-  bomresf $p |- ( T C_ ( ZZ \ { 0 } ) -> ( Omega |` T ) : T --> NN0 ) $=
+  bomzresf $p |- ( T C_ ( ZZ \ { 0 } ) -> ( Omega |` T ) : T --> NN0 ) $=
     ( vn cz cc0 csn cdif cn0 cbom cres wf wss cv cfv cmpt wceq wtru cq bomf a1i
     zssq ssdif mp1i feqresmpt mptru bomzcl fmpti fssres2 mpan ) CDEFZGHUIIZJAUI
     KAGHAIJBUIGBLHMZUJUJBUIUKNOPBQDEFZCUIHULCHJPRSCQKUIULKPTCQDEUAUBUCUDBLUEUFU
@@ -888610,7 +888610,7 @@ $)
     $d N p $.
     $( The prime Omega function of a positive integer is zero exactly at one.
        (Contributed by Zhi Wang, 27-Oct-2026.) $)
-    bomnn0 $p |- ( N e. NN -> ( ( Omega ` N ) = 0 <-> N = 1 ) ) $=
+    bomeq0 $p |- ( N e. NN -> ( ( Omega ` N ) = 0 <-> N = 1 ) ) $=
       ( vp cn wcel cbom cfv cc0 wceq c1 wne wa cdvds wbr cprime cn0 cle simplll
       cv bomnncl nnne0d syl bomprm ad2antlr bomdvdsle sylancom breq1dd elnnnn0c
       sylanbrc c2 cuz wrex eluz2b3 exprmfct sylbir r19.29a necon4d fveq2 eqtrdi
@@ -888622,8 +888622,8 @@ $)
 
   $( The prime Omega function of a positive integer is positive exactly when
      the input exceeds one.  (Contributed by Zhi Wang, 27-Oct-2026.) $)
-  bomnnpos $p |- ( N e. NN -> ( 0 < ( Omega ` N ) <-> 1 < N ) ) $=
-    ( cn wcel cbom cfv cc0 wne c1 clt wbr bomnn0 necon3bid 0red bomnncl nn0ge0d
+  bompos $p |- ( N e. NN -> ( 0 < ( Omega ` N ) <-> 1 < N ) ) $=
+    ( cn wcel cbom cfv cc0 wne c1 clt wbr bomeq0 necon3bid 0red bomnncl nn0ge0d
     nn0red leltned nngt1ne1 3bitr4d ) ABCZADEZFGAHGFUAIJHAIJTUAFAHAKLTFUATMTUAA
     NPTUAANOQARS $.
 
@@ -888632,31 +888632,31 @@ $)
      absolute value, the same strict inequality follows by applying this
      theorem to their absolute values using ~ absdvdsb , ~ dvdsabsb , and
      ~ bomabs .  The positive-integer form applies directly to the prime
-     divisors in ~ bomnn1 .  (Contributed by Zhi Wang, 27-Oct-2026.) $)
+     divisors in ~ bomeq1 .  (Contributed by Zhi Wang, 27-Oct-2026.) $)
   bomdvdslt $p |- ( ( ( M e. NN /\ N e. NN ) /\ ( M || N /\ M =/= N ) ) ->
     ( Omega ` M ) < ( Omega ` N ) ) $=
     ( cn wcel wa wbr wne cfv clt cc0 co c1 nncnd wb syl2anc syl mpbird nnqnz cr
     cbom cdvds cmin simplr simpll nnne0d simprr necomd divne1d simprl nndivdvds
-    cdiv mpbid bomnnpos nngt1ne1 cq csn cdif wceq bomdiv breqtrd bomnncl nn0red
-    bitrd posdifd ) ACDZBCDZEZABUAFZABGZEZEZATHZBTHZIFJVMVLUBKZIFVKJBAUKKZTHZVN
-    IVKJVPIFZVOLGZVKBAVKBVEVFVJUCZMVKAVEVFVJUDZMVKAVTUEVKABVGVHVIUFUGUHVKVOCDZV
-    QVRNVKVHWAVGVHVIUIVKVFVEVHWANVSVTBAUJOULWAVQLVOIFVRVOUMVOUNVCPQVKBUOJUPUQZD
-    ZAWBDZVPVNURVKVFWCVSBRPVKVEWDVTARPBAUSOUTVKVLVMVKVEVLSDVTVEVLAVAVBPVKVFVMSD
-    VSVFVMBVAVBPVDQ $.
+    cdiv mpbid bompos nngt1ne1 bitrd cq cdif wceq bomdiv breqtrd bomnncl nn0red
+    csn posdifd ) ACDZBCDZEZABUAFZABGZEZEZATHZBTHZIFJVMVLUBKZIFVKJBAUKKZTHZVNIV
+    KJVPIFZVOLGZVKBAVKBVEVFVJUCZMVKAVEVFVJUDZMVKAVTUEVKABVGVHVIUFUGUHVKVOCDZVQV
+    RNVKVHWAVGVHVIUIVKVFVEVHWANVSVTBAUJOULWAVQLVOIFVRVOUMVOUNUOPQVKBUPJVCUQZDZA
+    WBDZVPVNURVKVFWCVSBRPVKVEWDVTARPBAUSOUTVKVLVMVKVEVLSDVTVEVLAVAVBPVKVFVMSDVS
+    VFVMBVAVBPVDQ $.
 
   ${
     $d N p $.
     $( The prime Omega function of a positive integer is one exactly at the
        primes.  (Contributed by Zhi Wang, 27-Oct-2026.) $)
-    bomnn1 $p |- ( N e. NN -> ( ( Omega ` N ) = 1 <-> N e. Prime ) ) $=
+    bomeq1 $p |- ( N e. NN -> ( ( Omega ` N ) = 1 <-> N e. Prime ) ) $=
       ( vp cn wcel cbom cfv c1 wceq cprime wa cv cdvds wbr simpl cc0 0lt1 simpr
-      clt adantr bomprm breqtrrid wb bomnnpos mpbid exprmfctd wn 1re breqan12rd
-      ltnri mtbiri wne simprl prmnn syl simprr bomdvdslt expr syl21anc necon1bd
-      wi mpd eqeltrrd rexlimddv ex impbid1 ) ACDZAEFZGHZAIDZVFVHVIVFVHJZBKALMZV
-      IBIVJABVFVHNZVJOVGRMZGARMZVJOGVGRPVFVHQZUAVFVMVNUBVHAUCSUDUEVJBKIDZVKJZJZ
-      BKAIVRBKEFZVGRMZUFBKAHVRVTGGRMGUGUIVQVJVSGVGGRVPVSGHVKBKTSVOUHUJVRVTBKAVR
-      BKCDZVFVKBKAUKZVTUTVRVPWAVJVPVKULZBKUMUNVJVFVQVLSVJVPVKUOWAVFJVKWBVTBKAUP
-      UQURUSVAWCVBVCVDATVE $.
+      clt adantr bomprm breqtrrid wb bompos mpbid exprmfctd wn ltnri breqan12rd
+      1re mtbiri wne wi simprl prmnn syl simprr bomdvdslt syl21anc necon1bd mpd
+      expr eqeltrrd rexlimddv ex impbid1 ) ACDZAEFZGHZAIDZVFVHVIVFVHJZBKALMZVIB
+      IVJABVFVHNZVJOVGRMZGARMZVJOGVGRPVFVHQZUAVFVMVNUBVHAUCSUDUEVJBKIDZVKJZJZBK
+      AIVRBKEFZVGRMZUFBKAHVRVTGGRMGUIUGVQVJVSGVGGRVPVSGHVKBKTSVOUHUJVRVTBKAVRBK
+      CDZVFVKBKAUKZVTULVRVPWAVJVPVKUMZBKUNUOVJVFVQVLSVJVPVKUPWAVFJVKWBVTBKAUQVA
+      URUSUTWCVBVCVDATVE $.
   $}
 
   ${
@@ -889318,7 +889318,7 @@ $)
   $( The restriction of Liouville's function to positive integers is determined
      by the parity of the prime Omega function.  (Contributed by Zhi Wang,
      27-Oct-2026.) $)
-  lioures $p |- ( lam |` NN ) = ( n e. NN |-> ( -u 1 ^ ( Omega ` n ) ) ) $=
+  liounnres $p |- ( lam |` NN ) = ( n e. NN |-> ( -u 1 ^ ( Omega ` n ) ) ) $=
     ( cliou cn cres cq cv cfv cmpt c1 cneg cbom cexp wfn wceq lioufn dffn5 mpbi
     co reseq1i wcel wss nnssq resmpt ax-mp cc0 csn cdif liouval mpteq2ia 3eqtri
     nnqnz syl ) BCDAEAFBGZHZCDZACUMHZACIJAFKGLRZHBUNCBEMBUNNOAEBPQSCEUAUOUPNUBA
@@ -889326,7 +889326,7 @@ $)
 
   $( Liouville's function restricted to positive integers takes one of two
      signs.  (Contributed by Zhi Wang, 27-Oct-2026.) $)
-  liouresf $p |- ( lam |` NN ) : NN --> { -u 1 , 1 } $=
+  liounnf $p |- ( lam |` NN ) : NN --> { -u 1 , 1 } $=
     ( vn cn c1 cneg cpr cv cliou cfv cres cmpt wceq cq cc0 ctp wf liouf a1i wss
     wtru nnssq feqresmpt mptru liounncl fmpti ) ABCDCEAFGHZGBIZUFABUEJKSALCDMCN
     ZBGLUGGOSPQBLRSTQUAUBAFUCUD $.
@@ -889524,38 +889524,38 @@ $)
       cif ifbid dvdsfi eqid dvdsflip simpr dvdsdivcl fvmptd3 elrabi adantl mucl
       wa zcnd syl ax-1cn 0cn ifcli a1i mulcld fsumf1o simpl nncnd nnne0d ddcand
       oveq2d sumeq2dv eqtrd cres breq2 rabbidv sumeq1d fvoveq1 sumeq2sdv wf cpr
-      cneg wss liouresf neg1cn prssi mp2an fss sumeq2i liousum eqtr2id mpteq2ia
-      fvresd muinv eqeq1 breq1 elrab sylib simpld eqeltrd fvmptd4 fvres 3eqtr3d
-      id fsumcl ssrab2 elrabrd iftrued sylan2 3syl mulridd eldifn eldifi elrab3
-      cdif mtbid iffalsed mul01d fsumss 3eqtr4d fveq2d cfn ssfid wf1o dvdssqf1o
-      wb wf1 f1of1 f1fi syl2anc oveq1 ovex fvmpt 3eqtrd ) BIJBUEKZDLELUFUAMZNZE
-      IUBZDFLBUGUHZFIUIZUIZBALOMZUJKZALUUFNZEIUBZPQUQZRMZASZUUKUUMASALUFUAMBUGU
-      HAIUIZBCLUFUAMZOMZUJKZCSBIJUUJDLUJKZBDLOMZUUFNZEIUBZPQUQZRMZDSZUUJUUQASZU
-      UEUURBIJUVIUUJUUMBUULOMZUUFNZEIUBZPQUQZRMZASUVJBIJUUJUVHUUJUVODAUCUUJBUCL
-      OMZUKZUULDLUULNZUVCUUMUVGUVNRDLUULUJULUVRUVFUVMPQUVRUVEUVLEIUVRUVDUVKUUFD
-      LUULBOUMUNUOURUPFBUSZFUCUUJUVQBUUJUTUVQUTZVABIJALUUJJZVHZUCALUVPUULUUJUVQ
-      UUJUVTUCLALBOUMBIJUWAVBFALBVCZVDBIJDLUUJJZVHZUVCUVGUWEDLIJZUVCTJUWDUWFBIJ
-      UUIFDLIVEVFUWFUVCDLVGVIVJUVGTJUWEUVFPQTVKVLVMVNZVOZVPBIJUUJUVOUUQAUWBUVNU
-      UPUUMRUWBUVMUUOPQUWBUVLUUNEIUWBUVKALUUFUWBBALUWBBBIJUWAVQZVRUWBALUWAALIJB
-      IJUUIFALIVEVFZVRUWBBUWIVSUWBALUWJVSVTUNUOURWAWBWCBIJBUEIWDZKUUJUVCUVDGIGL
-      UUFNZEIUBZPQUQZUKZKZRMZDSZUUEUVIBIJHBFLHLUGUHZFIUIZUVCHLDLOMUWOKZRMZDSZUW
-      RIUWKTHLBNZUXCUUJUXBDSUWRUXDUWTUUJUXBDUXDUWSUUIFIHLBFLUGWEWFWGUXDUUJUXBUW
-      QDUXDUXAUWPUVCRHLBDLUWOOWHWAWIWCBIJFDAHGUWKUWOITUWKWJZBIJIPWLPWKZUWKWJUXF
-      TWMZUXEWNPWLTJPTJUXGWOVKPWLPTWPWQIUXFTUWKWRWQVNUWOGIFLGLUGUHZFIUIZALUWKKZ
-      ASZUKNBIJGIUWNUXKGLIJUXKUXIALUEKZASUWNUXIUXJUXLAALUXIJALIUEUXHFALIVEXCWSF
-      EGLAWTXAXBVNXDBIJXNBIJUUJUWQDUVSUWEUWQUVHTUWEUWPUVGUVCRUWEGUVDUWNUVGIUWOT
-      UWOUTGLUVDNZUWMUVFPQUXMUWLUVEEIGLUVDUUFXEUOURUWEUVDIJZUVDBUGUHZUWEUVDUUJJ
-      UXNUXOVHFDLBVCUUIUXOFUVDIFLUVDBUGXFXGXHXIUWGVDWAZUWHXJXOXKBIUEXLBIJUUJUWQ
-      UVHDUXPWBXMBIJUUKUUJUUQAUUKUUJWMBIJUUHDUUJXPVNZBIJALUUKJZVHZUUQUUMTUXSUUQ
-      UUMPRMUUMUXSUUPPUUMRUXSUUOPQUXSUUHUUODALUUJDLALNUUGUUNEIDLALUUFXEUOZBIJUX
-      RVBXQXRWAUXSUUMUXSUULUUJJZUULIJZUUMTJZUXRBIJUWAUYAUUHDALUUJVEUWCXSUUIFUUL
-      IVEZUYBUUMUULVGVIZXTZYAWCZUYFXJBIJALUUJUUKYEJZVHZUUQUUMQRMQUYIUUPQUUMRUYH
-      UUPQNBIJUYHUUOPQUYHUXRUUOALUUJUUKYBUYHUWAUXRUUOYPALUUJUUKYCZUUHUUODALUUJU
-      XTYDVJYFYGVFWAUYIUUMUYIUYAUYBUYCUYHBIJUWAUYAUYJUWCXSUYDUYEXTYHWCUVSYIYJBI
-      JUUKUUQUUMAUYGWBBIJUUKUUMUUSUVBACUDUUSUDLUFUAMZUKZUUTALUUTNUULUVAUJALUUTB
-      OUMYKBIJUUKYLJUUSUUKUYLYQZUUSYLJBIJUUJUUKUVSUXQYMBIJUUSUUKUYLYNZUYMUYNBIJ
-      FDAEBUDYOVNZUUSUUKUYLYRVJUUSUUKUYLYSYTUYOCLUUSJCLUYLKUUTNBIJUDCLUYKUUTUUS
-      UYLUDLCLUFUAUUAUYLUTCLUFUAUUBUUCVFUYFVPUUD $.
+      cneg wss liounnf neg1cn prssi fss fvresd sumeq2i liousum eqtr2id mpteq2ia
+      mp2an muinv eqeq1 breq1 elrab sylib simpld eqeltrd fsumcl fvmptd4 3eqtr3d
+      id fvres ssrab2 elrabrd iftrued sylan2 3syl mulridd cdif eldifn wb eldifi
+      elrab3 mtbid iffalsed mul01d fsumss 3eqtr4d fveq2d cfn wf1 wf1o dvdssqf1o
+      ssfid f1of1 f1fi syl2anc oveq1 ovex fvmpt 3eqtrd ) BIJBUEKZDLELUFUAMZNZEI
+      UBZDFLBUGUHZFIUIZUIZBALOMZUJKZALUUFNZEIUBZPQUQZRMZASZUUKUUMASALUFUAMBUGUH
+      AIUIZBCLUFUAMZOMZUJKZCSBIJUUJDLUJKZBDLOMZUUFNZEIUBZPQUQZRMZDSZUUJUUQASZUU
+      EUURBIJUVIUUJUUMBUULOMZUUFNZEIUBZPQUQZRMZASUVJBIJUUJUVHUUJUVODAUCUUJBUCLO
+      MZUKZUULDLUULNZUVCUUMUVGUVNRDLUULUJULUVRUVFUVMPQUVRUVEUVLEIUVRUVDUVKUUFDL
+      UULBOUMUNUOURUPFBUSZFUCUUJUVQBUUJUTUVQUTZVABIJALUUJJZVHZUCALUVPUULUUJUVQU
+      UJUVTUCLALBOUMBIJUWAVBFALBVCZVDBIJDLUUJJZVHZUVCUVGUWEDLIJZUVCTJUWDUWFBIJU
+      UIFDLIVEVFUWFUVCDLVGVIVJUVGTJUWEUVFPQTVKVLVMVNZVOZVPBIJUUJUVOUUQAUWBUVNUU
+      PUUMRUWBUVMUUOPQUWBUVLUUNEIUWBUVKALUUFUWBBALUWBBBIJUWAVQZVRUWBALUWAALIJBI
+      JUUIFALIVEVFZVRUWBBUWIVSUWBALUWJVSVTUNUOURWAWBWCBIJBUEIWDZKUUJUVCUVDGIGLU
+      UFNZEIUBZPQUQZUKZKZRMZDSZUUEUVIBIJHBFLHLUGUHZFIUIZUVCHLDLOMUWOKZRMZDSZUWR
+      IUWKTHLBNZUXCUUJUXBDSUWRUXDUWTUUJUXBDUXDUWSUUIFIHLBFLUGWEWFWGUXDUUJUXBUWQ
+      DUXDUXAUWPUVCRHLBDLUWOOWHWAWIWCBIJFDAHGUWKUWOITUWKWJZBIJIPWLPWKZUWKWJUXFT
+      WMZUXEWNPWLTJPTJUXGWOVKPWLPTWPXCIUXFTUWKWQXCVNUWOGIFLGLUGUHZFIUIZALUWKKZA
+      SZUKNBIJGIUWNUXKGLIJUXKUXIALUEKZASUWNUXIUXJUXLAALUXIJALIUEUXHFALIVEWRWSFE
+      GLAWTXAXBVNXDBIJXNBIJUUJUWQDUVSUWEUWQUVHTUWEUWPUVGUVCRUWEGUVDUWNUVGIUWOTU
+      WOUTGLUVDNZUWMUVFPQUXMUWLUVEEIGLUVDUUFXEUOURUWEUVDIJZUVDBUGUHZUWEUVDUUJJU
+      XNUXOVHFDLBVCUUIUXOFUVDIFLUVDBUGXFXGXHXIUWGVDWAZUWHXJXKXLBIUEXOBIJUUJUWQU
+      VHDUXPWBXMBIJUUKUUJUUQAUUKUUJWMBIJUUHDUUJXPVNZBIJALUUKJZVHZUUQUUMTUXSUUQU
+      UMPRMUUMUXSUUPPUUMRUXSUUOPQUXSUUHUUODALUUJDLALNUUGUUNEIDLALUUFXEUOZBIJUXR
+      VBXQXRWAUXSUUMUXSUULUUJJZUULIJZUUMTJZUXRBIJUWAUYAUUHDALUUJVEUWCXSUUIFUULI
+      VEZUYBUUMUULVGVIZXTZYAWCZUYFXJBIJALUUJUUKYBJZVHZUUQUUMQRMQUYIUUPQUUMRUYHU
+      UPQNBIJUYHUUOPQUYHUXRUUOALUUJUUKYCUYHUWAUXRUUOYDALUUJUUKYEZUUHUUODALUUJUX
+      TYFVJYGYHVFWAUYIUUMUYIUYAUYBUYCUYHBIJUWAUYAUYJUWCXSUYDUYEXTYIWCUVSYJYKBIJ
+      UUKUUQUUMAUYGWBBIJUUKUUMUUSUVBACUDUUSUDLUFUAMZUKZUUTALUUTNUULUVAUJALUUTBO
+      UMYLBIJUUKYMJUUSUUKUYLYNZUUSYMJBIJUUJUUKUVSUXQYQBIJUUSUUKUYLYOZUYMUYNBIJF
+      DAEBUDYPVNZUUSUUKUYLYRVJUUSUUKUYLYSYTUYOCLUUSJCLUYLKUUTNBIJUDCLUYKUUTUUSU
+      YLUDLCLUFUAUUAUYLUTCLUFUAUUBUUCVFUYFVPUUD $.
   $}
 
   ${
