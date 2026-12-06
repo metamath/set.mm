@@ -887130,11 +887130,10 @@ $)
     addmodlteq2d.2 $e |- ( ph -> J e. ( 0 ..^ N ) ) $.
     addmodlteq2d.3 $e |- ( ph -> S e. RR ) $.
     addmodlteq2d.4 $e |- ( ph -> ( ( S + I ) mod N ) = ( ( S + J ) mod N ) ) $.
-    $( Two canonical nonnegative integer representatives are equal if adding
-       the same real number to both gives equal remainders modulo ` N ` .
-       Generalized deduction of the forward implication of ~ addmodlteq , with
-       a real common summand on the left.  (Contributed by Zhi Wang,
-       17-Oct-2026.) $)
+    $( Two nonnegative integers below the modulus are equal if adding the same
+       real number to both gives equal remainders.  This generalizes the
+       forward implication of ~ addmodlteq to a real common summand on the
+       left.  (Contributed by Zhi Wang, 17-Oct-2026.) $)
     addmodlteq2d $p |- ( ph -> I = J ) $=
       ( cmo co wceq caddc cc0 wcel cz elfzoelz syl recnd cr cfzo addcomd oveq1d
       zred 3eqtrd crp wb cn0 cn clt wbr w3a elfzo0 sylib nnrpd modaddb syl22anc
@@ -887167,7 +887166,7 @@ $)
 
   ${
     fzo1ndvdsd.1 $e |- ( ph -> A e. ( 1 ..^ P ) ) $.
-    $( A strictly positive canonical residue is not divisible by its modulus.
+    $( A positive integer is never divisible by a larger positive integer.
        (Contributed by Zhi Wang, 17-Oct-2026.) $)
     fzo1ndvdsd $p |- ( ph -> -. P || A ) $=
       ( c1 cfzo wcel cdvds wbr cc0 wne fzo1fzo0n0 fzo0dvdseq necon3bbid biimpar
@@ -887179,17 +887178,18 @@ $)
     zmodfzo1d.1 $e |- ( ph -> A e. ZZ ) $.
     zmodfzo1d.2 $e |- ( ph -> B e. NN ) $.
     zmodfzo1d.3 $e |- ( ph -> -. B || A ) $.
-    $( An integer not divisible by a positive integer has a positive canonical
-       remainder.  Consequence of ~ zmodfzo with the zero remainder excluded.
-       (Contributed by Zhi Wang, 17-Oct-2026.) $)
+    $( If a positive integer does not divide an integer, the remainder is
+       positive and less than the divisor.  The usual remainder bound ~ zmodfzo
+       gives the upper bound, and nondivisibility rules out zero.  (Contributed
+       by Zhi Wang, 17-Oct-2026.) $)
     zmodfzo1d $p |- ( ph -> ( A mod B ) e. ( 1 ..^ B ) ) $=
       ( cmo co cc0 cfzo wcel wne c1 cz cn zmodfzo syl2anc cdvds wbr wceq neqned
       wb dvdsval3 mtbid fzo1fzo0n0 sylanbrc ) ABCGHZICJHKZUGILUGMCJHKABNKZCOKZU
       HDEBCPQAUGIACBRSZUGITZFAUJUIUKULUBEDCBUCQUDUAUGCUEUF $.
 
-    $( If the positive integer ` B ` does not divide the integer ` A ` , the
-       residue of ` -u A ` modulo ` B ` is ` B ` minus the residue of ` A ` .
-       (Contributed by Zhi Wang, 17-Oct-2026.) $)
+    $( If an integer is not divisible by a positive modulus, the remainders of
+       the integer and its negative add up to the modulus.  (Contributed by Zhi
+       Wang, 17-Oct-2026.) $)
     negmodndvdsd $p |- ( ph -> ( -u A mod B ) = ( B - ( A mod B ) ) ) $=
       ( cmo co cneg cmin cr wcel crp wceq zred nnrpd modcld negmod syl2anc cfzo
       modabs2 modnegd cc0 c1 fzo0ss1 zmodfzo1d fzo1subd sselid zmodidfzoimp syl
@@ -887266,9 +887266,10 @@ $)
     fphpmodgridd.3 $e |- ( ph -> P e. NN ) $.
     fphpmodgridd.4 $e |- ( ph -> Z e. ZZ ) $.
     fphpmodgridd.5 $e |- ( ph -> P < ( N x. K ) ) $.
-    $( A rectangular grid with more points than residue classes has a collision
-       under the integer linear residue map.  Apply ~ fphpd to the displayed
-       map.  (Contributed by Zhi Wang, 17-Oct-2026.) $)
+    $( If a rectangular grid has more points than there are possible
+       remainders, the displayed linear expression has the same remainder at
+       two distinct points, by the pigeonhole principle ~ fphpd .  (Contributed
+       by Zhi Wang, 17-Oct-2026.) $)
     fphpmodgridd $p |- ( ph -> E. x e. ( ( 0 ..^ N ) X. ( 0 ..^ K ) )
       E. y e. ( ( 0 ..^ N ) X. ( 0 ..^ K ) )
         ( x =/= y /\ ( ( ( ( 1st ` x ) x. Z ) + ( 2nd ` x ) ) mod P ) =
@@ -887297,14 +887298,15 @@ $)
     modgridneqd.8 $e |- ( ph -> <. A , C >. =/= <. B , D >. ) $.
     modgridneqd.9 $e |- ( ph ->
       ( ( ( A x. Z ) + C ) mod P ) = ( ( ( B x. Z ) + D ) mod P ) ) $.
-    $( Consider two distinct points ` <. A , C >. ` and ` <. B , D >. ` with
-       coordinates in ` ( 0 ..^ P ) ` .  Suppose ` ( ( A x. Z ) + C ) ` and
-       ` ( ( B x. Z ) + D ) ` have equal residues modulo ` P ` .  If ` Z ` is
-       coprime to the positive modulus ` P ` , then ` A =/= B ` and
-       ` C =/= D ` .  Equal first coordinates would force ` C = D ` by
-       ~ addmodlteq2d .  With equal second coordinates, cancellation of ` Z `
-       by ~ cncongrcoprm and comparison of the representatives by ~ modlteq
-       would give ` A = B ` .  (Contributed by Zhi Wang, 17-Oct-2026.) $)
+    $( Suppose two distinct grid points have nonnegative integer coordinates
+       below the modulus.  At each point, multiply the first coordinate by the
+       same integer and add the second coordinate.  If the multiplier is
+       coprime to the modulus and the two results have equal remainders, the
+       points differ in both coordinates.  If the first coordinates agreed, the
+       second coordinates would agree by ~ addmodlteq2d .  If the second
+       coordinates agreed, cancellation of the multiplier by ~ cncongrcoprm and
+       comparison by ~ modlteq would make the first coordinates equal.
+       (Contributed by Zhi Wang, 17-Oct-2026.) $)
     modgridneqd $p |- ( ph -> ( A =/= B /\ C =/= D ) ) $=
       ( wceq co wcel cmo wne cop wa simpr cmul cc0 cfzo adantr elfzoelz zmulcld
       cr cz zred caddc oveq1d eqtr3d addmodlteq2d opeq12d mteqand oveq2d eqtr4d
@@ -887331,14 +887333,14 @@ $)
       ( ( ( A x. Z ) + C ) mod P ) = ( ( ( B x. Z ) + D ) mod P ) ) $.
     modgridbndd.10 $e |- ( ph -> N <_ P ) $.
     modgridbndd.11 $e |- ( ph -> K <_ P ) $.
-    $( When two distinct points on the rectangular grid give the same linear
-       residue modulo ` P ` , the coordinate differences ` ( A - B ) ` and
-       ` ( D - C ) ` have absolute values below the respective grid widths
-       ` N ` and ` K ` .  For ` Z ` coprime to the positive modulus ` P ` and
-       widths at most ` P ` , ~ modgridneqd makes both differences nonzero.  By
-       ~ modlin2subd , the product of the first difference and ` Z ` is
-       congruent to the second difference modulo ` P ` .  (Contributed by Zhi
-       Wang, 17-Oct-2026.) $)
+    $( When the linear expression at two distinct points on the rectangular
+       grid gives the same remainder modulo ` P ` , the coordinate differences
+       ` ( A - B ) ` and ` ( D - C ) ` have absolute values below the
+       respective grid widths ` N ` and ` K ` .  For ` Z ` coprime to the
+       positive modulus ` P ` and widths at most ` P ` , ~ modgridneqd makes
+       both differences nonzero.  By ~ modlin2subd , the product of the first
+       difference and ` Z ` is congruent to the second difference modulo
+       ` P ` .  (Contributed by Zhi Wang, 17-Oct-2026.) $)
     modgridbndd $p |- ( ph ->
       ( ( ( abs ` ( A - B ) ) e. NN /\ ( abs ` ( A - B ) ) < N ) /\
         ( ( abs ` ( D - C ) ) e. NN /\ ( abs ` ( D - C ) ) < K ) /\
@@ -887364,13 +887366,14 @@ $)
     modbndgridd.6 $e |- ( ph -> N <_ P ) $.
     modbndgridd.7 $e |- ( ph -> K <_ P ) $.
     modbndgridd.8 $e |- ( ph -> P < ( N x. K ) ) $.
-    $( For a positive modulus ` P ` and an integer ` Z ` coprime to it, there
-       exist nonzero integers ` k ` and ` d ` with absolute values below ` N `
-       and ` K ` , respectively, and ` ( k x. Z ) ` congruent to ` d ` modulo
-       ` P ` , provided the positive grid widths ` N ` and ` K ` are at most
-       ` P ` and ` P < ( N x. K ) ` .  By ~ fphpmodgridd two grid points give
-       the same residue.  Their coordinate differences supply the witnesses by
-       ~ modgridbndd .  (Contributed by Zhi Wang, 17-Oct-2026.) $)
+    $( Suppose a rectangular grid has more points than the positive modulus
+       ` P ` , and neither side length exceeds the modulus.  For each integer
+       ` Z ` coprime to ` P ` , there are nonzero integers ` k ` and ` d ` such
+       that ` ( k x. Z ) ` is congruent to ` d ` modulo ` P ` .  Their absolute
+       values are less than the respective side lengths.  Two grid points give
+       the same remainder by ~ fphpmodgridd , and their coordinate differences
+       supply the witnesses by ~ modgridbndd .  (Contributed by Zhi Wang,
+       17-Oct-2026.) $)
     modbndgridd $p |- ( ph -> E. k e. ZZ E. d e. ZZ
       ( ( ( abs ` k ) e. NN /\ ( abs ` k ) < N ) /\
         ( ( abs ` d ) e. NN /\ ( abs ` d ) < K ) /\
@@ -887456,9 +887459,9 @@ $)
     oddsub2ltd.1 $e |- ( ph -> -. 2 || P ) $.
     oddsub2ltd.2 $e |- ( ph -> A e. ( 1 ..^ P ) ) $.
     oddsub2ltd.3 $e |- ( ph -> -. ( 2 x. A ) < P ) $.
-    $( For an odd positive modulus ` P ` , reflecting a nonzero residue ` A `
-       in the upper half to ` ( P - A ) ` gives a positive integer below half
-       the modulus.  (Contributed by Zhi Wang, 20-Oct-2026.) $)
+    $( Let an integer lie at or above half an odd positive modulus but below
+       the modulus.  Subtracting it from the modulus gives a positive integer
+       below half the modulus.  (Contributed by Zhi Wang, 20-Oct-2026.) $)
     oddsub2ltd $p |- ( ph -> ( ( P - A ) e. NN /\ ( 2 x. ( P - A ) ) < P ) ) $=
       ( cmin co cn wcel c2 cmul clt wbr c1 syl cz zred remulcld zcnd cfzo olcnd
       fzonnsub elfzoel2 a1i elfzoelz ndvdsmultrid ltsub2dd subdid wceq 2txmxeqx
@@ -887924,16 +887927,15 @@ $)
 
     mod23exd.9 $e |- ( ph -> ( 2 x. N ) < P ) $.
     mod23exd.10 $e |- ( ph -> -. N || P ) $.
-    $( Find a smaller positive multiplier and a nonzero integer remainder with
-       absolute value below ` N ` .  One of two signed congruences relates them
-       to the product with ` N ` , using a factor of two or three.  For a
-       multiplier greater than one and not divisible by three, these witnesses
-       supply the descent in ~ liouoddmuldlem1 .  The hypothesis ` 1 < Q ` can
-       be omitted.  The bounds ` ( 2 x. N ) < P ` and
-       ` P < ( ( 2 x. Q ) x. N ) ` imply it by cancellation since ` N ` is
-       positive.  The displayed hypothesis supplies the bound for
-       ~ mod23exdlem3 in the upper interval.  (Contributed by Zhi Wang,
-       20-Oct-2026.) $)
+    $( Find a smaller positive multiplier and a nonzero integer with absolute
+       value below ` N ` .  One of two signed congruences relates them to the
+       product with ` N ` , using a factor of two or three.  For a multiplier
+       greater than one and not divisible by three, these witnesses supply the
+       descent in ~ liouoddmuldlem1 .  The hypothesis ` 1 < Q ` can be omitted.
+       The bounds ` ( 2 x. N ) < P ` and ` P < ( ( 2 x. Q ) x. N ) ` imply it
+       by cancellation since ` N ` is positive.  The displayed hypothesis
+       supplies the bound for ~ mod23exdlem3 in the upper interval.
+       (Contributed by Zhi Wang, 20-Oct-2026.) $)
     mod23exd $p |- ( ph -> E. k e. NN E. d e. ZZ
       ( ( k < Q /\ ( abs ` d ) e. NN /\ ( abs ` d ) < N ) /\
         ( ( ( ( 2 x. k ) x. N ) mod P ) = ( d mod P ) \/
@@ -890506,8 +890508,9 @@ $)
     lioumodcld.1 $e |- ( ph -> P e. NN ) $.
     lioumodcld.2 $e |- ( ph -> A e. ZZ ) $.
     lioumodcld.3 $e |- ( ph -> -. P || A ) $.
-    $( The value of Liouville's function at a nonzero canonical residue is a
-       sign.  (Contributed by Zhi Wang, 17-Oct-2026.) $)
+    $( If a positive integer ` P ` does not divide an integer, Liouville's
+       function takes the value minus one or one at that integer's remainder
+       modulo ` P ` .  (Contributed by Zhi Wang, 17-Oct-2026.) $)
     lioumodcld $p |- ( ph -> ( lam ` ( A mod P ) ) e. { -u 1 , 1 } ) $=
       ( cmo co cn wcel cliou cfv c1 cneg cfzo fzossnn zmodfzo1d sselid liounncl
       cpr syl ) ABCGHZIJUBKLMNMTJAMCOHIUBCPABCEDFQRUBSUA $.
@@ -890519,13 +890522,13 @@ $)
     ${
       $d A x $.
       lioumodval.2 $e |- ( ph -> A e. ZZ ) $.
-      $( The function ` F ` specified by the equality hypothesis evaluates
-         Liouville's function at the remainder of its integer argument modulo
-         ` P ` .  For a positive integer modulus, these are the least
-         nonnegative representatives.  This residue construction is used in
-         ~ lioumodmuld ; the odd completion in ~ liouoddval instead uses a
-         reflected, negated value at or above the midpoint.  (Contributed by
-         Zhi Wang, 17-Oct-2026.) $)
+      $( At each integer, the function specified in the hypothesis takes the
+         Liouville value of its remainder modulo ` P ` .  For a positive
+         integer modulus, the remainder is nonnegative and less than the
+         modulus by ~ zmodfzo .  See ~ lioumodmuld for a multiplicative
+         property and ~ liouoddval for the odd completion, which uses a
+         reflected, negated value at or above half the modulus.  (Contributed
+         by Zhi Wang, 17-Oct-2026.) $)
       lioumodval $p |- ( ph -> ( F ` A ) = ( lam ` ( A mod P ) ) ) $=
         ( cz wcel cfv cmo co cliou wceq cv fvoveq1 fvex fvmpt syl ) ACHICEJCDKL
         ZMJZNGBCBODKLMJUAHEBOCDMKPFTMQRS $.
@@ -890535,11 +890538,10 @@ $)
       $d A x $.
       lioumodfzod.2 $e |- ( ph -> A e. ( 1 ..^ P ) ) $.
       $( The residue function of ~ lioumodval agrees with Liouville's function
-         on positive canonical residues.  The equality extends to
-         ` ( 0 ..^ P ) ` by ~ zmodidfzoimp .  At its zero endpoint, the residue
-         is zero and the common value ` ( lam `` 0 ) ` is zero by ~ liou0 .
-         The displayed positive interval is the range of both factors in
-         ~ lioumodmulltd .  (Contributed by Zhi Wang, 17-Oct-2026.) $)
+         at positive integers below the modulus.  The equality extends to zero
+         by ~ zmodidfzoimp , and the common value there is zero by ~ liou0 .
+         The positive range is used for both factors in ~ lioumodmulltd .
+         (Contributed by Zhi Wang, 17-Oct-2026.) $)
       lioumodfzod $p |- ( ph -> ( F ` A ) = ( lam ` A ) ) $=
         ( cfv cmo co cliou c1 cfzo wcel cz elfzoelz syl lioumodval cc0 wceq
         fzo0ss1 sselid zmodidfzoimp fveq2d eqtrd ) ACEHCDIJZKHCKHABCDEFACLDMJZN
@@ -890808,10 +890810,10 @@ $)
       ( ( 4 x. P ) = ( a + b ) /\
         ( lam ` a ) = -u 1 /\ ( lam ` b ) = -u 1 ) ) $.
     lioumodsqd.6 $e |- ( ph -> -. 3 || P ) $.
-    $( If four times the prime has no negative-negative pair, the residue
-       function from ~ lioumodval takes value one on every nonzero square
-       residue.  Here three does not divide the prime.  (Contributed by Zhi
-       Wang, 17-Oct-2026.) $)
+    $( Let the modulus be a prime other than three.  If four times the prime
+       has no negative-negative pair, the residue function of ~ lioumodval
+       takes the value one at the square of each integer the prime does not
+       divide.  (Contributed by Zhi Wang, 17-Oct-2026.) $)
     lioumodsqd $p |- ( ph -> ( F ` ( Z ^ 2 ) ) = 1 ) $=
       ( co cfv cmul cmo c1 wcel syl c2 cexp zcnd sqvald fveq2d cn prmnn zmodcld
       cprime nn0zd zmulcld cr cz wceq zred nnrpd modmulmod syl3anc lioumodcongd
@@ -891118,27 +891120,23 @@ $)
       if ( ( x mod P ) < ( P / 2 ) , ( lam ` ( x mod P ) ) ,
         -u ( lam ` ( P - ( x mod P ) ) ) ) ) $.
     liouoddval.2 $e |- ( ph -> A e. ZZ ) $.
-    $( The function ` F ` specified by the equality hypothesis selects a
-       Liouville value or its reflected negative according to the displayed
-       remainder comparison.  For a positive integer modulus ` P ` , let ` r `
-       be the least nonnegative residue of the integer argument: use
-       ` ( lam `` r ) ` below ` ( P / 2 ) ` and ` -u ( lam `` ( P - r ) ) ` at
-       or above it.  See ~ liouoddval1d for the first case.  We call this
-       piecewise construction the odd completion.  For positive odd ` P ` it
-       reverses sign under negation at every integer by ~ liouoddnegd .  The
-       residue function of ~ lioumodval instead uses ` ( lam `` r ) `
-       throughout the residue interval.
+    $( The odd completion is a function on the integers.  For a positive
+       integer modulus, take the remainder of the argument modulo the modulus.
+       Below half the modulus, use the Liouville value of the remainder, as in
+       ~ liouoddval1d .  At or above half the modulus, subtract the remainder
+       from the modulus and negate the Liouville value of the difference.  The
+       residue function of ~ lioumodval uses the Liouville value of the
+       remainder throughout.  For odd positive moduli, the odd completion
+       reverses sign under negation by ~ liouoddnegd .
 
-       Here the positive central interval is the open interval from zero to
-       ` ( P / 2 ) ` , and its positive integer points are the positive central
-       representatives.  We call the open interval from ` ( P / 4 ) ` to
-       ` ( P / 3 ) ` the middle band, and the open interval from ` ( P / 3 ) `
-       to ` ( P / 2 ) ` the upper third.  The latter is the top third of the
-       positive central interval.  These names are local conventions for the
-       doubling and tripling comparisons; see ~ sub2bndd and ~ liou2refl3d .
-       If ` P ` is a prime greater than three and twice ` P ` has no
-       positive-positive pair, the completion is multiplicative away from
-       multiples of ` P ` by ~ liouoddmuld .  (Contributed by Zhi Wang,
+       The positive central interval runs from zero to half the modulus.  Its
+       middle band runs from one quarter to one third of the modulus, and its
+       upper third runs from one third to one half.  All three intervals
+       exclude their endpoints.  These names are local to the doubling and
+       tripling comparisons in ~ sub2bndd and ~ liou2refl3d .  If the modulus
+       is a prime greater than three and twice that prime has no
+       positive-positive pair, the odd completion is multiplicative away from
+       multiples of the prime by ~ liouoddmuld .  (Contributed by Zhi Wang,
        20-Oct-2026.) $)
     liouoddval $p |- ( ph -> ( F ` A ) = if ( ( A mod P ) < ( P / 2 ) ,
       ( lam ` ( A mod P ) ) , -u ( lam ` ( P - ( A mod P ) ) ) ) ) $=
@@ -891203,9 +891201,9 @@ $)
       $d A x $.
       liouoddval1d.2 $e |- ( ph -> A e. ( 0 ..^ P ) ) $.
       liouoddval1d.3 $e |- ( ph -> A < ( P / 2 ) ) $.
-      $( The odd completion of ~ liouoddval agrees with Liouville's function on
-         every canonical residue below half the modulus, including zero.
-         (Contributed by Zhi Wang, 20-Oct-2026.) $)
+      $( The odd completion of ~ liouoddval agrees with Liouville's function at
+         every nonnegative integer below half the modulus.  (Contributed by Zhi
+         Wang, 20-Oct-2026.) $)
       liouoddval1d $p |- ( ph -> ( F ` A ) = ( lam ` A ) ) $=
         ( cfv cmo co c2 cdiv clt wbr cliou cmin cc0 wcel syl cneg cfzo elfzoelz
         cif cz liouoddval wceq zmodidfzoimp eqbrtrd iftrued fveq2d 3eqtrd ) ACE
@@ -891314,8 +891312,9 @@ $)
     liouoddnegd.4 $e |- ( ph -> A e. ZZ ) $.
     $( For an odd positive modulus, the completion of ~ liouoddval reverses
        sign under negation at every integer.  At multiples of the modulus, both
-       the argument and its negative have residue zero by ~ dvdsmod0 , and the
-       value is zero by ~ liou0 .  (Contributed by Zhi Wang, 20-Oct-2026.) $)
+       the argument and its negative have remainder zero by ~ dvdsmod0 , and
+       the value is zero by ~ liou0 .  (Contributed by Zhi Wang,
+       20-Oct-2026.) $)
     liouoddnegd $p |- ( ph -> ( F ` -u A ) = -u ( F ` A ) ) $=
       ( wbr cneg cfv cc0 co clt cliou cmin cz wcel adantr cdvds wceq wa c2 cdiv
       cmo cif liouoddval cn dvdsmod0 sylan crp rphalfcld rpgt0d eqbrtrd iftrued
@@ -891396,9 +891395,10 @@ $)
         ( ( 2 x. P ) = ( a + b ) /\
           ( lam ` a ) = 1 /\ ( lam ` b ) = 1 ) ) $.
       $( If twice the odd modulus has no positive-positive pair for Liouville's
-         function, the odd completion at a positive central representative is
-         no greater than its value at the negated double.  See ~ liouoddval for
-         the central interval.  (Contributed by Zhi Wang, 20-Oct-2026.) $)
+         function, the odd completion at a positive integer below half the
+         modulus is no greater than its value at the negated double.  See
+         ~ liouoddval for the central interval.  (Contributed by Zhi Wang,
+         20-Oct-2026.) $)
       liouodd2led $p |- ( ph -> ( F ` N ) <_ ( F ` -u ( 2 x. N ) ) ) $=
         ( c2 co wbr cfv cle adantr cn cmul cneg wa nnzd liouoddclred leidd wcel
         clt cdvds wn 2nn a1i cliou c1 wceq liou2 liouoddnegmulltd breqtrrd cmin
@@ -891440,11 +891440,12 @@ $)
     liouodd2lerd.5 $e |- ( ph -> -. E. a e. NN E. b e. NN
       ( ( 2 x. P ) = ( a + b ) /\
         ( lam ` a ) = 1 /\ ( lam ` b ) = 1 ) ) $.
-    $( For an odd positive modulus ` P ` whose double has no positive-positive
-       pair, the odd completion of ~ liouoddval satisfies
-       ` ( F `` -u ( 2 x. N ) ) <_ ( F `` N ) ` on the upper half of the
-       nonzero residue interval.  Membership in ` ( 1 ..^ P ) ` implies
-       ` P e. NN ` by ~ elfzo1 .  (Contributed by Zhi Wang, 20-Oct-2026.) $)
+    $( Suppose twice an odd positive modulus has no positive-positive pair.  At
+       every integer from half the modulus up to, but excluding, the modulus,
+       the odd completion of ~ liouoddval is at least as large as at the
+       negative of twice that integer.  The bound on the integer already
+       implies that the modulus is a positive integer by ~ elfzo1 .
+       (Contributed by Zhi Wang, 20-Oct-2026.) $)
     liouodd2lerd $p |- ( ph -> ( F ` -u ( 2 x. N ) ) <_ ( F ` N ) ) $=
       ( c2 cmul co cneg cfv cle wcel cn c1 clt wbr elfzo1 simp2bi syl cz 2z a1i
       cfzo elfzoelz liouoddnegd liouoddclred cmin oddsub2ltd simpld liouodd2led
@@ -891624,8 +891625,8 @@ $)
           ( lam ` a ) = 1 /\ ( lam ` b ) = 1 ) ) $.
       $( For a prime ` P ` greater than three whose double has no
          positive-positive pair, the odd completion of ~ liouoddval has equal
-         values at the double and triple of each nonzero canonical residue.
-         (Contributed by Zhi Wang, 20-Oct-2026.) $)
+         values at the double and triple of each positive integer less than
+         ` P ` .  (Contributed by Zhi Wang, 20-Oct-2026.) $)
       liouodd23fzod $p |- ( ph -> ( F ` ( 2 x. N ) ) = ( F ` ( 3 x. N ) ) ) $=
         ( c2 co cfv c3 wceq wcel adantr cneg cmul clt wbr wa cc cprime cn prmnn
         syl cz 2z a1i c1 cfzo fzossnn sselid nnzd zmulcld liouoddclred recnd 3z
@@ -891733,11 +891734,12 @@ $)
     liouodd2posrepd.7 $e |- ( ph -> -. E. a e. NN E. b e. NN
       ( ( 2 x. P ) = ( a + b ) /\
         ( lam ` a ) = 1 /\ ( lam ` b ) = 1 ) ) $.
-    $( For a prime ` P ` greater than three whose double has no
-       positive-positive pair, if the odd completion of ~ liouoddval satisfies
-       ` ( F `` A ) < ( F `` -u ( 2 x. A ) ) ` , the canonical residue
-       ` ( A mod P ) ` is a positive integer strictly between ` ( P / 4 ) ` and
-       ` ( P / 3 ) ` .  (Contributed by Zhi Wang, 20-Oct-2026.) $)
+    $( Suppose twice a prime greater than three has no positive-positive pair.
+       Take an integer not divisible by the prime.  If the odd completion of
+       ~ liouoddval is smaller there than at the negative of twice that
+       integer, the remainder of the integer modulo the prime lies strictly
+       between one quarter and one third of the prime.  (Contributed by Zhi
+       Wang, 20-Oct-2026.) $)
     liouodd2posrepd $p |- ( ph ->
       ( ( A mod P ) e. NN /\ ( 2 x. ( A mod P ) ) < P /\
         ( P < ( 4 x. ( A mod P ) ) /\ ( 3 x. ( A mod P ) ) < P ) ) ) $=
@@ -891808,9 +891810,9 @@ $)
         ( lam ` a ) = 1 /\ ( lam ` b ) = 1 ) ) $.
     $( For a prime ` P ` greater than three whose double has no
        positive-positive pair, doubling negates the odd-completion value at
-       each nonzero canonical residue.  Reflection transfers the identity on
-       the lower half from ~ liouodd2eqd .  (Contributed by Zhi Wang,
-       20-Oct-2026.) $)
+       each positive integer less than ` P ` .  Reflection transfers the
+       identity on the lower half from ~ liouodd2eqd .  (Contributed by Zhi
+       Wang, 20-Oct-2026.) $)
     liouodd2fzod $p |- ( ph -> ( F ` ( 2 x. N ) ) = -u ( F ` N ) ) $=
       ( c2 co cfv cneg wceq wcel cn adantr clt wbr wa cr cprime prmnn syl cz 2z
       cmul a1i c1 cfzo fzossnn sselid nnzd zmulcld liouoddclred recnd csn cdvds
