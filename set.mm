@@ -888500,11 +888500,10 @@ $)
      the empty set by ~ bomdm and ~ ndmfv .  (Contributed by Zhi Wang,
      6-Dec-2026.) $)
   bomneg2 $p |- ( A e. CC -> ( Omega ` -u A ) = ( Omega ` A ) ) $=
-    ( cc wcel cbom cdm cneg cfv wceq cq cc0 csn cdif bomneg bomdm eleq2s adantl
-    wa wn c0 ndmfv negneg fveq2d adantr eqtr3d eqcomd sylan9eqr pm2.61ddan ) AB
-    CZADECZAFDECZAFDGZADGZHZUIUMUHUMAIJKLZDEAMNOPUHUJQAFFZDGZUKULUJUPUKHZUHUQAF
-    UNDEAFMNOPUHUPULHUJUHUOADAUAUBUCUDUIRZUJRZQUMUHUSURUKSULAFDTURULSADTUEUFPUG
-    $.
+    ( cc wcel cneg cbom cdm cfv wceq cq cc0 csn cdif bomneg bomdm eleq2s negneg
+    fveq2d wn c0 ndmfv sylan9req expcom eqcomd sylan9eq ex pm2.61d2 pm2.61d1 )
+    ABCZADEFCZADEGZAEGZHZUIUHULUIUHUJADDZEGZUKUNUJHADIJKLZEFADMNOUHUMAEAPQUAUBU
+    IRZAEFCZULUPUQRZULUPURUJSUKADETURUKSAETUCUDUEULAUOEFAMNOUFUG $.
 
   $( Taking the absolute value of a nonzero rational does not change its signed
      prime Omega value.  (Contributed by Zhi Wang, 27-Oct-2026.) $)
