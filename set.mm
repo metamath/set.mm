@@ -888072,6 +888072,22 @@ $)
   $}
 
   ${
+    $d N p $.
+    $( The primes with nonzero valuation at an integer are its prime divisors.
+       At zero both sets contain every prime by ~ pc0 and ~ dvds0 .
+       (Contributed by Zhi Wang, 6-Dec-2026.) $)
+    pczsupp $p |- ( N e. ZZ ->
+      { p e. Prime | ( p pCnt N ) =/= 0 } = { p e. Prime | p || N } ) $=
+      ( cz wcel cv cpc co cc0 wne cdvds wbr cprime wb wa cle cexp clt 1nn0 cxr
+      c1 cmin cn0 cxnn0 pcxnn0cl xnn0lem1lt sylancr 1m1e0 breq1i bitrdi 0xr syl
+      xnn0xr pcge0 mp3an2i bitr2d mp3an3 prmnn nncnd exp1d breq1d adantr 3bitrd
+      xrleltne pcdvdsb ancoms rabbidva ) ACDZBEAFGZHIZBEAJKZBLBELDZVGVIVJMVKVGN
+      ZVITVHOKZBETPGZAJKZVJVLVMHVHQKZVIVLVMTTUAGZVHQKZVPVLTUBDZVHUCDZVMVRMRBEAU
+      DZTVHUEUFVQHVHQUGUHUIHSDVLVHSDZHVHOKVPVIMUJVLVTWBWAVHULUKBEAUMHVHVCUNUOVK
+      VGVSVMVOMRTBEAVDUPVKVOVJMVGVKVNBEAJVKBEVKBEBEUQURUSUTVAVBVEVF $.
+  $}
+
+  ${
     $d A p $.
     $( The primes with nonzero valuation at a nonzero rational are exactly the
        prime divisors of its absolute numerator or denominator.  (Contributed
@@ -888325,14 +888341,10 @@ $)
        Wang, 17-Oct-2026.) $)
     bomzval $p |- ( N e. ( ZZ \ { 0 } ) ->
       ( Omega ` N ) = sum_ p e. { q e. Prime | q || N } ( p pCnt N ) ) $=
-      ( cz cc0 cdif wcel cfv cv cpc co wne cprime crab csu cdvds wbr cq syl2anr
-      wceq csn cbom eldifi zq eldifsni eldifsnd bomval wa cabs wb prmz dvdsabsb
-      syl cn wn nnabscl syl2anc pceq0 necon2abid pcabs 3bitrrd rabbidva sumeq1d
-      id neeq1d eqtrd ) ADEUAZFGZAUBHZBIAJKZELZBMNZCIAJKZCOZBIAPQZBMNZVMCOVHARV
-      GFGVIVNTVHAREVHADGZARGZADVGUCZAUDUMZADEUEZUFABCUGUMVHVLVPVMCVHVKVOBMVHBIM
-      GZUHZVOBIAUIHZPQZBIWDJKZELVKWBBIDGVQVOWEUJVHBIUKVSBIAULSWCWEWFEWBWBWDUNGZ
-      WFETWEUOUJVHWBVDZVHVQAELWGVSWAAUPUQBIWDURSUSWCWFVJEWBWBVRWFVJTVHWHVTABIUT
-      SVEVAVBVCVF $.
+      ( cz cc0 csn cdif wcel cbom cfv cv cpc co wne cprime crab csu cq wceq syl
+      cdvds wbr eldifi zq eldifsni eldifsnd bomval pczsupp sumeq1d eqtrd ) ADEF
+      GHZAIJZBKALMENBOPZCKALMZCQZBKAUAUBBOPZUNCQUKAREFGHULUOSUKAREUKADHZARHADEF
+      UCZAUDTADEUEUFABCUGTUKUMUPUNCUKUQUMUPSURABUHTUIUJ $.
   $}
 
   ${
@@ -888344,13 +888356,10 @@ $)
        set of primes containing all its prime divisors.  (Contributed by Zhi
        Wang, 17-Oct-2026.) $)
     bomzss $p |- ( ph -> ( Omega ` N ) = sum_ p e. B ( p pCnt N ) ) $=
-      ( cz cc0 cdif wcel cq syl cpc co wne cprime wceq syl2anr csn eldifi zq cv
-      eldifsni eldifsnd crab cdvds wbr wa cabs cfv wb dvdsabsb cn wn id nnabscl
-      prmz syl2anc pceq0 necon2abid pcabs neeq1d 3bitrrd rabbidva eqsstrd bomss
-      ) ACBDEACIJUAZKLZCMVIKLFVJCMJVJCILZCMLZCIVIUBZCUCNZCIJUEZUFNGADUDZCOPZJQZ
-      DRUGZVPCUHUIZDRUGZBAVJVSWASFVJVRVTDRVJVPRLZUJZVTVPCUKULZUHUIZVPWDOPZJQVRW
-      BVPILVKVTWEUMVJVPUSVMVPCUNTWCWEWFJWBWBWDUOLZWFJSWEUPUMVJWBUQZVJVKCJQWGVMV
-      OCURUTVPWDVATVBWCWFVQJWBWBVLWFVQSVJWHVNCVPVCTVDVEVFNHVGVH $.
+      ( cz cc0 csn cdif wcel cq eldifi zq syl cv cprime crab eldifsni cpc cdvds
+      eldifsnd co wne wbr wceq pczsupp 3syl eqsstrd bomss ) ACBDEACIJKLMZCNJKLM
+      FUMCNJUMCIMZCNMCIJKOZCPQCIJUAUDQGADRCUBUEJUFDSTZDRCUCUGDSTZBAUMUNUPUQUHFU
+      OCDUIUJHUKUL $.
   $}
 
   ${
@@ -888486,18 +888495,16 @@ $)
       $.
   $}
 
-  ${
-    $( Negating a complex number preserves its signed prime Omega value.  On
-       the nonzero rationals this is ~ bomneg .  Elsewhere both function values
-       are the empty set by ~ bomdm and ~ ndmfv .  (Contributed by Zhi Wang,
-       6-Dec-2026.) $)
-    bomneg2 $p |- ( A e. CC -> ( Omega ` -u A ) = ( Omega ` A ) ) $=
-      ( cc wcel cbom cdm cneg cfv wceq cq cc0 csn bomneg bomdm eleq2s adantl wa
-      cdif wn c0 ndmfv negneg fveq2d adantr eqtr3d eqcomd sylan9eqr pm2.61ddan
-      ) ABCZADECZAFDECZAFDGZADGZHZUIUMUHUMAIJKQZDEALMNOUHUJPAFFZDGZUKULUJUPUKHZ
-      UHUQAFUNDEAFLMNOUHUPULHUJUHUOADAUAUBUCUDUIRZUJRZPUMUHUSURUKSULAFDTURULSAD
-      TUEUFOUG $.
-  $}
+  $( Negating a complex number preserves its signed prime Omega value.  On the
+     nonzero rationals this is ~ bomneg .  Elsewhere both function values are
+     the empty set by ~ bomdm and ~ ndmfv .  (Contributed by Zhi Wang,
+     6-Dec-2026.) $)
+  bomneg2 $p |- ( A e. CC -> ( Omega ` -u A ) = ( Omega ` A ) ) $=
+    ( cc wcel cbom cdm cneg cfv wceq cq cc0 csn cdif bomneg bomdm eleq2s adantl
+    wa wn c0 ndmfv negneg fveq2d adantr eqtr3d eqcomd sylan9eqr pm2.61ddan ) AB
+    CZADECZAFDECZAFDGZADGZHZUIUMUHUMAIJKLZDEAMNOPUHUJQAFFZDGZUKULUJUPUKHZUHUQAF
+    UNDEAFMNOPUHUPULHUJUHUOADAUAUBUCUDUIRZUJRZQUMUHUSURUKSULAFDTURULSADTUEUFPUG
+    $.
 
   $( Taking the absolute value of a nonzero rational does not change its signed
      prime Omega value.  (Contributed by Zhi Wang, 27-Oct-2026.) $)
