@@ -870248,6 +870248,16 @@ $)
       DEZCBFZGZEZHZBIRUABIHCTJZBIAFCKALRUABMUCUBBCSNOABCPQ $.
   $}
 
+  ${
+    elprcasei.1 $e |- ( A = B -> ph ) $.
+    elprcasei.2 $e |- ( A = C -> ph ) $.
+    $( Prove a conclusion for a member of an unordered pair by proving it for
+       each of the two possible values.  (Contributed by Zhi Wang,
+       7-Dec-2026.) $)
+    elprcasei $p |- ( A e. { B , C } -> ph ) $=
+      ( cpr wcel wceq wo elpri jaoi syl ) BCDGHBCIZBDIZJABCDKNAOEFLM $.
+  $}
+
 
 $(
 -.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
@@ -886712,16 +886722,14 @@ $)
   $( The square of either integer sign is one.  (Contributed by Zhi Wang,
      17-Oct-2026.) $)
   m1p1sq $p |- ( A e. { -u 1 , 1 } -> ( A x. A ) = 1 ) $=
-    ( c1 cneg cpr wcel wceq wo cmul co elpri oveq12d neg1mulneg1e1 eqtrdi 1t1e1
-    id jaoi syl ) ABCZBDEARFZABFZGAAHIZBFZARBJSUBTSUARRHIBSARARHSOSOKLMTUABBHIB
-    TABABHTOTOKNMPQ $.
+    ( cmul co c1 wceq cneg id oveq12d neg1mulneg1e1 eqtrdi 1t1e1 elprcasei ) AA
+    BCZDEADFZDANEZMNNBCDOANANBOGZPHIJADEZMDDBCDQADADBQGZRHKJL $.
 
   $( Negation preserves membership in the set of two integer signs.
      (Contributed by Zhi Wang, 20-Oct-2026.) $)
   m1p1negcl $p |- ( A e. { -u 1 , 1 } -> -u A e. { -u 1 , 1 } ) $=
-    ( c1 cneg cpr wcel wo elpri negeq negneg1e1 eqtrdi 1ex prid2 eqeltrdi negex
-    wceq prid1 jaoi syl ) ABCZBDZEASOZABOZFACTEZASBGUAUCUBUAACBTUAACSCBASHIJSBK
-    LMUBACSTABHSBBNPMQR $.
+    ( cneg c1 cpr wcel wceq negeq negneg1e1 eqtrdi 1ex prid2 eqeltrdi elprcasei
+    negex prid1 ) ABZCBZCDZEAQCAQFZPCRSPQBCAQGHIQCJKLACFPQRACGQCCNOLM $.
 
   $( Either integer sign is nonzero.  (Contributed by Zhi Wang,
      20-Oct-2026.) $)
@@ -886923,10 +886931,9 @@ $)
   $( A number equal to minus one or one lies between these two values.
      (Contributed by Zhi Wang, 20-Oct-2026.) $)
   m1p1bnd $p |- ( A e. { -u 1 , 1 } -> ( -u 1 <_ A /\ A <_ 1 ) ) $=
-    ( c1 cneg cpr wcel wceq wo cle wbr wa elpri neg1rr leidi breqtrrid cn0 1nn0
-    id nn0negleid ax-mp jaoi eqbrtrdi 1re eqlei2 jca syl ) ABCBDEABCFZABFZGZBCA
-    HIZABHIZJABCBKUHUIUJUFUIUGUFBCBCAHBCLMUFQZNUGBCBAHBOEBCBHIPBRSZUGQNTUFUJUGU
-    FABCBHUKULUABAUBUCTUDUE $.
+    ( c1 cneg cle wbr wa wceq neg1rr leidi breqtrrid wcel 1nn0 nn0negleid ax-mp
+    id cn0 eqbrtrdi jca 1re eqlei2 elprcasei ) BCADEZABDEZFABCBABCGZUBUCUDBCBCA
+    DBCHIUDOZJUDABCBDUEBPKBCBDELBMNZQRABGZUBUCUGBCBADUFUGOJBASTRUA $.
 
   ${
     fzoss2eld.1 $e |- ( ph -> N e. ZZ ) $.
@@ -889089,13 +889096,22 @@ $)
   $( The square of Liouville's function at a nonzero rational is one.
      (Contributed by Zhi Wang, 27-Oct-2026.) $)
   liouvalsq $p |- ( A e. ( QQ \ { 0 } ) -> ( ( lam ` A ) ^ 2 ) = 1 ) $=
-    ( cq cc0 csn cdif wcel cliou cfv c1 cneg cpr cexp wceq liounzcl cmul m1p1re
-    c2 co recnd sqvald m1p1sq eqtrd syl ) ABCDEFAGHZIJIKFZUDQLRZIMANUEUFUDUDORI
-    UEUDUEUDUDPSTUDUAUBUC $.
+    ( cq cc0 csn cdif wcel cliou cfv c1 cneg cpr c2 cexp co wceq liounzcl prcom
+    eleqtrdi ex-pr syl ) ABCDEFZAGHZIIJKZFUBLMNIOUAUBIJIKUCAPIJIQRUBST $.
 
   $( The absolute value of Liouville's function at a nonzero rational is one.
+     Thierry Arnoux suggested splitting into the two signs.  Apply ~ elprcasei
+     to the pair in ~ liounzcl .  See ~ liouabs1ALT for the square-root proof.
      (Contributed by Zhi Wang, 27-Oct-2026.) $)
   liouabs1 $p |- ( A e. ( QQ \ { 0 } ) -> ( abs ` ( lam ` A ) ) = 1 ) $=
+    ( cq cc0 csn cdif wcel cliou cfv cabs cneg cpr wceq liounzcl ax-1cn absnegi
+    c1 fveq2 eqtrdi elprcasei syl abs1 ) ABCDEFZAGHZIHZPIHZPUBUCPJPKFUDUELZAMUF
+    UCPJPUCPJLUDPJIHUEUCPJIQPNORUCPIQSTUAR $.
+
+  $( Alternate proof of ~ liouabs1 .  Take the square root of the identity in
+     ~ liouvalsq .  (Contributed by Zhi Wang, 27-Oct-2026.)
+     (Proof modification is discouraged.)  (New usage is discouraged.) $)
+  liouabs1ALT $p |- ( A e. ( QQ \ { 0 } ) -> ( abs ` ( lam ` A ) ) = 1 ) $=
     ( cq cc0 csn cdif wcel cliou cfv cabs c2 co csqrt c1 cr eldifi liouclre syl
     cexp absred liouvalsq fveq2d sqrt1 eqtrdi eqtrd ) ABCDEFZAGHZIHUFJRKZLHZMUE
     UFUEABFUFNFABCDOAPQSUEUHMLHMUEUGMLATUAUBUCUD $.
