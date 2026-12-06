@@ -888079,12 +888079,12 @@ $)
     pczsupp $p |- ( N e. ZZ ->
       { p e. Prime | ( p pCnt N ) =/= 0 } = { p e. Prime | p || N } ) $=
       ( cz wcel cv cpc co cc0 wne cdvds wbr cprime wb wa cle cexp clt 1nn0 cxr
-      c1 cmin cn0 cxnn0 pcxnn0cl xnn0lem1lt sylancr 1m1e0 breq1i bitrdi 0xr syl
-      xnn0xr pcge0 mp3an2i bitr2d mp3an3 prmnn nncnd exp1d breq1d adantr 3bitrd
-      xrleltne pcdvdsb ancoms rabbidva ) ACDZBEAFGZHIZBEAJKZBLBELDZVGVIVJMVKVGN
-      ZVITVHOKZBETPGZAJKZVJVLVMHVHQKZVIVLVMTTUAGZVHQKZVPVLTUBDZVHUCDZVMVRMRBEAU
-      DZTVHUEUFVQHVHQUGUHUIHSDVLVHSDZHVHOKVPVIMUJVLVTWBWAVHULUKBEAUMHVHVCUNUOVK
-      VGVSVMVOMRTBEAVDUPVKVOVJMVGVKVNBEAJVKBEVKBEBEUQURUSUTVAVBVEVF $.
+      c1 cxnn0 pcxnn0cl cmin cn0 xnn0lem1lt mpan 1m1e0 breq1i bitrdi 0xr xnn0xr
+      xnn0ge0 mp3an2i bitr2d syl pcdvdsb mp3an3 prmnn nncnd exp1d breq1d adantr
+      xrleltne 3bitrd ancoms rabbidva ) ACDZBEAFGZHIZBEAJKZBLBELDZVGVIVJMVKVGNZ
+      VITVHOKZBETPGZAJKZVJVLVHUADZVIVMMBEAUBVPVMHVHQKZVIVPVMTTUCGZVHQKZVQTUDDZV
+      PVMVSMRTVHUEUFVRHVHQUGUHUIHSDVPVHSDHVHOKVQVIMUJVHUKVHULHVHVCUMUNUOVKVGVTV
+      MVOMRTBEAUPUQVKVOVJMVGVKVNBEAJVKBEVKBEBEURUSUTVAVBVDVEVF $.
   $}
 
   ${
@@ -888096,24 +888096,23 @@ $)
       { p e. Prime | ( p pCnt A ) =/= 0 } =
       ( { p e. Prime | p || ( abs ` ( numer ` A ) ) } u.
         { p e. Prime | p || ( denom ` A ) } ) ) $=
-      ( cq cc0 wcel cv cpc co cprime crab cfv wbr wa wceq wn syl adantr syl2anc
-      cmin c1 csn cdif wne cnumer cabs cdvds cdenom wo cun cdiv cz simpr eldifi
-      cn qnumcl qnumne0 jca qdencl pcdiv syl3anc qeqnumdivden oveq2d zq 3eqtr4d
-      pcabs oveq1d eqeq1d nnabscl pccld nn0cnd subeq0ad cgcd nnzd nn0red pcgcd1
-      cle eqled syl31anc gcdabs1 qnumdencoprm eqtrd pc1 eqtr3d ex eqtr3 impbid1
-      3bitrd wb pceq0 anbi12d ioran bitr4di bitr2d necon1abid rabbidva eqtr4di
-      unrab ) ACDUAUBEZBFAGHZDUCZBIJBFAUDKZUEKZUFLZBFAUGKZUFLZUHZBIJXCBIJXEBIJU
-      IWRWTXFBIWRBFIEZMZXFWSDXHWSDNBFXBGHZDNZBFXDGHZDNZMZXFOXHWSDNXIXKSHZDNXIXK
-      NZXMXHWSXNDXHBFXAXDUJHZGHZBFXAGHZXKSHZWSXNXHXGXAUKEZXADUCZMZXDUNEZXQXSNWR
-      XGULZWRYBXGWRXTYAWRACEZXTACDUAUMZAUOPZAUPUQQZWRYCXGWRYEYCYFAURPZQZXAXDBFU
-      SUTXHAXPBFGXHYEAXPNWRYEXGYFQAVAPVBXHXIXRXKSXHXGXACEZXIXRNYDWRYKXGWRXTYKYG
-      XAVCPQXABFVERVFVDVGXHXIXKXHXIXHBFXBYDXHYBXBUNEZYHXAVHPZVIVJXHXKXHBFXDYDYJ
-      VIVJVKXHXOXMXHXOXMXHXOMZXJXLYNBFXBXDVLHZGHZXIDYNXGXBUKEXDUKEZXIXKVPLYPXIN
-      XHXGXOYDQZYNXBXHYLXOYMQZVMYNXDXHYCXOYJQVMYNXIXKYNXIYNBFXBYRYSVIVNXHXOULZV
-      QXBXDBFVOVRXHYPDNXOXHYPBFTGHZDXHYOTBFGWRYOTNXGWRYOXAXDVLHZTWRXTYQYOUUBNYG
-      WRXDYIVMXDXAVSRWRYEUUBTNYFAVTPWAQVBXHXGUUADNYDBFWBPWAQWCZYNXIXKDYTUUCWCUQ
-      WDXIXKDWEWFWGXHXMXCOXEOMXFOXHXJXCOXLXEOXHXGYLXJXCOWHYDYMBFXBWIRXHXGYCXLXE
-      OWHYDYJBFXDWIRWJXCXEWKWLWMWNWOXCXEBIWQWP $.
+      ( cq cc0 wcel cpc co wne cprime crab cfv cdvds wbr wa adantr syl cz eqtrd
+      wceq c1 csn cdif cv cnumer cdenom cun cabs wo wn cmin eldifi qeqnumdivden
+      cdiv oveq2d cn simpr qnumcl qnumne0 jca qdencl pcdiv syl3anc eqeq1d pczcl
+      cn0 syl2anc nn0cnd pccld subeq0ad cgcd cle nnzd nn0red eqled qnumdencoprm
+      pcgcd1 syl31anc eqtr3d ex eqtr3 impbid1 3bitrd necon3abid neorian bitr4di
+      pc1 rabbidva unrab eqtr4di pczsupp wb prmz dvdsabsb syl2anr uneq12d ) ACD
+      UAUBEZBUCZAFGZDHZBIJZWQAUDKZFGZDHZBIJZWQAUEKZFGZDHZBIJZUFZWQXAUGKLMZBIJZW
+      QXELMBIJZUFWPWTXCXGUHZBIJXIWPWSXMBIWPWQIEZNZWSXBDSZXFDSZNZUIXMXOXRWRDXOWR
+      DSXBXFUJGZDSXBXFSZXRXOWRXSDXOWRWQXAXEUMGZFGZXSXOAYAWQFXOACEZAYASWPYCXNACD
+      UAUKZOAULPUNXOXNXAQEZXADHZNZXEUOEZYBXSSWPXNUPZWPYGXNWPYEYFWPYCYEYDAUQPZAU
+      RUSOZWPYHXNWPYCYHYDAUTPZOZXAXEWQVAVBRVCXOXBXFXOXBXOXNYGXBVEEZYIYKWQXAVDVF
+      ZVGXOXFXOWQXEYIYMVHVGVIXOXTXRXOXTXRXOXTNZXPXQYPWQXAXEVJGZFGZXBDYPXNYEXEQE
+      ZXBXFVKMYRXBSXOXNXTYIOXOYEXTWPYEXNYJOOYPXEXOYHXTYMOVLYPXBXFYPXBXOYNXTYOOV
+      MXOXTUPZVNXAXEWQVPVQXOYRDSXTXOYRWQTFGZDXOYQTWQFWPYQTSZXNWPYCUUBYDAVOPOUNX
+      OXNUUADSYIWQWFPROVRZYPXBXFDYTUUCVRUSVSXBXFDVTWAWBWCXBDXFDWDWEWGXCXGBIWHWI
+      WPXDXKXHXLWPXDWQXALMZBIJZXKWPYEXDUUESYJXABWJPWPUUDXJBIXNWQQEYEUUDXJWKWPWQ
+      WLYJWQXAWMWNWGRWPYSXHXLSWPXEYLVLXEBWJPWOR $.
 
     $( A nonzero rational has only finitely many nonzero prime valuations.  The
        support is the union of the prime divisors of its absolute numerator and
@@ -888342,9 +888341,9 @@ $)
     bomzval $p |- ( N e. ( ZZ \ { 0 } ) ->
       ( Omega ` N ) = sum_ p e. { q e. Prime | q || N } ( p pCnt N ) ) $=
       ( cz cc0 csn cdif wcel cbom cfv cv cpc co wne cprime crab csu cq wceq syl
-      cdvds wbr eldifi zq eldifsni eldifsnd bomval pczsupp sumeq1d eqtrd ) ADEF
-      GHZAIJZBKALMENBOPZCKALMZCQZBKAUAUBBOPZUNCQUKAREFGHULUOSUKAREUKADHZARHADEF
-      UCZAUDTADEUEUFABCUGTUKUMUPUNCUKUQUMUPSURABUHTUIUJ $.
+      cdvds wbr eldifi zq eldifn eldifd bomval pczsupp sumeq1d eqtrd ) ADEFGHZA
+      IJZBKALMENBOPZCKALMZCQZBKAUAUBBOPZUNCQUKAREFGHULUOSUKAREFUKADHZARHADEFUCZ
+      AUDTADEFUEUFABCUGTUKUMUPUNCUKUQUMUPSURABUHTUIUJ $.
   $}
 
   ${
@@ -888356,10 +888355,10 @@ $)
        set of primes containing all its prime divisors.  (Contributed by Zhi
        Wang, 17-Oct-2026.) $)
     bomzss $p |- ( ph -> ( Omega ` N ) = sum_ p e. B ( p pCnt N ) ) $=
-      ( cz cc0 csn cdif wcel cq eldifi zq syl cv cprime crab eldifsni cpc cdvds
-      eldifsnd co wne wbr wceq pczsupp 3syl eqsstrd bomss ) ACBDEACIJKLMZCNJKLM
-      FUMCNJUMCIMZCNMCIJKOZCPQCIJUAUDQGADRCUBUEJUFDSTZDRCUCUGDSTZBAUMUNUPUQUHFU
-      OCDUIUJHUKUL $.
+      ( cz cc0 csn cdif cq wss zssq ssdif cv cprime crab wcel sselid cpc co wne
+      ax-mp cdvds wbr wceq eldifi pczsupp 3syl eqsstrd bomss ) ACBDEAIJKLZMJKLZ
+      CIMNUNUONOIMJKPUEFUAGADQCUBUCJUDDRSZDQCUFUGDRSZBACUNTCITUPUQUHFCIJKUICDUJ
+      UKHULUM $.
   $}
 
   ${
