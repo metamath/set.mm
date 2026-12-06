@@ -888486,19 +888486,32 @@ $)
       $.
   $}
 
+  ${
+    $( Negating a complex number preserves its signed prime Omega value.  On
+       the nonzero rationals this is ~ bomneg .  Elsewhere both function values
+       are the empty set by ~ bomdm and ~ ndmfv .  (Contributed by Zhi Wang,
+       6-Dec-2026.) $)
+    bomneg2 $p |- ( A e. CC -> ( Omega ` -u A ) = ( Omega ` A ) ) $=
+      ( cc wcel cbom cdm cneg cfv wceq cq cc0 csn bomneg bomdm eleq2s adantl wa
+      cdif wn c0 ndmfv negneg fveq2d adantr eqtr3d eqcomd sylan9eqr pm2.61ddan
+      ) ABCZADECZAFDECZAFDGZADGZHZUIUMUHUMAIJKQZDEALMNOUHUJPAFFZDGZUKULUJUPUKHZ
+      UHUQAFUNDEAFLMNOUHUPULHUJUHUOADAUAUBUCUDUIRZUJRZPUMUHUSURUKSULAFDTURULSAD
+      TUEUFOUG $.
+  $}
+
   $( Taking the absolute value of a nonzero rational does not change its signed
      prime Omega value.  (Contributed by Zhi Wang, 27-Oct-2026.) $)
   bomabs $p |- ( A e. ( QQ \ { 0 } ) ->
     ( Omega ` ( abs ` A ) ) = ( Omega ` A ) ) $=
-    ( cq cc0 csn cdif wcel cabs cfv wceq cbom cneg wi fveq2 bomneg sylan9eqr ex
-    a1i eldifi qred absord mpjaod ) ABCDEFZAGHZAIZUCJHZAJHZIZUCAKIZUDUGLUBUCAJM
-    QUBUHUGUHUBUEAKJHUFUCAKJMANOPUBAUBAABCDRSTUA $.
+    ( cc0 csn cdif wcel cabs cfv wceq cbom fveq2 adantl bomneg sylan9eqr eldifi
+    cq cneg qred absord mpjaodan ) AOBCDEZAFGZAHZUAIGZAIGZHZUAAPHZUBUETUAAIJKUF
+    TUCAPIGUDUAAPIJALMTATAAOBCNQRS $.
 
   $( The signed prime Omega function at minus one is zero.  (Contributed by Zhi
      Wang, 27-Oct-2026.) $)
   bomm1 $p |- ( Omega ` -u 1 ) = 0 $=
-    ( c1 cneg cbom cfv cc0 cn wcel cq csn cdif wceq 1nn nnqnz bomneg mp2b eqtri
-    bom1 ) ABCDZACDZEAFGAHEIJGRSKLAMANOQP $.
+    ( c1 cneg cbom cfv cc0 cc wcel wceq ax-1cn bomneg2 ax-mp bom1 eqtri ) ABCDZ
+    ACDZEAFGNOHIAJKLM $.
 
   $( The signed prime Omega function takes nonnegative integer values on
      nonzero integers.  (Contributed by Zhi Wang, 27-Oct-2026.) $)
@@ -889274,11 +889287,10 @@ $)
   $( Liouville's function is unchanged by negating a rational input.
      (Contributed by Zhi Wang, 27-Oct-2026.) $)
   liouneg $p |- ( A e. QQ -> ( lam ` -u A ) = ( lam ` A ) ) $=
-    ( cq wcel cneg cliou cfv cc0 wceq cbom cexp cif qnegcl liouval0 syl negeq0d
-    c1 co qcn ifbid wn wa csn simpl simpr neqned eldifsnd bomneg oveq2d ifeq2da
-    cdif 3eqtr2d eqtr4d ) ABCZADEFZAGHZGPDAIFZJQZKZAEFUMUNADGHZGPDADIFZJQZKZUOG
-    VAKURUMADBCUNVBHALADMNUMUOUSGVAUMAAROSUMUOVAUQGUMUOTZUAZUTUPPDJVDABGUBUJCUT
-    UPHVDABGUMVCUCVDAGUMVCUDUEUFAUGNUHUIUKAMUL $.
+    ( cq wcel cneg cc0 wceq c1 cbom cfv cexp co cif cliou qcn negeq0d bicomd cc
+    bomneg2 syl liouval0 oveq2d ifbieq2d qnegcl 3eqtr4d ) ABCZADEFZEGDADHIZJKZL
+    ZAEFZEGDAHIZJKZLADMIZAMIUEUFUJUHULEUEUJUFUEAANOPUEUGUKGDJUEAQCUGUKFANARSUAU
+    BUEADBCUMUIFAUCADTSATUD $.
 
   $( Liouville's function at minus one is one.  (Contributed by Zhi Wang,
      27-Oct-2026.) $)
