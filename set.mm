@@ -71369,7 +71369,8 @@ $)
     f1imaperm.d $e |- D = ( ( `' Z o. ( H |` ran Z ) ) o. Z ) $.
     $( A bijection on the image of an injective indexing function induces a
        permutation of the indices and commutes with the indexing function.
-       (Contributed by Beckett Kaplinski, 23-Nov-2026.) $)
+       Proof prepared with AI assistance from OpenAI Codex.  (Contributed by
+       Beckett Kaplinski, 23-Nov-2026.) $)
     f1imaperm $p |- ( ph -> ( D : A -1-1-onto-> A /\
       ( Z o. D ) = ( H o. Z ) ) ) $=
       ( wf1o ccom wceq syl wf syl2anc f1of cfv adantr fvco3d vx crn wf1 f1f1orn
@@ -92058,15 +92059,15 @@ $)
   $}
 
   ${
-    $d A z $.  $d B z $.  $d F z $.  $d R z $.  $d S z $.  $d X z $.
-    $d ph z $.
+    $d F z $.  $d R z $.  $d S z $.  $d X z $.  $d ph z $.
     erimacl.r $e |- ( ph -> R Er A ) $.
     erimacl.s $e |- ( ph -> S Er B ) $.
     erimacl.f $e |- ( ph -> F Isom R , S ( A , B ) ) $.
     erimacl.x $e |- ( ph -> X e. A ) $.
     $( An isomorphism of equivalence relations sends an equivalence class onto
-       the class of the image of its representative.  (Contributed by Beckett
-       Kaplinski, 23-Nov-2026.) $)
+       the class of the image of its representative.  Proof prepared with AI
+       assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
+       23-Nov-2026.) $)
     erimacl $p |- ( ph -> ( F " [ X ] R ) = [ ( F ` X ) ] S ) $=
       ( vz cfv wcel wa simpr wb syl adantr ex cec cima cv wf1o wiso isof1o f1of
       wf fimassd sselda ccnv wceq f1ocnvfv2 syl2anc eleq1d bicomd wbr wf1 f1of1
@@ -92084,7 +92085,7 @@ $)
 
   ${
     $d A u x y $.  $d B u x y $.  $d F u x y $.  $d R u x y $.  $d S u x y $.
-    $d u x y ph $.
+    $d ph u x y $.
     erqsf1o.f $e |- Q = ( x e. ( A /. R ) |-> ( F " x ) ) $.
     erqsf1o.r $e |- ( ph -> R Er A ) $.
     erqsf1o.s $e |- ( ph -> S Er B ) $.
@@ -92092,8 +92093,9 @@ $)
     erqsf1o.b $e |- ( ph -> B e. _V ) $.
     erqsf1o.i $e |- ( ph -> F Isom R , S ( A , B ) ) $.
     $( An isomorphism of equivalence relations induces a bijection on their
-       quotient sets by taking the image of each class.  (Contributed by
-       Beckett Kaplinski, 23-Nov-2026.) $)
+       quotient sets by taking the image of each class.  Proof prepared with AI
+       assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
+       23-Nov-2026.) $)
     erqsf1o $p |- ( ph -> Q : ( A /. R ) -1-1-onto-> ( B /. S ) ) $=
       ( vu wcel wa syl adantr cvv vy cqs cv cima ccnv cec wceq wrex simpr elqsi
       cfv simprr imaeq2d wer wiso simprl erimacl eqtrd wi erex mpd wf wf1o f1of
@@ -265970,8 +265972,9 @@ $)
     rhmpownn0.h $e |- ( ph -> H e. ( R RingHom S ) ) $.
     rhmpownn0.n $e |- ( ph -> N e. NN0 ) $.
     rhmpownn0.a $e |- ( ph -> A e. ( Base ` R ) ) $.
-    $( Ring homomorphisms preserve nonnegative integer powers.  (Contributed by
-       Beckett Kaplinski, 29-Nov-2026.) $)
+    $( Ring homomorphisms preserve nonnegative integer powers.  Proof prepared
+       with AI assistance from OpenAI Codex.  (Contributed by Beckett
+       Kaplinski, 29-Nov-2026.) $)
     rhmpownn0 $p |- ( ph -> ( H ` ( N ( .g ` ( mulGrp ` R ) ) A ) ) =
       ( N ( .g ` ( mulGrp ` S ) ) ( H ` A ) ) ) $=
       ( cmgp cfv cmhm co wcel cn0 cbs cmg wceq crh eqid rhmmhm mhmmulg syl3anc
@@ -266558,12 +266561,13 @@ $)
     OXPVCXTCWAXOXOMXEVFVGVHVIVJVK $.
 
   ${
-    $d u v x y $.  $d A u v x y $.  $d H u v x y $.  $d R u v x y $.
-    $d S u v x y $.  $d u v ph x y $.
+    $d A u $.  $d A v $.  $d A x $.  $d A y $.  $d H u $.  $d H v $.  $d H x $.
+    $d H y $.  $d R x y $.  $d S u v $.  $d ph u v $.  $d u v y $.  $d u x $.
     rimirred.h $e |- ( ph -> H e. ( R RingIso S ) ) $.
     rimirred.a $e |- ( ph -> A e. ( Irred ` R ) ) $.
-    $( A ring isomorphism preserves irreducibility.  (Contributed by Beckett
-       Kaplinski, 1-Dec-2026.) $)
+    $( A ring isomorphism preserves irreducibility.  Proof prepared with AI
+       assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
+       1-Dec-2026.) $)
     rimirred $p |- ( ph -> ( H ` A ) e. ( Irred ` S ) ) $=
       ( vu vv vy cfv wcel co wceq wi wral eqid syl eleq1d adantr vx wn cv cmulr
       cbs cui wo w3a cir wf1o crs rimf1o isirred2 sylib simp1d ffvelcdmd simp2d
@@ -267851,7 +267855,8 @@ $)
   ${
     subrginclrhm.t $e |- ( ph -> T e. ( SubRing ` R ) ) $.
     $( The inclusion of a subring into its ambient ring is a ring homomorphism.
-       (Contributed by Beckett Kaplinski, 29-Nov-2026.) $)
+       Proof prepared with AI assistance from OpenAI Codex.  (Contributed by
+       Beckett Kaplinski, 29-Nov-2026.) $)
     subrginclrhm $p |- ( ph -> ( _I |` T ) e.
       ( ( R |`s T ) RingHom R ) ) $=
       ( cid cbs cfv cres cress crh cin wceq resres a1i wss csubrg wcel eqid syl
@@ -267866,7 +267871,8 @@ $)
     rimresinvar.u $e |- ( ph -> U e. ( SubRing ` R ) ) $.
     rimresinvar.i $e |- ( ph -> ( H " U ) = U ) $.
     $( An automorphism restricts to an automorphism of any subring it maps onto
-       itself.  (Contributed by Beckett Kaplinski, 29-Nov-2026.) $)
+       itself.  Proof prepared with AI assistance from OpenAI Codex.
+       (Contributed by Beckett Kaplinski, 29-Nov-2026.) $)
     rimresinvar $p |- ( ph -> ( H |` U ) e.
       ( ( R |`s U ) RingIso ( R |`s U ) ) ) $=
       ( co crh wcel cbs cfv wf1o crs syl eqid syl2anc wss wceq mpbid cres cress
@@ -301655,8 +301661,8 @@ $)
   $}
 
   ${
-    $d B p $.  $d F t $.  $d G p $.  $d H p $.  $d H t $.  $d P p $.  $d Q p $.
-    $d R p $.  $d S p $.  $d X p t $.  $d p t ph $.
+    $d B p $.  $d F t $.  $d H p $.  $d P p $.  $d R p $.  $d S p $.  $d X p $.
+    $d X t $.  $d ph p $.
     rhmply1coe1.p $e |- P = ( Poly1 ` R ) $.
     rhmply1coe1.q $e |- Q = ( Poly1 ` S ) $.
     rhmply1coe1.b $e |- B = ( Base ` P ) $.
@@ -301666,8 +301672,8 @@ $)
     ${
       rhmply1coe1.x $e |- ( ph -> X e. B ) $.
       $( Applying a ring homomorphism to a univariate polynomial applies it to
-         every coefficient.  (Contributed by Beckett Kaplinski,
-         23-Nov-2026.) $)
+         every coefficient.  Proof prepared with AI assistance from OpenAI
+         Codex.  (Contributed by Beckett Kaplinski, 23-Nov-2026.) $)
       rhmply1coe1 $p |- ( ph ->
         ( coe1 ` ( F ` X ) ) = ( H o. ( coe1 ` X ) ) ) $=
         ( vt cfv ccom eqid cco1 cn0 c1o cv csn cxp cmpt cbs wcel wceq crh co wf
@@ -301680,10 +301686,11 @@ $)
     $}
 
     ${
-      $d C p $.  $d C x $.  $d P x $.  $d Q x $.  $d R x $.  $d S x $.
+      $d C p $.
       rhmply1ascl.c $e |- ( ph -> C e. ( Base ` R ) ) $.
       $( Mapping the coefficients of a scalar polynomial maps its scalar.
-         (Contributed by Beckett Kaplinski, 23-Nov-2026.) $)
+         Proof prepared with AI assistance from OpenAI Codex.  (Contributed by
+         Beckett Kaplinski, 23-Nov-2026.) $)
       rhmply1ascl $p |- ( ph ->
         ( F ` ( ( algSc ` P ) ` C ) ) = ( ( algSc ` Q ) ` ( H ` C ) ) ) $=
         ( cfv wcel syl eqid cascl cur cvsca csca cbs wceq cvv crg rhmrcl1 elexd
@@ -301700,10 +301707,11 @@ $)
   $}
 
   ${
-    $d F y $.  $d R y $.
+    $d F y $.
     ply1rncoe1.f $e |- ( ph -> F e. ( Base ` ( Poly1 ` R ) ) ) $.
     $( The range of a univariate polynomial is the range of its coefficient
-       function.  (Contributed by Beckett Kaplinski, 1-Dec-2026.) $)
+       function.  Proof prepared with AI assistance from OpenAI Codex.
+       (Contributed by Beckett Kaplinski, 1-Dec-2026.) $)
     ply1rncoe1 $p |- ( ph -> ran F = ran ( coe1 ` F ) ) $=
       ( vy cco1 cfv crn cn0 c1o cv csn cbs wceq eqid syl cima a1i ax-mp eqtrd
       cxp cmpt ccom cpl1 wcel coe1fval2 rneqd rnco2 cdm cmap co wfo df1o2 nn0ex
@@ -301716,8 +301724,8 @@ $)
 
 
   ${
-    $d B p x $.  $d F x $.  $d H p x $.  $d I p x $.  $d P p x $.  $d Q p x $.
-    $d R p x $.  $d S p x $.  $d Z p x $.  $d p ph x $.
+    $d B p x $.  $d F x $.  $d H p $.  $d I p x $.  $d P p $.  $d R p $.
+    $d S p $.  $d Z p $.  $d ph p x $.
     rhmply1linprod.p $e |- P = ( Poly1 ` R ) $.
     rhmply1linprod.q $e |- Q = ( Poly1 ` S ) $.
     rhmply1linprod.b $e |- B = ( Base ` P ) $.
@@ -301728,8 +301736,9 @@ $)
     rhmply1linprod.i $e |- ( ph -> I e. Fin ) $.
     rhmply1linprod.z $e |- ( ph -> Z : I --> ( Base ` R ) ) $.
     $( Applying a ring homomorphism to the coefficients of a product of monic
-       linear factors maps the roots of those factors.  (Contributed by Beckett
-       Kaplinski, 23-Nov-2026.) $)
+       linear factors maps the roots of those factors.  Proof prepared with AI
+       assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
+       23-Nov-2026.) $)
     rhmply1linprod $p |- ( ph ->
       ( F ` ( ( mulGrp ` P ) gsum ( x e. I |->
         ( ( var1 ` R ) ( -g ` P ) ( ( algSc ` P ) ` ( Z ` x ) ) ) ) ) )
@@ -301756,7 +301765,8 @@ $)
   ${
     ply1sclhom.1 $e |- ( ph -> R e. CRing ) $.
     $( The scalar embedding into a univariate polynomial ring is a ring
-       homomorphism.  (Contributed by Beckett Kaplinski, 24-Nov-2026.) $)
+       homomorphism.  Proof prepared with AI assistance from OpenAI Codex.
+       (Contributed by Beckett Kaplinski, 24-Nov-2026.) $)
     ply1sclhom $p |- ( ph -> ( algSc ` ( Poly1 ` R ) )
                                e. ( R RingHom ( Poly1 ` R ) ) ) $=
       ( cpl1 cfv cascl csca crh co casa wcel ccrg eqid ply1assa syl asclrhm cvv
@@ -301765,7 +301775,7 @@ $)
   $}
 
   ${
-    $d F c k p $.  $d G c k p $.  $d R c k p $.  $d S c k p $.  $d c k p ph $.
+    $d F c k p $.  $d G c k p $.  $d R c k p $.  $d ph c k p $.
     rhmply1uniq.r $e |- ( ph -> R e. CRing ) $.
     rhmply1uniq.s $e |- ( ph -> S e. CRing ) $.
     rhmply1uniq.f $e |- ( ph -> F e. ( ( Poly1 ` R ) RingHom S ) ) $.
@@ -301776,8 +301786,9 @@ $)
     rhmply1uniq.x $e |- ( ph -> ( F ` ( var1 ` R ) )
                                       = ( G ` ( var1 ` R ) ) ) $.
     $( Ring homomorphisms from a univariate polynomial ring that agree on
-       constants and the indeterminate are equal.  (Contributed by Beckett
-       Kaplinski, 24-Nov-2026.) $)
+       constants and the indeterminate are equal.  Proof prepared with AI
+       assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
+       24-Nov-2026.) $)
     rhmply1uniq $p |- ( ph -> F = G ) $=
       ( vk cfv co wcel eqid syl cn0 adantr vp cpl1 cbs crh wf rhmf ffnd cv cco1
       wa cv1 cmgp cmg cvsca cmpt cgsu crg wceq crngringd ply1coe syl2anc fveq2d
@@ -301820,16 +301831,17 @@ $)
   $}
 
   ${
-    $d F c k p u $.  $d H c k p u $.  $d M c k p u $.  $d R c k p u $.
-    $d S c k p u $.  $d c k p ph u $.
+    $d F c u $.  $d H c p u $.  $d M p u $.  $d R c p u $.  $d S c p u $.
+    $d ph c p u $.
     rhmply1eval.h $e |- H = ( F o. ( algSc ` ( Poly1 ` R ) ) ) $.
     rhmply1eval.r $e |- ( ph -> R e. CRing ) $.
     rhmply1eval.s $e |- ( ph -> S e. CRing ) $.
     rhmply1eval.f $e |- ( ph -> F e. ( ( Poly1 ` R ) RingHom S ) ) $.
     rhmply1eval.m $e |- ( ph -> M e. ( Base ` ( Poly1 ` R ) ) ) $.
     $( A homomorphism on univariate polynomials first maps the coefficients and
-       then evaluates at the image of the indeterminate.  (Contributed by
-       Beckett Kaplinski, 24-Nov-2026.) $)
+       then evaluates at the image of the indeterminate.  Proof prepared with
+       AI assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
+       24-Nov-2026.) $)
     rhmply1eval $p |- ( ph -> ( F ` M ) =
       ( ( ( eval1 ` S ) ` ( H o. M ) ) ` ( F ` ( var1 ` R ) ) ) ) $=
       ( vp vu cfv wcel eqid wceq fveq1d eqtrd cvv vc cpl1 cbs ccom cmpt cv1 ce1
@@ -301870,7 +301882,8 @@ $)
     rhmply1agree.m $e |- ( ph -> M e. ( Base ` ( Poly1 ` R ) ) ) $.
     $( Homomorphisms from a univariate polynomial ring take the same value at
        every polynomial if they agree on the scalars and on the indeterminate.
-       (Contributed by Beckett Kaplinski, 29-Nov-2026.) $)
+       Proof prepared with AI assistance from OpenAI Codex.  (Contributed by
+       Beckett Kaplinski, 29-Nov-2026.) $)
     rhmply1agree $p |- ( ph -> ( F ` M ) = ( G ` M ) ) $=
       ( cfv cv1 cpl1 cascl ccom eqid rhmply1eval ce1 coeq1d fveq2d eqtrd eqtr4d
       fveq12d ) AFDNZBONZENZEBPNQNZRZFRZCUANZNZNZFENAUGUHDNZDUJRZFRZUMNZNUOABCD
@@ -301878,8 +301891,7 @@ $)
   $}
 
   ${
-    $d F a $.  $d a p $.  $d a ph $.  $d M p $.  $d R a p $.  $d X a p $.
-    $d p ph $.
+    $d F a $.  $d M p $.  $d R a p $.  $d X p $.  $d ph a p $.
     ply1evlat.f $e |- F = ( p e. ( Base ` ( Poly1 ` R ) ) |->
       ( ( ( eval1 ` R ) ` p ) ` X ) ) $.
     ply1evlat.r $e |- ( ph -> R e. CRing ) $.
@@ -301887,8 +301899,8 @@ $)
     ply1evlat.m $e |- ( ph -> M e. ( Base ` ( Poly1 ` R ) ) ) $.
     $( The evaluation homomorphism fixes scalars and sends the indeterminate to
        the evaluation point.  Its value at a polynomial is the polynomial
-       evaluated at that point.  (Contributed by Beckett Kaplinski,
-       29-Nov-2026.) $)
+       evaluated at that point.  Proof prepared with AI assistance from OpenAI
+       Codex.  (Contributed by Beckett Kaplinski, 29-Nov-2026.) $)
     ply1evlat $p |- ( ph ->
       ( ( F o. ( algSc ` ( Poly1 ` R ) ) ) = ( _I |` ( Base ` R ) ) /\
         ( F ` ( var1 ` R ) ) = X /\
@@ -301909,16 +301921,15 @@ $)
   $}
 
   ${
-    $d L a $.  $d a p x $.  $d H a p x $.  $d R a p x $.  $d S a p x $.
-    $d a p ph x $.
+    $d H a p $.  $d L a $.  $d R a p $.  $d S a p $.  $d ph a p $.
     rhmply1sclco.l $e |- L = ( p e. ( Base ` ( Poly1 ` R ) ) |->
       ( H o. p ) ) $.
     rhmply1sclco.r $e |- ( ph -> R e. CRing ) $.
     rhmply1sclco.s $e |- ( ph -> S e. CRing ) $.
     rhmply1sclco.h $e |- ( ph -> H e. ( R RingHom S ) ) $.
     $( A coefficient homomorphism commutes with the scalar embeddings of the
-       two polynomial rings.  (Contributed by Beckett Kaplinski,
-       29-Nov-2026.) $)
+       two polynomial rings.  Proof prepared with AI assistance from OpenAI
+       Codex.  (Contributed by Beckett Kaplinski, 29-Nov-2026.) $)
     rhmply1sclco $p |- ( ph ->
       ( L o. ( algSc ` ( Poly1 ` R ) ) ) =
       ( ( algSc ` ( Poly1 ` S ) ) o. H ) ) $=
@@ -301933,14 +301944,14 @@ $)
   $}
 
   ${
-    $d F p $.  $d R p $.  $d T p $.  $d p ph $.
+    $d F p $.  $d R p $.  $d T p $.
     rhmply1incl.l $e |- L = ( p e. ( Base ` ( Poly1 ` ( R |`s T ) ) ) |->
       ( ( _I |` T ) o. p ) ) $.
     rhmply1incl.t $e |- ( ph -> T e. ( SubRing ` R ) ) $.
     rhmply1incl.f $e |- ( ph -> F e. ( Base ` ( Poly1 ` ( R |`s T ) ) ) ) $.
     $( Including the coefficients of a polynomial into the ambient ring leaves
-       the coefficient function unchanged.  (Contributed by Beckett Kaplinski,
-       29-Nov-2026.) $)
+       the coefficient function unchanged.  Proof prepared with AI assistance
+       from OpenAI Codex.  (Contributed by Beckett Kaplinski, 29-Nov-2026.) $)
     rhmply1incl $p |- ( ph -> ( L ` F ) = F ) $=
       ( cfv ccom co cbs cvv wceq elexd wf wcel eqid syl cid cres cv cpl1 coeq2d
       cress id crh subrginclrhm coexd fvmptd3 cn0 cmap ply1basf csubrg subrgbas
@@ -301951,15 +301962,18 @@ $)
   $}
 
   ${
-    $d a c f p q $.  $d H a c f p q $.  $d R a c f p q $.  $d S a c f p q $.
-    $d Y a c f p q $.  $d a c f p ph q $.
+    $d H a $.  $d H f $.  $d H p $.  $d H q $.  $d R a $.  $d R f $.  $d R p $.
+    $d R q $.  $d S a $.  $d S f $.  $d S p $.  $d S q $.  $d Y a $.  $d Y f $.
+    $d Y p $.  $d ph a $.  $d ph p $.  $d ph q $.  $d a p $.  $d a q $.
+    $d f p $.  $d f q $.
     rhmply1assign.r $e |- ( ph -> R e. CRing ) $.
     rhmply1assign.s $e |- ( ph -> S e. CRing ) $.
     rhmply1assign.h $e |- ( ph -> H e. ( R RingHom S ) ) $.
     rhmply1assign.y $e |- ( ph -> Y e. ( Base ` S ) ) $.
     $( A homomorphism on the scalars and a choice of image for the
        indeterminate extend to a homomorphism on the univariate polynomial
-       ring.  (Contributed by Beckett Kaplinski, 29-Nov-2026.) $)
+       ring.  Proof prepared with AI assistance from OpenAI Codex.
+       (Contributed by Beckett Kaplinski, 29-Nov-2026.) $)
     rhmply1assign $p |- ( ph -> E. f e. ( ( Poly1 ` R ) RingHom S )
       ( ( f o. ( algSc ` ( Poly1 ` R ) ) ) = H /\
         ( f ` ( var1 ` R ) ) = Y ) ) $=
@@ -301985,8 +301999,8 @@ $)
   $}
 
   ${
-    $d a p q $.  $d F a p q $.  $d J a p q $.  $d R a p q $.  $d X a p q $.
-    $d Y a p q $.  $d a p ph q $.
+    $d F p $.  $d F q $.  $d J p $.  $d R p $.  $d R q $.  $d X p $.  $d X q $.
+    $d Y p $.  $d Y q $.  $d ph p $.  $d ph q $.
     ply1substevl.r $e |- ( ph -> R e. CRing ) $.
     ply1substevl.j $e |- ( ph ->
       J e. ( ( Poly1 ` R ) RingHom ( Poly1 ` R ) ) ) $.
@@ -301996,8 +302010,9 @@ $)
     ply1substevl.f $e |- ( ph -> F e. ( Base ` ( Poly1 ` R ) ) ) $.
     ply1substevl.x $e |- ( ph -> X e. ( Base ` R ) ) $.
     $( Evaluating a substituted polynomial amounts to evaluating the original
-       polynomial at the value of the replacement polynomial.  (Contributed by
-       Beckett Kaplinski, 29-Nov-2026.) $)
+       polynomial at the value of the replacement polynomial.  Proof prepared
+       with AI assistance from OpenAI Codex.  (Contributed by Beckett
+       Kaplinski, 29-Nov-2026.) $)
     ply1substevl $p |- ( ph ->
       ( ( ( eval1 ` R ) ` ( J ` F ) ) ` X ) =
       ( ( ( eval1 ` R ) ` F ) ` ( ( ( eval1 ` R ) ` Y ) ` X ) ) ) $=
@@ -302025,8 +302040,9 @@ $)
     ply1substlin.v $e |- ( ph -> ( J ` ( var1 ` R ) ) = Y ) $.
     ply1substlin.a $e |- ( ph -> A e. ( Base ` R ) ) $.
     $( Substituting a polynomial into a monic linear factor subtracts the
-       scalar from the replacement polynomial.  (Contributed by Beckett
-       Kaplinski, 29-Nov-2026.) $)
+       scalar from the replacement polynomial.  Proof prepared with AI
+       assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
+       29-Nov-2026.) $)
     ply1substlin $p |- ( ph ->
       ( J ` ( ( var1 ` R ) ( -g ` ( Poly1 ` R ) )
         ( ( algSc ` ( Poly1 ` R ) ) ` A ) ) ) =
@@ -302041,9 +302057,7 @@ $)
 
 
   ${
-    $d c d f j p x $.  $d F c d f j p x $.  $d J c d f j p x $.
-    $d R c d f j p x $.  $d T c d f j p x $.  $d Y c d f j p x $.
-    $d c d f j p ph x $.
+    $d F j p $.  $d J j $.  $d R j p $.  $d T j p $.  $d Y j p $.  $d ph j p $.
     ply1substsubrg.r $e |- ( ph -> R e. CRing ) $.
     ply1substsubrg.t $e |- ( ph -> T e. ( SubRing ` R ) ) $.
     ply1substsubrg.j $e |- ( ph ->
@@ -302055,7 +302069,8 @@ $)
     ply1substsubrg.y $e |- ( ph -> Y e. ( Base ` ( Poly1 ` ( R |`s T ) ) ) ) $.
     $( Substituting one polynomial over a subring into another preserves the
        subring of coefficients, even when the substitution is carried out over
-       the ambient ring.  (Contributed by Beckett Kaplinski, 29-Nov-2026.) $)
+       the ambient ring.  Proof prepared with AI assistance from OpenAI Codex.
+       (Contributed by Beckett Kaplinski, 29-Nov-2026.) $)
     ply1substsubrg $p |- ( ph ->
       ( J ` F ) e. ( Base ` ( Poly1 ` ( R |`s T ) ) ) ) $=
       ( vp cfv ccom wceq wcel adantr eqtrd vj cv cress co cpl1 cascl cv1 wa cbs
@@ -302082,13 +302097,13 @@ $)
   $}
 
   ${
-    $d N p $.  $d R p $.  $d T p $.  $d p ph $.
+    $d N p $.  $d R p $.  $d T p $.  $d ph p $.
     ply1varpwsubrg.r $e |- ( ph -> R e. CRing ) $.
     ply1varpwsubrg.t $e |- ( ph -> T e. ( SubRing ` R ) ) $.
     ply1varpwsubrg.n $e |- ( ph -> N e. NN0 ) $.
     $( The power of the ambient indeterminate is a polynomial over a
-       coefficient subring.  (Contributed by Beckett Kaplinski,
-       29-Nov-2026.) $)
+       coefficient subring.  Proof prepared with AI assistance from OpenAI
+       Codex.  (Contributed by Beckett Kaplinski, 29-Nov-2026.) $)
     ply1varpwsubrg $p |- ( ph -> ( N
       ( .g ` ( mulGrp ` ( Poly1 ` R ) ) ) ( var1 ` R ) )
         e. ( Base ` ( Poly1 ` ( R |`s T ) ) ) ) $=
@@ -302106,51 +302121,16 @@ $)
 
 
   ${
-    $d a c d f j p ph q x y $.  $d F a c d f j p q x y $.
-    $d N a c d f j p q x y $.  $d R a c d f j p q x y $.
-    $d T a c d f j p q x y $.
-    ply1subspwsubrg.r $e |- ( ph -> R e. CRing ) $.
-    ply1subspwsubrg.t $e |- ( ph -> T e. ( SubRing ` R ) ) $.
-    ply1subspwsubrg.f $e |- ( ph ->
-      F e. ( Base ` ( Poly1 ` ( R |`s T ) ) ) ) $.
-    ply1subspwsubrg.n $e |- ( ph -> N e. NN0 ) $.
-    $( A univariate polynomial composed with a power of its indeterminate
-       preserves its coefficient subring.  At each point of the ambient ring
-       its value is the original polynomial evaluated at the corresponding
-       power.  (Contributed by Beckett Kaplinski, 29-Nov-2026.) $)
-    ply1subspwsubrg $p |- ( ph -> E. f e. ( Base ` ( Poly1 ` ( R |`s T ) ) )
-      A. x e. ( Base ` R ) ( ( ( eval1 ` R ) ` f ) ` x ) =
-      ( ( ( eval1 ` R ) ` F ) ` ( N ( .g ` ( mulGrp ` R ) ) x ) ) ) $=
-      ( vp cv cfv wceq co wa wcel eqid adantr vj cpl1 ccom cv1 cmgp cmg ce1 cbs
-      cascl wral cress wrex crh ply1crng syl ply1sclhom crg crngringd ply1moncl
-      ccrg cn0 syl2anc rhmply1assign fveq2d fveq1d eqeq1d ralbidv csubrg adantl
-      id simpl simpld simprd ply1varpwsubrg ply1substsubrg cid cres rhmply1incl
-      cmpt eqcomd subrginclrhm rhmply1 rhmf ffvelcdmd ply1substevl evl1varpwval
-      simpr wf eqeltrd eqtrd ralrimiva rspcedvdw rexlimddv ) AUAMZCUBNZUINZUCWP
-      OZCUDNZWNNGWRWOUENZUFNZPZOZQZBMZEMZCUGNZNZNZGXDCUENZUFNZPZFXFNZNZOZBCUHNZ
-      UJZECDUKPZUBNZUHNZULUAWOWOUMPZACWOUAWPXAHACUTRZWOUTRHWOCWOSZUNUOACHUPACUQ
-      RGVARZXAWOUHNZRACHURKYDGWOCWTWSWRYBWRSZWSSZWTSZYDSZUSVBVCAWNXTRZXCQZQZXPX
-      DFWNNZXFNZNZXMOZBXOUJEYLXSXEYLOZXNYOBXOYPXHYNXMYPXDXGYMYPXEYLXFYPVJVDVEVF
-      VGYKCDFWNXAAYAYJHTZADCVHNRYJITYJYIAYIXCVKVIZYKWQXBYJXCAYIXCWGVIZVLZYKWQXB
-      YSVMZAFXSRYJJTAXAXSRYJACDGHIKVNTVOYKYOBXOYKXDXORZQZYNXDXAXFNNZXLNXMUUCCFW
-      NXDXAYKYAUUBYQTZYKYIUUBYRTYKWQUUBYTTYKXBUUBUUATYKFYDRZUUBAUUFYJAFFLXSVPDV
-      QZLMUCVSZNZYDAUUIFACDFUUHLUUHSZIJVRVTAXSYDFUUHAUUHXRWOUMPRXSYDUUHWHAXSXRW
-      OXQCUUHUUGLXRSYBXSSZUUJACDIWAWBXSYDXRWOUUHUUKYHWCUOJWDWITTYKUUBWGZWEUUCUU
-      DXKXLUUCXOXDXFCXJWTWSXIGWOWRXFSYBYFYEXOSYGUUEYKYCUUBAYCYJKTTUULXISXJSWFVD
-      WJWKWLWM $.
-  $}
-
-  ${
-    $d H c k p u x y $.  $d M c k p u x y $.  $d R c k p u x y $.
-    $d S c k p u x y $.  $d X c k p u x y $.  $d c k p ph u x y $.
+    $d H c $.  $d M p $.  $d R c p $.  $d X c p $.  $d ph c p $.
     rhmply1fvevl.r $e |- ( ph -> R e. CRing ) $.
     rhmply1fvevl.s $e |- ( ph -> S e. CRing ) $.
     rhmply1fvevl.h $e |- ( ph -> H e. ( R RingHom S ) ) $.
     rhmply1fvevl.m $e |- ( ph -> M e. ( Base ` ( Poly1 ` R ) ) ) $.
     rhmply1fvevl.x $e |- ( ph -> X e. ( Base ` R ) ) $.
     $( Applying a ring homomorphism to a polynomial evaluation is the same as
-       evaluating the transported polynomial at the image of the point.
-       (Contributed by Beckett Kaplinski, 29-Nov-2026.) $)
+       evaluating the transported polynomial at the image of the point.  Proof
+       prepared with AI assistance from OpenAI Codex.  (Contributed by Beckett
+       Kaplinski, 29-Nov-2026.) $)
     rhmply1fvevl $p |- ( ph ->
       ( H ` ( ( ( eval1 ` R ) ` M ) ` X ) ) =
       ( ( ( eval1 ` S ) ` ( H o. M ) ) ` ( H ` X ) ) ) $=
@@ -302180,21 +302160,21 @@ $)
     rhmply1fv.h $e |- ( ph -> H e. _V ) $.
     rhmply1fv.m $e |- ( ph -> M e. ( Base ` ( Poly1 ` R ) ) ) $.
     $( The value of a coefficient map at a polynomial is the composition of
-       that polynomial with the coefficient map on the left.  (Contributed by
-       Beckett Kaplinski, 1-Dec-2026.) $)
+       that polynomial with the coefficient map on the left.  Proof prepared
+       with AI assistance from OpenAI Codex.  (Contributed by Beckett
+       Kaplinski, 1-Dec-2026.) $)
     rhmply1fv $p |- ( ph -> ( J ` M ) = ( H o. M ) ) $=
       ( cv ccom cpl1 cfv cbs cvv wceq id coeq2d elexd coexd fvmptd3 ) AFECFJZKC
       EKBLMNMZDOGUBEPZUBECUDQRIACEOOHAEUCISTUA $.
   $}
 
   ${
-    $d p q x $.  $d H p q x $.  $d R p q x $.  $d S p q x $.  $d J q x $.
-    $d p ph q x $.
+    $d H p q x $.  $d J q x $.  $d R p q x $.  $d S p q x $.  $d ph p q x $.
     rhmply1rim.j $e |- J = ( p e. ( Base ` ( Poly1 ` R ) ) |-> ( H o. p ) ) $.
     rhmply1rim.h $e |- ( ph -> H e. ( R RingIso S ) ) $.
     $( An isomorphism of coefficient rings induces an isomorphism of their
-       univariate polynomial rings.  (Contributed by Beckett Kaplinski,
-       1-Dec-2026.) $)
+       univariate polynomial rings.  Proof prepared with AI assistance from
+       OpenAI Codex.  (Contributed by Beckett Kaplinski, 1-Dec-2026.) $)
     rhmply1rim $p |- ( ph -> J e.
       ( ( Poly1 ` R ) RingIso ( Poly1 ` S ) ) ) $=
       ( vq cfv crh co wcel eqid syl ccom wf adantr eqtrd wceq cpl1 cbs wf1o crs
@@ -302222,8 +302202,10 @@ $)
 
 
   ${
-    $d B p t x $.  $d D p t x $.  $d F t x $.  $d H p t x $.  $d I p t x $.
-    $d P p t x $.  $d R p t x $.  $d T p t x $.  $d Z p t x $.  $d p ph t x $.
+    $d B p x $.  $d D t x $.  $d F x $.  $d H p $.  $d H t $.  $d H x $.
+    $d I p $.  $d I t $.  $d I x $.  $d P p $.  $d P t $.  $d P x $.  $d R p $.
+    $d R t $.  $d R x $.  $d T p $.  $d Z p $.  $d Z t $.  $d Z x $.
+    $d ph p $.  $d ph t $.  $d ph x $.
     ply1linprodpmcoef.p $e |- P = ( Poly1 ` R ) $.
     ply1linprodpmcoef.b $e |- B = ( Base ` P ) $.
     ply1linprodpmcoef.f $e |- F = ( p e. B |-> ( H o. p ) ) $.
@@ -302237,8 +302219,9 @@ $)
     ply1linprodpmcoef.t $e |- T = ( ( mulGrp ` P ) gsum ( x e. I |->
       ( ( var1 ` R ) ( -g ` P ) ( ( algSc ` P ) ` ( Z ` x ) ) ) ) ) $.
     $( A ring endomorphism that permutes the roots in a product of monic linear
-       factors fixes the coefficients of the product.  (Contributed by Beckett
-       Kaplinski, 23-Nov-2026.) $)
+       factors fixes the coefficients of the product.  Proof prepared with AI
+       assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
+       23-Nov-2026.) $)
     ply1linprodpmcoef $p |- ( ph -> ( H o. ( coe1 ` T ) ) = ( coe1 ` T ) ) $=
       ( vt cfv cco1 ccom cmgp cv1 cascl csg cmpt cgsu wceq a1i eqid mgpbas ccrg
       cv co wcel ccmn ply1crng syl crngmgp cgrp crnggrpd adantr crngringd vr1cl
@@ -378858,8 +378841,8 @@ $)
   $}
 
   ${
-    $d F p x $.  $d H p x $.  $d J x $.  $d P p x $.  $d Q p x $.  $d R p x $.
-    $d S p x $.  $d p ph x $.
+    $d F p $.  $d F x $.  $d H p $.  $d J x $.  $d P p $.  $d R p $.  $d R x $.
+    $d S p $.  $d S x $.  $d ph p $.  $d ph x $.
     rhmply1deg.p $e |- P = ( Poly1 ` R ) $.
     rhmply1deg.q $e |- Q = ( Poly1 ` S ) $.
     rhmply1deg.j $e |- J = ( p e. ( Base ` P ) |-> ( H o. p ) ) $.
@@ -378867,8 +378850,9 @@ $)
     rhmply1deg.i $e |- ( ph -> H : ( Base ` R ) -1-1-> ( Base ` S ) ) $.
     rhmply1deg.f $e |- ( ph -> F e. ( Base ` P ) ) $.
     $( An injective coefficient homomorphism preserves the degree of a
-       univariate polynomial, including the zero polynomial.  (Contributed by
-       Beckett Kaplinski, 23-Nov-2026.) $)
+       univariate polynomial, including the zero polynomial.  Proof prepared
+       with AI assistance from OpenAI Codex.  (Contributed by Beckett
+       Kaplinski, 23-Nov-2026.) $)
     rhmply1deg $p |- ( ph -> ( ( deg1 ` S ) ` ( J ` F ) ) =
       ( ( deg1 ` R ) ` F ) ) $=
       ( cfv cvv wcel cn0 wceq vx cco1 c0g csupp cxr clt csup cdg1 csn cdif crab
@@ -380301,7 +380285,7 @@ $)
   $}
 
   ${
-    $d x y M $.  $d x P $.  $d x y R $.  $d x y U $.
+    $d M x y $.  $d P x $.  $d R x y $.  $d U x y $.
     mon1psubm.p $e |- P = ( Poly1 ` R ) $.
     mon1psubm.m $e |- M = ( Monic1p ` R ) $.
     mon1psubm.u $e |- U = ( mulGrp ` P ) $.
@@ -380332,15 +380316,15 @@ $)
   $}
 
   ${
-    $d H p $.  $d F p $.  $d S p $.  $d R p $.  $d p ph $.
+    $d F p $.  $d H p $.  $d R p $.  $d S p $.  $d ph p $.
     rhmply1monic.j $e |- J = ( p e. ( Base ` ( Poly1 ` R ) )
       |-> ( H o. p ) ) $.
     rhmply1monic.h $e |- ( ph -> H e. ( R RingHom S ) ) $.
     rhmply1monic.i $e |- ( ph -> H : ( Base ` R ) -1-1-> ( Base ` S ) ) $.
     rhmply1monic.m $e |- ( ph -> F e. ( Monic1p ` R ) ) $.
     $( Mapping coefficients along an injective ring homomorphism sends a monic
-       polynomial to a monic polynomial.  (Contributed by Beckett Kaplinski,
-       24-Nov-2026.) $)
+       polynomial to a monic polynomial.  Proof prepared with AI assistance
+       from OpenAI Codex.  (Contributed by Beckett Kaplinski, 24-Nov-2026.) $)
     rhmply1monic $p |- ( ph -> ( J ` F ) e. ( Monic1p ` S ) ) $=
       ( cfv cpl1 cbs wcel wceq eqid syl cn0 eqtrd c0g wne cdg1 cco1 cur w3a crh
       cmn1 co wf rhmply1 mon1pcl ffvelcdmd rhmply1deg rhmrcl1 mon1pn0 deg1nn0cl
@@ -394424,7 +394408,7 @@ $)
     VHVIVJVKWDWFWPVLVPRWCXFEQWBAVMVNVQRVOVKVRWDWKWDWIXCVSVTVQWA $.
 
   ${
-    $d x G $.  $d x N $.  $d x O $.
+    $d G x $.  $d N x $.  $d O x $.
     proot1ex.g $e |- G = ( ( mulGrp ` CCfld ) |`s ( CC \ { 0 } ) ) $.
     proot1ex.o $e |- O = ( od ` G ) $.
     $( The complex field has primitive ` N ` -th roots of unity for all ` N ` .
@@ -523051,12 +523035,12 @@ $)
   $}
 
   ${
-    $d A x y z $.  $d B y z $.  $d C x z $.  $d D y z $.  $d x y z $.
-    $d ph x y z $.
+    $d A y $.  $d B y $.  $d C x $.  $d D y $.  $d ph x y $.
     iunrnmpt.1 $e |- ( y = B -> C = D ) $.
     iunrnmpt.2 $e |- ( ( ph /\ x e. A ) -> B e. V ) $.
     $( An indexed union over the range of a mapping can be re-indexed over its
-       domain.  (Contributed by Beckett Kaplinski, 30-Nov-2026.) $)
+       domain.  Proof prepared with AI assistance from OpenAI Codex.
+       (Contributed by Beckett Kaplinski, 30-Nov-2026.) $)
     iunrnmpt $p |- ( ph ->
       U_ y e. ran ( x e. A |-> B ) C = U_ x e. A D ) $=
       ( cmpt crn ciun iunrnmptss wss wral cv wcel wa eqid elrnmpt1d ssiun2s syl
@@ -527952,13 +527936,14 @@ $)
   $}
 
   ${
-    $d F t z $.  $d I t z $.  $d X t z $.  $d ph t z $.  $d t z $.
+    $d F t z $.  $d I t z $.  $d X t z $.  $d ph t z $.
     indsnpm.i $e |- ( ph -> I e. _V ) $.
     indsnpm.f $e |- ( ph -> F : I -1-1-onto-> I ) $.
     indsnpm.x $e |- ( ph -> X e. I ) $.
     $( Taking the indicator of a singleton commutes with permuting its ambient
-       set, with the image singleton pulled back by the permutation.
-       (Contributed by Beckett Kaplinski, 23-Nov-2026.) $)
+       set, with the image singleton pulled back by the permutation.  Proof
+       prepared with AI assistance from OpenAI Codex.  (Contributed by Beckett
+       Kaplinski, 23-Nov-2026.) $)
     indsnpm $p |- ( ph -> ( ( ( _Ind ` I ) ` { ( F ` X ) } ) o. F )
                           = ( ( _Ind ` I ) ` { X } ) ) $=
       ( vt vz cfv cc0 c1 cvv wcel wf syl2anc wceq cif adantr ifbid csn cind cpr
@@ -533729,8 +533714,7 @@ $)
   $}
 
   ${
-    $d .+ x $.  $d C x $.  $d D x $.  $d I x $.  $d J x $.  $d K x $.
-    $d S x $.  $d V x $.  $d ph x $.
+    $d C x $.  $d D x $.  $d I x $.  $d J x $.  $d K x $.  $d ph x $.
     cyc3sq.c $e |- C = ( toCyc ` D ) $.
     cyc3sq.s $e |- S = ( SymGrp ` D ) $.
     cyc3sq.p $e |- .+ = ( +g ` S ) $.
@@ -533742,7 +533726,8 @@ $)
     cyc3sq.2 $e |- ( ph -> J =/= K ) $.
     cyc3sq.3 $e |- ( ph -> K =/= I ) $.
     $( The square of a three-cycle is the cycle in the reverse direction.
-       (Contributed by Beckett Kaplinski, 23-Nov-2026.) $)
+       Proof prepared with AI assistance from OpenAI Codex.  (Contributed by
+       Beckett Kaplinski, 23-Nov-2026.) $)
     cyc3sq $p |- ( ph -> ( ( C ` <" I J K "> ) .+ ( C ` <" I J K "> ) )
                        = ( C ` <" I K J "> ) ) $=
       ( adantr vx cs3 cfv co ccom cbs wcel wceq cycpm3cl eqid symgov syl2anc wf
@@ -534454,8 +534439,8 @@ $)
   $}
 
   ${
-    $d A w x $.  $d C w x $.  $d D w x $.  $d H w x $.  $d M w x $.
-    $d N w x $.  $d S w x $.  $d ph w x $.
+    $d A w x $.  $d C w $.  $d D w $.  $d H w x $.  $d N w $.  $d S w $.
+    $d ph w x $.
     cyc3subg.c $e |- C = ( M " ( `' # " { 3 } ) ) $.
     cyc3subg.a $e |- A = ( pmEven ` D ) $.
     cyc3subg.s $e |- S = ( SymGrp ` D ) $.
@@ -534465,8 +534450,8 @@ $)
     cyc3subg.h $e |- ( ph -> H e. ( SubGrp ` S ) ) $.
     cyc3subg.1 $e |- ( ph -> C C_ H ) $.
     $( Any subgroup of the finite symmetric group containing all three-cycles
-       contains the alternating group.  (Contributed by Beckett Kaplinski,
-       23-Nov-2026.) $)
+       contains the alternating group.  Proof prepared with AI assistance from
+       OpenAI Codex.  (Contributed by Beckett Kaplinski, 23-Nov-2026.) $)
     cyc3subg $p |- ( ph -> A C_ H ) $=
       ( vw wcel wa adantr vx cv cgsu co wceq cword wrex cfn wi cyc3genpm biimpd
       syl imp simprr csubmnd cfv csubg subgsubm sswrd simprl sseldd gsumwsubmcl
@@ -534477,9 +534462,8 @@ $)
   $}
 
   ${
-    $d A p q $.  $d C p q $.  $d D p q $.  $d G p q $.  $d H p q $.
-    $d M p q $.  $d N p q $.  $d S p q $.  $d T p q $.  $d .+ p q $.
-    $d .- p q $.  $d p ph q $.
+    $d .+ p $.  $d .- p $.  $d A p $.  $d C p q $.  $d D p $.  $d H p q $.
+    $d M p $.  $d S p $.  $d T p $.  $d ph p q $.
     cyc3nsg.c $e |- C = ( M " ( `' # " { 3 } ) ) $.
     cyc3nsg.a $e |- A = ( pmEven ` D ) $.
     cyc3nsg.s $e |- S = ( SymGrp ` D ) $.
@@ -534494,8 +534478,9 @@ $)
     cyc3nsg.t $e |- ( ph -> T e. C ) $.
     cyc3nsg.1 $e |- ( ph -> T e. H ) $.
     $( A normal subgroup of the alternating group on at least five points that
-       contains a three-cycle is the whole alternating group.  (Contributed by
-       Beckett Kaplinski, 23-Nov-2026.) $)
+       contains a three-cycle is the whole alternating group.  Proof prepared
+       with AI assistance from OpenAI Codex.  (Contributed by Beckett
+       Kaplinski, 23-Nov-2026.) $)
     cyc3nsg $p |- ( ph -> H = A ) $=
       ( vq vp csubg cfv wcel wss wa cnsg nsgsubg syl wb evpmsubg subsubg biimpd
       cfn mpd simprd simpld cv co wceq c5 cle wbr adantr simpr cyc3conja simprr
@@ -534515,8 +534500,7 @@ $)
   $}
 
   ${
-    $d B p $.  $d F p $.  $d Q p $.  $d ph p $.  $d .+ p $.  $d .- p $.
-    $d G p $.  $d H p $.
+    $d F p $.  $d H p $.  $d Q p $.  $d ph p $.
     ghmablconjsq.b $e |- B = ( Base ` G ) $.
     ghmablconjsq.p $e |- .+ = ( +g ` G ) $.
     ghmablconjsq.m $e |- .- = ( -g ` G ) $.
@@ -534526,8 +534510,8 @@ $)
     ghmablconjsq.c $e |- ( ph ->
       E. p e. B ( Q .+ Q ) = ( ( p .+ Q ) .- p ) ) $.
     $( An element conjugate to its square lies in the kernel of every
-       homomorphism to an abelian group.  (Contributed by Beckett Kaplinski,
-       23-Nov-2026.) $)
+       homomorphism to an abelian group.  Proof prepared with AI assistance
+       from OpenAI Codex.  (Contributed by Beckett Kaplinski, 23-Nov-2026.) $)
     ghmablconjsq $p |- ( ph -> ( F ` Q ) = ( 0g ` H ) ) $=
       ( co wceq cfv wcel cv c0g wa cplusg csg cgrp cbs cghm ghmgrp2 adantr eqid
       syl wf ghmf ffvelcdmd grppncan syl3anc ghmlin simprr fveq2d ghmgrp1 grpcl
@@ -534545,9 +534529,8 @@ $)
   $}
 
   ${
-    $d .+ i j k p $.  $d .- i j k p $.  $d A i j k p $.  $d C i j k p $.
-    $d D i j k p $.  $d F i j k p $.  $d G i j k p $.  $d H i j k p $.
-    $d M i j k p $.  $d N i j k p $.  $d S i j k p $.  $d i j k p ph $.
+    $d .+ p $.  $d .- p $.  $d A i j k p $.  $d D i j k p $.  $d F i j k p $.
+    $d G p $.  $d H i j k p $.  $d M p $.  $d S p $.  $d ph i j k p $.
     altgablker.c $e |- C = ( M " ( `' # " { 3 } ) ) $.
     altgablker.a $e |- A = ( pmEven ` D ) $.
     altgablker.s $e |- S = ( SymGrp ` D ) $.
@@ -534561,8 +534544,9 @@ $)
     altgablker.f $e |- ( ph -> F e. ( G GrpHom H ) ) $.
     altgablker.h $e |- ( ph -> H e. Abel ) $.
     $( Every homomorphism from the alternating group on at least five points to
-       an abelian group has the whole alternating group as its kernel.
-       (Contributed by Beckett Kaplinski, 23-Nov-2026.) $)
+       an abelian group has the whole alternating group as its kernel.  Proof
+       prepared with AI assistance from OpenAI Codex.  (Contributed by Beckett
+       Kaplinski, 23-Nov-2026.) $)
     altgablker $p |- ( ph -> ( `' F " { ( 0g ` H ) } ) = A ) $=
       ( vi vj vk vp cv wne w3a wrex ccnv c0g cfv csn cima wceq cvv c3 chash cle
       wcel wbr cfn elex syl cr 3re a1i cn0 hashcl eqeltrd nn0re c5 5re clt 3lt5
@@ -534597,40 +534581,15 @@ $)
       YJVGYKWFWFUWBUUGUVDGYLVGYNYOYPYQYR $.
   $}
 
-  ${
-    $d A i j k $.  $d D i j k $.  $d N i j k $.  $d S i j k $.  $d i j k ph $.
-    altgntr.a $e |- A = ( pmEven ` D ) $.
-    altgntr.s $e |- S = ( SymGrp ` D ) $.
-    altgntr.n $e |- N = ( # ` D ) $.
-    altgntr.d $e |- ( ph -> D e. Fin ) $.
-    altgntr.3 $e |- ( ph -> 3 <_ N ) $.
-    $( The alternating group on a finite set of at least three points contains
-       a nonidentity permutation.  (Contributed by Beckett Kaplinski,
-       23-Nov-2026.) $)
-    altgntr $p |- ( ph -> -. A C_ { ( 0g ` S ) } ) $=
-      ( vi vj vk cfv cvv wcel c3 syl wceq adantr cv wne w3a wrex c0g csn wss wn
-      chash cle wbr cfn elex a1i breq2d hashge3el3dif syl2anc wa cs3 ctocyc cid
-      mpbid cres simpr ccnv cima cyc3evpm simpr1 simpr2 simpr3 necomd cycpm3cl2
-      eqid sseldd elsni symgid eqtr4d fveq1d cyc3fv1 fvresi 3eqtr3d df-ne sylib
-      eqcomd pm2.65da ex rexlimdvvva mpd ) AKUAZLUAZUBZWIMUAZUBZWJWLUBZUCZMCUDL
-      CUDKCUDZBDUENZUFZUGZUHZACOPZQCUINZUJUKZWPACULPZXAICULUMRZAQEUJUKXCJAEXBQU
-      JEXBSAHUNUOVBKLMCOUPUQAWOWTKLMCCCAWICPZWJCPZWLCPZUCZURZWOWTXJWOURZWSWIWJS
-      ZXKWSURZWJWIXMWIWIWJWLUSCUTNZNZNZWIVACVCZNZWJWIXMWIXOXQXMXOWQXQXMXOWRPXOW
-      QSXMBWRXOXKWSVDXKXOBPWSXKXNUIVEQUFVFVFZBXOXJXSBUGZWOAXTXIAXDXTIBXSCXSVMFV
-      GRTTXKXNCDWIWJWLOXNVMZGXJXAWOAXAXIXETTZXJXFWOAXFXGXHVHTZXJXGWOAXFXGXHVITZ
-      XJXHWOAXFXGXHVJTZXJWKWMWNVHZXJWKWMWNVJZXKWIWLXJWKWMWNVIVKZVLVNTVNXOWQVORX
-      KXQWQSZWSXJYIWOAYIXIAXAYIXECDOGVPRTTTVQVRXKXPWJSWSXKXNCDWIWJWLOYAGYBYCYDY
-      EYFYGYHVSTXKXRWISZWSXKXFYJYCCWIVTRTWAWDXMWKXLUHXKWKWSYFTWIWJWBWCWEWFWGWH
-      $.
-  $}
 
   ${
-    $d D f $.  $d I f $.  $d J f $.  $d f ph $.
+    $d D f $.  $d I f $.  $d J f $.
     symgpoint.d $e |- ( ph -> D e. _V ) $.
     symgpoint.i $e |- ( ph -> I e. D ) $.
     symgpoint.j $e |- ( ph -> J e. D ) $.
-    $( The symmetric group acts transitively on its underlying set.
-       (Contributed by Beckett Kaplinski, 1-Dec-2026.) $)
+    $( The symmetric group acts transitively on its underlying set.  Proof
+       prepared with AI assistance from OpenAI Codex.  (Contributed by Beckett
+       Kaplinski, 1-Dec-2026.) $)
     symgpoint $p |- ( ph -> E. f e. ( Base ` ( SymGrp ` D ) )
       ( f ` I ) = J ) $=
       ( wceq cfv wa id fveq1d eqeq1d cvv wcel adantr eqid syl simpr cv cbs wrex
@@ -534644,12 +534603,13 @@ $)
 
 
   ${
-    $d D f j k p u w $.  $d X f j k p u w $.  $d f j k p ph u w $.
+    $d D f j k $.  $d X f j k $.  $d ph j k $.
     evpmmove.d $e |- ( ph -> D e. Fin ) $.
     evpmmove.3 $e |- ( ph -> 3 <_ ( # ` D ) ) $.
     evpmmove.x $e |- ( ph -> X e. D ) $.
     $( On a finite set of at least three points, some even permutation moves
-       any given point.  (Contributed by Beckett Kaplinski, 1-Dec-2026.) $)
+       any given point.  Proof prepared with AI assistance from OpenAI Codex.
+       (Contributed by Beckett Kaplinski, 1-Dec-2026.) $)
     evpmmove $p |- ( ph -> E. f e. ( pmEven ` D ) ( f ` X ) =/= X ) $=
       ( vj vk wne cfv cvv wcel cle cfn syl c3 a1i wa adantr csn cdif wrex cevpm
       cv c2 chash wbr diffi elexd c1 cmin co cr 3re cn0 hashcl nn0red 1re mpbid
@@ -538887,8 +538847,8 @@ $)
     drngrhmrnsdrg.s $e |- ( ph -> S e. DivRing ) $.
     drngrhmrnsdrg.h $e |- ( ph -> H e. ( R RingHom S ) ) $.
     $( The range of a homomorphism between division rings is a
-       sub-division-ring of its target.  (Contributed by Beckett Kaplinski,
-       29-Nov-2026.) $)
+       sub-division-ring of its target.  Proof prepared with AI assistance from
+       OpenAI Codex.  (Contributed by Beckett Kaplinski, 29-Nov-2026.) $)
     drngrhmrnsdrg $p |- ( ph -> ran H e. ( SubDRing ` S ) ) $=
       ( cdr wcel crn csubrg cfv cress co syl eqid cur wne cbs syl2anc csdrg crh
       rnrhmsubrg c0g csn wceq rhm1 wfn rhmf ffnd crg drngring ringidcl fnfvelrn
@@ -538904,8 +538864,9 @@ $)
     drngrhmimasdrg.h $e |- ( ph -> H e. ( R RingHom S ) ) $.
     drngrhmimasdrg.s $e |- ( ph -> S e. DivRing ) $.
     $( The image of a sub-division-ring under a ring homomorphism into a
-       division ring is a sub-division-ring of the target.  (Contributed by
-       Beckett Kaplinski, 29-Nov-2026.) $)
+       division ring is a sub-division-ring of the target.  Proof prepared with
+       AI assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
+       29-Nov-2026.) $)
     drngrhmimasdrg $p |- ( ph -> ( H " T ) e. ( SubDRing ` S ) ) $=
       ( cima cres crn csdrg cfv wceq df-ima a1i co wcel syl crh cdr eqid csubrg
       cress sdrgdrng sdrgsubrg resrhm syl2anc drngrhmrnsdrg eqeltrd ) AEDIZEDJZ
@@ -539090,34 +539051,14 @@ $)
   $}
 
   ${
-    rimrlreg.r $e |- ( ph -> R e. IDomn ) $.
-    rimrlreg.s $e |- ( ph -> S e. IDomn ) $.
-    rimrlreg.j $e |- ( ph -> J e. ( R RingIso S ) ) $.
-    rimrlreg.x $e |- ( ph -> X e. ( RLReg ` R ) ) $.
-    $( A ring isomorphism between integral domains maps allowable denominators
-       to allowable denominators.  (Contributed by Beckett Kaplinski,
-       23-Nov-2026.) $)
-    rimrlreg $p |- ( ph -> ( J ` X ) e. ( RLReg ` S ) ) $=
-      ( cdomn wcel cfv cbs c0g crlreg idomdomd syl eqid wceq wn wne crh co rhmf
-      wf crs rimrhm wss rrgss a1i sseldd ffvelcdmd domnnzr rrgnz nelneq syl2anc
-      cnzr wf1 wa wb rimf1o f1of1 idomringd ringgrpd grpidcld jca f1fveq mtbird
-      wf1o rhm0 eqeq2d mtbid df-ne sylibr domnrrg syl3anc ) ACJKEDLZCMLZKVQCNLZ
-      UAZVQCOLZKACGPABMLZVREDADBCUBUCKZWBVRDUEADBCUFUCKZWCHBCDUGQZWBVRBCDWBRZVR
-      RZUDQABOLZWBEWHWBUHAWBBWHWHRZWFUIUJIUKZULAVQVSSZTVTAVQBNLZDLZSZWKAWNEWLSZ
-      AEWHKWLWHKTZWOTIABUQKZWPABJKWQABFPBUMQBWHWLWIWLRZUNQEWLWHUOUPAWBVRDURZEWB
-      KZWLWBKZUSWNWOUTAWBVRDVIZWSAWDXBHWBVRBCDWFWGVAQWBVRDVBQAWTXAWJAWBBWLWFWRA
-      BABFVCVDVEVFWBVREWLDVGUPVHAWMVSVQAWCWMVSSWEBCDWLVSWRVSRZVJQVKVLVQVSVMVNVR
-      CWAVQVSWGWARXCVOVP $.
-  $}
-
-  ${
     rhmrlreg.r $e |- ( ph -> R e. IDomn ) $.
     rhmrlreg.s $e |- ( ph -> S e. IDomn ) $.
     rhmrlreg.j $e |- ( ph -> J e. ( R RingHom S ) ) $.
     rhmrlreg.i $e |- ( ph -> J : ( Base ` R ) -1-1-> ( Base ` S ) ) $.
     rhmrlreg.x $e |- ( ph -> X e. ( RLReg ` R ) ) $.
     $( An injective homomorphism of integral domains preserves allowable
-       denominators.  (Contributed by Beckett Kaplinski, 3-Dec-2026.) $)
+       denominators.  Proof prepared with AI assistance from OpenAI Codex.
+       (Contributed by Beckett Kaplinski, 3-Dec-2026.) $)
     rhmrlreg $p |- ( ph -> ( J ` X ) e. ( RLReg ` S ) ) $=
       ( cdomn wcel cfv cbs c0g crlreg eqid syl wceq wn wne idomdomd crh co rhmf
       wf wss rrgss a1i sseldd ffvelcdmd cnzr domnnzr rrgnz nelneq syl2anc wa wb
@@ -539131,32 +539072,18 @@ $)
   $}
 
   ${
-    rimfracerl.r $e |- ( ph -> R e. IDomn ) $.
-    rimfracerl.s $e |- ( ph -> S e. IDomn ) $.
-    rimfracerl.j $e |- ( ph -> J e. ( R RingIso S ) ) $.
-    rimfracerl.e $e |- ( ph -> E e. ( Base ` R ) ) $.
-    rimfracerl.f $e |- ( ph -> F e. ( RLReg ` R ) ) $.
-    rimfracerl.g $e |- ( ph -> G e. ( Base ` R ) ) $.
-    rimfracerl.h $e |- ( ph -> H e. ( RLReg ` R ) ) $.
-    $( A ring isomorphism between integral domains preserves and reflects
-       equivalence of fraction representatives.  Compare ~ fracerl .
-       (Contributed by Beckett Kaplinski, 23-Nov-2026.) $)
-    rimfracerl $p |- ( ph ->
-      ( <. E , F >. ( R ~RL ( RLReg ` R ) ) <. G , H >. <->
-        <. ( J ` E ) , ( J ` F ) >. ( S ~RL ( RLReg ` S ) )
-        <. ( J ` G ) , ( J ` H ) >. ) ) $=
-      ( cfv co wceq eqid wcel cop crlreg cerl wbr cbs idomcringd fracerl wf1 wa
-      cmulr wb wf1o crs rimf1o syl f1of1 idomringd wss rrgss a1i sseldd ringcld
-      jca f1fveq syl2anc rimrhm rhmmul syl3anc eqeq12d bitr3d wf rhmf ffvelcdmd
-      crh rimrlreg bicomd 3bitrd ) ADEUAFGUABBUBPZUCQZUDDGBUJPZQZFEVTQZRZDHPZGH
-      PZCUJPZQZFHPZEHPZWFQZRZWDWIUAWHWEUACCUBPUCQZUDZABUEPZVSBVTDEFGWNSZVTSZVSS
-      ABIUFLNMOUGAWAHPZWBHPZRZWCWKAWNCUEPZHUHZWAWNTZWBWNTZUIWSWCUKAWNWTHULZXAAH
-      BCUMQTZXDKWNWTBCHWOWTSZUNUOWNWTHUPUOAXBXCAWNBVTDGWOWPABIUQZLAVRWNGVRWNURA
-      WNBVRVRSWOUSUTZOVAZVBAWNBVTFEWOWPXGNAVRWNEXHMVAZVBVCWNWTWAWBHVDVEAWQWGWRW
-      JAHBCVNQTZDWNTGWNTWQWGRAXEXKKBCHVFUOZLXIDGBCVTWFHWNWOWPWFSZVGVHAXKFWNTEWN
-      TWRWJRXLNXJFEBCVTWFHWNWOWPXMVGVHVIVJAWMWKAWTWLCWFWDWIWHWEXFXMWLSACJUFAWNW
-      TDHAXKWNWTHVKXLWNWTBCHWOXFVLUOZLVMAWNWTFHXNNVMABCHEIJKMVOABCHGIJKOVOUGVPV
-      Q $.
+    rimrlreg.r $e |- ( ph -> R e. IDomn ) $.
+    rimrlreg.s $e |- ( ph -> S e. IDomn ) $.
+    rimrlreg.j $e |- ( ph -> J e. ( R RingIso S ) ) $.
+    rimrlreg.x $e |- ( ph -> X e. ( RLReg ` R ) ) $.
+    $( A ring isomorphism of integral domains preserves allowable denominators.
+       This is a special case of ~ rhmrlreg .  Proof prepared with AI
+       assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
+       23-Nov-2026.) $)
+    rimrlreg $p |- ( ph -> ( J ` X ) e. ( RLReg ` S ) ) $=
+      ( crs co wcel crh rimrhm syl cbs cfv wf1o wf1 eqid rimf1o f1of1 rhmrlreg
+      ) ABCDEFGADBCJKLZDBCMKLHBCDNOABPQZCPQZDRZUEUFDSAUDUGHUEUFBCDUETUFTUAOUEUF
+      DUBOIUC $.
   $}
 
   ${
@@ -539169,8 +539096,9 @@ $)
     rhmfracerl.g $e |- ( ph -> G e. ( Base ` R ) ) $.
     rhmfracerl.h $e |- ( ph -> H e. ( RLReg ` R ) ) $.
     $( An injective homomorphism of integral domains preserves and reflects
-       equivalence of fraction representatives.  (Contributed by Beckett
-       Kaplinski, 3-Dec-2026.) $)
+       equivalence of fraction representatives.  Proof prepared with AI
+       assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
+       3-Dec-2026.) $)
     rhmfracerl $p |- ( ph ->
       ( <. E , F >. ( R ~RL ( RLReg ` R ) ) <. G , H >. <->
         <. ( J ` E ) , ( J ` F ) >. ( S ~RL ( RLReg ` S ) )
@@ -539188,8 +539116,29 @@ $)
   $}
 
   ${
-    $d x y ph $.  $d A x y $.  $d B x y $.  $d F x y $.  $d H x y $.
-    $d R x y $.  $d X x y $.
+    rimfracerl.r $e |- ( ph -> R e. IDomn ) $.
+    rimfracerl.s $e |- ( ph -> S e. IDomn ) $.
+    rimfracerl.j $e |- ( ph -> J e. ( R RingIso S ) ) $.
+    rimfracerl.e $e |- ( ph -> E e. ( Base ` R ) ) $.
+    rimfracerl.f $e |- ( ph -> F e. ( RLReg ` R ) ) $.
+    rimfracerl.g $e |- ( ph -> G e. ( Base ` R ) ) $.
+    rimfracerl.h $e |- ( ph -> H e. ( RLReg ` R ) ) $.
+    $( A ring isomorphism of integral domains preserves and reflects
+       equivalence of fraction representatives.  This is a special case of
+       ~ rhmfracerl .  Proof prepared with AI assistance from OpenAI Codex.
+       (Contributed by Beckett Kaplinski, 23-Nov-2026.) $)
+    rimfracerl $p |- ( ph ->
+      ( <. E , F >. ( R ~RL ( RLReg ` R ) ) <. G , H >. <->
+        <. ( J ` E ) , ( J ` F ) >. ( S ~RL ( RLReg ` S ) )
+        <. ( J ` G ) , ( J ` H ) >. ) ) $=
+      ( co wcel syl cbs cfv crs crh rimrhm wf1o eqid rimf1o f1of1 rhmfracerl
+      wf1 ) ABCDEFGHIJAHBCUAPQZHBCUBPQKBCHUCRABSTZCSTZHUDZUKULHUIAUJUMKUKULBCHU
+      KUEULUEUFRUKULHUGRLMNOUH $.
+  $}
+
+  ${
+    $d A x $.  $d F x $.  $d F y $.  $d R x $.  $d R y $.  $d X x $.  $d X y $.
+    $d ph y $.
     quotmapfv.h $e |- H = ( x e. ( A /. R ) |-> U. ( F " x ) ) $.
     quotmapfv.r $e |- ( ph -> R e. _V ) $.
     quotmapfv.e $e |- ( ph -> R Er A ) $.
@@ -539198,7 +539147,8 @@ $)
     quotmapfv.c $e |- ( ( ph /\ y e. [ X ] R ) ->
       ( F ` y ) = ( F ` X ) ) $.
     $( A function constant on an equivalence class descends to that class with
-       the same value.  (Contributed by Beckett Kaplinski, 3-Dec-2026.) $)
+       the same value.  Proof prepared with AI assistance from OpenAI Codex.
+       (Contributed by Beckett Kaplinski, 3-Dec-2026.) $)
     quotmapfv $p |- ( ph -> ( H ` [ X ] R ) = ( F ` X ) ) $=
       ( cfv cvv wceq wcel syl2anc cec cima cuni cqs imaeq2d unieqd ecelqsw ciun
       cv id wfun wf ffun funiunfv wral ecref ralrimiva fveq2d iuneqconst eqtr3d
@@ -539210,9 +539160,9 @@ $)
   $}
 
   ${
-    $d p t x ph $.  $d B p t x $.  $d D p t x $.  $d E p t x $.  $d F p t x $.
-    $d J p t x $.  $d N p t x $.  $d P t x $.  $d R p t x $.  $d S p t x $.
-    $d X p t x $.  $d Y p t x $.
+    $d B p $.  $d B x $.  $d D p $.  $d E p $.  $d E t $.  $d E x $.  $d J p $.
+    $d N p $.  $d P t $.  $d P x $.  $d R t $.  $d R x $.  $d S p $.  $d X p $.
+    $d X t $.  $d X x $.  $d Y p $.  $d Y t $.  $d Y x $.  $d ph p t $.
     rhmfracfv.b $e |- B = ( Base ` R ) $.
     rhmfracfv.e $e |- E = ( RLReg ` R ) $.
     rhmfracfv.d $e |- D = ( Base ` S ) $.
@@ -539228,7 +539178,8 @@ $)
     rhmfracfv.y $e |- ( ph -> Y e. E ) $.
     $( The map on fraction fields induced by an injective ring homomorphism is
        evaluated on a fraction by applying the homomorphism to its numerator
-       and denominator.  (Contributed by Beckett Kaplinski, 3-Dec-2026.) $)
+       and denominator.  Proof prepared with AI assistance from OpenAI Codex.
+       (Contributed by Beckett Kaplinski, 3-Dec-2026.) $)
     rhmfracfv $p |- ( ph ->
       ( F ` [ <. X , Y >. ] ( R ~RL E ) )
         = [ <. ( J ` X ) , ( J ` Y ) >. ] ( S ~RL N ) ) $=
@@ -539274,10 +539225,10 @@ $)
   $}
 
   ${
-    $d p x ph $.  $d B p x $.  $d D p x $.  $d E p x $.  $d F p x $.
-    $d J p x $.  $d N p x $.  $d P x $.  $d u v p x ph i $.  $d B u v i $.
-    $d D u v i $.  $d E u v i $.  $d F u v i $.  $d J u v i $.  $d N u v i $.
-    $d P u v i $.  $d R u v i $.  $d S u v i $.  $d R p x $.  $d S p x $.
+    $d B p $.  $d B u $.  $d B v $.  $d B x $.  $d D p $.  $d E p $.  $d E u $.
+    $d E v $.  $d E x $.  $d F i u v $.  $d J p $.  $d N p $.  $d P x $.
+    $d R i $.  $d R p $.  $d R u $.  $d R v $.  $d R x $.  $d S i p u v $.
+    $d ph i p u v $.  $d u x $.  $d v x $.
     rhmfracf.b $e |- B = ( Base ` R ) $.
     rhmfracf.e $e |- E = ( RLReg ` R ) $.
     rhmfracf.d $e |- D = ( Base ` S ) $.
@@ -539290,7 +539241,8 @@ $)
     rhmfracf.j $e |- ( ph -> J e. ( R RingHom S ) ) $.
     rhmfracf.i $e |- ( ph -> J : B -1-1-> D ) $.
     $( The induced map on fraction fields is a function between their bases.
-       (Contributed by Beckett Kaplinski, 3-Dec-2026.) $)
+       Proof prepared with AI assistance from OpenAI Codex.  (Contributed by
+       Beckett Kaplinski, 3-Dec-2026.) $)
     rhmfracf $p |- ( ph -> F : ( Base ` ( Frac ` R ) )
       --> ( Base ` ( Frac ` S ) ) ) $=
       ( vi vu vv cfrac cfv cbs wf wfn wcel wral cima cuni cvv cxp c1st c2nd cop
@@ -539411,8 +539363,7 @@ $)
 
   ${
     $d B x $.  $d E x $.  $d K x $.  $d R x $.  $d X x $.  $d Y x $.
-    $d ph x $.  $d B t $.  $d E t $.  $d R t $.  $d X t $.  $d Y t $.
-    $d ph t $.
+    $d ph x $.
     fracrepdiv.b $e |- B = ( Base ` R ) $.
     fracrepdiv.e $e |- E = ( RLReg ` R ) $.
     fracrepdiv.k $e |- K = ( x e. B |->
@@ -539421,8 +539372,9 @@ $)
     fracrepdiv.x $e |- ( ph -> X e. B ) $.
     fracrepdiv.y $e |- ( ph -> Y e. E ) $.
     $( A fraction represented by a pair is the quotient of the embedded
-       numerator and denominator.  The embedded denominator is nonzero.
-       (Contributed by Beckett Kaplinski, 23-Nov-2026.) $)
+       numerator and denominator.  The embedded denominator is nonzero.  Proof
+       prepared with AI assistance from OpenAI Codex.  (Contributed by Beckett
+       Kaplinski, 23-Nov-2026.) $)
     fracrepdiv $p |- ( ph ->
       ( [ <. X , Y >. ] ( R ~RL E )
           = ( ( K ` X ) ( /r ` ( Frac ` R ) ) ( K ` Y ) )
@@ -539458,10 +539410,12 @@ $)
   $}
 
   ${
-    $d i j p ph u v w x z $.  $d B i j p u v w x z $.  $d D i j p u v w x z $.
-    $d E i j p u v w x z $.  $d F i j p u v w x z $.  $d J i j p u v w x z $.
-    $d N i j p u v w x z $.  $d P i j u v w x z $.  $d R i j p u v w x z $.
-    $d S i j p u v w x z $.
+    $d B p $.  $d B u $.  $d B v $.  $d B w $.  $d B x $.  $d B z $.  $d D p $.
+    $d E p $.  $d E u $.  $d E v $.  $d E w $.  $d E x $.  $d E z $.
+    $d F i j u v w z $.  $d J p $.  $d N p $.  $d P x $.  $d R i $.  $d R j $.
+    $d R p $.  $d R u $.  $d R v $.  $d R w $.  $d R x $.  $d R z $.
+    $d S i j p u v w z $.  $d ph i j p u v w z $.  $d u x $.  $d v x $.
+    $d w x $.  $d x z $.
     rhmfracrhm.b $e |- B = ( Base ` R ) $.
     rhmfracrhm.e $e |- E = ( RLReg ` R ) $.
     rhmfracrhm.d $e |- D = ( Base ` S ) $.
@@ -539474,8 +539428,9 @@ $)
     rhmfracrhm.j $e |- ( ph -> J e. ( R RingHom S ) ) $.
     rhmfracrhm.i $e |- ( ph -> J : B -1-1-> D ) $.
     $( An injective ring homomorphism of integral domains induces a ring
-       homomorphism of their fraction fields.  (Contributed by Beckett
-       Kaplinski, 3-Dec-2026.) $)
+       homomorphism of their fraction fields.  Proof prepared with AI
+       assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
+       3-Dec-2026.) $)
     rhmfracrhm $p |- ( ph -> F e. ( ( Frac ` R ) RingHom ( Frac ` S ) ) ) $=
       ( vi vj vu vv vw vz cfrac cfv cbs cplusg cmulr cur eqid fracfld drngringd
       flddrngd cop cerl co cec idomringd ringidcld cui crg wcel wss unitrrg syl
@@ -539542,9 +539497,11 @@ $)
   $}
 
   ${
-    $d i p x y z ph $.  $d B i p x y z $.  $d D i p x y z $.  $d E i p x y z $.
-    $d F i p x y z $.  $d J i p x y z $.  $d K i p x y z $.  $d L i p x y z $.
-    $d N i p x y z $.  $d R i p x y z $.  $d S i p x y z $.  $d P i x y z $.
+    $d B i $.  $d B p $.  $d B x $.  $d B y $.  $d D p $.  $d D z $.  $d E p $.
+    $d E x $.  $d E y $.  $d F i $.  $d J i $.  $d J p $.  $d J z $.
+    $d K i y $.  $d L i z $.  $d N p $.  $d N z $.  $d P x $.  $d R p $.
+    $d R x $.  $d R y $.  $d S p $.  $d S z $.  $d ph i $.  $d ph p $.
+    $d ph y $.  $d ph z $.  $d i p $.  $d i x $.
     rhmfracembco.b $e |- B = ( Base ` R ) $.
     rhmfracembco.e $e |- E = ( RLReg ` R ) $.
     rhmfracembco.d $e |- D = ( Base ` S ) $.
@@ -539562,8 +539519,8 @@ $)
     rhmfracembco.l $e |- L = ( z e. D |->
       [ <. z , ( 1r ` S ) >. ] ( S ~RL N ) ) $.
     $( The induced fraction field map commutes with the canonical embeddings of
-       the integral domains.  (Contributed by Beckett Kaplinski,
-       3-Dec-2026.) $)
+       the integral domains.  Proof prepared with AI assistance from OpenAI
+       Codex.  (Contributed by Beckett Kaplinski, 3-Dec-2026.) $)
     rhmfracembco $p |- ( ph -> ( F o. K ) = ( L o. J ) ) $=
       ( vi ccom cfrac cfv cbs wf wfn rhmfracf crh co wcel cxp cerl cqs wf1 eqid
       cur idomcringd fracf1 simprd rhmf syl fcod ffn cv wa cop cec adantr simpr
@@ -539588,8 +539545,8 @@ $)
   $}
 
   ${
-    $d B a b x y $.  $d D a b x y $.  $d E a b x y $.  $d J a b x y $.
-    $d N a b x y $.  $d R a b x y $.  $d S a b x y $.  $d a b x y ph $.
+    $d B a b x y $.  $d D a x y $.  $d E a b x y $.  $d J a b x y $.
+    $d N b x y $.  $d R x y $.  $d S x y $.  $d ph a b x y $.
     rimfracrep.b $e |- B = ( Base ` R ) $.
     rimfracrep.e $e |- E = ( RLReg ` R ) $.
     rimfracrep.d $e |- D = ( Base ` S ) $.
@@ -539598,8 +539555,9 @@ $)
     rimfracrep.s $e |- ( ph -> S e. IDomn ) $.
     rimfracrep.j $e |- ( ph -> J e. ( R RingIso S ) ) $.
     $( The coordinatewise action of a ring isomorphism on fraction
-       representatives is an isomorphism of the localization relations.
-       (Contributed by Beckett Kaplinski, 23-Nov-2026.) $)
+       representatives is an isomorphism of the localization relations.  Proof
+       prepared with AI assistance from OpenAI Codex.  (Contributed by Beckett
+       Kaplinski, 23-Nov-2026.) $)
     rimfracrep $p |- ( ph ->
       ( a e. B , b e. E |-> <. ( J ` a ) , ( J ` b ) >. )
       Isom ( R ~RL E ) , ( S ~RL N ) ( ( B X. E ) , ( D X. N ) ) ) $=
@@ -539637,7 +539595,7 @@ $)
 
   ${
     $d B a b x $.  $d D a b x $.  $d E a b x $.  $d J a b x $.  $d N a b x $.
-    $d P x $.  $d R a b x $.  $d S a b x $.  $d a b x ph $.
+    $d P x $.  $d R a b x $.  $d S a b x $.  $d ph a b x $.
     rimfracf1o.b $e |- B = ( Base ` R ) $.
     rimfracf1o.e $e |- E = ( RLReg ` R ) $.
     rimfracf1o.d $e |- D = ( Base ` S ) $.
@@ -539648,30 +539606,15 @@ $)
     rimfracf1o.r $e |- ( ph -> R e. IDomn ) $.
     rimfracf1o.s $e |- ( ph -> S e. IDomn ) $.
     rimfracf1o.j $e |- ( ph -> J e. ( R RingIso S ) ) $.
-    $( The induced map on fraction fields is a bijection on their base sets.
-       (Contributed by Beckett Kaplinski, 23-Nov-2026.) $)
-    rimfracf1o $p |- ( ph -> F : ( Base ` ( Frac ` R ) ) -1-1-onto->
-                                 ( Base ` ( Frac ` S ) ) ) $=
-      ( cxp cerl co cqs wf1o cfrac cfv cbs cv cima cmpt wceq eqid fracbas ax-mp
-      mpteq1 eqtr4i cmulr cur csg c0g idomcringd cmgp idomringd rrgsubm cvv a1i
-      erler wcel fvex eqeltrd crlreg xpexd wiso cop rimfracrep wb isoeq1 mpbird
-      cmpo syl erqsf1o f1oeq123d mpbid ) ACHUCZFHUDUEZUFZDKUCZGKUDUEZUFZIUGFUHU
-      IZUJUIZGUHUIZUJUIZIUGABWGWJIWHWKEIBWNEBUKULZUMZBWIWQUMZSWIWNUNZWSWRUNCWHF
-      HWMNOWMUOWHUOZUPZBWIWNWQURUQUSACWHFHFUTUIZFVAUIZFVBUIZWGFVCUIZNXFUOXDUOXC
-      UOXEUOWGUOXAAFTVDAFHFVEUIZOXGUOAFTVFVGVJADWKGKGUTUIZGVAUIZGVBUIZWJGVCUIZP
-      XKUOXIUOXHUOXJUOWJUOWKUOZAGUAVDAGKGVEUIZQXMUOAGUAVFVGVJACHVHVHACFUJUIZVHC
-      XNUNANVIXNVHVKAFUJVLVIVMAHFVNUIZVHHXOUNAOVIXOVHVKAFVNVLVIVMVOADKVHVHADGUJ
-      UIZVHDXPUNAPVIXPVHVKAGUJVLVIVMAKGVNUIZVHKXQUNAQVIXQVHVKAGVNVLVIVMVOAWGWJW
-      HWKEVPZWGWJWHWKLMCHLUKJUIMUKJUIVQWBZVPZACDFGHJKLMNOPQTUAUBVRAEXSUNZXRXTVS
-      YAARVIWGWJWHWKXSEVTWCWAWDAWIWNWLWPIIIIUNAIUOVIWTAXBVIWLWPUNADWKGKWOPQWOUO
-      XLUPVIWEWF $.
 
     ${
-      $d X a b x $.  $d Y a b x $.
+      $d X a $.  $d X b $.  $d X x $.  $d Y a $.  $d Y b $.  $d Y x $.
+      $d a b $.
       rimfracfv.1 $e |- ( ph -> X e. B ) $.
       rimfracfv.2 $e |- ( ph -> Y e. E ) $.
       $( Value of the map induced on fraction fields by a ring isomorphism.
-         (Contributed by Beckett Kaplinski, 23-Nov-2026.) $)
+         Proof prepared with AI assistance from OpenAI Codex.  (Contributed by
+         Beckett Kaplinski, 23-Nov-2026.) $)
       rimfracfv $p |- ( ph ->
         ( F ` [ <. X , Y >. ] ( R ~RL E ) )
           = [ <. ( J ` X ) , ( J ` Y ) >. ] ( S ~RL N ) ) $=
@@ -539701,8 +539644,8 @@ $)
       $d X a b x $.
       rimfracemb.1 $e |- ( ph -> X e. B ) $.
       $( The induced isomorphism agrees with the original isomorphism on the
-         embedded integral domain.  (Contributed by Beckett Kaplinski,
-         23-Nov-2026.) $)
+         embedded integral domain.  Proof prepared with AI assistance from
+         OpenAI Codex.  (Contributed by Beckett Kaplinski, 23-Nov-2026.) $)
       rimfracemb $p |- ( ph ->
         ( F ` [ <. X , ( 1r ` R ) >. ] ( R ~RL E ) )
           = [ <. ( J ` X ) , ( 1r ` S ) >. ] ( S ~RL N ) ) $=
@@ -539713,12 +539656,13 @@ $)
         UKVAUTVBVCVD $.
     $}
 
-    $d B u v w z $.  $d D u v w z $.  $d E u v w z $.  $d F i j u v w z $.
-    $d J u v w z $.  $d N u v w z $.  $d P u v w z $.  $d R i j u v w z $.
-    $d S i j u v w z $.  $d a b i j ph u v w x z $.
+    $d B u v w z $.  $d E u v w z $.  $d F i j u v w z $.  $d R i j u v w z $.
+    $d S i j u v w z $.  $d ph i j u v w z $.  $d a i j u v w z $.  $d b i $.
+    $d b j $.  $d b u $.  $d b v $.  $d b w $.  $d b z $.  $d i x $.  $d j x $.
+    $d u x $.  $d v x $.  $d w x $.  $d x z $.
     $( A ring isomorphism of integral domains induces a ring isomorphism of
-       their fields of fractions.  (Contributed by Beckett Kaplinski,
-       23-Nov-2026.) $)
+       their fields of fractions.  Proof prepared with AI assistance from
+       OpenAI Codex.  (Contributed by Beckett Kaplinski, 23-Nov-2026.) $)
     rimfracrim $p |- ( ph -> F e. ( ( Frac ` R ) RingIso ( Frac ` S ) ) ) $=
       ( vi vj vu vv vw vz cfrac cfv crh wcel cbs wf1o crs cplusg cmulr cur eqid
       co fracfld flddrngd drngringd cop cerl cec idomringd ringidcld rimfracemb
@@ -539924,12 +539868,12 @@ $)
   $}
 
   ${
-    $d E a $.  $d S a $.  $d T a $.  $d a ph $.
     fldgenun.e $e |- ( ph -> E e. DivRing ) $.
     fldgenun.s $e |- ( ph -> S C_ ( Base ` E ) ) $.
     fldgenun.t $e |- ( ph -> T C_ ( Base ` E ) ) $.
     $( Adjoining a union of sets is equivalent to adjoining the sets
-       successively.  (Contributed by Beckett Kaplinski, 24-Nov-2026.) $)
+       successively.  Proof prepared with AI assistance from OpenAI Codex.
+       (Contributed by Beckett Kaplinski, 24-Nov-2026.) $)
     fldgenun $p |- ( ph -> ( E fldGen ( ( E fldGen S ) u. T ) )
                            = ( E fldGen ( S u. T ) ) ) $=
       ( cfldgen co cun cbs cfv unssd wss ssun1 fldgenssid sstrd fldgenssp ssun2
@@ -539940,11 +539884,11 @@ $)
   $}
 
   ${
-    $d R a f s x $.  $d U a f s x $.  $d Y a f s x $.  $d a f ph s x $.
     fldgenress.u $e |- ( ph -> U e. ( SubDRing ` R ) ) $.
     fldgenress.y $e |- ( ph -> Y C_ U ) $.
     $( A set generates the same subfield in any intermediate field containing
-       it.  (Contributed by Beckett Kaplinski, 29-Nov-2026.) $)
+       it.  Proof prepared with AI assistance from OpenAI Codex.  (Contributed
+       by Beckett Kaplinski, 29-Nov-2026.) $)
     fldgenress $p |- ( ph -> ( ( R |`s U ) fldGen Y ) = ( R fldGen Y ) ) $=
       ( co cfldgen cbs cfv eqid csdrg wcel cdr syl fldgensdrg fldgenssp subsdrg
       wss wa cress sdrgdrng sdrgss sstrd jca mpbird fldgenssid csubrg sdrgsubrg
@@ -539969,13 +539913,14 @@ $)
   $}
 
   ${
-    $d A x $.  $d B x y $.  $d F x y $.  $d R x y $.  $d ph x y $.
+    $d A x $.  $d B y $.  $d F y $.  $d R x y $.  $d ph x y $.
     rhmfixsdrg.b $e |- B = ( Base ` R ) $.
     rhmfixsdrg.a $e |- A = { y e. B | ( F ` y ) = y } $.
     rhmfixsdrg.r $e |- ( ph -> R e. DivRing ) $.
     rhmfixsdrg.f $e |- ( ph -> F e. ( R RingHom R ) ) $.
     $( The elements fixed by a ring endomorphism of a division ring form a
-       division subring.  (Contributed by Beckett Kaplinski, 23-Nov-2026.) $)
+       division subring.  Proof prepared with AI assistance from OpenAI Codex.
+       (Contributed by Beckett Kaplinski, 23-Nov-2026.) $)
     rhmfixsdrg $p |- ( ph -> A e. ( SubDRing ` R ) ) $=
       ( vx wcel cfv cv wceq crab syl syl2anc wa eqid cdr csubrg cinvr cdif wral
       c0g csn csdrg cid cres cin cdm wfn co wf rhmf ffnd drngringd idrhm fndmin
@@ -539993,12 +539938,13 @@ $)
       RXTYGYIYLWHWIVGWMXHYCBWSDCXFWSOZXGYBXFWSXFWSFVNYTWCVOHVPWJWKKECWRXAYEYDWN
       WL $.
 
-    $d T x y $.  $d X y $.
+    $d T x $.  $d X y $.
     rhmfldgenfix.t $e |- ( ph -> T C_ B ) $.
     rhmfldgenfix.1 $e |- ( ( ph /\ x e. T ) -> ( F ` x ) = x ) $.
     rhmfldgenfix.x $e |- ( ph -> X e. ( R fldGen T ) ) $.
     $( A ring endomorphism which fixes a set of generators fixes the field they
-       generate.  (Contributed by Beckett Kaplinski, 23-Nov-2026.) $)
+       generate.  Proof prepared with AI assistance from OpenAI Codex.
+       (Contributed by Beckett Kaplinski, 23-Nov-2026.) $)
     rhmfldgenfix $p |- ( ph -> ( F ` X ) = X ) $=
       ( wcel cfv wceq wa cfldgen co rhmfixsdrg cv sselda fveq2 id elrab2 sylibr
       jca eqeq12d ex ssrdv fldgenssp sseldd sylib simprd ) AIEQZIHRZISZAIDQURUT
@@ -540008,8 +539954,9 @@ $)
   $}
 
   ${
-    $d A x y z $.  $d B x y z $.  $d C x y z $.  $d F x y z $.  $d G x y z $.
-    $d H x y z $.  $d R x y z $.  $d X x y z $.  $d ph x y z $.  $d x y z $.
+    $d A y $.  $d B x z $.  $d C y $.  $d F x $.  $d F y $.  $d F z $.
+    $d G x y $.  $d H x y $.  $d R x z $.  $d X z $.  $d ph x $.  $d ph y $.
+    $d ph z $.
     rhmfldgenfix2rn.b $e |- B = ( Base ` R ) $.
     rhmfldgenfix2rn.r $e |- ( ph -> R e. DivRing ) $.
     rhmfldgenfix2rn.f $e |- ( ph -> F e. ( R RingHom R ) ) $.
@@ -540019,8 +539966,8 @@ $)
     rhmfldgenfix2rn.2 $e |- ( ph -> ( F o. H ) = H ) $.
     rhmfldgenfix2rn.x $e |- ( ph -> X e. ( R fldGen ( ran G u. ran H ) ) ) $.
     $( A ring endomorphism fixing the values of two functions fixes the field
-       generated by their ranges.  (Contributed by Beckett Kaplinski,
-       23-Nov-2026.) $)
+       generated by their ranges.  Proof prepared with AI assistance from
+       OpenAI Codex.  (Contributed by Beckett Kaplinski, 23-Nov-2026.) $)
     rhmfldgenfix2rn $p |- ( ph -> ( F ` X ) = X ) $=
       ( vy cfv adantr vx vz cv wceq crab crn eqid frnd unssd wcel wa simpr elun
       cun wo sylib wi wrex wfn ffnd fvelrnb syl mpbid simprr eqcomd fveq2d ccom
@@ -540037,13 +539984,14 @@ $)
   $}
 
   ${
-    $d B f p t x y $.  $d R f p t x y $.  $d T f p t x y $.  $d f p ph t x y $.
+    $d B t y $.  $d R p t x y $.  $d T p t x y $.  $d ph f p t y $.
+    $d f p t x y $.
     rimfixfldgen.b $e |- B = ( Base ` R ) $.
     rimfixfldgen.r $e |- ( ph -> R e. DivRing ) $.
     rimfixfldgen.t $e |- ( ph -> T C_ B ) $.
     $( The automorphisms fixing a set pointwise are exactly those fixing the
-       subfield it generates pointwise.  (Contributed by Beckett Kaplinski,
-       23-Nov-2026.) $)
+       subfield it generates pointwise.  Proof prepared with AI assistance from
+       OpenAI Codex.  (Contributed by Beckett Kaplinski, 23-Nov-2026.) $)
     rimfixfldgen $p |- ( ph ->
       { f e. ( R RingIso R ) | A. x e. T ( f ` x ) = x }
       = { f e. ( R RingIso R ) | A. x e. ( R fldGen T ) ( f ` x ) = x } ) $=
@@ -540059,14 +540007,15 @@ $)
   $}
 
   ${
-    $d A f t x $.  $d B f t x $.  $d R f t x $.  $d T f t x $.  $d f ph t x $.
+    $d A x $.  $d R x $.  $d T x $.  $d ph f $.  $d f x $.
     rimfixfldgenadjoin.b $e |- B = ( Base ` R ) $.
     rimfixfldgenadjoin.r $e |- ( ph -> R e. DivRing ) $.
     rimfixfldgenadjoin.t $e |- ( ph -> T C_ B ) $.
     rimfixfldgenadjoin.a $e |- ( ph -> A e. B ) $.
     $( Fixing a set and one more element is equivalent to fixing the field
-       obtained by adjoining that element to the set.  (Contributed by Beckett
-       Kaplinski, 23-Nov-2026.) $)
+       obtained by adjoining that element to the set.  Proof prepared with AI
+       assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
+       23-Nov-2026.) $)
     rimfixfldgenadjoin $p |- ( ph ->
       { f e. { f e. ( R RingIso R ) | A. x e. T ( f ` x ) = x } |
         ( f ` A ) = A } =
@@ -540080,16 +540029,17 @@ $)
   $}
 
   ${
-    $d B f t x y z $.  $d C t x y $.  $d R f t x y z $.  $d T f t x y z $.
-    $d f ph t x y z $.
+    $d B f x y z $.  $d C t x y $.  $d R f $.  $d T f $.  $d T t $.  $d T z $.
+    $d ph t x y z $.
     rimfixsubg.b $e |- B = ( Base ` R ) $.
     rimfixsubg.c $e |- C = { f e. ( R RingIso R ) |
       A. z e. T ( f ` z ) = z } $.
     rimfixsubg.r $e |- ( ph -> R e. Ring ) $.
     rimfixsubg.t $e |- ( ph -> T C_ B ) $.
     $( The automorphisms of a ring fixing a subset of its base pointwise form a
-       subgroup of the symmetric group of the base.  (Contributed by Beckett
-       Kaplinski, 23-Nov-2026.) $)
+       subgroup of the symmetric group of the base.  Proof prepared with AI
+       assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
+       23-Nov-2026.) $)
     rimfixsubg $p |- ( ph -> C e. ( SubGrp ` ( SymGrp ` B ) ) ) $=
       ( vt cfv wceq a1i wcel wa wral syl adantr vx vy csymg cplusg cress co c0g
       eqid cbs cv crs simpr id fveq1d eqeq1d ralbidv elrab2 sylib simpld rimf1o
@@ -540127,9 +540077,9 @@ $)
   $}
 
   ${
-    $d C f x $.  $d D f x $.  $d F f x $.  $d G f x $.  $d R f x $.
-    $d S f x $.  $d T f x z $.  $d U f x z $.  $d f ph x z $.  $d F z $.
-    $d G z $.
+    $d F f $.  $d F x $.  $d F z $.  $d G f $.  $d G x $.  $d G z $.  $d R f $.
+    $d S f $.  $d T f $.  $d T x $.  $d T z $.  $d U f $.  $d ph x $.
+    $d f x $.  $d x z $.
     rimfixconj.c $e |- C = { f e. ( R RingIso R ) |
       A. x e. T ( f ` x ) = x } $.
     rimfixconj.d $e |- D = { f e. ( S RingIso S ) |
@@ -540140,8 +540090,9 @@ $)
     rimfixconj.u $e |- ( ph -> U C_ ( Base ` S ) ) $.
     rimfixconj.i $e |- ( ph -> ( F " T ) = U ) $.
     $( Conjugating a pointwise stabilizer element by a ring isomorphism gives a
-       pointwise stabilizer element of the image subset.  (Contributed by
-       Beckett Kaplinski, 24-Nov-2026.) $)
+       pointwise stabilizer element of the image subset.  Proof prepared with
+       AI assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
+       24-Nov-2026.) $)
     rimfixconj $p |- ( ph -> ( ( F o. G ) o. `' F ) e. D ) $=
       ( cfv wceq vz ccom ccnv crs co wcel cv wa id fveq1d eqeq1d ralbidv elrab2
       wral sylib simpld rimco syl2anc rimcnv syl cbs wf wf1o eqid rimf1o adantr
@@ -540162,180 +540113,14 @@ $)
       BHUUIXJWQWPUUIWPXIWMUUIUIUJUKULMUMWJ $.
   $}
 
-  ${
-    $d C f g x y z $.  $d D f g x y z $.  $d F f g x y z $.  $d J f g x y z $.
-    $d R f g x y z $.  $d S f g x y z $.  $d T f g x y z $.  $d U f g x y z $.
-    $d f g ph x y z $.
-    rimfixconjgim.c $e |- C = { f e. ( R RingIso R ) |
-      A. z e. T ( f ` z ) = z } $.
-    rimfixconjgim.d $e |- D = { f e. ( S RingIso S ) |
-      A. z e. U ( f ` z ) = z } $.
-    rimfixconjgim.j $e |- J = ( g e. C |-> ( ( F o. g ) o. `' F ) ) $.
-    rimfixconjgim.r $e |- ( ph -> R e. Ring ) $.
-    rimfixconjgim.s $e |- ( ph -> S e. Ring ) $.
-    rimfixconjgim.f $e |- ( ph -> F e. ( R RingIso S ) ) $.
-    rimfixconjgim.t $e |- ( ph -> T C_ ( Base ` R ) ) $.
-    rimfixconjgim.u $e |- ( ph -> U C_ ( Base ` S ) ) $.
-    rimfixconjgim.i $e |- ( ph -> ( F " T ) = U ) $.
-    $( A ring isomorphism taking one subset onto another induces an isomorphism
-       of their pointwise automorphism stabilizers.  (Contributed by Beckett
-       Kaplinski, 24-Nov-2026.) $)
-    rimfixconjgim $p |- ( ph -> J e.
-      ( ( ( SymGrp ` ( Base ` R ) ) |`s C ) GrpIso
-        ( ( SymGrp ` ( Base ` S ) ) |`s D ) ) ) $=
-      ( vx vy cbs cfv csymg cress co cghm wcel wf1o cgim cplusg eqid csubg cgrp
-      wa rimfixsubg subggrp syl wf cv ccom ccnv cmpt crs adantr simpr cima wceq
-      wss rimfixconj fmpttd id coeq2d coeq1d cbvmptv eqtri feq1d mpbird subgbas
-      a1i feq23d mpbid simpl simprl eleqtrrd simprr elex ressplusg oveqd subgss
-      jca cvv sseldd symgov syl2anc eqtr3d fveq2d eqtrd subgcl syl3anc eqeltrrd
-      fvmptd3 oveq12d coass eqtr4d cid cres rimf1o f1ococnv1 wral fveq1d eqeq1d
-      ralbidv elrab2 sylib simpld f1of isghmd wrel f1orel dfrel2 rimcnv imaeq2d
-      fcoi2 wf1 f1of1 f1imacnv fcoi1 ralrimiva 2fvcoidd f1ococnv2 fcof1od isgim
-      wb f1oeq23 sylibr ) ALEUDUEZUFUEZCUGUHZFUDUEZUFUEZDUGUHZUIUHUJZUUAUDUEZUU
-      DUDUEZLUKZUQLUUAUUDULUHUJAUUEUUHAUBUCUUAUMUEZUUDUMUEZUUAUUDLUUFUUGUUFUNZU
-      UGUNZUUIUNUUJUNACYTUOUEZUJZUUAUPUJABYSCEGIYSUNZMPSURZCYTUUAUUAUNZUSUTADUU
-      CUOUEZUJZUUDUPUJABUUBDFHIUUBUNZNQTURZDUUCUUDUUDUNZUSUTACDLVAZUUFUUGLVAAUV
-      CCDUBCKUBVBZVCZKVDZVCZVEZVAAUBCUVGDAUVDCUJZUQZBCDEFGHIKUVDMNAKEFVFUHUJZUV
-      IRVGAUVIVHZAGYSVKZUVISVGZAHUUBVKZUVITVGZAKGVIZHVJZUVIUAVGVLZVMACDLUVHLUVH
-      VJALJCKJVBZVCZUVFVCZVEUVHOJUBCUWBUVGUVTUVDVJZUWAUVEUVFUWCUVTUVDKUWCVNVOVP
-      ZVQVRWBVSVTZACDUUFUUGLAUUNCUUFVJZUUPCYTUUAUUQWAUTZAUUSDUUGVJZUVADUUCUUDUV
-      BWAUTZWCWDAUVDUUFUJZUCVBZUUFUJZUQZUQZAUVIUWKCUJZUQZUQZUVDUWKUUIUHZLUEZUVD
-      LUEZUWKLUEZUUJUHZVJUWNAUWPAUWMWEZUWNUVIUWOUWNUVDUUFCAUWJUWLWFUWNAUWFUXCUW
-      GUTZWGUWNUWKUUFCAUWJUWLWHUXDWGWMWMUWQUWSKUVDUWKVCZVCZUVFVCZUXBUWQUWSUXELU
-      EUXGUWQUWRUXELUWQUVDUWKYTUMUEZUHZUWRUXEUWQUXHUUIUVDUWKUWQAUXHUUIVJZAUWPWE
-      ZACWNUJZUXJAUUNUXLUUPCUUMWIZUTCUXHYTUUAWNUUQUXHUNZWJZUTUTWKUWQUVDYTUDUEZU
-      JUWKUXPUJUXIUXEVJUWQCUXPUVDUWQACUXPVKZUXKAUUNUXQUUPUXPCYTUXPUNZWLUTUTZAUV
-      IUWOWFZWOUWQCUXPUWKUXSAUVIUWOWHZWOYSUXPUXHYTUVDUWKYTUNUXRUXNWPWQWRZWSUWQJ
-      UXEUWBUXGCLWNOUVTUXEVJZUWAUXFUVFUYCUVTUXEKUYCVNVOVPUWQUXIUXECUWQUXIUWRUXE
-      UWQUXHUUIUVDUWKUWQUXLUXJUWQUUNUXLUWQAUUNUXKUUPUTZUXMUTUXOUTWKUYBWTUWQUUNU
-      VIUWOUXICUJUYDUXTUYAUXHCYTUVDUWKUXNXAXBXCZUWQUXGDUJUXGWNUJUWQBCDEFGHIKUXE
-      MNUWQAUVKUXKRUTZUYEUWQAUVMUXKSUTZUWQAUVOUXKTUTZUWQAUVRUXKUAUTZVLUXGDWIUTX
-      DWTUWQUXBUVGKUWKVCZUVFVCZVCZUXGUWQUXBUVGUYKUUJUHZUYLUWQUWTUVGUXAUYKUUJUWQ
-      UVJUWTUVGVJUWQAUVIUXKUXTWMZUVJJUVDUWBUVGCLWNOUWDUVLUVJUVGDUJZUVGWNUJUVSUV
-      GDWIUTXDZUTUWQJUWKUWBUYKCLWNOUVTUWKVJZUWAUYJUVFUYQUVTUWKKUYQVNZVOVPUYAUWQ
-      UYKDUJUYKWNUJUWQBCDEFGHIKUWKMNUYFUYAUYGUYHUYIVLZUYKDWIUTXDXEUWQUVGUYKUUCU
-      MUEZUHZUYMUYLUWQUYTUUJUVGUYKUWQAUYTUUJVJZUXKADWNUJZVUBAUUSVUCUVADUURWIUTD
-      UYTUUCUUDWNUVBUYTUNZWJUTUTWKUWQUVGUUCUDUEZUJUYKVUEUJVUAUYLVJUWQDVUEUVGUWQ
-      ADVUEVKZUXKAUUSVUFUVAVUEDUUCVUEUNZWLUTUTZUWQUVJUYOUYNUVSUTWOUWQDVUEUYKVUH
-      UYSWOUUBVUEUYTUUCUVGUYKUUCUNVUGVUDWPWQWRWTUWQUYLUVEUWKVCZUVFVCZUXGUWQUYLU
-      VEUVFKVCZUWKVCZVCZUVFVCZVUJUWQUYLKUVDUVFKUWKUVFVCZVCZVCZVCZVCZVUNUWQUYLKU
-      VDUVFVCZVCZVUPVCZVUSUWQUYLVVAUYKVCVVBUWQUVGVVAUYKUWQUVGUVGVVAUWQUVGUVGUVG
-      UWQUVEUVEUVFUWQUVEUVEUVEUWQUVEUVEUVEUWQKKUVDKKVJZUWQKUNZWBZVPUWQUVDUVDKUV
-      DUVDVJZUWQUVDUNZWBZVOWTUVEUVEVJZUWQUVEUNZWBWTZVPUWQUVFUVFUVEUVFUVFVJZUWQU
-      VFUNZWBZVOWTUWQUVGVVAVVAUVGVVAVJZUWQKUVDUVFXFZWBUWQVUTVUTKVUTVUTVJZUWQVUT
-      UNZWBVOWTWTVPUWQUYKVUPVVAUWQUYKUYKVUPUWQUYKUYKUYKUWQUYJUYJUVFUWQUYJUYJUYJ
-      UWQUYJUYJUYJUWQKKUWKVVEVPUWQUWKUWKKUWKUWKVJZUWQUWKUNZWBZVOWTUYJUYJVJUWQUY
-      JUNWBZWTVPUWQUVFUVFUYJVVNVOWTUWQUYKVUPVUPUYKVUPVJUWQKUWKUVFXFWBUWQVUOVUOK
-      VUOVUOVJUWQVUOUNWBZVOWTZWTVOWTUWQVVBKVUTVUPVCZVCZVUSVVBVWFVJUWQKVUTVUPXFW
-      BUWQVWEVURKUWQVWEVURVURVWEVURVJUWQUVDUVFVUPXFWBUWQVUQVUQUVDVUQVUQVJUWQVUQ
-      UNWBVOWTVOWTWTUWQVUNKUVDUVFUYJVCZVCZVCZUVFVCZVUSUWQVUNVWJVWJUWQVUMVWIUVFU
-      WQVUMUVEVWGVCZVWIUWQVUMVUMVWKUWQUVEUVEVULVVKVPUWQVULVWGUVEUWQVULVULVWGUWQ
-      VULVULVULUWQVUKVUKUWKUWQVUKVUKVUKUWQVUKVUKVUKUWQUVFUVFKVVNVPUWQKKUVFVVEVO
-      WTVUKVUKVJZUWQVUKUNZWBWTVPUWQUWKUWKVUKVWAVOWTUWQVULVWGVWGVULVWGVJUWQUVFKU
-      WKXFWBUWQUYJUYJUVFVWBVOWTWTVOWTUWQVWKVWIVWIVWKVWIVJUWQKUVDVWGXFWBUWQVWHVW
-      HKVWHVWHVJUWQVWHUNWBVOWTWTVPUWQUVFUVFVWIVVNVOWTUWQVWJKVWHUVFVCZVCZVUSVWJV
-      WOVJUWQKVWHUVFXFWBUWQVWNVURKUWQVWNUVDVWGUVFVCZVCZVURVWNVWQVJUWQUVDVWGUVFX
-      FWBUWQVWPVUQUVDUWQVWPUVFUYKVCZVUQVWPVWRVJUWQUVFUYJUVFXFWBUWQUYKVUPUVFVWDV
-      OWTVOWTVOWTWTXGUWQVUMVUIUVFUWQVULUWKUVEUWQVULXHYSXIZUWKVCZUWKUWQVUKVWSUWK
-      UWQAVUKVWSVJZUXKAYSUUBKUKZVXAAUVKVXBRYSUUBEFKUUOUUTXJUTZYSUUBKXKUTZUTVPUW
-      QYSYSUWKVAZVWTUWKVJUWQYSYSUWKUKZVXEUWQUWKEEVFUHZUJZVXFUWQVXHBVBZUWKUEZVXI
-      VJZBGXLZUWQUWOVXHVXLUQUYAVXIIVBZUEZVXIVJZBGXLZVXLIUWKVXGCVXMUWKVJZVXOVXKB
-      GVXQVXNVXJVXIVXQVXIVXMUWKVXQVNXMXNZXOMXPXQXRYSYSEEUWKUUOUUOXJUTYSYSUWKXSU
-      TYSYSUWKYFUTWTVOVPWTUWQVUJKUVDVUOVCZVCZUXGUWQVUJUXGVXTUWQVUJUXGUXGUWQVUIU
-      XFUVFUWQVUIVUIUXFUWQVUIVUIVUIUWQUVEUVEUWKVVKVPUWQUWKUWKUVEVWAVOWTUWQVUIUX
-      FUXFVUIUXFVJUWQKUVDUWKXFWBUWQUXEUXEKUXEUXEVJUWQUXEUNWBZVOWTWTVPUWQUVFUVFU
-      XFVVNVOZWTUWQUXGKUXEUVFVCZVCZVXTUXGVYDVJUWQKUXEUVFXFWBUWQVYCVXSKUWQVYCVXS
-      VXSVYCVXSVJUWQUVDUWKUVFXFWBUWQVUOVUOUVDVWCVOWTVOWTZWTUWQUXGUXGVXTUWQUXGUX
-      GUXGUWQUXFUXFUVFUWQUXFUXFUXFUWQUXFUXFUXFUWQKKUXEVVEVPUWQUXEUXEKUWQUXEUXEU
-      XEUWQUXEUXEUXEUWQUVDUVDUWKVVHVPUWQUWKUWKUVDVWAVOWTVYAWTVOWTUXFUXFVJUWQUXF
-      UNWBWTVPVYBWTVYEWTXGWTWTXGUTXTACDLUKZUUHACDLJDUVFUVTVCZKVCZVEZUWEADCVYIVA
-      DCUCDUVFUWKVCZKVCZVEZVAAUCDVYKCAUWKDUJZUQZVYJUVFVDZVCVYKCVYNVYOKVYJAVYOKV
-      JZVYMAKYAZVYPAVXBVYQVXCYSUUBKYBUTKYCXQZVGVOVYNBDCFEHGIUVFUWKNMAUVFFEVFUHU
-      JZVYMAUVKVYSREFKYDUTZVGAVYMVHZAUVOVYMTVGZAUVMVYMSVGZAUVFHVIZGVJZVYMAUVFUV
-      QVIZWUDGAUVQHUVFUAYEAYSUUBKYGZUVMWUFGVJAVXBWUGVXCYSUUBKYHUTSYSUUBGKYIWQWR
-      ZVGVLXCZVMADCVYIVYLVYIVYLVJAJUCDVYHVYKUYQVYGVYJKUYQUVTUWKUVFUYRVOVPZVQWBV
-      SVTZACDLVYIUBUWEWUKAUWTVYIUEZUVDVJUBCUVJWULUVFUVGVCZKVCZUVDUVJWULUVGVYIUE
-      WUNUVJUWTUVGVYIUYPWSUVJJUVGVYHWUNDVYIWNVYIUNZUVTUVGVJZVYGWUMKWUPUVTUVGUVF
-      WUPVNVOVPUVSUVJWUNCUJWUNWNUJUVJWUMVYOVCWUNCUVJVYOKWUMAVYPUVIVYRVGVOUVJBDC
-      FEHGIUVFUVGNMAVYSUVIVYTVGUVSUVPUVNAWUEUVIWUHVGVLXCWUNCWIUTXDWTUVJWUNUVDVU
-      KVCZUVDUVJWUNVUKUVDVCZVUKVCZWUQUVJWUNUVFKWUQVCZVCZWUSUVJWUNUVFVVAVCZKVCZW
-      VAUVJWUNWVCWVCUVJWUMWVBKUVJWUMWVBWVBUVJWUMWUMWVBUVJUVFUVFUVGVVLUVJVVMWBZV
-      PUVJUVGVVAUVFUVJUVGUVGVVAUVJUVGUVGUVGUVJUVEUVEUVFUVJUVEUVEUVEUVJUVEUVEUVE
-      UVJKKUVDVVCUVJVVDWBZVPUVJUVDUVDKVVFUVJVVGWBZVOWTVVIUVJVVJWBZWTVPUVJUVFUVF
-      UVEWVDVOWTUVJUVGVVAVVAVVOUVJVVPWBUVJVUTVUTKVVQUVJVVRWBVOWTWTVOWTWVBWVBVJU
-      VJWVBUNWBWTVPUVJKKWVBWVEVOWTUVJWVCUVFVVAKVCZVCZWVAWVCWVIVJUVJUVFVVAKXFWBU
-      VJWVHWUTUVFUVJWVHKVUTKVCZVCZWUTWVHWVKVJUVJKVUTKXFWBUVJWVJWUQKUVJWVJWUQWUQ
-      WVJWUQVJUVJUVDUVFKXFWBUVJVUKVUKUVDVWLUVJVWMWBZVOWTVOWTVOWTWTUVJWUSUVFUVEV
-      CZVUKVCZWVAUVJWUSWVNWVNUVJWURWVMVUKUVJWURWURWVMUVJWURWURWURUVJVUKVUKUVDUV
-      JVUKVUKVUKUVJVUKVUKVUKUVJUVFUVFKWVDVPUVJKKUVFWVEVOWTWVLWTZVPUVJUVDUVDVUKW
-      VFVOWTUVJWURWVMWVMWURWVMVJUVJUVFKUVDXFWBUVJUVEUVEUVFWVGVOWTWTVPUVJVUKVUKW
-      VMWVOVOWTUVJWVNUVFUVEVUKVCZVCZWVAWVNWVQVJUVJUVFUVEVUKXFWBUVJWVPWUTUVFUVJW
-      VPWUTWUTWVPWUTVJUVJKUVDVUKXFWBUVJWUQWUQKWUQWUQVJUVJWUQUNWBVOWTVOWTWTXGUVJ
-      WURUVDVUKUVJWURVWSUVDVCZUVDUVJVUKVWSUVDAVXAUVIVXDVGZVPUVJYSYSUVDVAZWVRUVD
-      VJUVJYSYSUVDUKZWVTUVJUVDVXGUJZWWAUVJWWBVXIUVDUEZVXIVJZBGXLZUVJUVIWWBWWEUQ
-      UVLVXPWWEIUVDVXGCVXMUVDVJZVXOWWDBGWWFVXNWWCVXIWWFVXIVXMUVDWWFVNXMXNXOMXPX
-      QXRYSYSEEUVDUUOUUOXJUTYSYSUVDXSUTZYSYSUVDYFUTWTVPWTUVJWUQUVDVWSVCZUVDUVJV
-      UKVWSUVDWVSVOUVJWVTWWHUVDVJWWGYSYSUVDYJUTWTWTWTYKYLADCVYILUCWUKUWEAUWKVYI
-      UEZLUEZUWKVJUCDVYNWWJKVYKVCZUVFVCZUWKVYNWWJVYKLUEWWLVYNWWIVYKLVYNJUWKVYHV
-      YKDVYIWNWUOWUJWUAVYNVYKCUJVYKWNUJWUIVYKCWIUTXDWSVYNJVYKUWBWWLCLWNOUVTVYKV
-      JZUWAWWKUVFWWMUVTVYKKWWMVNVOVPWUIVYNWWLDUJWWLWNUJVYNBCDEFGHIKVYKMNAUVKVYM
-      RVGWUIWUCWUBAUVRVYMUAVGVLWWLDWIUTXDWTVYNWWLUWKKUVFVCZVCZUWKVYNWWLWWNUWKVC
-      ZWWNVCZWWOVYNWWLKUVFWWOVCZVCZWWQVYNWWLKUVFUWKKVCZVCZVCZUVFVCZWWSVYNWWLWXC
-      WXCVYNWWKWXBUVFVYNWWKWXBWXBVYNWWKWWKWXBVYNKKVYKVVCVYNVVDWBZVPVYNVYKWXAKVY
-      NVYKVYKWXAVYNVYKVYKVYKVYNVYJVYJKVYNVYJVYJVYJVYNVYJVYJVYJVYNUVFUVFUWKVVLVY
-      NVVMWBZVPVYNUWKUWKUVFVVSVYNVVTWBZVOWTVYJVYJVJVYNVYJUNWBZWTVPVYNKKVYJWXDVO
-      WTVYNVYKWXAWXAVYKWXAVJVYNUVFUWKKXFWBVYNWWTWWTUVFWWTWWTVJVYNWWTUNWBVOWTWTV
-      OWTWXBWXBVJVYNWXBUNWBWTVPVYNUVFUVFWXBWXEVOWTVYNWXCKWXAUVFVCZVCZWWSWXCWXIV
-      JVYNKWXAUVFXFWBVYNWXHWWRKVYNWXHUVFWWTUVFVCZVCZWWRWXHWXKVJVYNUVFWWTUVFXFWB
-      VYNWXJWWOUVFVYNWXJWWOWWOWXJWWOVJVYNUWKKUVFXFWBVYNWWNWWNUWKWWNWWNVJVYNWWNU
-      NWBZVOWTVOWTVOWTWTVYNWWQKVYJVCZWWNVCZWWSVYNWWQWXNWXNVYNWWPWXMWWNVYNWWPWWP
-      WXMVYNWWPWWPWWPVYNWWNWWNUWKVYNWWNWWNWWNVYNWWNWWNWWNVYNKKUVFWXDVPVYNUVFUVF
-      KWXEVOWTWXLWTZVPVYNUWKUWKWWNWXFVOWTVYNWWPWXMWXMWWPWXMVJVYNKUVFUWKXFWBVYNV
-      YJVYJKWXGVOWTWTVPVYNWWNWWNWXMWXOVOWTVYNWXNKVYJWWNVCZVCZWWSWXNWXQVJVYNKVYJ
-      WWNXFWBVYNWXPWWRKVYNWXPWWRWWRWXPWWRVJVYNUVFUWKWWNXFWBVYNWWOWWOUVFWWOWWOVJ
-      VYNWWOUNWBVOWTVOWTWTXGVYNWWPUWKWWNVYNWWPXHUUBXIZUWKVCZUWKVYNWWNWXRUWKAWWN
-      WXRVJZVYMAVXBWXTVXCYSUUBKYMUTVGZVPVYNUUBUUBUWKVAZWXSUWKVJVYNUUBUUBUWKUKZW
-      YBVYNUWKFFVFUHZUJZWYCVYNWYEVXKBHXLZVYNVYMWYEWYFUQWUAVXOBHXLWYFIUWKWYDDVXQ
-      VXOVXKBHVXRXONXPXQXRUUBUUBFFUWKUUTUUTXJUTUUBUUBUWKXSUTZUUBUUBUWKYFUTWTVPW
-      TVYNWWOUWKWXRVCZUWKVYNWWNWXRUWKWYAVOVYNWYBWYHUWKVJWYGUUBUUBUWKYJUTWTWTWTY
-      KYLYNAUWFUWHVYFUUHYPUWGUWICUUFDUUGLYQWQWDWMUUFUUGUUAUUDLUUKUULYOYR $.
-  $}
-
 
   ${
-    $d F x $.  $d R x $.  $d T x $.  $d U x $.  $d ph x $.
-    rimressfix.s $e |- ( ph -> U e. ( SubRing ` R ) ) $.
-    rimressfix.f $e |- ( ph -> F e. ( R RingIso R ) ) $.
-    rimressfix.i $e |- ( ph -> ( F " U ) = U ) $.
-    rimressfix.t $e |- ( ph -> T C_ U ) $.
-    rimressfix.p $e |- ( ph -> A. x e. T ( F ` x ) = x ) $.
-    $( An automorphism preserving a subring and fixing a subset pointwise
-       restricts to an automorphism of the subring that fixes the subset.
-       (Contributed by Beckett Kaplinski, 23-Nov-2026.) $)
-    rimressfix $p |- ( ph ->
-      ( ( F |` U ) e. ( ( R |`s U ) RingIso ( R |`s U ) ) /\
-        A. x e. T ( ( F |` U ) ` x ) = x ) ) $=
-      ( co wcel cfv wceq crh wf1o syl eqid syl2anc cres cress crs cv cbs csubrg
-      wral rimrhm resrhm crn wss wb wfo cima rimf1o f1of1 subrgss f1ores f1oeq3
-      wf1 mpbid f1ofo forn eqimss resrhm2b subrgbas f1oeq123d isrim sylanbrc wa
-      a1i adantr simpr sseldd fvresd rspa eqtrd ralrimiva jca ) AFEUAZCEUBLZWAU
-      CLMZBUDZVTNZWCOZBDUGAVTWAWAPLMZWAUENZWGVTQZWBAVTWACPLMZWFAFCCPLMZECUFNMZW
-      IAFCCUCLMZWJHCCFUHRGCCWAFEWASZUITAWKVTUJZEUKZWIWFULGAWNEOZWOAEEVTUMZWPAEE
-      VTQZWQAEFEUNZVTQZWRACUENZXAFUTZEXAUKZWTAXAXAFQZXBAWLXDHXAXACCFXASZXEUORXA
-      XAFUPRAWKXCGEXACXEUQRXAXAEFURTAWSEOWTWRULIWSEEVTUSRVAZEEVTVBREEVTVCRWNEVD
-      RWACWAVTEWMVETVAAWRWHXFAEWGEWGVTVTVTVTOAVTSVKAWKEWGOGECWAWMVFRZXGVGVAWGWG
-      WAWAVTWGSZXHVHVIAWEBDAWCDMZVJZWDWCFNZWCXJWCEFXJDEWCADEUKXIJVLAXIVMZVNVOXJ
-      XKWCOZBDUGZXIXMAXNXIKVLXLXMBDVPTVQVRVS $.
-  $}
-
-  ${
-    $d F a x $.  $d R a x $.  $d S a x $.  $d U a x $.  $d ph a x $.
     rimimasdrg.f $e |- ( ph -> F e. ( R RingIso S ) ) $.
     rimimasdrg.u $e |- ( ph -> U e. ( SubDRing ` R ) ) $.
     rimimasdrg.s $e |- ( ph -> S e. DivRing ) $.
     $( A ring isomorphism between division rings maps each sub-division-ring to
-       a sub-division-ring.  (Contributed by Beckett Kaplinski,
-       23-Nov-2026.) $)
+       a sub-division-ring.  Proof prepared with AI assistance from OpenAI
+       Codex.  (Contributed by Beckett Kaplinski, 23-Nov-2026.) $)
     rimimasdrg $p |- ( ph -> ( F " U ) e. ( SubDRing ` S ) ) $=
       ( cdr wcel cima csubrg cfv cress co csdrg crh syl eqid cbs rimrhm syl2anc
       crs sdrgsubrg rhmima c0g crn csn wfo wceq wf1o rimf1o f1ofo forn cnzr wne
@@ -540347,13 +540132,13 @@ $)
   $}
 
   ${
-    $d F a x $.  $d R a x $.  $d S a x $.  $d T a x $.  $d ph a x $.
     rimfldgenima.f $e |- ( ph -> F e. ( R RingIso S ) ) $.
     rimfldgenima.r $e |- ( ph -> R e. DivRing ) $.
     rimfldgenima.s $e |- ( ph -> S e. DivRing ) $.
     rimfldgenima.t $e |- ( ph -> T C_ ( Base ` R ) ) $.
     $( Taking the image under a ring isomorphism commutes with generating a
-       subfield.  (Contributed by Beckett Kaplinski, 23-Nov-2026.) $)
+       subfield.  Proof prepared with AI assistance from OpenAI Codex.
+       (Contributed by Beckett Kaplinski, 23-Nov-2026.) $)
     rimfldgenima $p |- ( ph -> ( F " ( R fldGen T ) ) =
       ( S fldGen ( F " T ) ) ) $=
       ( cfldgen co cima wss cbs cfv eqid crs wcel syl imass2 ccnv rimcnv rimf1o
@@ -540367,65 +540152,10 @@ $)
       UIADVEMVGVFMAVLDBVMGIUMDVEETSUQVC $.
   $}
 
-  ${
-    $d B f g t u v x y z $.  $d C f g t u v x y z $.  $d D f g t u v x y z $.
-    $d H f g t u v x y z $.  $d R f g t u v x y z $.  $d T f g t u v x y z $.
-    $d U f g t u v x y z $.  $d f g ph t u v x y z $.
-    rimrestabghm.b $e |- B = ( Base ` R ) $.
-    rimrestabghm.c $e |- C = { g e. ( R RingIso R ) |
-      A. z e. T ( g ` z ) = z } $.
-    rimrestabghm.d $e |- D = { g e. ( ( R |`s U ) RingIso ( R |`s U ) ) |
-      A. z e. T ( g ` z ) = z } $.
-    rimrestabghm.h $e |- H = ( f e. C |-> ( f |` U ) ) $.
-    rimrestabghm.s $e |- ( ph -> U e. ( SubRing ` R ) ) $.
-    rimrestabghm.t $e |- ( ph -> T C_ U ) $.
-    rimrestabghm.i $e |- ( ( ph /\ f e. C ) -> ( f " U ) = U ) $.
-    $( If every automorphism fixing a set pointwise preserves an intermediate
-       subring, restriction is a group homomorphism to the pointwise stabilizer
-       in the subring.  (Contributed by Beckett Kaplinski, 23-Nov-2026.) $)
-    rimrestabghm $p |- ( ph -> H e. ( ( ( SymGrp ` B ) |`s C )
-      GrpHom ( ( SymGrp ` U ) |`s D ) ) ) $=
-      ( wcel wceq vu vv csymg cfv cress co cplusg cbs eqid cgrp csubrg subrgrcl
-      csubg crg syl subrgss sstrd rimfixsubg subggrp subrgring subrgbas sseqtrd
-      wss fveq2d eleqtrrd wf cv cres wa crs wral adantr simpr id fveq1d ralbidv
-      eqeq1d elrab2 sylib simpld simprd rimressfix sylibr fmptd subgbas feq123d
-      a1i mpbid cvv reseq1d simprl simprr grpcld elexd resexg fvmptd3 ressplusg
-      ccom eqcomd oveqd subgss sseldd syl2anc eqtrd resco ffvelcdmd coeq12d crn
-      symgov wfo wf1o eqeltrrd rimf1o f1ofo forn eqimss cores isghmd ) AUAUBCUC
-      UDZDUEUFZUGUDZHUCUDZEUEUFZUGUDZXTYCKXTUHUDZYCUHUDZYEUIZYFUIYAUIZYDUIADXSU
-      MUDZSZXTUJSZABCDFGJLMAHFUKUDSZFUNSPHFULUOAGHCQAYLHCVCPHCFLUPUOUQURZDXSXTX
-      TUIZUSUOZAEYBUMUDZSZYCUJSAEFHUEUFZUHUDZUCUDZUMUDYPABYSEYRGJYSUIZNAYLYRUNS
-      PHFYRYRUIZUTUOAGHYSQAYLHYSTPHFYRUUBVAUOZVBURAYBYTUMAHYSUCUUCVDVDVEZEYBYCY
-      CUIZUSUOADEKVFZYEYFKVFAIDIVGZHVHZEKAUUGDSZVIZUUHYRYRVJUFZSBVGZUUHUDZUULTZ
-      BGVKZVIUUHESUUJBFGHUUGAYLUUIPVLUUJUUGFFVJUFZSZUULUUGUDZUULTZBGVKZUUJUUIUU
-      QUUTVIAUUIVMUULJVGZUDZUULTZBGVKZUUTJUUGUUPDUVAUUGTZUVCUUSBGUVEUVBUURUULUV
-      EUULUVAUUGUVEVNVOVQVPMVRVSZVTRAGHVCUUIQVLUUJUUQUUTUVFWAWBUVDUUOJUUHUUKEUV
-      AUUHTZUVCUUNBGUVGUVBUUMUULUVGUULUVAUUHUVGVNVOVQVPNVRWCOWDZADYEEYFKKKKTAKU
-      IWGAYJDYETZYMDXSXTYNWEUOZAYQEYFTUUDEYBYCUUEWEUOWFWHAUAVGZYESZUBVGZYESZVIZ
-      VIZUVKUVMYAUFZKUDUVQHVHZUVKKUDZUVMKUDZYDUFZUVPIUVQUUHUVRDKWIOUUGUVQTZUUGU
-      VQHUWBVNWJUVPUVQYEDUVPYEYAXTUVKUVMYGYHAYKUVOYOVLAUVLUVNWKZAUVLUVNWLZWMAUV
-      IUVOUVJVLZVEZUVPUVQWISUVRWISUVPUVQDUWFWNUVQHWIWOUOWPUVPUVRUVKUVMWRZHVHZUW
-      AUVPUVQUWGHUVPUVQUVKUVMXSUGUDZUFZUWGUVPYAUWIUVKUVMAYAUWITUVOAUWIYAADWISUW
-      IYATADYIYMWNDUWIXSXTWIYNUWIUIZWQUOWSVLWTUVPUVKXSUHUDZSUVMUWLSUWJUWGTUVPDU
-      WLUVKADUWLVCZUVOAYJUWMYMUWLDXSUWLUIZXAUOVLZUVPUVKYEDUWCUWEVEZXBUVPDUWLUVM
-      UWOUVPUVMYEDUWDUWEVEZXBCUWLUWIXSUVKUVMXSUIUWNUWKXIXCXDWJUVPUWHUVKUVMHVHZW
-      RZUWAUWHUWSTUVPUVKUVMHXEWGUVPUWAUWSUVPUWAUVSUVTWRZUWSUVPUWAUVSUVTYBUGUDZU
-      FZUWTUVPYDUXAUVSUVTAYDUXATUVOAUXAYDAEWISUXAYDTAEYPUUDWNEUXAYBYCWIUUEUXAUI
-      ZWQUOWSVLWTUVPUVSYBUHUDZSUVTUXDSUXBUWTTUVPEUXDUVSAEUXDVCZUVOAYQUXEUUDUXDE
-      YBUXDUIZXAUOVLZUVPDEUVKKAUUFUVOUVHVLZUWPXFXBUVPEUXDUVTUXGUVPDEUVMKUXHUWQX
-      FZXBHUXDUXAYBUVSUVTYBUIUXFUXCXIXCXDUVPUWTUVKHVHZUWRWRZUWSUVPUVSUXJUVTUWRU
-      VPIUVKUUHUXJDKWIOUUGUVKTZUUGUVKHUXLVNWJUWPUVPUVKWISUXJWISUVPUVKDUWPWNUVKH
-      WIWOUOWPUVPIUVMUUHUWRDKWIOUUGUVMTZUUGUVMHUXMVNWJUWQUVPUVMWISUWRWISUVPUVMD
-      UWQWNUVMHWIWOUOWPZXGUVPUWRXHZHVCZUXKUWSTUVPUXOHTUXPUVPUXOYSHUVPYSYSUWRXJZ
-      UXOYSTUVPYSYSUWRXKZUXQUVPUWRUUKSZUXRUVPUXSUULUWRUDZUULTZBGVKZUVPUWRESUXSU
-      YBVIUVPUVTUWREUXNUXIXLUVDUYBJUWRUUKEUVAUWRTZUVCUYABGUYCUVBUXTUULUYCUULUVA
-      UWRUYCVNVOVQVPNVRVSVTYSYSYRYRUWRUUAUUAXMUOYSYSUWRXNUOYSYSUWRXOUOAYSHTUVOA
-      HYSUUCWSVLXDUXOHXPUOUVKUWRHXQUOXDXDWSXDXDXDXR $.
-  $}
 
   ${
-    $d B a b t x $.  $d E a b t x $.  $d K a b t x $.  $d R a b t x $.
-    $d S a b t $.  $d a b ph t x $.
+    $d B a b x $.  $d E a b x $.  $d K x $.  $d R a b t x $.  $d S a b t $.
+    $d ph a b t x $.
     fracsubdrgfull.b $e |- B = ( Base ` R ) $.
     fracsubdrgfull.e $e |- E = ( RLReg ` R ) $.
     fracsubdrgfull.k $e |- K = ( x e. B |->
@@ -540434,8 +540164,8 @@ $)
     fracsubdrgfull.s $e |- ( ph -> S e. ( SubDRing ` ( Frac ` R ) ) ) $.
     fracsubdrgfull.i $e |- ( ph -> ( K " B ) C_ S ) $.
     $( Any subfield of the fraction field containing the embedded domain is the
-       whole fraction field.  (Contributed by Beckett Kaplinski,
-       23-Nov-2026.) $)
+       whole fraction field.  Proof prepared with AI assistance from OpenAI
+       Codex.  (Contributed by Beckett Kaplinski, 23-Nov-2026.) $)
     fracsubdrgfull $p |- ( ph -> S = ( Base ` ( Frac ` R ) ) ) $=
       ( va vb cfv wcel eqid wa adantr vt cfrac cbs csdrg wss sdrgss syl cv cerl
       cop cec wceq wrex cxp cqs simpr fracbas eleqtrrdi elrlocbasi cdvr c0g wne
@@ -540453,85 +540183,13 @@ $)
       WGWIWJ $.
   $}
 
-  ${
-    $d B a b t x $.  $d E a b t x $.  $d K a b t x $.  $d R a b t x $.
-    $d a b ph t x $.
-    fracfldgen.b $e |- B = ( Base ` R ) $.
-    fracfldgen.e $e |- E = ( RLReg ` R ) $.
-    fracfldgen.k $e |- K = ( x e. B |->
-      [ <. x , ( 1r ` R ) >. ] ( R ~RL E ) ) $.
-    fracfldgen.r $e |- ( ph -> R e. IDomn ) $.
-    $( The embedded integral domain generates its fraction field.  (Contributed
-       by Beckett Kaplinski, 23-Nov-2026.) $)
-    fracfldgen $p |- ( ph ->
-      ( ( Frac ` R ) fldGen ( K " B ) ) = ( Base ` ( Frac ` R ) ) ) $=
-      ( cfrac cfv cima cfldgen co cbs eqid fracfld flddrngd crh wcel wf cxp cqs
-      cerl wf1 cur idomcringd fracf1 rhmf syl fimassd fldgensdrg fracsubdrgfull
-      simprd fldgenssid ) ABCDDKLZFCMZNOEFGHIJAUQPLZURUQUSQZAUQADJRSZACUSFCAFDU
-      QTOUAZCUSFUBACCEUCDEUEOZUDFUFVBABCVCDDUGLZEFGHVDQADJUHVCQIUIUOCUSDUQFGUTU
-      JUKULZUMAUSURUQUTVAVEUPUN $.
-  $}
 
   ${
-    $d B x y z $.  $d F x y z $.  $d G x y z $.  $d R x y z $.  $d T x y z $.
-    $d ph x y z $.  $d x y z $.
-    rimfldgenext.b $e |- B = ( Base ` R ) $.
-    rimfldgenext.r $e |- ( ph -> R e. DivRing ) $.
-    rimfldgenext.f $e |- ( ph -> F e. ( R RingHom R ) ) $.
-    rimfldgenext.g $e |- ( ph -> G e. ( R RingIso R ) ) $.
-    rimfldgenext.t $e |- ( ph -> T C_ B ) $.
-    rimfldgenext.b0 $e |- ( ph -> ( R fldGen T ) = B ) $.
-    rimfldgenext.e $e |- ( ( ph /\ x e. T ) -> ( F ` x ) = ( G ` x ) ) $.
-    $( A ring endomorphism and an automorphism of a division ring are equal if
-       they agree on a generating set.  (Contributed by Beckett Kaplinski,
-       23-Nov-2026.) $)
-    rimfldgenext $p |- ( ph -> F = G ) $=
-      ( wcel syl cfv wceq adantr syl2anc vy vz crh co wf rhmf ffnd rimrhm cv wa
-      crs ccnv ccom crab eqid cdr rimcnv rhmco sselda fvco3d fveq2d wf1o rimf1o
-      wss f1ocnvfv1 3eqtrd adantlr cfldgen eleqtrrd rhmfldgenfix eqcomd 3eqtr4d
-      simpr wf1 wb f1ocnv f1of1 ffvelcdmd jca f1fveq mpbid eqfnfvd ) AUACFGACCF
-      AFDDUCUDZOZCCFUEZJCCDDFHHUFPZUGACCGAGWCOZCCGUEZAGDDUKUDZOZWGKDDGUHPCCDDGH
-      HUFPZUGAUAUIZCOZUJZWLFQZGULZQZWLGQZWPQZRZWOWRRZWNWLWPFUMZQZWLWQWSWNBUBUBU
-      IZXBQXDRUBCUNZCDEXBWLHXEUOADUPOWMISAXBWCOZWMAWPWCOZWDXFAWPWIOZXGAWJXHKDDG
-      UQPDDWPUHPJDDDWPFURTSAECVDWMLSABUIZEOZXIXBQZXIRWMAXJUJZXKXIFQZWPQXIGQZWPQ
-      ZXIXLCCXIWPFAWEXJWFSAECXILUSZUTXLXMXNWPNVAXLCCGVBZXICOXOXIRAXQXJAWJXQKCCD
-      DGHHVCPZSXPCCXIGVETVFVGWNWLCDEVHUDZAWMVMZAXSCRWMMSVIVJWNXCWQWNCCWLWPFAWEW
-      MWFSZXTUTVKWNXQWMWSWLRAXQWMXRSXTCCWLGVETVLWNCCWPVNZWOCOZWRCOZUJWTXAVOAYBW
-      MACCWPVBZYBAXQYEXRCCGVPPCCWPVQPSWNYCYDWNCCWLFYAXTVRWNCCWLGAWHWMWKSXTVRVSC
-      CWOWRWPVTTWAWB $.
-  $}
-
-  ${
-    $d A x y z $.  $d B x y z $.  $d F x y z $.  $d G x y z $.  $d R x y z $.
-    $d T x y z $.  $d Z x y z $.  $d ph x y z $.  $d x y z $.
-    rimfldgenrootuniq.b $e |- B = ( Base ` R ) $.
-    rimfldgenrootuniq.r $e |- ( ph -> R e. DivRing ) $.
-    rimfldgenrootuniq.f $e |- ( ph -> F e. ( R RingIso R ) ) $.
-    rimfldgenrootuniq.g $e |- ( ph -> G e. ( R RingIso R ) ) $.
-    rimfldgenrootuniq.t $e |- ( ph -> T C_ B ) $.
-    rimfldgenrootuniq.z $e |- ( ph -> Z : A --> B ) $.
-    rimfldgenrootuniq.b0 $e |- ( ph -> ( R fldGen ( T u. ran Z ) ) = B ) $.
-    rimfldgenrootuniq.1 $e |- ( ( ph /\ x e. T ) -> ( F ` x ) = ( G ` x ) ) $.
-    rimfldgenrootuniq.2 $e |- ( ph -> ( F o. Z ) = ( G o. Z ) ) $.
-    $( Automorphisms agreeing on a subset and on an indexed family agree on the
-       field generated by them.  (Contributed by Beckett Kaplinski,
-       23-Nov-2026.) $)
-    rimfldgenrootuniq $p |- ( ph -> F = G ) $=
-      ( wcel cfv vy crn cun crs co crh rimrhm syl frnd unssd cv wa wo wceq elun
-      simpr sylib wi ex wrex wfn ffnd fvelrnb adantr mpbid simprr eqcomd fveq2d
-      wb ccom wf simprl fvco3d fveq1d 3eqtrd rexlimddv jaod mpd rimfldgenext )
-      ABDEFIUBZUCZGHJKAGEEUDUESGEEUFUESLEEGUGUHMAFVTDNACDIOUIUJPABUKZWASZULZWBF
-      SZWBVTSZUMZWBGTZWBHTZUNZWDWCWGAWCUPWBFVTUOUQAWGWJURWCAWEWJWFAWEWJQUSAWFWJ
-      AWFULZUAUKZITZWBUNZWJUACWKWFWNUACUTZAWFUPAWFWOVIZWFAICVAWPACDIOVBUACWBIVC
-      UHVDVEWKWLCSZWNULZULZWHWMGTZWMHTZWIWSWBWMGWSWMWBWKWQWNVFZVGVHWSWTWLGIVJZT
-      ZWLHIVJZTXAWSXDWTWSCDWLGIWKCDIVKZWRAXFWFOVDVDZWKWQWNVLZVMVGWSWLXCXEWKXCXE
-      UNZWRAXIWFRVDVDVNWSCDWLHIXGXHVMVOWSWMWBHXBVHVOVPUSVQVDVRVS $.
-  $}
-
-  ${
-    $d B d f g t x y z $.  $d C d f g t x y z $.  $d I d f g t x y z $.
-    $d K d f g t x y z $.  $d P d f g t x y z $.  $d R d f g t x y z $.
-    $d T d f g t x y z $.  $d Z d f g t x y z $.  $d d f g ph t x y z $.
+    $d B g x y z $.  $d C d $.  $d C f $.  $d C g $.  $d C t $.  $d C x $.
+    $d C y $.  $d I x y $.  $d K d $.  $d K t $.  $d K x $.  $d K y $.
+    $d P d $.  $d P f $.  $d P t $.  $d P x $.  $d P y $.  $d R g $.
+    $d T g z $.  $d Z f g $.  $d ph d $.  $d ph f $.  $d ph t $.  $d ph x $.
+    $d ph y $.  $d ph z $.  $d d t $.  $d f g t z $.  $d f x y $.
     rimfixrootghm.b $e |- B = ( Base ` R ) $.
     rimfixrootghm.c $e |- C = { g e. ( R RingIso R ) |
       A. z e. T ( g ` z ) = z } $.
@@ -540547,8 +540205,8 @@ $)
       ( Z o. d ) = ( t o. Z ) ) $.
     $( Base-fixing automorphisms that preserve distinct indexed roots act on
        their indices by a group homomorphism.  If every permutation of the
-       indices lifts, the action is onto.  (Contributed by Beckett Kaplinski,
-       2-Dec-2026.) $)
+       indices lifts, the action is onto.  Proof prepared with AI assistance
+       from OpenAI Codex.  (Contributed by Beckett Kaplinski, 2-Dec-2026.) $)
     rimfixrootghm $p |- ( ph ->
       ( K e. ( ( ( SymGrp ` B ) |`s C ) GrpHom ( SymGrp ` I ) )
       /\ K : C -onto-> P
@@ -540626,82 +540284,14 @@ $)
       WLZWDLLVWGYIVFAUVCUXDUAVPLLVGVWGUUEWKYCXPWVBVWLVWMWVEYDYEYSUUF $.
   $}
 
-  ${
-    $d B d f g t x y z $.  $d C d f g t x y z $.  $d I d f g t x y z $.
-    $d K d f g t x y z $.  $d P d f g t x y z $.  $d R d f g t x y z $.
-    $d T d f g t x y z $.  $d Z d f g t x y z $.  $d d f g ph t x y z $.
-    rimfixrootgim.b $e |- B = ( Base ` R ) $.
-    rimfixrootgim.c $e |- C = { g e. ( R RingIso R ) |
-      A. z e. T ( g ` z ) = z } $.
-    rimfixrootgim.p $e |- P = ( Base ` ( SymGrp ` I ) ) $.
-    rimfixrootgim.k $e |- K = ( f e. C |->
-      ( ( `' Z o. ( f |` ran Z ) ) o. Z ) ) $.
-    rimfixrootgim.r $e |- ( ph -> R e. DivRing ) $.
-    rimfixrootgim.i $e |- ( ph -> I e. _V ) $.
-    rimfixrootgim.t $e |- ( ph -> T C_ B ) $.
-    rimfixrootgim.z $e |- ( ph -> Z : I -1-1-> B ) $.
-    rimfixrootgim.g $e |- ( ph -> ( R fldGen ( T u. ran Z ) ) = B ) $.
-    rimfixrootgim.a $e |- ( ph -> A. g e. C ( g " ran Z ) = ran Z ) $.
-    rimfixrootgim.s $e |- ( ph -> A. d e. P E. t e. C
-      ( Z o. d ) = ( t o. Z ) ) $.
-    $( If automorphisms fixing a subset preserve an indexed family of distinct
-       generators and realize every permutation, their action on the indices is
-       a group isomorphism.  (Contributed by Beckett Kaplinski,
-       23-Nov-2026.) $)
-    rimfixrootgim $p |- ( ph ->
-      K e. ( ( ( SymGrp ` B ) |`s C ) GrpIso ( SymGrp ` I ) ) ) $=
-      ( vx vy csymg cfv cress co cghm wcel cbs wf1o cgim wfo ccom rimfixrootghm
-      cv wceq wral simp1d wf1 wf wi ccnv crn cres wa adantr crs simpr id fveq1d
-      eqeq1d ralbidv elrab2 sylib simpld rimf1o syl cima imaeq1d rspcva syl2anc
-      f1of1 eqid f1imaperm cvv elsymgbas mpbird fmptd cdr simprl simprr wss f1f
-      wb cun cfldgen simprd fveq2d eqeq12d eqtr4d reseq1d coeq2d coeq1d fvmptd3
-      elexd eqtrd eqcomd 3eqtrd rimfldgenrootuniq ex ralrimivva sylanbrc simp2d
-      dff13 df-f1o csubg drngringd rimfixsubg subgbas f1oeq2d mpbid isgim ) ALD
-      UHUIZEUJUKZKUHUIZULUKUMZYIUNUIZFLUOZLYIYJUPUKUMAYKEFLUQZMUFUTZLUIZURZYOMU
-      RZVAZUFEVBZAUFBCDEFGHIJKLMNOPQRSTUAUBUDUEUSZVCAEFLUOZYMAEFLVDZYNUUBAEFLVE
-      YPUGUTZLUIZVAZYOUUDVAZVFZUGEVBUFEVBUUCAIEMVGZIUTZMVHZVIZURZMURZFLAUUJEUMZ
-      VJZUUNFUMZKKUUNUOZUUPUURMUUNURUUJMURVAUUPKDUUNUUJMAKDMVDZUUOUBVKUUPDDUUJU
-      OZDDUUJVDUUPUUJGGVLUKZUMZUUTUUPUVBBUTZUUJUIZUVCVAZBHVBZUUPUUOUVBUVFVJAUUO
-      VMZUVCJUTZUIZUVCVAZBHVBZUVFJUUJUVAEUVHUUJVAZUVJUVEBHUVLUVIUVDUVCUVLUVCUVH
-      UUJUVLVNZVOVPVQPVRVSVTDDGGUUJOOWAWBDDUUJWGWBUUPUUOUVHUUKWCZUUKVAZJEVBZUUJ
-      UUKWCZUUKVAZUVGAUVPUUOUDVKUVOUVRJUUJEUVLUVNUVQUUKUVLUVHUUJUUKUVMWDVPWEWFU
-      UNWHWIVTUUPKWJUMZUUQUURWSAUVSUUOTVKKFUUNYJWJYJWHZQWKWBWLRWMAUUHUFUGEEAYOE
-      UMZUUDEUMZVJZVJZUUFUUGUWDUUFVJZCKDGHYOUUDMOUWDGWNUMZUUFAUWFUWCSVKVKUWDYOU
-      VAUMZUUFUWDUWGUVCYOUIZUVCVAZBHVBZUWDUWAUWGUWJVJAUWAUWBWOZUVKUWJJYOUVAEUVH
-      YOVAZUVJUWIBHUWLUVIUWHUVCUWLUVCUVHYOUWLVNZVOVPVQPVRVSZVTZVKUWDUUDUVAUMZUU
-      FUWDUWPUVCUUDUIZUVCVAZBHVBZUWDUWBUWPUWSVJAUWAUWBWPZUVKUWSJUUDUVAEUVHUUDVA
-      ZUVJUWRBHUXAUVIUWQUVCUXAUVCUVHUUDUXAVNZVOVPVQPVRVSZVTZVKUWDHDWQZUUFAUXEUW
-      CUAVKVKUWDKDMVEZUUFAUXFUWCAUUSUXFUBKDMWRWBVKVKUWDGHUUKWTXAUKDVAZUUFAUXGUW
-      CUCVKVKUWECUTZHUMZVJZUXHYOUIZUXHUXHUUDUIZUXJUXIUWJUXKUXHVAZUWEUXIVMZUWEUW
-      JUXIUWDUWJUUFUWDUWGUWJUWNXBVKVKUWIUXMBUXHHUVCUXHVAZUWHUXKUVCUXHUXOUVCUXHY
-      OUXOVNZXCUXPXDWEWFUXJUXIUWSUXLUXHVAZUXNUWEUWSUXIUWDUWSUUFUWDUWPUWSUXCXBVK
-      VKUWRUXQBUXHHUXOUWQUXLUVCUXHUXOUVCUXHUUDUXPXCUXPXDWEWFXEUWEYRYQMUUEURZUUD
-      MURZUWEYQYRUWDYSUUFUWDYQMUUIYOUUKVIZURZMURZURZYRUWDYPUYBMUWDIYOUUNUYBELWJ
-      RUUJYOVAZUUMUYAMUYDUULUXTUUIUYDUUJYOUUKUYDVNXFXGXHUWKUWDUYBFUWDUYBFUMZKKU
-      YBUOZUWDUYFUYCYRVAZUWDKDUYBYOMAUUSUWCUBVKZUWDDDYOUOZDDYOVDUWDUWGUYIUWODDG
-      GYOOOWAWBDDYOWGWBUWDUWAUVPYOUUKWCZUUKVAZUWKAUVPUWCUDVKZUVOUYKJYOEUWLUVNUY
-      JUUKUWLUVHYOUUKUWMWDVPWEWFUYBWHWIZVTUWDUVSUYEUYFWSAUVSUWCTVKZKFUYBYJWJUVT
-      QWKWBWLXJXIXGUWDUYFUYGUYMXBXKVKXLUWEYPUUEMUWDUUFVMXGUWDUXRUXSVAUUFUWDUXRM
-      UUIUUDUUKVIZURZMURZURZUXSUWDUUEUYQMUWDIUUDUUNUYQELWJRUUJUUDVAZUUMUYPMUYSU
-      ULUYOUUIUYSUUJUUDUUKUYSVNXFXGXHUWTUWDUYQFUWDUYQFUMZKKUYQUOZUWDVUAUYRUXSVA
-      ZUWDKDUYQUUDMUYHUWDDDUUDUOZDDUUDVDUWDUWPVUCUXDDDGGUUDOOWAWBDDUUDWGWBUWDUW
-      BUVPUUDUUKWCZUUKVAZUWTUYLUVOVUEJUUDEUXAUVNVUDUUKUXAUVHUUDUUKUXBWDVPWEWFUY
-      QWHWIZVTUWDUVSUYTVUAWSUYNKFUYQYJWJUVTQWKWBWLXJXIXGUWDVUAVUBVUFXBXKVKXMXNX
-      OXPUFUGEFLXSXQAYKYNYTUUAXREFLXTXQAEYLFLAEYHYAUIUMEYLVAABDEGHJOPAGSYBUAYCE
-      YHYIYIWHYDWBYEYFYLFYIYJLYLWHQYGXQ $.
-
-  $}
-
 
   ${
-    $d a d f g t x z $.  $d A a d f g t x z $.  $d C a d f g t x z $.
-    $d D a d f g t x z $.  $d E a d f g t x z $.  $d F a d f g t x z $.
-    $d H a d f g t x z $.  $d I a d f g t x z $.  $d P a d f g t x z $.
-    $d R a d f g t x z $.  $d S a d f g t x z $.  $d T a d f g t x z $.
-    $d U a d f g t x z $.  $d X a d f g t x z $.  $d Z a d f g t x z $.
-    $d a d f g ph t x z $.
-    rimrootpermlift.c $e |- C = { g e. ( R RingIso R ) |
-      A. z e. T ( g ` z ) = z } $.
+    $d A a g z $.  $d C f $.  $d C g $.  $d C t $.  $d C x $.  $d D t $.
+    $d E t $.  $d E z $.  $d F a $.  $d F t $.  $d F z $.  $d H t $.  $d P g $.
+    $d P t $.  $d P z $.  $d R a g $.  $d S a g $.  $d T a g $.  $d U a $.
+    $d U f $.  $d U g $.  $d X t $.  $d X z $.  $d Z g $.  $d Z t $.  $d Z x $.
+    $d ph d $.  $d ph g $.  $d ph t $.  $d ph z $.  $d d g t $.  $d d x $.
+    $d d z $.  $d f t $.  $d t x $.
     rimrootpermlift.d $e |- D = { g e. ( ( R |`s U ) RingIso ( R |`s U ) ) |
       A. z e. T ( g ` z ) = z } $.
     rimrootpermlift.e $e |- E = { g e. ( S RingIso S ) |
@@ -540720,7 +540310,8 @@ $)
     $( Permutations realized by automorphisms of an indexed family can be
        transported by an isomorphism to an intermediate subring and lifted to
        the ambient field when restriction of the base-fixing automorphisms is
-       onto.  (Contributed by Beckett Kaplinski, 2-Dec-2026.) $)
+       onto.  Proof prepared with AI assistance from OpenAI Codex.
+       (Contributed by Beckett Kaplinski, 2-Dec-2026.) $)
     rimrootpermlift $p |- ( ph -> A. d e. P E. t e. C
       ( Z o. d ) = ( t o. Z ) ) $=
       ( vx va cv ccom wceq wrex wcel simpr wral adantr rsp syl mpd ccnv cfv wfo
@@ -540729,30 +540320,30 @@ $)
       id coeq1i a1i coass coeq2i cid cres wf1o rimf1o f1ococnv1 frnd cores wrel
       crn wfun ffund funrel coi2 eqtrd eqtr3d coeq2d eqtr4d reseq1d elex resexg
       cvv fvmptd3 wf f1of feq1d mpbird sseqtrrd rspcedvdw rexlimddv wb cbvrexvw
-      fcod mpbid ralrimiva ) ASTUPZUQZCUPZSUQZURZCEUSZTGAYMGUTZVJZRYMUQZMUPZRUQ
-      ZURZYRMNYTYSUUDMNUSZAYSVAYTUUETGVBZYSUUEVKAUUFYSUMVCUUETGVDVEVFYTUUBNUTZU
-      UDVJZVJZYNUNUPZSUQZURZUNEUSZYRUUIOUUBUQZOVGZUQZYOPVHZURZUUMCEUUIEFPVIZUUP
-      FUTUURCEUSYTUUSUUHAUUSYSUKVCVCUUIBNFIHKVLVMZDJUOOUUBNBUPZUUBVHZUVAURZBDVB
-      ZMIIVNVMZVOUVAUOUPZVHZUVAURZBDVBZUOUVEVOUCUVDUVIMUOUVEUUBUVFURZUVCUVHBDUV
-      JUVBUVGUVAUVJUVAUUBUVFUVJWNVPVQZVRVSVTFUVCBJVBZMUUTUUTVNVMZVOUVHBJVBZUOUV
-      MVOUBUVLUVNMUOUVMUVJUVCUVHBJUVKVRVSVTYTOIUUTVNVMUTZUUHAUVOYSUGVCVCUUIUUHU
-      UGYTUUHVAZUUGUUDWAVEYTDIWBVHZWCZUUHAUVRYSUHVCVCYTJUUTWBVHZWCZUUHAUVTYSAJK
-      UVSUIAKHWDVHUTKUVSURUFKHUUTUUTWEWFVEZWGVCVCYTODWHJURZUUHAUWBYSUJVCVCWICEF
-      UUPPWJWKUUIYOEUTZUURVJZVJZUULYQUNYOEUUJYOURZUUKYPYNUWFUUJYOSUWFWNWLWMZUWE
-      UWDUWCUUIUWDVAZUWCUURWAVEZUWEYNUUPSUQZYPUUIYNUWJURUWDUUIYNORUQZYMUQZUWJYN
-      UWLURUUISUWKYMUEWOWPUUIUWLOUUAUQZUWJUWLUWMURUUIORYMWQWPUUIUWJOUUCUQZUWMUU
-      IUWJUUPUWKUQZUWNUWJUWOURUUISUWKUUPUEWRWPUUIUWOUUNUUOUWKUQZUQZUWNUWOUWQURU
-      UIUUNUUOUWKWQWPUUIUWQUUNRUQZUWNUUIUWPRUUNUUIUUOOUQZRUQZUWPRUWTUWPURUUIUUO
-      ORWQWPUUIUWTWSUVQWTZRUQZRUUIUWSUXARUUIUVQUVSOXAZUWSUXAURYTUXCUUHAUXCYSAUV
-      OUXCUGUVQUVSIUUTOUVQWEUVSWEXBVEZVCVCUVQUVSOXCVEWLUUIUXBWSRUQZRUUIRXGUVQWC
-      ZUXBUXEURYTUXFUUHAUXFYSAQUVQRULXDVCVCWSRUVQXEVEUUIRXFZUXERURYTUXGUUHAUXGY
-      SARXHUXGAQUVQRULXIRXJVEVCVCRXKVEXLXLXMXNUWRUWNURUUIOUUBRWQWPXLXLXLUUIUUAU
-      UCOUUIUUHUUDUVPUUGUUDVAVEXNXOXOXLVCUWEUWJYOKWTZSUQZYPUWEUUPUXHSUWEUUPUUQU
-      XHUWEUWDUURUWHUWCUURVAVEUWELYOLUPZKWTUXHEPXSUDUXJYOURZUXJYOKUXKWNXPUWIUWE
-      YOXSUTZUXHXSUTUWEUWCUXLUWIYOEXQVEYOKXSXRVEXTXLWLUWESXGZKWCZUXIYPURUUIUXNU
-      WDYTUXNUUHAUXNYSAUXMUVSKAQUVSSAQUVSSYAQUVSUWKYAAQUVQUVSORAUXCUVQUVSOYAUXD
-      UVQUVSOYBVEULYJAQUVSSUWKSUWKURAUEWPYCYDXDUWAYEVCVCVCYOSKXEVEXLXLYFYGUUMYR
-      YHUUIUULYQUNCEUWGYIWPYKYGYL $.
+      fcod mpbid ralrimiva ) ASTUOZUPZCUOZSUPZUQZCEURZTGAYLGUSZVIZRYLUPZMUOZRUP
+      ZUQZYQMNYSYRUUCMNURZAYRUTYSUUDTGVAZYRUUDVJAUUEYRULVBUUDTGVCVDVEYSUUANUSZU
+      UCVIZVIZYMUMUOZSUPZUQZUMEURZYQUUHOUUAUPZOVFZUPZYNPVGZUQZUULCEUUHEFPVHZUUO
+      FUSUUQCEURYSUURUUGAUURYRUJVBVBUUHBNFIHKVKVLZDJUNOUUANBUOZUUAVGZUUTUQZBDVA
+      ZMIIVMVLZVNUUTUNUOZVGZUUTUQZBDVAZUNUVDVNUBUVCUVHMUNUVDUUAUVEUQZUVBUVGBDUV
+      IUVAUVFUUTUVIUUTUUAUVEUVIWMVOVPZVQVRVSFUVBBJVAZMUUSUUSVMVLZVNUVGBJVAZUNUV
+      LVNUAUVKUVMMUNUVLUVIUVBUVGBJUVJVQVRVSYSOIUUSVMVLUSZUUGAUVNYRUFVBVBUUHUUGU
+      UFYSUUGUTZUUFUUCVTVDYSDIWAVGZWBZUUGAUVQYRUGVBVBYSJUUSWAVGZWBZUUGAUVSYRAJK
+      UVRUHAKHWCVGUSKUVRUQUEKHUUSUUSWDWEVDZWFVBVBYSODWGJUQZUUGAUWAYRUIVBVBWHCEF
+      UUOPWIWJUUHYNEUSZUUQVIZVIZUUKYPUMYNEUUIYNUQZUUJYOYMUWEUUIYNSUWEWMWKWLZUWD
+      UWCUWBUUHUWCUTZUWBUUQVTVDZUWDYMUUOSUPZYOUUHYMUWIUQUWCUUHYMORUPZYLUPZUWIYM
+      UWKUQUUHSUWJYLUDWNWOUUHUWKOYTUPZUWIUWKUWLUQUUHORYLWPWOUUHUWIOUUBUPZUWLUUH
+      UWIUUOUWJUPZUWMUWIUWNUQUUHSUWJUUOUDWQWOUUHUWNUUMUUNUWJUPZUPZUWMUWNUWPUQUU
+      HUUMUUNUWJWPWOUUHUWPUUMRUPZUWMUUHUWORUUMUUHUUNOUPZRUPZUWORUWSUWOUQUUHUUNO
+      RWPWOUUHUWSWRUVPWSZRUPZRUUHUWRUWTRUUHUVPUVROWTZUWRUWTUQYSUXBUUGAUXBYRAUVN
+      UXBUFUVPUVRIUUSOUVPWDUVRWDXAVDZVBVBUVPUVROXBVDWKUUHUXAWRRUPZRUUHRXFUVPWBZ
+      UXAUXDUQYSUXEUUGAUXEYRAQUVPRUKXCVBVBWRRUVPXDVDUUHRXEZUXDRUQYSUXFUUGAUXFYR
+      ARXGUXFAQUVPRUKXHRXIVDVBVBRXJVDXKXKXLXMUWQUWMUQUUHOUUARWPWOXKXKXKUUHYTUUB
+      OUUHUUGUUCUVOUUFUUCUTVDXMXNXNXKVBUWDUWIYNKWSZSUPZYOUWDUUOUXGSUWDUUOUUPUXG
+      UWDUWCUUQUWGUWBUUQUTVDUWDLYNLUOZKWSUXGEPXRUCUXIYNUQZUXIYNKUXJWMXOUWHUWDYN
+      XRUSZUXGXRUSUWDUWBUXKUWHYNEXPVDYNKXRXQVDXSXKWKUWDSXFZKWBZUXHYOUQUUHUXMUWC
+      YSUXMUUGAUXMYRAUXLUVRKAQUVRSAQUVRSXTQUVRUWJXTAQUVPUVRORAUXBUVPUVROXTUXCUV
+      PUVROYAVDUKYIAQUVRSUWJSUWJUQAUDWOYBYCXCUVTYDVBVBVBYNSKXDVDXKXKYEYFUULYQYG
+      UUHUUKYPUMCEUWFYHWOYJYFYK $.
   $}
 
 
@@ -540848,8 +540439,9 @@ $)
     fldpowratio.p $e |- ( ph -> ( N ( .g ` ( mulGrp ` R ) ) C ) =
       ( N ( .g ` ( mulGrp ` R ) ) A ) ) $.
     $( If two elements have the same power and the denominator is nonzero,
-       raising their quotient to that power gives unity.  (Contributed by
-       Beckett Kaplinski, 29-Nov-2026.) $)
+       raising their quotient to that power gives unity.  Proof prepared with
+       AI assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
+       29-Nov-2026.) $)
     fldpowratio $p |- ( ph -> ( Q e. ( Base ` R )
       /\ ( N ( .g ` ( mulGrp ` R ) ) Q ) = ( 1r ` R )
       /\ ( Q ( .r ` R ) A ) = C ) ) $=
@@ -540869,8 +540461,6 @@ $)
   $}
 
   ${
-    $d A m n $.  $d B m n $.  $d F m n $.  $d N m n $.  $d R m n $.
-    $d m n ph $.
     rhmradicalratio.b $e |- B = ( Base ` R ) $.
     rhmradicalratio.p $e |- .^ = ( .g ` ( mulGrp ` R ) ) $.
     rhmradicalratio.d $e |- ./ = ( /r ` R ) $.
@@ -540885,8 +540475,9 @@ $)
     rhmradicalratio.e $e |- ( ph -> N e. NN0 ) $.
     rhmradicalratio.x $e |- ( ph -> ( F ` ( N .^ A ) ) = ( N .^ A ) ) $.
     $( If a field endomorphism fixes a power of a nonzero element, the quotient
-       of the image by the element is a corresponding root of unity.
-       (Contributed by Beckett Kaplinski, 23-Nov-2026.) $)
+       of the image by the element is a corresponding root of unity.  Proof
+       prepared with AI assistance from OpenAI Codex.  (Contributed by Beckett
+       Kaplinski, 23-Nov-2026.) $)
     rhmradicalratio $p |- ( ph ->
       ( Q e. B /\ ( N .^ Q ) = .1. /\ ( Q .x. A ) = ( F ` A ) ) ) $=
       ( wcel co wceq cfv cbs cmgp cmg cur cmulr cdvr oveqi eqtri a1i eleqtrd wf
@@ -540901,115 +540492,15 @@ $)
       LWMHAWIWNWQXIWAHWMUHARURWBVQAWFWPWGWFWPUHAGWOEBPUPURAWIWNWQXIWDVQWC $.
   $}
 
-  ${
-    $d A t x y z $.  $d B t x y z $.  $d F t x y z $.  $d G t x y z $.
-    $d N t x y z $.  $d R t x y z $.  $d T t x y z $.  $d ph t x y z $.
-    $d t x y z $.
-    rimradicalcom.b $e |- B = ( Base ` R ) $.
-    rimradicalcom.r $e |- ( ph -> R e. Field ) $.
-    rimradicalcom.t $e |- ( ph -> T C_ B ) $.
-    rimradicalcom.a $e |- ( ph -> A e. B ) $.
-    rimradicalcom.n $e |- ( ph -> A =/= ( 0g ` R ) ) $.
-    rimradicalcom.e $e |- ( ph -> N e. NN0 ) $.
-    rimradicalcom.p $e |- ( ph -> ( N ( .g ` ( mulGrp ` R ) ) A ) e. T ) $.
-    rimradicalcom.u $e |- ( ph -> A. t e. B
-      ( ( N ( .g ` ( mulGrp ` R ) ) t ) = ( 1r ` R ) -> t e. T ) ) $.
-    rimradicalcom.g $e |- ( ph -> ( R fldGen ( T u. { A } ) ) = B ) $.
-    rimradicalcom.f $e |- ( ph -> F e. ( R RingIso R ) ) $.
-    rimradicalcom.h $e |- ( ph -> G e. ( R RingIso R ) ) $.
-    rimradicalcom.1 $e |- ( ph -> A. t e. T ( F ` t ) = t ) $.
-    rimradicalcom.2 $e |- ( ph -> A. t e. T ( G ` t ) = t ) $.
-    $( Two automorphisms fixing the base of a simple radical extension commute
-       when the base contains all the corresponding roots of unity.
-       (Contributed by Beckett Kaplinski, 23-Nov-2026.) $)
-    rimradicalcom $p |- ( ph -> ( F o. G ) = ( G o. F ) ) $=
-      ( vx csn cun ccom flddrngd crs co wcel crh rimco syl2anc rimrhm syl snssd
-      unssd cv wa wo cfv wceq simpr elun biimpi wi wf rhmf adantr sseldd fvco3d
-      wss wral id fveq2d eqeq12d rspcva 3eqtrd eqtr4d ex cdvr cmulr cmg cur c0g
-      cmgp eqid simp3d eqcomd simp1d rhmmul syl3anc simp2d oveq2d eqeq1d eleq1d
-      rhmradicalratio imbi12d eqtrd drngringd ringassd fldcrngd crngcomd oveq1d
-      mpd oveq12d elsni 3eqtr4d jaod rimfldgenext ) AUCDEFCUDZUEZGHUFZHGUFZJAEK
-      UGZAXMEEUHUIZUJZXMEEUKUIZUJAGXPUJZHXPUJZXQSTEEEGHULUMEEXMUNUOAXTXSXNXPUJT
-      SEEEHGULUMAFXKDLACDMUPUQRAUCURZXLUJZUSZYAFUJZYAXKUJZUTZYAXMVAZYAXNVAZVBZY
-      CYBYFAYBVCYBYFYAFXKVDVEUOAYFYIVFYBAYDYIYEAYDYIAYDUSZYGYAYHYJYGYAHVAZGVAYA
-      GVAZYAYJDDYAGHADDHVGZYDAHXRUJZYMAXTYNTEEHUNUOZDDEEHJJVHUOZVIYJFDYAAFDVLYD
-      LVIAYDVCZVJZVKYJYKYAGYJYDBURZHVAZYSVBZBFVMZYKYAVBZYQAUUBYDUBVIUUAUUCBYAFY
-      SYAVBZYTYKYSYAUUDYSYAHUUDVNZVOUUEVPVQUMZVOYJYDYSGVAZYSVBZBFVMZYLYAVBZYQAU
-      UIYDUAVIUUHUUJBYAFUUDUUGYLYSYAUUDYSYAGUUEVOUUEVPVQUMZVRYJYHYLHVAYKYAYJDDY
-      AHGADDGVGZYDAGXRUJZUULAXSUUMSEEGUNUOZDDEEGJJVHUOZVIYRVKYJYLYAHUUKVOUUFVRV
-      SVTAYEYIAYEUSZCXMVAZCXNVAZYGYHAUUQUURVBYEAUUQCHVAZCEWAVAZUIZCGVAZCUUTUIZC
-      EWBVAZUIZUVDUIZUVCUVACUVDUIZUVDUIZUURAUUQUVAGVAZUVBUVDUIZUVFAUUQUUSGVAUVG
-      GVAZUVJADDCGHYPMVKAUUSUVGGAUVGUUSAUVADUJZIUVAEWFVAWCVAZUIZEWDVAZVBZUVGUUS
-      VBZACDUUTUVAEUVDUVOUVMHIEWEVAZJUVMWGZUUTWGZUVDWGZUVRWGZUVOWGZUVAWGKYOMNOA
-      ICUVMUIZFUJZUUBUWDHVAZUWDVBZPUBUUAUWGBUWDFYSUWDVBZYTUWFYSUWDUWHYSUWDHUWHV
-      NZVOUWIVPVQUMWQZWHWIZVOAUUMUVLCDUJZUVKUVJVBUUNAUVLUVPUVQUWJWJZMUVACEEUVDU
-      VDGDJUWAUWAWKWLVRAUVIUVAUVBUVEUVDAUVAFUJZUUIUVIUVAVBZAUVPUWNAUVLUVPUVQUWJ
-      WMAUVLIYSUVMUIZUVOVBZYSFUJZVFZBDVMZUVPUWNVFZUWMQUWSUXABUVADYSUVAVBZUWQUVP
-      UWRUWNUXBUWPUVNUVOUXBYSUVAIUVMUXBVNZWNWOUXBYSUVAFUXCWPWRVQUMXEUAUUHUWOBUV
-      AFUXBUUGUVIYSUVAUXBYSUVAGUXCVOUXCVPVQUMAUVEUVBAUVCDUJZIUVCUVMUIZUVOVBZUVE
-      UVBVBZACDUUTUVCEUVDUVOUVMGIUVRJUVSUVTUWAUWBUWCUVCWGKUUNMNOAUWEUUIUWDGVAZU
-      WDVBZPUAUUHUXIBUWDFUWHUUGUXHYSUWDUWHYSUWDGUWIVOUWIVPVQUMWQZWHWIZXFWSAUVFU
-      VAUVCUVDUIZCUVDUIZUVCUVAUVDUIZCUVDUIUVHAUXMUVFADEUVDUVAUVCCJUWAAEXOWTZUWM
-      AUXDUXFUXGUXJWJZMXAWIAUXLUXNCUVDAUXNUXLADEUVDUVCUVAJUWAAEKXBUXPUWMXCWIXDA
-      DEUVDUVCUVACJUWAUXOUXPUWMMXAVRAUURUVHAUURUVCHVAZUUSUVDUIZUVHAUURUVBHVAUVE
-      HVAZUXRADDCHGUUOMVKAUVBUVEHUXKVOAYNUXDUWLUXSUXRVBYOUXPMUVCCEEUVDUVDHDJUWA
-      UWAWKWLVRAUXQUVCUUSUVGUVDAUVCFUJZUUBUXQUVCVBZAUXFUXTAUXDUXFUXGUXJWMAUXDUW
-      TUXFUXTVFZUXPQUWSUYBBUVCDYSUVCVBZUWQUXFUWRUXTUYCUWPUXEUVOUYCYSUVCIUVMUYCV
-      NZWNWOUYCYSUVCFUYDWPWRVQUMXEUBUUAUYABUVCFUYCYTUXQYSUVCUYCYSUVCHUYDVOUYDVP
-      VQUMUWKXFWSWIVRVIUUPYACXMUUPYEYACVBAYEVCYACXGUOZVOUUPYACXNUYEVOXHVTXIVIXE
-      XJ $.
-  $}
 
   ${
-    $d A f t x y $.  $d B f t x y $.  $d C f t x y $.  $d N f t x y $.
-    $d R f t x y $.  $d T f t x y $.  $d f ph t x y $.
-    rimradicalabl.b $e |- B = ( Base ` R ) $.
-    rimradicalabl.c $e |- C = { f e. ( R RingIso R ) |
-      A. t e. T ( f ` t ) = t } $.
-    rimradicalabl.r $e |- ( ph -> R e. Field ) $.
-    rimradicalabl.t $e |- ( ph -> T C_ B ) $.
-    rimradicalabl.a $e |- ( ph -> A e. B ) $.
-    rimradicalabl.n $e |- ( ph -> A =/= ( 0g ` R ) ) $.
-    rimradicalabl.e $e |- ( ph -> N e. NN0 ) $.
-    rimradicalabl.p $e |- ( ph -> ( N ( .g ` ( mulGrp ` R ) ) A ) e. T ) $.
-    rimradicalabl.u $e |- ( ph -> A. t e. B
-      ( ( N ( .g ` ( mulGrp ` R ) ) t ) = ( 1r ` R ) -> t e. T ) ) $.
-    rimradicalabl.g $e |- ( ph -> ( R fldGen ( T u. { A } ) ) = B ) $.
-    $( A simple extension by a nonzero radical has an abelian automorphism
-       group over a base that contains the corresponding roots of unity.
-       (Contributed by Beckett Kaplinski, 23-Nov-2026.) $)
-    rimradicalabl $p |- ( ph ->
-      ( ( SymGrp ` B ) |`s C ) e. Abel ) $=
-      ( wcel vx vy csymg cfv cress co cgrp ccmn cabl csubg drngringd rimfixsubg
-      flddrngd eqid subggrp syl cmnd cv cplusg wceq cbs wral grpmndd wa cvv crs
-      ccom rabex2 ressplusg ax-mp a1i oveqd eqcomd subgss adantr simprl subgbas
-      ovex wss eleqtrrd sseldd simprr symgov syl2anc cfield c0g wne cn0 cmg cur
-      cmgp wi csn cun cfldgen fveq1d eqeq1d ralbidv elrab2 simpld rimradicalcom
-      id sylib simprd 3eqtrd eqtr3d eqtr4d ralrimivva iscmn sylanbrc isabl ) AD
-      UCUDZEUEUFZUGTZXMUHTZXMUITAEXLUJUDTZXNABDEFGHJKAFAFLUMUKMULZEXLXMXMUNZUOU
-      PZAXMUQTUAURZUBURZXMUSUDZUFZYAXTYBUFZUTZUBXMVAUDZVBUAYFVBXOAXMXSVCAYEUAUB
-      YFYFAXTYFTZYAYFTZVDZVDZYCYAXTVGZYDYJYCXTYAXLUSUDZUFZXTYAVGZYKYJYMYCYJYLYB
-      XTYAYLYBUTZYJEVETYOBURZHURZUDZYPUTZBGVBZHFFVFUFZEKFFVFVRVHEYLXLXMVEXRYLUN
-      ZVIVJVKZVLVMYJXTXLVAUDZTZYAUUDTZYMYNUTYJEUUDXTAEUUDVSZYIAXPUUGXQUUDEXLUUD
-      UNZVNUPVOZYJXTYFEAYGYHVPAEYFUTZYIAXPUUJXQEXLXMXRVQUPVOZVTZWAZYJEUUDYAUUIY
-      JYAYFEAYGYHWBUUKVTZWAZDUUDYLXLXTYAXLUNZUUHUUBWCWDYJBCDFGXTYAIJAFWETYILVOA
-      GDVSYIMVOACDTYINVOACFWFUDWGYIOVOAIWHTYIPVOAICFWKUDWIUDZUFGTYIQVOAIYPUUQUF
-      FWJUDUTYPGTWLBDVBYIRVOAFGCWMWNWOUFDUTYISVOYJXTUUATZYPXTUDZYPUTZBGVBZYJXTE
-      TUURUVAVDUULYTUVAHXTUUAEYQXTUTZYSUUTBGUVBYRUUSYPUVBYPYQXTUVBXBWPWQWRKWSXC
-      ZWTYJYAUUATZYPYAUDZYPUTZBGVBZYJYAETUVDUVGVDUUNYTUVGHYAUUAEYQYAUTZYSUVFBGU
-      VHYRUVEYPUVHYPYQYAUVHXBWPWQWRKWSXCZWTYJUURUVAUVCXDYJUVDUVGUVIXDXAXEYJYAXT
-      YLUFZYDYKYJYLYBYAXTUUCVLYJUUFUUEUVJYKUTUUOUUMDUUDYLXLYAXTUUPUUHUUBWCWDXFX
-      GXHUAUBYFYBXMYFUNYBUNXIXJXMXKXJ $.
-  $}
-
-  ${
-    $d F q $.  $d G q $.  $d H q $.  $d K q $.  $d ph q $.
+    $d F q $.  $d G q $.  $d H q $.  $d ph q $.
     ghmablkerqus.k $e |- K = ( `' F " { ( 0g ` H ) } ) $.
     ghmablkerqus.f $e |- ( ph -> F e. ( G GrpHom H ) ) $.
     ghmablkerqus.h $e |- ( ph -> H e. Abel ) $.
     $( The kernel of a homomorphism into an abelian group is normal, and the
-       quotient by the kernel is abelian.  (Contributed by Beckett Kaplinski,
-       23-Nov-2026.) $)
+       quotient by the kernel is abelian.  Proof prepared with AI assistance
+       from OpenAI Codex.  (Contributed by Beckett Kaplinski, 23-Nov-2026.) $)
     ghmablkerqus $p |- ( ph -> ( K e. ( NrmSGrp ` G ) /\
       ( G /s ( G ~QG K ) ) e. Abel ) ) $=
       ( vq cfv wcel cqg co cqus cabl ccnv c0g wceq eqid syl cnsg csn a1i ghmker
@@ -541026,9 +540517,8 @@ $)
   $}
 
   ${
-    $d A f g k t x y $.  $d B f g k t x y $.  $d C f k x y $.  $d F k x y $.
-    $d G f k x y $.  $d K f x y $.  $d N f g k t x y $.  $d R f g k t x y $.
-    $d T f g k t x y $.  $d f g k ph t x y $.
+    $d A f $.  $d A k $.  $d A t $.  $d B g t $.  $d C f k $.  $d F x y $.
+    $d G x y $.  $d N t $.  $d R f g t x y $.  $d T g t $.  $d ph f t x y $.
     rimradicalghm.b $e |- B = ( Base ` R ) $.
     rimradicalghm.c $e |- C = { g e. ( R RingIso R ) |
       A. t e. T ( g ` t ) = t } $.
@@ -541042,74 +540532,11 @@ $)
     rimradicalghm.p $e |- ( ph -> ( N ( .g ` ( mulGrp ` R ) ) A ) e. T ) $.
     rimradicalghm.u $e |- ( ph -> A. t e. B
       ( ( N ( .g ` ( mulGrp ` R ) ) t ) = ( 1r ` R ) -> t e. T ) ) $.
-    $( Sending an automorphism fixing the base to the ratio of the image of a
-       nonzero radical to that radical is a group homomorphism when the base
-       contains the corresponding roots of unity.  (Contributed by Beckett
-       Kaplinski, 23-Nov-2026.) $)
-    rimradicalghm $p |- ( ph ->
-      F e. ( G GrpHom ( ( mulGrp ` R ) |`s ( Unit ` R ) ) ) ) $=
-      ( vx vy cplusg cfv cmgp cui cress co cbs eqid unitgrpbas csymg csubg wcel
-      cgrp flddrngd drngringd rimfixsubg subggrp syl crg unitgrp wf cv wa cmulr
-      cdvr cmg cur wceq c0g cfield adantr crs crh wral id fveq1d eqeq1d ralbidv
-      simpr elrab2 sylib simpld rimrhm wne simprd fveq2d eqeq12d rspcva syl2anc
-      cn0 rhmradicalratio simp3d jca cdr drngunit mpbird elrhmunit eqeltrd ccrg
-      wb fldcrngd simp1d unitmulclb syl3anc mpbid fmptd subgbas feq2d ccom ovex
-      cvv rabex2 ressplusg ax-mp a1i oveqd subgss simprl eleqtrrd sseldd simprr
-      wss symgov eqtr3d oveq1d subgcl eqeltrrd fvmptd3 eqcomd 3eqtrd wi oveq12d
-      rhmf eqtrd eqtr4d fvco3d rhmmul simp2d oveq2d eleq1d imbi12d mpd ringassd
-      ringcld dvrcan3 crngcomd fvex mgpplusg isghmd ) AUDUEKUFUGZFUHUGZFUIUGZUJ
-      UKZUFUGZKUURJKULUGZUUQUUTUMFUUQUURUUQUMZUURUMZUNUUOUMUUSUMAEDUOUGZUPUGUQZ
-      KURUQABDEFGIMNAFAFQUSZUTZRVAZEUVCKOVBVCAFVDUQZUURURUQUVFFUUQUURUVAUVBVEVC
-      AEUUQJVFUUTUUQJVFAHECHVGZUGZCFVJUGZUKZUUQJAUVIEUQZVHZUVLUUQUQZCUUQUQZUVNU
-      VLCFVIUGZUKZUUQUQZUVOUVPVHZUVNUVRUVJUUQUVNUVLDUQZLUVLUUPVKUGZUKFVLUGZVMZU
-      VRUVJVMZUVNCDUVKUVLFUVQUWCUWBUVILFVNUGZMUWBUMZUVKUMZUVQUMZUWFUMZUWCUMZUVL
-      UMAFVOUQZUVMQVPUVNUVIFFVQUKZUQZUVIFFVRUKZUQZUVNUWNBVGZUVIUGZUWQVMZBGVSZUV
-      NUVMUWNUWTVHAUVMWDUWQIVGZUGZUWQVMZBGVSZUWTIUVIUWMEUXAUVIVMZUXCUWSBGUXEUXB
-      UWRUWQUXEUWQUXAUVIUXEVTWAWBWCNWEWFZWGFFUVIWHVCZACDUQZUVMSVPZACUWFWIZUVMTV
-      PALWOUQZUVMUAVPUVNLCUWBUKZGUQZUWTUXLUVIUGZUXLVMZAUXMUVMUBVPUVNUWNUWTUXFWJ
-      UWSUXOBUXLGUWQUXLVMZUWRUXNUWQUXLUXPUWQUXLUVIUXPVTZWKUXQWLWMWNWPZWQUVNUWPU
-      VPUVJUUQUQUXGAUVPUVMAUVPUXHUXJVHZAUXHUXJSTWRAFWSUQUVPUXSXEUVEDFUUQCUWFMUV
-      AUWJWTVCXAZVPCFFUVIXBWNXCUVNFXDUQZUWAUXHUVSUVTXEAUYAUVMAFQXFZVPUVNUWAUWDU
-      WEUXRXGUXIDFUVQUUQUVLCUVAUWIMXHXIXJWGPXKAEUUTUUQJAUVDEUUTVMZUVGEUVCKOXLVC
-      ZXMXJAUDVGZUUTUQZUEVGZUUTUQZVHZVHZUYEUYGUUOUKZJUGZUYEJUGZUYGJUGZUVQUKZUYM
-      UYNUUSUKUYJUYLCUYEUGZCUVKUKZCUYGUGZCUVKUKZUVQUKZUYOUYJUYLUYEUYGXNZJUGCVUA
-      UGZCUVKUKZUYTUYJUYKVUAJUYJUYEUYGUVCUFUGZUKZUYKVUAUYJVUDUUOUYEUYGVUDUUOVMZ
-      UYJEXPUQVUFUXDIUWMENFFVQXOXQEVUDUVCKXPOVUDUMZXRXSXTYAUYJUYEUVCULUGZUQUYGV
-      UHUQVUEVUAVMUYJEVUHUYEAEVUHYGZUYIAUVDVUIUVGVUHEUVCVUHUMZYBVCVPZUYJUYEUUTE
-      AUYFUYHYCAUYCUYIUYDVPZYDZYEUYJEVUHUYGVUKUYJUYGUUTEAUYFUYHYFVULYDZYEDVUHVU
-      DUVCUYEUYGUVCUMVUJVUGYHWNZYIWKUYJHVUAUVLVUCEJXPPUVIVUAVMZUVJVUBCUVKVUPCUV
-      IVUAVUPVTWAYJUYJVUEVUAEVUOUYJUVDUYEEUQZUYGEUQZVUEEUQAUVDUYIUVGVPVUMVUNVUD
-      EUVCUYEUYGVUGYKXIYLVUCXPUQUYJVUBCUVKXOXTYMUYJVUCUYSUYQUVQUKZCUVQUKZCUVKUK
-      ZVUSUYTUYJVUBVUTCUVKUYJVUBUYSUYQCUVQUKZUVQUKZVUTUYJVUBUYSUYEUGZUYPUVQUKZV
-      VCUYJVUBUYRUYEUGUYSCUVQUKZUYEUGZVVEUYJDDCUYEUYGUYJUYGUWOUQZDDUYGVFUYJUYGU
-      WMUQZVVHUYJVVIUWQUYGUGZUWQVMZBGVSZUYJVURVVIVVLVHVUNUXDVVLIUYGUWMEUXAUYGVM
-      ZUXCVVKBGVVMUXBVVJUWQVVMUWQUXAUYGVVMVTWAWBWCNWEWFZWGFFUYGWHVCZDDFFUYGMMYR
-      VCAUXHUYISVPZUUAUYJUYRVVFUYEUYJVVFUYRUYJUYSDUQZLUYSUWBUKZUWCVMZVVFUYRVMZU
-      YJCDUVKUYSFUVQUWCUWBUYGLUWFMUWGUWHUWIUWJUWKUYSUMAUWLUYIQVPZVVOVVPAUXJUYIT
-      VPZAUXKUYIUAVPZUYJUXMVVLUXLUYGUGZUXLVMZAUXMUYIUBVPZUYJVVIVVLVVNWJVVKVWEBU
-      XLGUXPVVJVWDUWQUXLUXPUWQUXLUYGUXQWKUXQWLWMWNWPZWQYNWKUYJUYEUWOUQZVVQUXHVV
-      GVVEVMUYJUYEUWMUQZVWHUYJVWIUWQUYEUGZUWQVMZBGVSZUYJVUQVWIVWLVHVUMUXDVWLIUY
-      EUWMEUXAUYEVMZUXCVWKBGVWMUXBVWJUWQVWMUWQUXAUYEVWMVTWAWBWCNWEWFZWGFFUYEWHV
-      CZUYJVVQVVSVVTVWGXGZVVPUYSCFFUVQUVQUYEDMUWIUWIUUBXIYOUYJVVDUYSUYPVVBUVQUY
-      JUYSGUQZVWLVVDUYSVMZUYJVVSVWQUYJVVQVVSVVTVWGUUCUYJVVQLUWQUWBUKZUWCVMZUWQG
-      UQZYPZBDVSZVVSVWQYPZVWPAVXCUYIUCVPVXBVXDBUYSDUWQUYSVMZVWTVVSVXAVWQVXEVWSV
-      VRUWCVXEUWQUYSLUWBVXEVTZUUDWBVXEUWQUYSGVXFUUEUUFWMWNUUGUYJVWIVWLVWNWJZVWK
-      VWRBUYSGVXEVWJVVDUWQUYSVXEUWQUYSUYEVXFWKVXFWLWMWNUYJVVBUYPUYJUYQDUQZLUYQU
-      WBUKUWCVMZVVBUYPVMZUYJCDUVKUYQFUVQUWCUWBUYELUWFMUWGUWHUWIUWJUWKUYQUMVWAVW
-      OVVPVWBVWCUYJUXMVWLUXLUYEUGZUXLVMZVWFVXGVWKVXLBUXLGUXPVWJVXKUWQUXLUXPUWQU
-      XLUYEUXQWKUXQWLWMWNWPZWQYNYQYSUYJDFUVQUYSUYQCMUWIAUVHUYIUVFVPZVWPUYJVXHVX
-      IVXJVXMXGZVVPUUHYTYJUYJUVHVUSDUQUVPVVAVUSVMVXNUYJDFUVQUYSUYQMUWIVXNVWPVXO
-      UUIAUVPUYIUXTVPDUVKFUVQUUQVUSCMUVAUWHUWIUUJXIUYJDFUVQUYSUYQMUWIAUYAUYIUYB
-      VPVWPVXOUUKYOYOUYJUYMUYQUYNUYSUVQUYJHUYEUVLUYQEJXPPUVIUYEVMZUVJUYPCUVKVXP
-      CUVIUYEVXPVTWAYJVUMUYQXPUQUYJUYPCUVKXOXTYMUYJHUYGUVLUYSEJXPPUVIUYGVMZUVJU
-      YRCUVKVXQCUVIUYGVXQVTWAYJVUNUYSXPUQUYJUYRCUVKXOXTYMYQYTUYJUVQUUSUYMUYNUVQ
-      UUSVMZUYJUUQXPUQVXRFUIUULUUQUVQUUPUURXPUVBFUVQUUPUUPUMUWIUUMXRXSXTYAYSUUN
-      $.
-
     rimradicalquot.k $e |- K = { k e. C | ( k ` A ) = A } $.
     $( Fixing one more nonzero radical gives a normal subgroup with an abelian
        quotient, when the base contains the corresponding roots of unity.
-       (Contributed by Beckett Kaplinski, 23-Nov-2026.) $)
+       Proof prepared with AI assistance from OpenAI Codex.  (Contributed by
+       Beckett Kaplinski, 23-Nov-2026.) $)
     rimradicalquot $p |- ( ph -> ( K e. ( NrmSGrp ` G ) /\
       ( G /s ( G ~QG K ) ) e. Abel ) ) $=
       ( vx vy cnsg cfv wcel cqg cqus cabl ccnv cmgp cui cress c0g csn cima cdvr
@@ -541182,9 +540609,8 @@ $)
   $}
 
   ${
-    $d A f k t x y $.  $d B f k t x y $.  $d C k t y $.  $d D k t y $.
-    $d N f k t x y $.  $d R f k t x y $.  $d T f k t x y $.  $d U f k t x y $.
-    $d f k ph t x y $.
+    $d A f k x y $.  $d B f x $.  $d C k y $.  $d N x $.  $d R f k x y $.
+    $d T f k x $.  $d U x $.  $d ph f k x y $.
     rimradicalstep.b $e |- B = ( Base ` R ) $.
     rimradicalstep.c $e |- C = { f e. ( R RingIso R ) |
       A. x e. T ( f ` x ) = x } $.
@@ -541201,8 +540627,9 @@ $)
     rimradicalstep.g $e |- ( ph -> U = ( R fldGen ( T u. { A } ) ) ) $.
     $( In an ambient field, adjoining a nonzero radical to a subfield
        containing the corresponding roots of unity gives a normal inclusion of
-       the pointwise stabilizers with abelian quotient.  (Contributed by
-       Beckett Kaplinski, 23-Nov-2026.) $)
+       the pointwise stabilizers with abelian quotient.  Proof prepared with AI
+       assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
+       23-Nov-2026.) $)
     rimradicalstep $p |- ( ph ->
       ( D e. ( NrmSGrp ` ( ( SymGrp ` B ) |`s C ) ) /\
         ( ( ( SymGrp ` B ) |`s C ) /s
@@ -541222,10 +540649,11 @@ $)
   $}
 
   ${
-    $d f x ph $.  $d R f x $.  $d T f x $.  $d U f x $.
+    $d T x $.  $d U x $.  $d ph f $.
     rimfixantiss.1 $e |- ( ph -> T C_ U ) $.
-    $( Fixing a larger subset of a ring gives a smaller stabilizer.
-       (Contributed by Beckett Kaplinski, 23-Nov-2026.) $)
+    $( Fixing a larger subset of a ring gives a smaller stabilizer.  Proof
+       prepared with AI assistance from OpenAI Codex.  (Contributed by Beckett
+       Kaplinski, 23-Nov-2026.) $)
     rimfixantiss $p |- ( ph ->
       { f e. ( R RingIso R ) | A. x e. U ( f ` x ) = x } C_
       { f e. ( R RingIso R ) | A. x e. T ( f ` x ) = x } ) $=
@@ -541233,35 +540661,10 @@ $)
       ZIUAJZBEKZUCBDKZFCCLMZAUDUENZUBUFOADEPUGGUCBDEQRST $.
   $}
 
-  ${
-    $d B f j x y $.  $d R f j x y $.  $d f j ph x y $.
-    rimfixfull.b $e |- B = ( Base ` R ) $.
-    rimfixfull.r $e |- ( ph -> R e. Ring ) $.
-    $( The pointwise stabilizer of the entire ring is trivial.  (Contributed by
-       Beckett Kaplinski, 23-Nov-2026.) $)
-    rimfixfull $p |- ( ph ->
-      { f e. ( R RingIso R ) | A. x e. B ( f ` x ) = x }
-        = { ( 0g ` ( SymGrp ` B ) ) } ) $=
-      ( vj vy cv cfv wceq wral wcel wa simpr id syl a1i cvv crs co crab c0g csn
-      csymg cid cres wf1o wf fveq1d eqeq1d ralbidv elrab sylib simpld f1of ffnd
-      rimf1o wfn f1oi simprd adantr fveq2d eqeq12d rspcva syl2anc fvresi eqtr4d
-      f1ofn eqfnfvd cbs fvex eqeltrd eqid symgid eqtrd wb vex elsn mpbird ssrdv
-      ex crh crg idrhm isrim sylanbrc ralrimiva jca sylibr eqeltrrd snssd eqssd
-      ) ABJZEJZKZWOLZBCMZEDDUAUBZUCZCUFKZUDKZUEZAHXAXDAHJZXANZXEXDNZAXFOZXGXEXC
-      LZXHXEUGCUHZXCXHICXEXJXHCCXEXHCCXEUIZCCXEUJXHXEWTNZXKXHXLWOXEKZWOLZBCMZXH
-      XFXLXOOAXFPWSXOEXEWTWPXELZWRXNBCXPWQXMWOXPWOWPXEXPQUKULUMUNUOZUPCCDDXEFFU
-      SRCCXEUQRURXHCCXJUIZXJCUTXRXHCVAZSCCXJVJRXHIJZCNZOZXTXEKZXTXTXJKZYBYAXOYC
-      XTLZXHYAPZXHXOYAXHXLXOXQVBVCXNYEBXTCWOXTLZXMYCWOXTYGWOXTXEYGQZVDYHVEVFVGY
-      BYAYDXTLYFCXTVHRVIVKAXJXCLZXFACTNYIACDVLKZTCYJLAFSYJTNADVLVMSVNCXBTXBVOVP
-      RZVCVQXGXIVRXHXEXCHVSVTSWAWCWBAXCXAAXJXCXAYKAXJWTNZWOXJKZWOLZBCMZOXJXANAY
-      LYOAXJDDWDUBNZXRYLADWENYPGCDFWFRXRAXSSCCDDXJFFWGWHAYNBCAWOCNZOYQYNAYQPCWO
-      VHRWIWJWSYOEXJWTWPXJLZWRYNBCYRWQYMWOYRWOWPXJYRQUKULUMUNWKWLWMWN $.
-  $}
 
   ${
-    $d A f i k x $.  $d B f i k x $.  $d E f i k x $.  $d G f i k x $.
-    $d L f i k x $.  $d N f i k x $.  $d R f i k x $.  $d T f i k x $.
-    $d f i k ph x $.
+    $d A f x $.  $d B f k x $.  $d E f i k x $.  $d G i $.  $d L f i k x $.
+    $d N x $.  $d R f i x $.  $d ph f i k x $.
     rimradicalseries.b $e |- B = ( Base ` R ) $.
     rimradicalseries.g $e |- G = ( ( SymGrp ` B ) |`s
       { f e. ( R RingIso R ) | A. x e. ( E ` 0 ) ( f ` x ) = x } ) $.
@@ -541273,8 +540676,9 @@ $)
       ( ( E ` 0 ) C_ ( E ` k ) /\ ( E ` k ) C_ B ) ) $.
     $( The pointwise stabilizers of the stages of a finite field tower form a
        family of subgroups of the stabilizer of the bottom stage.  The first
-       subgroup is the entire bottom-stage stabilizer.  (Contributed by Beckett
-       Kaplinski, 1-Dec-2026.) $)
+       subgroup is the entire bottom-stage stabilizer.  Proof prepared with AI
+       assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
+       1-Dec-2026.) $)
     rimradicalstabs $p |- ( ph -> ( T : ( 0 ... L ) --> ( SubGrp ` G )
       /\ ( T ` 0 ) = ( Base ` G ) ) ) $=
       ( cc0 cfv wcel cfz co csubg wf cbs wceq cv wral crs crab wa csymg wss crg
@@ -541292,29 +540696,6 @@ $)
       EUQWFNWGAWRXOWSAGRXFXOWPEWHNXBRUFZXDXNFXEUUFXABXCXMUUFXBRIUUFUTVAWIWJUUBX
       OWHTAXNFXEXOYNDDUIWKWLVSWMAYMXOWSUFUUEXOXJJMWNWEWOVL $.
 
-    ${
-      rimradicalseries.end $e |- ( ph -> ( E ` L ) = B ) $.
-      $( The pointwise stabilizers of the stages of a finite field tower are
-         subgroups of the bottom-field stabilizer.  The first is the whole
-         group and the last is trivial when the tower reaches the ambient
-         field.  (Contributed by Beckett Kaplinski, 23-Nov-2026.) $)
-      rimradicalseries $p |- ( ph -> ( T : ( 0 ... L ) --> ( SubGrp ` G )
-        /\ ( T ` 0 ) = ( Base ` G ) /\ ( T ` L ) = { ( 0g ` G ) } ) ) $=
-        ( cc0 cfv cfz co csubg wf cbs wceq c0g rimradicalstabs simpld simprd cv
-        csn wral crs crab cvv id fveq2d raleqdv rabbidv cn0 wcel cle wbr w3a cr
-        nn0re syl leidd 3jca elfz2nn0 sylibr eqid ovex rabex2 a1i fvmptd3 csymg
-        flddrngd drngringd rimfixfull wss 0nn0 nn0ge0d ralrimiva sseq2d anbi12d
-        wa sseq1d rspcva syl2anc rimfixsubg subg0 sneqd eqtrd 3eqtrd ) ASKUAUBZ
-        JUCTEUDZSETJUETUFZKETZJUGTZULZUFAWRWSABCDEFGHIJKLMNOPQUHZUIAWRWSXCUJAWT
-        BUKZFUKTXDUFZBKITZUMZFDDUNUBZUOZXEBCUMZFXHUOZXBAGKXEBGUKZITZUMZFXHUOXIW
-        QEUPNXLKUFZXNXGFXHXOXEBXMXFXOXLKIXOUQURUSUTAKVAVBZXPKKVCVDZVEKWQVBAXPXP
-        XQPPAKAXPKVFVBPKVGVHVIVJKKVKVLXIUPVBAXGFXHXIXIVMDDUNVNVOVPVQAXGXJFXHAXE
-        BXFCRUSUTAXKCVRTZUGTZULXBABCDFLADADOVSVTZWAAXSXAAXEBSITZUMFXHUOZXRUCTVB
-        XSXAUFABCYBDYAFLYBVMXTAYAYAWBZYACWBZASWQVBZYAHUKZITZWBZYGCWBZWHZHWQUMYC
-        YDWHZASVAVBZXPSKVCVDZVEYEAYLXPYMYLAWCVPPAKPWDVJSKVKVLAYJHWQQWEYJYKHSWQY
-        FSUFZYHYCYIYDYNYGYAYAYNYFSIYNUQURZWFYNYGYACYOWIWGWJWKUJWLYBXRJXSMXSVMWM
-        VHWNWOWPVJ $.
-    $}
 
     ${
       rimradicalseriesstep.a $e |- ( ( ( ph /\ k e. NN0 ) /\ k < L ) ->
@@ -541328,8 +540709,9 @@ $)
       rimradicalseriesstep.g $e |- ( ( ( ph /\ k e. NN0 ) /\ k < L ) ->
         ( E ` ( k + 1 ) ) = ( R fldGen ( ( E ` k ) u. { ( A ` k ) } ) ) ) $.
       $( Each step of a radical tower containing the corresponding roots of
-         unity gives nested pointwise stabilizers with abelian quotient.
-         (Contributed by Beckett Kaplinski, 23-Nov-2026.) $)
+         unity gives nested pointwise stabilizers with abelian quotient.  Proof
+         prepared with AI assistance from OpenAI Codex.  (Contributed by
+         Beckett Kaplinski, 23-Nov-2026.) $)
       rimradicalseriesstep $p |- ( ( ( ph /\ k e. NN0 ) /\ k < L ) ->
         ( ( T ` ( k + 1 ) ) e. ( NrmSGrp ` ( G |`s ( T ` k ) ) ) /\
           ( ( G |`s ( T ` k ) ) /s
@@ -541755,9 +541137,11 @@ $)
   $}
 
   ${
-    $d F j q v x y $.  $d G j q x y $.  $d H j q x y $.  $d J j x y $.
-    $d K j q x y $.  $d N j q x y $.  $d Q j q v x y $.  $d j ph q x y $.
-    $d J q $.  $d q v $.
+    $d F q $.  $d F v $.  $d F x $.  $d G j $.  $d G q $.  $d G x $.  $d H q $.
+    $d H x $.  $d H y $.  $d J q $.  $d J x $.  $d J y $.  $d K q $.  $d N j $.
+    $d N q $.  $d N x $.  $d Q j $.  $d Q q $.  $d Q v $.  $d Q x $.  $d Q y $.
+    $d ph q $.  $d ph x $.  $d ph y $.  $d j x $.  $d q v $.  $d q x $.
+    $d x y $.
     ghmqusnsgabl.k $e |- K = ( `' F " { ( 0g ` H ) } ) $.
     ghmqusnsgabl.q $e |- Q = ( G /s ( G ~QG N ) ) $.
     ghmqusnsgabl.j $e |- J = ( v e. ( Base ` Q ) |-> U. ( F " v ) ) $.
@@ -541767,8 +541151,9 @@ $)
     ghmqusnsgabl.s $e |- ( ph -> N C_ K ) $.
     ghmqusnsgabl.a $e |- ( ph -> Q e. Abel ) $.
     $( If a surjective homomorphism kills a normal subgroup with abelian
-       quotient, its target group is abelian.  (Contributed by Beckett
-       Kaplinski, 23-Nov-2026.) $)
+       quotient, its target group is abelian.  Proof prepared with AI
+       assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
+       23-Nov-2026.) $)
     ghmqusnsgabl $p |- ( ph -> H e. Abel ) $=
       ( cfv eqid wcel vx vy vq vj cplusg cbs cv w3a cghm co wceq simp1 c0g cima
       cuni cmpt imaeq2d unieqd cbvmptv eqtri ghmqusnsg syl simp2 ghmlin syl3anc
@@ -541790,14 +541175,16 @@ $)
   $}
 
   ${
-    $d F j v x $.  $d G j v x $.  $d H j v x $.  $d N j v x $.  $d j ph v x $.
+    $d F j $.  $d F v $.  $d F x $.  $d G v $.  $d H j $.  $d H v $.  $d H x $.
+    $d N j $.  $d N v $.  $d N x $.  $d ph j x $.  $d j v $.
     ghmqusimaabl.f $e |- ( ph -> F e. ( G GrpHom H ) ) $.
     ghmqusimaabl.o $e |- ( ph -> F : ( Base ` G ) -onto-> ( Base ` H ) ) $.
     ghmqusimaabl.n $e |- ( ph -> N e. ( NrmSGrp ` G ) ) $.
     ghmqusimaabl.a $e |- ( ph -> ( G /s ( G ~QG N ) ) e. Abel ) $.
     $( A surjective group homomorphism preserves abelianness of the quotient by
-       a normal subgroup when taking its image.  (Contributed by Beckett
-       Kaplinski, 23-Nov-2026.) $)
+       a normal subgroup when taking its image.  Proof prepared with AI
+       assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
+       23-Nov-2026.) $)
     ghmqusimaabl $p |- ( ph -> ( H /s ( H ~QG ( F " N ) ) ) e. Abel ) $=
       ( vj co cbs cfv cima eqid wcel wceq syl cvv adantr vv vx cqg cqus cv cmpt
       cec ccom cuni ccnv c0g csn cghm cnsg crn wfo forn ghmnsgima syl3anc ghmco
@@ -541820,15 +541207,15 @@ $)
   $}
 
   ${
-    $d F v $.  $d G v $.  $d H v $.  $d M v $.  $d N v $.
     ghmserima.f $e |- ( ph -> F e. ( G GrpHom H ) ) $.
     ghmserima.m $e |- ( ph -> M e. ( SubGrp ` G ) ) $.
     ghmserima.n $e |- ( ph -> N e. ( NrmSGrp ` ( G |`s M ) ) ) $.
     ghmserima.a $e |- ( ph -> ( ( G |`s M ) /s
       ( ( G |`s M ) ~QG N ) ) e. Abel ) $.
     $( A homomorphism carries a step of a subgroup series with abelian quotient
-       to a step with abelian quotient in the image series.  (Contributed by
-       Beckett Kaplinski, 23-Nov-2026.) $)
+       to a step with abelian quotient in the image series.  Proof prepared
+       with AI assistance from OpenAI Codex.  (Contributed by Beckett
+       Kaplinski, 23-Nov-2026.) $)
     ghmserima $p |- ( ph -> ( ( F " N ) e.
       ( NrmSGrp ` ( H |`s ( F " M ) ) ) /\
       ( ( H |`s ( F " M ) ) /s
@@ -541847,8 +541234,7 @@ $)
   $}
 
   ${
-    $d A x $.  $d C x $.  $d D x $.  $d J x $.  $d M x $.  $d N x $.  $d R x $.
-    $d S x $.  $d X x $.  $d .+ x $.  $d .- x $.  $d ph x $.
+    $d J x $.  $d R x $.
     altgablqus.c $e |- C = ( M " ( `' # " { 3 } ) ) $.
     altgablqus.a $e |- A = ( pmEven ` D ) $.
     altgablqus.s $e |- S = ( SymGrp ` D ) $.
@@ -541865,8 +541251,8 @@ $)
     altgablqus.2 $e |- ( ph -> ( R /s ( R ~QG J ) ) e. Abel ) $.
     $( If a subgroup of a finite symmetric group contains the alternating group
        on at least five points, every normal subgroup with abelian quotient
-       also contains the alternating group.  (Contributed by Beckett Kaplinski,
-       23-Nov-2026.) $)
+       also contains the alternating group.  Proof prepared with AI assistance
+       from OpenAI Codex.  (Contributed by Beckett Kaplinski, 23-Nov-2026.) $)
     altgablqus $p |- ( ph -> A C_ J ) $=
       ( vx cbs cfv cv cqg co cec cmpt ccnv cqus c0g csn cima cin cres eqid cghm
       cress wcel csubg cnsg qusghm syl wss wa cfn evpmsubg jca wb mpbird resghm
@@ -541883,8 +541269,7 @@ $)
   $}
 
   ${
-    $d A k x $.  $d D k x $.  $d L k x $.  $d N k x $.  $d S k x $.
-    $d T k x $.  $d k ph x $.
+    $d A k x $.  $d L k x $.  $d T k x $.  $d ph k x $.
     symgnabseries.a $e |- A = ( pmEven ` D ) $.
     symgnabseries.s $e |- S = ( SymGrp ` D ) $.
     symgnabseries.n $e |- N = ( # ` D ) $.
@@ -541900,8 +541285,8 @@ $)
         ( ( S |`s ( T ` k ) ) ~QG ( T ` ( k + 1 ) ) ) ) e. Abel ) $.
     $( In a finite symmetric group on at least five points, the final subgroup
        in a subnormal series from the whole group with abelian quotients
-       contains the alternating group.  (Contributed by Beckett Kaplinski,
-       1-Dec-2026.) $)
+       contains the alternating group.  Proof prepared with AI assistance from
+       OpenAI Codex.  (Contributed by Beckett Kaplinski, 1-Dec-2026.) $)
     symaltseries $p |- ( ph -> A C_ ( T ` L ) ) $=
       ( cfv syl vx wss id cn0 wcel cle wbr w3a wi cr nn0re leidd 3jca cv cc0 c1
       caddc co wceq fveq2d sseq2d imbi2d cbs csubg cfn evpmsubg subgss sseqtrrd
@@ -541919,76 +541304,11 @@ $)
       QWQTWJYLYIYPYPXQWRURWOURWSUEZUUBYLUUCYIUUEUIUUDUUCYIUUERWQTWJWPWQWQWTTWJ
       $.
 
-    $( The symmetric group on a finite set of at least five points has no
-       subnormal series from the whole group to the trivial subgroup with
-       abelian quotients.  (Contributed by Beckett Kaplinski, 23-Nov-2026.) $)
-    symgnabseries $p |- ( ph -> -. ( T ` L ) = { ( 0g ` S ) } ) $=
-      ( c3 wcel cfv c0g csn wceq wss wa symaltseries adantr simpr sseqtrd wn cr
-      3re a1i cn0 chash cfn hashcl syl eqeltrd nn0re 5re clt 3lt5 ltletrd ltled
-      c5 wbr altgntr pm2.65da ) AGEUAZDUBUAUCZUDZBVLUEZAVMUFBVKVLABVKUEVMABCDEF
-      GHIJKLMNOPQRUGUHAVMUIUJAVNUKVMABCDHIJKLASHSULTAUMUNZAHUOTHULTAHCUPUAZUOHV
-      PUDAKUNACUQTVPUOTLCURUSUTHVAUSZASVGHVOVGULTAVBUNVQSVGVCVHAVDUNMVEVFVIUHVJ
-      $.
   $}
 
-  ${
-    $d D i k v $.  $d F i k v $.  $d G i k v $.  $d L i k v $.  $d T i k v $.
-    $d i k ph v $.
-    symgnabserima.d $e |- ( ph -> D e. Fin ) $.
-    symgnabserima.5 $e |- ( ph -> 5 <_ ( # ` D ) ) $.
-    symgnabserima.l $e |- ( ph -> L e. NN0 ) $.
-    symgnabserima.t $e |- ( ph -> T : ( 0 ... L ) --> ( SubGrp ` G ) ) $.
-    symgnabserima.0 $e |- ( ph -> ( T ` 0 ) = ( Base ` G ) ) $.
-    symgnabserima.1 $e |- ( ( ( ph /\ k e. NN0 ) /\ k < L )
-      -> ( T ` ( k + 1 ) ) e. ( NrmSGrp ` ( G |`s ( T ` k ) ) ) ) $.
-    symgnabserima.2 $e |- ( ( ( ph /\ k e. NN0 ) /\ k < L )
-      -> ( ( G |`s ( T ` k ) ) /s
-        ( ( G |`s ( T ` k ) ) ~QG ( T ` ( k + 1 ) ) ) ) e. Abel ) $.
-    symgnabserima.f $e |- ( ph -> F e. ( G GrpHom ( SymGrp ` D ) ) ) $.
-    symgnabserima.o $e |- ( ph ->
-      F : ( Base ` G ) -onto-> ( Base ` ( SymGrp ` D ) ) ) $.
-    $( A group that maps onto a finite symmetric group on at least five points
-       has no subnormal series from the whole group to the trivial subgroup
-       with abelian quotients.  (Contributed by Beckett Kaplinski,
-       23-Nov-2026.) $)
-    symgnabserima $p |- ( ph -> -. ( T ` L ) = { ( 0g ` G ) } ) $=
-      ( cfv wcel adantr cvv vi c0g csn wceq cc0 cfz co cv cima cmpt csymg cevpm
-      chash eqid csubg wa wf simpr ffvelcdmd ghmima syl2anc fmptd cbs id fveq2d
-      cghm imaeq2d cn0 cle wbr w3a 0nn0 a1i nn0ge0d 3jca elfz2nn0 ghmf syl fvex
-      sylibr fex imaexg fvmptd3 cdm fdmd eqcomd crn imadmrn wfo eqtrd clt caddc
-      forn c1 cress cnsg cqg cqus cabl cr wi nn0re ltle mpd ghmserima simpld cn
-      nn0p1nn nnnn0 cz nn0z zltp1le mpbid oveq2d eleq12d mpbird oveq12d eqeltrd
-      wb simprd symgnabseries nn0fz0 sylib adantl ffnd ghmgrp1 grpidcl fnimasnd
-      cgrp ghmid sneqd 3eqtrd ex mtod ) AGCQZFUBQZUCZUDZGUAUEGUFUGZEUAUHZCQZUIZ
-      UJZQZBUKQZUBQZUCZUDZABULQZBUUEUUCDGBUMQZUUIUNUUEUNUUJUNHIJAUAYSUUBUUEUOQZ
-      UUCAYTYSRZUPZEFUUEVFUGRZUUAFUOQZRUUBUUKRAUUNUULOSUUMYSUUOYTCAYSUUOCUQZUUL
-      KSAUULURUSFUUEUUAEUTVAUUCUNZVBAUEUUCQEUECQZUIZUUEVCQZAUAUEUUBUUSYSUUCTUUQ
-      YTUEUDZUUAUUREUVAYTUECUVAVDVEVGAUEVHRZGVHRZUEGVIVJZVKUEYSRAUVBUVCUVDUVBAV
-      LVMJAGJVNVOUEGVPVTAETRZUUSTRAFVCQZUUTEUQZUVFTRZUVEAUUNUVGOFUUEEUVFUUTUVFU
-      NZUUTUNVQVRZUVHAFVCVSVMUVFUUTTEWAVAZEUURTWBVRWCAUUSEUVFUIZUUTAUURUVFELVGA
-      UVLEEWDZUIZUUTAUVFUVMEAUVMUVFAUVFUUTEUVJWEWFVGAUVNEWGZUUTUVNUVOUDAEWHVMAU
-      VFUUTEWIUVOUUTUDPUVFUUTEWMVRWJWJWJWJADUHZVHRZUPZUVPGWKVJZUPZUVPWNWLUGZUUC
-      QZUUEUVPUUCQZWOUGZWPQZREUWACQZUIZUUEEUVPCQZUIZWOUGZWPQZRZUVTUWLUWJUWJUWGW
-      QUGZWRUGZWSRZUVTEFUUEUWHUWFUVRUUNUVSAUUNUVQOSSUVTYSUUOUVPCUVRUUPUVSAUUPUV
-      QKSSUVTUVQUVCUVPGVIVJZVKUVPYSRUVTUVQUVCUWPUVRUVQUVSAUVQURSZUVRUVCUVSAUVCU
-      VQJSSZUVTUVSUWPUVRUVSURZUVTUVPWTRZGWTRZUVSUWPXAUVTUVQUWTUWQUVPXBVRUVTUVCU
-      XAUWRGXBVRUVPGXCVAXDVOUVPGVPVTZUSMNXEZXFUVTUWBUWGUWEUWKUVTUAUWAUUBUWGYSUU
-      CTUUQYTUWAUDZUUAUWFEUXDYTUWACUXDVDVEVGUVTUWAVHRZUVCUWAGVIVJZVKUWAYSRUVTUX
-      EUVCUXFUVTUWAXGRZUXEUVTUVQUXGUWQUVPXHVRUWAXIVRUWRUVTUVSUXFUWSUVTUVPXJRZGX
-      JRZUVSUXFXSUVTUVQUXHUWQUVPXKVRUVTUVCUXIUWRGXKVRUVPGXLVAXMVOUWAGVPVTUVRUWG
-      TRZUVSAUXJUVQAUVEUXJUVKEUWFTWBVRSSWCZUVTUWDUWJWPUVTUWCUWIUUEWOUVTUAUVPUUB
-      UWIYSUUCTUUQYTUVPUDZUUAUWHEUXLYTUVPCUXLVDVEVGUXBUVRUWITRZUVSAUXMUVQAUVEUX
-      MUVKEUWHTWBVRSSWCXNZVEXOXPUVTUWDUWDUWBWQUGZWRUGUWNWSUVTUWDUWJUXOUWMWRUXNU
-      VTUWDUWJUWBUWGWQUXNUXKXQXQUVTUWLUWOUXCXTXRYAAYRUUHAYRUPUUDEYOUIZEYQUIZUUG
-      AUUDUXPUDYRAUAGUUBUXPYSUUCTUUQYTGUDZUUAYOEUXRYTGCUXRVDVEVGAUVCGYSRJGYBYCA
-      UVEUXPTRUVKEYOTWBVRWCSYRUXPUXQUDAYRYOYQEYRVDVGYDAUXQUUGUDYRAUXQYPEQZUCUUG
-      AUVFYPEAUVFUUTEUVJYEAFYIRZYPUVFRAUUNUXTOFUUEEYFVRUVFFYPUVIYPUNZYGVRYHAUXS
-      UUFAUUNUXSUUFUDOFUUEEYPUUFUYAUUFUNYJVRYKWJSYLYMYN $.
-  $}
 
   ${
-    $d D i k v $.  $d F i k v $.  $d G i k v $.  $d L i k v $.  $d T i k v $.
-    $d i k ph v $.
+    $d D i k $.  $d F i k $.  $d L i k $.  $d T i k $.  $d ph i k $.
     symaltserima.d $e |- ( ph -> D e. Fin ) $.
     symaltserima.5 $e |- ( ph -> 5 <_ ( # ` D ) ) $.
     symaltserima.l $e |- ( ph -> L e. NN0 ) $.
@@ -542004,8 +541324,9 @@ $)
       F : ( Base ` G ) -onto-> ( Base ` ( SymGrp ` D ) ) ) $.
     $( The image of the final subgroup in a subnormal series with abelian
        quotients contains the alternating group under a homomorphism onto a
-       finite symmetric group on at least five points.  (Contributed by Beckett
-       Kaplinski, 1-Dec-2026.) $)
+       finite symmetric group on at least five points.  Proof prepared with AI
+       assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
+       1-Dec-2026.) $)
     symaltserima $p |- ( ph -> ( pmEven ` D ) C_ ( F " ( T ` L ) ) ) $=
       ( cfv wcel adantr cvv vi cevpm cc0 co cv cima cmpt csymg chash eqid csubg
       cfz wa cghm wf simpr ffvelcdmd ghmima syl2anc fmptd cbs id fveq2d imaeq2d
@@ -542038,57 +541359,9 @@ $)
 
 
   ${
-    $d A f i k v x $.  $d B f i k v x $.  $d D f i k v x $.  $d E f i k v x $.
-    $d F f i k v x $.  $d G f i k v x $.  $d L f i k v x $.  $d N f i k v x $.
-    $d R f i k v x $.  $d T f i k v x $.  $d f i k ph v x $.
-    rimradicalnabsym.b $e |- B = ( Base ` R ) $.
-    rimradicalnabsym.g $e |- G = ( ( SymGrp ` B ) |`s
-      { f e. ( R RingIso R ) | A. x e. ( E ` 0 ) ( f ` x ) = x } ) $.
-    rimradicalnabsym.t $e |- T = ( i e. ( 0 ... L ) |->
-      { f e. ( R RingIso R ) | A. x e. ( E ` i ) ( f ` x ) = x } ) $.
-    rimradicalnabsym.r $e |- ( ph -> R e. Field ) $.
-    rimradicalnabsym.l $e |- ( ph -> L e. NN0 ) $.
-    rimradicalnabsym.bnd $e |- ( ( ph /\ k e. ( 0 ... L ) ) ->
-      ( ( E ` 0 ) C_ ( E ` k ) /\ ( E ` k ) C_ B ) ) $.
-    rimradicalnabsym.a $e |- ( ( ( ph /\ k e. NN0 ) /\ k < L ) ->
-      ( ( A ` k ) e. B /\ ( A ` k ) =/= ( 0g ` R )
-        /\ ( N ` k ) e. NN0 ) ) $.
-    rimradicalnabsym.p $e |- ( ( ( ph /\ k e. NN0 ) /\ k < L ) ->
-      ( ( N ` k ) ( .g ` ( mulGrp ` R ) ) ( A ` k ) ) e. ( E ` k ) ) $.
-    rimradicalnabsym.u $e |- ( ( ( ph /\ k e. NN0 ) /\ k < L ) ->
-      A. x e. B ( ( ( N ` k ) ( .g ` ( mulGrp ` R ) ) x ) = ( 1r ` R )
-        -> x e. ( E ` k ) ) ) $.
-    rimradicalnabsym.s $e |- ( ( ( ph /\ k e. NN0 ) /\ k < L ) ->
-      ( E ` ( k + 1 ) ) = ( R fldGen ( ( E ` k ) u. { ( A ` k ) } ) ) ) $.
-    rimradicalnabsym.d $e |- ( ph -> D e. Fin ) $.
-    rimradicalnabsym.5 $e |- ( ph -> 5 <_ ( # ` D ) ) $.
-    rimradicalnabsym.f $e |- ( ph -> F e. ( G GrpHom ( SymGrp ` D ) ) ) $.
-    rimradicalnabsym.o $e |- ( ph ->
-      F : ( Base ` G ) -onto-> ( Base ` ( SymGrp ` D ) ) ) $.
-    $( A radical tower with the corresponding roots of unity at every step
-       cannot reach the ambient field if the pointwise stabilizer of its bottom
-       field maps onto a finite symmetric group on at least five points.
-       (Contributed by Beckett Kaplinski, 23-Nov-2026.) $)
-    rimradicalnabsym $p |- ( ph -> -. ( E ` L ) = B ) $=
-      ( cfv wceq c0g csn wa cc0 cfz co csubg cbs cfield wcel adantr cn0 adantlr
-      wf cv wss simpr rimradicalseries simp3d cfn c5 chash cle simp1d simp2d c1
-      wbr clt caddc cress cnsg cqg cqus cabl wne w3a wi ex imp cmgp cmg cur cun
-      wral rimradicalseriesstep simpld simprd csymg cghm symgnabserima pm2.65da
-      cfldgen wfo ) ANKUJDUKZNGUJMULUJUMUKZAXEUNZUONUPUQZMURUJGVEZUOGUJMUSUJZUK
-      ZXFXGBDFGHIJKMNPQRAFUTVAXESVBZANVCVAXETVBZAJVFZXHVAUOKUJXNKUJZVGXODVGUNXE
-      UAVDZAXEVHVIZVJXGEGJLMNAEVKVAXEUFVBAVLEVMUJVNVRXEUGVBXMXGXIXKXFXQVOXGXIXK
-      XFXQVPXGXNVCVAZUNZXNNVSVRZUNZXNVQVTUQZGUJZMXNGUJWAUQZWBUJVAZYDYDYCWCUQWDU
-      QWEVAZXGBCDFGHIJKMNOPQRXLXMXPXSXTXNCUJZDVAYGFULUJWFXNOUJZVCVAWGZAXRXTYIWH
-      XEAXRUNZXTYIUBWIVDWJXSXTYHYGFWKUJWLUJZUQXOVAZAXRXTYLWHXEYJXTYLUCWIVDWJXSX
-      TYHBVFZYKUQFWMUJUKYMXOVAWHBDWOZAXRXTYNWHXEYJXTYNUDWIVDWJXSXTYBKUJFXOYGUMW
-      NXCUQUKZAXRXTYOWHXEYJXTYOUEWIVDWJWPZWQYAYEYFYPWRALMEWSUJZWTUQVAXEUHVBAXJY
-      QUSUJLXDXEUIVBXAXB $.
-  $}
-
-  ${
-    $d A f i k v x $.  $d B f i k v x $.  $d D f i k v x $.  $d E f i k v x $.
-    $d F f i k v x $.  $d G f i k v x $.  $d L f i k v x $.  $d N f i k v x $.
-    $d R f i k v x $.  $d T f i k v x $.  $d f i k ph v x $.
+    $d A f x $.  $d B f k x $.  $d D k $.  $d E f i k x $.  $d F k $.
+    $d G i $.  $d L f i k x $.  $d N x $.  $d R f i x $.  $d T k $.
+    $d ph f i k x $.
     rimradicalalt.b $e |- B = ( Base ` R ) $.
     rimradicalalt.g $e |- G = ( ( SymGrp ` B ) |`s
       { f e. ( R RingIso R ) | A. x e. ( E ` 0 ) ( f ` x ) = x } ) $.
@@ -542116,8 +541389,8 @@ $)
     $( In a radical tower containing the corresponding roots of unity at every
        step, the image of the final stabilizer contains the alternating group
        under a homomorphism from the bottom stabilizer onto a finite symmetric
-       group on at least five points.  (Contributed by Beckett Kaplinski,
-       1-Dec-2026.) $)
+       group on at least five points.  Proof prepared with AI assistance from
+       OpenAI Codex.  (Contributed by Beckett Kaplinski, 1-Dec-2026.) $)
     rimradicalalt $p |- ( ph -> ( pmEven ` D ) C_ ( F " ( T ` L ) ) ) $=
       ( cc0 cfz co csubg cfv wf cbs wceq rimradicalstabs simpld simprd cn0 wcel
       cv wa clt wbr caddc cress cnsg cqg cqus rimradicalseriesstep symaltserima
@@ -542127,12 +541400,13 @@ $)
   $}
 
   ${
-    $d A f i k x $.  $d B f i k x $.  $d D p $.  $d D u $.  $d D f i k x $.
-    $d E p $.  $d E u $.  $d E f i k x $.  $d F u $.  $d F f i k x $.
-    $d G f i k x $.  $d L p $.  $d L u $.  $d L f i k x $.  $d N f i k x $.
-    $d R f i k x $.  $d T u $.  $d T f i k x $.  $d X x $.  $d X p u $.
-    $d Z x $.  $d Z p u $.  $d f u $.  $d f i k ph x $.  $d i k ph x $.
-    $d k ph x $.  $d p ph u $.  $d ph u x $.  $d u x $.
+    $d A f x $.  $d B f k x $.  $d D k $.  $d D p $.  $d D u $.  $d E f $.
+    $d E i $.  $d E k $.  $d E p $.  $d E u $.  $d E x $.  $d F k $.  $d F u $.
+    $d G i $.  $d L f $.  $d L i $.  $d L k $.  $d L p $.  $d L u $.  $d L x $.
+    $d N x $.  $d R f i x $.  $d T k $.  $d T u $.  $d X p $.  $d X u $.
+    $d X x $.  $d Z p $.  $d Z u $.  $d Z x $.  $d ph f $.  $d ph i $.
+    $d ph k $.  $d ph p $.  $d ph u $.  $d ph x $.  $d f i k x $.  $d f u $.
+    $d p u $.  $d u x $.
     rimradicalnoroot.b $e |- B = ( Base ` R ) $.
     rimradicalnoroot.g $e |- G = ( ( SymGrp ` B ) |`s
       { f e. ( R RingIso R ) | A. x e. ( E ` 0 ) ( f ` x ) = x } ) $.
@@ -542164,7 +541438,8 @@ $)
     $( An equivariantly indexed root cannot lie in the final stage of a radical
        tower with the required roots of unity at each step if the bottom
        stabilizer acts as the full symmetric group on at least five distinct
-       roots.  (Contributed by Beckett Kaplinski, 1-Dec-2026.) $)
+       roots.  Proof prepared with AI assistance from OpenAI Codex.
+       (Contributed by Beckett Kaplinski, 1-Dec-2026.) $)
     rimradicalnoroot $p |- ( ph -> -. ( Z ` X ) e. ( E ` L ) ) $=
       ( vp cfv wcel cv wne cevpm wrex c3 c5 chash cr 3re a1i 5re cfn cn0 hashcl
       syl nn0red clt wbr cle 3lt5 wi ltle syl2anc letrd evpmmove adantr wa wral
@@ -543566,8 +542841,8 @@ $)
   $}
 
   ${
-    $d F q v x $.  $d G q v x $.  $d H q v x $.  $d R q v x $.  $d S q v x $.
-    $d ph q v x $.
+    $d F q v x $.  $d G q $.  $d H q v x $.  $d R q v x $.  $d S q v x $.
+    $d ph q x $.
     rhmfactorker.r $e |- ( ph -> R e. CRing ) $.
     rhmfactorker.h $e |- ( ph -> H e. ( R RingHom S ) ) $.
     rhmfactorker.o $e |- ( ph -> ran H = ( Base ` S ) ) $.
@@ -543576,7 +542851,8 @@ $)
       ( `' F " { ( 0g ` G ) } ) ) $.
     $( A ring homomorphism factors through a surjective homomorphism whose
        kernel it contains.  The factor is the composition with the converse of
-       the surjection.  (Contributed by Beckett Kaplinski, 23-Nov-2026.) $)
+       the surjection.  Proof prepared with AI assistance from OpenAI Codex.
+       (Contributed by Beckett Kaplinski, 23-Nov-2026.) $)
     rhmfactorker $p |- ( ph -> ( ( F o. `' H ) e. ( S RingHom G ) /\
       ( ( F o. `' H ) o. H ) = F ) ) $=
       ( vq ccom co wcel wceq cfv eqid syl adantr ccnv crh c0g csn cima cqg cqus
@@ -544838,9 +544114,7 @@ $)
   $}
 
   ${
-    $d H c k p u $.  $d I c k p u x $.  $d M c k p u x $.  $d N c k p u x $.
-    $d P c k p u x $.  $d Q c k p u x $.  $d R c k p u x $.  $d J c k p u $.
-    $d c k p ph u x y t $.  $d I t $.  $d N t $.  $d P t $.  $d M t $.
+    $d I x $.  $d P x $.  $d Q x $.
     ply1qsroot.p $e |- P = ( Poly1 ` R ) $.
     ply1qsroot.i $e |- I = ( ( RSpan ` P ) ` { M } ) $.
     ply1qsroot.q $e |- Q = ( P /s ( P ~QG I ) ) $.
@@ -544852,7 +544126,8 @@ $)
     $( The quotient of a polynomial ring by an irreducible polynomial is a
        field containing an embedded copy of the coefficient field.  The image
        of the indeterminate is a root of each mapped polynomial from the ideal.
-       (Contributed by Beckett Kaplinski, 24-Nov-2026.) $)
+       Proof prepared with AI assistance from OpenAI Codex.  (Contributed by
+       Beckett Kaplinski, 24-Nov-2026.) $)
     ply1qsroot $p |- ( ph -> ( Q e. Field /\ H e. ( R RingHom Q ) /\
       ( ( J ` ( var1 ` R ) ) e. ( Base ` Q ) /\
         ( ( ( eval1 ` Q ) ` ( H o. N ) ) ` ( J ` ( var1 ` R ) ) )
@@ -544881,7 +544156,9 @@ $)
 
 
   ${
-    $d F q t v x $.  $d R q t v x $.  $d S q t v x $.  $d ph q t v x $.
+    $d F q $.  $d F t $.  $d F v $.  $d F x $.  $d R q $.  $d R t $.  $d R v $.
+    $d R x $.  $d S q $.  $d S t $.  $d S v $.  $d S x $.  $d ph q x $.
+    $d q v x $.  $d t x $.
     rhmmaxkerrnsdrg.r $e |- ( ph -> R e. CRing ) $.
     rhmmaxkerrnsdrg.n $e |- ( ph -> R e. NzRing ) $.
     rhmmaxkerrnsdrg.s $e |- ( ph -> S e. DivRing ) $.
@@ -544889,8 +544166,9 @@ $)
     rhmmaxkerrnsdrg.k $e |- ( ph -> ( `' F " { ( 0g ` S ) } ) e.
       ( MaxIdeal ` R ) ) $.
     $( A homomorphism with maximal kernel from a commutative ring to a division
-       ring has a sub-division-ring as its range.  (Contributed by Beckett
-       Kaplinski, 23-Nov-2026.) $)
+       ring has a sub-division-ring as its range.  Proof prepared with AI
+       assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
+       23-Nov-2026.) $)
     rhmmaxkerrnsdrg $p |- ( ph -> ran F e. ( SubDRing ` S ) ) $=
       ( vx vq wcel crn cfv co syl cima cv eqid wceq vv vt cdr csubrg rnrhmsubrg
       cress csdrg crh ccnv c0g csn cqg cqus cbs cuni cmpt cec ccom cghm imaeq2d
@@ -546908,8 +546186,8 @@ $)
     ply1rootevl.r $e |- ( ph -> R e. CRing ) $.
     ply1rootevl.f $e |- ( ph -> F e. ( Base ` ( Poly1 ` R ) ) ) $.
     $( Membership in the root set is equivalent to belonging to the coefficient
-       ring and evaluating to zero.  (Contributed by Beckett Kaplinski,
-       30-Nov-2026.) $)
+       ring and evaluating to zero.  Proof prepared with AI assistance from
+       OpenAI Codex.  (Contributed by Beckett Kaplinski, 30-Nov-2026.) $)
     ply1rootevl $p |- ( ph ->
       ( A e. ( `' ( ( eval1 ` R ) ` F ) " { ( 0g ` R ) } ) <->
         ( A e. ( Base ` R ) /\
@@ -546976,13 +546254,13 @@ $)
   $}
 
   ${
-    $d F k m x y $.  $d R k m x y $.  $d U k m x y $.  $d k m ph x y $.
     ressply1evlfv.r $e |- ( ph -> R e. CRing ) $.
     ressply1evlfv.u $e |- ( ph -> U e. ( SubRing ` R ) ) $.
     ressply1evlfv.f $e |- ( ph -> F e. ( Base ` ( Poly1 ` ( R |`s U ) ) ) ) $.
     $( The evaluation function of a polynomial over a subring is the
-       restriction of its ambient evaluation function to the subring.
-       (Contributed by Beckett Kaplinski, 29-Nov-2026.) $)
+       restriction of its ambient evaluation function to the subring.  Proof
+       prepared with AI assistance from OpenAI Codex.  (Contributed by Beckett
+       Kaplinski, 29-Nov-2026.) $)
     ressply1evlfv $p |- ( ph -> ( ( eval1 ` ( R |`s U ) ) ` F ) =
       ( ( ( eval1 ` R ) ` F ) |` U ) ) $=
       ( cress co ces1 cfv ce1 cres cpl1 cbs eqid ccrg wcel syl eqtrd csubrg crg
@@ -546997,12 +546275,12 @@ $)
   $}
 
   ${
-    $d F k m x y $.  $d R k m x y $.  $d U k m x y $.  $d k m ph x y $.
     ressply1roots.r $e |- ( ph -> R e. CRing ) $.
     ressply1roots.u $e |- ( ph -> U e. ( SubRing ` R ) ) $.
     ressply1roots.f $e |- ( ph -> F e. ( Base ` ( Poly1 ` ( R |`s U ) ) ) ) $.
     $( The roots in a subring are the ambient roots lying in that subring.
-       (Contributed by Beckett Kaplinski, 29-Nov-2026.) $)
+       Proof prepared with AI assistance from OpenAI Codex.  (Contributed by
+       Beckett Kaplinski, 29-Nov-2026.) $)
     ressply1roots $p |- ( ph ->
       ( `' ( ( eval1 ` ( R |`s U ) ) ` F ) " { ( 0g ` ( R |`s U ) ) } )
       = ( ( `' ( ( eval1 ` R ) ` F ) " { ( 0g ` R ) } ) i^i U ) ) $=
@@ -547014,12 +546292,13 @@ $)
 
 
   ${
-    $d F y $.  $d R y $.  $d S y $.  $d y ph $.
+    $d F y $.
     ressply1coeff.r $e |- ( ph -> S e. ( SubRing ` R ) ) $.
     ressply1coeff.f $e |- ( ph -> F e. ( Base ` ( Poly1 ` R ) ) ) $.
     $( An ambient polynomial belongs to the polynomial ring of a subring
-       exactly when its coefficients lie in that subring.  (Contributed by
-       Beckett Kaplinski, 24-Nov-2026.) $)
+       exactly when its coefficients lie in that subring.  Proof prepared with
+       AI assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
+       24-Nov-2026.) $)
     ressply1coeff $p |- ( ph -> ( F e. ( Base ` ( Poly1 ` ( R |`s S ) ) )
                               <-> ran ( coe1 ` F ) C_ S ) ) $=
       ( vy cfv cbs wcel cn0 wf eqid syl wceq adantr c1o cvv a1i ccom cress cpl1
@@ -547043,15 +546322,14 @@ $)
   $}
 
   ${
-    $d p t y $.  $d F p t y $.  $d H p t y $.  $d R p t y $.  $d S p t y $.
-    $d T p t y $.  $d p ph t y $.
+    $d F p $.  $d H p $.  $d R p $.  $d S p $.  $d ph p $.
     rhmply1ressim.h $e |- ( ph -> H e. ( R RingHom S ) ) $.
     rhmply1ressim.t $e |- ( ph -> T e. ( SubRing ` R ) ) $.
     rhmply1ressim.p $e |- ( ph -> F e. ( Base ` ( Poly1 ` R ) ) ) $.
     rhmply1ressim.f $e |- ( ph -> F e. ( Base ` ( Poly1 ` ( R |`s T ) ) ) ) $.
     $( Transporting a polynomial over a coefficient subring gives a polynomial
-       over the image of that subring.  (Contributed by Beckett Kaplinski,
-       30-Nov-2026.) $)
+       over the image of that subring.  Proof prepared with AI assistance from
+       OpenAI Codex.  (Contributed by Beckett Kaplinski, 30-Nov-2026.) $)
     rhmply1ressim $p |- ( ph -> ( H o. F )
       e. ( Base ` ( Poly1 ` ( S |`s ( H " T ) ) ) ) ) $=
       ( vp ccom co cpl1 cfv cbs wcel cco1 crn eqid cima cress wss cmpt cvv wceq
@@ -547066,13 +546344,14 @@ $)
   $}
 
   ${
-    $d F x y z $.  $d H x y z $.  $d R x y z $.  $d ph x y z $.
+    $d F y $.  $d H y $.  $d R y $.  $d ph y $.
     rimply1fixroots.r $e |- ( ph -> R e. CRing ) $.
     rimply1fixroots.h $e |- ( ph -> H e. ( R RingIso R ) ) $.
     rimply1fixroots.f $e |- ( ph -> F e. ( Base ` ( Poly1 ` R ) ) ) $.
     rimply1fixroots.c $e |- ( ph -> ( H o. F ) = F ) $.
     $( An automorphism that fixes the coefficients of a polynomial permutes its
-       roots.  (Contributed by Beckett Kaplinski, 29-Nov-2026.) $)
+       roots.  Proof prepared with AI assistance from OpenAI Codex.
+       (Contributed by Beckett Kaplinski, 29-Nov-2026.) $)
     rimply1fixroots $p |- ( ph ->
       ( H " ( `' ( ( eval1 ` R ) ` F ) " { ( 0g ` R ) } ) ) =
       ( `' ( ( eval1 ` R ) ` F ) " { ( 0g ` R ) } ) ) $=
@@ -547099,7 +546378,7 @@ $)
   $}
 
   ${
-    $d F a y z $.  $d H a y z $.  $d R a y z $.  $d T a y z $.  $d a ph y z $.
+    $d F a z $.  $d H a z $.  $d T z $.  $d ph a $.
     rimply1baseroots.r $e |- ( ph -> R e. CRing ) $.
     rimply1baseroots.h $e |- ( ph -> H e. ( R RingIso R ) ) $.
     rimply1baseroots.t $e |- ( ph -> T e. ( SubRing ` R ) ) $.
@@ -547107,8 +546386,8 @@ $)
     rimply1baseroots.c $e |- ( ph -> ran ( coe1 ` F ) C_ T ) $.
     rimply1baseroots.z $e |- ( ph -> A. z e. T ( H ` z ) = z ) $.
     $( An automorphism fixing a subring pointwise preserves the root set of
-       each polynomial over that subring.  (Contributed by Beckett Kaplinski,
-       29-Nov-2026.) $)
+       each polynomial over that subring.  Proof prepared with AI assistance
+       from OpenAI Codex.  (Contributed by Beckett Kaplinski, 29-Nov-2026.) $)
     rimply1baseroots $p |- ( ph ->
       ( H " ( `' ( ( eval1 ` R ) ` F ) " { ( 0g ` R ) } ) ) =
       ( `' ( ( eval1 ` R ) ` F ) " { ( 0g ` R ) } ) ) $=
@@ -547126,8 +546405,8 @@ $)
   $}
 
   ${
-    $d F a b c y z $.  $d R a b c y z $.  $d T a b c y z $.  $d U a b c y z $.
-    $d V a b c y z $.  $d a b c ph y z $.
+    $d F a $.  $d F c $.  $d F z $.  $d R c $.  $d T a z $.  $d ph a $.
+    $d ph c $.  $d c z $.
     rimrootfaminvar.u $e |- U = ( R fldGen ( T u.
       U_ c e. V ( `' ( ( eval1 ` R ) ` c ) " { ( 0g ` R ) } ) ) ) $.
     rimrootfaminvar.r $e |- ( ph -> R e. Field ) $.
@@ -547137,8 +546416,9 @@ $)
     rimrootfaminvar.v $e |- ( ph -> V C_ ( Base ` ( Poly1 ` R ) ) ) $.
     rimrootfaminvar.c $e |- ( ( ph /\ c e. V ) -> ran ( coe1 ` c ) C_ T ) $.
     $( An automorphism fixing the coefficient subring preserves the field
-       generated by the roots of a family of polynomials.  (Contributed by
-       Beckett Kaplinski, 2-Dec-2026.) $)
+       generated by the roots of a family of polynomials.  Proof prepared with
+       AI assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
+       2-Dec-2026.) $)
     rimrootfaminvar $p |- ( ph -> ( F " U ) = U ) $=
       ( cima cfv wceq a1i wcel va cv ce1 ccnv c0g csn ciun cun cfldgen flddrngd
       co imaeq2d cbs csubrg wss eqid subrgss syl wa cnvimass cpl1 ccrg fldcrngd
@@ -547160,8 +546440,7 @@ $)
   $}
 
   ${
-    $d F a b c y z $.  $d R a b c y z $.  $d T a b c y z $.  $d U a b c y z $.
-    $d V a b c y z $.  $d a b c ph y z $.
+    $d F c z $.  $d R c $.  $d T z $.  $d ph c $.
     rimresrootfam.u $e |- U = ( R fldGen ( T u.
       U_ c e. V ( `' ( ( eval1 ` R ) ` c ) " { ( 0g ` R ) } ) ) ) $.
     rimresrootfam.r $e |- ( ph -> R e. Field ) $.
@@ -547172,7 +546451,8 @@ $)
     rimresrootfam.c $e |- ( ( ph /\ c e. V ) -> ran ( coe1 ` c ) C_ T ) $.
     $( A base-fixing automorphism restricts to an automorphism of the field
        generated over the base by the ambient roots of a family of polynomials
-       over the base.  (Contributed by Beckett Kaplinski, 29-Nov-2026.) $)
+       over the base.  Proof prepared with AI assistance from OpenAI Codex.
+       (Contributed by Beckett Kaplinski, 29-Nov-2026.) $)
     rimresrootfam $p |- ( ph -> ( F |` U ) e.
       ( ( R |`s U ) RingIso ( R |`s U ) ) ) $=
       ( cfv wcel a1i eqid wss csdrg csubrg cv ce1 ccnv c0g csn cima cun cfldgen
@@ -547393,7 +546673,8 @@ $)
     ply1dvdsrtss.f $e |- ( ph -> F e. ( Base ` P ) ) $.
     ply1dvdsrtss.d $e |- ( ph -> F ( ||r ` P ) G ) $.
     $( Every root of a polynomial is a root of each of its multiples over a
-       commutative ring.  (Contributed by Beckett Kaplinski, 23-Nov-2026.) $)
+       commutative ring.  Proof prepared with AI assistance from OpenAI Codex.
+       (Contributed by Beckett Kaplinski, 23-Nov-2026.) $)
     ply1dvdsrtss $p |- ( ph -> ( `' ( O ` F ) " { ( 0g ` R ) } )
       C_ ( `' ( O ` G ) " { ( 0g ` R ) } ) ) $=
       ( vx cfv co ccnv cima wcel eqid syl adantr cv cmulr wceq c0g csn wss cdsr
@@ -547416,7 +546697,8 @@ $)
     ply1dg1dvds.1 $e |- ( ph -> ( ( deg1 ` R ) ` G ) = 1 ) $.
     ply1dg1dvds.d $e |- ( ph -> F ( ||r ` P ) G ) $.
     $( A nonzero nonunit divisor of a linear polynomial over a field has degree
-       one.  (Contributed by Beckett Kaplinski, 23-Nov-2026.) $)
+       one.  Proof prepared with AI assistance from OpenAI Codex.  (Contributed
+       by Beckett Kaplinski, 23-Nov-2026.) $)
     ply1dg1dvds $p |- ( ph -> ( ( deg1 ` R ) ` F ) = 1 ) $=
       ( cfv wceq c1 wcel eqid syl adantr vx cmulr cdg1 cbs cdsr wbr wrex dvdsr2
       cv co wb mpbid wa cle caddc cr cn0 crg c0g wne fldcrngd crngringd syl3anc
@@ -547441,7 +546723,7 @@ $)
   $}
 
   ${
-    $d F x $.  $d I x $.  $d P x $.  $d Q x $.  $d R x $.  $d ph x $.
+    $d F x $.  $d P x $.  $d Q x $.  $d R x $.  $d ph x $.
     ply1prmlinprodrt.p $e |- P = ( Poly1 ` R ) $.
     ply1prmlinprodrt.r $e |- ( ph -> R e. Field ) $.
     ply1prmlinprodrt.i $e |- ( ph -> I e. Fin ) $.
@@ -547452,8 +546734,8 @@ $)
     ply1prmlinprodrt.d $e |- ( ph ->
       Q ( ||r ` P ) ( ( mulGrp ` P ) gsum F ) ) $.
     $( A prime polynomial dividing a finite product of linear factors has a
-       root in the coefficient field.  (Contributed by Beckett Kaplinski,
-       23-Nov-2026.) $)
+       root in the coefficient field.  Proof prepared with AI assistance from
+       OpenAI Codex.  (Contributed by Beckett Kaplinski, 23-Nov-2026.) $)
     ply1prmlinprodrt $p |- ( ph ->
       ( `' ( ( eval1 ` R ) ` Q ) " { ( 0g ` R ) } ) =/= (/) ) $=
       ( cfv eqid cvv ccrg wcel adantr cdg1 cbs ce1 crpm fldcrngd ply1crng elexd
@@ -547469,15 +546751,16 @@ $)
   $}
 
   ${
-    $d F m q x $.  $d G m q x $.  $d I m q x $.  $d P m q x $.  $d R m q x $.
-    $d m ph q x $.
+    $d F m $.  $d F q $.  $d F x $.  $d G x $.  $d P m $.  $d P q $.  $d P x $.
+    $d R q x $.  $d ph m $.  $d ph q $.  $d ph x $.  $d m q $.
     ply1prmdvdex.p $e |- P = ( Poly1 ` R ) $.
     ply1prmdvdex.r $e |- ( ph -> R e. Field ) $.
     ply1prmdvdex.f $e |- ( ph -> F e. ( Base ` P ) ) $.
     ply1prmdvdex.n $e |- ( ph -> F =/= ( 0g ` P ) ) $.
     ply1prmdvdex.u $e |- ( ph -> -. F e. ( Unit ` P ) ) $.
     $( Every nonzero nonunit polynomial over a field has a prime divisor.
-       (Contributed by Beckett Kaplinski, 23-Nov-2026.) $)
+       Proof prepared with AI assistance from OpenAI Codex.  (Contributed by
+       Beckett Kaplinski, 23-Nov-2026.) $)
     ply1prmdvdex $p |- ( ph -> E. q e. ( RPrime ` P )
       q ( ||r ` P ) F ) $=
       ( vm cfv wss wcel wne syl eqid syl2anc wceq adantr csn crsp cdsr wbr crpm
@@ -547508,8 +546791,9 @@ $)
       ply1linproddvdsrt.d $e |- ( ph ->
         F ( ||r ` P ) ( ( mulGrp ` P ) gsum G ) ) $.
       $( A nonzero nonunit divisor of a finite product of linear polynomials
-         has a root in the coefficient field.  (Contributed by Beckett
-         Kaplinski, 23-Nov-2026.) $)
+         has a root in the coefficient field.  Proof prepared with AI
+         assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
+         23-Nov-2026.) $)
       ply1linproddvdsrt $p |- ( ph ->
         ( `' ( ( eval1 ` R ) ` F ) " { ( 0g ` R ) } ) =/= (/) ) $=
         ( cfv wcel eqid adantr vq vm cv cdsr wbr ce1 ccnv c0g csn cima wne crpm
@@ -547543,15 +546827,17 @@ $)
   $}
 
   ${
-    $d N c h k m p q t u x y z $.  $d R c h k m p q t u x y z $.
-    $d c h k m p ph q t u x y z $.
+    $d N h $.  $d N m $.  $d N q $.  $d N y $.  $d N z $.  $d R h $.  $d R m $.
+    $d R q $.  $d R x $.  $d R y $.  $d R z $.  $d ph m $.  $d h m q y $.
+    $d h x $.  $d m x $.  $d m z $.  $d x y $.
     ply1rootex.r $e |- ( ph -> R e. Field ) $.
     ply1rootex.n $e |- ( ph -> N e. ( Base ` ( Poly1 ` R ) ) ) $.
     ply1rootex.z $e |- ( ph -> N =/= ( 0g ` ( Poly1 ` R ) ) ) $.
     ply1rootex.u $e |- ( ph -> -. N e. ( Unit ` ( Poly1 ` R ) ) ) $.
     $( A nonzero nonconstant univariate polynomial over a field has a root in
-       some field into which the coefficient field embeds.  (Contributed by
-       Beckett Kaplinski, 24-Nov-2026.) $)
+       some field into which the coefficient field embeds.  Proof prepared with
+       AI assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
+       24-Nov-2026.) $)
     ply1rootex $p |- ( ph -> E. q e. Field E. h e. ( R RingHom q )
       E. y e. ( Base ` q ) ( ( ( eval1 ` q ) ` ( h o. N ) ) ` y )
         = ( 0g ` q ) ) $=
@@ -547585,8 +546871,9 @@ $)
     ply1rootfactor.z $e |- ( ph -> ( ( ( eval1 ` R ) ` F ) ` A )
       = ( 0g ` R ) ) $.
     $( Removing the linear factor associated with a root of a nonzero
-       polynomial over a field lowers the degree and preserves monicity.
-       (Contributed by Beckett Kaplinski, 24-Nov-2026.) $)
+       polynomial over a field lowers the degree and preserves monicity.  Proof
+       prepared with AI assistance from OpenAI Codex.  (Contributed by Beckett
+       Kaplinski, 24-Nov-2026.) $)
     ply1rootfactor $p |- ( ph -> E. q e. ( Base ` ( Poly1 ` R ) )
       ( F = ( q ( .r ` ( Poly1 ` R ) ) ( ( var1 ` R )
         ( -g ` ( Poly1 ` R ) ) ( ( algSc ` ( Poly1 ` R ) ) ` A ) ) )
@@ -547845,7 +547132,6 @@ $)
   $}
 
   ${
-    $d R x y $.  $d C x y $.  $d X x y $.  $d ph x y $.
     ply1binomevl.f $e |- F = ( ( N ( .g ` ( mulGrp ` ( Poly1 ` R ) ) )
       ( var1 ` R ) ) ( -g ` ( Poly1 ` R ) )
       ( ( algSc ` ( Poly1 ` R ) ) ` C ) ) $.
@@ -547854,8 +547140,8 @@ $)
     ply1binomevl.c $e |- ( ph -> C e. ( Base ` R ) ) $.
     ply1binomevl.x $e |- ( ph -> X e. ( Base ` R ) ) $.
     $( Evaluating the power binomial at a point gives the difference of its
-       power and the given scalar.  (Contributed by Beckett Kaplinski,
-       29-Nov-2026.) $)
+       power and the given scalar.  Proof prepared with AI assistance from
+       OpenAI Codex.  (Contributed by Beckett Kaplinski, 29-Nov-2026.) $)
     ply1binomevl $p |- ( ph -> ( F e. ( Base ` ( Poly1 ` R ) )
       /\ ( ( ( eval1 ` R ) ` F ) ` X ) =
         ( ( N ( .g ` ( mulGrp ` R ) ) X ) ( -g ` R ) C ) ) ) $=
@@ -547869,7 +547155,7 @@ $)
   $}
 
   ${
-    $d C k x y $.  $d F k x y $.  $d N k x y $.  $d R k x y $.  $d k ph x y $.
+    $d N k $.  $d R k $.
     ply1binommon.f $e |- F = ( ( N ( .g ` ( mulGrp ` ( Poly1 ` R ) ) )
       ( var1 ` R ) ) ( -g ` ( Poly1 ` R ) )
       ( ( algSc ` ( Poly1 ` R ) ) ` C ) ) $.
@@ -547877,7 +547163,8 @@ $)
     ply1binommon.n $e |- ( ph -> N e. NN ) $.
     ply1binommon.c $e |- ( ph -> C e. ( Base ` R ) ) $.
     $( The power binomial is monic and has degree equal to its positive
-       exponent.  (Contributed by Beckett Kaplinski, 29-Nov-2026.) $)
+       exponent.  Proof prepared with AI assistance from OpenAI Codex.
+       (Contributed by Beckett Kaplinski, 29-Nov-2026.) $)
     ply1binommon $p |- ( ph -> ( F e. ( Monic1p ` R ) /\
       ( ( deg1 ` R ) ` F ) = N ) ) $=
       ( vk cfv wcel wceq co eqid cn0 syl2anc cc0 syl eqtrd cmn1 cdg1 cpl1 cascl
@@ -547907,7 +547194,7 @@ $)
   $}
 
   ${
-    $d C x y $.  $d F x y $.  $d N x y $.  $d R x y $.  $d ph x y $.
+    $d C x y $.  $d F y $.  $d N x y $.  $d R x y $.  $d ph y $.
     ply1binomroots.f $e |- F = ( ( N ( .g ` ( mulGrp ` ( Poly1 ` R ) ) )
       ( var1 ` R ) ) ( -g ` ( Poly1 ` R ) )
       ( ( algSc ` ( Poly1 ` R ) ) ` C ) ) $.
@@ -547915,7 +547202,8 @@ $)
     ply1binomroots.n $e |- ( ph -> N e. NN0 ) $.
     ply1binomroots.c $e |- ( ph -> C e. ( Base ` R ) ) $.
     $( The roots of a power binomial are exactly the elements with the
-       specified power.  (Contributed by Beckett Kaplinski, 29-Nov-2026.) $)
+       specified power.  Proof prepared with AI assistance from OpenAI Codex.
+       (Contributed by Beckett Kaplinski, 29-Nov-2026.) $)
     ply1binomroots $p |- ( ph ->
       ( `' ( ( eval1 ` R ) ` F ) " { ( 0g ` R ) } ) =
       { x e. ( Base ` R ) | ( N ( .g ` ( mulGrp ` R ) ) x ) = C } ) $=
@@ -547936,44 +547224,9 @@ $)
       EXFWTXGMZXCXTCYSWTXGFXBYSWNWJVQXFQWKUNXSXRYAYIVGVHVHWL $.
   $}
 
-  ${
-    $d A x y z $.  $d C x y z $.  $d F x y z $.  $d N x y z $.  $d R x y z $.
-    $d U x y z $.  $d ph x y z $.
-    ply1binomrootss.f $e |- F = ( ( N ( .g ` ( mulGrp ` ( Poly1 ` R ) ) )
-      ( var1 ` R ) ) ( -g ` ( Poly1 ` R ) )
-      ( ( algSc ` ( Poly1 ` R ) ) ` C ) ) $.
-    ply1binomrootss.r $e |- ( ph -> R e. Field ) $.
-    ply1binomrootss.n $e |- ( ph -> N e. NN0 ) $.
-    ply1binomrootss.u $e |- ( ph -> U e. ( SubRing ` R ) ) $.
-    ply1binomrootss.a $e |- ( ph -> A e. U ) $.
-    ply1binomrootss.z $e |- ( ph -> A =/= ( 0g ` R ) ) $.
-    ply1binomrootss.p $e |- ( ph -> ( N ( .g ` ( mulGrp ` R ) ) A ) = C ) $.
-    ply1binomrootss.g $e |- ( ph -> A. z e. ( Base ` R )
-      ( ( N ( .g ` ( mulGrp ` R ) ) z ) = ( 1r ` R ) -> z e. U ) ) $.
-    $( A subring containing a nonzero root of a power binomial and all the
-       corresponding roots of unity contains all its roots.  (Contributed by
-       Beckett Kaplinski, 29-Nov-2026.) $)
-    ply1binomrootss $p |- ( ph ->
-      ( `' ( ( eval1 ` R ) ` F ) " { ( 0g ` R ) } ) C_ U ) $=
-      ( cfv wceq wcel adantr vx vy ce1 ccnv c0g csn cima cv cmg co cbs fldcrngd
-      cmgp crab eqid mgpbas crg crngringd ringmgp syl csubrg wss subrgss sseldd
-      cmnd mulgnn0cld eqeltrrd ply1binomroots wa cdvr cmulr cur cfield simpr id
-      oveq2d eqeq1d elrab2 sylib simpld simprd eqtr4d fldpowratio simp3d simp2d
-      wne cn0 wi wral simp1d eleq1d imbi12d rspcva syl2anc mpd subrgmcl syl3anc
-      ex ssrdv eqsstrd ) AGEUCQQUDEUEQZUFUGHUAUHZEUMQZUIQZUJZDRZUAEUKQZUNZFAUAD
-      EGHIAEJULZKAHCXDUJZDXGOAXGXDXCHCXGEXCXCUOZXGUOZUPXDUOAEUQSXCVESAEXIUREXCX
-      KUSUTKAFXGCAFEVAQSZFXGVBLFXGEXLVCUTMVDZVFVGVHAUBXHFAUBUHZXHSZXOFSAXPVIZXO
-      CEVJQUJZCEVKQZUJZXOFXQXRXGSZHXRXDUJZEVLQZRZXTXORZXQCXOXREHXRUOAEVMSXPJTAC
-      XGSXPXNTXQXOXGSZHXOXDUJZDRZXQXPYFYHVIAXPVNXFYHUAXOXGXHXBXORZXEYGDYIXBXOHX
-      DYIVOVPVQXHUOVRVSZVTACXAWFXPNTAHWGSXPKTXQYGDXJXQYFYHYJWAAXJDRXPOTWBWCZWDX
-      QXMXRFSZCFSZXTFSAXMXPLTXQYDYLXQYAYDYEYKWEXQYAHBUHZXDUJZYCRZYNFSZWHZBXGWIZ
-      YDYLWHZXQYAYDYEYKWJAYSXPPTYRYTBXRXGYNXRRZYPYDYQYLUUAYOYBYCUUAYNXRHXDUUAVO
-      ZVPVQUUAYNXRFUUBWKWLWMWNWOAYMXPMTFEXSXRCXSUOWPWQVGWRWSWT $.
-  $}
 
   ${
-    $d C p $.  $d F p $.  $d H p $.  $d R p $.  $d S p $.  $d N p $.
-    $d p ph $.
+    $d C p $.  $d F p $.  $d H p $.  $d R p $.  $d S p $.  $d ph p $.
     rhmply1binom.f $e |- F = ( ( N ( .g ` ( mulGrp ` ( Poly1 ` R ) ) )
       ( var1 ` R ) ) ( -g ` ( Poly1 ` R ) )
       ( ( algSc ` ( Poly1 ` R ) ) ` C ) ) $.
@@ -547982,7 +547235,8 @@ $)
     rhmply1binom.n $e |- ( ph -> N e. NN0 ) $.
     rhmply1binom.c $e |- ( ph -> C e. ( Base ` R ) ) $.
     $( A ring homomorphism transports a power binomial by mapping its constant
-       parameter.  (Contributed by Beckett Kaplinski, 29-Nov-2026.) $)
+       parameter.  Proof prepared with AI assistance from OpenAI Codex.
+       (Contributed by Beckett Kaplinski, 29-Nov-2026.) $)
     rhmply1binom $p |- ( ph -> ( H o. F ) =
       ( ( N ( .g ` ( mulGrp ` ( Poly1 ` S ) ) ) ( var1 ` S ) )
         ( -g ` ( Poly1 ` S ) )
@@ -548004,8 +547258,6 @@ $)
   $}
 
   ${
-    $d C p x y $.  $d R p x y $.  $d F p x y $.  $d U p x y $.  $d N p x y $.
-    $d p ph x y $.
     ply1binomcoefss.f $e |- F = ( ( N ( .g ` ( mulGrp ` ( Poly1 ` R ) ) )
       ( var1 ` R ) ) ( -g ` ( Poly1 ` R ) )
       ( ( algSc ` ( Poly1 ` R ) ) ` C ) ) $.
@@ -548014,8 +547266,8 @@ $)
     ply1binomcoefss.u $e |- ( ph -> U e. ( SubRing ` R ) ) $.
     ply1binomcoefss.c $e |- ( ph -> C e. U ) $.
     $( The coefficients of a power binomial belong to every subring containing
-       its constant parameter.  (Contributed by Beckett Kaplinski,
-       29-Nov-2026.) $)
+       its constant parameter.  Proof prepared with AI assistance from OpenAI
+       Codex.  (Contributed by Beckett Kaplinski, 29-Nov-2026.) $)
     ply1binomcoefss $p |- ( ph -> ran ( coe1 ` F ) C_ U ) $=
       ( co cfv cbs wcel cmgp wceq cid eqid syl cress cpl1 crn wss cv1 cmg cascl
       cco1 csg a1i cres ccom ccrg csubrg syl2anc crh cin resres subrgss sseqin2
@@ -549830,8 +549082,8 @@ $)
 
     $d S f $.
     $( The action of a permutation of the indeterminates is a ring automorphism
-       of the multivariate polynomial ring.  (Contributed by Beckett Kaplinski,
-       23-Nov-2026.) $)
+       of the multivariate polynomial ring.  Proof prepared with AI assistance
+       from OpenAI Codex.  (Contributed by Beckett Kaplinski, 23-Nov-2026.) $)
     mplvrpmrim $p |- ( ph -> F e. ( W RingIso W ) ) $=
       ( crs co wcel crh wf1o mplvrpmrhm cga mplvrpmga gapm syl2anc jca cmpl cbs
       wa wb cfv fveq2i eqtr4i isrim a1i mpbird ) AJNNUEUFUGZJNNUHUFUGZLLJUIZURZ
@@ -549840,10 +549092,10 @@ $)
   $}
 
   ${
-    $d A d f h x $.  $d D d f h x $.  $d I d f h x $.  $d M d f h x $.
-    $d P d f h x $.  $d R d f h x $.  $d S d f h x $.  $d V d f h x $.
-    $d W d f h x $.  $d X d f h t x $.  $d d f h ph t x $.  $d D t $.
-    $d I t $.  $d R t $.  $d V t $.
+    $d D d $.  $d D f $.  $d D h $.  $d D t $.  $d D x $.  $d I d $.  $d I f $.
+    $d I h $.  $d I t $.  $d I x $.  $d V d $.  $d V f $.  $d V t $.  $d V x $.
+    $d X d $.  $d X f $.  $d X h $.  $d X t $.  $d X x $.  $d ph d $.
+    $d ph f $.  $d ph t $.  $d ph x $.  $d d f h x $.  $d h t $.  $d t x $.
     mplvrpmvar.s $e |- S = ( SymGrp ` I ) $.
     mplvrpmvar.p $e |- P = ( Base ` S ) $.
     mplvrpmvar.m $e |- M = ( Base ` ( I mPoly R ) ) $.
@@ -549855,8 +549107,9 @@ $)
     mplvrpmvar.d $e |- ( ph -> D e. P ) $.
     mplvrpmvar.x $e |- ( ph -> X e. I ) $.
     $( Permuting the variables sends the indeterminate indexed by ` X ` to the
-       indeterminate indexed by the image of ` X ` .  (Contributed by Beckett
-       Kaplinski, 23-Nov-2026.) $)
+       indeterminate indexed by the image of ` X ` .  Proof prepared with AI
+       assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
+       23-Nov-2026.) $)
     mplvrpmvar $p |- ( ph -> ( D A ( V ` X ) ) = ( V ` ( D ` X ) ) ) $=
       ( vt cfv co cv cc0 cfsupp wbr cn0 cmap crab ccom cmpt cvv cmpo a1i simprr
       wceq simprl coeq2d fveq12d mpteq2dv cmpl eqid mvrf2 ffvelcdmd wcel rabex2
@@ -550334,9 +549587,8 @@ $)
   $}
 
   ${
-    $d A d f p x $.  $d D p x $.  $d I d f h i r x $.  $d M d f i r x $.
-    $d P d f p x $.  $d R d f i r x $.  $d S p $.  $d X p x $.
-    $d d f i p ph r x $.
+    $d A d f x $.  $d I d f h x $.  $d M d f x $.  $d P d f x $.  $d R d f x $.
+    $d ph d f x $.
     splypmeq.s $e |- S = ( SymGrp ` I ) $.
     splypmeq.p $e |- P = ( Base ` S ) $.
     splypmeq.m $e |- M = ( Base ` ( I mPoly R ) ) $.
@@ -550346,18 +549598,21 @@ $)
     splypmeq.r $e |- ( ph -> R e. W ) $.
     splypmeq.d $e |- ( ph -> D e. P ) $.
     splypmeq.x $e |- ( ph -> X e. ( I SymPoly R ) ) $.
-    $( Permuting the indeterminates fixes each symmetric polynomial.
-       (Contributed by Beckett Kaplinski, 23-Nov-2026.) $)
+    $( Permuting the indeterminates fixes each symmetric polynomial.  Proof
+       prepared with AI assistance from OpenAI Codex.  (Contributed by Beckett
+       Kaplinski, 23-Nov-2026.) $)
     splypmeq $p |- ( ph -> ( D A X ) = X ) $=
       ( mplvrpmga csply co cfxp splyval eleqtrd fxpgaeq ) ACKDEGNQABCEFGHIJKLOP
       QRSTUDANJFUEUFKCUGUFUCABCEFGHIJKLMOPQRSTUAUHUIUBUJ $.
   $}
 
   ${
-    $d A d f h i p r t x $.  $d C d f h p t x $.  $d D d f h t x $.
-    $d I d f h i p r t x $.  $d M d f h i p r t x $.  $d P d f h p t x $.
-    $d R d f h i p r t x $.  $d S d f h p t x $.  $d X d f h p t x $.
-    $d d f h i p ph r t x $.
+    $d A d f h p x $.  $d C d $.  $d C f $.  $d C h $.  $d C p $.  $d C t $.
+    $d C x $.  $d D d $.  $d D f $.  $d D h $.  $d D t $.  $d D x $.  $d I d $.
+    $d I f $.  $d I h $.  $d I t $.  $d I x $.  $d M d f h x $.
+    $d P d f h p x $.  $d R d f h x $.  $d S d f h p x $.  $d X d $.  $d X f $.
+    $d X h $.  $d X p $.  $d X t $.  $d X x $.  $d ph d $.  $d ph f $.
+    $d ph h $.  $d ph p $.  $d ph t $.  $d ph x $.  $d h t $.  $d t x $.
     splyascl.s $e |- S = ( SymGrp ` I ) $.
     splyascl.p $e |- P = ( Base ` S ) $.
     splyascl.m $e |- M = ( Base ` ( I mPoly R ) ) $.
@@ -550371,7 +549626,8 @@ $)
     ${
       mplvrpmascl.d $e |- ( ph -> D e. P ) $.
       $( Permuting the indeterminates leaves a scalar polynomial unchanged.
-         (Contributed by Beckett Kaplinski, 23-Nov-2026.) $)
+         Proof prepared with AI assistance from OpenAI Codex.  (Contributed by
+         Beckett Kaplinski, 23-Nov-2026.) $)
       mplvrpmascl $p |- ( ph -> ( D A ( C ` X ) ) = ( C ` X ) ) $=
         ( vt cfv co cv cc0 cfsupp wbr cn0 cmap crab ccom cmpt cvv cmpo wceq a1i
         simprr simprl coeq2d fveq12d mpteq2dv cmpl eqid mplasclf ffvelcdmd wcel
@@ -550401,8 +549657,8 @@ $)
         WQWRUURUUPYOUVNUVKUUOWTUURUVDUUHUURUVBMUVCUUHUVSUVTXCXDXEYGYIYJ $.
     $}
 
-    $( Scalar polynomials are symmetric.  (Contributed by Beckett Kaplinski,
-       23-Nov-2026.) $)
+    $( Scalar polynomials are symmetric.  Proof prepared with AI assistance
+       from OpenAI Codex.  (Contributed by Beckett Kaplinski, 23-Nov-2026.) $)
     splyascl $p |- ( ph -> ( C ` X ) e. ( I SymPoly R ) ) $=
       ( vp cfv cfxp co csply wcel cv wceq wral cvv adantr crg simpr mplvrpmascl
       cbs ralrimiva mplvrpmga cmpl eqid mplasclf ffvelcdmd isfxp mpbird splyval
@@ -550413,11 +549669,11 @@ $)
   $}
 
   ${
-    $d A a b d f h i r x y $.  $d D a b d f h i r x y $.  $d E a b x y $.
-    $d F y $.  $d I a b d f h i r x y $.  $d J a b x y $.
-    $d M a b d f h i r x y $.  $d P a b d f h i r x y $.
-    $d R a b d f h i r x y $.  $d S a b d f h i r x y $.  $d U x y $.
-    $d W a b d f h i r x y $.  $d a b d f h i ph r x y $.
+    $d A d f x $.  $d D d f h x $.  $d E a b x $.  $d I d f h x $.
+    $d J a b x $.  $d M a $.  $d M b $.  $d M d $.  $d M f $.  $d M x $.
+    $d P d f x $.  $d R d f h x $.  $d S d f $.  $d U x $.  $d W a $.
+    $d W b $.  $d W d $.  $d W f $.  $d W x $.  $d ph a $.  $d ph b $.
+    $d ph d $.  $d ph f $.  $d ph x $.
     splyfracfix.s $e |- S = ( SymGrp ` I ) $.
     splyfracfix.p $e |- P = ( Base ` S ) $.
     splyfracfix.w $e |- W = ( I mPoly R ) $.
@@ -550434,10 +549690,11 @@ $)
     splyfracfix.d $e |- ( ph -> D e. P ) $.
 
     ${
-      $d X a b d f h i r x y $.
+      $d X a $.  $d X b $.  $d X f $.  $d X x $.  $d a b x $.  $d d f h x $.
       splyfracfix.x $e |- ( ph -> X e. ( I SymPoly R ) ) $.
       $( Permuting the indeterminates fixes every symmetric polynomial embedded
-         in the rational function field.  (Contributed by Beckett Kaplinski,
+         in the rational function field.  Proof prepared with AI assistance
+         from OpenAI Codex.  (Contributed by Beckett Kaplinski,
          23-Nov-2026.) $)
       splyfracfix $p |- ( ph ->
         ( F ` [ <. X , ( 1r ` W ) >. ] ( W ~RL E ) )
@@ -550453,46 +549710,21 @@ $)
         EABCDEFGIJMOVAWFQTUAUBWTUFXAXBULUMWGWJWHWKWJ $.
     $}
 
-    $d K y z $.  $d T y z $.  $d X y z $.  $d F z $.  $d M z $.  $d R z $.
-    $d W z $.  $d ph z $.  $d y z $.
     splyfracfldfix.k $e |- K = ( y e. M |->
       [ <. y , ( 1r ` W ) >. ] ( W ~RL E ) ) $.
     splyfracfldfix.t $e |- ( ph -> T C_ ( K " ( I SymPoly R ) ) ) $.
     splyfracfldfix.x $e |- ( ph -> X e. ( ( Frac ` W ) fldGen T ) ) $.
-    $( The automorphism of a rational function field induced by a permutation
-       of the indeterminates fixes the field generated by any set of embedded
-       symmetric polynomials.  (Contributed by Beckett Kaplinski,
-       23-Nov-2026.) $)
-    splyfracfldfix $p |- ( ph -> ( F ` X ) = X ) $=
-      ( vz cv cfv wceq cfrac cbs crab eqid mplidom fracfld flddrngd crs co wcel
-      crh cvv cmpl fveq2i eqtri cfn elex idomringd mplvrpmrim rimfracrim rimrhm
-      syl csply cima cxp cerl cqs wf1 cur idomcringd fracf1 simprd rhmf fimassd
-      wf sstrd wa wrex sselda wb ffnd csubrg wss splysubrg a1i eleqtrrd subrgss
-      fveq2d fvelimabd adantr mpbid cop cec simprl sseldd cmpt ovex ecexg ax-mp
-      fvmpt2d mpdan simprr eqtr3d eqcomd jca cidom splyfracfix 3eqtrd rexlimddv
-      id simpr rhmfldgenfix ) AUSCCUTZNVAYOVBCSVCVAZVDVAZVEZYQYPINTYQVFZYRVFAYP
-      ASASGOUFUMUNVGZVHVIANYPYPVJVKVLNYPYPVMVKVLABRRJSSMNPMUAUBUGUHUGUHUKULYTYT
-      ABDEFGHKLPORVNSUCUDUERSVDVAOGVOVKZVDVAUGSUUAVDUFVPVQZUIAOVRVLZOVNVLUMOVRV
-      SWDZUJUFAGUNVTZUOWAWBYPYPNWCWDAIQOGWEVKZWFZYQUQARYQQUUFAQSYPVMVKVLZRYQQWQ
-      ARRMWGSMWHVKZWIQWJUUHACRUUISSWKVAZMQUGUHUUJVFASYTWLUUIVFUPWMWNRYQSYPQUGYS
-      WOWDZWPWRAUSUTZIVLZWSZYOQVAZUULVBZUULNVAZUULVBCUUFUUNUULUUGVLZUUPCUUFWTZA
-      IUUGUULUQXAAUURUUSXBUUMACRUUFUULQARYQQUUKXCAUUFSXDVAZVLUUFRXEZAUUFUUAXDVA
-      UUTABDFGHKLORVNUCUDUEUUBUIUUDUUEXFASUUAXDSUUAVBAUFXGXJXHUUFRSUGXIWDZXKXLX
-      MUUNYOUUFVLZUUPWSZWSZUUQYOUUJXNZUUIXOZNVAZUVGUULUVEUULUVGNUVEUVGUULUVEUUO
-      UVGUULUVEYORVLZUUOUVGVBUVEUUFRYOUUNUVAUVDAUVAUUMUVBXLXLUUNUVCUUPXPZXQUVEC
-      RUVGQVNQCRUVGXRVBUVEUPXGUVEUVGVNVLZUVIUVKUVEUUIVNVLUVKSMWHXSUVFVNUUIXTYAX
-      GXLYBYCUUNUVCUUPYDYEZYFXJUVEAUVCWSZUVHUVGVBUVEAUVCUUNAUVDAAUUMAYLXLXLUVJY
-      GUVMBDEFGHJKLMNOPRSYOUAUBUCUDUEUFUGUHUIUJUKULAUUCUVCUMXLAGYHVLUVCUNXLAEFV
-      LUVCUOXLAUVCYMYIWDUVLYJYKURYN $.
   $}
 
   ${
-    $d A a b d f h i r x y $.  $d D a b d f h i r x y $.  $d E a b x y $.
-    $d F y $.  $d I a b d f h i r x y $.  $d J a b x y $.
-    $d M a b d f h i r x y $.  $d P a b d f h i r x y $.
-    $d R a b d f h i r x y $.  $d S a b d f h i r x y $.  $d U x y $.
-    $d V a b d f h x y $.  $d K y $.  $d X a b d f h x y $.
-    $d W a b d f h i r x y $.  $d a b d f h i ph r x y $.
+    $d A d f x $.  $d D d $.  $d D f $.  $d D h $.  $d D x $.  $d D y $.
+    $d E a $.  $d E b $.  $d E x $.  $d E y $.  $d I d f h x $.  $d J a b x $.
+    $d M a $.  $d M b $.  $d M d $.  $d M f $.  $d M x $.  $d M y $.
+    $d P d f x $.  $d R d f h x $.  $d S f $.  $d U x $.  $d V a $.  $d V b $.
+    $d V d $.  $d V f $.  $d V x $.  $d V y $.  $d W a $.  $d W b $.  $d W d $.
+    $d W f $.  $d W x $.  $d W y $.  $d X a $.  $d X b $.  $d X d $.  $d X f $.
+    $d X h $.  $d X x $.  $d X y $.  $d ph a $.  $d ph b $.  $d ph d $.
+    $d ph f $.  $d ph x $.
     mplfracvar.s $e |- S = ( SymGrp ` I ) $.
     mplfracvar.p $e |- P = ( Base ` S ) $.
     mplfracvar.w $e |- W = ( I mPoly R ) $.
@@ -550513,7 +549745,8 @@ $)
     mplfracvar.x $e |- ( ph -> X e. I ) $.
     $( The automorphism induced by permuting the indeterminates of a rational
        function field sends each embedded indeterminate to the one with the
-       permuted index.  (Contributed by Beckett Kaplinski, 23-Nov-2026.) $)
+       permuted index.  Proof prepared with AI assistance from OpenAI Codex.
+       (Contributed by Beckett Kaplinski, 23-Nov-2026.) $)
     mplfracvar $p |- ( ph ->
       ( F ` ( ( K o. V ) ` X ) ) = ( ( K o. V ) ` ( D ` X ) ) ) $=
       ( ccom cfv cur cop cerl co cec cvv cfn wcel syl idomringd mvrf2 fvco3d cv
@@ -550532,7 +549765,7 @@ $)
   $}
 
   ${
-    $d K y $.  $d M y $.  $d ph y $.  $d E y $.  $d W y $.
+    $d E y $.  $d K y $.  $d M y $.  $d W y $.  $d ph y $.
     mplfracvarf1.w $e |- W = ( I mPoly R ) $.
     mplfracvarf1.m $e |- M = ( Base ` W ) $.
     mplfracvarf1.e $e |- E = ( RLReg ` W ) $.
@@ -550541,8 +549774,9 @@ $)
       [ <. y , ( 1r ` W ) >. ] ( W ~RL E ) ) $.
     mplfracvarf1.i $e |- ( ph -> I e. Fin ) $.
     mplfracvarf1.r $e |- ( ph -> R e. IDomn ) $.
-    $( The rational function field indeterminates are distinct.  (Contributed
-       by Beckett Kaplinski, 23-Nov-2026.) $)
+    $( The rational function field indeterminates are distinct.  Proof prepared
+       with AI assistance from OpenAI Codex.  (Contributed by Beckett
+       Kaplinski, 23-Nov-2026.) $)
     mplfracvarf1 $p |- ( ph ->
       ( K o. V ) : I -1-1-> ( Base ` ( Frac ` W ) ) ) $=
       ( cfv wf1 eqid syl cfrac cbs ccom wf ccnv wfun wa crh co wcel cxp cqs cur
@@ -550557,9 +549791,10 @@ $)
   $}
 
   ${
-    $d C x y $.  $d E x z $.  $d I x $.  $d K t x y z $.  $d M t x y z $.
-    $d R x $.  $d S t x y $.  $d V t x y $.  $d W t x y z $.  $d ph t x y z $.
-    $d t x y $.
+    $d C x y $.  $d E z $.  $d I x $.  $d K t $.  $d K x $.  $d K y $.
+    $d K z $.  $d M t $.  $d M x $.  $d M y $.  $d M z $.  $d R x $.
+    $d S t x y $.  $d V t x y $.  $d W t $.  $d W x $.  $d W y $.  $d W z $.
+    $d ph t $.  $d ph x $.  $d ph y $.  $d ph z $.
     mplfracgen.w $e |- W = ( I mPoly R ) $.
     mplfracgen.m $e |- M = ( Base ` W ) $.
     mplfracgen.e $e |- E = ( RLReg ` W ) $.
@@ -550574,7 +549809,8 @@ $)
     $( The indeterminates generate a rational function field over any subfield
        containing the embedded scalars.  More generally, adjoining the
        indeterminates to any set containing the scalars generates the whole
-       field.  (Contributed by Beckett Kaplinski, 23-Nov-2026.) $)
+       field.  Proof prepared with AI assistance from OpenAI Codex.
+       (Contributed by Beckett Kaplinski, 23-Nov-2026.) $)
     mplfracgen $p |- ( ph ->
       ( ( Frac ` W ) fldGen ( S u. ran ( K o. V ) ) )
         = ( Base ` ( Frac ` W ) ) ) $=
@@ -550612,12 +549848,22 @@ $)
   $}
 
   ${
-    $d A a b d f h l m t x y $.  $d C a b d f h l m t x y $.
-    $d D a b d f h l m t x y $.  $d E a b f l m t x y $.
-    $d I a b d f h l m t x y $.  $d K a b d f h l m t x y $.
-    $d M a b d f h l m t x y $.  $d P a b d f h l m t x y $.
-    $d R a b d f h l m t x y $.  $d V a b d f h l m t x y $.
-    $d W a b d f h l m t x y $.  $d a b d f h l m ph t x y $.
+    $d A a $.  $d A b $.  $d A d $.  $d A f $.  $d A h $.  $d A l $.  $d A m $.
+    $d A t $.  $d A x $.  $d C a $.  $d C b $.  $d C d $.  $d C f $.  $d C h $.
+    $d C m $.  $d C t $.  $d C x $.  $d C y $.  $d D a $.  $d D b $.  $d D d $.
+    $d D f $.  $d D h $.  $d D l $.  $d D m $.  $d D t $.  $d D x $.  $d D y $.
+    $d E a $.  $d E b $.  $d E l $.  $d E m $.  $d E t $.  $d E x $.  $d E y $.
+    $d I a $.  $d I b $.  $d I d $.  $d I f $.  $d I h $.  $d I l $.  $d I x $.
+    $d K l $.  $d K m $.  $d K t $.  $d K y $.  $d M a $.  $d M b $.  $d M d $.
+    $d M f $.  $d M h $.  $d M l $.  $d M m $.  $d M t $.  $d M x $.  $d M y $.
+    $d P d f h x $.  $d R a $.  $d R b $.  $d R d $.  $d R f $.  $d R h $.
+    $d R m $.  $d R x $.  $d V a $.  $d V b $.  $d V d $.  $d V f $.  $d V l $.
+    $d V t $.  $d V x $.  $d V y $.  $d W a $.  $d W b $.  $d W d $.  $d W f $.
+    $d W l $.  $d W m $.  $d W t $.  $d W x $.  $d W y $.  $d ph a $.
+    $d ph b $.  $d ph d $.  $d ph f $.  $d ph h $.  $d ph l $.  $d ph m $.
+    $d ph t $.  $d ph x $.  $d ph y $.  $d a b f l x $.  $d a m $.  $d a t $.
+    $d b m $.  $d b t $.  $d d f h m $.  $d d l $.  $d f t $.  $d h l $.
+    $d l y $.  $d m x $.  $d m y $.  $d t x $.
     mplfracpermlift.w $e |- W = ( I mPoly R ) $.
     mplfracpermlift.m $e |- M = ( Base ` W ) $.
     mplfracpermlift.e $e |- E = ( RLReg ` W ) $.
@@ -550632,8 +549878,9 @@ $)
     mplfracpermlift.r $e |- ( ph -> R e. IDomn ) $.
     mplfracpermlift.d $e |- ( ph -> D e. P ) $.
     $( A permutation of the indeterminates lifts to an automorphism of the
-       rational function field that fixes the embedded scalars.  (Contributed
-       by Beckett Kaplinski, 23-Nov-2026.) $)
+       rational function field that fixes the embedded scalars.  Proof prepared
+       with AI assistance from OpenAI Codex.  (Contributed by Beckett
+       Kaplinski, 23-Nov-2026.) $)
     mplfracpermlift $p |- ( ph ->
       E. t e. ( ( Frac ` W ) RingIso ( Frac ` W ) )
         ( ( t o. ( K o. C ) ) = ( K o. C ) /\
@@ -551383,12 +550630,10 @@ $)
   $}
 
   ${
-    $d A x $.  $d B x $.  $d D x $.  $d I x $.  $d O x $.  $d P x $.  $d Q x $.
-    $d R x $.  $d S x $.  $d U x $.  $d X x $.  $d Y x $.  $d Z x $.
-    $d .- x $.  $d ph x $.  $d D t $.  $d I t $.  $d Y t $.  $d R t $.
-    $d Z t $.  $d ph t $.  $d t x $.  $d P p $.  $d U p $.  $d O p $.
-    $d R p $.  $d Y p $.  $d A p $.  $d X p $.  $d .- p $.  $d Z p $.
-    $d I p $.  $d Q p $.  $d p ph x $.
+    $d .- p $.  $d A p $.  $d B x $.  $d D t x $.  $d I p $.  $d I t $.
+    $d I x $.  $d O p x $.  $d Q p $.  $d R p $.  $d R t $.  $d U p x $.
+    $d X p $.  $d Y p $.  $d Y t $.  $d Y x $.  $d Z p $.  $d Z t $.  $d Z x $.
+    $d ph p $.  $d ph t $.  $d ph x $.
     ply1linprodroot.o $e |- O = ( eval1 ` R ) $.
     ply1linprodroot.p $e |- P = ( Poly1 ` R ) $.
     ply1linprodroot.b $e |- B = ( Base ` R ) $.
@@ -551406,8 +550651,9 @@ $)
     ply1linprodroot.z $e |- ( ph -> Z : I --> B ) $.
     ply1linprodroot.y $e |- ( ph -> Y e. B ) $.
     $( A finite product of monic linear factors over an integral domain
-       vanishes exactly at the points specified by those factors.  (Contributed
-       by Beckett Kaplinski, 23-Nov-2026.) $)
+       vanishes exactly at the points specified by those factors.  Proof
+       prepared with AI assistance from OpenAI Codex.  (Contributed by Beckett
+       Kaplinski, 23-Nov-2026.) $)
     ply1linprodroot $p |- ( ph ->
       ( ( ( O ` F ) ` Y ) = ( 0g ` R ) <-> Y e. ran Z ) ) $=
       ( vt vp cfv c0g wceq cv wrex crn wcel co cmpt cgsu a1i fveq2d fveq1d eqid
@@ -551437,266 +550683,21 @@ $)
       YDXOAQLXPYNYMXQALDQUKXRUMLPQXSWJYE $.
   $}
 
-  ${
-    $d B k n p t x $.  $d F k n t x $.  $d H k n p t x $.  $d I p t x $.
-    $d P p t x $.  $d R p t x $.  $d T k n p t x $.  $d Z k n p t x $.
-    $d k n p ph t x $.
-    ply1linprodcoefroots.p $e |- P = ( Poly1 ` R ) $.
-    ply1linprodcoefroots.b $e |- B = ( Base ` P ) $.
-    ply1linprodcoefroots.f $e |- F = ( p e. B |-> ( H o. p ) ) $.
-    ply1linprodcoefroots.h $e |- ( ph -> H e. ( R RingHom R ) ) $.
-    ply1linprodcoefroots.r $e |- ( ph -> R e. IDomn ) $.
-    ply1linprodcoefroots.i $e |- ( ph -> I e. Fin ) $.
-    ply1linprodcoefroots.z $e |- ( ph -> Z : I --> ( Base ` R ) ) $.
-    ply1linprodcoefroots.t $e |- T = ( ( mulGrp ` P ) gsum ( x e. I |->
-      ( ( var1 ` R ) ( -g ` P ) ( ( algSc ` P ) ` ( Z ` x ) ) ) ) ) $.
-    ply1linprodcoefroots.c $e |- ( ph ->
-      ( H o. ( coe1 ` T ) ) = ( coe1 ` T ) ) $.
-    $( A ring endomorphism fixing the coefficients of a finite product of monic
-       linear factors maps the set of roots onto itself.  (Contributed by
-       Beckett Kaplinski, 23-Nov-2026.) $)
-    ply1linprodcoefroots $p |- ( ph -> ( H " ran Z ) = ran Z ) $=
-      ( vt vk ccom crn cima wceq rnco2 a1i cv wcel wa simpr cbs cfv wb simpl co
-      crh wf eqid rhmf syl fcod frnd sselda jca cmgp cv1 cascl csg cmpt ce1 c0g
-      cgsu adantr cfn ply1linprodroot fvco3d fveq2d oveq2d mpteq2dva idomcringd
-      cidom rhmply1linprod cco1 cn0 wral mgpbas ccrg ccmn ply1crng crngmgp cgrp
-      eqtrd crnggrpd crg idomringd vr1cl ply1sclf ffvelcdmd ralrimiva gsummptcl
-      grpsubcl syl3anc eqeltrd rhmply1coe1 fveq1d wi eqcoe1ply1eq eqtr3d eqeq1d
-      rhmply1 mpd bitrd bitr3d mpbid ex ssrdv bicomd eqssd ) AHJUCZUDZHJUDZUEZY
-      CYBYDUFAHJUGUHAYBYCAUAYBYCAUAUIZYBUJZYEYCUJZAYFUKZYFYGAYFULYHAYEEUMUNZUJZ
-      UKZYFYGUOYHAYJAYFUPAYBYIYEAIYIYAAIYIYIHJAHEEURUQUJYIYIHUSOYIYIEEHYIUTZYLV
-      AVBRVCZVDVEVFYKYEDVGUNZBIEVHUNZBUIZYAUNZDVIUNZUNZDVJUNZUQZVKZVNUQZEVLUNZU
-      NZUNZEVMUNZUFZYFYGYKBYRYIEVJUNZDYNEEVGUNZCUUCIYTUUDYOYEYAUUDUTZLYLMYNUTZU
-      UJUTZYOUTZYRUTZYTUTZUUIUTZUUCUTAEWCUJYJPVOZAIVPUJYJQVOZAIYIYAUSYJYMVOAYJU
-      LZVQYKUUHYEFUUDUNZUNZUUGUFYGYKUUFUVBUUGYKYEUUEUVAYKUUCFUUDAUUCFUFYJAUUCYN
-      BIYOYPJUNZHUNZYRUNZYTUQZVKZVNUQZFAUUBUVGYNVNABIUUAUVFAYPIUJZUKZYSUVEYOYTU
-      VJYQUVDYRUVJIYIYPHJAIYIJUSZUVIRVOZAUVIULZVRVSVTWAVTAFGUNZUVHFAUVNYNBIYOUV
-      CYRUNZYTUQZVKVNUQZGUNUVHAFUVQGFUVQUFASUHZVSABCDDEEGHIJKLLMNOAEPWBZUVSQRWD
-      WNAUBUIZUVNWEUNZUNUVTFWEUNZUNUFZUBWFWGZUVNFUFZAUWCUBWFAUVTWFUJZUKUVTUWAUW
-      BAUWAUWBUFUWFAUWAHUWBUCUWBACDDEEGHFKLLMNOAFUVQCUVRACBYNIUVPCDYNUULMWHADWI
-      UJZYNWJUJAEWIUJUWGUVSDELWKVBZDYNUULWLVBQAUVPCUJZBIUVJDWMUJZYOCUJZUVOCUJUW
-      IAUWJUVIADUWHWOVOAUWKUVIAEWPUJZUWKAEPWQZCDEYOUUNLMWRVBVOUVJYICUVCYRAYICYR
-      USZUVIAUWLUWNUWMYRCDEYILUUOYLMWSVBVOUVJIYIYPJUVLUVMWTWTCDYTYOUVOMUUPXCXDX
-      AXBXEZXFTWNVOXGXAAUWLUVNCUJFCUJUWDUWEXHUWMACCFGAGDDURUQUJCCGUSACDDEEGHKLL
-      MNOXLCCDDGMMVAVBUWOWTUWOUWACUWBDEUBUVNFLMUWAUTUWBUTXIXDXMXJWNVOVSXGXKYKBY
-      RYIUUIDYNEUUJCFIYTUUDYOYEJUUKLYLMUULUUMUUNUUOUUPUUQSUURUUSAUVKYJRVOUUTVQX
-      NXOZVBXPXQXRAUAYCYBAYGYFAYGUKZYGYFAYGULUWQYKYGYFUOUWQAYJAYGUPAYCYIYEAIYIJ
-      RVDVEVFYKYFYGUWPXSVBXPXQXRXTXJ $.
-  $}
 
   ${
-    $d B a b f g k n p t u v x y z $.  $d C a b f g k n p t u v x y z $.
-    $d D a b f g k n p t u v x y z $.  $d H a b f g k n p t u v x y z $.
-    $d I a b f g k n p t u v x y z $.  $d P a b f g k n p t u v x y z $.
-    $d Q a b f g k n p t u v x y z $.  $d R a b f g k n p t u v x y z $.
-    $d T a b f g k n p t u v x y z $.  $d U a b f g k n p t u v x y z $.
-    $d Z a b f g k n p t u v x y z $.  $d a b f g k n p ph t u v x y z $.
-    ply1linprodresghm.b $e |- B = ( Base ` R ) $.
-    ply1linprodresghm.p $e |- P = ( Poly1 ` R ) $.
-    ply1linprodresghm.q $e |- Q = ( ( mulGrp ` P ) gsum ( x e. I |->
-      ( ( var1 ` R ) ( -g ` P ) ( ( algSc ` P ) ` ( Z ` x ) ) ) ) ) $.
-    ply1linprodresghm.u $e |- U = ( R fldGen ( T u. ran Z ) ) $.
-    ply1linprodresghm.c $e |- C = { g e. ( R RingIso R ) |
-      A. z e. T ( g ` z ) = z } $.
-    ply1linprodresghm.d $e |- D = { g e. ( ( R |`s U ) RingIso ( R |`s U ) ) |
-      A. z e. T ( g ` z ) = z } $.
-    ply1linprodresghm.h $e |- H = ( f e. C |-> ( f |` U ) ) $.
-    ply1linprodresghm.r $e |- ( ph -> R e. Field ) $.
-    ply1linprodresghm.i $e |- ( ph -> I e. Fin ) $.
-    ply1linprodresghm.z $e |- ( ph -> Z : I --> B ) $.
-    ply1linprodresghm.t $e |- ( ph -> T C_ B ) $.
-    ply1linprodresghm.e $e |- ( ph -> ran ( coe1 ` Q ) C_ T ) $.
-    $( Restriction to the field generated by a finite set of roots and a set
-       containing the product's coefficients is a homomorphism between the
-       corresponding pointwise stabilizers.  (Contributed by Beckett Kaplinski,
-       23-Nov-2026.) $)
-    ply1linprodresghm $p |- ( ph -> H e. ( ( ( SymGrp ` B ) |`s C )
-      GrpHom ( ( SymGrp ` U ) |`s D ) ) ) $=
-      ( vy vp csdrg cfv wcel csubrg crn cun cfldgen co wceq flddrngd frnd unssd
-      a1i fldgensdrg eqeltrd sdrgsubrg syl ssun1 fldgenssid sseqtrrd sstrd cima
-      wss cv wa imaeq2d wral simpr id fveq1d eqeq1d ralbidv elrab2 sylib simpld
-      crs cdr adantr cbs sseqtrd rimfldgenima imaundi cid cres wf1o f1ofo ax-mp
-      wfo f1oi forn eqcomd ccom rnco2 wf rimf1o f1of syl2anc fcod fvco3d fveq2d
-      fss eqeq12d simprd eqimss wfn fnfvelrn sseldd rspcdva eqtrd eqfnfvd rneqd
-      ffnd cmpt eqid crh rimrhm cidom fldidom cfn feq3d mpbid cn0 cco1 cmgp cv1
-      cfield cascl csg ccrg ffvelcdmd cgsu mgpbas ccmn idomcringd ply1crng cgrp
-      crngmgp crnggrpd crg drngringd vr1cl ply1sclf syl3anc ralrimiva gsummptcl
-      grpsubcl coe1f ply1linprodcoefroots uneq12d oveq2d 3eqtrd rimrestabghm )
-      ACDEFIJKLMNQUAUBUCAKIUKULZUMKIUNULUMAKIJPUOZUPZUQURZUVCKUVFUSZATVCZADUVEI
-      QAIUDUTZAJUVDDUGAODPUFVAVBZVDVEKIVFVGAJUVEKJUVEVMAJUVDVHVCAUVEUVFKADUVEIQ
-      UVIUVJVIUVHVJVKALVNZEUMZVOZUVKKVLUVKUVFVLIUVKUVEVLZUQURZKUVMKUVFUVKUVGUVM
-      TVCZVPUVMIIUVEUVKUVMUVKIIWFURZUMZCVNZUVKULZUVSUSZCJVQZUVMUVLUVRUWBVOAUVLV
-      RUVSMVNZULZUVSUSZCJVQUWBMUVKUVQEUWCUVKUSZUWEUWACJUWFUWDUVTUVSUWFUVSUWCUVK
-      UWFVSVTWAWBUAWCWDZWEZAIWGUMUVLUVIWHZUWIUVMUVEDIWIULZAUVEDVMUVLUVJWHADUWJU
-      SZUVLUWKAQVCZWHWJWKUVMUVOUVFKUVMUVNUVEIUQUVMUVNUVKJVLZUVKUVDVLZUPZUVEUVNU
-      WOUSUVMUVKJUVDWLVCUVMUWMJUWNUVDUVMUWMUVKWMJWNZUOZVLZJUVMUWRUWMUVMUWQJUVKU
-      VMJJUWPWRZUWQJUSZUWSUVMJJUWPWOZUWSJWSZJJUWPWPWQVCJJUWPWTVGZVPXAUVMUWRUVKU
-      WPXBZUOZJUVMUXEUWRUXEUWRUSUVMUVKUWPXCVCXAUVMUXEUWQJUVMUXDUWPUVMUIJUXDUWPU
-      VMJDUXDUVMJDDUVKUWPUVMDDUVKWOZDDUVKXDUVMUVRUXFUWHDDIIUVKQQXEVGDDUVKXFVGZU
-      VMJJUWPXDZJDVMZJDUWPXDZUXHUVMUXAUXHUXBJJUWPXFWQVCAUXIUVLUGWHJJDUWPXKXGZXH
-      YBUVMJDUWPUXKYBUVMUIVNZJUMZVOZUXLUXDULUXLUWPULZUVKULZUXOUXNJDUXLUVKUWPUVM
-      UXJUXMUXKWHZUVMUXMVRZXIUXNUWAUXPUXOUSCJUXOUVSUXOUSZUVTUXPUVSUXOUXSUVSUXOU
-      VKUXSVSZXJUXTXLUVMUWBUXMUVMUVRUWBUWGXMZWHUXNUWQJUXOUVMUWQJVMZUXMUVMUWTUYB
-      UXCUWQJXNVGWHUXNUWPJXOUXMUXOUWQUMUXNJDUWPUXQYBUXRJUXLUWPXPXGXQXRXSXTYAUXC
-      XSXSXSUVMBGWIULZGIHUJUYCUVKUJVNXBYCZUVKOPUJRUYCYDZUYDYDUVMUVRUVKIIYEURUMU
-      WHIIUVKYFVGAIYGUMZUVLAIYPUMUYFUDIYHVGZWHAOYIUMUVLUEWHAOUWJPXDZUVLAODPXDZU
-      YHUFADUWJPOUWLYJYKWHSUVMUIYLUVKHYMULZXBZUYJUVMYLDUYKUVMYLDDUVKUYJUXGAYLDU
-      YJXDZUVLAHUYCUMUYLAHGYNULZBOIYOULZBVNZPULZGYQULZULZGYRULZURZYCUUAURZUYCHV
-      UAUSASVCAUYCBUYMOUYTUYCGUYMUYMYDZUYEUUBAGYSUMZUYMUUCUMAIYSUMVUCAIUYGUUDGI
-      RUUEVGZGUYMVUBUUGVGUEAUYTUYCUMZBOAUYOOUMZVOZGUUFUMZUYNUYCUMZUYRUYCUMVUEAV
-      UHVUFAGVUDUUHWHAVUIVUFAIUUIUMZVUIAIUVIUUJZUYCGIUYNUYNYDRUYEUUKVGWHVUGDUYC
-      UYPUYQADUYCUYQXDZVUFAVUJVULVUKUYQUYCGIDRUYQYDQUYEUULVGWHVUGODUYOPAUYIVUFU
-      FWHAVUFVRYTYTUYCGUYSUYNUYRUYEUYSYDUUPUUMUUNUUOVEUYJUYCGIHDUYJYDUYERQUUQVG
-      WHZXHYBUVMYLDUYJVUMYBUVMUXLYLUMZVOZUXLUYKULUXLUYJULZUVKULZVUPVUOYLDUXLUVK
-      UYJUVMUYLVUNVUMWHZUVMVUNVRZXIVUOUWAVUQVUPUSCJVUPUVSVUPUSZUVTVUQUVSVUPVUTU
-      VSVUPUVKVUTVSZXJVVAXLUVMUWBVUNUYAWHVUOUYJUOZJVUPUVMVVBJVMZVUNAVVCUVLUHWHW
-      HVUOUYJYLXOVUNVUPVVBUMVUOYLDUYJVURYBVUSYLUXLUYJXPXGXQXRXSXTUURUUSXSUUTUVM
-      KUVFUVPXAXSUVAUVB $.
-  $}
-
-  ${
-    $d B d g p t x y z $.  $d C d g p t x y z $.  $d I d g p t x y z $.
-    $d K d g p t x y z $.  $d N d g p t x y z $.  $d P d g p t x y z $.
-    $d R d g p t x y z $.  $d S d g p t x y z $.  $d T d g p t x y z $.
-    $d U d g p t x y z $.  $d X d g p t x y z $.  $d Z d g p t x y z $.
-    $d d f g p ph t x y z $.  $d J d g p t x y z $.  $d B f $.  $d C f w $.
-    $d I f $.  $d K f $.  $d P f w $.  $d R f w $.  $d T f $.  $d Z f w $.
-    $d U w $.  $d d ph t w $.
-    ply1linprodgim.b $e |- B = ( Base ` R ) $.
-    ply1linprodgim.p $e |- P = ( Base ` ( SymGrp ` I ) ) $.
-    ply1linprodgim.n $e |- N = ( Poly1 ` R ) $.
-    ply1linprodgim.x $e |- X = ( ( mulGrp ` N ) gsum ( x e. I |->
-      ( ( var1 ` R ) ( -g ` N ) ( ( algSc ` N ) ` ( Z ` x ) ) ) ) ) $.
-    ply1linprodgim.s $e |- S = ( coe1 ` X ) $.
-    ply1linprodgim.t $e |- T = ( R fldGen ( ran U u. ran S ) ) $.
-    ply1linprodgim.c $e |- C = { g e. ( R RingIso R ) |
-      A. z e. T ( g ` z ) = z } $.
-    ply1linprodgim.k $e |- K = ( f e. C |->
-      ( ( `' Z o. ( f |` ran Z ) ) o. Z ) ) $.
-    ply1linprodgim.r $e |- ( ph -> R e. Field ) $.
-    ply1linprodgim.i $e |- ( ph -> I e. Fin ) $.
-    ply1linprodgim.z $e |- ( ph -> Z : I -1-1-> B ) $.
-    ply1linprodgim.u $e |- ( ph -> U : J --> B ) $.
-    ply1linprodgim.g $e |- ( ph -> ( R fldGen ( ran U u. ran Z ) ) = B ) $.
-    ply1linprodgim.a $e |- ( ph -> A. d e. P E. t e. ( R RingIso R )
-      ( ( t o. U ) = U /\ ( Z o. d ) = ( t o. Z ) ) ) $.
-    $( The automorphism group of a field generated by distinct roots over the
-       field of scalars and coefficients is symmetric if every permutation of
-       the roots lifts to an automorphism fixing the scalars.  (Contributed by
-       Beckett Kaplinski, 23-Nov-2026.) $)
-    ply1linprodgim $p |- ( ph ->
-      K e. ( ( ( SymGrp ` B ) |`s C ) GrpIso ( SymGrp ` I ) ) ) $=
-      ( vp vy vw flddrngd cfn elexd wss crn cun cfldgen co frnd cn0 cbs wcel wf
-      cfv cmgp cv1 cv cascl csg cmpt cgsu wceq a1i eqid mgpbas ccrg ccmn cfield
-      cidom fldidom syl idomcringd ply1crng crngmgp wa cgrp crnggrpd adantr crg
-      drngringd vr1cl ply1sclf wf1 simpr ffvelcdmd grpsubcl ralrimiva gsummptcl
-      f1f syl3anc eqeltrd coe1f unssd fldgenssv sseq1d mpbird fldgenssid sseq2d
-      ssun1 sstrd unss1 fldgenss mpbid eqssd cima ccom crs crh wral crab simpld
-      sylib rimrhm eqcomd coeq2d ffnd fvco3d syl2anc simprd 3eqtrd wrex fveq1d
-      id eleq2i rabid bitri feq3d cco1 rhmf fcod fnfvelrn sseldd fveq2d eqeq12d
-      wfn ssun2 rspcva eqtrd eqfnfvd ply1linprodcoefroots wi rsp mpd simprl cdr
-      wf1o csymg symgbasf1o f1of ply1linprodpmcoef eleqtrdi rhmfldgenfix2rn jca
-      simprr eqeq1d ralbidv elrab2 sylibr wb coeq1d rspcedvd rexlimddv cbvrexvw
-      eqeq2d adantl rimfixrootgim ) ACDEFGHJLMNPSTUAUGUBUHAHUIURZANUSUJUTAJEVAH
-      KVBZIVBZVCZVDVEZEVAAEUWGHUAUWDAUWEUWFEAOEKULVFAVGEIARQVHVKZVIVGEIVJZARQVL
-      VKZBNHVMVKZBVNZSVKZQVOVKZVKZQVPVKZVEZVQVRVEZUWIRUWSVSAUDVTAUWIBUWKNUWRUWI
-      QUWKUWKWAZUWIWAZWBAQWCVIZUWKWDVIAHWCVIZUXBAHAHWEVIHWFVIZUIHWGWHZWIZQHUCWJ
-      WHZQUWKUWTWKWHUJAUWRUWIVIZBNAUWMNVIZWLZQWMVIZUWLUWIVIZUWPUWIVIUXHAUXKUXIA
-      QUXGWNWOAUXLUXIAHWPVIZUXLAHUWDWQZUWIQHUWLUWLWAUCUXAWRWHWOUXJEUWIUWNUWOAEU
-      WIUWOVJZUXIAUXMUXOUXNUWOUWIQHEUCUWOWAUAUXAWSWHWOUXJNEUWMSANESVJZUXIANESWT
-      UXPUKNESXFWHZWOAUXIXAXBXBUWIQUWQUWLUWPUXAUWQWAXCXGXDXEXHIUWIQHREUEUXAUCUA
-      XIWHZVFXJZXKAJUWHEJUWHVSAUFVTZXLXMZUKAHJSVBZVCZVDVEZEAEUYCHUAUWDAJUYBEUYA
-      ANESUXQVFXJZXKAHUWEUYBVCZVDVEZUYDVAEUYDVAAEUYCUYFHUAUWDUYEAUWEJVAUYFUYCVA
-      AUWEUWGJUWEUWGVAAUWEUWFXPVTAUWGJVAUWGUWHVAAEUWGHUAUWDUXSXNAJUWHUWGUXTXOXM
-      ZXQUWEJUYBXRWHXSAUYGEUYDUMXLXTYAAMVNZUYBYBUYBVSMFAUYIFVIZWLZBUWIQHRUOUWIU
-      YIUOVNZYCVQZUYINSUOUCUXAUYMWAUYKUYIHHYDVEZVIZUYIHHYEVEZVIZUYKUYOCVNZUYIVK
-      ZUYRVSZCJYFZUYKUYJUYOVUAWLZAUYJXAUYJUYIVUAMUYNYGZVIVUBFVUCUYIUGUUAVUAMUYN
-      UUBUUCYIZYHHHUYIYJWHZAUXDUYJUXEWOANUSVIZUYJUJWOANHVHVKZSVJZUYJAUXPVUHUXQA
-      EVUGSNEVUGVSAUAVTUUDXTZWOUDUYKUYIRUUEVKZYCUYIIYCZIVUJUYKVUJIUYIUYKIVUJIVU
-      JVSZUYKUEVTZYKYLUYKUPVGVUKIUYKVGEVUKUYKVGEEUYIIUYKUYQEEUYIVJVUEEEHHUYIUAU
-      AUUFWHAUWJUYJUXRWOZUUGYMAIVGUULZUYJAVGEIUXRYMWOZUYKUPVNZVGVIZWLZVUQVUKVKV
-      UQIVKZUYIVKZVUTVUSVGEVUQUYIIUYKUWJVURVUNWOUYKVURXAZYNVUSVUTJVIVUAVVAVUTVS
-      ZVUSUWFJVUTUYKUWFJVAZVURAVVDUYJAUWFUWGJUWFUWGVAAUWFUWEUUMVTUYHXQWOWOVUSVU
-      OVURVUTUWFVIUYKVUOVURVUPWOVVBVGVUQIUUHYOUUIUYKVUAVURUYKUYOVUAVUDYPWOUYTVV
-      CCVUTJUYRVUTVSZUYSVVAUYRVUTVVEUYRVUTUYIVVEYTZUUJVVFUUKUUNYOUUOUUPVUMYQUUQ
-      XDASTVNZYCZDVNZSYCZVSZDFYRZTGAVVGGVIZWLZVVHUQVNZSYCZVSZUQFYRZVVLVVNVVIKYC
-      KVSZVVKWLZVVRDUYNVVNVVMVVTDUYNYRZAVVMXAZAVVMVWAUURZVVMAVWATGYFVWCUNVWATGU
-      USWHWOUUTVVNVVIUYNVIZVVTWLZWLZVVQVVKUQVVIFVWFVWDUYRVVIVKZUYRVSZCJYFZWLVVI
-      FVIVWFVWDVWIVVNVWDVVTUVAZVWFVWHCJVWFUYRJVIZWLZOEVGHVVIKIUYRUAVWFHUVBVIZVW
-      KVVNVWMVWEAVWMVVMUWDWOWOWOVWFVVIUYPVIZVWKVWFVWDVWNVWJHHVVIYJWHZWOVWFOEKVJ
-      ZVWKVVNVWPVWEAVWPVVMULWOWOWOVWFUWJVWKVVNUWJVWEAUWJVVMUXRWOWOWOVWFVVSVWKVW
-      FVVSVVKVVNVWDVVTUVKZYHWOVWFVVIIYCZIVSVWKVWFVWRVVIVUJYCVUJIVWFIVUJVVIVULVW
-      FUEVTZYLVWFBUWIVVGQHRUOUWIVVIUYLYCVQZVVINSUOUCUXAVWTWAVWOVVNUXCVWEAUXCVVM
-      UXFWOWOVVNVUFVWEAVUFVVMUJWOWOVVNVUHVWEAVUHVVMVUIWOWOVWFVVMNNVVGUVCZVVNVVM
-      VWEVWBWONGVVGNUVDVKZVXBWAUBUVEWHZVWFUXIWLZUWNVVIVKZUWMVVJVKZUWMVVHVKZUWMV
-      VGVKSVKVXDVXFVXEVXDNEUWMVVISVWFUXPUXIVVNUXPVWEAUXPVVMUXQWOWOWOVWFUXIXAZYN
-      YKVXDVXGVXFVXDUWMVVHVVJVWFVVKUXIVWFVVSVVKVWQYPZWOYSYKVXDNNUWMSVVGVWFNNVVG
-      VJZUXIVWFVXAVXJVXCNNVVGUVFWHWOVXHYNYQUDUVGVWFIVUJVWSYKYQWOVWLUYRJUWHVWFVW
-      KXAUFUVHUVIXDUVJVUAVWIMVVIUYNFUYIVVIVSZUYTVWHCJVXKUYSVWGUYRVXKUYRUYIVVIVX
-      KYTYSUVLUVMUGUVNUVOVVOVVIVSZVVQVVKUVPVWFVXLVVPVVJVVHVXLVVOVVISVXLYTUVQUWA
-      ZUWBVXIUVRUVSVVQVVKUQDFVXMUVTYIXDUWC $.
-  $}
-
-  ${
-    $d A a b d f g h l m q t x y z $.  $d C a b d f g h l m q t x y z $.
-    $d E a b d f g h l m q t x y z $.  $d G a b d f g h l m q t x y z $.
-    $d H a b d f g h l m q t x y z $.  $d I a b d f g h l m q t x y z $.
-    $d K a b d f g h l m q t x y z $.  $d M a b d f g h l m q t x y z $.
-    $d P a b d f g h l m q t x y z $.  $d Q a b d f g h l m q t x y z $.
-    $d R a b d f g h l m q t x y z $.  $d T a b d f g h l m q t x y z $.
-    $d V a b d f g h l m q t x y z $.  $d W a b d f g h l m q t x y z $.
-    $d a b d f g h l m ph q t x y z $.
-    mplfracautgim.w $e |- W = ( I mPoly R ) $.
-    mplfracautgim.m $e |- M = ( Base ` W ) $.
-    mplfracautgim.e $e |- E = ( RLReg ` W ) $.
-    mplfracautgim.k $e |- K = ( y e. M |->
-      [ <. y , ( 1r ` W ) >. ] ( W ~RL E ) ) $.
-    mplfracautgim.c $e |- C = ( algSc ` W ) $.
-    mplfracautgim.v $e |- V = ( I mVar R ) $.
-    mplfracautgim.p $e |- P = ( Base ` ( SymGrp ` I ) ) $.
-    mplfracautgim.a $e |- A = ( d e. P , f e. M |-> ( x e.
-      { h e. ( NN0 ^m I ) | h finSupp 0 } |-> ( f ` ( x o. d ) ) ) ) $.
-    mplfracautgim.q $e |- Q = ( ( mulGrp ` ( Poly1 ` ( Frac ` W ) ) )
-      gsum ( x e. I |-> ( ( var1 ` ( Frac ` W ) )
-        ( -g ` ( Poly1 ` ( Frac ` W ) ) )
-        ( ( algSc ` ( Poly1 ` ( Frac ` W ) ) ) ` ( ( K o. V ) ` x ) ) ) ) ) $.
-    mplfracautgim.t $e |- T = ( ( Frac ` W )
-      fldGen ( ran ( K o. C ) u. ran ( coe1 ` Q ) ) ) $.
-    mplfracautgim.g $e |- G = { g e. ( ( Frac ` W ) RingIso ( Frac ` W ) ) |
-      A. z e. T ( g ` z ) = z } $.
-    mplfracautgim.h $e |- H = ( f e. G |->
-      ( ( `' ( K o. V ) o. ( f |` ran ( K o. V ) ) ) o. ( K o. V ) ) ) $.
-    mplfracautgim.i $e |- ( ph -> I e. Fin ) $.
-    mplfracautgim.r $e |- ( ph -> R e. IDomn ) $.
-    $( The automorphisms of a rational function field fixing the scalars and
-       the coefficients of the product of the indeterminate root factors act on
-       the indeterminates as the full symmetric group.  (Contributed by Beckett
-       Kaplinski, 23-Nov-2026.) $)
-    mplfracautgim $p |- ( ph -> H e.
-      ( ( ( SymGrp ` ( Base ` ( Frac ` W ) ) ) |`s G ) GrpIso
-        ( SymGrp ` I ) ) ) $=
-      ( vt vq cfrac cfv cbs cco1 ccom cpl1 eqid mplidom fracfld mplfracvarf1 co
-      crh wcel cxp cerl cqs wf1 cur idomcringd fracf1 simprd rhmf syl cvv elexd
-      wf cfn idomringd mplasclf fcod crn frnd wss ssid a1i mplfracgen cv wa crs
-      wceq wrex adantr cidom simpr mplfracpermlift ralrimiva ply1linprodgim ) A
-      BDUQUAUSUTZVAUTZOGXFHVBUTZJRFVCZKLQIVAUTZPXFVDUTZHRTVCZURXGVEZUIXKVEUKXHV
-      EULUMUNAUAAUAIQUCUOUPVFZVGUOACINQRSTUAUCUDUEUHUFUOUPVHAXJSXGRFARUAXFVJVIV
-      KZSXGRWDASSNVLUANVMVIZVNRVOXOACSXPUAUAVPUTZNRUDUEXQVEAUAXNVQXPVEUFVRVSSXG
-      UAXFRUDXMVTWAAFSUAIQXJWBUCUDXJVEUGAQWEUOWCAIUPWFWGWHZACFIXIWIZNQRSTUAUCUD
-      UEUGUHUFUOUPAXJXGXIXRWJXSXSWKAXSWLWMWNAUQWOZXIVCXIWRXLURWOZVCXTXLVCWRWPUQ
-      XFXFWQVIWSURGAYAGVKZWPBCUQEFYAGIKMNQRSTUAUBUCUDUEUFUGUHUIUJAQWEVKYBUOWTAI
-      XAVKYBUPWTAYBXBXCXDXE $.
-  $}
-
-  ${
-    $d A a b d f g h l m q t x y z $.  $d C a b d f g h l m q t x y z $.
-    $d E a b d f g h l m q t x y z $.  $d G a b d f g h l m q t x y z $.
-    $d H a b d f g h l m q t x y z $.  $d I a b d f g h l m q t x y z $.
-    $d K a b d f g h l m q t x y z $.  $d M a b d f g h l m q t x y z $.
-    $d P a b d f g h l m q t x y z $.  $d Q a b d f g h l m q t x y z $.
-    $d R a b d f g h l m q t x y z $.  $d T a b d f g h l m q t x y z $.
-    $d V a b d f g h l m q t x y z $.  $d W a b d f g h l m q t x y z $.
-    $d a b d f g h l m ph q t x y z $.
+    $d A d $.  $d A f $.  $d A h $.  $d A t $.  $d A x $.  $d C a $.  $d C b $.
+    $d C d $.  $d C f $.  $d C h $.  $d C t $.  $d C x $.  $d C y $.  $d C z $.
+    $d E t $.  $d E x $.  $d E y $.  $d G a t $.  $d I b $.  $d I d $.
+    $d I f $.  $d I h $.  $d I x $.  $d K a $.  $d K b $.  $d K t $.  $d K x $.
+    $d K y $.  $d K z $.  $d M d $.  $d M f $.  $d M h $.  $d M t $.  $d M x $.
+    $d M y $.  $d P a $.  $d P b $.  $d P d $.  $d P f $.  $d P h $.  $d P t $.
+    $d P x $.  $d P y $.  $d P z $.  $d Q b $.  $d R d f h x $.  $d T g $.
+    $d V a $.  $d V b $.  $d V d $.  $d V f $.  $d V t $.  $d V x $.  $d V y $.
+    $d V z $.  $d W a $.  $d W b $.  $d W d $.  $d W f $.  $d W g $.  $d W t $.
+    $d W x $.  $d W y $.  $d W z $.  $d ph a $.  $d ph b $.  $d ph d $.
+    $d ph f $.  $d ph h $.  $d ph q $.  $d ph t $.  $d ph x $.  $d ph y $.
+    $d ph z $.  $d a q t $.  $d b q x $.  $d b t $.  $d d f h q $.  $d f t x $.
+    $d g t z $.  $d q y $.  $d q z $.
     mplfracpermbase.w $e |- W = ( I mPoly R ) $.
     mplfracpermbase.m $e |- M = ( Base ` W ) $.
     mplfracpermbase.e $e |- E = ( RLReg ` W ) $.
@@ -551718,8 +550719,9 @@ $)
     mplfracpermbase.i $e |- ( ph -> I e. Fin ) $.
     mplfracpermbase.r $e |- ( ph -> R e. IDomn ) $.
     $( Every permutation of the indeterminates lifts to an automorphism fixing
-       the scalars and the coefficients of their root product.  (Contributed by
-       Beckett Kaplinski, 1-Dec-2026.) $)
+       the scalars and the coefficients of their root product.  Proof prepared
+       with AI assistance from OpenAI Codex.  (Contributed by Beckett
+       Kaplinski, 1-Dec-2026.) $)
     mplfracpermbase $p |- ( ph -> A. q e. P E. t e. G
       ( ( K o. V ) o. q ) = ( t o. ( K o. V ) ) ) $=
       ( va vb ccom cv wceq wrex wcel wa cfrac cfv co simpr wi wral adantr cidom
@@ -554185,13 +553187,13 @@ $)
   $}
 
   ${
-    $d F a b $.  $d R a b $.  $d S a b $.
     drngrhmf1.r $e |- ( ph -> R e. DivRing ) $.
     drngrhmf1.s $e |- ( ph -> S e. NzRing ) $.
     drngrhmf1.f $e |- ( ph -> F e. ( R RingHom S ) ) $.
     $( A homomorphism from a division ring to a nonzero ring is injective.  The
-       kernel is a left ideal and omits the multiplicative identity.
-       (Contributed by Beckett Kaplinski, 23-Nov-2026.) $)
+       kernel is a left ideal and omits the multiplicative identity.  Proof
+       prepared with AI assistance from OpenAI Codex.  (Contributed by Beckett
+       Kaplinski, 23-Nov-2026.) $)
     drngrhmf1 $p |- ( ph -> F : ( Base ` R ) -1-1-> ( Base ` S ) ) $=
       ( cbs cfv c0g csn wceq wn cur wcel wa eqid sylib syl adantr wf1 ccnv cima
       wne crg cnzr isnzr simprd df-ne crh co drngringd ringidcld simpr eleqtrrd
@@ -554211,7 +553213,8 @@ $)
     drngrhmrniso.s $e |- ( ph -> S e. DivRing ) $.
     drngrhmrniso.h $e |- ( ph -> H e. ( R RingHom S ) ) $.
     $( A homomorphism between division rings is an isomorphism onto its image.
-       (Contributed by Beckett Kaplinski, 30-Nov-2026.) $)
+       Proof prepared with AI assistance from OpenAI Codex.  (Contributed by
+       Beckett Kaplinski, 30-Nov-2026.) $)
     drngrhmrniso $p |- ( ph -> H e. ( R RingIso ( S |`s ran H ) ) ) $=
       ( crn cress co crh wcel cbs cfv wf1o wa crs syl eqid mpbid csubrg wb ssid
       wss csdrg drngrhmrnsdrg sdrgsubrg a1i resrhm2b syl2anc wf1 cnzr drngrhmf1
@@ -554226,7 +553229,8 @@ $)
     drngrhmresiso.t $e |- ( ph -> T e. ( SubDRing ` R ) ) $.
     drngrhmresiso.h $e |- ( ph -> H e. ( R RingHom S ) ) $.
     $( Restricting an embedding to a sub-division-ring gives an isomorphism
-       onto its image.  (Contributed by Beckett Kaplinski, 1-Dec-2026.) $)
+       onto its image.  Proof prepared with AI assistance from OpenAI Codex.
+       (Contributed by Beckett Kaplinski, 1-Dec-2026.) $)
     drngrhmresiso $p |- ( ph -> ( H |` T ) e.
       ( ( R |`s T ) RingIso ( S |`s ( H " T ) ) ) ) $=
       ( cres cress co crn crs cima csdrg cfv wcel syl crh oveq2i eqid sdrgsubrg
@@ -554237,14 +553241,14 @@ $)
 
 
   ${
-    $d H a x $.  $d R a x $.  $d S a x $.  $d T a x $.  $d a ph x $.
     rhmfldgenima.r $e |- ( ph -> R e. DivRing ) $.
     rhmfldgenima.s $e |- ( ph -> S e. DivRing ) $.
     rhmfldgenima.h $e |- ( ph -> H e. ( R RingHom S ) ) $.
     rhmfldgenima.t $e |- ( ph -> T C_ ( Base ` R ) ) $.
     $( An embedding of division rings sends a generated subfield to the
-       subfield generated by the images of its generators.  (Contributed by
-       Beckett Kaplinski, 30-Nov-2026.) $)
+       subfield generated by the images of its generators.  Proof prepared with
+       AI assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
+       30-Nov-2026.) $)
     rhmfldgenima $p |- ( ph -> ( H " ( R fldGen T ) ) =
       ( S fldGen ( H " T ) ) ) $=
       ( cfldgen co cima crn cress drngrhmrniso csdrg cfv wcel cdr drngrhmrnsdrg
@@ -554253,37 +553257,8 @@ $)
       ULUMULUJUEAEDUFUGUHUI $.
   $}
 
-  ${
-    $d a f g i j k x y $.  $d A a f g i j k x y $.  $d D a f g i j k x y $.
-    $d E a f g i j k x y $.  $d H a f g i j k x y $.  $d U a f g i j k x y $.
-    $d V a f g i j k x y $.  $d a f g i j k ph x y $.
-    rhmfldgenresiso.v $e |- V = ( E fldGen A ) $.
-    rhmfldgenresiso.u $e |- ( ph -> U e. ( SubDRing ` E ) ) $.
-    rhmfldgenresiso.d $e |- ( ph -> D e. DivRing ) $.
-    rhmfldgenresiso.h $e |- ( ph -> H e. ( ( E |`s U ) RingHom D ) ) $.
-    rhmfldgenresiso.a $e |- ( ph -> A C_ U ) $.
-    $( An embedding of a subfield restricts to an isomorphism between a
-       subfield generated inside it and the field generated by the images of
-       those generators in the target.  (Contributed by Beckett Kaplinski,
-       1-Dec-2026.) $)
-    rhmfldgenresiso $p |- ( ph ->
-      ( ( H " V ) = ( D fldGen ( H " A ) )
-      /\ ( H |` V ) e. ( ( E |`s V ) RingIso
-        ( D |`s ( D fldGen ( H " A ) ) ) ) ) ) $=
-      ( cima cfldgen co wceq cress wcel cfv syl crs fldgenress eqcomi a1i eqtrd
-      cres imaeq2d cdr eqid sdrgdrng cbs csubrg sdrgsubrg subrgbas rhmfldgenima
-      csdrg sseqtrd eqtr3d fldgensdrg eqeltrrd drngrhmresiso cvv elexd sseqtrrd
-      wss sdrgss ressabs syl2anc oveq2d oveq12d eleqtrd jca ) AFGMZCFBMNOZPFGUF
-      ZEGQOZCVNQOZUAOZRAFEDQOZBNOZMVMVNAVTGFAVTEBNOZGAEDBILUBWAGPAGWAHUCUDUEZUG
-      AVSCBFADEUPSZRZVSUHRIDEVSVSUIZUJTZJKABDVSUKSZLADEULSRZDWGPAWDWHIDEUMTDEVS
-      WEUNTZUQZUOURZAVOVSGQOZCVMQOZUAOVRAVSCGFJAVTGVSUPSZWBAWGBVSWGUIZWFWJUSUTZ
-      KVAAWLVPWMVQUAADVBRGDVEWLVPPADWCIVCAGWGDAGWNRGWGVEWPWGVSGWOVFTWIVDDGEVBVG
-      VHAVMVNCQWKVIVJVKVL $.
-  $}
 
   ${
-    $d a x ph $.  $d E a x $.  $d S a x $.  $d H a x $.  $d V a x $.
-    $d U a x $.  $d A a x $.
     rhmradstepim.e $e |- ( ph -> E e. Field ) $.
     rhmradstepim.s $e |- ( ph -> S e. Field ) $.
     rhmradstepim.v $e |- ( ph -> V e. ( SubDRing ` E ) ) $.
@@ -554297,7 +553272,8 @@ $)
     $( A field embedding transports a nonzero radical, its power in the
        preceding stage, and the field obtained by adjoining it.  The embedding
        need only be defined on a subfield containing the preceding stage and
-       the radical.  (Contributed by Beckett Kaplinski, 3-Dec-2026.) $)
+       the radical.  Proof prepared with AI assistance from OpenAI Codex.
+       (Contributed by Beckett Kaplinski, 3-Dec-2026.) $)
     rhmradstepim $p |- ( ph ->
       ( ( ( H ` A ) e. ( Base ` S ) /\ ( H ` A ) =/= ( 0g ` S ) )
       /\ ( N ( .g ` ( mulGrp ` S ) ) ( H ` A ) ) e. ( H " U )
@@ -554327,7 +553303,7 @@ $)
   $}
 
   ${
-    $d i k x ph $.  $d A i k x $.  $d E i k x $.  $d L i k x $.  $d T i k x $.
+    $d L i k x $.  $d T i k x $.  $d ph i k x $.
     radtowerbounds.e $e |- ( ph -> E e. Field ) $.
     radtowerbounds.l $e |- ( ph -> L e. NN0 ) $.
     radtowerbounds.b $e |- ( ( ( ph /\ k e. NN0 ) /\ k < L ) ->
@@ -554335,8 +553311,9 @@ $)
     radtowerbounds.g $e |- ( ( ( ph /\ k e. NN0 ) /\ k < L ) ->
       ( T ` ( k + 1 ) ) = ( E fldGen ( ( T ` k ) u. { ( A ` k ) } ) ) ) $.
     $( The stages of a finite tower defined by successive adjunctions contain
-       its first stage and are contained in its last stage.  (Contributed by
-       Beckett Kaplinski, 3-Dec-2026.) $)
+       its first stage and are contained in its last stage.  Proof prepared
+       with AI assistance from OpenAI Codex.  (Contributed by Beckett
+       Kaplinski, 3-Dec-2026.) $)
     radtowerbounds $p |- ( ( ph /\ k e. ( 0 ... L ) ) ->
       ( ( T ` 0 ) C_ ( T ` k ) /\ ( T ` k ) C_ ( T ` L ) ) ) $=
       ( vi cc0 cfz co wcel cfv wss wceq wral syl vx cv wa fveq2d sseq1d cn0 cle
@@ -554372,8 +553349,7 @@ $)
   $}
 
   ${
-    $d i k ph $.  $d A i k $.  $d E i k $.  $d H i k $.  $d L i k $.
-    $d M i k $.  $d N i k $.  $d S i k $.  $d T i k $.  $d W i k $.
+    $d A i $.  $d H i $.  $d L i k $.  $d T i k $.  $d ph k $.
     rhmradtowerim.w $e |- W = ( i e. ( 0 ... L ) |-> ( H " ( T ` i ) ) ) $.
     rhmradtowerim.m $e |- M = ( i e. ( 0 ..^ L ) |-> ( H ` ( A ` i ) ) ) $.
     rhmradtowerim.e $e |- ( ph -> E e. Field ) $.
@@ -554391,8 +553367,8 @@ $)
       ( T ` ( k + 1 ) ) = ( E fldGen ( ( T ` k ) u. { ( A ` k ) } ) ) ) $.
     $( An embedding of the last field of a radical tower transports every stage
        and each nonzero adjoined radical.  The stages of the image satisfy the
-       same power and generation conditions.  (Contributed by Beckett
-       Kaplinski, 3-Dec-2026.) $)
+       same power and generation conditions.  Proof prepared with AI assistance
+       from OpenAI Codex.  (Contributed by Beckett Kaplinski, 3-Dec-2026.) $)
     rhmradtowerim $p |- ( ph ->
       ( ( W ` 0 ) = ( H " ( T ` 0 ) )
       /\ ( W ` L ) = ( H " ( T ` L ) )
@@ -554453,15 +553429,15 @@ $)
 
 
   ${
-    $d F a b p t $.  $d H a b p t $.  $d R a b p t $.  $d S a b p t $.
-    $d a b p ph t $.
+    $d F p $.  $d H p $.  $d R p $.  $d S p $.  $d ph p $.
     fldrhmply1monicco.r $e |- ( ph -> R e. Field ) $.
     fldrhmply1monicco.s $e |- ( ph -> S e. Field ) $.
     fldrhmply1monicco.h $e |- ( ph -> H e. ( R RingHom S ) ) $.
     fldrhmply1monicco.f $e |- ( ph -> F e. ( Monic1p ` R ) ) $.
     $( Mapping a monic polynomial along a field embedding gives a monic
        polynomial with coefficients in the image of the coefficient field.
-       (Contributed by Beckett Kaplinski, 29-Nov-2026.) $)
+       Proof prepared with AI assistance from OpenAI Codex.  (Contributed by
+       Beckett Kaplinski, 29-Nov-2026.) $)
     fldrhmply1monicco $p |- ( ph -> ( ( H o. F ) e. ( Monic1p ` S )
       /\ ran ( coe1 ` ( H o. F ) ) C_ ran H ) ) $=
       ( vp ccom cmn1 cfv wcel cco1 crn wss cvv eqid syl cpl1 cbs cv cmpt coeq2d
@@ -554476,14 +553452,15 @@ $)
 
 
   ${
-    $d A x y z $.  $d E x y z $.  $d F x y z $.  $d U x y z $.  $d ph x y z $.
+    $d A x y $.  $d E x y $.  $d F z $.  $d U x $.  $d U y $.  $d U z $.
+    $d ph x y $.  $d x z $.
     finextendoiso.a $e |- A = ( ( subringAlg ` E ) ` ( Base ` F ) ) $.
     finextendoiso.e $e |- ( ph -> E /FinExt F ) $.
     finextendoiso.u $e |- ( ph -> U e. ( E RingHom E ) ) $.
     finextendoiso.f $e |- ( ph -> A. z e. ( Base ` F ) ( U ` z ) = z ) $.
     $( An endomorphism of a finite field extension fixing its base field
-       pointwise is an automorphism.  (Contributed by Beckett Kaplinski,
-       23-Nov-2026.) $)
+       pointwise is an automorphism.  Proof prepared with AI assistance from
+       OpenAI Codex.  (Contributed by Beckett Kaplinski, 23-Nov-2026.) $)
     finextendoiso $p |- ( ph -> U e. ( E RingIso E ) ) $=
       ( vx vy co wcel cbs cfv eqid wceq syl adantr crh wf1o crs a1i cfldext wbr
       clvec finextfldext fldextsralvec eqeltrd cldim cextdg cn0 fveq2d extdgval
@@ -554512,9 +553489,8 @@ $)
   $}
 
   ${
-    $d A d f g x y z $.  $d C d f g x y z $.  $d D d f g x y z $.
-    $d H d f g x y z $.  $d K d f g x y z $.  $d R d f g x y z $.
-    $d T d f g x y z $.  $d U d f g x y z $.  $d d f g ph x y z $.
+    $d D d f z $.  $d H d f $.  $d K z $.  $d R g z $.  $d T g z $.
+    $d U g z $.  $d ph d f z $.  $d d f g z $.
     finextrestabfo.a $e |- A = ( ( subringAlg ` R ) ` T ) $.
     finextrestabfo.t $e |- T = ( Base ` K ) $.
     finextrestabfo.c $e |- C = { g e. ( R RingIso R ) |
@@ -554529,8 +553505,9 @@ $)
       E. f e. ( R RingHom R ) ( f |` U ) = d ) $.
     $( For a finite field extension, restriction to an intermediate field is
        surjective if each base-fixing automorphism of the intermediate field
-       extends to a ring endomorphism of the ambient field.  (Contributed by
-       Beckett Kaplinski, 23-Nov-2026.) $)
+       extends to a ring endomorphism of the ambient field.  Proof prepared
+       with AI assistance from OpenAI Codex.  (Contributed by Beckett
+       Kaplinski, 23-Nov-2026.) $)
     finextrestabfo $p |- ( ph -> H : C -onto-> D ) $=
       ( wf crn wceq wfo frnd cv wcel wa cres crh cvv wrex crs cfv wral csra cbs
       co fveq2i eqtri cfinext wbr adantr simprl wss sseldd fvresd simprr fveq1d
@@ -555712,12 +554689,12 @@ $)
   $}
 
   ${
-    $d E e f $.  $d K e f $.  $d S e f $.  $d e f ph $.
     finextintgm.e $e |- ( ph -> E /FinExt K ) $.
     finextintgm.s $e |- ( ph -> S e. ( SubDRing ` E ) ) $.
     finextintgm.t $e |- ( ph -> ( Base ` K ) C_ S ) $.
     $( Every element of a finite extension is integral over any intermediate
-       field.  (Contributed by Beckett Kaplinski, 24-Nov-2026.) $)
+       field.  Proof prepared with AI assistance from OpenAI Codex.
+       (Contributed by Beckett Kaplinski, 24-Nov-2026.) $)
     finextintgm $p |- ( ph -> ( E IntgRing S ) = ( Base ` E ) ) $=
       ( cirng co cress cbs cfv wceq wcel syl eqid wbr wa cfield cvv wss subrgss
       csubrg csdrg sdrgsubrg ressbas2 oveq2d cfldext calgext cfinext fldextfld1
@@ -556173,8 +555150,8 @@ $)
   $}
 
   ${
-    $d A p q x $.  $d B p q x $.  $d E p q x $.  $d F p q x $.  $d G p q x $.
-    $d O p q x $.  $d P p q x $.  $d p ph q x $.
+    $d A p q $.  $d B p $.  $d E p q $.  $d F p q $.  $d G q $.  $d O p q $.
+    $d P p q $.  $d ph p q $.
     evls1mapker.o $e |- O = ( E evalSub1 F ) $.
     evls1mapker.p $e |- P = ( Poly1 ` ( E |`s F ) ) $.
     evls1mapker.b $e |- B = ( Base ` E ) $.
@@ -556183,8 +555160,8 @@ $)
     evls1mapker.f $e |- ( ph -> F e. ( SubDRing ` E ) ) $.
     evls1mapker.a $e |- ( ph -> A e. B ) $.
     $( The kernel of evaluation at a field element is the principal ideal
-       generated by its minimal polynomial.  (Contributed by Beckett Kaplinski,
-       23-Nov-2026.) $)
+       generated by its minimal polynomial.  Proof prepared with AI assistance
+       from OpenAI Codex.  (Contributed by Beckett Kaplinski, 23-Nov-2026.) $)
     evls1mapker $p |- ( ph -> ( `' G " { ( 0g ` E ) } ) =
       ( ( RSpan ` P ) ` { ( ( E minPoly F ) ` A ) } ) ) $=
       ( vq cfv csn eqid ccnv c0g cima cv wceq cdm crab cminply co crsp fldcrngd
@@ -556197,8 +555174,9 @@ $)
     ${
       evls1mapfldgen.i $e |- ( ph -> A e. ( E IntgRing F ) ) $.
       $( Evaluation at an algebraic element maps the polynomial ring onto the
-         subfield obtained by adjoining that element.  (Contributed by Beckett
-         Kaplinski, 23-Nov-2026.) $)
+         subfield obtained by adjoining that element.  Proof prepared with AI
+         assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
+         23-Nov-2026.) $)
       evls1mapfldgen $p |- ( ph -> ran G = ( E fldGen ( F u. { A } ) ) ) $=
         ( cfv wcel eqid vq crn csn cun cfldgen co cbs cv wa cfield adantr csdrg
         simpr evls1fldgencl fmptd frnd flddrngd cress syl2anc fldcrngd ply1crng
@@ -556230,8 +555208,9 @@ $)
   $}
 
   ${
-    $d A p q x $.  $d B p q x $.  $d E p q x $.  $d F p q x $.  $d G p q x $.
-    $d O p q x $.  $d P p q x $.  $d Q p q x $.  $d p ph q x $.
+    $d A p $.  $d A q $.  $d A x $.  $d B p $.  $d E p $.  $d E q $.  $d E x $.
+    $d F p $.  $d F q $.  $d F x $.  $d O p $.  $d O q $.  $d P p $.  $d P q $.
+    $d P x $.  $d Q p $.  $d Q x $.  $d ph p $.  $d ph q $.
     minplydvds.o $e |- O = ( E evalSub1 F ) $.
     minplydvds.p $e |- P = ( Poly1 ` ( E |`s F ) ) $.
     minplydvds.b $e |- B = ( Base ` E ) $.
@@ -556242,7 +555221,8 @@ $)
     minplydvds.q $e |- ( ph -> Q e. ( Base ` P ) ) $.
     minplydvds.z $e |- ( ph -> ( ( O ` Q ) ` A ) = ( 0g ` E ) ) $.
     $( The minimal polynomial divides every polynomial that vanishes at its
-       defining element.  (Contributed by Beckett Kaplinski, 23-Nov-2026.) $)
+       defining element.  Proof prepared with AI assistance from OpenAI Codex.
+       (Contributed by Beckett Kaplinski, 23-Nov-2026.) $)
     minplydvds $p |- ( ph -> ( ( E minPoly F ) ` A ) ( ||r ` P ) Q ) $=
       ( cfv vx vq cminply co cv cdsr wbr cab wcel csn crsp ccnv c0g cima cbs wf
       crh eqid fldcrngd csdrg csubrg sdrgsubrg syl evls1maprhm rhmf ffnd cvv id
@@ -556624,14 +555604,14 @@ $)
   $}
 
   ${
-    $d E y $.  $d S y $.  $d T y $.  $d X y $.  $d ph y $.
     irngelmono.e $e |- ( ph -> E e. Field ) $.
     irngelmono.s $e |- ( ph -> S e. ( SubDRing ` E ) ) $.
     irngelmono.t $e |- ( ph -> T e. ( SubDRing ` E ) ) $.
     irngelmono.i $e |- ( ph -> S C_ T ) $.
     irngelmono.a $e |- ( ph -> X e. ( E IntgRing S ) ) $.
     $( An element integral over a subfield is integral over any larger
-       subfield.  (Contributed by Beckett Kaplinski, 24-Nov-2026.) $)
+       subfield.  Proof prepared with AI assistance from OpenAI Codex.
+       (Contributed by Beckett Kaplinski, 24-Nov-2026.) $)
     irngelmono $p |- ( ph -> X e. ( E IntgRing T ) ) $=
       ( cbs cfv co ces1 cpl1 eqid wcel syl fveq1d eqtrd cminply c0g cdm crn wss
       cress cco1 cn0 wf cmn1 minplym1p mon1pcl coe1f frnd csubrg wceq sdrgsubrg
@@ -556651,7 +555631,6 @@ $)
   $}
 
   ${
-    $d F y $.  $d R y $.  $d T y $.  $d X y $.  $d ph y $.
     ply1rootintg.r $e |- ( ph -> R e. Field ) $.
     ply1rootintg.t $e |- ( ph -> T e. ( SubDRing ` R ) ) $.
     ply1rootintg.x $e |- ( ph -> X e. ( Base ` R ) ) $.
@@ -556661,8 +555640,9 @@ $)
     ply1rootintg.z $e |- ( ph -> ( ( ( eval1 ` R ) ` F ) ` X )
       = ( 0g ` R ) ) $.
     $( A root of a nonzero ambient polynomial whose coefficients lie in a
-       subfield is algebraic over that subfield.  (Contributed by Beckett
-       Kaplinski, 29-Nov-2026.) $)
+       subfield is algebraic over that subfield.  Proof prepared with AI
+       assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
+       29-Nov-2026.) $)
     ply1rootintg $p |- ( ph -> X e. ( R IntgRing T ) ) $=
       ( cbs cfv co c0g cpl1 eqid wcel fveq1d ces1 cress cdm cco1 crn wss csubrg
       csdrg sdrgsubrg syl ressply1coeff mpbird fldcrngd evls1dm ce1 ressply1evl
@@ -556673,8 +555653,6 @@ $)
   $}
 
   ${
-    $d a x y $.  $d F a x y $.  $d R a x y $.  $d T a x y $.  $d U a x y $.
-    $d X a x y $.  $d a ph x y $.
     ply1rootintgress.r $e |- ( ph -> R e. Field ) $.
     ply1rootintgress.u $e |- ( ph -> U e. ( SubDRing ` R ) ) $.
     ply1rootintgress.t $e |- ( ph -> T e. ( SubDRing ` R ) ) $.
@@ -556685,8 +555663,9 @@ $)
     ply1rootintgress.z $e |- ( ph -> X e.
       ( `' ( ( eval1 ` R ) ` F ) " { ( 0g ` R ) } ) ) $.
     $( A root in a subfield of a monic polynomial over a smaller subfield is
-       integral over the smaller subfield in that restriction.  (Contributed by
-       Beckett Kaplinski, 1-Dec-2026.) $)
+       integral over the smaller subfield in that restriction.  Proof prepared
+       with AI assistance from OpenAI Codex.  (Contributed by Beckett
+       Kaplinski, 1-Dec-2026.) $)
     ply1rootintgress $p |- ( ph -> X e. ( ( R |`s U ) IntgRing T ) ) $=
       ( wcel cfv wa eqid mpbird c0g cress cfield fldsdrgfld syl2anc wss subsdrg
       co csdrg jca cbs ce1 wceq ccnv csn cima wb elin fldcrngd csubrg sdrgsubrg
@@ -556703,12 +555682,12 @@ $)
 
 
   ${
-    $d A p q r x y $.  $d E p q r x y $.  $d F p q r x y $.  $d p ph q r x y $.
     fldgenadjoinfin.e $e |- ( ph -> E e. Field ) $.
     fldgenadjoinfin.f $e |- ( ph -> F e. ( SubDRing ` E ) ) $.
     fldgenadjoinfin.a $e |- ( ph -> A e. ( E IntgRing F ) ) $.
     $( Adjoining a single algebraic element gives a finite field extension.
-       (Contributed by Beckett Kaplinski, 24-Nov-2026.) $)
+       Proof prepared with AI assistance from OpenAI Codex.  (Contributed by
+       Beckett Kaplinski, 24-Nov-2026.) $)
     fldgenadjoinfin $p |- ( ph -> ( E |`s ( E fldGen ( F u. { A } ) ) )
                                     /FinExt ( E |`s F ) ) $=
       ( csn cun co cress wbr cn0 wcel cfv eqid cpl1 cbs c0g syl cfldgen cfinext
@@ -556725,16 +555704,14 @@ $)
   $}
 
   ${
-    $d R f k m p q x y $.  $d T f k m p q x y $.  $d X f k m p q x y $.
-    $d f k m p ph q x y $.
     minplyambient.r $e |- ( ph -> R e. Field ) $.
     minplyambient.t $e |- ( ph -> T e. ( SubDRing ` R ) ) $.
     minplyambient.x $e |- ( ph -> X e. ( Base ` R ) ) $.
     minplyambient.a $e |- ( ph -> X e. ( R IntgRing T ) ) $.
     $( The minimal polynomial of an algebraic element is monic as a polynomial
        over the ambient field, has coefficients in the base, and vanishes at
-       the element in the ambient field.  (Contributed by Beckett Kaplinski,
-       29-Nov-2026.) $)
+       the element in the ambient field.  Proof prepared with AI assistance
+       from OpenAI Codex.  (Contributed by Beckett Kaplinski, 29-Nov-2026.) $)
     minplyambient $p |- ( ph ->
       ( ( ( R minPoly T ) ` X ) e. ( Monic1p ` R )
       /\ ran ( coe1 ` ( ( R minPoly T ) ` X ) ) C_ T
@@ -556756,12 +555733,7 @@ $)
   $}
 
   ${
-    $d a b c d f g k m p q u v x y z $.  $d H a b c d f g k m p q u v x y z $.
-    $d R a b c d f g k m p q u v x y z $.
-    $d S a b c d f g k m p q u v x y z $.
-    $d T a b c d f g k m p q u v x y z $.
-    $d X a b c d f g k m p q u v x y z $.
-    $d a b c d f g k m p ph q u v x y z $.
+    $d H p $.  $d R p $.  $d S p $.  $d T p $.  $d X p $.  $d ph p $.
     rhmminplyim.r $e |- ( ph -> R e. Field ) $.
     rhmminplyim.s $e |- ( ph -> S e. Field ) $.
     rhmminplyim.h $e |- ( ph -> H e. ( R RingHom S ) ) $.
@@ -556770,7 +555742,8 @@ $)
     rhmminplyim.a $e |- ( ph -> X e. ( R IntgRing T ) ) $.
     $( Transporting the coefficients of a minimal polynomial gives the minimal
        polynomial of the image of the element over the image of the coefficient
-       subfield.  (Contributed by Beckett Kaplinski, 1-Dec-2026.) $)
+       subfield.  Proof prepared with AI assistance from OpenAI Codex.
+       (Contributed by Beckett Kaplinski, 1-Dec-2026.) $)
     rhmminplyim $p |- ( ph -> ( H o. ( ( R minPoly T ) ` X ) )
       = ( ( S minPoly ( H " T ) ) ` ( H ` X ) ) ) $=
       ( vp cfv cbs co c0g eqid wcel syl cima cress cpl1 flddrngd drngrhmimasdrg
@@ -556798,11 +555771,7 @@ $)
   $}
 
   ${
-    $d a b c d f g k m p q u v x y z $.  $d R a b c d f g k m p q u v x y z $.
-    $d T a b c d f g k m p q u v x y z $.
-    $d U a b c d f g k m p q u v x y z $.
-    $d X a b c d f g k m p q u v x y z $.
-    $d a b c d f g k m p ph q u v x y z $.
+    $d R p $.  $d T p $.  $d U p $.  $d X p $.
     ressminply.r $e |- ( ph -> R e. Field ) $.
     ressminply.u $e |- ( ph -> U e. ( SubDRing ` R ) ) $.
     ressminply.t $e |- ( ph -> T e. ( SubDRing ` R ) ) $.
@@ -556810,8 +555779,9 @@ $)
     ressminply.x $e |- ( ph -> X e. U ) $.
     ressminply.a $e |- ( ph -> X e. ( ( R |`s U ) IntgRing T ) ) $.
     $( Extending the ambient field preserves the minimal polynomial of an
-       integral element over a fixed coefficient subfield.  (Contributed by
-       Beckett Kaplinski, 1-Dec-2026.) $)
+       integral element over a fixed coefficient subfield.  Proof prepared with
+       AI assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
+       1-Dec-2026.) $)
     ressminply $p |- ( ph -> ( ( ( R |`s U ) minPoly T ) ` X ) =
       ( ( R minPoly T ) ` X ) ) $=
       ( vp co cminply cfv cbs eqid wcel syl wceq cress cpl1 cid cres ccom csdrg
@@ -556828,7 +555798,6 @@ $)
 
 
   ${
-    $d A k x y $.  $d N k x y $.  $d R k x y $.  $d T k x y $.  $d k ph x y $.
     fldradicaladjoinfin.r $e |- ( ph -> R e. Field ) $.
     fldradicaladjoinfin.t $e |- ( ph -> T e. ( SubDRing ` R ) ) $.
     fldradicaladjoinfin.a $e |- ( ph -> A e. ( Base ` R ) ) $.
@@ -556836,8 +555805,9 @@ $)
     fldradicaladjoinfin.p $e |- ( ph ->
       ( N ( .g ` ( mulGrp ` R ) ) A ) e. T ) $.
     $( An element with a positive power in the base field is algebraic over it,
-       and adjoining that element gives a finite extension.  (Contributed by
-       Beckett Kaplinski, 29-Nov-2026.) $)
+       and adjoining that element gives a finite extension.  Proof prepared
+       with AI assistance from OpenAI Codex.  (Contributed by Beckett
+       Kaplinski, 29-Nov-2026.) $)
     fldradicaladjoinfin $p |- ( ph -> ( A e. ( R IntgRing T ) /\
       ( R |`s ( R fldGen ( T u. { A } ) ) ) /FinExt ( R |`s T ) ) ) $=
       ( co wcel cress cfv cmgp cmg csg wceq eqid syl cirng csn cun cfldgen cpl1
@@ -556854,15 +555824,14 @@ $)
 
 
   ${
-    $d E a f s v w x y z $.  $d F a f s v w x y z $.  $d S a f s v w x y z $.
-    $d a f ph s v w x y z $.
+    $d E x y z $.  $d F x y z $.  $d S x y z $.  $d ph x y z $.
     fldgenalgfin.e $e |- ( ph -> E e. Field ) $.
     fldgenalgfin.f $e |- ( ph -> F e. ( SubDRing ` E ) ) $.
     fldgenalgfin.n $e |- ( ph -> S e. Fin ) $.
     fldgenalgfin.s $e |- ( ph -> S C_ ( E IntgRing F ) ) $.
     $( A field generated by finitely many algebraic elements is a finite
-       extension of the base field.  (Contributed by Beckett Kaplinski,
-       24-Nov-2026.) $)
+       extension of the base field.  Proof prepared with AI assistance from
+       OpenAI Codex.  (Contributed by Beckett Kaplinski, 24-Nov-2026.) $)
     fldgenalgfin $p |- ( ph -> ( E |`s ( E fldGen ( F u. S ) ) )
       /FinExt ( E |`s F ) ) $=
       ( wss cun cfldgen co cress cfinext wbr wi wcel wceq oveq2d syl vx cfn csn
@@ -556897,7 +555866,7 @@ $)
   $}
 
   ${
-    $d R a p y $.  $d S a p y $.  $d T a p y $.  $d a p ph y $.
+    $d R a p $.  $d S a p $.  $d T a p $.  $d ph a p $.
     fldgenrootsfin.r $e |- ( ph -> R e. Field ) $.
     fldgenrootsfin.t $e |- ( ph -> T e. ( SubDRing ` R ) ) $.
     fldgenrootsfin.f $e |- ( ph -> S e. Fin ) $.
@@ -556908,7 +555877,8 @@ $)
           /\ ( ( ( eval1 ` R ) ` p ) ` a ) = ( 0g ` R ) ) ) $.
     $( The field obtained by adjoining finitely many roots of nonzero
        polynomials over a subfield is a finite extension of that subfield.
-       (Contributed by Beckett Kaplinski, 29-Nov-2026.) $)
+       Proof prepared with AI assistance from OpenAI Codex.  (Contributed by
+       Beckett Kaplinski, 29-Nov-2026.) $)
     fldgenrootsfin $p |- ( ph ->
       ( R |`s ( R fldGen ( T u. S ) ) ) /FinExt ( R |`s T ) ) $=
       ( cv wcel wa cfv c0g wss cbs simpl syl cirng co cpl1 wne cco1 crn ce1 w3a
@@ -556921,9 +555891,10 @@ $)
 
 
   ${
-    $d A p q x $.  $d B p q x $.  $d D p q x $.  $d E p q x $.  $d F p q x $.
-    $d G p q x $.  $d H p q x $.  $d J p q x $.  $d O p q x $.  $d P p q x $.
-    $d U p q x $.  $d Y p q x $.  $d K x $.  $d p ph q x $.
+    $d A p $.  $d A q $.  $d B p $.  $d D p $.  $d E p $.  $d E q $.  $d F p $.
+    $d F q $.  $d F x $.  $d H p x $.  $d J p $.  $d K x $.  $d O p $.
+    $d O q $.  $d P p $.  $d P q $.  $d Y p $.  $d ph p $.  $d ph q $.
+    $d ph x $.
     rhmextadjoin.o $e |- O = ( E evalSub1 F ) $.
     rhmextadjoin.p $e |- P = ( Poly1 ` ( E |`s F ) ) $.
     rhmextadjoin.b $e |- B = ( Base ` E ) $.
@@ -556943,8 +555914,9 @@ $)
       ( ( ( eval1 ` D ) ` p ) ` Y ) ) o. J ) o. `' G ) $.
     $( A field embedding extends across a simple algebraic adjunction by
        sending the adjoined element to a root of its minimal polynomial with
-       the coefficients mapped by the embedding.  (Contributed by Beckett
-       Kaplinski, 23-Nov-2026.) $)
+       the coefficients mapped by the embedding.  Proof prepared with AI
+       assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
+       23-Nov-2026.) $)
     rhmextadjoin $p |- ( ph -> ( K e. ( ( E |`s U ) RingHom D )
       /\ ( K |` F ) = H /\ ( K ` A ) = Y ) ) $=
       ( vq vx cress crh wcel cres wceq cfv cpl1 cbs ce1 cmpt ccom ccnv a1i ccrg
@@ -557008,8 +555980,10 @@ $)
   $}
 
   ${
-    $d f p q s x $.  $d A f p q s x $.  $d D f p q s x $.  $d H f p q s x $.
-    $d R f p q s x $.  $d T f p q s x $.  $d Y f p q s x $.  $d ph f p q s x $.
+    $d A f $.  $d A p $.  $d A q $.  $d A s $.  $d D f $.  $d D p $.  $d D s $.
+    $d H f $.  $d H p $.  $d H s $.  $d R f $.  $d R p $.  $d R q $.  $d R s $.
+    $d T f $.  $d T p $.  $d T q $.  $d T s $.  $d Y f $.  $d Y p $.  $d Y s $.
+    $d ph q $.  $d ph s $.  $d f p $.  $d p s $.
     rhmextadjoinminplyval.r $e |- ( ph -> R e. Field ) $.
     rhmextadjoinminplyval.d $e |- ( ph -> D e. Field ) $.
     rhmextadjoinminplyval.t $e |- ( ph -> T e. ( SubDRing ` R ) ) $.
@@ -557021,8 +555995,9 @@ $)
       ( H o. ( ( R minPoly T ) ` A ) ) ) ` Y ) = ( 0g ` D ) ) $.
     $( An embedding of a coefficient subfield extends to send an algebraic
        element to a specified zero of its minimal polynomial with the
-       coefficients mapped into the target field.  (Contributed by Beckett
-       Kaplinski, 3-Dec-2026.) $)
+       coefficients mapped into the target field.  Proof prepared with AI
+       assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
+       3-Dec-2026.) $)
     rhmextadjoinminplyval $p |- ( ph -> E. f e.
       ( ( R |`s ( R fldGen ( T u. { A } ) ) ) RingHom D )
       ( ( f |` T ) = H /\ ( f ` A ) = Y ) ) $=
@@ -557042,8 +556017,9 @@ $)
   $}
 
   ${
-    $d R h p q r s x $.  $d T h p q r s x $.  $d X h p q r s x $.
-    $d Y h p q r s x $.  $d h p ph q r s x $.
+    $d R h $.  $d R p $.  $d R r $.  $d R s $.  $d T h $.  $d T p $.  $d T r $.
+    $d T s $.  $d X h $.  $d X p $.  $d X r $.  $d X s $.  $d Y h p $.
+    $d ph p $.  $d h p r $.  $d h s $.  $d p s $.
     rhmminplyroot.r $e |- ( ph -> R e. Field ) $.
     rhmminplyroot.t $e |- ( ph -> T e. ( SubDRing ` R ) ) $.
     rhmminplyroot.x $e |- ( ph -> X e. ( Base ` R ) ) $.
@@ -557053,8 +556029,8 @@ $)
       ( ( R minPoly T ) ` X ) ) ` Y ) = ( 0g ` R ) ) $.
     $( Each ambient root of the minimal polynomial of an algebraic element is
        the image of that element under a base-fixing embedding of the simple
-       extension into the ambient field.  (Contributed by Beckett Kaplinski,
-       29-Nov-2026.) $)
+       extension into the ambient field.  Proof prepared with AI assistance
+       from OpenAI Codex.  (Contributed by Beckett Kaplinski, 29-Nov-2026.) $)
     rhmminplyroot $p |- ( ph -> E. h e.
       ( ( R |`s ( R fldGen ( T u. { X } ) ) ) RingHom R )
       ( ( h |` T ) = ( _I |` T ) /\ ( h ` X ) = Y ) ) $=
@@ -557078,10 +556054,12 @@ $)
 
 
   ${
-    $d A k p q x y $.  $d B k p q x y $.  $d D k p q x y $.  $d E k p q x y $.
-    $d F k p q x y $.  $d G k p q x y $.  $d H k p q x y $.  $d I k p q x y $.
-    $d J k p q x y $.  $d L k p q x y $.  $d O k p q x y $.  $d P k p q x y $.
-    $d T k p q x y $.  $d U k p q x y $.  $d k p ph q x y $.
+    $d A p $.  $d A q $.  $d A x $.  $d A y $.  $d B p $.  $d D k $.  $d D p $.
+    $d D x $.  $d D y $.  $d E k $.  $d E p $.  $d E q $.  $d E x $.  $d E y $.
+    $d F k $.  $d F p $.  $d F q $.  $d F x $.  $d F y $.  $d G k $.
+    $d H k p y $.  $d J k $.  $d J p $.  $d J x $.  $d J y $.  $d L x $.
+    $d O p $.  $d O q $.  $d P p $.  $d P q $.  $d T p $.  $d U k y $.
+    $d ph p $.  $d ph q $.  $d ph x $.  $d ph y $.
     rhmextadjoinsplit.o $e |- O = ( E evalSub1 F ) $.
     rhmextadjoinsplit.p $e |- P = ( Poly1 ` ( E |`s F ) ) $.
     rhmextadjoinsplit.b $e |- B = ( Base ` E ) $.
@@ -557105,7 +556083,8 @@ $)
       ( ( mulGrp ` ( Poly1 ` D ) ) gsum L ) ) $.
     $( An embedding extends across an algebraic adjunction if some polynomial
        vanishing at the adjoined element maps to a finite product of linear
-       polynomials.  (Contributed by Beckett Kaplinski, 24-Nov-2026.) $)
+       polynomials.  Proof prepared with AI assistance from OpenAI Codex.
+       (Contributed by Beckett Kaplinski, 24-Nov-2026.) $)
     rhmextadjoinsplit $p |- ( ph -> E. k e. ( ( E |`s U ) RingHom D )
       ( k |` F ) = H ) $=
       ( vy vq cv cminply cfv ce1 ccnv c0g csn cima wcel wex cres wceq cress crh
@@ -557144,9 +556123,10 @@ $)
   $}
 
   ${
-    $d A k p x $.  $d B k p x $.  $d E k p x $.  $d F k p x $.  $d G k p x $.
-    $d H k p x $.  $d I k p x $.  $d J k p x $.  $d L k p x $.  $d O k p x $.
-    $d P k p x $.  $d T k p x $.  $d U k p x $.  $d k p ph x $.
+    $d A p $.  $d A x $.  $d B p $.  $d E k $.  $d E p $.  $d E x $.  $d F k $.
+    $d F p $.  $d F x $.  $d G k $.  $d H k p $.  $d J k $.  $d J p $.
+    $d J x $.  $d L x $.  $d O p $.  $d P p $.  $d T p $.  $d T x $.  $d U k $.
+    $d ph p $.  $d ph x $.
     rhmextadjoinfixsplit.o $e |- O = ( E evalSub1 F ) $.
     rhmextadjoinfixsplit.p $e |- P = ( Poly1 ` ( E |`s F ) ) $.
     rhmextadjoinfixsplit.b $e |- B = ( Base ` E ) $.
@@ -557173,8 +556153,8 @@ $)
       ( H o. ( coe1 ` T ) ) = ( coe1 ` T ) ) $.
     $( An embedding into the ambient field extends across an algebraic
        adjunction if the adjoined element is a root of a split polynomial whose
-       coefficients the embedding fixes.  (Contributed by Beckett Kaplinski,
-       24-Nov-2026.) $)
+       coefficients the embedding fixes.  Proof prepared with AI assistance
+       from OpenAI Codex.  (Contributed by Beckett Kaplinski, 24-Nov-2026.) $)
     rhmextadjoinfixsplit $p |- ( ph -> E. k e. ( ( E |`s U ) RingHom E )
       ( k |` F ) = H ) $=
       ( cfv ce1 c0g cbs cres cress co eqid fldcrngd csdrg wcel csubrg sdrgsubrg
@@ -557193,10 +556173,11 @@ $)
   $}
 
   ${
-    $d A f g j p q x z $.  $d H f g j p q x z $.  $d I f g j p q x z $.
-    $d K f g j p q x z $.  $d L f g j p q x z $.  $d P f g j p q x z $.
-    $d R f g j p q x z $.  $d T f g j p q x z $.  $d U f g j p q x z $.
-    $d f g j p ph q x z $.
+    $d A g $.  $d A p $.  $d A q $.  $d A x $.  $d H g $.  $d H j $.  $d H p $.
+    $d H q $.  $d H x $.  $d H z $.  $d L x $.  $d P j $.  $d P p $.  $d P x $.
+    $d P z $.  $d R g $.  $d R p $.  $d R q $.  $d R x $.  $d T z $.  $d U g $.
+    $d U p $.  $d U q $.  $d U x $.  $d ph j $.  $d ph p $.  $d ph x $.
+    $d g p q $.  $d j z $.  $d q x $.
     rhmextadjoinbasesplit.t $e |- T = ( Base ` K ) $.
     rhmextadjoinbasesplit.e $e |- ( ph -> R /FinExt K ) $.
     rhmextadjoinbasesplit.u $e |- ( ph -> U e. ( SubDRing ` R ) ) $.
@@ -557215,8 +556196,9 @@ $)
     rhmextadjoinbasesplit.q $e |- ( ph ->
       P = ( ( mulGrp ` ( Poly1 ` R ) ) gsum L ) ) $.
     $( A base-fixing embedding into a finite extension extends across the
-       adjunction of a root of a split polynomial over the base field.
-       (Contributed by Beckett Kaplinski, 24-Nov-2026.) $)
+       adjunction of a root of a split polynomial over the base field.  Proof
+       prepared with AI assistance from OpenAI Codex.  (Contributed by Beckett
+       Kaplinski, 24-Nov-2026.) $)
     rhmextadjoinbasesplit $p |- ( ph -> E. g e.
       ( ( R |`s ( R fldGen ( U u. { A } ) ) ) RingHom R ) ( g |` U ) = H ) $=
       ( vq vp vj cbs cfv cress co cpl1 csn cun cfldgen ces1 cmpt ccom eqid wceq
@@ -557243,51 +556225,12 @@ $)
 
 
   ${
-    $d E f g h i x $.  $d H f g h i x $.  $d N f g h i x $.  $d T f g h i x $.
-    $d f g h i ph x $.
-    rhmexttower.n $e |- ( ph -> N e. NN0 ) $.
-    rhmexttower.b $e |- ( ph -> ( T ` 0 ) e. ( SubRing ` E ) ) $.
-    rhmexttower.f $e |- ( ph -> H e. ( ( E |`s ( T ` 0 ) ) RingHom E ) ) $.
-    rhmexttower.u $e |- ( ( ( ph /\ i e. NN0 ) /\ i < N ) ->
-      ( T ` 0 ) C_ ( T ` i ) ) $.
-    rhmexttower.s $e |- ( ( ( ( ph /\ i e. NN0 ) /\ i < N ) /\
-      ( f e. ( ( E |`s ( T ` i ) ) RingHom E ) /\
-        ( f |` ( T ` 0 ) ) = H ) ) ->
-      E. g e. ( ( E |`s ( T ` ( i + 1 ) ) ) RingHom E )
-        ( g |` ( T ` i ) ) = f ) $.
-    $( If embeddings into the ambient field extend at every successive stage of
-       a finite tower, an embedding of the bottom field extends to the final
-       stage.  (Contributed by Beckett Kaplinski, 24-Nov-2026.) $)
-    rhmexttower $p |- ( ph -> E. f e. ( ( E |`s ( T ` N ) ) RingHom E )
-      ( f |` ( T ` 0 ) ) = H ) $=
-      ( cfv wceq cress co crh syl wa vx vh cv cc0 cres wrex id cn0 wcel cle wbr
-      w3a wi cr nn0re leidd 3jca c1 fveq2d oveq2d oveq1d rexeqdv imbi2d reseq1d
-      caddc eqeq1d wfn wf eqid rhmf csubrg subrgbas feq2d mpbird ffnd rspcedvdw
-      cbs fnresdm a1i clt simpr simpl simp2 jca mpd simpll simplr simprl resres
-      simp3 cin wss sseqin2 adantr reseq2d simprr eqtr3d rexlimddv ex rexlimdva
-      sylib eqtrd imp cbvrexvw fnn0ind ) AACUCZUDBNZUEZGOZCFHBNZPQZFRQZUFZAUGAH
-      UHUIZXNHHUJUKZULAXMUMZAXNXNXOIIAHAXNHUNUIIHUOSUPUQAXICFUAUCZBNZPQZFRQZUFZ
-      UMAXICFXGPQZFRQZUFZUMZAXICFEUCZBNZPQZFRQZUFZUMZAXICFYFURVEQZBNZPQZFRQZUFZ
-      UMZXPUAEHHXQUDOZYAYDAYRXICXTYCYRXSYBFRYRXRXGFPYRXQUDBYRUGUSUTVAVBVCXQYFOZ
-      YAYJAYSXICXTYIYSXSYHFRYSXRYGFPYSXQYFBYSUGUSUTVAVBVCXQYLOZYAYPAYTXICXTYOYT
-      XSYNFRYTXRYMFPYTXQYLBYTUGUSUTVAVBVCXQHOZYAXMAUUAXICXTXLUUAXSXKFRUUAXRXJFP
-      UUAXQHBUUAUGUSUTVAVBVCYEXNAXIGXGUEZGOZCGYCXFGOZXHUUBGUUDXFGXGUUDUGVDVFKAG
-      XGVGUUCAXGFVQNZGAXGUUEGVHYBVQNZUUEGVHZAGYCUIUUGKUUFUUEYBFGUUFVIUUEVIVJSAX
-      GUUFUUEGAXGFVKNUIXGUUFOJXGFYBYBVIVLSVMVNVOXGGVRSVPVSXNYFUHUIZYFHVTUKZULZY
-      KYQUUJYKTZAYPUUKATZAUUHTZUUITZYJTZYPUULUUNYJUULUUMUUIUULAUUHUUKAWAZUULUUJ
-      UUHUULUUKUUJUUKAWBZUUJYKWBSZXNUUHUUIWCSWDUULUUJUUIUURXNUUHUUIWJSWDUULAYJU
-      UPUULUUKYKUUQUUJYKWASWEWDUUOUBUCZXGUEZGOZUBYOUFZYPUUNYJUVBUUNXIUVBCYIUUNX
-      FYIUIZTZXIUVBUVDXITZUUNUVCXITZTZUVBUVEUUNUVFUUNUVCXIWFUVEUVCXIUUNUVCXIWGU
-      VDXIWAWDWDUVGDUCZYGUEZXFOZUVBDYOMUVGUVHYOUIZUVJTZTZUVAUVHXGUEZGOUBUVHYOUU
-      SUVHOZUUTUVNGUVOUUSUVHXGUVOUGVDVFUVGUVKUVJWHUVMUVIXGUEZUVNGUVMUVPUVHYGXGW
-      KZUEZUVNUVPUVROUVMUVHYGXGWIVSUVMUVQXGUVHUVGUVQXGOZUVLUUNUVSUVFUUNXGYGWLUV
-      SLXGYGWMXAWNWNWOXBUVMUVPXHGUVMUVIXFXGUVGUVKUVJWPVDUVGXIUVLUUNUVCXIWPWNXBW
-      QVPWRSWSWTXCUVAXIUBCYOUUSXFOZUUTXHGUVTUUSXFXGUVTUGVDVFXDXASWSWSXESWE $.
-  $}
-
-  ${
-    $d E a f g h x y z $.  $d H a f g h x y z $.  $d S a f g h x y z $.
-    $d U a f g h x y z $.  $d a f g h ph x y z $.  $d D a f g h x y z $.
+    $d D f $.  $d D g $.  $d D h $.  $d D x $.  $d D y $.  $d D z $.  $d E f $.
+    $d E g $.  $d E h $.  $d E x $.  $d E y $.  $d E z $.  $d H f $.  $d H g $.
+    $d H h $.  $d H x $.  $d H y $.  $d H z $.  $d S f $.  $d S g $.  $d S x $.
+    $d S y $.  $d S z $.  $d U f $.  $d U g $.  $d U h $.  $d U x $.  $d U y $.
+    $d U z $.  $d ph f $.  $d ph g $.  $d ph x $.  $d ph y $.  $d ph z $.
+    $d f g h y z $.  $d f x $.  $d x y $.  $d x z $.
     rhmextfingend.e $e |- ( ph -> E e. DivRing ) $.
     rhmextfingend.u $e |- ( ph -> U e. ( SubDRing ` E ) ) $.
     rhmextfingend.f $e |- ( ph -> H e. ( ( E |`s U ) RingHom D ) ) $.
@@ -557300,7 +556243,8 @@ $)
           ( g |` ( E fldGen ( U u. y ) ) ) = f ) $.
     $( If an embedding extends across each single adjunction from a finite
        generating set, it extends to the field generated by the whole set.
-       (Contributed by Beckett Kaplinski, 24-Nov-2026.) $)
+       Proof prepared with AI assistance from OpenAI Codex.  (Contributed by
+       Beckett Kaplinski, 24-Nov-2026.) $)
     rhmextfingend $p |- ( ph -> E. f e.
       ( ( E |`s ( E fldGen ( U u. S ) ) ) RingHom D ) ( f |` U ) = H ) $=
       ( wss wceq co syl vx vh cv cres cun cfldgen cress crh wrex ssidd cfn wcel
@@ -557339,8 +556283,8 @@ $)
   $}
 
   ${
-    $d E a f g h x y z $.  $d H a f g h x y z $.  $d S a f g h x y z $.
-    $d U a f g h x y z $.  $d a f g h ph x y z $.
+    $d E f g y z $.  $d H f g y z $.  $d S f g y z $.  $d U f g y z $.
+    $d ph f g y z $.
     rhmextfingen.e $e |- ( ph -> E e. DivRing ) $.
     rhmextfingen.u $e |- ( ph -> U e. ( SubDRing ` E ) ) $.
     rhmextfingen.f $e |- ( ph -> H e. ( ( E |`s U ) RingHom E ) ) $.
@@ -557353,7 +556297,8 @@ $)
           ( g |` ( E fldGen ( U u. y ) ) ) = f ) $.
     $( If an embedding extends across each single adjunction from a finite
        generating set, it extends to the field generated by the whole set.
-       (Contributed by Beckett Kaplinski, 24-Nov-2026.) $)
+       Proof prepared with AI assistance from OpenAI Codex.  (Contributed by
+       Beckett Kaplinski, 24-Nov-2026.) $)
     rhmextfingen $p |- ( ph -> E. f e.
       ( ( E |`s ( E fldGen ( U u. S ) ) ) RingHom E ) ( f |` U ) = H ) $=
       ( rhmextfingend ) ABCHDEFGHIJKLMNOP $.
@@ -557361,210 +556306,14 @@ $)
   $}
 
 
-  ${
-    $d A d f g h i x y z $.  $d C d f g h i x y z $.  $d D d f g h i x y z $.
-    $d H d f g h i x y z $.  $d K d f g h i x y z $.  $d N d f g h i x y z $.
-    $d R d f g h i x y z $.  $d T d f g h i x y z $.  $d U d f g h i x y z $.
-    $d W d f g h i x y z $.  $d d f g h i ph x y z $.
-    rhmexttowerfo.a $e |- A = ( ( subringAlg ` R ) ` T ) $.
-    rhmexttowerfo.t $e |- T = ( Base ` K ) $.
-    rhmexttowerfo.b $e |- U = ( W ` 0 ) $.
-    rhmexttowerfo.c $e |- C = { g e. ( R RingIso R ) |
-      A. z e. T ( g ` z ) = z } $.
-    rhmexttowerfo.d $e |- D = { g e. ( ( R |`s U ) RingIso ( R |`s U ) ) |
-      A. z e. T ( g ` z ) = z } $.
-    rhmexttowerfo.h $e |- H = ( f e. C |-> ( f |` U ) ) $.
-    rhmexttowerfo.e $e |- ( ph -> R /FinExt K ) $.
-    rhmexttowerfo.s $e |- ( ph -> T C_ U ) $.
-    rhmexttowerfo.r $e |- ( ph -> U e. ( SubRing ` R ) ) $.
-    rhmexttowerfo.m $e |- ( ph -> H : C --> D ) $.
-    rhmexttowerfo.n $e |- ( ph -> N e. NN0 ) $.
-    rhmexttowerfo.f $e |- ( ph -> ( W ` N ) = ( Base ` R ) ) $.
-    rhmexttowerfo.u $e |- ( ( ( ph /\ i e. NN0 ) /\ i < N ) ->
-      ( W ` 0 ) C_ ( W ` i ) ) $.
-    rhmexttowerfo.w $e |- ( ( ( ( ( ph /\ d e. D ) /\ i e. NN0 )
-      /\ i < N ) /\ ( f e. ( ( R |`s ( W ` i ) ) RingHom R )
-        /\ ( f |` ( W ` 0 ) ) = d ) ) ->
-      E. g e. ( ( R |`s ( W ` ( i + 1 ) ) ) RingHom R )
-        ( g |` ( W ` i ) ) = f ) $.
-    $( Restriction is surjective in a finite field extension if each
-       automorphism of the intermediate field can be successively extended
-       along a tower reaching the ambient field.  (Contributed by Beckett
-       Kaplinski, 24-Nov-2026.) $)
-    rhmexttowerfo $p |- ( ph -> H : C -onto-> D ) $=
-      ( cv wcel cc0 cfv cres wceq cress crh wrex cn0 adantr csubrg a1i eqeltrrd
-      wa co crs wral crab simpr eleqtrd elrabi syl rimrhm crn wss cbs eqid rhmf
-      wb frnd subrgbas sseqtrrd resrhm2b syl2anc mpbird oveq2d oveq1d clt simpl
-      wf wbr simpll jca rhmexttower cvv eqcomd eqimss cfield cfldext fldextfld1
-      finextfldext fvex ressid2 syl3anc reseq2d eqeq1d rexeqbidv finextrestabfo
-      elexd bicomd mpbid ) ABCDEFGHIJLMPQRTUAUBUCUDUFAPUKZEULZVEZIUKZUMOUNZUOZX
-      MUPZIFNOUNZUQVFZFURVFZUSXPHUOZXMUPZIFFURVFZUSXOOIJKFXMNANUTULXNUGVAXOHXQF
-      VBUNZHXQUPXOSVCZAHYFULZXNUEVAZVDXOXMFHUQVFZFURVFZFXQUQVFZFURVFXOXMYKULZXM
-      YJYJURVFULZXOXMYJYJVGVFZULZYNXOXMBUKZJUKUNYQUPBGVHZJYOVIZULYPXOXMEYSAXNVJ
-      EYSUPXOUAVCVKYRJXMYOVLVMYJYJXMVNVMZXOYHXMVOZHVPYMYNVTYIXOUUAYJVQUNZHXOUUB
-      UUBXMXOYNUUBUUBXMWKYTUUBUUBYJYJXMUUBVRZUUCVSVMWAAHUUBUPZXNAYHUUDUEHFYJYJV
-      RZWBVMVAWCYJFYJXMHUUEWDWEWFXOYJYLFURXOHXQFUQYGWGWHVKXOKUKZUTULZVEZUUFNWIW
-      LZVEZAUUGVEZUUIVEXQUUFOUNVPUUJUUKUUIUUJAUUGUUJUUHAUUHUUIWJZAXNUUGWMVMUUJU
-      UHUUGUULXOUUGVJVMWNUUHUUIVJWNUIVMUJWOXOXSYDIYBYEAYBYEUPXNAYAFFURAFVQUNZXT
-      VPZFWPULXTWPULZYAFUPAUUMXTUPUUNAXTUUMUHWQUUMXTWRVMAFWSAFMWTWLFWSULAFMUCXB
-      FMXAVMXJUUOANOXCVCXTUUMYAFWPWPYAVRUUMVRXDXEWHVAXOYDXSXOYCXRXMXOHXQXPYGXFX
-      GXKXHXLXI $.
-  $}
+$(
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+  Split monic polynomials
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
 
-  ${
-    $d A d f g h i j p q x y z $.  $d C d f g h i j p q x y z $.
-    $d D d f g h i j p q x y z $.  $d H d f g h i j p q x y z $.
-    $d I d f g h i j p q x y z $.  $d K d f g h i j p q x y z $.
-    $d L d f g h i j p q x y z $.  $d N d f g h i j p q x y z $.
-    $d P d f g h i j p q x y z $.  $d R d f g h i j p q x y z $.
-    $d T d f g h i j p q x y z $.  $d U d f g h i j p q x y z $.
-    $d V d f g h i j p q x y z $.  $d W d f g h i j p q x y z $.
-    $d d f g h i j p ph q x y z $.
-    rhmextsplittowerfo.a $e |- A = ( ( subringAlg ` R ) ` T ) $.
-    rhmextsplittowerfo.t $e |- T = ( Base ` K ) $.
-    rhmextsplittowerfo.b $e |- U = ( W ` 0 ) $.
-    rhmextsplittowerfo.c $e |- C = { g e. ( R RingIso R ) |
-      A. z e. T ( g ` z ) = z } $.
-    rhmextsplittowerfo.d $e |- D = { g e. ( ( R |`s U ) RingIso ( R |`s U ) ) |
-      A. z e. T ( g ` z ) = z } $.
-    rhmextsplittowerfo.h $e |- H = ( f e. C |-> ( f |` U ) ) $.
-    rhmextsplittowerfo.e $e |- ( ph -> R /FinExt K ) $.
-    rhmextsplittowerfo.s $e |- ( ph -> T C_ U ) $.
-    rhmextsplittowerfo.r $e |- ( ph -> U e. ( SubRing ` R ) ) $.
-    rhmextsplittowerfo.m $e |- ( ph -> H : C --> D ) $.
-    rhmextsplittowerfo.n $e |- ( ph -> N e. NN0 ) $.
-    rhmextsplittowerfo.f $e |- ( ph -> ( W ` N ) = ( Base ` R ) ) $.
-    rhmextsplittowerfo.u $e |- ( ( ( ph /\ i e. NN0 ) /\ i < N ) ->
-      ( W ` 0 ) C_ ( W ` i ) ) $.
-    rhmextsplittowerfo.w $e |- ( ( ( ph /\ i e. NN0 ) /\ i < N ) ->
-      ( W ` i ) e. ( SubDRing ` R ) ) $.
-    rhmextsplittowerfo.v $e |- ( ( ( ph /\ i e. NN0 ) /\ i < N ) ->
-      ( V ` i ) e. ( Base ` R ) ) $.
-    rhmextsplittowerfo.g $e |- ( ( ( ph /\ i e. NN0 ) /\ i < N ) ->
-      ( W ` ( i + 1 ) ) = ( R fldGen ( ( W ` i ) u. { ( V ` i ) } ) ) ) $.
-    rhmextsplittowerfo.z $e |- ( ( ( ph /\ i e. NN0 ) /\ i < N ) ->
-      ( ( ( eval1 ` R ) ` ( P ` i ) ) ` ( V ` i ) ) = ( 0g ` R ) ) $.
-    rhmextsplittowerfo.k $e |- ( ( ( ph /\ i e. NN0 ) /\ i < N ) ->
-      ran ( coe1 ` ( P ` i ) ) C_ T ) $.
-    rhmextsplittowerfo.i $e |- ( ( ( ph /\ i e. NN0 ) /\ i < N ) ->
-      ( I ` i ) e. Fin ) $.
-    rhmextsplittowerfo.l $e |- ( ( ( ph /\ i e. NN0 ) /\ i < N ) ->
-      ( L ` i ) : ( I ` i ) --> ( Base ` ( Poly1 ` R ) ) ) $.
-    rhmextsplittowerfo.1 $e |- ( ( ( ( ph /\ i e. NN0 ) /\ i < N )
-      /\ x e. ( I ` i ) ) ->
-      ( ( deg1 ` R ) ` ( ( L ` i ) ` x ) ) = 1 ) $.
-    rhmextsplittowerfo.q $e |- ( ( ( ph /\ i e. NN0 ) /\ i < N ) ->
-      ( P ` i ) = ( ( mulGrp ` ( Poly1 ` R ) ) gsum ( L ` i ) ) ) $.
-    $( Restriction in a finite field extension is surjective when the ambient
-       field is built by adjoining roots of polynomials over the base field
-       that split in the ambient field.  (Contributed by Beckett Kaplinski,
-       24-Nov-2026.) $)
-    rhmextsplittowerfo $p |- ( ph -> H : C -onto-> D ) $=
-      ( vd cv wcel wa cn0 clt wbr cfv cress co crh cc0 cres wceq caddc wrex csn
-      c1 cun cfldgen cfinext simpl simpll syl csdrg simpr jca wss eqsstrd sstrd
-      a1i simprl adantr sseldd eleqtrd fvresd simprr fveq1d wi simplr id eqeq1d
-      wral crs ralbidv elrab2 sylib simprd rsp mpd eqtr3d ralrimiva cbs ce1 c0g
-      eqtrd cco1 crn cpl1 wf cdg1 cmgp cgsu rhmextadjoinbasesplit oveq2d oveq1d
-      cfn rexeqdv mpbird rhmexttowerfo ) ACDEFHIJKLMNPRTVCUAUBUCUDUEUFUGUHUIUJU
-      KULUMAVCVDZFVEZVFZMVDZVGVEZVFZYPRVHVIZVFZKVDZHYPTVJZVKVLHVMVLVEZUUAVNTVJZ
-      VOZYMVPZVFZVFZLVDZUUBVOUUAVPZLHYPVTVQVLTVJZVKVLZHVMVLZVRUUJLHHUUBYPSVJZVS
-      WAWBVLZVKVLZHVMVLZVRUUHBCUUNYPGVJZHIUUBLUUAYPOVJZPYPQVJZUBUUHAHPWCVIUUHYT
-      AYTUUGWDZYTYRAYRYSWDZAYNYQWEWFZWFZUGWFUUHAYQVFZYSVFZUUBHWGVJVEUUHYTUVFUVA
-      YTUVEYSYTAYQUVCYTYRYQUVBYOYQWHWFWIYRYSWHWIWFZUNWFUUHIJUUBUUHAIJWJZUVDUHWF
-      ZUUHJUUDUUBJUUDVPZUUHUCWMUUHUVFUUDUUBWJUVGUMWFWKWLYTUUCUUFWNUUHCVDZUUAVJZ
-      UVKVPCIUUHUVKIVEZVFZUVKUUEVJZUVLUVKUVNUVKUUDUUAUVNUVKJUUDUVNIJUVKUUHUVHUV
-      MUVIWOUUHUVMWHZWPUVJUVNUCWMWQWRUVNUVOUVKYMVJZUVKUVNUVKUUEYMUUHUUFUVMYTUUC
-      UUFWSWOWTUVNUVMUVQUVKVPZUVPUVNUVRCIXEZUVMUVRXAUUHUVSUVMUUHYMHJVKVLZUVTXFV
-      LZVEZUVSUUHYNUWBUVSVFUUHYTYNUVAYTYRYNUVBAYNYQXBWFWFUVKUUIVJZUVKVPZCIXEUVS
-      LYMUWAFUUIYMVPZUWDUVRCIUWEUWCUVQUVKUWEUVKUUIYMUWEXCWTXDXGUEXHXIXJWOUVRCIX
-      KWFXLXRXMXNUUHUVFUUNHXOVJVEUVGUOWFUUHUVFUUNUURHXPVJVJVJHXQVJVPUVGUQWFUUHU
-      VFUURXSVJXTIWJUVGURWFUUHUVFUUSYIVEUVGUSWFUUHUVFUUSHYAVJZXOVJUUTYBUVGUTWFU
-      UHBVDZUUSVEZVFZUVFUWHVFUWGUUTVJHYCVJVJVTVPUWIUVFUWHUUHUVFUWHUVGWOUUHUWHWH
-      WIVAWFUUHUVFUURUWFYDVJUUTYEVLVPUVGVBWFYFUUHUUJLUUMUUQUUHUULUUPHVMUUHUUKUU
-      OHVKUUHUVFUUKUUOVPUVGUPWFYGYHYJYKYL $.
-  $}
-
-  ${
-    $d A a b d f g h j k p q v w x y z $.
-    $d C a b d f g h j k p q v w x y z $.
-    $d D a b d f g h j k p q v w x y z $.
-    $d H a b d f g h j k p q v w x y z $.
-    $d I a b d f g h j k p q v w x y z $.
-    $d K a b d f g h j k p q v w x y z $.
-    $d L a b d f g h j k p q v w x y z $.
-    $d P a b d f g h j k p q v w x y z $.
-    $d R a b d f g h j k p q v w x y z $.
-    $d S a b d f g h j k p q v w x y z $.
-    $d T a b d f g h j k p q v w x y z $.
-    $d U a b d f g h j k p q v w x y z $.
-    $d a b d f g h j k p ph q v w x y z $.
-    rhmextfinsplitfo.a $e |- A = ( ( subringAlg ` R ) ` T ) $.
-    rhmextfinsplitfo.t $e |- T = ( Base ` K ) $.
-    rhmextfinsplitfo.c $e |- C = { g e. ( R RingIso R ) |
-      A. z e. T ( g ` z ) = z } $.
-    rhmextfinsplitfo.d $e |- D = { g e. ( ( R |`s U ) RingIso ( R |`s U ) ) |
-      A. z e. T ( g ` z ) = z } $.
-    rhmextfinsplitfo.h $e |- H = ( f e. C |-> ( f |` U ) ) $.
-    rhmextfinsplitfo.e $e |- ( ph -> R /FinExt K ) $.
-    rhmextfinsplitfo.s $e |- ( ph -> T C_ U ) $.
-    rhmextfinsplitfo.r $e |- ( ph -> U e. ( SubDRing ` R ) ) $.
-    rhmextfinsplitfo.m $e |- ( ph -> H : C --> D ) $.
-    rhmextfinsplitfo.n $e |- ( ph -> S e. Fin ) $.
-    rhmextfinsplitfo.b $e |- ( ph -> S C_ ( Base ` R ) ) $.
-    rhmextfinsplitfo.f $e |- ( ph ->
-      ( R fldGen ( U u. S ) ) = ( Base ` R ) ) $.
-    rhmextfinsplitfo.z $e |- ( ( ph /\ a e. S ) ->
-      ( ( ( eval1 ` R ) ` ( P ` a ) ) ` a ) = ( 0g ` R ) ) $.
-    rhmextfinsplitfo.k $e |- ( ( ph /\ a e. S ) ->
-      ran ( coe1 ` ( P ` a ) ) C_ T ) $.
-    rhmextfinsplitfo.i $e |- ( ( ph /\ a e. S ) -> ( I ` a ) e. Fin ) $.
-    rhmextfinsplitfo.l $e |- ( ( ph /\ a e. S ) ->
-      ( L ` a ) : ( I ` a ) --> ( Base ` ( Poly1 ` R ) ) ) $.
-    rhmextfinsplitfo.1 $e |- ( ( ( ph /\ a e. S ) /\ x e. ( I ` a ) )
-      -> ( ( deg1 ` R ) ` ( ( L ` a ) ` x ) ) = 1 ) $.
-    rhmextfinsplitfo.q $e |- ( ( ph /\ a e. S ) ->
-      ( P ` a ) = ( ( mulGrp ` ( Poly1 ` R ) ) gsum ( L ` a ) ) ) $.
-    $( Restriction to an intermediate field is surjective when the ambient
-       finite extension is generated over it by finitely many roots of
-       polynomials over the base that split in the ambient field.  (Contributed
-       by Beckett Kaplinski, 24-Nov-2026.) $)
-    rhmextfinsplitfo $p |- ( ph -> H : C -onto-> D ) $=
-      ( vd vy cv wcel wa cres wceq cun cfldgen co cress crh wrex cfield cfldext
-      cdr wbr finextfldext fldextfld1 syl id flddrngd adantr csdrg cfv crs wral
-      simpr fveq1d eqeq1d ralbidv elrab2 simpld rimrhm csubrg crn wss sdrgsubrg
-      sylib wb cbs eqid rhmf frnd subrgbas sseqtrrd resrhm2b syl2anc mpbird cfn
-      csn cfinext simpl simpll subrgss simplr sstrd unssd fldgensdrg fldgenssid
-      wf ssun1 a1i simprl sseldd fvresd simprr wi simprd eqtrd eqtr3d ralrimiva
-      rsp mpd ce1 c0g jca cco1 cpl1 oveq2d oveq1d rexeqdv mpbid cvv c1 fldgenun
-      cdg1 cmgp cgsu rhmextadjoinbasesplit snssd unass rhmextfingen eqcomd ovex
-      eqimss elexd ressid2 syl3anc finextrestabfo ) ACDEFHJKLMNPUQSTUAUBUCUDUEU
-      GAUQUSZFUTZVAZLUSZKVBZUUQVCZLHHKIVDZVEVFZVGVFZHVHVFZVIUVBLHHVHVFZVIUUSURR
-      IKLMHUUQAHVLUTZUURAHVJUTZUVHAHPVKVMUVIAHPUDVNHPVOVPZUVIHUVIVQVRVPZVSAKHVT
-      WAUTZUURUFVSUUSUUQHKVGVFZHVHVFUTZUUQUVMUVMVHVFUTZUUSUUQUVMUVMWBVFZUTZUVOU
-      USUVQCUSZUUQWAZUVRVCZCJWCZUUSUURUVQUWAVAAUURWDUVRMUSZWAZUVRVCZCJWCUWAMUUQ
-      UVPFUWBUUQVCZUWDUVTCJUWEUWCUVSUVRUWEUVRUWBUUQUWEVQWEWFWGUBWHWOZWIUVMUVMUU
-      QWJVPZUUSKHWKWAUTZUUQWLZKWMUVNUVOWPAUWHUURAUVLUWHUFKHWNVPZVSUUSUWIUVMWQWA
-      ZKUUSUWKUWKUUQUUSUVOUWKUWKUUQXQUWGUWKUWKUVMUVMUUQUWKWRZUWLWSVPWTAKUWKVCZU
-      URAUWHUWMUWJKHUVMUVMWRZXAVPVSXBUVMHUVMUUQKUWNXCXDXEAIHWQWAZWMZUURUIVSAIXF
-      UTUURUHVSUUSURUSZIWMZVAZRUSZIUTZVAZUUTHHKUWQVDZVEVFZVGVFHVHVFUTZUVBVAZVAZ
-      UWBUXDVBUUTVCZMHHUXDUWTXGZVDVEVFZVGVFZHVHVFZVIUXHMHHKUWQUXIVDVDZVEVFZVGVF
-      ZHVHVFZVIUXGBCUWTUWTGWAZHJUXDMUUTUWTOWAZPUWTQWAZTUXGAHPXHVMUXGUUSAUXGUXBU
-      USUXBUXFXIZUUSUWRUXAXJVPZAUURXIVPZUDVPUXGUWOUXCHUWOWRZUXGAUVHUYBUVKVPZUXG
-      KUWQUWOUXGUWHKUWOWMUXGAUWHUYBUWJVPKUWOHUYCXKVPUXGUWQIUWOUXGUXBUWRUXTUUSUW
-      RUXAXLVPUXGAUWPUYBUIVPZXMXNZXOUXGJKUXDUXGAJKWMZUYBUEVPZUXGKUXCUXDKUXCWMUX
-      GKUWQXRXSUXGUWOUXCHUYCUYDUYFXPXMXMUXBUXEUVBXTUXGUVRUUTWAZUVRVCCJUXGUVRJUT
-      ZVAZUVRUVAWAZUYIUVRUYKUVRKUUTUYKJKUVRUXGUYGUYJUYHVSUXGUYJWDZYAYBUYKUYLUVS
-      UVRUYKUVRUVAUUQUXGUVBUYJUXBUXEUVBYCVSWEUYKUYJUVTUYMUYKUWAUYJUVTYDUXGUWAUY
-      JUXGUUSUWAUYAUUSUVQUWAUWFYEVPVSUVTCJYIVPYJYFYGYHUXGIUWOUWTUYEUXGUXBUXAUXT
-      UWSUXAWDVPZYAZUXGAUXAVAZUWTUXQHYKWAWAWAHYLWAVCUXGAUXAUYBUYNYMZUKVPUXGUYPU
-      XQYNWAWLJWMUYQULVPUXGUYPUXRXFUTUYQUMVPUXGUYPUXRHYOWAZWQWAUXSXQUYQUNVPUXGB
-      USZUXRUTZVAZUYPUYTVAUYSUXSWAHUUCWAWAUUAVCVUAUYPUYTUXGUYPUYTUYQVSUXGUYTWDY
-      MUOVPUXGUYPUXQUYRUUDWAUXSUUEVFVCUYQUPVPUUFUXGUXHMUXLUXPUXGUXKUXOHVHUXGUXJ
-      UXNHVGUXGUXJHUXCUXIVDZVEVFUXNUXGUXCUXIHUYDUYFUXGUWTUWOUYOUUGUUBUXGVUBUXMH
-      VEVUBUXMVCUXGKUWQUXIUUHXSYPYFYPYQYRYSUUIUUSUVBLUVFUVGAUVFUVGVCUURAUVEHHVH
-      AUWOUVDWMZHYTUTUVDYTUTZUVEHVCAUWOUVDVCVUCAUVDUWOUJUUJUWOUVDUULVPAHVJUVJUU
-      MVUDAHUVCVEUUKXSUVDUWOUVEHYTYTUVEWRUYCUUNUUOYQVSYRYSUUP $.
-  $}
+  A split monic polynomial is a finite product of monic linear factors. The
+  indexed form in ~ spl1pdegprod allows roots to repeat.
+$)
 
   $c Split1p $.
 
@@ -557573,9 +556322,11 @@ $)
 
   ${
     $d p r w $.
+
     $( Define the monic univariate polynomials that split into linear factors
-       over a ring.  The empty product is the unit polynomial.  (Contributed by
-       Beckett Kaplinski, 29-Nov-2026.) $)
+       over a ring.  The empty product is the unit polynomial.  Definition
+       prepared with AI assistance from OpenAI Codex.  (Contributed by Beckett
+       Kaplinski, 29-Nov-2026.) $)
     df-spl1p $a |- Split1p = ( r e. _V |-> ran
       ( w e. Word { p e. ( Monic1p ` r ) |
         ( ( deg1 ` r ) ` p ) = 1 } |-> ( ( mulGrp ` ( Poly1 ` r ) )
@@ -557583,11 +556334,12 @@ $)
   $}
 
   ${
-    $d F p r w $.  $d R p r w $.  $d p ph r w $.
+    $d F w $.  $d R p r w $.
     isspl1p.1 $e |- ( ph -> R e. _V ) $.
     $( A monic polynomial splits if it is a finite product of monic linear
-       factors.  A word permits repeated factors in the product.  (Contributed
-       by Beckett Kaplinski, 29-Nov-2026.) $)
+       factors.  A word permits repeated factors in the product.  Proof
+       prepared with AI assistance from OpenAI Codex.  (Contributed by Beckett
+       Kaplinski, 29-Nov-2026.) $)
     isspl1p $p |- ( ph -> ( F e. ( Split1p ` R ) <->
       E. w e. Word { p e. ( Monic1p ` R ) | ( ( deg1 ` R ) ` p ) = 1 }
         F = ( ( mulGrp ` ( Poly1 ` R ) ) gsum w ) ) ) $=
@@ -557602,13 +556354,11 @@ $)
   $}
 
   ${
-    $d A i k p q r t w x y $.  $d B i k p q r t w x y $.
-    $d D i k p q r t w x y $.  $d E i k p q r t w x y $.
-    $d F i k p q r t w x y $.  $d G i k p q r t w x y $.
-    $d H i k p q r t w x y $.  $d J i k p q r t w x y $.
-    $d O i k p q r t w x y $.  $d P i k p q r t w x y $.
-    $d T i k p q r t w x y $.  $d U i k p q r t w x y $.
-    $d i k p ph q r t w x y $.
+    $d A p $.  $d A x $.  $d B p $.  $d D k $.  $d D p $.  $d D r $.  $d D w $.
+    $d D x $.  $d E k $.  $d E p $.  $d E w $.  $d E x $.  $d F k $.  $d F p $.
+    $d F w $.  $d F x $.  $d G k $.  $d H k p w $.  $d J k $.  $d J p $.
+    $d J w $.  $d J x $.  $d O p $.  $d P p $.  $d T p $.  $d T w $.  $d T x $.
+    $d U k w $.  $d ph p $.  $d ph w $.  $d ph x $.  $d p r $.  $d r w x $.
     rhmextadjoinspl1p.o $e |- O = ( E evalSub1 F ) $.
     rhmextadjoinspl1p.p $e |- P = ( Poly1 ` ( E |`s F ) ) $.
     rhmextadjoinspl1p.b $e |- B = ( Base ` E ) $.
@@ -557627,8 +556377,8 @@ $)
     rhmextadjoinspl1p.s $e |- ( ph -> ( J ` T ) e. ( Split1p ` D ) ) $.
     $( An embedding extends across an algebraic adjunction when the image of a
        polynomial vanishing at the adjoined element splits into monic linear
-       factors in the target field.  (Contributed by Beckett Kaplinski,
-       29-Nov-2026.) $)
+       factors in the target field.  Proof prepared with AI assistance from
+       OpenAI Codex.  (Contributed by Beckett Kaplinski, 29-Nov-2026.) $)
     rhmextadjoinspl1p $p |- ( ph -> E. k e. ( ( E |`s U ) RingHom D )
       ( k |` F ) = H ) $=
       ( vw vr vx cfv cpl1 cmgp cv cgsu co wceq cres cress crh wrex cdg1 c1 cmn1
@@ -557647,10 +556397,8 @@ $)
   $}
 
   ${
-    $d a i k p q r t w x y $.  $d A a i k p q r t w x y $.
-    $d D a i k p q r t w x y $.  $d E a i k p q r t w x y $.
-    $d H a i k p q r t w x y $.  $d M a i k p q r t w x y $.
-    $d U a i k p q r t w x y $.  $d a i k p ph q r t w x y $.
+    $d A k p r $.  $d D k p $.  $d E k p r $.  $d H k p r $.  $d M p r $.
+    $d U k p r $.  $d ph p $.
     rhmextadjoinmon.r $e |- ( ph -> E e. Field ) $.
     rhmextadjoinmon.d $e |- ( ph -> D e. Field ) $.
     rhmextadjoinmon.u $e |- ( ph -> U e. ( SubDRing ` E ) ) $.
@@ -557663,7 +556411,8 @@ $)
     rhmextadjoinmon.s $e |- ( ph -> ( H o. M ) e. ( Split1p ` D ) ) $.
     $( An embedding extends across adjunction of a root of a monic polynomial
        over its domain when the transported polynomial splits in the target
-       field.  (Contributed by Beckett Kaplinski, 1-Dec-2026.) $)
+       field.  Proof prepared with AI assistance from OpenAI Codex.
+       (Contributed by Beckett Kaplinski, 1-Dec-2026.) $)
     rhmextadjoinmon $p |- ( ph -> E. k e.
       ( ( E |`s ( E fldGen ( U u. { A } ) ) ) RingHom D )
       ( k |` U ) = H ) $=
@@ -557681,10 +556430,9 @@ $)
   $}
 
   ${
-    $d a f g h i k p q r t w x y z $.  $d D a f g h i k p q r t w x y z $.
-    $d E a f g h i k p q r t w x y z $.  $d H a f g h i k p q r t w x y z $.
-    $d M a f g h i k p q r t w x y z $.  $d S a f g h i k p q r t w x y z $.
-    $d U a f g h i k p q r t w x y z $.  $d a f g h i k p ph q r t w x y z $.
+    $d D f g y z $.  $d E f $.  $d E g $.  $d E x $.  $d E y $.  $d E z $.
+    $d H f g y z $.  $d S f $.  $d S g $.  $d S x $.  $d S y $.  $d S z $.
+    $d U f g y z $.  $d ph f $.  $d ph g $.  $d ph x $.  $d ph y $.  $d ph z $.
     rhmextfinroots.e $e |- ( ph -> E e. Field ) $.
     rhmextfinroots.d $e |- ( ph -> D e. Field ) $.
     rhmextfinroots.u $e |- ( ph -> U e. ( SubDRing ` E ) ) $.
@@ -557697,8 +556445,8 @@ $)
       ( `' ( ( eval1 ` E ) ` M ) " { ( 0g ` E ) } ) ) $.
     $( An embedding extends to the field generated by a finite set of roots of
        a monic polynomial over its domain when the transported polynomial
-       splits in the target field.  (Contributed by Beckett Kaplinski,
-       1-Dec-2026.) $)
+       splits in the target field.  Proof prepared with AI assistance from
+       OpenAI Codex.  (Contributed by Beckett Kaplinski, 1-Dec-2026.) $)
     rhmextfinroots $p |- ( ph -> E. f e.
       ( ( E |`s ( E fldGen ( U u. S ) ) ) RingHom D ) ( f |` U ) = H ) $=
       ( cfv wcel adantr vy vz vg vx flddrngd cbs ce1 c0g wceq ccnv csn cima wss
@@ -557728,10 +556476,8 @@ $)
 
 
   ${
-    $d a i k p q r t w x y $.  $d A a i k p q r t w x y $.
-    $d D a i k p q r t w x y $.  $d E a i k p q r t w x y $.
-    $d H a i k p q r t w x y $.  $d N a i k p q r t w x y $.
-    $d U a i k p q r t w x y $.  $d a i k p ph q r t w x y $.
+    $d A k p r $.  $d D k r $.  $d E k p r $.  $d H k p r $.  $d N p r $.
+    $d U k p r $.  $d ph r $.
     rhmextadjoinrad.e $e |- ( ph -> E e. Field ) $.
     rhmextadjoinrad.d $e |- ( ph -> D e. Field ) $.
     rhmextadjoinrad.u $e |- ( ph -> U e. ( SubDRing ` E ) ) $.
@@ -557746,8 +556492,9 @@ $)
           ( H ` ( N ( .g ` ( mulGrp ` E ) ) A ) ) ) )
         e. ( Split1p ` D ) ) $.
     $( An embedding extends across a radical adjunction when the power binomial
-       for the image of the radicand splits in the target field.  (Contributed
-       by Beckett Kaplinski, 1-Dec-2026.) $)
+       for the image of the radicand splits in the target field.  Proof
+       prepared with AI assistance from OpenAI Codex.  (Contributed by Beckett
+       Kaplinski, 1-Dec-2026.) $)
     rhmextadjoinrad $p |- ( ph -> E. k e.
       ( ( E |`s ( E fldGen ( U u. { A } ) ) ) RingHom D )
       ( k |` U ) = H ) $=
@@ -557775,10 +556522,10 @@ $)
   $}
 
   ${
-    $d A f g j p q r w x z $.  $d H f g j p q r w x z $.
-    $d K f g j p q r w x z $.  $d P f g j p q r w x z $.
-    $d R f g j p q r w x z $.  $d T f g j p q r w x z $.
-    $d U f g j p q r w x z $.  $d f g j p ph q r w x z $.
+    $d A g $.  $d A w $.  $d A x $.  $d H g $.  $d H w $.  $d H x $.  $d H z $.
+    $d P w $.  $d P x $.  $d P z $.  $d R g $.  $d R p $.  $d R r $.  $d R w $.
+    $d R x $.  $d T z $.  $d U g $.  $d U w $.  $d U x $.  $d ph w x $.
+    $d g w $.  $d r w x $.
     rhmextadjoinbasespl1p.t $e |- T = ( Base ` K ) $.
     rhmextadjoinbasespl1p.e $e |- ( ph -> R /FinExt K ) $.
     rhmextadjoinbasespl1p.u $e |- ( ph -> U e. ( SubDRing ` R ) ) $.
@@ -557792,7 +556539,8 @@ $)
     rhmextadjoinbasespl1p.p $e |- ( ph -> P e. ( Split1p ` R ) ) $.
     $( A base-fixing embedding into a finite extension extends across the
        adjunction of a root of a polynomial over the base that splits in the
-       ambient field.  (Contributed by Beckett Kaplinski, 29-Nov-2026.) $)
+       ambient field.  Proof prepared with AI assistance from OpenAI Codex.
+       (Contributed by Beckett Kaplinski, 29-Nov-2026.) $)
     rhmextadjoinbasespl1p $p |- ( ph -> E. g e.
       ( ( R |`s ( R fldGen ( U u. { A } ) ) ) RingHom R ) ( g |` U ) = H ) $=
       ( vw vr vx vp cpl1 cfv cmgp cv cgsu co wceq cres csn cun cfldgen crh wrex
@@ -557813,9 +556561,12 @@ $)
   $}
 
   ${
-    $d A a f g h k x y z $.  $d H a f g h k x y z $.  $d K a f g h k x y z $.
-    $d P a f g h k x y z $.  $d R a f g h k x y z $.  $d S a f g h k x y z $.
-    $d T a f g h k x y z $.  $d U a f g h k x y z $.  $d a f g h k ph x y z $.
+    $d H a $.  $d H f $.  $d H g $.  $d H k $.  $d H y $.  $d H z $.  $d K z $.
+    $d P z $.  $d R a $.  $d R f $.  $d R g $.  $d R k $.  $d R y $.  $d R z $.
+    $d S a $.  $d S f $.  $d S g $.  $d S y $.  $d S z $.  $d T f k z $.
+    $d U a $.  $d U f $.  $d U g $.  $d U k $.  $d U y $.  $d U z $.
+    $d ph a $.  $d ph f $.  $d ph g $.  $d ph y $.  $d ph z $.  $d a f g y $.
+    $d a z $.  $d y z $.
     rhmextfinrootex.a $e |- A = ( ( subringAlg ` R ) ` T ) $.
     rhmextfinrootex.t $e |- T = ( Base ` K ) $.
     rhmextfinrootex.e $e |- ( ph -> R /FinExt K ) $.
@@ -557836,7 +556587,8 @@ $)
     $( A base-fixing embedding of an intermediate field into a finite extension
        extends to an automorphism if the extension is generated over that
        intermediate field by finitely many roots of split polynomials over the
-       base.  (Contributed by Beckett Kaplinski, 29-Nov-2026.) $)
+       base.  Proof prepared with AI assistance from OpenAI Codex.
+       (Contributed by Beckett Kaplinski, 29-Nov-2026.) $)
     rhmextfinrootex $p |- ( ph -> E. f e. ( R RingIso R )
       ( ( f |` U ) = H /\ A. z e. T ( f ` z ) = z ) ) $=
       ( vk vy vg cv cres wceq cfv wral wa crs co wrex crh cfldgen cress cfldext
@@ -557871,85 +556623,13 @@ $)
       UKUXANWCYCXKYDUXAUUBUUEUXIUXJWTYEYGYQUUFUFIYRUXDYHYI $.
   $}
 
-  ${
-    $d A a b d f g h j k p q v w x y z $.
-    $d C a b d f g h j k p q v w x y z $.
-    $d D a b d f g h j k p q v w x y z $.
-    $d H a b d f g h j k p q v w x y z $.
-    $d K a b d f g h j k p q v w x y z $.
-    $d P a b d f g h j k p q v w x y z $.
-    $d R a b d f g h j k p q v w x y z $.
-    $d S a b d f g h j k p q v w x y z $.
-    $d T a b d f g h j k p q v w x y z $.
-    $d U a b d f g h j k p q v w x y z $.
-    $d a b d f g h j k p ph q v w x y z $.
-    rhmextfinspl1pfo.a $e |- A = ( ( subringAlg ` R ) ` T ) $.
-    rhmextfinspl1pfo.t $e |- T = ( Base ` K ) $.
-    rhmextfinspl1pfo.c $e |- C = { g e. ( R RingIso R ) |
-      A. z e. T ( g ` z ) = z } $.
-    rhmextfinspl1pfo.d $e |- D = { g e. ( ( R |`s U ) RingIso ( R |`s U ) ) |
-      A. z e. T ( g ` z ) = z } $.
-    rhmextfinspl1pfo.h $e |- H = ( f e. C |-> ( f |` U ) ) $.
-    rhmextfinspl1pfo.e $e |- ( ph -> R /FinExt K ) $.
-    rhmextfinspl1pfo.s $e |- ( ph -> T C_ U ) $.
-    rhmextfinspl1pfo.r $e |- ( ph -> U e. ( SubDRing ` R ) ) $.
-    rhmextfinspl1pfo.m $e |- ( ph -> H : C --> D ) $.
-    rhmextfinspl1pfo.n $e |- ( ph -> S e. Fin ) $.
-    rhmextfinspl1pfo.b $e |- ( ph -> S C_ ( Base ` R ) ) $.
-    rhmextfinspl1pfo.f $e |- ( ph ->
-      ( R fldGen ( U u. S ) ) = ( Base ` R ) ) $.
-    rhmextfinspl1pfo.z $e |- ( ( ph /\ a e. S ) ->
-      ( ( ( eval1 ` R ) ` ( P ` a ) ) ` a ) = ( 0g ` R ) ) $.
-    rhmextfinspl1pfo.k $e |- ( ( ph /\ a e. S ) ->
-      ran ( coe1 ` ( P ` a ) ) C_ T ) $.
-    rhmextfinspl1pfo.p $e |- ( ( ph /\ a e. S ) ->
-      ( P ` a ) e. ( Split1p ` R ) ) $.
-    $( Restricting automorphisms of a finite extension to an intermediate field
-       is surjective if the extension is generated over that field by finitely
-       many roots of split polynomials over the base.  (Contributed by Beckett
-       Kaplinski, 29-Nov-2026.) $)
-    rhmextfinspl1pfo $p |- ( ph -> H : C -onto-> D ) $=
-      ( vd vy cv wcel wa cres wceq cun cfldgen co cress crh wrex cfield cfldext
-      cdr wbr finextfldext fldextfld1 syl id flddrngd adantr csdrg cfv crs wral
-      simpr fveq1d eqeq1d ralbidv elrab2 simpld rimrhm csubrg crn wss sdrgsubrg
-      sylib wb cbs eqid rhmf frnd subrgbas sseqtrrd resrhm2b syl2anc mpbird cfn
-      csn cfinext simpl simpll subrgss simplr sstrd unssd fldgensdrg fldgenssid
-      wf ssun1 a1i simprl sseldd fvresd simprr wi simprd eqtrd eqtr3d ralrimiva
-      rsp mpd ce1 cco1 cspl1p rhmextadjoinbasespl1p snssd fldgenun unass oveq2d
-      c0g jca oveq1d rexeqdv mpbid rhmextfingen cvv eqcomd eqimss elexd ressid2
-      ovex syl3anc finextrestabfo ) ABCDEGIJKLMNUKPQRSTUAUBUDAUKUMZEUNZUOZKUMZJ
-      UPZUUGUQZKGGJHURZUSUTZVAUTZGVBUTZVCUULKGGVBUTZVCUUIULOHJKLGUUGAGVFUNZUUHA
-      GVDUNZUURAGNVEVGUUSAGNUAVHGNVIVJZUUSGUUSVKVLVJZVMAJGVNVOUNZUUHUCVMUUIUUGG
-      JVAUTZGVBUTUNZUUGUVCUVCVBUTUNZUUIUUGUVCUVCVPUTZUNZUVEUUIUVGBUMZUUGVOZUVHU
-      QZBIVQZUUIUUHUVGUVKUOAUUHVRUVHLUMZVOZUVHUQZBIVQUVKLUUGUVFEUVLUUGUQZUVNUVJ
-      BIUVOUVMUVIUVHUVOUVHUVLUUGUVOVKVSVTWASWBWIZWCUVCUVCUUGWDVJZUUIJGWEVOUNZUU
-      GWFZJWGUVDUVEWJAUVRUUHAUVBUVRUCJGWHVJZVMUUIUVSUVCWKVOZJUUIUWAUWAUUGUUIUVE
-      UWAUWAUUGXKUVQUWAUWAUVCUVCUUGUWAWLZUWBWMVJWNAJUWAUQZUUHAUVRUWCUVTJGUVCUVC
-      WLZWOVJVMWPUVCGUVCUUGJUWDWQWRWSAHGWKVOZWGZUUHUFVMAHWTUNUUHUEVMUUIULUMZHWG
-      ZUOZOUMZHUNZUOZUUJGGJUWGURZUSUTZVAUTGVBUTUNZUULUOZUOZUVLUWNUPUUJUQZLGGUWN
-      UWJXAZURUSUTZVAUTZGVBUTZVCUWRLGGJUWGUWSURURZUSUTZVAUTZGVBUTZVCUWQBUWJUWJF
-      VOZGIUWNLUUJNQUWQAGNXBVGUWQUUIAUWQUWLUUIUWLUWPXCZUUIUWHUWKXDVJZAUUHXCVJZU
-      AVJUWQUWEUWMGUWEWLZUWQAUURUXJUVAVJZUWQJUWGUWEUWQUVRJUWEWGUWQAUVRUXJUVTVJJ
-      UWEGUXKXEVJUWQUWGHUWEUWQUWLUWHUXHUUIUWHUWKXFVJUWQAUWFUXJUFVJZXGXHZXIUWQIJ
-      UWNUWQAIJWGZUXJUBVJZUWQJUWMUWNJUWMWGUWQJUWGXLXMUWQUWEUWMGUXKUXLUXNXJXGXGU
-      WLUWOUULXNUWQUVHUUJVOZUVHUQBIUWQUVHIUNZUOZUVHUUKVOZUXQUVHUXSUVHJUUJUXSIJU
-      VHUWQUXOUXRUXPVMUWQUXRVRZXOXPUXSUXTUVIUVHUXSUVHUUKUUGUWQUULUXRUWLUWOUULXQ
-      VMVSUXSUXRUVJUYAUXSUVKUXRUVJXRUWQUVKUXRUWQUUIUVKUXIUUIUVGUVKUVPXSVJVMUVJB
-      IYCVJYDXTYAYBUWQHUWEUWJUXMUWQUWLUWKUXHUWIUWKVRVJZXOZUWQAUWKUOZUWJUXGGYEVO
-      VOVOGYMVOUQUWQAUWKUXJUYBYNZUHVJUWQUYDUXGYFVOWFIWGUYEUIVJUWQUYDUXGGYGVOUNU
-      YEUJVJYHUWQUWRLUXBUXFUWQUXAUXEGVBUWQUWTUXDGVAUWQUWTGUWMUWSURZUSUTUXDUWQUW
-      MUWSGUXLUXNUWQUWJUWEUYCYIYJUWQUYFUXCGUSUYFUXCUQUWQJUWGUWSYKXMYLXTYLYOYPYQ
-      YRUUIUULKUUPUUQAUUPUUQUQUUHAUUOGGVBAUWEUUNWGZGYSUNUUNYSUNZUUOGUQAUWEUUNUQ
-      UYGAUUNUWEUGYTUWEUUNUUAVJAGVDUUTUUBUYHAGUUMUSUUDXMUUNUWEUUOGYSYSUUOWLUXKU
-      UCUUEYOVMYPYQUUF $.
-  $}
-
 
   ${
-    $d R p w $.  $d p ph w $.
+    $d R p w $.
     spl1p1.1 $e |- ( ph -> R e. Ring ) $.
-    $( The unit polynomial is the empty product of monic linear factors.
-       (Contributed by Beckett Kaplinski, 29-Nov-2026.) $)
+    $( The unit polynomial is the empty product of monic linear factors.  Proof
+       prepared with AI assistance from OpenAI Codex.  (Contributed by Beckett
+       Kaplinski, 29-Nov-2026.) $)
     spl1p1 $p |- ( ph -> ( 1r ` ( Poly1 ` R ) ) e. ( Split1p ` R ) ) $=
       ( vw vp cpl1 cfv cur cspl1p wcel cmgp cv cgsu co wceq cdg1 c1 c0 a1i eqid
       cmn1 crab cword wrex id oveq2d eqeq2d wrd0 ringidval eqcomi rspcedvdw crg
@@ -557959,13 +556639,15 @@ $)
   $}
 
   ${
-    $d F p v w $.  $d L p v w $.  $d R p v w x $.  $d p ph v w x $.
+    $d F v w $.  $d L p v w $.  $d R p $.  $d R v $.  $d R w $.  $d R x $.
+    $d ph w $.  $d p x $.
     spl1pmul1.r $e |- ( ph -> R e. Ring ) $.
     spl1pmul1.f $e |- ( ph -> F e. ( Split1p ` R ) ) $.
     spl1pmul1.l $e |- ( ph -> L e. ( Monic1p ` R ) ) $.
     spl1pmul1.d $e |- ( ph -> ( ( deg1 ` R ) ` L ) = 1 ) $.
     $( Appending a monic linear factor to a split product preserves splitting.
-       (Contributed by Beckett Kaplinski, 29-Nov-2026.) $)
+       Proof prepared with AI assistance from OpenAI Codex.  (Contributed by
+       Beckett Kaplinski, 29-Nov-2026.) $)
     spl1pmul1 $p |- ( ph -> ( F ( .r ` ( Poly1 ` R ) ) L )
       e. ( Split1p ` R ) ) $=
       ( vw vp vv cfv cv cgsu co wceq wcel c1 eqid syl vx cpl1 cmgp cmulr cspl1p
@@ -557987,14 +556669,13 @@ $)
   $}
 
   ${
-    $d p r v w x $.  $d F p r v w x $.  $d G p r v w x $.  $d R p r v w x $.
-    $d p ph r v w x $.
+    $d F r w x $.  $d G r w x $.  $d R p r w x $.  $d ph w x $.
     spl1pmul.r $e |- ( ph -> R e. Ring ) $.
     spl1pmul.f $e |- ( ph -> F e. ( Split1p ` R ) ) $.
     spl1pmul.g $e |- ( ph -> G e. ( Split1p ` R ) ) $.
     $( A product of split polynomials splits by concatenating their words of
-       monic linear factors.  (Contributed by Beckett Kaplinski,
-       29-Nov-2026.) $)
+       monic linear factors.  Proof prepared with AI assistance from OpenAI
+       Codex.  (Contributed by Beckett Kaplinski, 29-Nov-2026.) $)
     spl1pmul $p |- ( ph -> ( F ( .r ` ( Poly1 ` R ) ) G )
       e. ( Split1p ` R ) ) $=
       ( vr vp vw vx cfv co wcel cv cgsu wceq wa adantr eqid cpl1 cspl1p cmgp c1
@@ -558013,10 +556694,12 @@ $)
   $}
 
   ${
-    $d R p r w x y u v t m $.  $d p ph r w x y u v t m $.
+    $d R p $.  $d R w $.  $d R x $.  $d R y $.  $d ph w $.  $d ph x $.
+    $d ph y $.  $d p w $.  $d w x $.  $d x y $.
     spl1psubm.r $e |- ( ph -> R e. Ring ) $.
-    $( The split polynomials form a submonoid under multiplication.
-       (Contributed by Beckett Kaplinski, 29-Nov-2026.) $)
+    $( The split polynomials form a submonoid under multiplication.  Proof
+       prepared with AI assistance from OpenAI Codex.  (Contributed by Beckett
+       Kaplinski, 29-Nov-2026.) $)
     spl1psubm $p |- ( ph -> ( Split1p ` R )
       e. ( SubMnd ` ( mulGrp ` ( Poly1 ` R ) ) ) ) $=
       ( vx vy vw vp cfv wcel wss cv co wral wa wceq cword crg adantr eqid syl
@@ -558038,18 +556721,20 @@ $)
     spl1pcl.r $e |- ( ph -> R e. Ring ) $.
     spl1pcl.f $e |- ( ph -> F e. ( Split1p ` R ) ) $.
     $( A split polynomial belongs to the base set of the polynomial ring.
-       (Contributed by Beckett Kaplinski, 30-Nov-2026.) $)
+       Proof prepared with AI assistance from OpenAI Codex.  (Contributed by
+       Beckett Kaplinski, 30-Nov-2026.) $)
     spl1pcl $p |- ( ph -> F e. ( Base ` ( Poly1 ` R ) ) ) $=
       ( cspl1p cfv cpl1 cbs cmgp csubmnd wss spl1psubm mgpbas submss syl sseldd
       wcel eqid ) ABFGZBHGZIGZCATUAJGZKGRTUBLABDMUBTUCUBUAUCUCSUBSNOPEQ $.
   $}
 
   ${
-    $d p r w $.  $d F p r w $.  $d R p r w $.  $d p ph r w $.
+    $d F w $.  $d R p w $.  $d ph w $.
     spl1pmon.r $e |- ( ph -> R e. NzRing ) $.
     spl1pmon.f $e |- ( ph -> F e. ( Split1p ` R ) ) $.
-    $( A split polynomial over a nonzero ring is monic.  (Contributed by
-       Beckett Kaplinski, 30-Nov-2026.) $)
+    $( A split polynomial over a nonzero ring is monic.  Proof prepared with AI
+       assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
+       30-Nov-2026.) $)
     spl1pmon $p |- ( ph -> F e. ( Monic1p ` R ) ) $=
       ( vw vp cpl1 cfv cmgp cv cgsu wceq wcel cword cnzr wa eqid syl wss cspl1p
       co cmn1 cdg1 crab wrex elexd isspl1p mpbid simprr mon1psubm adantr simprl
@@ -558066,7 +556751,8 @@ $)
     ply1monicdeg0.m $e |- ( ph -> F e. ( Monic1p ` R ) ) $.
     ply1monicdeg0.0 $e |- ( ph -> ( ( deg1 ` R ) ` F ) = 0 ) $.
     $( A monic univariate polynomial of degree zero is the unit polynomial.
-       (Contributed by Beckett Kaplinski, 29-Nov-2026.) $)
+       Proof prepared with AI assistance from OpenAI Codex.  (Contributed by
+       Beckett Kaplinski, 29-Nov-2026.) $)
     ply1monicdeg0 $p |- ( ph -> F = ( 1r ` ( Poly1 ` R ) ) ) $=
       ( cc0 cco1 cfv cpl1 cascl cur cle wbr wceq wcel eqid syl fveq2d eqtrd a1i
       cdg1 0le0 breq1d mpbird crg cbs wb mon1pcl deg1le0 syl2anc mpbid mon1pldg
@@ -558077,15 +556763,16 @@ $)
   $}
 
   ${
-    $d F q $.  $d R q $.  $d A q $.  $d ph q $.
+    $d A q $.  $d F q $.  $d R q $.  $d ph q $.
     ply1moniclin.r $e |- ( ph -> R e. Field ) $.
     ply1moniclin.m $e |- ( ph -> F e. ( Monic1p ` R ) ) $.
     ply1moniclin.d $e |- ( ph -> ( ( deg1 ` R ) ` F ) = 1 ) $.
     ply1moniclin.a $e |- ( ph -> A e. ( Base ` R ) ) $.
     ply1moniclin.z $e |- ( ph ->
       ( ( ( eval1 ` R ) ` F ) ` A ) = ( 0g ` R ) ) $.
-    $( A monic linear polynomial with root ` A ` is ` X - A ` .  (Contributed
-       by Beckett Kaplinski, 29-Nov-2026.) $)
+    $( A monic linear polynomial with root ` A ` is ` X - A ` .  Proof prepared
+       with AI assistance from OpenAI Codex.  (Contributed by Beckett
+       Kaplinski, 29-Nov-2026.) $)
     ply1moniclin $p |- ( ph -> F = ( ( var1 ` R )
       ( -g ` ( Poly1 ` R ) ) ( ( algSc ` ( Poly1 ` R ) ) ` A ) ) ) $=
       ( vq cfv co wceq clt wbr wcel eqid mon1pcl syl c1 cv cv1 cpl1 cascl cmulr
@@ -558106,15 +556793,14 @@ $)
   $}
 
   ${
-    $d A q $.  $d F q $.  $d R q $.  $d ph q $.
     ply1moniclinval.a $e |- A = ( ( ( invg ` R ) `
       ( ( coe1 ` F ) ` 0 ) ) ( /r ` R ) ( ( coe1 ` F ) ` 1 ) ) $.
     ply1moniclinval.r $e |- ( ph -> R e. Field ) $.
     ply1moniclinval.m $e |- ( ph -> F e. ( Monic1p ` R ) ) $.
     ply1moniclinval.d $e |- ( ph -> ( ( deg1 ` R ) ` F ) = 1 ) $.
     $( A monic linear polynomial can be written as its indeterminate minus the
-       scalar polynomial for its root.  (Contributed by Beckett Kaplinski,
-       29-Nov-2026.) $)
+       scalar polynomial for its root.  Proof prepared with AI assistance from
+       OpenAI Codex.  (Contributed by Beckett Kaplinski, 29-Nov-2026.) $)
     ply1moniclinval $p |- ( ph -> ( A e. ( Base ` R ) /\ F =
       ( ( var1 ` R ) ( -g ` ( Poly1 ` R ) )
         ( ( algSc ` ( Poly1 ` R ) ) ` A ) ) ) ) $=
@@ -558130,8 +556816,8 @@ $)
   $}
 
   ${
-    $d F i j p q x $.  $d I i j p q x $.  $d R i j p q x $.  $d W i j p q x $.
-    $d Z i p q x $.  $d i j p ph q x $.
+    $d I j x $.  $d R j $.  $d R p $.  $d R x $.  $d W j $.  $d W p $.
+    $d W x $.  $d ph x $.  $d p x $.
     spl1pwordroots.i $e |- I = ( 0 ..^ ( # ` W ) ) $.
     spl1pwordroots.z $e |- Z = ( j e. I |->
       ( ( ( invg ` R ) ` ( ( coe1 ` ( W ` j ) ) ` 0 ) )
@@ -558141,8 +556827,9 @@ $)
     spl1pwordroots.w $e |- ( ph -> W e. Word { p e. ( Monic1p ` R ) |
       ( ( deg1 ` R ) ` p ) = 1 } ) $.
     $( A finite word of monic linear factors gives a finite family of roots and
-       a product of the corresponding canonical linear polynomials.
-       (Contributed by Beckett Kaplinski, 29-Nov-2026.) $)
+       a product of the corresponding canonical linear polynomials.  Proof
+       prepared with AI assistance from OpenAI Codex.  (Contributed by Beckett
+       Kaplinski, 29-Nov-2026.) $)
     spl1pwordroots $p |- ( ph -> ( I e. Fin /\ Z : I --> ( Base ` R )
       /\ F = ( ( mulGrp ` ( Poly1 ` R ) ) gsum ( x e. I |->
         ( ( var1 ` R ) ( -g ` ( Poly1 ` R ) )
@@ -558165,14 +556852,16 @@ $)
   $}
 
   ${
-    $d F i j p q w x z $.  $d I i j p q w x z $.  $d R i j p q w x z $.
-    $d i j p ph q w x z $.
+    $d F w z $.  $d I w x z $.  $d R j $.  $d R p $.  $d R q $.  $d R w $.
+    $d R x $.  $d R z $.  $d ph w x $.  $d j w x z $.  $d p q w $.  $d p x $.
+    $d q x $.
     spl1pdegprod.i $e |- I = ( 0 ..^ ( ( deg1 ` R ) ` F ) ) $.
     spl1pdegprod.r $e |- ( ph -> R e. Field ) $.
     spl1pdegprod.f $e |- ( ph -> F e. ( Split1p ` R ) ) $.
     $( A split monic polynomial is a product of monic linear factors indexed by
        an interval of size equal to its degree.  The indexing allows repeated
-       roots.  (Contributed by Beckett Kaplinski, 3-Dec-2026.) $)
+       roots.  Proof prepared with AI assistance from OpenAI Codex.
+       (Contributed by Beckett Kaplinski, 3-Dec-2026.) $)
     spl1pdegprod $p |- ( ph -> E. z e. _V
       ( z : I --> ( Base ` R )
       /\ F = ( ( mulGrp ` ( Poly1 ` R ) ) gsum ( x e. I |->
@@ -558203,38 +556892,36 @@ $)
   $}
 
   ${
-    $d A n y x $.  $d R n y x $.  $d n ph y x $.
-    coe1repr.r $e |- ( ph -> R e. Ring ) $.
+    $d A y $.  $d n y $.
     coe1repr.a $e |- ( ph -> A : NN0 --> ( Base ` R ) ) $.
     coe1repr.s $e |- ( ph -> A finSupp ( 0g ` R ) ) $.
     $( A finitely supported coefficient sequence determines a univariate
        polynomial.  The polynomial is obtained by reindexing the sequence by
-       the one-variable exponent maps.  (Contributed by Beckett Kaplinski,
-       3-Dec-2026.) $)
+       the one-variable exponent maps.  Proof prepared with AI assistance from
+       OpenAI Codex.  (Contributed by Beckett Kaplinski, 3-Dec-2026.) $)
     coe1repr $p |- ( ph ->
       ( ( A o. `' ( n e. NN0 |-> ( 1o X. { n } ) ) )
         e. ( Base ` ( Poly1 ` R ) )
       /\ ( coe1 ` ( A o. `' ( n e. NN0 |-> ( 1o X. { n } ) ) ) ) = A ) ) $=
-      ( vy cn0 c1o ccom cfv cbs wcel wceq co eqid ax-mp a1i cvv cv csn cxp cmpt
-      ccnv cpl1 cco1 cmpl cmps c0g cfsupp wa cmap wf wf1o df1o2 nn0ex mapsnf1o3
+      ( vy cn0 c1o ccom cfv cbs wcel wceq co cmap eqid ax-mp a1i cvv cv csn cxp
+      cmpt ccnv cpl1 cco1 cmpl cmps c0g cfsupp wa wf wf1o df1o2 nn0ex mapsnf1o3
       wbr c0 0ex f1ocnv f1of fcod wb fvex ovex elmapg mp2an sylibr cps1 psr1bas
       psr1bas2 eqtr3i eleqtrrd wf1 f1of1 fex syl2anc fsuppco jca mpbird ply1bas
       mplelbas coe1fval2 syl sneqd xpeq2d cbvmptv coeq2i eqtr4d coass f1ococnv1
-      id cid cres fcoi1 eqtrid 3eqtrd ) ABDIJDUAZUBZUCZUDZUEZKZCUFLZMLZNZXEUGLZ
-      BOAXEJCUHPZMLZXGAXEXKNZXEJCUIPZMLZNZXECUJLZUKUSZULZAXOXQAXECMLZIJUMPZUMPZ
-      XNAXTXSXEUNZXEYANZAXTIXSBXDFXTIXDUNZAXTIXDUOZYDIXTXCUOZYEDIJXCUTUPUQVAXCQ
-      URZIXTXCVBRZXTIXDVCRSVDXSTNXTTNYCYBVECMVFIJUMVGXSXTXETTVHVIVJXNYAOACVKLZM
-      LZXNYAYJCYIXMYIQZYJQZXMQZVMYJCYIXSYKYLXSQVLVNSVOABXDTTXTIXPGXTIXDVPZAYEYN
-      YHXTIXDVQRSXPTNACUJVFSAIXSBUNZITNZBTNFYPAUQSIXSTBVRVSVTWAXLXRVEAXNXJCXMXK
-      JXEXPXJQYMXNQXPQXKQWDSWBXGXKOAXFCXGXFQZXGQZWCSVOZAXIXEXCKZBXDXCKZKZBAXIXE
-      HIJHUAZUBZUCZUDZKZYTAXHXIUUGOYSHXIXGXFCXEUUFXIQYRYQUUFQWEWFYTUUGOAXCUUFXE
-      DHIXBUUEWTUUCOZXAUUDJUUHWTUUCUUHWNWGWHWIWJSWKYTUUBOABXDXCWLSAUUBBWOIWPZKZ
-      BUUAUUIBYFUUAUUIOYGIXTXCWMRWJAYOUUJBOFIXSBWQWFWRWSWA $.
+      id cid cres fcoi1 eqtrid 3eqtrd ) ABDHIDUAZUBZUCZUDZUEZJZCUFKZLKZMZXDUGKZ
+      BNAXDICUHOZLKZXFAXDXJMZXDICUIOZLKZMZXDCUJKZUKURZULZAXNXPAXDCLKZHIPOZPOZXM
+      AXSXRXDUMZXDXTMZAXSHXRBXCEXSHXCUMZAXSHXCUNZYCHXSXBUNZYDDHIXBUSUOUPUTXBQUQ
+      ZHXSXBVARZXSHXCVBRSVCXRTMXSTMYBYAVDCLVEHIPVFXRXSXDTTVGVHVIXMXTNACVJKZLKZX
+      MXTYICYHXLYHQZYIQZXLQZVLYICYHXRYJYKXRQVKVMSVNABXCTTXSHXOFXSHXCVOZAYDYMYGX
+      SHXCVPRSXOTMACUJVESAHXRBUMZHTMZBTMEYOAUPSHXRTBVQVRVSVTXKXQVDAXMXICXLXJIXD
+      XOXIQYLXMQXOQXJQWCSWAXFXJNAXECXFXEQZXFQZWBSVNZAXHXDXBJZBXCXBJZJZBAXHXDGHI
+      GUAZUBZUCZUDZJZYSAXGXHUUFNYRGXHXFXECXDUUEXHQYQYPUUEQWDWEYSUUFNAXBUUEXDDGH
+      XAUUDWSUUBNZWTUUCIUUGWSUUBUUGWMWFWGWHWISWJYSUUANABXCXBWKSAUUABWNHWOZJZBYT
+      UUHBYEYTUUHNYFHXSXBWLRWIAYNUUIBNEHXRBWPWEWQWRVT $.
   $}
 
   ${
-    $d i n x y ph $.  $d A i n x y $.  $d N i n x y $.  $d R i n x y $.
-    $d C i n x $.  $d F i x y $.
+    $d A x y $.  $d F x $.  $d N x y $.  $d R x y $.  $d ph x y $.
     mon1pfromcoef.c $e |- C = ( y e. NN0 |->
       if ( y e. ( 0 ... N ) , if ( y = N , ( 1r ` R ) , ( A ` y ) ) ,
         ( 0g ` R ) ) ) $.
@@ -558245,13 +556932,14 @@ $)
     mon1pfromcoef.a $e |- ( ph -> A : ( 0 ..^ N ) --> ( Base ` R ) ) $.
     $( An arbitrary coefficient tuple defines a monic polynomial of the
        prescribed degree.  The tuple supplies the coefficients below the
-       leading coefficient.  (Contributed by Beckett Kaplinski, 3-Dec-2026.) $)
+       leading coefficient.  Proof prepared with AI assistance from OpenAI
+       Codex.  (Contributed by Beckett Kaplinski, 3-Dec-2026.) $)
     mon1pfromcoef $p |- ( ph ->
       ( F e. ( Monic1p ` R ) /\ ( ( deg1 ` R ) ` F ) = N
       /\ ( ( coe1 ` F ) |` ( 0 ..^ N ) ) = A ) ) $=
       ( cfv wcel wceq cn0 a1i adantr eqtrd vx cmn1 cdg1 cco1 cc0 cfzo cres cpl1
-      cbs c0g wne cur w3a c1o csn cxp cmpt ccnv ccom flddrngd drngringd cfz cif
-      co cv wa crg eqid ringidcl syl wn wf cz clt wbr simpr nn0zd neqned necomd
+      co cbs c0g wne cur w3a c1o cv csn cxp cmpt ccnv ccom cfz cif crg flddrngd
+      wa drngringd eqid ringidcl syl wn wf cz clt wbr simpr nn0zd neqned necomd
       elfznn0 wb cr nn0red elfzle2 leltne syl3anc mpbird 3jca elfzo0z ffvelcdmd
       cle ifclda adantlr ring0cl fmptd cvv nn0ex cfn fzfi elex fvex mptiffisupp
       coe1repr simpld eqeltrd cdr drngunz neneqd fveq2i simprd eqtrid fveq1d id
@@ -558259,49 +556947,49 @@ $)
       ifbid ifex ex mtod wi wral ltnle syl2anc mpbid iffalsed ralrimiva deg1leb
       cxr rexrd neeq1d wss ffnd deg1ge deg1xrcl xrletri3 mpbir2and coe1f fssres
       ismon1p fzo0ssnn0 fvresd simp1d fzossfz sseldd simp3d xrltne eqfnfvd ) AG
-      EUBNZOZGEUCNZNZHPZGUDNZUEHUFVDZUGZCPAUUQGEUHNZUINZOZGUVDUJNZUKZUUSUVANZEU
-      LNZPZUMZAUVFUVHUVKAGDFQUNFVEUOUPUQURUSZUVEGUVMPAJRAUVMUVEOZUVMUDNZDPZADEF
-      AEAEKUTZVAZABQBVEZUEHVBVDZOZUVSHPZUVJUVSCNZVCZEUJNZVCZEUINZDAUVSQOZVFZUWA
-      UWDUWEUWGAUWAUWDUWGOZUWHAUWAVFZUWBUVJUWCUWGUWKUVJUWGOZUWBAUWLUWAAEVGOZUWL
-      UVRUWGEUVJUWGVHZUVJVHZVIVJSSUWKUWBVKZVFZUVBUWGUVSCUWKUVBUWGCVLZUWPAUWRUWA
-      MSSUWQUVSUVBOZUWHHVMOZUVSHVNVOZUMZUWQUWHUWTUXAUWKUWHUWPUWKUWAUWHAUWAVPZUV
-      SHVTVJZSUWKUWTUWPAUWTUWAAHLVQSSUWQUXAHUVSUKZUWQUVSHUWQUVSHUWKUWPVPVRVSUWK
-      UXAUXEWAZUWPUWKUVSWBOHWBOZUVSHWKVOZUXFUWKUVSUXDWCAUXGUWAAHLWCZSUWKUWAUXHU
-      XCUVSUEHWDVJUVSHWEWFSWGWHUWSUXBWAUWQUVSHWIRWGWJWLZWMUWIUWEUWGOZUWAVKAUXKU
-      WHAUWMUXKUVRUWGEUWEUWNUWEVHZWNVJSSWLIWOABQUVTUWDWPDWPWPUWEIQWPOAWQRUVTWRO
-      AUEHWSRUWKUWJUWDWPOUXJUWDUWGWTVJUWEWPOAEUJXAZRXBXCZXDXEZAGUVGAGUVGPZUVJUW
-      EPZAUVJUWEAEXFOUVJUWEUKZUVQEUVJUWEUXLUWOXGVJZXHAUXPUXQAUXPVFZHUVANZUVJUWE
-      AUYAUVJPUXPAUYAHUVTOZHHPZUVJHCNZVCZUWEVCZUVJAUYAHDNUYFAHUVADAUVAUVODGUVMU
-      DJXIAUVNUVPUXNXJXKZXLABHUWFUYFQDWPIUWBUWFUWAUYEUWEVCUYFUWBUWAUWDUYEUWEUWE
-      UWBUWDUWBUVJUYDVCUYEUWBUWBUVJUVJUWCUYDUVJUVJPZUWBUWORUWBUVSHCUWBXMZXNXOUW
-      BUWBUYCUVJUYDUWBUVSHHUYIXPYDTUWEUWEPZUWBUXLRXOUWBUWAUYBUYEUWEUWBUVSHUVTUY
-      IXQYDTLUYFWPOAUYBUYEUWEUYCUVJUYDEULXAZHCXAYEUXMYERXRTAUYFUYEUVJAUYBUYEUWE
-      AHQOZUYBLUYLUYBHXSXTVJYAAUYCUVJUYDUYCAHVHRYATTZSUXTUYAHUVGUDNZNZUWEUXTUXP
-      UYAUYOPAUXPVPUXPHUVAUYNUXPGUVGUDUXPXMXNXLVJAUYOUWEPUXPAUVDEHUWEUVGUVDVHZU
-      VGVHZUXLUVRLYBSTYCYFYGVRAUVIUYAUVJAUUSHUVAAUUTUUSHWKVOZHUUSWKVOZAUYRHUAVE
-      ZVNVOZUYTUVANZUWEPZYHZUAQYIZAVUDUAQAUYTQOZVFZVUAVUCVUGVUAVFZVUBUYTUVTOZUY
-      THPZUVJUYTCNZVCZUWEVCZUWEVUGVUBVUMPVUAVUGVUBUYTDNZVUMVUGUYTUVADAUVADPZVUF
-      UYGSXLVUGBUYTUWFVUMQDWPIUVSUYTPZUWFUWAVULUWEVCVUMVUPUWAUWDVULUWEUWEVUPUWD
-      UWBUVJVUKVCVULVUPUWBUVJUVJUWCVUKUYHVUPUWORVUPUVSUYTCVUPXMZXNXOVUPUWBVUJUV
-      JVUKVUPUVSUYTHVUQXPYDTUYJVUPUXLRXOVUPUWAVUIVULUWEVUPUVSUYTUVTVUQXQYDTZAVU
-      FVPZVUMWPOZVUGVUIVULUWEVUJUVJVUKUYKUYTCXAYEUXMYEZRXRTSVUHVUIVULUWEVUHVUIU
-      YTHWKVOZVUHVUAVVBVKZVUGVUAVPVUHUXGUYTWBOZVUAVVCWAVUGUXGVUAAUXGVUFUXISSVUG
-      VVDVUAVUGUYTVUSWCSHUYTYJYKYLVUIVVBYHVUHUYTUEHWDRYGYMTYFYNAUVFHYPOZUYRVUEW
-      AUXOAHUXIYQZUAUVAUVEUURUVDEGHUWEUURVHZUYPUVEVHZUXLUVAVHZYOYKWGAUVFUYLUYAU
-      WEUKZUYSUXOLAVVJUXRUXSAUYAUVJUWEUYMYRWGUVAUVEUURUVDEGHUWEVVGUYPVVHUXLVVIU
-      UAWFAUUSYPOZVVEUUTUYRUYSVFWAAUVFVVKUXOUVEUURUVDEGVVGUYPVVHUUBVJVVFUUSHUUC
-      YKUUDZXNUYMTWHUUQUVLWAAUVEUURUVDEUVJGUUPUVGUYPVVHUYQVVGUUPVHUWOUUGRWGVVLA
-      UAUVBUVCCAUVBUWGUVCAQUWGUVAVLZUVBQYSZUVBUWGUVCVLAUVFVVMUXOUVAUVEUVDEGUWGV
-      VIVVHUYPUWNUUEVJVVNAHUUHRQUWGUVBUVAUUFYKYTAUVBUWGCMYTAUYTUVBOZVFZUYTUVCNV
-      UBVUKVVPUYTUVBUVAAVVOVPZUUIVVPVUBVUMVUKVVPVUBVUNVUMVVPUYTUVADAVUOVVOUYGSX
-      LVVPBUYTUWFVUMQDWPIVURVVPVUFUWTUYTHVNVOZVVPVVOVUFUWTVVRUMZVVQVVOVVSWAVVPU
-      YTHWIRYLZUUJZVUTVVPVVARXRTVVPVUMVULVUKVVPVUIVULUWEVVPUVBUVTUYTUVBUVTYSVVP
-      UEHUUKRVVQUULYAVVPVUJUVJVUKVVPUYTHVVPHUYTVVPUYTYPOVVEVVRHUYTUKVVPUYTVVPUY
-      TVWAWCYQAVVEVVOVVFSVVPVUFUWTVVRVVTUUMUYTHUUNWFVSXHYMTTTUUOWH $.
+      EUBNZOZGEUCNZNZHPZGUDNZUEHUFUIZUGZCPAUUQGEUHNZUJNZOZGUVDUKNZULZUUSUVANZEU
+      MNZPZUNZAUVFUVHUVKAGDFQUOFUPUQURUSUTVAZUVEGUVMPAJRAUVMUVEOZUVMUDNZDPZADEF
+      ABQBUPZUEHVBUIZOZUVQHPZUVJUVQCNZVCZEUKNZVCZEUJNZDAUVQQOZVFZUVSUWBUWCUWEAU
+      VSUWBUWEOZUWFAUVSVFZUVTUVJUWAUWEUWIUVJUWEOZUVTAUWJUVSAEVDOZUWJAEAEKVEZVGZ
+      UWEEUVJUWEVHZUVJVHZVIVJSSUWIUVTVKZVFZUVBUWEUVQCUWIUVBUWECVLZUWPAUWRUVSMSS
+      UWQUVQUVBOZUWFHVMOZUVQHVNVOZUNZUWQUWFUWTUXAUWIUWFUWPUWIUVSUWFAUVSVPZUVQHV
+      TVJZSUWIUWTUWPAUWTUVSAHLVQSSUWQUXAHUVQULZUWQUVQHUWQUVQHUWIUWPVPVRVSUWIUXA
+      UXEWAZUWPUWIUVQWBOHWBOZUVQHWKVOZUXFUWIUVQUXDWCAUXGUVSAHLWCZSUWIUVSUXHUXCU
+      VQUEHWDVJUVQHWEWFSWGWHUWSUXBWAUWQUVQHWIRWGWJWLZWMUWGUWCUWEOZUVSVKAUXKUWFA
+      UWKUXKUWMUWEEUWCUWNUWCVHZWNVJSSWLIWOABQUVRUWBWPDWPWPUWCIQWPOAWQRUVRWROAUE
+      HWSRUWIUWHUWBWPOUXJUWBUWEWTVJUWCWPOAEUKXAZRXBXCZXDXEZAGUVGAGUVGPZUVJUWCPZ
+      AUVJUWCAEXFOUVJUWCULZUWLEUVJUWCUXLUWOXGVJZXHAUXPUXQAUXPVFZHUVANZUVJUWCAUY
+      AUVJPUXPAUYAHUVROZHHPZUVJHCNZVCZUWCVCZUVJAUYAHDNUYFAHUVADAUVAUVODGUVMUDJX
+      IAUVNUVPUXNXJXKZXLABHUWDUYFQDWPIUVTUWDUVSUYEUWCVCUYFUVTUVSUWBUYEUWCUWCUVT
+      UWBUVTUVJUYDVCUYEUVTUVTUVJUVJUWAUYDUVJUVJPZUVTUWORUVTUVQHCUVTXMZXNXOUVTUV
+      TUYCUVJUYDUVTUVQHHUYIXPYDTUWCUWCPZUVTUXLRXOUVTUVSUYBUYEUWCUVTUVQHUVRUYIXQ
+      YDTLUYFWPOAUYBUYEUWCUYCUVJUYDEUMXAZHCXAYEUXMYERXRTAUYFUYEUVJAUYBUYEUWCAHQ
+      OZUYBLUYLUYBHXSXTVJYAAUYCUVJUYDUYCAHVHRYATTZSUXTUYAHUVGUDNZNZUWCUXTUXPUYA
+      UYOPAUXPVPUXPHUVAUYNUXPGUVGUDUXPXMXNXLVJAUYOUWCPUXPAUVDEHUWCUVGUVDVHZUVGV
+      HZUXLUWMLYBSTYCYFYGVRAUVIUYAUVJAUUSHUVAAUUTUUSHWKVOZHUUSWKVOZAUYRHUAUPZVN
+      VOZUYTUVANZUWCPZYHZUAQYIZAVUDUAQAUYTQOZVFZVUAVUCVUGVUAVFZVUBUYTUVROZUYTHP
+      ZUVJUYTCNZVCZUWCVCZUWCVUGVUBVUMPVUAVUGVUBUYTDNZVUMVUGUYTUVADAUVADPZVUFUYG
+      SXLVUGBUYTUWDVUMQDWPIUVQUYTPZUWDUVSVULUWCVCVUMVUPUVSUWBVULUWCUWCVUPUWBUVT
+      UVJVUKVCVULVUPUVTUVJUVJUWAVUKUYHVUPUWORVUPUVQUYTCVUPXMZXNXOVUPUVTVUJUVJVU
+      KVUPUVQUYTHVUQXPYDTUYJVUPUXLRXOVUPUVSVUIVULUWCVUPUVQUYTUVRVUQXQYDTZAVUFVP
+      ZVUMWPOZVUGVUIVULUWCVUJUVJVUKUYKUYTCXAYEUXMYEZRXRTSVUHVUIVULUWCVUHVUIUYTH
+      WKVOZVUHVUAVVBVKZVUGVUAVPVUHUXGUYTWBOZVUAVVCWAVUGUXGVUAAUXGVUFUXISSVUGVVD
+      VUAVUGUYTVUSWCSHUYTYJYKYLVUIVVBYHVUHUYTUEHWDRYGYMTYFYNAUVFHYPOZUYRVUEWAUX
+      OAHUXIYQZUAUVAUVEUURUVDEGHUWCUURVHZUYPUVEVHZUXLUVAVHZYOYKWGAUVFUYLUYAUWCU
+      LZUYSUXOLAVVJUXRUXSAUYAUVJUWCUYMYRWGUVAUVEUURUVDEGHUWCVVGUYPVVHUXLVVIUUAW
+      FAUUSYPOZVVEUUTUYRUYSVFWAAUVFVVKUXOUVEUURUVDEGVVGUYPVVHUUBVJVVFUUSHUUCYKU
+      UDZXNUYMTWHUUQUVLWAAUVEUURUVDEUVJGUUPUVGUYPVVHUYQVVGUUPVHUWOUUGRWGVVLAUAU
+      VBUVCCAUVBUWEUVCAQUWEUVAVLZUVBQYSZUVBUWEUVCVLAUVFVVMUXOUVAUVEUVDEGUWEVVIV
+      VHUYPUWNUUEVJVVNAHUUHRQUWEUVBUVAUUFYKYTAUVBUWECMYTAUYTUVBOZVFZUYTUVCNVUBV
+      UKVVPUYTUVBUVAAVVOVPZUUIVVPVUBVUMVUKVVPVUBVUNVUMVVPUYTUVADAVUOVVOUYGSXLVV
+      PBUYTUWDVUMQDWPIVURVVPVUFUWTUYTHVNVOZVVPVVOVUFUWTVVRUNZVVQVVOVVSWAVVPUYTH
+      WIRYLZUUJZVUTVVPVVARXRTVVPVUMVULVUKVVPVUIVULUWCVVPUVBUVRUYTUVBUVRYSVVPUEH
+      UUKRVVQUULYAVVPVUJUVJVUKVVPUYTHVVPHUYTVVPUYTYPOVVEVVRHUYTULVVPUYTVVPUYTVW
+      AWCYQAVVEVVOVVFSVVPVUFUWTVVRVVTUUMUYTHUUNWFVSXHYMTTTUUOWH $.
   $}
 
   ${
-    $d F x $.  $d I x $.  $d R x $.  $d Z x $.  $d ph x $.
+    $d I x $.  $d R x $.  $d ph x $.
     ply1linprodcl.f $e |- F = ( ( mulGrp ` ( Poly1 ` R ) ) gsum
       ( x e. I |-> ( ( var1 ` R ) ( -g ` ( Poly1 ` R ) )
         ( ( algSc ` ( Poly1 ` R ) ) ` ( Z ` x ) ) ) ) ) $.
@@ -558309,7 +556997,8 @@ $)
     ply1linprodcl.i $e |- ( ph -> I e. Fin ) $.
     ply1linprodcl.z $e |- ( ph -> Z : I --> ( Base ` R ) ) $.
     $( A finite product of monic linear factors is a univariate polynomial over
-       a commutative ring.  (Contributed by Beckett Kaplinski, 3-Dec-2026.) $)
+       a commutative ring.  Proof prepared with AI assistance from OpenAI
+       Codex.  (Contributed by Beckett Kaplinski, 3-Dec-2026.) $)
     ply1linprodcl $p |- ( ph -> F e. ( Base ` ( Poly1 ` R ) ) ) $=
       ( cfv co cbs eqid ccrg wcel syl crngringd adantr wf cpl1 cv1 cv cascl csg
       cmgp cmpt cgsu wceq a1i mgpbas ccmn ply1crng crngmgp wa cgrp ringgrpd crg
@@ -558322,8 +557011,8 @@ $)
   $}
 
   ${
-    $d p x ph $.  $d F p x $.  $d H p x $.  $d I p x $.  $d Q p x $.
-    $d R p x $.  $d S p x $.  $d V p x $.  $d Z p x $.
+    $d F p $.  $d H p x $.  $d I p x $.  $d R p x $.  $d S p $.  $d V p $.
+    $d ph p x $.
     ply1linprodmap.f $e |- F = ( ( mulGrp ` ( Poly1 ` R ) ) gsum
       ( x e. I |-> ( ( var1 ` R ) ( -g ` ( Poly1 ` R ) )
         ( ( algSc ` ( Poly1 ` R ) ) ` ( V ` x ) ) ) ) ) $.
@@ -558338,7 +557027,8 @@ $)
     ply1linprodmap.z $e |- ( ph -> ( H o. V ) = Z ) $.
     $( Applying a ring homomorphism to the roots of a finite product of monic
        linear factors transports the product and its coefficient sequence.
-       (Contributed by Beckett Kaplinski, 3-Dec-2026.) $)
+       Proof prepared with AI assistance from OpenAI Codex.  (Contributed by
+       Beckett Kaplinski, 3-Dec-2026.) $)
     ply1linprodmap $p |- ( ph -> ( ( H o. F ) = Q
       /\ ( H o. ( coe1 ` F ) ) = ( coe1 ` Q ) ) ) $=
       ( cfv co vp ccom wceq cco1 cpl1 cbs cmpt eqid crh ply1linprodcl rhmply1fv
@@ -558354,10 +557044,8 @@ $)
   $}
 
   ${
-    $d f h m p x y z ph $.  $d A f h m p x y z $.  $d F f h m p x y z $.
-    $d H f h m p x y z $.  $d I f h m p x y z $.  $d P f h m p x y z $.
-    $d Q f h m p x y z $.  $d R f h m p x y z $.  $d S f h m p x y z $.
-    $d V f h m p x y z $.  $d Z f h m p x y z $.
+    $d A h p x $.  $d F p $.  $d H h p x $.  $d I h p x $.  $d P h p x $.
+    $d S h p x $.  $d V h p x $.  $d Z h p x $.  $d ph h p x $.
     mpllinprodcoeval.p $e |- P = ( I mPoly R ) $.
     mpllinprodcoeval.a $e |- A = ( algSc ` P ) $.
     mpllinprodcoeval.v $e |- V = ( I mVar R ) $.
@@ -558374,8 +557062,9 @@ $)
     mpllinprodcoeval.z $e |- ( ph -> Z : I --> ( Base ` S ) ) $.
     $( Evaluating the independent roots of a generic root product gives the
        coefficients of the product with the prescribed roots.  The same
-       evaluation extends the scalar homomorphism.  (Contributed by Beckett
-       Kaplinski, 3-Dec-2026.) $)
+       evaluation extends the scalar homomorphism.  Proof prepared with AI
+       assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
+       3-Dec-2026.) $)
     mpllinprodcoeval $p |- ( ph -> E. h e. ( P RingHom S )
       ( ( h o. A ) = H /\ ( h o. V ) = Z
         /\ ( h o. ( coe1 ` F ) ) = ( coe1 ` Q ) ) ) $=
@@ -558398,9 +557087,9 @@ $)
   $}
 
   ${
-    $d b c h ph x z $.  $d A b c h x z $.  $d F b c h x z $.  $d H b c h x z $.
-    $d I b c h x z $.  $d P b c h x z $.  $d Q b c h x z $.  $d R b c h x z $.
-    $d S b c h x z $.  $d V b c h x z $.
+    $d A h x z $.  $d F z $.  $d H h x z $.  $d I b $.  $d I c $.  $d I h $.
+    $d I x $.  $d P h x z $.  $d Q c h x z $.  $d S b $.  $d S c $.  $d S h $.
+    $d S x $.  $d S z $.  $d V h x $.  $d ph c h x z $.  $d b c x z $.
     mpllinprodspleval.p $e |- P = ( I mPoly R ) $.
     mpllinprodspleval.a $e |- A = ( algSc ` P ) $.
     mpllinprodspleval.v $e |- V = ( I mVar R ) $.
@@ -558414,8 +557103,8 @@ $)
     mpllinprodspleval.q $e |- ( ph -> Q e. ( Split1p ` S ) ) $.
     $( Evaluating the indeterminates of a generic root product at the roots of
        a split monic polynomial of the same degree specializes its coefficient
-       sequence to that polynomial.  (Contributed by Beckett Kaplinski,
-       3-Dec-2026.) $)
+       sequence to that polynomial.  Proof prepared with AI assistance from
+       OpenAI Codex.  (Contributed by Beckett Kaplinski, 3-Dec-2026.) $)
     mpllinprodspleval $p |- ( ph -> E. h e. ( P RingHom S )
       ( ( h o. A ) = H /\ ( h o. ( coe1 ` F ) ) = ( coe1 ` Q ) ) ) $=
       ( vz vc vb cc0 cdg1 cfv cfzo co cbs cv cpl1 cmgp cv1 cascl cmpt cgsu wceq
@@ -558437,8 +557126,8 @@ $)
   $}
 
   ${
-    $d h ph x $.  $d A h x $.  $d F h x $.  $d I h x $.  $d P h x $.
-    $d R h x $.  $d V h x $.
+    $d A h $.  $d F h $.  $d I h $.  $d I x $.  $d P h $.  $d P x $.  $d V h $.
+    $d ph h $.  $d ph x $.
     mpllinprodcoefmap.p $e |- P = ( I mPoly R ) $.
     mpllinprodcoefmap.a $e |- A = ( algSc ` P ) $.
     mpllinprodcoefmap.v $e |- V = ( I mVar R ) $.
@@ -558449,8 +557138,9 @@ $)
     mpllinprodcoefmap.i $e |- I = ( 0 ..^ N ) $.
     $( There is a unique endomorphism of the multivariate polynomial ring that
        fixes scalars and replaces each indeterminate by the corresponding
-       coefficient of the generic root product.  (Contributed by Beckett
-       Kaplinski, 3-Dec-2026.) $)
+       coefficient of the generic root product.  Proof prepared with AI
+       assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
+       3-Dec-2026.) $)
     mpllinprodcoefmap $p |- ( ph -> E! h e. ( P RingHom P )
       ( ( h o. A ) = A /\ ( h o. V ) = ( ( coe1 ` F ) |` I ) ) ) $=
       ( cfv cvv eqid wcel cbs cco1 cres cfn cc0 co fzofi eleq1i mpbir a1i elexd
@@ -558464,8 +557154,8 @@ $)
   $}
 
   ${
-    $d m x y ph $.  $d A m x y $.  $d F m x y $.  $d G m x y $.  $d I m x y $.
-    $d P m x y $.  $d R m x y $.  $d S m x y $.  $d V m x y $.
+    $d A m $.  $d F m $.  $d G m $.  $d I m $.  $d P m $.  $d S m $.  $d V m $.
+    $d ph m $.
     mplrhmextuniq.p $e |- P = ( I mPoly R ) $.
     mplrhmextuniq.a $e |- A = ( algSc ` P ) $.
     mplrhmextuniq.v $e |- V = ( I mVar R ) $.
@@ -558477,8 +557167,8 @@ $)
     mplrhmextuniq.sa $e |- ( ph -> ( F o. A ) = ( G o. A ) ) $.
     mplrhmextuniq.va $e |- ( ph -> ( F o. V ) = ( G o. V ) ) $.
     $( Ring homomorphisms out of a multivariate polynomial ring that agree on
-       scalars and indeterminates coincide.  (Contributed by Beckett Kaplinski,
-       3-Dec-2026.) $)
+       scalars and indeterminates coincide.  Proof prepared with AI assistance
+       from OpenAI Codex.  (Contributed by Beckett Kaplinski, 3-Dec-2026.) $)
     mplrhmextuniq $p |- ( ph -> F = G ) $=
       ( wceq vm cv ccom wa crh coeq1d eqeq1d anbi12d cbs cfv cvv eqid wcel csca
       co id casa ccrg mplassa syl2anc asclrhm mplsca oveq1d eleqtrrd rhmco rhmf
@@ -558493,10 +557183,8 @@ $)
   $}
 
   ${
-    $d b c h ph x y z $.  $d G b c h x y z $.  $d J b c h x y z $.
-    $d A b c h x y z $.  $d F b c h x y z $.  $d H b c h x y z $.
-    $d I b c h x y z $.  $d P b c h x y z $.  $d Q b c h x y z $.
-    $d R b c h x y z $.  $d S b c h x y z $.  $d V b c h x y z $.
+    $d A h x $.  $d G h $.  $d I h x $.  $d J h x $.  $d P h x $.  $d Q h x $.
+    $d S h x $.  $d V h x $.  $d ph h x $.
     mpllinprodcoefmapinj.p $e |- P = ( I mPoly R ) $.
     mpllinprodcoefmapinj.a $e |- A = ( algSc ` P ) $.
     mpllinprodcoefmapinj.v $e |- V = ( I mVar R ) $.
@@ -558520,8 +557208,8 @@ $)
     $( The coefficient substitution for the generic root product is injective
        if the indeterminates embed as the coefficients of a split monic
        polynomial of the same degree.  Specialization gives a left inverse on
-       the image of the substitution.  (Contributed by Beckett Kaplinski,
-       3-Dec-2026.) $)
+       the image of the substitution.  Proof prepared with AI assistance from
+       OpenAI Codex.  (Contributed by Beckett Kaplinski, 3-Dec-2026.) $)
     mpllinprodcoefmapinj $p |- ( ph ->
       G : ( Base ` P ) -1-1-> ( Base ` P ) ) $=
       ( vh cv ccom wceq cco1 cfv wa crh co wrex cbs wf1 wcel csca casa cvv ccrg
@@ -558545,8 +557233,9 @@ $)
   $}
 
   ${
-    $d F a p x $.  $d I a p x $.  $d R a p x $.  $d T a p x $.  $d Z a p x $.
-    $d a p ph x $.
+    $d F p $.  $d I x $.  $d R a $.  $d R p $.  $d R x $.  $d T a p $.
+    $d Z a $.  $d Z p $.  $d Z x $.  $d ph a $.  $d ph p $.  $d ph x $.
+    $d a x $.
     ply1linprodgenfin.f $e |- F = ( ( mulGrp ` ( Poly1 ` R ) ) gsum
       ( x e. I |-> ( ( var1 ` R ) ( -g ` ( Poly1 ` R ) )
         ( ( algSc ` ( Poly1 ` R ) ) ` ( Z ` x ) ) ) ) ) $.
@@ -558557,8 +557246,9 @@ $)
     ply1linprodgenfin.m $e |- ( ph -> F e. ( Monic1p ` R ) ) $.
     ply1linprodgenfin.c $e |- ( ph -> ran ( coe1 ` F ) C_ T ) $.
     $( The subfield generated by the roots in a monic linear factorization is
-       finite over a subfield containing the polynomial's coefficients.
-       (Contributed by Beckett Kaplinski, 29-Nov-2026.) $)
+       finite over a subfield containing the polynomial's coefficients.  Proof
+       prepared with AI assistance from OpenAI Codex.  (Contributed by Beckett
+       Kaplinski, 29-Nov-2026.) $)
     ply1linprodgenfin $p |- ( ph ->
       ( R |`s ( R fldGen ( T u. ran Z ) ) ) /FinExt ( R |`s T ) ) $=
       ( vp wcel cfv syl eqid adantr crn cfn wfn cbs ffnd fnfi syl2anc rnfi frnd
@@ -558576,15 +557266,16 @@ $)
   $}
 
   ${
-    $d F x $.  $d I x $.  $d R x $.  $d Z x $.  $d ph x $.
+    $d I x $.  $d R x $.  $d ph x $.
     ply1linprodspl.f $e |- F = ( ( mulGrp ` ( Poly1 ` R ) ) gsum
       ( x e. I |-> ( ( var1 ` R ) ( -g ` ( Poly1 ` R ) )
         ( ( algSc ` ( Poly1 ` R ) ) ` ( Z ` x ) ) ) ) ) $.
     ply1linprodspl.r $e |- ( ph -> R e. Field ) $.
     ply1linprodspl.i $e |- ( ph -> I e. Fin ) $.
     ply1linprodspl.z $e |- ( ph -> Z : I --> ( Base ` R ) ) $.
-    $( A finite product of monic linear factors is a split polynomial.
-       (Contributed by Beckett Kaplinski, 1-Dec-2026.) $)
+    $( A finite product of monic linear factors is a split polynomial.  Proof
+       prepared with AI assistance from OpenAI Codex.  (Contributed by Beckett
+       Kaplinski, 1-Dec-2026.) $)
     ply1linprodspl $p |- ( ph -> F e. ( Split1p ` R ) ) $=
       ( cfv co wceq a1i cvv c0g eqid wcel syl adantr cpl1 cmgp cv1 cv cascl csg
       cmpt cgsu cspl1p ccrg fldcrngd ply1crng crngmgp elexd crngringd spl1psubm
@@ -558603,8 +557294,7 @@ $)
 
 
   ${
-    $d F i p x $.  $d I i p x $.  $d R i p x $.  $d U i p x $.  $d Z i p x $.
-    $d i p ph x $.
+    $d I i p x $.  $d R i p x $.  $d U i p x $.  $d Z i p x $.  $d ph i p x $.
     ply1linprodress.f $e |- F = ( ( mulGrp ` ( Poly1 ` R ) ) gsum
       ( x e. I |-> ( ( var1 ` R ) ( -g ` ( Poly1 ` R ) )
         ( ( algSc ` ( Poly1 ` R ) ) ` ( Z ` x ) ) ) ) ) $.
@@ -558613,8 +557303,8 @@ $)
     ply1linprodress.i $e |- ( ph -> I e. Fin ) $.
     ply1linprodress.z $e |- ( ph -> Z : I --> U ) $.
     $( A finite product of monic linear factors can be computed in any subfield
-       containing the roots.  (Contributed by Beckett Kaplinski,
-       29-Nov-2026.) $)
+       containing the roots.  Proof prepared with AI assistance from OpenAI
+       Codex.  (Contributed by Beckett Kaplinski, 29-Nov-2026.) $)
     ply1linprodress $p |- ( ph -> F =
       ( ( mulGrp ` ( Poly1 ` ( R |`s U ) ) ) gsum ( x e. I |->
         ( ( var1 ` ( R |`s U ) ) ( -g ` ( Poly1 ` ( R |`s U ) ) )
@@ -558652,7 +557342,7 @@ $)
   $}
 
   ${
-    $d F x y $.  $d I x y $.  $d R x y $.  $d Z x y $.  $d ph x y $.
+    $d F y $.  $d I x $.  $d R x y $.  $d Z x y $.  $d ph x y $.
     ply1linprodrootset.f $e |- F = ( ( mulGrp ` ( Poly1 ` R ) ) gsum
       ( x e. I |-> ( ( var1 ` R ) ( -g ` ( Poly1 ` R ) )
         ( ( algSc ` ( Poly1 ` R ) ) ` ( Z ` x ) ) ) ) ) $.
@@ -558661,8 +557351,9 @@ $)
     ply1linprodrootset.i $e |- ( ph -> I e. Fin ) $.
     ply1linprodrootset.z $e |- ( ph -> Z : I --> ( Base ` R ) ) $.
     $( The root set of a polynomial given as a finite product of monic linear
-       factors is the range of its indexed roots.  (Contributed by Beckett
-       Kaplinski, 29-Nov-2026.) $)
+       factors is the range of its indexed roots.  Proof prepared with AI
+       assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
+       29-Nov-2026.) $)
     ply1linprodrootset $p |- ( ph -> ran Z =
       ( `' ( ( eval1 ` R ) ` F ) " { ( 0g ` R ) } ) ) $=
       ( vy cfv cbs wcel wa wss adantr simpr eqid crn ce1 ccnv c0g csn cima frnd
@@ -558692,8 +557383,9 @@ $)
     mon1prootuniq.y $e |- ( ph -> A C_
       ( `' ( ( eval1 ` R ) ` G ) " { ( 0g ` R ) } ) ) $.
     $( Two monic polynomials of the same degree over a field coincide if they
-       share as many distinct roots as their degree.  (Contributed by Beckett
-       Kaplinski, 1-Dec-2026.) $)
+       share as many distinct roots as their degree.  Proof prepared with AI
+       assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
+       1-Dec-2026.) $)
     mon1prootuniq $p |- ( ph -> F = G ) $=
       ( wceq cfv wa wcel syl adantr eqid vx wne chash cpl1 csg cdg1 cle wbr ce1
       wn ccnv c0g csn cima cxr cfn cn0 hashcl nn0red rexrd cvv fvex cnvex imaex
@@ -558723,7 +557415,7 @@ $)
   $}
 
   ${
-    $d F x $.  $d G x $.  $d I x $.  $d R x $.  $d Z x $.  $d ph x $.
+    $d I x $.  $d R x $.  $d Z x $.  $d ph x $.
     mon1prootspl.g $e |- G = ( ( mulGrp ` ( Poly1 ` R ) ) gsum
       ( x e. I |-> ( ( var1 ` R ) ( -g ` ( Poly1 ` R ) )
         ( ( algSc ` ( Poly1 ` R ) ) ` ( Z ` x ) ) ) ) ) $.
@@ -558736,7 +557428,8 @@ $)
       ( `' ( ( eval1 ` R ) ` F ) " { ( 0g ` R ) } ) ) $.
     $( A monic polynomial splits if it has as many distinct roots as its
        degree.  It equals the product of the corresponding monic linear
-       factors.  (Contributed by Beckett Kaplinski, 3-Dec-2026.) $)
+       factors.  Proof prepared with AI assistance from OpenAI Codex.
+       (Contributed by Beckett Kaplinski, 3-Dec-2026.) $)
     mon1prootspl $p |- ( ph -> ( F = G /\ F e. ( Split1p ` R ) ) ) $=
       ( wceq cfv wcel syl eqid cfn cspl1p crn cdr cnzr flddrngd drngnzr cbs wf1
       wf f1f ply1linprodspl spl1pmon cdg1 chash cpl1 cascl cevl co cmulr cesply
@@ -558754,8 +557447,6 @@ $)
 
 
   ${
-    $d a p q x y $.  $d F a p q x y $.  $d R a p q x y $.  $d T a p q x y $.
-    $d X a p q x y $.  $d a p ph q x y $.
     minplyeqroots.r $e |- ( ph -> R e. Field ) $.
     minplyeqroots.t $e |- ( ph -> T e. ( SubDRing ` R ) ) $.
     minplyeqroots.f $e |- ( ph -> F e. ( Monic1p ` R ) ) $.
@@ -558771,8 +557462,8 @@ $)
         " { ( 0g ` R ) } ) ) $.
     $( A monic polynomial with as many distinct roots as its degree is the
        minimal polynomial of one of its roots if that minimal polynomial
-       vanishes at all of them.  (Contributed by Beckett Kaplinski,
-       1-Dec-2026.) $)
+       vanishes at all of them.  Proof prepared with AI assistance from OpenAI
+       Codex.  (Contributed by Beckett Kaplinski, 1-Dec-2026.) $)
     minplyeqroots $p |- ( ph -> F = ( ( R minPoly T ) ` X ) ) $=
       ( cfv wcel eqid syl cle wbr cvv mpbird ce1 ccnv c0g csn cima cminply cmn1
       co cco1 crn wss wceq cbs wa fldcrngd mon1pcl ply1rootevl mpbid simpld wne
@@ -558803,9 +557494,9 @@ $)
 
 
   ${
-    $d a p q x y $.  $d F a p q x y $.  $d R a p q x y $.  $d T a p q x y $.
-    $d X a p q x y $.  $d a p ph q x y $.  $d a f p ph q x y z $.  $d F f z $.
-    $d R f z $.  $d T f z $.  $d X f z $.
+    $d F f x $.  $d R f $.  $d R x $.  $d R y $.  $d T f $.  $d T x $.
+    $d T y $.  $d T z $.  $d X f $.  $d X x $.  $d X y $.  $d ph f x $.
+    $d f y z $.
     minplyeqorbit.r $e |- ( ph -> R e. Field ) $.
     minplyeqorbit.t $e |- ( ph -> T e. ( SubDRing ` R ) ) $.
     minplyeqorbit.f $e |- ( ph -> F e. ( Monic1p ` R ) ) $.
@@ -558821,8 +557512,8 @@ $)
         /\ ( f ` X ) = x ) ) $.
     $( A monic polynomial with as many distinct roots as its degree is the
        minimal polynomial of a root if all its roots are conjugate to that root
-       over its coefficient subfield.  (Contributed by Beckett Kaplinski,
-       1-Dec-2026.) $)
+       over its coefficient subfield.  Proof prepared with AI assistance from
+       OpenAI Codex.  (Contributed by Beckett Kaplinski, 1-Dec-2026.) $)
     minplyeqorbit $p |- ( ph -> F = ( ( R minPoly T ) ` X ) ) $=
       ( cfv wcel wceq syl adantr vy ce1 ccnv c0g csn cima cminply co cv wa wral
       crs simpr simprd cbs wf simpl rimrhm eqid rhmf ffnd fldcrngd cmn1 mon1pcl
@@ -558844,16 +557535,21 @@ $)
   $}
 
   ${
-    $d A a b d f g h l m q t x y z $.  $d C a b d f g h l m q t x y z $.
-    $d E a b d f g h l m q t x y z $.  $d G a b d f g h l m q t x y z $.
-    $d H a b d f g h l m q t x y z $.  $d I a b d f g h l m q t x y z $.
-    $d K a b d f g h l m q t x y z $.  $d M a b d f g h l m q t x y z $.
-    $d P a b d f g h l m q t x y z $.  $d Q a b d f g h l m q t x y z $.
-    $d R a b d f g h l m q t x y z $.  $d T a b d f g h l m q t x y z $.
-    $d V a b d f g h l m q t x y z $.  $d W a b d f g h l m q t x y z $.
-    $d a b d f g h l m ph q t x y z $.  $d j a b d f g h l m q t x y z ph $.
-    $d J a b d f g h j l m q t x y z $.  $d G j $.  $d I j $.  $d P j $.
-    $d Q j $.  $d K j $.  $d T j $.  $d V j $.  $d W j $.
+    $d A d $.  $d A f $.  $d A h $.  $d A t $.  $d A x $.  $d C d $.  $d C f $.
+    $d C h $.  $d C t $.  $d C x $.  $d C y $.  $d C z $.  $d E t $.  $d E x $.
+    $d E y $.  $d G t $.  $d I d $.  $d I f $.  $d I h $.  $d I j $.  $d I q $.
+    $d I t $.  $d I x $.  $d J b f j q t $.  $d K b $.  $d K f $.  $d K j $.
+    $d K q $.  $d K t $.  $d K x $.  $d K y $.  $d K z $.  $d M d $.  $d M f $.
+    $d M h $.  $d M t $.  $d M x $.  $d M y $.  $d P d $.  $d P f $.  $d P h $.
+    $d P q $.  $d P t $.  $d P x $.  $d P y $.  $d P z $.  $d Q b f j q t $.
+    $d R d f h x $.  $d T b $.  $d T f $.  $d T g $.  $d T j $.  $d T q $.
+    $d T t $.  $d T z $.  $d V b $.  $d V d $.  $d V f $.  $d V j $.  $d V q $.
+    $d V t $.  $d V x $.  $d V y $.  $d V z $.  $d W b $.  $d W d $.  $d W f $.
+    $d W g $.  $d W j $.  $d W q $.  $d W t $.  $d W x $.  $d W y $.  $d W z $.
+    $d ph b $.  $d ph d $.  $d ph f $.  $d ph h $.  $d ph j $.  $d ph q $.
+    $d ph t $.  $d ph x $.  $d ph y $.  $d ph z $.  $d d q $.  $d f z $.
+    $d g t z $.  $d h q $.  $d j z $.  $d q x $.  $d q y $.  $d q z $.
+    $d t x $.
     mplfracminply.w $e |- W = ( I mPoly R ) $.
     mplfracminply.m $e |- M = ( Base ` W ) $.
     mplfracminply.e $e |- E = ( RLReg ` W ) $.
@@ -558877,8 +557573,9 @@ $)
     mplfracminply.j $e |- ( ph -> J e. I ) $.
     $( The monic root product in independent indeterminates is the minimal
        polynomial of each indeterminate over the subfield generated by the
-       scalars and the coefficients of the product.  (Contributed by Beckett
-       Kaplinski, 1-Dec-2026.) $)
+       scalars and the coefficients of the product.  Proof prepared with AI
+       assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
+       1-Dec-2026.) $)
     mplfracminply $p |- ( ph -> ( Q e. ( Split1p ` ( Frac ` W ) ) /\
       ran ( coe1 ` Q ) C_ T /\
       ( ( ( K o. V ) ` J ) e.
@@ -558936,13 +557633,8 @@ $)
   $}
 
   ${
-    $d Q x $.  $d E a b d f g h l m q t x y z $.
-    $d G a b d f g h l m q t x y z $.  $d H a b d f g h l m q t x y z $.
-    $d I a b d f g h l m q t x y z $.  $d K a b d f g h l m q t x y z $.
-    $d M a b d f g h l m q t x y z $.  $d R a b d f g h l m q t x y z $.
-    $d T a b d f g h l m q t x y z $.  $d V a b d f g h l m q t x y z $.
-    $d W a b d f g h l m q t x y z $.  $d a b d f g h l m ph q t x y z $.
-    $d K j $.  $d T j $.  $d V j $.  $d W j $.
+    $d E y $.  $d I x $.  $d K x $.  $d K y $.  $d M y $.  $d V x $.  $d W x $.
+    $d W y $.  $d ph x $.  $d ph y $.
     mplfracsplitgen.w $e |- W = ( I mPoly R ) $.
     mplfracsplitgen.m $e |- M = ( Base ` W ) $.
     mplfracsplitgen.e $e |- E = ( RLReg ` W ) $.
@@ -558960,8 +557652,9 @@ $)
     mplfracsplitgen.r $e |- ( ph -> R e. IDomn ) $.
     $( The generic root product splits over the rational function field, and
        its coefficient field and roots generate that whole field.  Its roots
-       are exactly the indexed indeterminates.  (Contributed by Beckett
-       Kaplinski, 3-Dec-2026.) $)
+       are exactly the indexed indeterminates.  Proof prepared with AI
+       assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
+       3-Dec-2026.) $)
     mplfracsplitgen $p |- ( ph ->
       ( Q e. ( Split1p ` ( Frac ` W ) )
       /\ T e. ( SubDRing ` ( Frac ` W ) )
@@ -558991,8 +557684,7 @@ $)
   $}
 
   ${
-    $d A a x y $.  $d C a x y $.  $d E a x y $.  $d I a x y $.  $d K a x y $.
-    $d M a x y $.  $d R a x y $.  $d T a x y $.  $d W a x y $.  $d a ph x y $.
+    $d E y $.  $d K y $.  $d M y $.  $d W y $.  $d ph y $.
     mplfracscarhm.w $e |- W = ( I mPoly R ) $.
     mplfracscarhm.m $e |- M = ( Base ` W ) $.
     mplfracscarhm.e $e |- E = ( RLReg ` W ) $.
@@ -559006,7 +557698,8 @@ $)
     mplfracscarhm.a $e |- ( ph -> A C_ ( Base ` ( Frac ` W ) ) ) $.
     $( The scalar embedding of the rational function field takes values in any
        subfield generated by the scalars and an additional set of elements.
-       (Contributed by Beckett Kaplinski, 3-Dec-2026.) $)
+       Proof prepared with AI assistance from OpenAI Codex.  (Contributed by
+       Beckett Kaplinski, 3-Dec-2026.) $)
     mplfracscarhm $p |- ( ph ->
       ( T e. ( SubDRing ` ( Frac ` W ) )
       /\ ( K o. C ) e. ( R RingHom ( ( Frac ` W ) |`s T ) ) ) ) $=
@@ -559026,9 +557719,10 @@ $)
 
 
   ${
-    $d a i j k p q r w x y $.  $d F a i j k p q r w x y $.
-    $d J a i j k p q r w x y $.  $d R a i j k p q r w x y $.
-    $d Y a i j k p q r w x y $.  $d a i j k p ph q r w x y $.
+    $d F a $.  $d F r $.  $d F w $.  $d F x $.  $d J w x $.  $d R a $.
+    $d R j $.  $d R k $.  $d R p $.  $d R r $.  $d R w $.  $d R x $.  $d Y a $.
+    $d ph r w x $.  $d a j w x $.  $d j r $.  $d k p w $.  $d k x $.
+    $d p r x $.
     spl1psubst.r $e |- ( ph -> R e. Field ) $.
     spl1psubst.f $e |- ( ph -> F e. ( Split1p ` R ) ) $.
     spl1psubst.j $e |- ( ph ->
@@ -559042,8 +557736,8 @@ $)
           e. ( Split1p ` R ) ) $.
     $( Substituting a polynomial into a split polynomial gives a split
        polynomial if subtracting each root as a scalar from the replacement
-       polynomial gives a split polynomial.  (Contributed by Beckett Kaplinski,
-       29-Nov-2026.) $)
+       polynomial gives a split polynomial.  Proof prepared with AI assistance
+       from OpenAI Codex.  (Contributed by Beckett Kaplinski, 29-Nov-2026.) $)
     spl1psubst $p |- ( ph -> ( J ` F ) e. ( Split1p ` R ) ) $=
       ( vx cfv co wceq wcel eqid adantr syl vw vp vj cpl1 cmgp cgsu cspl1p cdg1
       vk vr cv c1 cmn1 crab cword wrex cfield elexd isspl1p mpbid wa chash cfzo
@@ -559084,9 +557778,10 @@ $)
   $}
 
   ${
-    $d a c d f j p ph q u x y $.  $d F a c d f j p q u x y $.
-    $d N a c d f j p q u x y $.  $d R a c d f j p q u x y $.
-    $d T a c d f j p q u x y $.
+    $d F f $.  $d F j $.  $d F p $.  $d F u $.  $d F x $.  $d N f $.  $d N j $.
+    $d N u $.  $d N x $.  $d R f $.  $d R j $.  $d R p $.  $d R u $.  $d R x $.
+    $d T f $.  $d T j $.  $d T p $.  $d ph j $.  $d ph p $.  $d ph x $.
+    $d f j x $.
     spl1psubspwsubrg.r $e |- ( ph -> R e. Field ) $.
     spl1psubspwsubrg.t $e |- ( ph -> T e. ( SubRing ` R ) ) $.
     spl1psubspwsubrg.f $e |- ( ph ->
@@ -559101,8 +557796,8 @@ $)
     $( If the power binomials for the roots of a split polynomial split, its
        composition with that power also splits.  The composition preserves the
        coefficient subring and evaluates at a point as the original polynomial
-       evaluated at the power of that point.  (Contributed by Beckett
-       Kaplinski, 29-Nov-2026.) $)
+       evaluated at the power of that point.  Proof prepared with AI assistance
+       from OpenAI Codex.  (Contributed by Beckett Kaplinski, 29-Nov-2026.) $)
     spl1psubspwsubrg $p |- ( ph -> E. f e. ( Base ` ( Poly1 ` ( R |`s T ) ) )
       ( f e. ( Split1p ` R ) /\ A. x e. ( Base ` R )
        ( ( ( eval1 ` R ) ` f ) ` x ) =
@@ -559131,13 +557826,14 @@ $)
   $}
 
   ${
-    $d F a i j k p q v w x y $.  $d R a i j k p q v w x y $.
-    $d a i j k p ph q v w x y $.
+    $d F w x $.  $d R j $.  $d R k $.  $d R p $.  $d R v $.  $d R w $.
+    $d R x $.  $d ph w x $.  $d j v w x $.  $d k p w $.  $d k x $.  $d p x $.
     spl1prootfin.r $e |- ( ph -> R e. Field ) $.
     spl1prootfin.p $e |- ( ph -> F e. ( Base ` ( Poly1 ` R ) ) ) $.
     spl1prootfin.s $e |- ( ph -> F e. ( Split1p ` R ) ) $.
-    $( A split polynomial has a finite root set.  (Contributed by Beckett
-       Kaplinski, 29-Nov-2026.) $)
+    $( A split polynomial has a finite root set.  Proof prepared with AI
+       assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
+       29-Nov-2026.) $)
     spl1prootfin $p |- ( ph ->
       ( `' ( ( eval1 ` R ) ` F ) " { ( 0g ` R ) } ) e. Fin ) $=
       ( vw vp vx vk cfv cv cgsu co wceq cfn wcel c1 fveq2d syl vj cpl1 cmgp ce1
@@ -559160,9 +557856,9 @@ $)
 
 
   ${
-    $d F a i j k p q v w x y $.  $d R a i j k p q v w x y $.
-    $d T a i j k p q v w x y $.  $d U a i j k p q v w x y $.
-    $d a i j k p ph q v w x y $.
+    $d F v w x $.  $d R j $.  $d R k $.  $d R p $.  $d R v $.  $d R w $.
+    $d R x $.  $d T k v w x $.  $d U w $.  $d ph w x $.  $d j k v w x $.
+    $d k p $.  $d p w $.  $d p x $.
     spl1pfinext.u $e |- U = ( R fldGen ( T u.
       ( `' ( ( eval1 ` R ) ` F ) " { ( 0g ` R ) } ) ) ) $.
     spl1pfinext.r $e |- ( ph -> R e. Field ) $.
@@ -559172,7 +557868,8 @@ $)
     spl1pfinext.c $e |- ( ph -> ran ( coe1 ` F ) C_ T ) $.
     $( The subfield generated by all roots of a split monic polynomial is a
        finite extension of the coefficient field and the polynomial splits over
-       it.  (Contributed by Beckett Kaplinski, 29-Nov-2026.) $)
+       it.  Proof prepared with AI assistance from OpenAI Codex.  (Contributed
+       by Beckett Kaplinski, 29-Nov-2026.) $)
     spl1pfinext $p |- ( ph -> ( ( U e. ( SubDRing ` R ) /\ T C_ U
       /\ ( `' ( ( eval1 ` R ) ` F ) " { ( 0g ` R ) } ) e. Fin )
       /\ ( R |`s U ) /FinExt ( R |`s T )
@@ -559223,8 +557920,6 @@ $)
   $}
 
   ${
-    $d F a i j k p q v w x y $.  $d R a i j k p q v w x y $.
-    $d U a i j k p q v w x y $.  $d a i j k p ph q v w x y $.
     spl1press.r $e |- ( ph -> R e. Field ) $.
     spl1press.u $e |- ( ph -> U e. ( SubDRing ` R ) ) $.
     spl1press.m $e |- ( ph -> F e. ( Monic1p ` R ) ) $.
@@ -559233,8 +557928,9 @@ $)
     spl1press.z $e |- ( ph ->
       ( `' ( ( eval1 ` R ) ` F ) " { ( 0g ` R ) } ) C_ U ) $.
     $( A split monic polynomial splits over any intermediate field that
-       contains its coefficients and all its roots.  (Contributed by Beckett
-       Kaplinski, 29-Nov-2026.) $)
+       contains its coefficients and all its roots.  Proof prepared with AI
+       assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
+       29-Nov-2026.) $)
     spl1press $p |- ( ph -> F e. ( Split1p ` ( R |`s U ) ) ) $=
       ( cfv cfldgen co cress cspl1p wcel wss eqid a1i oveq2d ce1 ccnv c0g csdrg
       csn cima cun cfn w3a cfinext wbr spl1pfinext simp3d unssd ssun1 eqssd cbs
@@ -559244,180 +557940,9 @@ $)
       ATVBVC $.
   $}
 
-  ${
-    $d A x y z $.  $d C x y z $.  $d F x y z $.  $d N x y z $.  $d R x y z $.
-    $d U x y z $.  $d ph x y z $.
-    spl1pbinomress.f $e |- F = ( ( N ( .g ` ( mulGrp ` ( Poly1 ` R ) ) )
-      ( var1 ` R ) ) ( -g ` ( Poly1 ` R ) )
-      ( ( algSc ` ( Poly1 ` R ) ) ` C ) ) $.
-    spl1pbinomress.r $e |- ( ph -> R e. Field ) $.
-    spl1pbinomress.n $e |- ( ph -> N e. NN ) $.
-    spl1pbinomress.u $e |- ( ph -> U e. ( SubDRing ` R ) ) $.
-    spl1pbinomress.a $e |- ( ph -> A e. U ) $.
-    spl1pbinomress.z $e |- ( ph -> A =/= ( 0g ` R ) ) $.
-    spl1pbinomress.p $e |- ( ph -> ( N ( .g ` ( mulGrp ` R ) ) A ) = C ) $.
-    spl1pbinomress.g $e |- ( ph -> A. z e. ( Base ` R )
-      ( ( N ( .g ` ( mulGrp ` R ) ) z ) = ( 1r ` R ) -> z e. U ) ) $.
-    spl1pbinomress.s $e |- ( ph -> F e. ( Split1p ` R ) ) $.
-    $( A power binomial that splits in the ambient field splits over any
-       subfield containing a nonzero root and all the corresponding roots of
-       unity in the ambient field.  (Contributed by Beckett Kaplinski,
-       29-Nov-2026.) $)
-    spl1pbinomress $p |- ( ph -> F e. ( Split1p ` ( R |`s U ) ) ) $=
-      ( cfv wcel syl cmn1 cdg1 wceq cbs csubrg wss csdrg sdrgsubrg eqid subrgss
-      cmgp cmg co csubmnd cn0 subrgsubm nnssnn0 a1i submmulgcl syl3anc eqeltrrd
-      cn sseldd ply1binommon fldcrngd ply1binomcoefss ply1binomrootss spl1press
-      simpld ) AEFGJLAGEUARSGEUBRRHUCADEGHIJKAFEUDRZDAFEUERSZFVJUFAFEUGRSVKLFEU
-      HTZFVJEVJUIUJTAHCEUKRZULRZUMZDFOAFVMUNRSZHUOSCFSVOFSAVKVPVLFEVMVMUIUPTAVB
-      UOHVBUOUFAUQURKVCZMFVNVMHCVNUIUSUTVAZVCVDVIQADEFGHIAEJVEVQVLVRVFABCDEFGHI
-      JVQVLMNOPVGVH $.
-  $}
 
   ${
-    $d A a i j k p q v w x y z $.  $d F a i j k p q v w x y z $.
-    $d G a i j k p q v w x y z $.  $d N a i j k p q v w x y z $.
-    $d R a i j k p q v w x y z $.  $d T a i j k p q v w x y z $.
-    $d U a i j k p q v w x y z $.  $d V a i j k p q v w x y z $.
-    $d a i j k p ph q v w x y z $.
-    spl1pradicalstep.f $e |- F = ( ( N ( .g ` ( mulGrp ` ( Poly1 ` R ) ) )
-      ( var1 ` R ) ) ( -g ` ( Poly1 ` R ) )
-      ( ( algSc ` ( Poly1 ` R ) ) ` ( N ( .g ` ( mulGrp ` R ) ) A ) ) ) $.
-    spl1pradicalstep.g $e |- G = ( ( N ( .g ` ( mulGrp ` ( Poly1 ` R ) ) )
-      ( var1 ` R ) ) ( -g ` ( Poly1 ` R ) )
-      ( ( algSc ` ( Poly1 ` R ) ) ` ( 1r ` R ) ) ) $.
-    spl1pradicalstep.v $e |- V = ( R fldGen ( T u.
-      ( `' ( ( eval1 ` R ) ` G ) " { ( 0g ` R ) } ) ) ) $.
-    spl1pradicalstep.u $e |- U = ( R fldGen ( V u. { A } ) ) $.
-    spl1pradicalstep.r $e |- ( ph -> R e. Field ) $.
-    spl1pradicalstep.t $e |- ( ph -> T e. ( SubDRing ` R ) ) $.
-    spl1pradicalstep.n $e |- ( ph -> N e. NN ) $.
-    spl1pradicalstep.a $e |- ( ph -> A e. ( Base ` R ) ) $.
-    spl1pradicalstep.z $e |- ( ph -> A =/= ( 0g ` R ) ) $.
-    spl1pradicalstep.p $e |- ( ph -> ( N ( .g ` ( mulGrp ` R ) ) A ) e. T ) $.
-    spl1pradicalstep.s $e |- ( ph -> F e. ( Split1p ` R ) ) $.
-    spl1pradicalstep.i $e |- ( ph -> G e. ( Split1p ` R ) ) $.
-    $( If both power binomials split in the ambient field, adjoining the roots
-       of unity and then one nonzero radical gives a finite splitting field
-       generated by the roots of both binomials.  (Contributed by Beckett
-       Kaplinski, 29-Nov-2026.) $)
-    spl1pradicalstep $p |- ( ph -> ( ( V e. ( SubDRing ` R )
-      /\ U e. ( SubDRing ` R ) /\ ( T C_ U /\ A e. U ) )
-      /\ ( R |`s U ) /FinExt ( R |`s T )
-      /\ ( F e. ( Split1p ` ( R |`s U ) )
-        /\ G e. ( Split1p ` ( R |`s U ) ) /\ U = ( R fldGen
-          ( ( T u. ( `' ( ( eval1 ` R ) ` G ) " { ( 0g ` R ) } ) )
-            u. ( `' ( ( eval1 ` R ) ` F ) " { ( 0g ` R ) } ) ) ) ) ) ) $=
-      ( vz vx csdrg cfv wcel wss wa w3a cress co cfinext wbr cspl1p ce1 c0g csn
-      ccnv cima cun cfldgen wceq cfn cmn1 cdg1 cur cbs csubrg sdrgsubrg subrgss
-      syl eqid subrg1cl sseldd ply1binommon simpld fldcrngd cn0 ply1binomcoefss
-      cn nnssnn0 a1i spl1pfinext simp1d flddrngd snssd unssd fldgensdrg eqeltrd
-      sdrgss simp2d ssun1 fldgenssid sseqtrrd sstrd ssun2 cvv elexd snidg cirng
-      jca 3jca cmgp cmg fldradicaladjoinfin simprd oveq2d breq1d mpbird cfldext
-      wb finextfldext finexttrb syl2anc cv wi crab simpl ply1binomroots eqsstrd
-      ssrab2 eqsstrrd adantr simpr id eqeq1d elrab2 ex ralrimiva spl1pbinomress
-      sylibr cco1 spl1press uneq1d fldgenun eqtrd ply1binomrootss ssid sylanbrc
-      crn eleqtrrd unss12 fldgenss fldgenssp eqssd ) AICUDUEZUFZEUUFUFZDEUGZBEU
-      FZUHZUICEUJUKZCDUJUKZULUMZFUULUNUEZUFZGUUOUFZECDGCUOUEZUEURCUPUEUQZUSZUTZ
-      FUURUEURUUSUSZUTZVAUKZVBZUIAUUGUUHUUKAUUGDIUGZUUTVCUFZAUUGUVFUVGUIZCIUJUK
-      ZUUMULUMZGUVIUNUEUFZACDIGLNOAGCVDUEUFGCVEUEUEHVBACVFUEZCGHKNPADCVGUEZUVLA
-      DCVHUEZUFZDUVMUGADUUFUFUVOODCVIVKZDUVMCUVMVLZVJVKZAUVOUVLDUFUVPDCUVLUVLVL
-      VMVKZVNZVOVPZUAAUVLCDGHKACNVQZAVTVRHVTVRUGAWAWBPVNZUVPUVSVSZWCZWDZWDZAECI
-      BUQZUTZVAUKZUUFEUWJVBAMWBZAUVMUWICUVQACNWEZAIUWHUVMAUUGIUVMUGUWGUVMCIUVQW
-      JVKABUVMQWFZWGZWHWIZAUUIUUJADIEAUUGUVFUVGUWFWKZAIUWIEIUWIUGAIUWHWLWBAUWIU
-      WJEAUVMUWICUVQUWLUWNWMUWKWNZWOZWOZAUWHEBAUWHUWIEUWHUWIUGAUWHIWPWBUWQWOABW
-      QUFBUWHUFABUVMQWRBWQWSVKVNZXAXBAUUNUULUVIULUMZUVJUHZAUXAUVJAUXACUWJUJUKZU
-      VIULUMZABCIWTUKUFUXDABCIHNUWGQPADIHBCXCUEXDUEZUKZUWPSVNXEXFAUULUXCUVIULAE
-      UWJCUJUWKXGXHXIZAUVHUVJUVKUWEWKZXAAUULUVIXJUMUVIUUMXJUMUUNUXBXKAUULUVIUXG
-      XLAUVIUUMUXHXLUULUVIUUMXMXNXIAUUPUUQUVEAUBBUXFCEFHJNPUWOUWTRUXFUXFVBZAUXF
-      VLWBZAHUBXOZUXEUKZUVLVBZUXKEUFZXPUBUVMAUXKUVMUFZUHZUXMUXNUXPUXMUHZHUCXOZU
-      XEUKZUVLVBZUCUVMXQZEUXKUXQUXPUYAEUGZUXPUXMXRZAUYBUXOAUYAUUTEAUCUVLCGHKUWB
-      UWCUVTXSZAUUTIEAUUTUVAIUUTUVAUGAUUTDWPWBAUVACUVAVAUKZIAUVMUVACUVQUWLADUUT
-      UVMUVRAUUTUYAUVMUYDUYAUVMUGAUXTUCUVMYAWBXTWGZWMIUYEVBALWBZWNWOUWRWOZYBYCV
-      KUXQUXOUXMUHUXKUYAUFUXQUXOUXMUXQUXPUXOUYCAUXOYDVKUXPUXMYDXAUXTUXMUCUXKUVM
-      UYAUXRUXKVBZUXSUXLUVLUYIUXRUXKHUXEUYIYEXGYFUYAVLYGYKVNYHYIZTYJACEGNUWOUWA
-      UAAGYLUEYTDEUWDUWSWOUYHYMAEUVDAECUVAUWHUTZVAUKZUVDAEUWJUYLUWKAUWJCUYEUWHU
-      TZVAUKUYLAUWIUYMCVAAIUYEUWHUYGYNXGAUVAUWHCUWLUYFUWMYOYPYPAUVMUVCUYKCUVQUW
-      LAUVCEUVMAUVAUVBEADUUTEUWSUYHWGAUBBUXFCEFHJNUWCAUUHEUVNUFUWOECVIVKUWTRUXJ
-      UYJYQWGZAUUHEUVMUGUWOUVMCEUVQWJVKWOAUVAUVAUGZUWHUVBUGUYKUVCUGUYOAUVAYRWBA
-      BUVBABUXSUXFVBZUCUVMXQZUVBABUVMUFUXIBUYQUFQUXJUYPUXIUCBUVMUYQUXRBVBZUXSUX
-      FUXFUYRUXRBHUXEUYRYEXGYFUYQVLYGYSAUCUXFCFHJUWBUWCADUVMUXFUVRSVNXSUUAWFUVA
-      UVAUWHUVBUUBXNUUCXTAUVMEUVCCUVQUWLUWOUYNUUDUUEXBXB $.
-  $}
-
-  ${
-    $d A i j k p u v w x y z $.  $d F i j k p u v w x y z $.
-    $d G i j k p u v w x y z $.  $d H i j k p u v w x y z $.
-    $d N i j k p u v w x y z $.  $d R i j k p u v w x y z $.
-    $d S i j k p u v w x y z $.  $d T i j k p u v w x y z $.
-    $d i j k p ph u v w x y z $.
-    spl1pradicalim.f $e |- F = ( ( N ( .g ` ( mulGrp ` ( Poly1 ` R ) ) )
-      ( var1 ` R ) ) ( -g ` ( Poly1 ` R ) )
-      ( ( algSc ` ( Poly1 ` R ) ) ` ( N ( .g ` ( mulGrp ` R ) ) A ) ) ) $.
-    spl1pradicalim.g $e |- G = ( ( N ( .g ` ( mulGrp ` ( Poly1 ` R ) ) )
-      ( var1 ` R ) ) ( -g ` ( Poly1 ` R ) )
-      ( ( algSc ` ( Poly1 ` R ) ) ` ( 1r ` R ) ) ) $.
-    spl1pradicalim.r $e |- ( ph -> R e. Field ) $.
-    spl1pradicalim.s $e |- ( ph -> S e. Field ) $.
-    spl1pradicalim.h $e |- ( ph -> H e. ( R RingHom S ) ) $.
-    spl1pradicalim.t $e |- ( ph -> T e. ( SubDRing ` R ) ) $.
-    spl1pradicalim.n $e |- ( ph -> N e. NN ) $.
-    spl1pradicalim.a $e |- ( ph -> A e. ( Base ` R ) ) $.
-    spl1pradicalim.z $e |- ( ph -> A =/= ( 0g ` R ) ) $.
-    spl1pradicalim.p $e |- ( ph -> ( N ( .g ` ( mulGrp ` R ) ) A ) e. T ) $.
-    spl1pradicalim.i $e |- ( ph -> ( H o. F ) e. ( Split1p ` S ) ) $.
-    spl1pradicalim.j $e |- ( ph -> ( H o. G ) e. ( Split1p ` S ) ) $.
-    $( If the transported power binomials split over the target of an
-       embedding, they have a common finite splitting subfield there over the
-       image of the original base.  This subfield contains the image of the
-       chosen radical.  (Contributed by Beckett Kaplinski, 29-Nov-2026.) $)
-    spl1pradicalim $p |- ( ph -> E. u e. ( SubDRing ` S )
-      ( ( ( H " T ) C_ u /\ ( H ` A ) e. u )
-      /\ ( S |`s u ) /FinExt ( S |`s ( H " T ) )
-      /\ ( ( H o. F ) e. ( Split1p ` ( S |`s u ) )
-        /\ ( H o. G ) e. ( Split1p ` ( S |`s u ) )
-        /\ u = ( S fldGen
-          ( ( ( H " T ) u. ( `' ( ( eval1 ` S ) ` ( H o. G ) )
-                               " { ( 0g ` S ) } ) )
-            u. ( `' ( ( eval1 ` S ) ` ( H o. F ) ) " { ( 0g ` S ) } ) ) ) )
-      ) ) $=
-      ( cima cv wss cfv wcel cress cfinext wbr ccom cspl1p ce1 ccnv c0g csn cun
-      wa co cfldgen wceq w3a cv1 cpl1 cmgp cmg cur cascl csdrg id sseq2d eleq2d
-      csg anbi12d oveq2d breq1d fveq2d eqeq1d 3anbi123d flddrngd drngrhmimasdrg
-      eqid cbs wf1 wf cdr cnzr drngnzr syl drngrhmf1 f1f ffvelcdmd wb drngringd
-      wne crg ring0cl jca f1fveq syl2anc crh rhm0 eqeq2d bitr3d necon3bid mpbid
-      cn0 nnssnn0 a1i sseldd rhmpownn0 sdrgss f1elima syl3anc eqeltrrd fldcrngd
-      cn mpbird rhmply1binom eqtrd ringidcl rhm1 spl1pradicalstep simp1d simp2d
-      simp3d eqeltrd cnveqd imaeq1d uneq2d uneq12d eqtr4d 3jca rspcedvdw ) AIFU
-      CZBUDZUEZCIUFZYPUGZURZEYPUHUSZEYOUHUSZUIUJZIGUKZUUAULUFZUGZIHUKZUUEUGZYPE
-      YOUUGEUMUFZUFZUNZEUOUFZUPZUCZUQZUUDUUIUFZUNZUUMUCZUQZUTUSZVAZVBZVBYOEEYOJ
-      EVCUFEVDUFZVEUFVFUFUSZEVGUFZUVCVHUFZUFZUVCVMUFZUSZUUIUFZUNZUUMUCZUQZUTUSZ
-      YRUPUQUTUSZUEZYRUVOUGZURZEUVOUHUSZUUBUIUJZUUDUVSULUFZUGZUUGUWAUGZUVOUUTVA
-      ZVBZVBBUVOEVIUFZYPUVOVAZYTUVRUUCUVTUVBUWEUWGYQUVPYSUVQUWGYPUVOYOUWGVJZVKU
-      WGYPUVOYRUWHVLVNUWGUUAUVSUUBUIUWGYPUVOEUHUWHVOZVPUWGUUFUWBUUHUWCUVAUWDUWG
-      UUEUWAUUDUWGUUAUVSULUWIVQZVLUWGUUEUWAUUGUWJVLUWGYPUVOUUTUWHVRVSVSAUVNUWFU
-      GZUVOUWFUGZUVRAUWKUWLUVRVBZUVTUVDJYREVEUFVFUFUSZUVFUFZUVHUSZUWAUGZUVIUWAU
-      GZUVOEUVMUWPUUIUFZUNZUUMUCZUQZUTUSZVAZVBZAYREYOUVOUWPUVIJUVNUWPWBUVIWBUVN
-      WBUVOWBNADEFIPOAENVTZWAQADWCUFZEWCUFZCIAUXGUXHIWDZUXGUXHIWEADEIADMVTZAEWF
-      UGEWGUGUXFEWHWIOWJZUXGUXHIWKWIRWLACDUOUFZWOYRUULWOSACUXLYRUULAYRUXLIUFZVA
-      ZCUXLVAZYRUULVAAUXICUXGUGZUXLUXGUGZURUXNUXOWMUXKAUXPUXQRADWPUGZUXQADUXJWN
-      ZUXGDUXLUXGWBZUXLWBZWQWIWRUXGUXHCUXLIWSWTAUXMUULYRAIDEXAUSUGZUXMUULVAODEI
-      UXLUULUYAUULWBXBWIXCXDXEXFAJCDVEUFVFUFUSZIUFZUWNYOACDEIJOAXQXGJXQXGUEAXHX
-      IQXJZRXKZAUYDYOUGZUYCFUGZTAUXIUYCUXGUGFUXGUEZUYGUYHWMUXKAFUXGUYCAFDVIUFUG
-      UYIPUXGDFUXTXLWIZTXJZUYJUXGUXHIUYCFXMXNXRXOAUUDUWPEULUFZAUUDUVDUYDUVFUFZU
-      VHUSUWPAUYCDEGIJKADMXPZOUYEUYKXSAUYMUWOUVDUVHAUYDUWNUVFUYFVQVOXTZUAXOAUUG
-      UVIUYLAUUGUVDDVGUFZIUFZUVFUFZUVHUSUVIAUYPDEHIJLUYNOUYEAUXRUYPUXGUGUXSUXGD
-      UYPUXTUYPWBZYAWIXSAUYRUVGUVDUVHAUYQUVEUVFAUYBUYQUVEVAODEUYPIUVEUYSUVEWBYB
-      WIVQVOXTZUBXOYCZYDZYEAUVRUVTUWEAUWKUWLUVRVUBYFAUWMUVTUXEVUAYEAUWBUWCUWDAU
-      UDUWPUWAUYOAUWQUWRUXDAUWMUVTUXEVUAYFZYDYGAUUGUVIUWAUYTAUWQUWRUXDVUCYEYGAU
-      VOUXCUUTAUWQUWRUXDVUCYFAUUSUXBEUTAUUOUVMUURUXAAUUNUVLYOAUUKUVKUUMAUUJUVJA
-      UUGUVIUUIUYTVQYHYIYJAUUQUWTUUMAUUPUWSAUUDUWPUUIUYOVQYHYIYKVOYLYMYMYN $.
-  $}
-
-
-  ${
-    $d R a i j k p q r v w x y z $.  $d S a i j k p q r v w x y z $.
-    $d T a i j k p q r v w x y z $.  $d U a i j k p q r v w x y z $.
-    $d a i j k p ph q r v w x y z $.
+    $d R a p z $.  $d S a p z $.  $d T a p z $.  $d ph a p z $.
     spl1pfamfin.u $e |- U = ( R fldGen ( T u.
       U_ p e. S ( `' ( ( eval1 ` R ) ` p ) " { ( 0g ` R ) } ) ) ) $.
     spl1pfamfin.r $e |- ( ph -> R e. Field ) $.
@@ -559428,7 +557953,8 @@ $)
     spl1pfamfin.c $e |- ( ( ph /\ p e. S ) -> ran ( coe1 ` p ) C_ T ) $.
     $( Adjoining all the roots of a finite family of monic polynomials that
        split in the ambient field gives a finite extension in which all the
-       polynomials split.  (Contributed by Beckett Kaplinski, 29-Nov-2026.) $)
+       polynomials split.  Proof prepared with AI assistance from OpenAI Codex.
+       (Contributed by Beckett Kaplinski, 29-Nov-2026.) $)
     spl1pfamfin $p |- ( ph -> ( ( U e. ( SubDRing ` R ) /\ T C_ U )
       /\ ( R |`s U ) /FinExt ( R |`s T )
       /\ A. p e. S p e. ( Split1p ` ( R |`s U ) ) ) ) $=
@@ -559463,11 +557989,8 @@ $)
   $}
 
   ${
-    $d A a b c d f g m x y z $.  $d C a b c d f g m x y z $.
-    $d D a b c f g m x y z $.  $d H a b c d f g m x y z $.
-    $d K a b c d f g m x y z $.  $d R a b c d f g m x y z $.
-    $d T a b c d f g m x y z $.  $d U a b c d f g m x y z $.
-    $d V a b c d f g m x y z $.  $d a b c d f g m ph x y z $.
+    $d H a f m z $.  $d K z $.  $d R a b c f m z $.  $d T c f m z $.
+    $d U a f m z $.  $d V a b c f m z $.  $d ph a b c f m z $.
     rhmextfinfamrootex.a $e |- A = ( ( subringAlg ` R ) ` T ) $.
     rhmextfinfamrootex.t $e |- T = ( Base ` K ) $.
     rhmextfinfamrootex.e $e |- ( ph -> R /FinExt K ) $.
@@ -559486,7 +558009,8 @@ $)
     $( A base-fixing embedding of an intermediate field into a finite extension
        extends to an automorphism when the extension is generated over that
        field by roots of a finite family of split polynomials over the base.
-       (Contributed by Beckett Kaplinski, 29-Nov-2026.) $)
+       Proof prepared with AI assistance from OpenAI Codex.  (Contributed by
+       Beckett Kaplinski, 29-Nov-2026.) $)
     rhmextfinfamrootex $p |- ( ph -> E. f e. ( R RingIso R )
       ( ( f |` U ) = H /\ A. z e. T ( f ` z ) = z ) ) $=
       ( vm vb va cv ce1 cfv ccnv c0g csn cima ciun wf wcel wral wa cres wceq co
@@ -559520,10 +558044,12 @@ $)
   $}
 
   ${
-    $d A a c f g h k q r s x y z $.  $d C a c f h k q r s x y z $.
-    $d K a c f g h k q r s x y z $.  $d R a c f g h k q r s x y z $.
-    $d T a c f g h k q r s x y z $.  $d V a c f g h k q r s x y z $.
-    $d X a c f g h k q r s x y z $.  $d a c f g h k ph q r s x y z $.
+    $d C f h k y $.  $d K z $.  $d R c $.  $d R f $.  $d R g $.  $d R h $.
+    $d R k $.  $d R y $.  $d R z $.  $d T c $.  $d T f $.  $d T g $.  $d T h $.
+    $d T k $.  $d T y $.  $d T z $.  $d V c k z $.  $d X c $.  $d X f $.
+    $d X h $.  $d X k $.  $d X y $.  $d X z $.  $d ph c $.  $d ph f $.
+    $d ph h $.  $d ph k $.  $d ph y $.  $d ph z $.  $d c h k y z $.
+    $d f g k $.  $d f z $.  $d g z $.
     rimminplyorbit.a $e |- A = ( ( subringAlg ` R ) ` T ) $.
     rimminplyorbit.t $e |- T = ( Base ` K ) $.
     rimminplyorbit.c $e |- C = { g e. ( R RingIso R ) |
@@ -559539,7 +558065,8 @@ $)
     rimminplyorbit.p $e |- ( ( ph /\ c e. V ) -> c e. ( Split1p ` R ) ) $.
     $( The conjugates of an element in a finite splitting field under
        base-fixing automorphisms are exactly the ambient roots of its minimal
-       polynomial.  (Contributed by Beckett Kaplinski, 29-Nov-2026.) $)
+       polynomial.  Proof prepared with AI assistance from OpenAI Codex.
+       (Contributed by Beckett Kaplinski, 29-Nov-2026.) $)
     rimminplyorbit $p |- ( ph ->
       ran ( f e. C |-> ( f ` X ) ) =
         ( `' ( ( eval1 ` R ) ` ( ( R minPoly T ) ` X ) )
@@ -559600,11 +558127,8 @@ $)
   $}
 
   ${
-    $d a b c f g p x y z $.  $d K a b c f g p x y z $.
-    $d R a b c f g p x y z $.  $d T a b c f g p x y z $.
-    $d U a b c f g p x y z $.  $d V a b c f g p x y z $.
-    $d W a b c f g p x y z $.  $d X a b c f g p x y z $.
-    $d a b c f g p ph x y z $.
+    $d K z $.  $d R c f g z $.  $d T b c f g z $.  $d U f $.  $d V c z $.
+    $d X c f z $.  $d ph c f z $.
     spl1pminplydesc.t $e |- T = ( Base ` K ) $.
     spl1pminplydesc.u $e |- U = ( R fldGen ( T u.
       U_ c e. W ( `' ( ( eval1 ` R ) ` c ) " { ( 0g ` R ) } ) ) ) $.
@@ -559623,7 +558147,8 @@ $)
     $( If a minimal polynomial splits in a finite splitting field, it already
        splits over the intermediate field containing its root when that
        intermediate field is generated by full root sets of polynomials over
-       the base.  (Contributed by Beckett Kaplinski, 1-Dec-2026.) $)
+       the base.  Proof prepared with AI assistance from OpenAI Codex.
+       (Contributed by Beckett Kaplinski, 1-Dec-2026.) $)
     spl1pminplydesc $p |- ( ph ->
       ( ( R minPoly T ) ` X ) e. ( Split1p ` ( R |`s U ) ) ) $=
       ( vf vb vg vz cminply cfv cfldext wbr cfield wcel finextfldext fldextfld1
@@ -559660,11 +558185,9 @@ $)
 
 
   ${
-    $d A a b c d f g m x y z $.  $d C a b c d f g m x y z $.
-    $d D a b c d f g m x y z $.  $d H a b c d f g m x y z $.
-    $d K a b c d f g m x y z $.  $d R a b c d f g m x y z $.
-    $d T a b c d f g m x y z $.  $d U a b c d f g m x y z $.
-    $d V a b c d f g m x y z $.  $d a b c d f g m ph x y z $.
+    $d D c d f z $.  $d H d f $.  $d K z $.  $d R c $.  $d R f $.  $d R g $.
+    $d R z $.  $d T c $.  $d T f $.  $d T g $.  $d T z $.  $d U f g z $.
+    $d V c f z $.  $d ph c d f z $.  $d d g $.
     rhmextsplitfamfo.a $e |- A = ( ( subringAlg ` R ) ` T ) $.
     rhmextsplitfamfo.t $e |- T = ( Base ` K ) $.
     rhmextsplitfamfo.c $e |- C = { g e. ( R RingIso R ) |
@@ -559687,8 +558210,9 @@ $)
     $( Every base-fixing automorphism of the intermediate field that is in the
        codomain of the restriction map extends to the finite ambient extension
        if the ambient field is generated over it by the roots of a finite
-       family of split polynomials over the base.  (Contributed by Beckett
-       Kaplinski, 29-Nov-2026.) $)
+       family of split polynomials over the base.  Proof prepared with AI
+       assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
+       29-Nov-2026.) $)
     rhmextsplitfamfo $p |- ( ph -> H : C -onto-> D ) $=
       ( vd cv wcel wa crs co cres wceq crh wrex cfv wral cfinext wbr adantr wss
       csdrg cress simpr id fveq1d eqeq1d ralbidv elrab2 sylib simpld rimrhm syl
@@ -559709,12 +558233,9 @@ $)
   $}
 
   ${
-    $d A a b c f g n x y z $.  $d C a b c f g n x y z $.
-    $d D a b c f g n x y z $.  $d H a b c f g n x y z $.
-    $d K a b c f g n x y z $.  $d R a b c f g n x y z $.
-    $d T a b c f g n x y z $.  $d U a b c f g n x y z $.
-    $d V a b c f g n x y z $.  $d W a b c f g n x y z $.
-    $d a b c f g n ph x y z $.
+    $d C c f z $.  $d D c f z $.  $d H f $.  $d K z $.  $d R c $.  $d R f $.
+    $d R g $.  $d R z $.  $d T c $.  $d T f $.  $d T g $.  $d T z $.
+    $d U f g z $.  $d V c f z $.  $d ph c f z $.
     rhmextsplsubfamfo.a $e |- A = ( ( subringAlg ` R ) ` T ) $.
     rhmextsplsubfamfo.t $e |- T = ( Base ` K ) $.
     rhmextsplsubfamfo.c $e |- C = { g e. ( R RingIso R ) |
@@ -559736,8 +558257,8 @@ $)
     rhmextsplsubfamfo.p $e |- ( ( ph /\ c e. V ) -> c e. ( Split1p ` R ) ) $.
     $( In a finite splitting field, restriction to the subfield generated by
        the roots of any subfamily is an onto map between the automorphisms
-       fixing the base field.  (Contributed by Beckett Kaplinski,
-       29-Nov-2026.) $)
+       fixing the base field.  Proof prepared with AI assistance from OpenAI
+       Codex.  (Contributed by Beckett Kaplinski, 29-Nov-2026.) $)
     rhmextsplsubfamfo $p |- ( ph -> H : C -onto-> D ) $=
       ( cv ce1 cfv ccnv c0g csn cima ciun cun wss ssun1 a1i cfldgen co cbs eqid
       cfldext wbr wcel finextfldext fldextfld1 syl flddrngd fldextsubrg subrgss
@@ -559770,8 +558291,7 @@ $)
 
 
   ${
-    $d R a f k m s x y $.  $d S a f k m s x y $.  $d T a f k m s x y $.
-    $d U a f k m s x y $.  $d a f k m ph s x y $.
+    $d R f $.  $d ph f $.
     ply1rootsfldgen.u $e |- U = ( R fldGen ( T u.
       U_ f e. S ( `' ( ( eval1 ` R ) ` f ) " { ( 0g ` R ) } ) ) ) $.
     ply1rootsfldgen.r $e |- ( ph -> R e. Field ) $.
@@ -559780,8 +558300,8 @@ $)
     ply1rootsfldgen.c $e |- ( ( ph /\ f e. S ) -> ran ( coe1 ` f ) C_ T ) $.
     $( The field obtained by adjoining all the ambient roots of a family of
        polynomials is generated internally by those roots and the set
-       containing the coefficients.  (Contributed by Beckett Kaplinski,
-       29-Nov-2026.) $)
+       containing the coefficients.  Proof prepared with AI assistance from
+       OpenAI Codex.  (Contributed by Beckett Kaplinski, 29-Nov-2026.) $)
     ply1rootsfldgen $p |- ( ph -> ( ( R |`s U ) fldGen ( T u.
       U_ f e. S ( `' ( ( eval1 ` ( R |`s U ) ) ` f )
             " { ( 0g ` ( R |`s U ) ) } ) ) ) = U ) $=
@@ -559802,12 +558322,13 @@ $)
 
 
   ${
-    $d F k q $.  $d R k q $.  $d k ph q $.
+    $d F k q $.  $d R k q $.
     ply1splitbase.r $e |- ( ph -> R e. Field ) $.
     ply1splitbase.m $e |- ( ph -> F e. ( Monic1p ` R ) ) $.
     ply1splitbase.0 $e |- ( ph -> ( ( deg1 ` R ) ` F ) = 0 ) $.
     $( A monic polynomial of degree zero splits over its coefficient field.
-       (Contributed by Beckett Kaplinski, 29-Nov-2026.) $)
+       Proof prepared with AI assistance from OpenAI Codex.  (Contributed by
+       Beckett Kaplinski, 29-Nov-2026.) $)
     ply1splitbase $p |- ( ph -> E. q e. Field E. k e. ( R RingHom q )
       ( k o. F ) e. ( Split1p ` q ) ) $=
       ( cv ccom cspl1p cfv wcel crh co wrex wceq cbs eqid syl cfield oveq2d cid
@@ -559823,8 +558344,10 @@ $)
 
 
   ${
-    $d F a h j k m p q s t x y $.  $d R a h j k m p q s t x y $.
-    $d a h j k m p ph q s t x y $.
+    $d F a $.  $d F h $.  $d F j $.  $d F k $.  $d F m $.  $d F p $.  $d F q $.
+    $d F s $.  $d F t $.  $d R a $.  $d R h $.  $d R j $.  $d R k $.  $d R m $.
+    $d R p $.  $d R q $.  $d R s $.  $d R t $.  $d ph a h j m p s t $.
+    $d a h j k m q s t $.
     ply1splitstep.r $e |- ( ph -> R e. Field ) $.
     ply1splitstep.m $e |- ( ph -> F e. ( Monic1p ` R ) ) $.
     ply1splitstep.n $e |- ( ph -> ( ( deg1 ` R ) ` F ) =/= 0 ) $.
@@ -559834,7 +558357,8 @@ $)
           ( j o. m ) e. ( Split1p ` t ) ) ) $.
     $( The splitting extension for a monic polynomial of positive degree
        follows from the existence of splitting extensions in lower degrees.
-       (Contributed by Beckett Kaplinski, 29-Nov-2026.) $)
+       Proof prepared with AI assistance from OpenAI Codex.  (Contributed by
+       Beckett Kaplinski, 29-Nov-2026.) $)
     ply1splitstep $p |- ( ph -> E. q e. Field E. k e. ( R RingHom q )
       ( k o. F ) e. ( Split1p ` q ) ) $=
       ( vp cfv wceq wcel eqid syl wa va ccom ce1 c0g cbs wrex crh cfield cspl1p
@@ -559889,13 +558413,15 @@ $)
 
 
   ${
-    $d F b c f j k m q r s t v w x y $.  $d R b c f j k m q r s t v w x y $.
-    $d b c f j k m ph q r s t v w x y $.
+    $d F f k q r x $.  $d R f k q r x $.  $d b c f j m r s t v w x y $.
+    $d j k $.  $d j q $.  $d k m $.  $d k s $.  $d k t $.  $d k w $.  $d k y $.
+    $d m q $.  $d q s $.  $d q t $.  $d q v $.  $d q w $.  $d q y $.
     ply1splitex.r $e |- ( ph -> R e. Field ) $.
     ply1splitex.m $e |- ( ph -> F e. ( Monic1p ` R ) ) $.
     $( Every monic univariate polynomial over a field splits into monic linear
-       factors after embedding its coefficient field in a field.  (Contributed
-       by Beckett Kaplinski, 29-Nov-2026.) $)
+       factors after embedding its coefficient field in a field.  Proof
+       prepared with AI assistance from OpenAI Codex.  (Contributed by Beckett
+       Kaplinski, 29-Nov-2026.) $)
     ply1splitex $p |- ( ph -> E. q e. Field E. k e. ( R RingHom q )
       ( k o. F ) e. ( Split1p ` q ) ) $=
       ( vw vv cfv wceq wcel crh wrex cfield eqid a1i fveq2d wral syl vf vr cdg1
@@ -559971,15 +558497,16 @@ $)
 
 
   ${
-    $d F p v w x $.  $d H p v w x $.  $d R p v w x $.  $d S p v w x $.
-    $d p ph v w x $.
+    $d F p v w $.  $d H p $.  $d H v $.  $d H w $.  $d H x $.  $d R p $.
+    $d R v $.  $d R w $.  $d R x $.  $d S p $.  $d S v $.  $d S w $.  $d S x $.
+    $d ph p $.  $d ph v $.  $d ph w $.  $d ph x $.  $d p x $.  $d v x $.
     spl1prhm.r $e |- ( ph -> R e. Field ) $.
     spl1prhm.s $e |- ( ph -> S e. Field ) $.
     spl1prhm.h $e |- ( ph -> H e. ( R RingHom S ) ) $.
     spl1prhm.f $e |- ( ph -> F e. ( Split1p ` R ) ) $.
     $( A monic polynomial that splits over a field still splits after an
-       embedding of the coefficient field.  (Contributed by Beckett Kaplinski,
-       29-Nov-2026.) $)
+       embedding of the coefficient field.  Proof prepared with AI assistance
+       from OpenAI Codex.  (Contributed by Beckett Kaplinski, 29-Nov-2026.) $)
     spl1prhm $p |- ( ph -> ( H o. F ) e. ( Split1p ` S ) ) $=
       ( vp vv cfv co wceq wcel c1 id syl cvv eqid vw cpl1 cmgp cgsu ccom cspl1p
       vx cv cdg1 cmn1 crab cword wrex cfield elexd isspl1p mpbid wa cmpt oveq2d
@@ -560025,8 +558552,6 @@ $)
   $}
 
   ${
-    $d F p v w x $.  $d H p v w x $.  $d R p v w x $.  $d S p v w x $.
-    $d p ph v w x $.
     spl1prhmrev.r $e |- ( ph -> R e. Field ) $.
     spl1prhmrev.s $e |- ( ph -> S e. Field ) $.
     spl1prhmrev.h $e |- ( ph -> H e. ( R RingHom S ) ) $.
@@ -560034,8 +558559,8 @@ $)
     spl1prhmrev.f $e |- ( ph ->
       ( H o. F ) e. ( Split1p ` ( S |`s ran H ) ) ) $.
     $( A transported polynomial that splits over the image field already splits
-       over its original field.  (Contributed by Beckett Kaplinski,
-       1-Dec-2026.) $)
+       over its original field.  Proof prepared with AI assistance from OpenAI
+       Codex.  (Contributed by Beckett Kaplinski, 1-Dec-2026.) $)
     spl1prhmrev $p |- ( ph -> F e. ( Split1p ` R ) ) $=
       ( ccom cfv wceq cbs co crs wcel flddrngd eqid syl ccnv coass a1i cid cres
       cspl1p crn wf1o drngrhmrniso rimf1o f1ococnv1 coeq1d cn0 c1o cmap wf cpl1
@@ -560049,16 +558574,18 @@ $)
 
 
   ${
-    $d i j k p r t w x y $.  $d F i j k p r t w x y $.
-    $d H i j k p r t w x y $.  $d R i j k p r t w x y $.
-    $d S i j k p r t w x y $.  $d i j k p ph r t w x y $.
+    $d F t $.  $d F w $.  $d F x $.  $d F y $.  $d H t $.  $d H w $.  $d H x $.
+    $d H y $.  $d R j $.  $d R k $.  $d R p $.  $d R t $.  $d R w $.  $d R x $.
+    $d R y $.  $d S t $.  $d S w $.  $d S x $.  $d S y $.  $d ph t $.
+    $d ph w $.  $d ph x $.  $d ph y $.  $d j t w x $.  $d j y $.  $d k p w $.
+    $d k x $.  $d p t $.  $d p x y $.  $d w y $.
     spl1prootim.r $e |- ( ph -> R e. Field ) $.
     spl1prootim.s $e |- ( ph -> S e. Field ) $.
     spl1prootim.h $e |- ( ph -> H e. ( R RingHom S ) ) $.
     spl1prootim.f $e |- ( ph -> F e. ( Split1p ` R ) ) $.
     $( The roots of a transported split polynomial are exactly the images of
-       its roots before transport.  (Contributed by Beckett Kaplinski,
-       30-Nov-2026.) $)
+       its roots before transport.  Proof prepared with AI assistance from
+       OpenAI Codex.  (Contributed by Beckett Kaplinski, 30-Nov-2026.) $)
     spl1prootim $p |- ( ph ->
       ( `' ( ( eval1 ` S ) ` ( H o. F ) ) " { ( 0g ` S ) } ) =
       ( H " ( `' ( ( eval1 ` R ) ` F ) " { ( 0g ` R ) } ) ) ) $=
@@ -560094,13 +558621,8 @@ $)
   $}
 
   ${
-    $d a b c f g h i j k p q r t v w x y z $.
-    $d D a b c f g h i j k p q r t v w x y z $.
-    $d E a b c f g h i j k p q r t v w x y z $.
-    $d H a b c f g h i j k p q r t v w x y z $.
-    $d M a b c f g h i j k p q r t v w x y z $.
-    $d U a b c f g h i j k p q r t v w x y z $.
-    $d a b c f g h i j k p ph q r t v w x y z $.
+    $d D f $.  $d E f $.  $d E x $.  $d H f $.  $d M f $.  $d M x $.  $d U f $.
+    $d ph f $.  $d ph x $.
     rhmextsplitroots.e $e |- ( ph -> E e. Field ) $.
     rhmextsplitroots.d $e |- ( ph -> D e. Field ) $.
     rhmextsplitroots.u $e |- ( ph -> U e. ( SubDRing ` E ) ) $.
@@ -560111,8 +558633,8 @@ $)
     $( An embedding extends across the adjunction of all roots of a split
        polynomial whose image splits in the target field.  The extended
        embedding maps the original root set onto the entire root set of the
-       transported polynomial.  (Contributed by Beckett Kaplinski,
-       1-Dec-2026.) $)
+       transported polynomial.  Proof prepared with AI assistance from OpenAI
+       Codex.  (Contributed by Beckett Kaplinski, 1-Dec-2026.) $)
     rhmextsplitroots $p |- ( ph -> E. f e.
       ( ( E |`s ( E fldGen ( U u. ( `' ( ( eval1 ` E ) ` M )
         " { ( 0g ` E ) } ) ) ) ) RingHom D )
@@ -560143,9 +558665,7 @@ $)
 
 
   ${
-    $d H i j k p r t v w x y $.  $d N i j k p r t v w x y $.
-    $d R i j k p r t v w x y $.  $d S i j k p r t v w x y $.
-    $d i j k p ph r t v w x y $.
+    $d N x $.  $d R x $.  $d S x $.
     spl1punitrans.r $e |- ( ph -> R e. Field ) $.
     spl1punitrans.s $e |- ( ph -> S e. Field ) $.
     spl1punitrans.h $e |- ( ph -> H e. ( R RingHom S ) ) $.
@@ -560156,8 +558676,9 @@ $)
         e. ( Split1p ` R ) ) $.
     $( If the roots-of-unity polynomial of a given exponent splits in a field,
        it also splits in the target of an embedding, and its roots in the
-       target are exactly the images of its roots in the source.  (Contributed
-       by Beckett Kaplinski, 1-Dec-2026.) $)
+       target are exactly the images of its roots in the source.  Proof
+       prepared with AI assistance from OpenAI Codex.  (Contributed by Beckett
+       Kaplinski, 1-Dec-2026.) $)
     spl1punitrans $p |- ( ph -> ( ( ( N
       ( .g ` ( mulGrp ` ( Poly1 ` S ) ) ) ( var1 ` S ) )
       ( -g ` ( Poly1 ` S ) ) ( ( algSc ` ( Poly1 ` S ) ) ` ( 1r ` S ) ) )
@@ -560178,8 +558699,7 @@ $)
   $}
 
   ${
-    $d i j k p ph r t v w x y $.  $d E i j k p r t v w x y $.
-    $d F i j k p r t v w x y $.  $d N i j k p r t v w x y $.
+    $d E y $.  $d F y $.  $d N y $.  $d ph x $.  $d x y $.
     fldextunitroots.e $e |- ( ph -> E /FldExt F ) $.
     fldextunitroots.n $e |- ( ph -> N e. NN0 ) $.
     fldextunitroots.f $e |- ( ph -> ( ( N
@@ -560188,7 +558708,8 @@ $)
         e. ( Split1p ` F ) ) $.
     $( Every root of unity of a given exponent in an extension field already
        belongs to the ground field if the corresponding binomial splits there.
-       (Contributed by Beckett Kaplinski, 2-Dec-2026.) $)
+       Proof prepared with AI assistance from OpenAI Codex.  (Contributed by
+       Beckett Kaplinski, 2-Dec-2026.) $)
     fldextunitroots $p |- ( ph -> A. x e. ( Base ` E )
       ( ( N ( .g ` ( mulGrp ` E ) ) x ) = ( 1r ` E )
         -> x e. ( Base ` F ) ) ) $=
@@ -560205,49 +558726,10 @@ $)
       KWRWGEWHXKVSVTWAWBVLWCWDWEWF $.
   $}
 
-  ${
-    $d H i j k p r t v w x y $.  $d N i j k p r t v w x y $.
-    $d R i j k p r t v w x y $.  $d S i j k p r t v w x y $.
-    $d T i j k p r t v w x y $.  $d U i j k p r t v w x y $.
-    $d V i j k p r t v w x y $.  $d W i j k p r t v w x y $.
-    $d i j k p ph r t v w x y $.
-    rhmresunitrans.v $e |- V = ( R |`s T ) $.
-    rhmresunitrans.w $e |- W = ( S |`s ( H " T ) ) $.
-    rhmresunitrans.r $e |- ( ph -> R e. Field ) $.
-    rhmresunitrans.s $e |- ( ph -> S e. Field ) $.
-    rhmresunitrans.t $e |- ( ph -> T e. ( SubDRing ` R ) ) $.
-    rhmresunitrans.u $e |- ( ph -> U e. ( SubDRing ` R ) ) $.
-    rhmresunitrans.b $e |- ( ph -> T C_ U ) $.
-    rhmresunitrans.h $e |- ( ph -> H e. ( ( R |`s U ) RingHom S ) ) $.
-    rhmresunitrans.n $e |- ( ph -> N e. NN0 ) $.
-    rhmresunitrans.f $e |- ( ph -> ( ( N
-      ( .g ` ( mulGrp ` ( Poly1 ` V ) ) ) ( var1 ` V ) )
-      ( -g ` ( Poly1 ` V ) ) ( ( algSc ` ( Poly1 ` V ) ) ` ( 1r ` V ) ) )
-        e. ( Split1p ` V ) ) $.
-    $( If a roots-of-unity polynomial splits in a subfield, it splits over the
-       image of that subfield under an embedding defined on a containing
-       subfield.  In particular, splitting over the bottom stage is preserved
-       by a tower embedding.  (Contributed by Beckett Kaplinski,
-       3-Dec-2026.) $)
-    rhmresunitrans $p |- ( ph -> ( ( N
-      ( .g ` ( mulGrp ` ( Poly1 ` W ) ) ) ( var1 ` W ) )
-      ( -g ` ( Poly1 ` W ) ) ( ( algSc ` ( Poly1 ` W ) ) ` ( 1r ` W ) ) )
-        e. ( Split1p ` W ) ) $=
-      ( cfv vx cv1 cpl1 cmgp cmg co cur cascl csg cspl1p wcel cv wceq crab cres
-      cbs cima cress cfield a1i csdrg fldsdrgfld syl2anc eqeltrd eqid mpbir2and
-      wss subsdrg drngrhmimasdrg crs crh drngrhmresiso cvv elexd ressabs eqtr4d
-      flddrngd eqcomd oveq12d eleqtrd rimrhm syl spl1punitrans simpld ) AGIUBTI
-      UCTZUDTUETUFIUGTZWEUHTTWEUITUFIUJTUKGUAULZIUDTUETUFWFUMUAIUPTUNFDUOZGWGHU
-      DTUETUFHUGTUMUAHUPTUNUQUMAUAHIWHGAHBDURUFZUSHWIUMAJUTZABUSUKDBVATZUKZWIUS
-      UKLNDBVBVCVDAICFDUQZURUFZUSIWNUMAKUTZACUSUKWMCVATUKWNUSUKMABEURUFZCDFADWP
-      VATUKWLDEVGZNPAEDBWPWPVEOVHVFZQACMVQZVIWMCVBVCVDAWHHIVJUFZUKWHHIVKUFUKAWH
-      WPDURUFZWNVJUFWTAWPCDFWSWRQVLAXAHWNIVJAXAWIHAEVMUKWQXAWIUMAEWKOVNPEDBVMVO
-      VCWJVPAIWNWOVRVSVTHIWHWAWBRSWCWD $.
-  $}
 
   ${
-    $d k p x y z $.  $d H k p x y z $.  $d R k p x y z $.  $d S k p x y z $.
-    $d T k p x y z $.  $d V k p x y z $.  $d W x y z $.  $d k p ph x y z $.
+    $d H k $.  $d H x $.  $d H y $.  $d R x $.  $d S x y $.  $d T x $.
+    $d V k $.  $d V x $.  $d V y $.  $d W x y $.  $d ph x y $.  $d k x $.
     spl1pfamim.w $e |- W = ran ( k e. V |-> ( H o. k ) ) $.
     spl1pfamim.r $e |- ( ph -> R e. Field ) $.
     spl1pfamim.s $e |- ( ph -> S e. Field ) $.
@@ -560261,7 +558743,8 @@ $)
     $( Transporting a finite generating family of split polynomials gives a
        finite family of split polynomials over the image of the coefficient
        subring.  Its roots generate the embedded field over that subring.
-       (Contributed by Beckett Kaplinski, 30-Nov-2026.) $)
+       Proof prepared with AI assistance from OpenAI Codex.  (Contributed by
+       Beckett Kaplinski, 30-Nov-2026.) $)
     spl1pfamim $p |- ( ph -> ( W e. Fin /\ A. y e. W
       ( y e. ( Split1p ` S ) /\ ran ( coe1 ` y ) C_ ( H " T ) )
       /\ ( S fldGen ( ( H " T ) u. U_ y e. W
@@ -560298,10 +558781,7 @@ $)
   $}
 
   ${
-    $d a b i j k p q r v w x y z $.  $d R a b i j k p q r v w x y z $.
-    $d T a b i j k p q r v w x y z $.  $d U p q x y $.
-    $d V a b i j k p q r v w x y z $.  $d W a b i j k p q r v w x y z $.
-    $d a b i j k p ph q r v w x y z $.
+    $d R x y $.  $d T x $.  $d V x y $.  $d W x y $.  $d ph x $.
     spl1pfamjoin.u $e |- ( ph -> U = ( R fldGen ( T u. U_ x e. V
       ( `' ( ( eval1 ` R ) ` x ) " { ( 0g ` R ) } ) ) ) ) $.
     spl1pfamjoin.r $e |- ( ph -> R e. Field ) $.
@@ -560316,8 +558796,8 @@ $)
       ( `' ( ( eval1 ` R ) ` x ) " { ( 0g ` R ) } ) ) ) = ( Base ` R ) ) $.
     $( Two successive adjunctions generated by roots of finite families of
        split polynomials over a common base give the finite extension generated
-       by the union of the families.  (Contributed by Beckett Kaplinski,
-       30-Nov-2026.) $)
+       by the union of the families.  Proof prepared with AI assistance from
+       OpenAI Codex.  (Contributed by Beckett Kaplinski, 30-Nov-2026.) $)
     spl1pfamjoin $p |- ( ph -> ( ( V u. W ) e. Fin
        /\ R /FinExt ( R |`s T )
        /\ ( A. x e. ( V u. W )
@@ -560351,17 +558831,9 @@ $)
   $}
 
   ${
-    $d a b c f g h i j k m p q r s u v w x y z $.
-    $d C a b c f g h i j k m p q r s u v w x y z $.
-    $d D a b c f g h i j k m p q r s u v w x y z $.
-    $d H a b c f g h i j k m p q r s u v w x y z $.
-    $d K a b c f g h i j k m p q r s u v w x y z $.
-    $d P a b c f g h i j k m p q r s u v w x y z $.
-    $d R a b c f g h i j k m p q r s u v w x y z $.
-    $d T a b c f g h i j k m p q r s u v w x y z $.
-    $d U a b c f g h i j k m p q r s u v w x y z $.
-    $d V a b c f g h i j k m p q r s u v w x y z $.
-    $d a b c f g h i j k m p ph q r s u v w x y z $.
+    $d C c f z $.  $d D c f z $.  $d H f $.  $d K z $.  $d P c f z $.
+    $d R c $.  $d R f $.  $d R g $.  $d R z $.  $d T c $.  $d T f $.  $d T g $.
+    $d T z $.  $d U f g z $.  $d V c f z $.  $d ph c f z $.
     rhmextsplpolyfo.t $e |- T = ( Base ` K ) $.
     rhmextsplpolyfo.c $e |- C = { g e. ( R RingIso R ) |
       A. z e. T ( g ` z ) = z } $.
@@ -560381,7 +558853,8 @@ $)
     $( Base-fixing automorphisms of the splitting field of any split polynomial
        over the base lift to the ambient finite splitting field.  The
        polynomial may be adjoined to the finite family that generates the
-       ambient field.  (Contributed by Beckett Kaplinski, 1-Dec-2026.) $)
+       ambient field.  Proof prepared with AI assistance from OpenAI Codex.
+       (Contributed by Beckett Kaplinski, 1-Dec-2026.) $)
     rhmextsplpolyfo $p |- ( ph -> ( U = ( R fldGen ( T u.
       ( `' ( ( eval1 ` R ) ` P ) " { ( 0g ` R ) } ) ) )
         /\ H : C -onto-> D ) ) $=
@@ -560408,80 +558881,18 @@ $)
       UOUURUVSYEUVTYFXQ $.
   $}
 
-  ${
-    $d a b c f g h i j k m p q r s u v w x y z $.
-    $d C a b c f g h i j k m p q r s u v w x y z $.
-    $d D a b c f g h i j k m p q r s u v w x y z $.
-    $d H a b c f g h i j k m p q r s u v w x y z $.
-    $d K a b c f g h i j k m p q r s u v w x y z $.
-    $d P a b c f g h i j k m p q r s u v w x y z $.
-    $d R a b c f g h i j k m p q r s u v w x y z $.
-    $d T a b c f g h i j k m p q r s u v w x y z $.
-    $d U a b c f g h i j k m p q r s u v w x y z $.
-    $d V a b c f g h i j k m p q r s u v w x y z $.
-    $d a b c f g h i j k m p ph q r s u v w x y z $.
-    rhmextsplpolyghm.t $e |- T = ( Base ` K ) $.
-    rhmextsplpolyghm.c $e |- C = { g e. ( R RingIso R ) |
-      A. z e. T ( g ` z ) = z } $.
-    rhmextsplpolyghm.d $e |- D = { g e. ( ( R |`s U ) RingIso ( R |`s U ) ) |
-      A. z e. T ( g ` z ) = z } $.
-    rhmextsplpolyghm.h $e |- H = ( f e. C |-> ( f |` U ) ) $.
-    rhmextsplpolyghm.u $e |- U = ( R fldGen ( T u. U_ c e. { P }
-      ( `' ( ( eval1 ` R ) ` c ) " { ( 0g ` R ) } ) ) ) $.
-    rhmextsplpolyghm.e $e |- ( ph -> R /FinExt K ) $.
-    rhmextsplpolyghm.n $e |- ( ph -> V e. Fin ) $.
-    rhmextsplpolyghm.g $e |- ( ph -> ( R fldGen ( T u. U_ c e. V
-      ( `' ( ( eval1 ` R ) ` c ) " { ( 0g ` R ) } ) ) ) = ( Base ` R ) ) $.
-    rhmextsplpolyghm.a $e |- ( ( ph /\ c e. V ) ->
-      ( c e. ( Split1p ` R ) /\ ran ( coe1 ` c ) C_ T ) ) $.
-    rhmextsplpolyghm.p $e |- ( ph -> P e. ( Split1p ` R ) ) $.
-    rhmextsplpolyghm.s $e |- ( ph -> ran ( coe1 ` P ) C_ T ) $.
-    $( Restriction to the splitting field of a split polynomial over the base
-       is a surjective group homomorphism from the base-fixing automorphisms of
-       the ambient finite splitting field.  (Contributed by Beckett Kaplinski,
-       2-Dec-2026.) $)
-    rhmextsplpolyghm $p |- ( ph ->
-      ( H e. ( ( ( SymGrp ` ( Base ` R ) ) |`s C ) GrpHom
-        ( ( SymGrp ` U ) |`s D ) )
-      /\ H : ( Base ` ( ( SymGrp ` ( Base ` R ) ) |`s C ) )
-        -onto-> ( Base ` ( ( SymGrp ` U ) |`s D ) ) ) ) $=
-      ( vx cbs cfv csymg cress cghm wcel wfo eqid csdrg csubrg ce1 ccnv c0g csn
-      co cima cun cfldgen wceq rhmextsplpolyfo simpld cfldext cfield fldextfld1
-      wbr finextfldext syl flddrngd fldextsdrg sdrgss cv wa simpr ccrg fldcrngd
-      adantr cpl1 crngringd spl1pcl ply1rootevl mpbid ex ssrdv unssd fldgensdrg
-      wss eqeltrd sdrgsubrg ssun1 a1i fldgenssid sstrd sseqtrrd crs wral fveq1d
-      wb eqeq1d ralbidv elrab2 simprd snssi cco1 crn elsni fveq2d rneqd eqsstrd
-      id rimrootfaminvar rimrestabghm rimfixsubg subgbas cdr sdrgdrng drngringd
-      csubg subrgbas sseqtrd eleqtrrd foeq123d jca ) AKFUGUHZUIUHZCUJVAZHUIUHZD
-      UJVAZUKVAULYKUGUHZYMUGUHZKUMZABYICDFGHIJKYIUNZPQRAHFUOUHZULZHFUPUHZULZAHF
-      GEFUQUHUHZURFUSUHZUTVBZVCZVDVAZYRAHUUFVEZCDKUMZABCDEFGHIJKLMNOPQRSTUAUBUC
-      UDUEVFZVGZAYIUUEFYQAFAFLVHVKFVIULZAFLTVLZFLVJVMZVNZAGUUDYIAGYRULZGYIWLAGF
-      LOUULVOZYIFGYQVPVMAUFUUDYIAUFVQZUUDULZUUQYIULZAUURVRZUUSUUQUUBUHUUCVEZUUT
-      UURUUSUVAVRAUURVSUUTUUQFEAFVTULUURAFUUMWAZWBAEFWCUHUGUHZULZUURAFEAFUVBWDZ
-      UDWEZWBWFWGVGWHWIWJZWKWMZHFWNVMZAGUUFHAGUUEUUFGUUEWLAGUUDWOWPAYIUUEFYQUUN
-      UVGWQWRUUJWSZAIVQZCULZVRZBFGHUVKEUTZNSAUUKUVLUUMWBUVMUVKFFWTVAZULZBVQZUVK
-      UHZUVQVEZBGXAZUVMUVLUVPUVTVRZAUVLVSUVLUWAXCUVMUVQJVQZUHZUVQVEZBGXAUVTJUVK
-      UVOCUWBUVKVEZUWDUVSBGUWEUWCUVRUVQUWEUVQUWBUVKUWEXOXBXDXEPXFWPWGZVGAGYTULZ
-      UVLAUUOUWGUUPGFWNVMWBUVMUVPUVTUWFXGAUVNUVCWLZUVLAUVDUWHUVFEUVCXHVMWBUVMNV
-      QZUVNULZVRZUWIXIUHZXJEXIUHZXJZGUWKUWLUWMUWKUWIEXIUWKUWJUWIEVEUVMUWJVSUWIE
-      XKVMXLXMUVMUWNGWLZUWJAUWOUVLUEWBWBXNXPXQAUUHYPAUUGUUHUUIXGACYNDYOKKKKVEAK
-      UNWPACYJYCUHULCYNVEABYICFGJYQPUVEAGHYIUVJAYSHYIWLUVHYIFHYQVPVMWRXRCYJYKYK
-      UNXSVMADYLYCUHZULDYOVEADFHUJVAZUGUHZUIUHZYCUHUWPABUWRDUWQGJUWRUNQAUWQAYSU
-      WQXTULUVHHFUWQUWQUNZYAVMYBAGHUWRUVJAUUAHUWRVEUVIHFUWQUWTYDVMZYEXRAYLUWSYC
-      AHUWRUIUXAXLXLYFDYLYMYMUNXSVMYGWGYH $.
-  $}
 
   ${
-    $d A d f g t z $.  $d C d $.  $d C t $.  $d C x $.  $d C y $.
-    $d C c f g z $.  $d D d $.  $d D t $.  $d D c f g z $.  $d E d f g t z $.
-    $d F d f g t z $.  $d H d $.  $d H t $.  $d H c f g z $.
-    $d I d f g t y z $.  $d K c f g z $.  $d L d f g t y z $.  $d P x $.
-    $d P c f g z $.  $d R d $.  $d R t $.  $d R x $.  $d R y $.
-    $d R c f g z $.  $d S d f g t z $.  $d T d $.  $d T t $.  $d T y $.
-    $d T c f g z $.  $d U d $.  $d U t $.  $d U c f g z $.  $d V c f g z $.
-    $d X d f g t z $.  $d Z x $.  $d Z d f g t y z $.  $d c f g ph z $.
-    $d d f g ph t y z $.  $d f g ph t y z $.  $d g x $.  $d g ph t y z $.
-    $d ph x $.  $d ph t y z $.  $d t y z $.  $d x y z $.  $d y z $.
+    $d A g z $.  $d C c $.  $d C d $.  $d C f $.  $d C g $.  $d C t $.
+    $d C x $.  $d C y $.  $d C z $.  $d D c $.  $d D f $.  $d D t $.  $d D z $.
+    $d E t z $.  $d F t z $.  $d H f t $.  $d I d $.  $d I f $.  $d I g $.
+    $d I t $.  $d I y $.  $d I z $.  $d K z $.  $d L d $.  $d L t $.  $d L y $.
+    $d P c $.  $d P f $.  $d P x $.  $d P z $.  $d R c $.  $d R f $.  $d R g $.
+    $d R x $.  $d R y $.  $d R z $.  $d S g $.  $d T c $.  $d T f $.  $d T g $.
+    $d T z $.  $d U f g z $.  $d V c f z $.  $d X t z $.  $d Z f $.  $d Z g $.
+    $d Z t $.  $d Z x $.  $d ph c $.  $d ph d $.  $d ph f $.  $d ph g $.
+    $d ph t $.  $d ph x $.  $d ph y $.  $d ph z $.  $d d g t z $.  $d f g y $.
+    $d g x $.  $d x y z $.
     rhmextsplpolyact.t $e |- T = ( Base ` K ) $.
     rhmextsplpolyact.c $e |- C = { g e. ( R RingIso R ) |
       A. z e. T ( g ` z ) = z } $.
@@ -560515,8 +558926,8 @@ $)
       ( ( `' Z o. ( f |` ran Z ) ) o. Z ) ) $.
     $( Transporting an indexed family of roots from a field that realizes every
        permutation gives the full symmetric action on the transported roots in
-       the ambient finite splitting field.  (Contributed by Beckett Kaplinski,
-       2-Dec-2026.) $)
+       the ambient finite splitting field.  Proof prepared with AI assistance
+       from OpenAI Codex.  (Contributed by Beckett Kaplinski, 2-Dec-2026.) $)
     rhmextsplpolyact $p |- ( ph ->
       ( Z : I -1-1-> ( Base ` R )
       /\ ( L e. ( ( ( SymGrp ` ( Base ` R ) ) |`s C ) GrpHom
@@ -560554,138 +558965,22 @@ $)
       ANUWCVUPFVUIUWCVQZVVDVUTDKVVEVVCVUSVURVVEVURVUIUWCVVEYKYLYMUUGUGUUHWJYBZX
       CAKUXDVOZVUMAUYAVVGUYBKIYHWGXQAUYIVUMUYKXQAHUUPVIYRKVTVUMUPXQVUNVUQVVAVVF
       YNUUJUUKVUOUULYOVUHVULYJAVUGVUKBNFUWCVUIVQZVUFVUJVUEVVHUWCVUIVUEVVHYKUUMY
-      MUUNWJYBADVGEFGUWAIJKLMNOPQRUBUCUEUGUHVDUIVBUYNUTUSVUCVAAUXMUXNUXOYNAUWTR
-      UWRUBYPURRUWRUBYSWGVEUUOUUQZUURAUYQUWBAUVSUYQVUAVVIUUSAFUVTUWAUWATTTTVQAT
-      WEWJAFUVPUUTVIVOFUVTVQZADUVNFIKNUXQUGUYJVUDUVAFUVPUVQUVQWEUVBWGZUWAUWAVQA
-      VUBWJUVCYBZAUWICUVTAUWDUVTVOZXPZUWHBRVVNUWCRVOZXPZUWCUYSVIZUWEUWGVVPRUVNU
-      WCUWDUCVVNRUVNUCYPZVVOAVVRVVMAUVOVVRUYPRUVNUCYSWGXQXQVVNVVOXMZYQVVPUWCUYR
-      VIVVQUWGVVPUWCUYRUYSVVNUYTVVOVVNVVMUYTAVVMXMZVVNUYTCUVTVRZVVMUYTUVEAVWAVV
-      MAVUAVWAAUVSUYQVUAVVIUVDAVVJVUAVWAYJVVKUYTCFUVTUVFWGYBXQUYTCUVTUVGWGUVHXQ
-      YLVVPRRUWCUCUWFVVNRRUWFYPZVVOVVNUWFUWAVOVWBVVNUVTUWAUWDTAUVTUWATYPZVVMAUW
-      BVWCVVLUVTUWATUVIWGXQVVTUVJRUWAUWFUVRUVRWEVUBUVKWGXQVVSYQYTYTYOYOUVLUVM
-      $.
-  $}
-
-  ${
-    $d B G I L M N Q R W Y ph $.  $d W C D H K P U V $.
-    $d B a b c d f g h i j k m p q r s t u v w x y z $.
-    $d G a b c d f g h i j k m p q r s t u v w x y z $.
-    $d J a b c d f g h i j k m p q r s t u v w x y z $.
-    $d M a b c d f g h i j k m p q r s t u v w x y z $.
-    $d N a b c d f g h i j k m p q r s t u v w x y z $.
-    $d Q a b c d f g h i j k m p q r s t u v w x y z $.
-    $d W a b c d f g h i j k m p q r s t u v w x y z $.
-    $d Y a b c d f g h i j k m p q r s t u v w x y z $.
-    $d a b c f g h i j k m p q r s u v w x y z $.
-    $d C a b c f g h i j k m p q r s u v w x y z $.
-    $d D a b c f g h i j k m p q r s u v w x y z $.
-    $d H a b c f g h i j k m p q r s u v w x y z $.
-    $d K a b c f g h i j k m p q r s u v w x y z $.
-    $d P a b c f g h i j k m p q r s u v w x y z $.
-    $d R a b c f g h i j k m p q r s u v w x y z $.
-    $d U a b c f g h i j k m p q r s u v w x y z $.
-    $d V a b c f g h i j k m p q r s u v w x y z $.
-    $d a b c f g h i j k m p ph q r s u v w x y z $.
-    $d A a b c d f g h i j k m p q r s t u v w x y z $.
-    $d E a b c d f g h i j k m p q r s t u v w x y z $.
-    $d F a b c d f g h i j k m p q r s t u v w x y z $.
-    $d I a b c d f g h i j k m p q r s t u v w x y z $.
-    $d L a b c d f g h i j k m p q r s t u v w x y z $.
-    $d S a b c d f g h i j k m p q r s t u v w x y z $.
-    $d X a b c d f g h i j k m p q r s t u v w x y z $.
-    $d Z a b c d f g h i j k m p q r s t u v w x y z $.
-    $d d t C D H K P R U V a b c f g h i j k m p ph q r s u v w x y z $.
-    rhmextsplpolynoroot.t $e |- ( W ` 0 ) = ( Base ` K ) $.
-    rhmextsplpolynoroot.c $e |- C = { g e. ( R RingIso R ) |
-      A. z e. ( W ` 0 ) ( g ` z ) = z } $.
-    rhmextsplpolynoroot.d $e |- D = { g e. ( ( R |`s U ) RingIso ( R |`s U ) )
-      | A. z e. ( W ` 0 ) ( g ` z ) = z } $.
-    rhmextsplpolynoroot.h $e |- H = ( f e. C |-> ( f |` U ) ) $.
-    rhmextsplpolynoroot.u $e |- U = ( R fldGen ( ( W ` 0 ) u. U_ c e. { P }
-      ( `' ( ( eval1 ` R ) ` c ) " { ( 0g ` R ) } ) ) ) $.
-    rhmextsplpolynoroot.e $e |- ( ph -> R /FinExt K ) $.
-    rhmextsplpolynoroot.n $e |- ( ph -> V e. Fin ) $.
-    rhmextsplpolynoroot.g $e |- ( ph -> ( R fldGen ( ( W ` 0 ) u. U_ c e. V
-      ( `' ( ( eval1 ` R ) ` c ) " { ( 0g ` R ) } ) ) ) = ( Base ` R ) ) $.
-    rhmextsplpolynoroot.a $e |- ( ( ph /\ c e. V ) ->
-      ( c e. ( Split1p ` R ) /\ ran ( coe1 ` c ) C_ ( W ` 0 ) ) ) $.
-    rhmextsplpolynoroot.p $e |- ( ph -> P e. ( Split1p ` R ) ) $.
-    rhmextsplpolynoroot.s $e |- ( ph -> ran ( coe1 ` P ) C_ ( W ` 0 ) ) $.
-    rhmextsplpolynoroot.i $e |- ( ph -> I e. Fin ) $.
-    rhmextsplpolynoroot.x $e |- ( ph -> X : I -1-1-> ( Base ` S ) ) $.
-    rhmextsplpolynoroot.b $e |- ( ph -> A C_ ( Base ` S ) ) $.
-    rhmextsplpolynoroot.f $e |- ( ph -> F e. ( S RingIso ( R |`s U ) ) ) $.
-    rhmextsplpolynoroot.q $e |- ( ph -> ( F " A ) = ( W ` 0 ) ) $.
-    rhmextsplpolynoroot.j $e |- Z = ( F o. X ) $.
-    rhmextsplpolynoroot.r $e |- ( ph -> ran Z =
-      ( `' ( ( eval1 ` R ) ` P ) " { ( 0g ` R ) } ) ) $.
-    rhmextsplpolynoroot.v $e |- E = { g e. ( S RingIso S ) |
-      A. z e. A ( g ` z ) = z } $.
-    rhmextsplpolynoroot.y $e |- ( ph ->
-      A. d e. ( Base ` ( SymGrp ` I ) ) E. g e. E
-        ( X o. d ) = ( g o. X ) ) $.
-    rhmextsplpolynoroot.l $e |- L = ( f e. C |->
-      ( ( `' Z o. ( f |` ran Z ) ) o. Z ) ) $.
-    rhmextsplpolynoroot.base $e |- B = ( Base ` R ) $.
-    rhmextsplpolynoroot.grp $e |- G = ( ( SymGrp ` B ) |`s C ) $.
-    rhmextsplpolynoroot.radt $e |- Q = ( i e. ( 0 ... N ) |->
-      { g e. ( R RingIso R ) | A. z e. ( W ` i ) ( g ` z ) = z } ) $.
-    rhmextsplpolynoroot.radl $e |- ( ph -> N e. NN0 ) $.
-    rhmextsplpolynoroot.radbnd $e |- ( ( ph /\ k e. ( 0 ... N ) ) ->
-      ( ( W ` 0 ) C_ ( W ` k ) /\ ( W ` k ) C_ B ) ) $.
-    rhmextsplpolynoroot.rada $e |- ( ( ( ph /\ k e. NN0 ) /\ k < N ) ->
-      ( ( M ` k ) e. B /\ ( M ` k ) =/= ( 0g ` R )
-        /\ ( Y ` k ) e. NN0 ) ) $.
-    rhmextsplpolynoroot.radp $e |- ( ( ( ph /\ k e. NN0 ) /\ k < N ) ->
-      ( ( Y ` k ) ( .g ` ( mulGrp ` R ) ) ( M ` k ) ) e. ( W ` k ) ) $.
-    rhmextsplpolynoroot.radunity $e |- ( ( ( ph /\ k e. NN0 ) /\ k < N ) ->
-      ( ( ( Y ` k ) ( .g ` ( mulGrp ` ( Poly1 ` K ) ) ) ( var1 ` K ) )
-        ( -g ` ( Poly1 ` K ) ) ( ( algSc ` ( Poly1 ` K ) ) ` ( 1r ` K ) ) )
-          e. ( Split1p ` K ) ) $.
-    rhmextsplpolynoroot.rads $e |- ( ( ( ph /\ k e. NN0 ) /\ k < N ) ->
-      ( W ` ( k + 1 ) ) = ( R fldGen ( ( W ` k ) u. { ( M ` k ) } ) ) ) $.
-    rhmextsplpolynoroot.rad5 $e |- ( ph -> 5 <_ ( # ` I ) ) $.
-    rhmextsplpolynoroot.radx $e |- ( ph -> J e. I ) $.
-    $( A root transported from a field realizing all permutations of at least
-       five indexed roots is absent from the final stage of a radical tower
-       over the coefficient field.  The ambient field is a finite splitting
-       field over the bottom of the tower, and the roots-of-unity polynomials
-       for the radical steps split in the coefficient field.  (Contributed by
-       Beckett Kaplinski, 2-Dec-2026.) $)
-    rhmextsplpolynoroot $p |- ( ph -> -. ( Z ` J ) e. ( W ` N ) ) $=
-      ( vy vx csymg cfv cress co cv wceq cc0 wral crs crab oveq2i eqtri cfldext
-      wbr cfield wcel finextfldext fldextfld1 syl cn0 wa clt cmgp cmg wi adantr
-      cur cbs c0g wne simp3d fldextunitroots a1i eqcomd wss cfz w3a nn0re simpr
-      cr wb mpbird simpld mpd raleq ax-mp cghm wfo wf1 cfn fveq2i oveq1i fveq2d
-      eqid simpll cle simplr ltled 3jca elfz2nn0 jca eqsstrd imim2d ralimdv cvv
-      sseld rhmextsplpolyact simprd simp1d eleqtrrd simp2d foeq123d f1eq123d id
-      elex eqeq12d rsp rspcdva rimradicalnoroot ) ABWEUDDTIHMNOUGUCRUEUIUAUJVNR
-      DWGWHZEWIWJZUVFBWKZMWKWHUVHWLBWMUGWHZWNMIIWOWJWPZWIWJVOEUVJUVFWIUNWQWRVPA
-      IUBWSWTZIXAXBAIUBURXCZIUBXDXEVQVRVSVTAOWKZXFXBZXGZUVMUEXHWTZXGZUVMUIWHZUV
-      HIXIWHXJWHWJIXMWHWLZUVHUVMUGWHZXBZXKZBDWNZUWBBIXNWHZWNZUVQUVSUVHUBXNWHZXB
-      ZXKZBUWDWNUWEUVQBIUBUVRUVOUVKUVPAUVKUVNUVLXLXLUVQUVMUDWHZDXBUWIIXOWHXPUVR
-      XFXBVSXQWAXRUVQUWHUWBBUWDUVQUWGUWAUVSUVQUWFUVTUVHUVQUWFUVIUVTUVQUVIUWFUVI
-      UWFWLUVQUMXSXTUVQUVIUVTYAZUVTDYAZUVQAUVMWMUEYBWJXBZXGUWJUWKXGUVQAUWLAUVNU
-      VPUUAUVQUWLUVNUEXFXBZUVMUEUUBWTZYCZUVQUVNUWMUWNAUVNUVPUUCZUVOUWMUVPAUWMUV
-      NVQXLXLZUVQUVMUEUVQUVNUVMYFXBUWPUVMYDXEUVQUWMUEYFXBUWQUEYDXEUVOUVPYEUUDUU
-      EUWLUWOYGUVQUVMUEUUFXSYHUUGVRXEYIUUHUULUUIUUJYJUWCUWEYGZUVQDUWDWLZUWRVNUW
-      BBDUWDYKYLXSYHWBVDWCAUCUWDWGWHZEWIWJZTWGWHZYMWJZRUXBYMWJZAUCUXCXBZUXAXNWH
-      ZUXBXNWHZUCYNZWFWKZUJWHZWEWKZWHZUXIUXKUCWHZWHZUJWHZWLZWFTWNZWEUXFWNZATUWD
-      UJYOZUXEUXHUXRYCZAWFWEBCEFGIJUVIKLMPQSTUBUCUFUHUJUKULUMUNUOUPUQURUSUTVAVB
-      VCATYPXBTUUKXBVDTYPUVAXEVEVFVGVHVIVJVKVLVMUUMZUUNZUUOUXDUXCWLARUXAUXBYMRU
-      VGUXAVOUVFUWTEWIDUWDWGVNYQYRWRZYRXSUUPARXNWHZUXGUCYNUXHAUXEUXHUXRUYBUUQAU
-      YDUXFUXGUXGUCUCUCUCWLAUCYTXSUYDUXFWLZARUXAXNUYCYQZXSUXGUXGWLAUXGYTXSUURYH
-      ATDUJYOUXSAUXSUXTUYAYIATTDUWDUJUJUJUJWLAUJYTXSTTWLATYTXSUWSAVNXSUUSYHWDAU
-      XKUYDXBZXGZUXPUAUJWHZUXKWHZUAUXMWHZUJWHZWLWFTUAUXIUAWLZUXLUYJUXOUYLUYMUXJ
-      UYIUXKUYMUXIUAUJUYMUUTZYSYSUYMUXNUYKUJUYMUXIUAUXMUYNYSYSUVBUYHUYGUXQAUYGY
-      EUYHUXQWEUYDWNZUYGUXQXKAUYOUYGAUYOUXRAUXEUXHUXRUYBXQUYOUXRYGZAUYEUYPUYFUX
-      QWEUYDUXFYKYLXSYHXLUXQWEUYDUVCXEYJAUATXBUYGWDXLUVDUVE $.
+      MUUNWJYBADVGEFGUWAIJKLMNOPQRUBUCUEUHVDUIVBUYNUTUSVUCVAAUXMUXNUXOYNAUWTRUW
+      RUBYPURRUWRUBYSWGVEUUOUUQZUURAUYQUWBAUVSUYQVUAVVIUUSAFUVTUWAUWATTTTVQATWE
+      WJAFUVPUUTVIVOFUVTVQZADUVNFIKNUXQUGUYJVUDUVAFUVPUVQUVQWEUVBWGZUWAUWAVQAVU
+      BWJUVCYBZAUWICUVTAUWDUVTVOZXPZUWHBRVVNUWCRVOZXPZUWCUYSVIZUWEUWGVVPRUVNUWC
+      UWDUCVVNRUVNUCYPZVVOAVVRVVMAUVOVVRUYPRUVNUCYSWGXQXQVVNVVOXMZYQVVPUWCUYRVI
+      VVQUWGVVPUWCUYRUYSVVNUYTVVOVVNVVMUYTAVVMXMZVVNUYTCUVTVRZVVMUYTUVEAVWAVVMA
+      VUAVWAAUVSUYQVUAVVIUVDAVVJVUAVWAYJVVKUYTCFUVTUVFWGYBXQUYTCUVTUVGWGUVHXQYL
+      VVPRRUWCUCUWFVVNRRUWFYPZVVOVVNUWFUWAVOVWBVVNUVTUWAUWDTAUVTUWATYPZVVMAUWBV
+      WCVVLUVTUWATUVIWGXQVVTUVJRUWAUWFUVRUVRWEVUBUVKWGXQVVSYQYTYTYOYOUVLUVM $.
   $}
 
 
   ${
-    $d k x y $.  $d H k x y $.  $d R k x y $.  $d S k x y $.  $d T k x y $.
-    $d V k x y $.  $d W x y $.  $d X x y $.  $d k ph x y $.
+    $d H k $.  $d H x $.  $d H y $.  $d R x $.  $d S x y $.  $d T x y $.
+    $d V k $.  $d V x $.  $d V y $.  $d W x y $.  $d X y $.  $d ph x y $.
+    $d k x $.
     spl1pfamimjoin.w $e |- W = ran ( k e. V |-> ( H o. k ) ) $.
     spl1pfamimjoin.r $e |- ( ph -> R e. Field ) $.
     spl1pfamimjoin.s $e |- ( ph -> S e. Field ) $.
@@ -560703,8 +558998,8 @@ $)
       ( `' ( ( eval1 ` S ) ` y ) " { ( 0g ` S ) } ) ) ) = ( Base ` S ) ) $.
     $( Transporting an earlier family of split polynomials and adjoining a new
        family gives a finite splitting extension over the image of the common
-       coefficient subfield.  (Contributed by Beckett Kaplinski,
-       30-Nov-2026.) $)
+       coefficient subfield.  Proof prepared with AI assistance from OpenAI
+       Codex.  (Contributed by Beckett Kaplinski, 30-Nov-2026.) $)
     spl1pfamimjoin $p |- ( ph -> ( ( W u. X ) e. Fin
       /\ S /FinExt ( S |`s ( H " T ) )
       /\ ( A. y e. ( W u. X )
@@ -560722,53 +559017,21 @@ $)
       $.
   $}
 
-  ${
-    $d k p x y $.  $d H k p x y $.  $d J k p x y $.  $d R k p x y $.
-    $d S k p x y $.  $d T k p x y $.  $d V k p x y $.  $d k p ph x y $.
-    spl1pfamimuniq.r $e |- ( ph -> R e. Field ) $.
-    spl1pfamimuniq.s $e |- ( ph -> S e. Field ) $.
-    spl1pfamimuniq.h $e |- ( ph -> H e. ( R RingHom S ) ) $.
-    spl1pfamimuniq.j $e |- ( ph -> J e. ( R RingHom S ) ) $.
-    spl1pfamimuniq.t $e |- ( ph -> T e. ( SubRing ` R ) ) $.
-    spl1pfamimuniq.e $e |- ( ph -> ( H |` T ) = ( J |` T ) ) $.
-    spl1pfamimuniq.v $e |- ( ph -> V e. Fin ) $.
-    spl1pfamimuniq.p $e |- ( ( ph /\ x e. V ) ->
-      x e. ( Split1p ` R ) ) $.
-    spl1pfamimuniq.c $e |- ( ( ph /\ x e. V ) -> ran ( coe1 ` x ) C_ T ) $.
-    spl1pfamimuniq.g $e |- ( ph -> ( R fldGen ( T u. U_ x e. V
-      ( `' ( ( eval1 ` R ) ` x ) " { ( 0g ` R ) } ) ) ) = ( Base ` R ) ) $.
-    $( Two embeddings of a field generated by roots of a finite family of split
-       polynomials have the same image if they agree on the coefficient
-       subring.  (Contributed by Beckett Kaplinski, 1-Dec-2026.) $)
-    spl1pfamimuniq $p |- ( ph -> ran H = ran J ) $=
-      ( cfv wceq vy vk cima ccom cmpt crn ce1 ccnv c0g csn ciun cun cfldgen cfn
-      cv co wcel cspl1p cco1 wss wa wral eqid spl1pfamim simp3d cres resima a1i
-      imaeq1d eqtrd eqtr3d id coeq2d cbvmptv cn0 c1o cmap cress cbs cpl1 csubrg
-      adantr crg fldcrngd crngringd spl1pcl ressply1coeff ply1basf syl subrgbas
-      wf mpbird feq3d frnd cores coeq1d mpteq2dva eqtr4d iuneq1d uneq12d oveq2d
-      rneqd ) ADFEUCZUAUBHFUBUOZUDZUEZUFZUAUOZDUGSSUHDUISUJUCZUKZULZUMUPZFUFZGU
-      FZAXGUNUQXHDURSUQZXHUSSUFZXCUTVAUAXGVBXLXMTABUACDEUBFHXGXGVCIJKMOPQRVDVEA
-      XLDGEUCZUAUBHGXDUDZUEZUFZXIUKZULZUMUPZXNAXKYBDUMAXCXQXJYAAFEVFZEUCZXCXQYE
-      XCTAFEVGVHAYEGEVFZEUCZXQAYDYFENVIYGXQTAGEVGVHVJVKAUAXGXTXIAXFXSAXFBHFBUOZ
-      UDZUEZXSXFYJTAUBBHXEYIXDYHTZXDYHFYKVLZVMVNVHAYJBHGYHUDZUEZXSABHYIYMAYHHUQ
-      ZVAZYDYHUDZYIYMYPYHUFEUTZYQYITYPVOVPVQUPZEYHYPYSEYHWKYSCEVRUPZVSSZYHWKZYP
-      YHYTVTSZVSSZUQZUUBYPUUEYHUSSUFEUTQYPCEYHAECWASUQZYOMWBYPCYHACWCUQYOACACIW
-      DWEWBPWFWGWLUUDUUCYTYHUUAUUCVCUUDVCUUAVCWHWIYPEUUAYHYSAEUUATZYOAUUFUUGMEC
-      YTYTVCWJWIWBWMWLWNZFYHEWOWIYPYQYFYHUDZYMYPYDYFYHAYDYFTYONWBWPYPYRUUIYMTUU
-      HGYHEWOWIVJVKWQXSYNTAUBBHXRYMYKXDYHGYLVMVNVHWRVJXBWSWTXAAXTUNUQXOXPXQUTVA
-      UAXTVBYCXNTABUACDEUBGHXTXTVCIJLMOPQRVDVEVJVK $.
-  $}
-
 
   ${
-    $d R a f g h k p q t u v w x y z $.  $d S a f g h k p q t u v w x y z $.
-    $d a f g h k p ph q t u v w x y z $.
+    $d R a $.  $d R f $.  $d R g $.  $d R h $.  $d R k $.  $d R p $.  $d R q $.
+    $d R t $.  $d R u $.  $d R x $.  $d R y $.  $d R z $.  $d S f k q x $.
+    $d ph a $.  $d ph g $.  $d ph h $.  $d ph p $.  $d ph t $.  $d ph u $.
+    $d ph x $.  $d ph y $.  $d ph z $.  $d a f g h k q t u y z $.  $d f p $.
+    $d h p $.  $d k p $.  $d p q $.  $d p t $.  $d p y $.  $d p z $.  $d x y $.
+    $d x z $.
     ply1splitfin.r $e |- ( ph -> R e. Field ) $.
     ply1splitfin.s $e |- ( ph -> S C_ ( Monic1p ` R ) ) $.
     ply1splitfin.n $e |- ( ph -> S e. Fin ) $.
     $( A finite set of monic univariate polynomials over a field has a common
-       extension in which every polynomial in the set splits.  (Contributed by
-       Beckett Kaplinski, 29-Nov-2026.) $)
+       extension in which every polynomial in the set splits.  Proof prepared
+       with AI assistance from OpenAI Codex.  (Contributed by Beckett
+       Kaplinski, 29-Nov-2026.) $)
     ply1splitfin $p |- ( ph -> E. q e. Field E. k e. ( R RingHom q )
       A. f e. S ( k o. f ) e. ( Split1p ` q ) ) $=
       ( cspl1p wcel wral wrex cfield id c0 wceq a1i syl wa vx vy vz vh vt vg vu
@@ -560829,11 +559092,11 @@ $)
   $}
 
   ${
-    $d H a b c f g i j k p q r u v w x y z $.
-    $d Q a b c f g i j k p q r u v w x y z $.
-    $d R a b c f g i j k p q r u v w x y z $.
-    $d S a b c f g i j k p q r u v w x y z $.
-    $d a b c f g i j k p ph q r u v w x y z $.
+    $d H c $.  $d H f $.  $d H g $.  $d H p $.  $d H u $.  $d H v $.  $d H y $.
+    $d Q f $.  $d Q g $.  $d Q p $.  $d Q u $.  $d Q v $.  $d Q y $.
+    $d R u v $.  $d S c $.  $d S f $.  $d S g $.  $d S p $.  $d S u $.
+    $d S v $.  $d S y $.  $d ph f p y $.  $d c f g p y $.  $d c u $.
+    $d f u v $.  $d g u $.
     ply1splfinim.r $e |- ( ph -> R e. Field ) $.
     ply1splfinim.q $e |- ( ph -> Q e. Field ) $.
     ply1splfinim.h $e |- ( ph -> H e. ( R RingHom Q ) ) $.
@@ -560843,7 +559106,8 @@ $)
       ( H o. f ) e. ( Split1p ` Q ) ) $.
     $( A field embedding over which a finite family splits can be restricted to
        a finite extension generated over its image field by the roots of the
-       family.  (Contributed by Beckett Kaplinski, 29-Nov-2026.) $)
+       family.  Proof prepared with AI assistance from OpenAI Codex.
+       (Contributed by Beckett Kaplinski, 29-Nov-2026.) $)
     ply1splfinim $p |- ( ph -> E. v e. Field E. u e. Field
       ( H e. ( R RingIso v ) /\ u /FinExt v
       /\ ( A. f e. S ( H o. f ) e. ( Split1p ` u )
@@ -560907,15 +559171,18 @@ $)
   $}
 
   ${
-    $d R a f g h k p q t u v w x y z $.  $d S a f g h k p q t u v w x y z $.
-    $d a f g h k p ph q t u v w x y z $.
+    $d R f $.  $d R g $.  $d R h $.  $d R k $.  $d R q $.  $d R u $.  $d R v $.
+    $d S f $.  $d S g $.  $d S h $.  $d S k $.  $d S q $.  $d S u $.  $d S v $.
+    $d ph f k q $.  $d f g k q $.  $d f h u v $.  $d h k $.  $d h q $.
+    $d k u $.  $d k v $.  $d q u $.  $d q v $.
     ply1splitfinext.r $e |- ( ph -> R e. Field ) $.
     ply1splitfinext.s $e |- ( ph -> S C_ ( Monic1p ` R ) ) $.
     ply1splitfinext.f $e |- ( ph -> S e. Fin ) $.
     $( Every finite family of monic polynomials over a field has a common
        finite splitting field over an isomorphic copy of that field, generated
-       by the roots of the transported family.  (Contributed by Beckett
-       Kaplinski, 29-Nov-2026.) $)
+       by the roots of the transported family.  Proof prepared with AI
+       assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
+       29-Nov-2026.) $)
     ply1splitfinext $p |- ( ph -> E. h e. _V E. v e. Field E. u e. Field
       ( h e. ( R RingIso v ) /\ u /FinExt v
       /\ ( A. f e. S ( h o. f ) e. ( Split1p ` u )
@@ -560940,14 +559207,15 @@ $)
   $}
 
   ${
-    $d R f h u v $.  $d S f h u v $.  $d f h ph u v $.
+    $d R f h u v $.  $d S f h u v $.  $d ph f h u v $.
     ply1splitfinemb.r $e |- ( ph -> R e. Field ) $.
     ply1splitfinemb.s $e |- ( ph -> S C_ ( Monic1p ` R ) ) $.
     ply1splitfinemb.f $e |- ( ph -> S e. Fin ) $.
     $( A finite family of monic polynomials splits over a field that is finite
        over the range of the coefficient-field embedding and generated over
-       that range by the roots of the transported family.  (Contributed by
-       Beckett Kaplinski, 29-Nov-2026.) $)
+       that range by the roots of the transported family.  Proof prepared with
+       AI assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
+       29-Nov-2026.) $)
     ply1splitfinemb $p |- ( ph -> E. h e. _V E. u e. Field
       ( h e. ( R RingHom u ) /\ u /FinExt ( u |`s ran h )
       /\ ( A. f e. S ( h o. f ) e. ( Split1p ` u )
@@ -560972,12 +559240,26 @@ $)
       YOYFXPYOXJXPUULWNYOYEXNXOYOYDXMXGUOYOYAXKXLUUKWOVLWPWGWQWRWSWTXAXBXAXC $.
   $}
 
+
+$(
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+  Independent coefficients and the coefficient field
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+
+  Specialization proves that the nonleading coefficients of the generic root
+  product are algebraically independent. The resulting substitution extends
+  to the fraction-field isomorphism ~ mplfraccoefiso , which transports the
+  generic monic polynomial by ~ mplfraccoefpoly .
+$)
+
   ${
-    $d a b c f h k m n p u x y z ph $.  $d A a b c f h k m n p u x y z $.
-    $d F a b c f h k m n p u x y z $.  $d G a b c f h k m n p u x y z $.
-    $d I a b c f h k m n p u x y z $.  $d N a b c f h k m n p u x y z $.
-    $d P a b c f h k m n p u x y z $.  $d R a b c f h k m n p u x y z $.
-    $d V a b c f h k m n p u x y z $.
+    $d A x $.  $d G k u $.  $d I x $.  $d N a $.  $d N f $.  $d N k $.
+    $d N p $.  $d N u $.  $d N x $.  $d N y $.  $d P a $.  $d P b $.  $d P c $.
+    $d P f $.  $d P k $.  $d P p $.  $d P u $.  $d P x $.  $d P y $.  $d V a $.
+    $d V f $.  $d V k $.  $d V p $.  $d V u $.  $d V x $.  $d V y $.
+    $d ph c $.  $d ph k $.  $d ph p $.  $d ph u $.  $d ph x $.  $d ph y $.
+    $d a b f k p u $.  $d a x $.  $d a y $.  $d b c $.  $d b x $.  $d b y $.
+    $d f n x $.  $d k n $.  $d k x $.  $d n p $.  $d n u $.  $d u x $.
     mpllinprodcoeffind.p $e |- P = ( I mPoly R ) $.
     mpllinprodcoeffind.a $e |- A = ( algSc ` P ) $.
     mpllinprodcoeffind.v $e |- V = ( I mVar R ) $.
@@ -560991,10 +559273,12 @@ $)
       ( G o. V ) = ( ( coe1 ` F ) |` I ) ) $.
     mpllinprodcoeffind.i $e |- I = ( 0 ..^ N ) $.
     mpllinprodcoeffind.n $e |- ( ph -> N e. NN0 ) $.
-    $( The nonleading coefficients of a generic root product over a field are
-       algebraically independent.  The substitution of these coefficients for
-       the indeterminates is injective.  (Contributed by Beckett Kaplinski,
-       3-Dec-2026.) $)
+    $( The nonleading coefficients of the generic root product are
+       algebraically independent over the scalar field.  Specialize the roots
+       in a splitting field to recover any prescribed coefficients.  This makes
+       the coefficient substitution injective.  See ~ mplfraccoefiso for the
+       fraction-field version.  Proof prepared with AI assistance from OpenAI
+       Codex.  (Contributed by Beckett Kaplinski, 3-Dec-2026.) $)
     mpllinprodcoeffind $p |- ( ph ->
       G : ( Base ` P ) -1-1-> ( Base ` P ) ) $=
       ( vk vf vu va vb vn vy vc vp cv ccom cspl1p cfv wcel cn0 cc0 cfz co cfrac
@@ -561046,8 +559330,9 @@ $)
   ${
     mon1pcoeflead.r $e |- ( ph -> F e. ( Monic1p ` R ) ) $.
     mon1pcoeflead.n $e |- ( ph -> ( ( deg1 ` R ) ` F ) = N ) $.
-    $( The coefficient of a monic polynomial at its degree is one.
-       (Contributed by Beckett Kaplinski, 3-Dec-2026.) $)
+    $( The coefficient of a monic polynomial at its degree is one.  Proof
+       prepared with AI assistance from OpenAI Codex.  (Contributed by Beckett
+       Kaplinski, 3-Dec-2026.) $)
     mon1pcoeflead $p |- ( ph -> ( ( coe1 ` F ) ` N ) = ( 1r ` R ) ) $=
       ( cdg1 cfv cco1 cur fveq2d cpl1 cbs wcel c0g wne wceq cmn1 w3a eqid mpbid
       wb ismon1p a1i simp3d eqtr3d ) ACBGHZHZCIHZHZDUIHBJHZAUHDUIFKACBLHZMHZNZC
@@ -561061,8 +559346,9 @@ $)
     ply1coefabove.x $e |- ( ph -> X e. NN0 ) $.
     ply1coefabove.d $e |- ( ph -> ( ( deg1 ` R ) ` F ) = N ) $.
     ply1coefabove.l $e |- ( ph -> N < X ) $.
-    $( A coefficient at an index greater than the degree is zero.  (Contributed
-       by Beckett Kaplinski, 3-Dec-2026.) $)
+    $( A coefficient at an index greater than the degree is zero.  Proof
+       prepared with AI assistance from OpenAI Codex.  (Contributed by Beckett
+       Kaplinski, 3-Dec-2026.) $)
     ply1coefabove $p |- ( ph -> ( ( coe1 ` F ) ` X ) = ( 0g ` R ) ) $=
       ( cfv wn wceq cle wbr cr wcel mpbid adantr eqid cco1 c0g wne clt wb ltnle
       nn0red syl2anc cdg1 cpl1 cbs cn0 simpr deg1ge syl3anc breq2d mtod nne a1i
@@ -561073,7 +559359,7 @@ $)
   $}
 
   ${
-    $d x ph $.  $d F x $.  $d I x $.  $d N x $.  $d Q x $.  $d R x $.
+    $d F x $.  $d Q x $.  $d ph x $.
     mon1pcoefid.i $e |- I = ( 0 ..^ N ) $.
     mon1pcoefid.r $e |- ( ph -> R e. Ring ) $.
     mon1pcoefid.n $e |- ( ph -> N e. NN0 ) $.
@@ -561084,8 +559370,8 @@ $)
     mon1pcoefid.c $e |- ( ph ->
       ( ( coe1 ` F ) |` I ) = ( ( coe1 ` Q ) |` I ) ) $.
     $( Two monic polynomials of the same degree with equal nonleading
-       coefficients are equal.  (Contributed by Beckett Kaplinski,
-       3-Dec-2026.) $)
+       coefficients are equal.  Proof prepared with AI assistance from OpenAI
+       Codex.  (Contributed by Beckett Kaplinski, 3-Dec-2026.) $)
     mon1pcoefid $p |- ( ph -> F = Q ) $=
       ( vx cfv wceq wcel adantr eqid cv cco1 cn0 wa clt wbr w3o simpr nn0red cr
       wral lttri4d cres cc0 cfzo co cz w3a nn0zd 3jca elfzo0z biimpri wb eleq2i
@@ -561105,8 +559391,7 @@ $)
   $}
 
   ${
-    $d p ph $.  $d F p $.  $d H p $.  $d I p $.  $d N p $.  $d Q p $.
-    $d R p $.  $d S p $.
+    $d F p $.  $d H p $.  $d R p $.  $d S p $.  $d ph p $.
     mon1pcoefmapid.i $e |- I = ( 0 ..^ N ) $.
     mon1pcoefmapid.r $e |- ( ph -> R e. Field ) $.
     mon1pcoefmapid.s $e |- ( ph -> S e. Field ) $.
@@ -561120,8 +559405,8 @@ $)
       ( H o. ( ( coe1 ` F ) |` I ) ) = ( ( coe1 ` Q ) |` I ) ) $.
     $( A field embedding that maps the nonleading coefficients of a monic
        polynomial to those of a monic polynomial of the same degree transports
-       the entire polynomial.  (Contributed by Beckett Kaplinski,
-       3-Dec-2026.) $)
+       the entire polynomial.  Proof prepared with AI assistance from OpenAI
+       Codex.  (Contributed by Beckett Kaplinski, 3-Dec-2026.) $)
     mon1pcoefmapid $p |- ( ph -> ( H o. F ) = Q ) $=
       ( vp cfv ccom flddrngd drngringd cmn1 wcel cco1 crn wss fldrhmply1monicco
       simpld cpl1 cbs cv cmpt cdg1 eqid crh co mon1pcl syl rhmply1fv fveq2d cdr
@@ -561136,8 +559421,7 @@ $)
 
 
   ${
-    $d x y ph $.  $d A x y $.  $d C x y $.  $d F x y $.  $d I x y $.
-    $d N x y $.  $d R x y $.
+    $d A x y $.  $d C x y $.  $d I x y $.  $d R x y $.  $d ph x y $.
     mon1pcoefgen.c $e |- C = ( coe1 ` F ) $.
     mon1pcoefgen.i $e |- I = ( 0 ..^ N ) $.
     mon1pcoefgen.r $e |- ( ph -> R e. Field ) $.
@@ -561148,8 +559432,8 @@ $)
     $( The leading coefficient and the coefficients above the degree of a monic
        polynomial already belong to every subfield.  Consequently the
        nonleading coefficients suffice to generate the same subfield as the
-       entire coefficient sequence.  (Contributed by Beckett Kaplinski,
-       3-Dec-2026.) $)
+       entire coefficient sequence.  Proof prepared with AI assistance from
+       OpenAI Codex.  (Contributed by Beckett Kaplinski, 3-Dec-2026.) $)
     mon1pcoefgen $p |- ( ph ->
       ( R fldGen ( A u. ran ( C |` I ) ) )
         = ( R fldGen ( A u. ran C ) ) ) $=
@@ -561183,12 +559467,11 @@ $)
   $}
 
   ${
-    $d a b n p x y z ph $.  $d C a n x $.  $d U b x $.  $d A a b n p x y z $.
-    $d B a b n p x y z $.  $d F a b n p x y z $.  $d G a b n p x y z $.
-    $d I a b n p x y z $.  $d J a b n p x y z $.  $d K a b n p x y z $.
-    $d L a b n p x y z $.  $d M a b n p x y z $.  $d N a b n p x y z $.
-    $d P a b n p x y z $.  $d Q a b n p x y z $.  $d R a b n p x y z $.
-    $d T a b n p x y z $.  $d V a b n p x y z $.  $d W a b n p x y z $.
+    $d A x $.  $d B n $.  $d B p $.  $d B y $.  $d B z $.  $d G p $.  $d G z $.
+    $d I x $.  $d K b $.  $d K x $.  $d K y $.  $d K z $.  $d L b $.  $d L x $.
+    $d M n $.  $d M p $.  $d M y $.  $d M z $.  $d N b $.  $d N x $.  $d P n $.
+    $d V b $.  $d V x $.  $d W n $.  $d W p $.  $d W x $.  $d W y $.  $d W z $.
+    $d ph b $.  $d ph p $.  $d ph x $.  $d ph y $.  $d ph z $.  $d y z $.
     mplfraccoefiso.w $e |- W = ( I mPoly R ) $.
     mplfraccoefiso.a $e |- A = ( algSc ` W ) $.
     mplfraccoefiso.v $e |- V = ( I mVar R ) $.
@@ -561207,65 +559490,70 @@ $)
       [ <. ( G ` ( 1st ` p ) ) , ( G ` ( 2nd ` p ) ) >. ] ( W ~RL B ) ) $.
     mplfraccoefiso.j $e |- J = ( n e. ( Base ` ( Frac ` W ) ) |->
       U. ( P " n ) ) $.
-    mplfraccoefiso.t $e |- T = ( L fldGen
-      ( ran ( K o. A ) u. ran ( coe1 ` Q ) ) ) $.
     mplfraccoefiso.i $e |- I = ( 0 ..^ N ) $.
     mplfraccoefiso.n $e |- ( ph -> N e. NN0 ) $.
     mplfraccoefiso.r $e |- ( ph -> R e. Field ) $.
     mplfraccoefiso.g $e |- ( ph -> G e. ( W RingHom W ) ) $.
     mplfraccoefiso.ga $e |- ( ph -> ( G o. A ) = A ) $.
     mplfraccoefiso.gv $e |- ( ph -> ( G o. V ) = ( ( coe1 ` F ) |` I ) ) $.
-    $( The fraction field in the coefficient indeterminates is isomorphic to
-       the field generated by the scalars and the coefficients of the generic
-       root product.  The isomorphism fixes the scalars and maps each
-       indeterminate to its corresponding coefficient.  (Contributed by Beckett
-       Kaplinski, 3-Dec-2026.) $)
-    mplfraccoefiso $p |- ( ph ->
+    ${
+      mplfraccoefiso.t $e |- T = ( L fldGen
+        ( ran ( K o. A ) u. ran ( coe1 ` Q ) ) ) $.
+      $( The fraction field in the coefficient indeterminates is isomorphic to
+         the field generated by the scalars and the coefficients of the generic
+         root product.  The isomorphism fixes the scalars and maps each
+         indeterminate to its corresponding coefficient.  Proof prepared with
+         AI assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
+         3-Dec-2026.) $)
+      mplfraccoefiso $p |- ( ph ->
       ( J e. ( L RingIso ( L |`s T ) ) /\ ( J o. ( K o. A ) ) = ( K o. A )
       /\ ( J o. ( K o. V ) ) = ( ( coe1 ` Q ) |` I ) ) ) $=
-      ( vz cress crs wcel ccom wceq cco1 cfv cres crn cfield cfrac cfn cc0 cfzo
-      co fzofi eleq1i mpbir a1i cidom fldidom syl mplidom fracfld wb mpbird crh
-      flddrngd wf1 cbs mpllinprodcoeffind f1eq3 ax-mp f1eq2 rhmfracrhm eleqtrrd
-      oveq12d drngrhmrniso cun cfldgen cima cdm wfn eqid rhmf ffn fndmd imaeq2d
-      wf eqcomd imadmrn eqcomi eqtr4d oveq1i wss cxp cerl cqs cur simprd fveq2i
-      cvv fcod frn eqtrid eqtr3d rnco2 coass cv cop cec cmpt coeq1d eqtrd rneqd
-      coeq2d mpbid oveq2d chash cmgp idomcringd fracf1 elexd idomringd mplasclf
-      oveq2i sseqtrdi mplfracgen mvrf2 unssd rhmfldgenima imaundi opeq1d eceq1d
-      ssid cbvmptv eqtri rhmfracembco resco feq3 ply1linprodmap reseq1d uneq12d
-      id fldcrngd cdr cnzr drngnzr ply1linprodspl spl1pmon cdg1 cpl1 cascl cevl
-      cmulr cesply cmg csg cminusg cv1 vietadeg1 cn0 hashfzo0 mon1pcoefgen 3jca
-      eleq2d ) ANPPIVAVOZVBVOZVCZNODVDZVDZUWJVENOSVDZVDZGVFVGZMVHZVEANPPNVIZVAV
-      OZVBVOZVCUWIAPPNAPAPVJVCZTVKVGZVJVCZATATHMUBMVLVCZAUXBVMRVNVOZVLVCVMRVPMU
-      XCVLUNVQVRVSZAHVJVCHVTVCUPHWAWBZWCZWDUWSUXAWEAPUWTVJUGVQVSWFZWHZUXHANUWTU
-      WTWGVOPPWGVOZAJQQFTTENLEUAUFUEUFUEUKULUXFUXFUQAQQLWIZTWJVGZQLWIZAUXLUXKUX
-      KLWIZABDTHKLMRSUBUCUDUIUPUQURUSUNUOWKUXLUXMWEZAQUXKVEZUXNUFQUXKUXKLWLWMVS
-      WFUXJUXLWEZAUXOUXPUFQUXKQLWNWMVSWFZWOAPUWTPUWTWGPUWTVEAUGVSZUXRWQWPZWRAUW
-      RUWHNAUWQUWGPVBAUWPIPVAAUWPPUWJVIZUWNVIWSWTVOZIAUWPPUXTUWOVIZWSZWTVOZUYAA
-      NPWJVGZXAZUWPUYDAUYFNNXBZXAZUWPAUYHUYFAUYGUYENAUYENAUYEUYENXIZNUYEXCANUXI
-      VCUYIUXSUYEUYEPPNUYEXDZUYJXEWBUYEUYENXFWBXGXHXJUWPUYHVEAUYHUWPNXKXLVSXMAU
-      YFPNUXTUWLVIZWSZXAZWTVOZUYDANPUYLWTVOZXAUYFUYNAUYOUYENAUYOUWTWJVGZUYEAUYO
-      UWTUYLWTVOUYPPUWTUYLWTUGXNACDHUXTEMOQSTUBUFUEUCUDUHUXDUXEAUXTUYEUYPAHWJVG
-      ZUYEUWJXIUXTUYEXOAUYQQUYEODAOTPWGVOZVCQUYEOXIAOTUWTWGVOZUYRAQQEXPTEXQVOZX
-      ROWIOUYSVCACQUYTTTXSVGZEOUFUEVUAXDATUXFUUAZUYTXDUHUUBXTUYRUYSVEAPUWTTWGUG
-      UUFVSWPZQUYETPOUFUYJXEWBZADQTHMUYQYBUBUFUYQXDUCAMVLUXDUUCZAHUXEUUDZUUEYCU
-      YQUYEUWJYDWBZPUWTWJUGYAZUUGUXTUXTXOAUXTUUOVSUUHYEUYEUYPVEAVUHVSXMXHAPPUYL
-      NUXHUXHUXSAUXTUYKUYEVUGAMUYEUWLXIUYKUYEXOAMQUYEOSVUDAQTHMSYBUBUDUFVUEVUFU
-      UIZYCZMUYEUWLYDWBUUJUUKYFAUYMUYCPWTAUYMNUXTXAZNUYKXAZWSUYCNUXTUYKUULAVUKU
-      XTVULUYBAUWKVIZVUKUXTVUMVUKVEANUWJYGVSAUWKUWJAUWKOLVDZDVDZUWJANOVDZDVDZUW
-      KVUOVUQUWKVEANODYHVSAVUPVUNDAJCUTQQFTTENLOOEUAUFUEUFUEUKULUXFUXFUQUXQUHOC
-      QCYIZVUAYJZUYTYKZYLUTQUTYIZVUAYJZUYTYKZYLUHCUTQVUTVVCVURVVAVEZVUSVVBUYTVV
-      DVURVVAVUAVVDUVDUUMUUNUUPUUQUURZYMYFAVUOOLDVDZVDZUWJVUOVVGVEAOLDYHVSAVVFD
-      OURYPYNYNZYOYFAUWMVIZVULUYBVVIVULVEANUWLYGVSAUWMUWOAUWMOKVFVGZVDZMVHZUWOA
-      UWMOVVJMVHZVDZVVLAUWMVUNSVDZVVNAVUPSVDZUWMVVOVVPUWMVEANOSYHVSAVUPVUNSVVEY
-      MYFAVVOOLSVDZVDZVVNVVOVVRVEAOLSYHVSAVVQVVMOUSYPYNYNVVLVVNVEAOVVJMUUSVSXMA
-      VVKUWNMAOKVDGVEVVKUWNVEABGTPKOMSUWLUIUJUXDVUBAPUXGUVEVUCAMQSXIZMUXKSXIZVU
-      IVVSVVTWEZAUXOVWAUFQUXKMSUUTWMVSYQUWLUWLVEAUWLXDVSUVAXTUVBYNZYOYFUVCYEYRY
-      NYFAUXTUWNPGMRUWNXDUNUXGAPGAPUVFVCPUVGVCUXHPUVHWBABPGMUWLUJUXGUXDVUJUVIUV
-      JUOAGPUVKVGZVGMYSVGZRAPUVLVGZUVMVGZUYEVWCMPUVNVOZPPUVOVGZPXSVGZBMPUVPVOZP
-      YTVGUVQVGZGVWDMVWEYTVGZVWEUVRVGZPUVSVGZVWEPUVTVGZUWLVWEXDUYJVWMXDVWLXDVWG
-      XDVWJXDVWNXDVWIXDVWHXDVWOXDVWFXDVWKXDVWDXDUXDAUWSPVTVCUXGPWAWBVUJUJVWCXDU
-      WAAVWDUXCYSVGZRMUXCYSUNYAARUWBVCVWPRVEUORUWCWBYEYNVUGUWDYNIUYAVEAUMVSXMYR
-      YRUWFYQVVHVWBUWE $.
+        ( vz cress co crs wcel ccom wceq cco1 cfv cres crn cfield cfrac cfn cc0
+        cfzo fzofi eleq1i mpbir a1i cidom fldidom syl mplidom fracfld wb mpbird
+        flddrngd crh wf1 cbs mpllinprodcoeffind f1eq3 ax-mp rhmfracrhm eleqtrrd
+        f1eq2 oveq12d drngrhmrniso cun cfldgen cima cdm wfn eqid rhmf ffn fndmd
+        imaeq2d eqcomd imadmrn eqcomi eqtr4d oveq1i wss cxp cerl cqs cur simprd
+        wf cvv fcod frn fveq2i eqtrid eqtr3d rnco2 coass cv cop cec cmpt coeq1d
+        coeq2d eqtrd rneqd mpbid oveq2d chash cmgp fracf1 oveq2i elexd mplasclf
+        idomcringd sseqtrdi ssid mplfracgen mvrf2 unssd rhmfldgenima imaundi id
+        idomringd opeq1d eceq1d cbvmptv eqtri rhmfracembco resco ply1linprodmap
+        fldcrngd feq3 reseq1d uneq12d cnzr drngnzr ply1linprodspl spl1pmon cdg1
+        cdr cpl1 cascl cevl cmulr cesply cmg csg cminusg cv1 vietadeg1 hashfzo0
+        cn0 mon1pcoefgen eleq2d 3jca ) ANPPIVAVBZVCVBZVDZNODVEZVEZUWJVFNOSVEZVE
+        ZGVGVHZMVIZVFANPPNVJZVAVBZVCVBZVDUWIAPPNAPAPVKVDZTVLVHZVKVDZATATHMUBMVM
+        VDZAUXBVNRVOVBZVMVDVNRVPMUXCVMUMVQVRVSZAHVKVDHVTVDUOHWAWBZWCZWDUWSUXAWE
+        APUWTVKUGVQVSWFZWGZUXHANUWTUWTWHVBPPWHVBZAJQQFTTENLEUAUFUEUFUEUKULUXFUX
+        FUPAQQLWIZTWJVHZQLWIZAUXLUXKUXKLWIZABDTHKLMRSUBUCUDUIUOUPUQURUMUNWKUXLU
+        XMWEZAQUXKVFZUXNUFQUXKUXKLWLWMVSWFUXJUXLWEZAUXOUXPUFQUXKQLWPWMVSWFZWNAP
+        UWTPUWTWHPUWTVFAUGVSZUXRWQWOZWRAUWRUWHNAUWQUWGPVCAUWPIPVAAUWPPUWJVJZUWN
+        VJWSWTVBZIAUWPPUXTUWOVJZWSZWTVBZUYAANPWJVHZXAZUWPUYDAUYFNNXBZXAZUWPAUYH
+        UYFAUYGUYENAUYENAUYEUYENXTZNUYEXCANUXIVDUYIUXSUYEUYEPPNUYEXDZUYJXEWBUYE
+        UYENXFWBXGXHXIUWPUYHVFAUYHUWPNXJXKVSXLAUYFPNUXTUWLVJZWSZXAZWTVBZUYDANPU
+        YLWTVBZXAUYFUYNAUYOUYENAUYOUWTWJVHZUYEAUYOUWTUYLWTVBUYPPUWTUYLWTUGXMACD
+        HUXTEMOQSTUBUFUEUCUDUHUXDUXEAUXTUYEUYPAHWJVHZUYEUWJXTUXTUYEXNAUYQQUYEOD
+        AOTPWHVBZVDQUYEOXTAOTUWTWHVBZUYRAQQEXOTEXPVBZXQOWIOUYSVDACQUYTTTXRVHZEO
+        UFUEVUAXDATUXFUUEZUYTXDUHUUAXSUYRUYSVFAPUWTTWHUGUUBVSWOZQUYETPOUFUYJXEW
+        BZADQTHMUYQYAUBUFUYQXDUCAMVMUXDUUCZAHUXEUUNZUUDYBUYQUYEUWJYCWBZPUWTWJUG
+        YDZUUFUXTUXTXNAUXTUUGVSUUHYEUYEUYPVFAVUHVSXLXHAPPUYLNUXHUXHUXSAUXTUYKUY
+        EVUGAMUYEUWLXTUYKUYEXNAMQUYEOSVUDAQTHMSYAUBUDUFVUEVUFUUIZYBZMUYEUWLYCWB
+        UUJUUKYFAUYMUYCPWTAUYMNUXTXAZNUYKXAZWSUYCNUXTUYKUULAVUKUXTVULUYBAUWKVJZ
+        VUKUXTVUMVUKVFANUWJYGVSAUWKUWJAUWKOLVEZDVEZUWJANOVEZDVEZUWKVUOVUQUWKVFA
+        NODYHVSAVUPVUNDAJCUTQQFTTENLOOEUAUFUEUFUEUKULUXFUXFUPUXQUHOCQCYIZVUAYJZ
+        UYTYKZYLUTQUTYIZVUAYJZUYTYKZYLUHCUTQVUTVVCVURVVAVFZVUSVVBUYTVVDVURVVAVU
+        AVVDUUMUUOUUPUUQUURUUSZYMYFAVUOOLDVEZVEZUWJVUOVVGVFAOLDYHVSAVVFDOUQYNYO
+        YOZYPYFAUWMVJZVULUYBVVIVULVFANUWLYGVSAUWMUWOAUWMOKVGVHZVEZMVIZUWOAUWMOV
+        VJMVIZVEZVVLAUWMVUNSVEZVVNAVUPSVEZUWMVVOVVPUWMVFANOSYHVSAVUPVUNSVVEYMYF
+        AVVOOLSVEZVEZVVNVVOVVRVFAOLSYHVSAVVQVVMOURYNYOYOVVLVVNVFAOVVJMUUTVSXLAV
+        VKUWNMAOKVEGVFVVKUWNVFABGTPKOMSUWLUIUJUXDVUBAPUXGUVBVUCAMQSXTZMUXKSXTZV
+        UIVVSVVTWEZAUXOVWAUFQUXKMSUVCWMVSYQUWLUWLVFAUWLXDVSUVAXSUVDYOZYPYFUVEYE
+        YRYOYFAUXTUWNPGMRUWNXDUMUXGAPGAPUVKVDPUVFVDUXHPUVGWBABPGMUWLUJUXGUXDVUJ
+        UVHUVIUNAGPUVJVHZVHMYSVHZRAPUVLVHZUVMVHZUYEVWCMPUVNVBZPPUVOVHZPXRVHZBMP
+        UVPVBZPYTVHUVQVHZGVWDMVWEYTVHZVWEUVRVHZPUVSVHZVWEPUVTVHZUWLVWEXDUYJVWMX
+        DVWLXDVWGXDVWJXDVWNXDVWIXDVWHXDVWOXDVWFXDVWKXDVWDXDUXDAUWSPVTVDUXGPWAWB
+        VUJUJVWCXDUWAAVWDUXCYSVHZRMUXCYSUMYDARUWCVDVWPRVFUNRUWBWBYEYOVUGUWDYOIU
+        YAVFAUSVSXLYRYRUWEYQVVHVWBUWF $.
+    $}
+
     ${
       mplfraccoefpoly.c $e |- C = ( b e. NN0 |->
         if ( b e. ( 0 ... N ) ,
@@ -561274,7 +559562,8 @@ $)
         ( 1o X. { a } ) ) ) $.
       $( The monic polynomial whose nonleading coefficients are independent
          indeterminates becomes the generic root product under the coefficient
-         field isomorphism.  (Contributed by Beckett Kaplinski, 3-Dec-2026.) $)
+         field isomorphism.  Proof prepared with AI assistance from OpenAI
+         Codex.  (Contributed by Beckett Kaplinski, 3-Dec-2026.) $)
       mplfraccoefpoly $p |- ( ph -> ( U e. ( Monic1p ` L )
         /\ ( ( deg1 ` L ) ` U ) = N /\ ( J o. U ) = Q ) ) $=
         ( vz cmn1 cfv wcel cdg1 wceq ccom cco1 cc0 cfzo cres cfield cfrac fzofi
@@ -561282,42 +559571,41 @@ $)
         wf crh cxp cerl cqs wf1 cur eqid idomcringd fracf1 simprd eleqtrrd rhmf
         oveq2i cvv elexd idomringd mvrf2 fcod feq2i mon1pfromcoef simp1d simp2d
         mpbid mpllinprodcoeffind f1eq3 ax-mp f1eq2 rhmfracrhm cdr cnzr flddrngd
-        oveq12d drngnzr ply1linprodspl spl1pmon chash cascl eqtrid eqtrd coeq2d
-        cpl1 cmgp coass cv cop cec cmpt cevl cmulr cesply cmg cminusg vietadeg1
+        oveq12d ply1linprodspl spl1pmon chash cpl1 cascl cevl cmulr cmgp eqtrid
+        drngnzr eqtrd coeq2d coass cv cop cec cmpt cesply cmg cminusg vietadeg1
         csg cv1 fveq2i cn0 reseq2i simp3d id opeq1d eceq1d cbvmptv rhmfracembco
         hashfzo0 eqtri coeq1d eqtr3d resco fldcrngd feq3 ply1linprodmap reseq1d
-        eqtr4d mon1pcoefmapid 3jca ) AKRVGVHVIZKRVJVHZVHTVKZPKVLHVKAUVJUVLKVMVH
-        ZVNTVOVTZVPZQUAVLZVKZAUEUVPFRUDKTVDVEARVQVIZUBVRVHZVQVIZAUBAUBIOUFOWAVI
-        ZAUWAUVNWAVIVNTVSOUVNWAURWBWCWDZAIVQVIIWEVIUTIWFWGZWHZWIUVRUVTWJARUVSVQ
-        UKWBWDWKZUSAORWLVHZUVPWMZUVNUWFUVPWMZAOSUWFQUAAQUBRWNVTZVISUWFQWMAQUBUV
-        SWNVTZUWIASSEWOUBEWPVTZWQQWRQUWJVIACSUWKUBUBWSVHZEQUJUIUWLWTAUBUWDXAZUW
-        KWTULXBXCUWIUWJVKARUVSUBWNUKXFWDXDZSUWFUBRQUJUWFWTZXEWGASUBIOUAXGUFUHUJ
-        AOWAUWBXHAIUWCXIXJZXKZUWGUWHWJAOUVNUWFUVPURXLWDXPXMZXNZAUVJUVLUVQUWRXOZ
-        AHRRKPOTURUWEUWEUSAPUVSUVSWNVTRRWNVTALSSGUBUBEPNEUCUJUIUJUIUOUPUWDUWDVA
-        ASSNWRZUBWLVHZSNWRZAUXCUXBUXBNWRZABDUBIMNOTUAUFUGUHUMUTVAVBVCURUSXQUXCU
-        XDWJZASUXBVKZUXEUJSUXBUXBNXRXSWDWKUXAUXCWJZAUXFUXGUJSUXBSNXTXSWDWKZYAAR
-        UVSRUVSWNRUVSVKAUKWDZUXIYEXDUWSARHARYBVIRYCVIARUWEYDRYFWGABRHOUVPUNUWEU
-        WBUWQYGYHUWTAHUVKVHOYIVHZTARYNVHZYJVHZUWFUVKORUUAVTZRRUUBVHZRWSVHZBORUU
-        CVTZRYOVHUUDVHZHUXJOUXKYOVHZUXKUUGVHZRUUEVHZUXKRUUHVHZUVPUXKWTUWOUXSWTU
-        XRWTUXMWTUXPWTUXTWTUXOWTUXNWTUYAWTUXLWTUXQWTUXJWTUWBAUVRRWEVIUWERWFWGUW
-        QUNUVKWTUUFAUXJUVNYIVHZTOUVNYIURUUIATUUJVIUYBTVKUSTUURWGYKYLAPUVMOVPZVL
-        PUVPVLZHVMVHZOVPZAUYCUVPPAUYCUVOUVPOUVNUVMURUUKAUVJUVLUVQUWRUULYKYMAUYD
-        QMVMVHZVLZOVPZUYFAUYDQUYGOVPZVLZUYIAUYDQNVLZUAVLZUYKAPQVLZUAVLZUYDUYMUY
-        OUYDVKAPQUAYPWDAUYNUYLUAALCVFSSGUBUBEPNQQEUCUJUIUJUIUOUPUWDUWDVAUXHULQC
-        SCYQZUWLYRZUWKYSZYTVFSVFYQZUWLYRZUWKYSZYTULCVFSUYRVUAUYPUYSVKZUYQUYTUWK
-        VUBUYPUYSUWLVUBUUMUUNUUOUUPUUSUUQUUTUVAAUYMQNUAVLZVLZUYKUYMVUDVKAQNUAYP
-        WDAVUCUYJQVCYMYLYLUYIUYKVKAQUYGOUVBWDUVGAUYHUYEOAQMVLHVKUYHUYEVKABHUBRM
-        QOUAUVPUMUNUWBUWMARUWEUVCUWNAOSUAWMZOUXBUAWMZUWPVUEVUFWJZAUXFVUGUJSUXBO
-        UAUVDXSWDXPUVPUVPVKAUVPWTWDUVEXCUVFYLYLUVHUVI $.
+        eqtr4d mon1pcoefmapid 3jca ) AJQVEVFVGZJQVHVFZVFSVIZOJVJHVIAUVHUVJJVKVF
+        ZVLSVMVRZVNZPTVJZVIZAUDUVNFQUCJSVBVCAQVOVGZUAVPVFZVOVGZAUAAUAINUENVSVGZ
+        AUVSUVLVSVGVLSVQNUVLVSUPVTWAWBZAIVOVGIWCVGURIWDWEZWFZWGUVPUVRWHAQUVQVOU
+        JVTWBWIZUQANQWJVFZUVNWKZUVLUWDUVNWKZANRUWDPTAPUAQWLVRZVGRUWDPWKAPUAUVQW
+        LVRZUWGARREWMUAEWNVRZWOPWPPUWHVGACRUWIUAUAWQVFZEPUIUHUWJWRAUAUWBWSZUWIW
+        RUKWTXAUWGUWHVIAQUVQUAWLUJXDWBXBZRUWDUAQPUIUWDWRZXCWEARUAINTXEUEUGUIANV
+        SUVTXFAIUWAXGXHZXIZUWEUWFWHANUVLUWDUVNUPXJWBXNXKZXLZAUVHUVJUVOUWPXMZAHQ
+        QJONSUPUWCUWCUQAOUVQUVQWLVRQQWLVRAKRRGUAUAEOMEUBUIUHUIUHUNUOUWBUWBUSARR
+        MWPZUAWJVFZRMWPZAUXAUWTUWTMWPZABDUAILMNSTUEUFUGULURUSUTVAUPUQXOUXAUXBWH
+        ZARUWTVIZUXCUIRUWTUWTMXPXQWBWIUWSUXAWHZAUXDUXEUIRUWTRMXRXQWBWIZXSAQUVQQ
+        UVQWLQUVQVIAUJWBZUXGYCXBUWQAQHAQXTVGQYAVGAQUWCYBQYMWEABQHNUVNUMUWCUVTUW
+        OYDYEUWRAHUVIVFNYFVFZSAQYGVFZYHVFZUWDUVINQYIVRZQQYJVFZQWQVFZBNQUUAVRZQY
+        KVFUUBVFZHUXHNUXIYKVFZUXIUUEVFZQUUCVFZUXIQUUFVFZUVNUXIWRUWMUXQWRUXPWRUX
+        KWRUXNWRUXRWRUXMWRUXLWRUXSWRUXJWRUXOWRUXHWRUVTAUVPQWCVGUWCQWDWEUWOUMUVI
+        WRUUDAUXHUVLYFVFZSNUVLYFUPUUGASUUHVGUXTSVIUQSUUPWEYLYNAOUVKNVNZVJOUVNVJ
+        ZHVKVFZNVNZAUYAUVNOAUYAUVMUVNNUVLUVKUPUUIAUVHUVJUVOUWPUUJYLYOAUYBPLVKVF
+        ZVJZNVNZUYDAUYBPUYENVNZVJZUYGAUYBPMVJZTVJZUYIAOPVJZTVJZUYBUYKUYMUYBVIAO
+        PTYPWBAUYLUYJTAKCVDRRGUAUAEOMPPEUBUIUHUIUHUNUOUWBUWBUSUXFUKPCRCYQZUWJYR
+        ZUWIYSZYTVDRVDYQZUWJYRZUWIYSZYTUKCVDRUYPUYSUYNUYQVIZUYOUYRUWIUYTUYNUYQU
+        WJUYTUUKUULUUMUUNUUQUUOUURUUSAUYKPMTVJZVJZUYIUYKVUBVIAPMTYPWBAVUAUYHPVA
+        YOYNYNUYGUYIVIAPUYENUUTWBUVEAUYFUYCNAPLVJHVIUYFUYCVIABHUAQLPNTUVNULUMUV
+        TUWKAQUWCUVAUWLANRTWKZNUWTTWKZUWNVUCVUDWHZAUXDVUEUIRUWTNTUVBXQWBXNUVNUV
+        NVIAUVNWRWBUVCXAUVDYNYNUVFUVG $.
     $}
   $}
 
 
   ${
-    $d a c f h k q x y z $.  $d K a c f h k q x y z $.
-    $d R a c f h k q x y z $.  $d T a c f h k q x y z $.
-    $d V a c f h k q x y z $.  $d X a c f h k q x y z $.
-    $d a c f h k ph q x y z $.
+    $d R c f h q y $.  $d T c f h q y $.  $d V a $.  $d V c $.  $d V k $.
+    $d V y $.  $d X c f h q y $.  $d ph c f h q y $.  $d a h k y $.  $d a q $.
+    $d c k $.
     spl1pminply.t $e |- T = ( Base ` K ) $.
     spl1pminply.e $e |- ( ph -> R /FinExt K ) $.
     spl1pminply.v $e |- ( ph -> V e. Fin ) $.
@@ -561327,8 +559615,8 @@ $)
     spl1pminply.c $e |- ( ( ph /\ c e. V ) -> ran ( coe1 ` c ) C_ T ) $.
     spl1pminply.x $e |- ( ph -> X e. ( Base ` R ) ) $.
     $( Over the base of a finite splitting field, the minimal polynomial of
-       every element splits in the field.  (Contributed by Beckett Kaplinski,
-       1-Dec-2026.) $)
+       every element splits in the field.  Proof prepared with AI assistance
+       from OpenAI Codex.  (Contributed by Beckett Kaplinski, 1-Dec-2026.) $)
     spl1pminply $p |- ( ph ->
       ( ( R minPoly T ) ` X ) e. ( Split1p ` R ) ) $=
       ( vy co wcel cfv syl adantr vh vq vf va vk crh crn cress cfinext wbr ccom
@@ -561389,16 +559677,7 @@ $)
   $}
 
   ${
-    $d a b c d f g h k m p q s u v x y z $.
-    $d H a b c d f g h k m p q s u v x y z $.
-    $d K a b c d f g h k m p q s u v x y z $.
-    $d Q a b c d f g h k m p q s u v x y z $.
-    $d R a b c d f g h k m p q s u v x y z $.
-    $d T a b c d f g h k m p q s u v x y z $.
-    $d U a b c d f g h k m p q s u v x y z $.
-    $d V a b c d f g h k m p q s u v x y z $.
-    $d X a b c d f g h k m p q s u v x y z $.
-    $d a b c d f g h k m p ph q s u v x y z $.
+    $d H c $.  $d K c $.  $d Q c $.  $d V c $.  $d X c $.  $d ph c $.
     spl1pminplyressim.r $e |- ( ph -> R e. Field ) $.
     spl1pminplyressim.u $e |- ( ph -> U e. ( SubDRing ` R ) ) $.
     spl1pminplyressim.t $e |- ( ph -> T e. ( SubDRing ` R ) ) $.
@@ -561416,8 +559695,9 @@ $)
       ran ( coe1 ` c ) C_ ( Base ` K ) ) $.
     $( If a subfield containing an integral element embeds into a finite
        splitting field over the image of the coefficient subfield, the
-       transported minimal polynomial of the element splits there.
-       (Contributed by Beckett Kaplinski, 1-Dec-2026.) $)
+       transported minimal polynomial of the element splits there.  Proof
+       prepared with AI assistance from OpenAI Codex.  (Contributed by Beckett
+       Kaplinski, 1-Dec-2026.) $)
     spl1pminplyressim $p |- ( ph ->
       ( H o. ( ( R minPoly T ) ` X ) ) e. ( Split1p ` Q ) ) $=
       ( cminply co cfv ccom cbs cspl1p cress ressminply coeq2d cima cfield wcel
@@ -561432,69 +559712,10 @@ $)
       CWDWE $.
   $}
 
-  ${
-    $d a b c f g h i j k m p q r s u v w x y z $.
-    $d H a b c f g h i j k m p q r s u v w x y z $.
-    $d K a b c f g h i j k m p q r s u v w x y z $.
-    $d M a b c f g h i j k m p q r s u v w x y z $.
-    $d Q a b c f g h i j k m p q r s u v w x y z $.
-    $d R a b c f g h i j k m p q r s u v w x y z $.
-    $d T a b c f g h i j k m p q r s u v w x y z $.
-    $d U a b c f g h i j k m p q r s u v w x y z $.
-    $d V a b c f g h i j k m p q r s u v w x y z $.
-    $d X a b c f g h i j k m p q r s u v w x y z $.
-    $d a b c f g h i j k m p ph q r s u v w x y z $.
-    rhmextminplyroots.m $e |- M = ( ( R minPoly T ) ` X ) $.
-    rhmextminplyroots.r $e |- ( ph -> R e. Field ) $.
-    rhmextminplyroots.u $e |- ( ph -> U e. ( SubDRing ` R ) ) $.
-    rhmextminplyroots.t $e |- ( ph -> T e. ( SubDRing ` R ) ) $.
-    rhmextminplyroots.s $e |- ( ph -> T C_ U ) $.
-    rhmextminplyroots.x $e |- ( ph -> X e. U ) $.
-    rhmextminplyroots.a $e |- ( ph -> X e. ( ( R |`s U ) IntgRing T ) ) $.
-    rhmextminplyroots.h $e |- ( ph -> H e. ( ( R |`s U ) RingHom Q ) ) $.
-    rhmextminplyroots.b $e |- ( ph -> ( H " T ) = ( Base ` K ) ) $.
-    rhmextminplyroots.e $e |- ( ph -> Q /FinExt K ) $.
-    rhmextminplyroots.v $e |- ( ph -> V e. Fin ) $.
-    rhmextminplyroots.g $e |- ( ph -> ( Q fldGen ( ( Base ` K ) u. U_ c e. V
-      ( `' ( ( eval1 ` Q ) ` c ) " { ( 0g ` Q ) } ) ) ) = ( Base ` Q ) ) $.
-    rhmextminplyroots.p $e |- ( ( ph /\ c e. V ) -> c e. ( Split1p ` Q ) ) $.
-    rhmextminplyroots.c $e |- ( ( ph /\ c e. V ) ->
-      ran ( coe1 ` c ) C_ ( Base ` K ) ) $.
-    rhmextminplyroots.l $e |- ( ph -> M e. ( Split1p ` R ) ) $.
-    $( An embedding of a subfield containing one root of its split minimal
-       polynomial into a finite splitting field extends across the adjunction
-       of all the roots of that polynomial.  (Contributed by Beckett Kaplinski,
-       1-Dec-2026.) $)
-    rhmextminplyroots $p |- ( ph -> E. f e.
-      ( ( R |`s ( R fldGen ( U u. ( `' ( ( eval1 ` R ) ` M )
-        " { ( 0g ` R ) } ) ) ) ) RingHom Q )
-      ( ( f |` U ) = H /\
-        ( f " ( `' ( ( eval1 ` R ) ` M ) " { ( 0g ` R ) } ) ) =
-        ( `' ( ( eval1 ` Q ) ` ( H o. M ) ) " { ( 0g ` Q ) } ) ) ) $=
-      ( cfldext wbr wcel finextfldext fldextfld1 syl cco1 cfv crn cress cminply
-      cfield co ressminply wceq a1i eqtr4d fveq2d rneqd cmn1 wss ce1 fldsdrgfld
-      c0g csdrg syl2anc wa jca eqid subsdrg mpbird cbs csubrg sdrgsubrg eleqtrd
-      subrgbas minplyambient simp2d sstrd ccom cspl1p spl1pminplyressim eqeltrd
-      eqsstrrd coeq2i rhmextsplitroots ) ABEFCGINABHUHUIBUSUJABHUBUKBHULUMOTAIU
-      NUOZUPZDEAWOKCEUQUTZDURUTUOZUNUOZUPZDAWRWNAWQIUNAWQKCDURUTUOZIACDEKNOPQRS
-      VAIWTVBAMVCVDVEVFAWQWPVGUOUJWSDVHKWQWPVIUOUOUOWPVKUOVBAWPDKACUSUJECVLUOZU
-      JZWPUSUJNOECVJVMADWPVLUOUJDXAUJZDEVHZVNAXCXDPQVOAEDCWPWPVPZOVQVRAKEWPVSUO
-      ZRAECVTUOUJZEXFVBAXBXGOECWAUMECWPXEWCUMWBSWDWEWKQWFUGAGIWGZGWTWGZBWHUOXHX
-      IVBAIWTGMWLVCABCDEGHJKLNOPQRSTUAUBUCUDUEUFWIWJWM $.
-  $}
 
   ${
-    $d a b c f g h i j k m p q r s u v w x y z $.
-    $d H a b c f g h i j k m p q r s u v w x y z $.
-    $d K a b c f g h i j k m p q r s u v w x y z $.
-    $d M a b c f g h i j k m p q r s u v w x y z $.
-    $d Q a b c f g h i j k m p q r s u v w x y z $.
-    $d R a b c f g h i j k m p q r s u v w x y z $.
-    $d T a b c f g h i j k m p q r s u v w x y z $.
-    $d U a b c f g h i j k m p q r s u v w x y z $.
-    $d V a b c f g h i j k m p q r s u v w x y z $.
-    $d X a b c f g h i j k m p q r s u v w x y z $.
-    $d a b c f g h i j k m p ph q r s u v w x y z $.
+    $d H c $.  $d H f $.  $d K c $.  $d M f $.  $d Q c $.  $d Q f $.  $d R f $.
+    $d U f $.  $d V c $.  $d X c $.  $d ph c $.  $d ph f $.
     rhmextminplyrootsd.m $e |- ( ph -> M = ( ( R minPoly T ) ` X ) ) $.
     rhmextminplyrootsd.r $e |- ( ph -> R e. Field ) $.
     rhmextminplyrootsd.u $e |- ( ph -> U e. ( SubDRing ` R ) ) $.
@@ -561516,8 +559737,9 @@ $)
     rhmextminplyrootsd.l $e |- ( ph -> M e. ( Split1p ` R ) ) $.
     $( If the split minimal polynomial of a root is known under the hypotheses,
        an embedding of a subfield containing that root into a finite splitting
-       field extends across all its conjugate roots.  (Contributed by Beckett
-       Kaplinski, 1-Dec-2026.) $)
+       field extends across all its conjugate roots.  Proof prepared with AI
+       assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
+       1-Dec-2026.) $)
     rhmextminplyrootsd $p |- ( ph -> E. f e.
       ( ( R |`s ( R fldGen ( U u. ( `' ( ( eval1 ` R ) ` M )
         " { ( 0g ` R ) } ) ) ) ) RingHom Q )
@@ -561532,17 +559754,8 @@ $)
   $}
 
   ${
-    $d a b c f g h i j k m p q r s u v w x y z $.
-    $d H a b c f g h i j k m p q r s u v w x y z $.
-    $d K a b c f g h i j k m p q r s u v w x y z $.
-    $d M a b c f g h i j k m p q r s u v w x y z $.
-    $d Q a b c f g h i j k m p q r s u v w x y z $.
-    $d R a b c f g h i j k m p q r s u v w x y z $.
-    $d T a b c f g h i j k m p q r s u v w x y z $.
-    $d U a b c f g h i j k m p q r s u v w x y z $.
-    $d V a b c f g h i j k m p q r s u v w x y z $.
-    $d X a b c f g h i j k m p q r s u v w x y z $.
-    $d a b c f g h i j k m p ph q r s u v w x y z $.
+    $d H c $.  $d H f $.  $d K c $.  $d M f $.  $d Q c $.  $d Q f $.  $d R f $.
+    $d U f $.  $d V c $.  $d X c $.  $d ph c $.  $d ph f $.
     rhmextminplyembiso.m $e |- ( ph -> M = ( ( R minPoly T ) ` X ) ) $.
     rhmextminplyembiso.r $e |- ( ph -> R e. Field ) $.
     rhmextminplyembiso.u $e |- ( ph -> U e. ( SubDRing ` R ) ) $.
@@ -561569,7 +559782,8 @@ $)
        polynomial into a finite splitting field extends to an isomorphism
        between the fields generated by all the roots over their respective
        coefficient fields.  The isomorphism agrees with the given embedding on
-       its domain.  (Contributed by Beckett Kaplinski, 3-Dec-2026.) $)
+       its domain.  Proof prepared with AI assistance from OpenAI Codex.
+       (Contributed by Beckett Kaplinski, 3-Dec-2026.) $)
     rhmextminplyembiso $p |- ( ph -> E. f e.
       ( R RingIso ( Q |`s ( Q fldGen ( ( Base ` K ) u.
         ( `' ( ( eval1 ` Q ) ` ( H o. M ) ) " { ( 0g ` Q ) } ) ) ) ) )
@@ -561604,17 +559818,10 @@ $)
   $}
 
   ${
-    $d Y a b c f g h i j k m p q r s u v w x y z $.
-    $d a b c f g h i j k m p q r s u v w x y z $.
-    $d H a b c f g h i j k m p q r s u v w x y z $.
-    $d K a b c f g h i j k m p q r s u v w x y z $.
-    $d M a b c f g h i j k m p q r s u v w x y z $.
-    $d Q a b c f g h i j k m p q r s u v w x y z $.
-    $d R a b c f g h i j k m p q r s u v w x y z $.
-    $d T a b c f g h i j k m p q r s u v w x y z $.
-    $d V a b c f g h i j k m p q r s u v w x y z $.
-    $d X a b c f g h i j k m p q r s u v w x y z $.
-    $d a b c f g h i j k m p ph q r s u v w x y z $.
+    $d H c $.  $d H f $.  $d H h $.  $d K c h $.  $d M f h $.  $d Q c $.
+    $d Q f $.  $d Q h $.  $d R c $.  $d R f $.  $d R h $.  $d T c $.  $d T f $.
+    $d T h $.  $d V c $.  $d X c $.  $d X f $.  $d X h $.  $d Y c $.  $d Y f $.
+    $d Y h $.  $d ph c $.  $d ph f $.  $d ph h $.
     rhmextminplyrootiso.m $e |- ( ph -> M = ( ( R minPoly T ) ` X ) ) $.
     rhmextminplyrootiso.r $e |- ( ph -> R e. Field ) $.
     rhmextminplyrootiso.t $e |- ( ph -> T e. ( SubDRing ` R ) ) $.
@@ -561641,8 +559848,9 @@ $)
        source splitting field onto the field generated by all the transported
        roots.  The isomorphism sends the chosen source root to the given target
        root.  The transported polynomial splits in the ambient finite splitting
-       field and has coefficients in its ground field.  (Contributed by Beckett
-       Kaplinski, 3-Dec-2026.) $)
+       field and has coefficients in its ground field.  Proof prepared with AI
+       assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
+       3-Dec-2026.) $)
     rhmextminplyrootiso $p |- ( ph ->
       ( ( H o. M ) e. ( Split1p ` Q )
       /\ ran ( coe1 ` ( H o. M ) ) C_ ( Base ` K )
@@ -561702,16 +559910,15 @@ $)
 
 
   ${
-    $d f h i j k q v x y z $.  $d C f h i j k q v x y z $.
-    $d N f h i j k q v x y z $.  $d R f h i j k q v x y z $.
-    $d f h i j k ph q v x y z $.
+    $d C f h i j q $.  $d N f h i j q $.  $d R f h i j q $.  $d ph f h i j q $.
     ply1binomfamgen.r $e |- ( ph -> R e. Field ) $.
     ply1binomfamgen.c $e |- ( ph -> C C_ ( Base ` R ) ) $.
     ply1binomfamgen.f $e |- ( ph -> C e. Fin ) $.
     ply1binomfamgen.n $e |- ( ph -> N e. NN ) $.
     $( The power binomials for a finite set of radicands have a common finite
-       splitting field generated by their transported roots.  (Contributed by
-       Beckett Kaplinski, 30-Nov-2026.) $)
+       splitting field generated by their transported roots.  Proof prepared
+       with AI assistance from OpenAI Codex.  (Contributed by Beckett
+       Kaplinski, 30-Nov-2026.) $)
     ply1binomfamgen $p |- ( ph -> E. h e. _V E. q e. Field
       ( h e. ( R RingHom q ) /\ q /FinExt ( q |`s ran h )
       /\ ( A. i e. C ( h o.
@@ -561751,164 +559958,23 @@ $)
       HUUBUWMWPXIXGXKTXLXMXNXOWQUWCUUAUUKUWNXPXQWOXRXSXTYAYB $.
   $}
 
-  ${
-    $d A f k q u $.  $d F f k q u $.  $d G f k q u $.  $d N f k q u $.
-    $d R f k q u $.  $d T f k q u $.  $d f k ph q u $.
-    spl1pradicalex.f $e |- F = ( ( N ( .g ` ( mulGrp ` ( Poly1 ` R ) ) )
-      ( var1 ` R ) ) ( -g ` ( Poly1 ` R ) )
-      ( ( algSc ` ( Poly1 ` R ) ) ` ( N ( .g ` ( mulGrp ` R ) ) A ) ) ) $.
-    spl1pradicalex.g $e |- G = ( ( N ( .g ` ( mulGrp ` ( Poly1 ` R ) ) )
-      ( var1 ` R ) ) ( -g ` ( Poly1 ` R ) )
-      ( ( algSc ` ( Poly1 ` R ) ) ` ( 1r ` R ) ) ) $.
-    spl1pradicalex.r $e |- ( ph -> R e. Field ) $.
-    spl1pradicalex.t $e |- ( ph -> T e. ( SubDRing ` R ) ) $.
-    spl1pradicalex.n $e |- ( ph -> N e. NN ) $.
-    spl1pradicalex.a $e |- ( ph -> A e. ( Base ` R ) ) $.
-    spl1pradicalex.z $e |- ( ph -> A =/= ( 0g ` R ) ) $.
-    spl1pradicalex.p $e |- ( ph -> ( N ( .g ` ( mulGrp ` R ) ) A ) e. T ) $.
-    $( A field containing a nonzero radical embeds in a finite extension in
-       which the radical and its corresponding roots of unity lie in a common
-       finite splitting field over the embedded base field.  (Contributed by
-       Beckett Kaplinski, 29-Nov-2026.) $)
-    spl1pradicalex $p |- ( ph -> E. k e. _V E. q e. Field
-      ( k e. ( R RingHom q ) /\ q /FinExt ( q |`s ran k )
-      /\ E. u e. ( SubDRing ` q )
-      ( ( ( k " T ) C_ u /\ ( k ` A ) e. u )
-      /\ ( q |`s u ) /FinExt ( q |`s ( k " T ) )
-      /\ ( ( k o. F ) e. ( Split1p ` ( q |`s u ) )
-        /\ ( k o. G ) e. ( Split1p ` ( q |`s u ) )
-        /\ u = ( q fldGen
-          ( ( ( k " T ) u. ( `' ( ( eval1 ` q ) ` ( k o. G ) )
-                               " { ( 0g ` q ) } ) )
-            u. ( `' ( ( eval1 ` q ) ` ( k o. F ) ) " { ( 0g ` q ) } ) ) ) )
-      ) ) ) $=
-      ( wcel cfv vf cv crh co crn cfinext wbr ccom cspl1p cpr wral ce1 ccnv c0g
-      cress csn cima ciun cun cfldgen cbs wceq wa w3a cfield wrex cvv wss csdrg
-      cmn1 cdg1 cmgp cmg sdrgss syl sseldd ply1binommon simpld cur crg flddrngd
-      eqid drngringd ringidcl prssd cfn a1i ply1splitfinemb simpr simp1d simp2d
-      simpl cn wne simp3d wb elexd id coeq2d eleq1d ralprg syl2anc mpbid simprd
-      prfi spl1pradicalim 3jca ex reximdva mpd ) AFUBZDJUBZUCUDSZXLXLXKUEZUOUDU
-      FUGZXKUAUBZUHZXLUITZSZUAGHUJZUKZXLXNUAXTXQXLULTZTUMXLUNTUPZUQURUSUTUDXLVA
-      TVBZVCZVDZJVEVFZFVGVFXMXOXKEUQZBUBZVHCXKTYISVCXLYIUOUDZXLYHUOUDUFUGXKGUHZ
-      YJUITZSXKHUHZYLSYIXLYHYMYBTUMYCUQUSYKYBTUMYCUQUSUTUDVBVDVDBXLVITVFZVDZJVE
-      VFZFVGVFAJDXTUAFMAGHDVJTZAGYQSGDVKTZTIVBAICDVLTVMTUDZDGIKMOAEDVATZYSAEDVI
-      TSZEYTVHNYTDEYTWBZVNVORVPVQVRZAHYQSHYRTIVBADVSTZDHILMOADVTSUUDYTSADADMWAW
-      CYTDUUDUUBUUDWBWDVOVQVRZWEXTWFSAGHXEWGWHAYGYPFVGAXKVGSZVCZYFYOJVEUUGXLVES
-      ZVCZYFYOUUIYFVCZXMXOYNUUJXMXOYEUUIYFWIZWJZUUJXMXOYEUUKWKUUJBCDXLEGHXKIKLU
-      UJADVESUUJUUGAUUJUUIUUGUUIYFWLZUUGUUHWLVOAUUFWLVOZMVOUUJUUIUUHUUMUUGUUHWI
-      VOUULUUJAUUAUUNNVOUUJAIWMSUUNOVOUUJACYTSUUNPVOUUJACDUNTWNUUNQVOUUJAYSESUU
-      NRVOUUJYKXRSZYMXRSZUUJYAUUOUUPVCZUUJYAYDUUJXMXOYEUUKWOVRUUJGVGSZHVGSZYAUU
-      QWPUUJAUURUUNAGYQUUCWQVOUUJAUUSUUNAHYQUUEWQVOXSUUOUUPUAGHVGVGXPGVBZXQYKXR
-      UUTXPGXKUUTWRWSWTXPHVBZXQYMXRUVAXPHXKUVAWRWSWTXAXBXCZVRUUJUUOUUPUVBXDXFXG
-      XHXIXIXJ $.
-  $}
+
+$(
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+  Roots of unity in radical towers
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+
+  To use the radical tower obstruction, embed the tower in a finite splitting
+  field where the required roots-of-unity polynomials split. The induction is
+  organized in ~ rhmradfamtower .
+$)
 
   ${
-    $d C f h i q $.  $d F f h i q $.  $d G f h i q $.  $d I f h i q $.
-    $d N f h i q $.  $d R f h i q $.  $d f h i ph q $.
-    spl1pradfamemb.f $e |- F = ( i e. I |->
-      ( ( ( N ` i ) ( .g ` ( mulGrp ` ( Poly1 ` R ) ) )
-        ( var1 ` R ) ) ( -g ` ( Poly1 ` R ) )
-        ( ( algSc ` ( Poly1 ` R ) ) ` ( C ` i ) ) ) ) $.
-    spl1pradfamemb.g $e |- G = ( i e. I |->
-      ( ( ( N ` i ) ( .g ` ( mulGrp ` ( Poly1 ` R ) ) )
-        ( var1 ` R ) ) ( -g ` ( Poly1 ` R ) )
-        ( ( algSc ` ( Poly1 ` R ) ) ` ( 1r ` R ) ) ) ) $.
-    spl1pradfamemb.r $e |- ( ph -> R e. Field ) $.
-    spl1pradfamemb.i $e |- ( ph -> I e. Fin ) $.
-    spl1pradfamemb.n $e |- ( ( ph /\ i e. I ) -> ( N ` i ) e. NN ) $.
-    spl1pradfamemb.c $e |- ( ( ph /\ i e. I ) -> ( C ` i ) e. ( Base ` R ) ) $.
-    $( A finite family of radical binomials and the corresponding
-       roots-of-unity binomials split together in one finite extension of the
-       embedded coefficient field.  (Contributed by Beckett Kaplinski,
-       29-Nov-2026.) $)
-    spl1pradfamemb $p |- ( ph -> E. h e. _V E. q e. Field
-      ( h e. ( R RingHom q ) /\ q /FinExt ( q |`s ran h )
-      /\ A. i e. I
-        ( ( h o. ( F ` i ) ) e. ( Split1p ` q )
-          /\ ( h o. ( G ` i ) ) e. ( Split1p ` q ) ) ) ) $=
-      ( wcel cfv wceq wa vf cv crh co crn cress cfinext wbr ccom cspl1p cun ce1
-      wral ccnv c0g csn cima ciun cfldgen cbs w3a cfield wrex cvv cmn1 cv1 cpl1
-      cmgp cmg cascl csg cmpt cdg1 eqid adantr ply1binommon simpld fmpttd feq1d
-      wf a1i mpbird frnd cur crg flddrngd drngringd ringidcl syl unssd cfn ffnd
-      wfn fnfi syl2anc rnfi ply1splitfinemb simpr simp1d simp2d wss ssun1 simpl
-      unfi fnfvelrn sseldd simp3d coeq2d eleq1d rspcva ssun2 jca ralrimiva 3jca
-      id ex reximdva mpd ) ADUBZCJUBZUCUDQZXTXTXSUEZUFUDUGUHZXSUAUBZUIZXTUJRZQZ
-      UAFUEZGUEZUKZUMZXTYBUAYJYEXTULRRUNXTUORUPUQURUKUSUDXTUTRSZTZVAZJVBVCZDVDV
-      CYAYCXSEUBZFRZUIZYFQZXSYPGRZUIZYFQZTZEHUMZVAZJVBVCZDVDVCAJCYJUADMAYHYICVE
-      RZAHUUGFAHUUGFVTHUUGEHYPIRZCVFRCVGRZVHRVIRUDZYPBRZUUIVJRZRUUIVKRZUDZVLZVT
-      AEHUUNUUGAYPHQZTZUUNUUGQUUNCVMRZRUUHSUUQUUKCUUNUUHUUNVNACVBQUUPMVOZOPVPVQ
-      VRAHUUGFUUOFUUOSAKWAVSWBZWCAHUUGGAHUUGGVTHUUGEHUUJCWDRZUULRUUMUDZVLZVTAEH
-      UVBUUGUUQUVBUUGQUVBUURRUUHSUUQUVACUVBUUHUVBVNUUSOAUVACUTRZQZUUPACWEQUVEAC
-      ACMWFWGUVDCUVAUVDVNUVAVNWHWIVOVPVQVRAHUUGGUVCGUVCSALWAVSWBZWCWJAYHWKQZYIW
-      KQZYJWKQAFWKQZUVGAFHWMZHWKQZUVIAHUUGFUUTWLZNHFWNWOFWPWIAGWKQZUVHAGHWMZUVK
-      UVMAHUUGGUVFWLZNHGWNWOGWPWIYHYIXDWOWQAYOUUFDVDAXSVDQZTZYNUUEJVBUVQXTVBQZT
-      ZYNUUEUVSYNTZYAYCUUDUVTYAYCYMUVSYNWRZWSUVTYAYCYMUWAWTUVTUUCEHUVTUUPTZYSUU
-      BUWBYQYJQYKYSUWBYHYJYQYHYJXAUWBYHYIXBWAUWBUVJUUPYQYHQUVTUVJUUPUVTAUVJUVTU
-      VQAUVTUVSUVQUVSYNXCUVQUVRXCWIAUVPXCWIZUVLWIVOUVTUUPWRZHYPFXEWOXFUVTYKUUPU
-      VTYKYLUVTYAYCYMUWAXGVQVOZYGYSUAYQYJYDYQSZYEYRYFUWFYDYQXSUWFXOXHXIXJWOUWBY
-      TYJQYKUUBUWBYIYJYTYIYJXAUWBYIYHXKWAUWBUVNUUPYTYIQUVTUVNUUPUVTAUVNUWCUVOWI
-      VOUWDHYPGXEWOXFUWEYGUUBUAYTYJYDYTSZYEUUAYFUWGYDYTXSUWGXOXHXIXJWOXLXMXNXPX
-      QXQXR $.
-  $}
-
-  ${
-    $d L f h i j q $.  $d N f h i j q $.  $d R f h i j q $.  $d f h i j ph q $.
-    spl1pradrootfam.r $e |- ( ph -> R e. Field ) $.
-    spl1pradrootfam.p $e |- ( ph -> L e. ( Base ` ( Poly1 ` R ) ) ) $.
-    spl1pradrootfam.s $e |- ( ph -> L e. ( Split1p ` R ) ) $.
-    spl1pradrootfam.n $e |- ( ph -> N e. NN ) $.
-    $( The binomials with a fixed positive exponent and radicands ranging over
-       the roots of a split polynomial have a common finite splitting extension
-       with the roots-of-unity binomial.  (Contributed by Beckett Kaplinski,
-       29-Nov-2026.) $)
-    spl1pradrootfam $p |- ( ph -> E. h e. _V E. q e. Field
-      ( h e. ( R RingHom q ) /\ q /FinExt ( q |`s ran h )
-      /\ ( ( h o. ( ( N ( .g ` ( mulGrp ` ( Poly1 ` R ) ) )
-           ( var1 ` R ) ) ( -g ` ( Poly1 ` R ) )
-           ( ( algSc ` ( Poly1 ` R ) ) ` ( 1r ` R ) ) ) )
-           e. ( Split1p ` q )
-       /\ A. i e. ( `' ( ( eval1 ` R ) ` L ) " { ( 0g ` R ) } )
-          ( h o. ( ( N ( .g ` ( mulGrp ` ( Poly1 ` R ) ) )
-            ( var1 ` R ) ) ( -g ` ( Poly1 ` R ) )
-            ( ( algSc ` ( Poly1 ` R ) ) ` i ) ) )
-          e. ( Split1p ` q ) ) ) ) $=
-      ( vf co wcel cfv wceq wa cvv eqid syl vj crh crn cress cfinext wbr cspl1p
-      ccom ce1 ccnv c0g csn cima cv1 cpl1 cmgp cmg cascl csg cmpt cur wral ciun
-      cv cun cfldgen cbs w3a cfield wrex cmn1 cdg1 adantr wss cnvimass fldcrngd
-      cdm a1i evl1fvf fdmd sseqtrd simpr sseldd ply1binommon simpld fmpttd frnd
-      cn crg flddrngd drngringd ringidcl snssd unssd cfn ffnd spl1prootfin fnfi
-      wfn syl2anc rnfi snfi unfi ply1splitfinemb simp1d ssun2 simpl elexd snidg
-      simp2d simp3d id coeq2d eleq1d rspcva fveq2d ovexd fvmptd3 ssun1 fnfvelrn
-      oveq2d eqeltrrd ralrimiva cbvralvw sylibr jca 3jca ex reximdva mpd ) ACVD
-      ZBGVDZUBMNZYLYLYKUCZUDMUEUFZYKLVDZUHZYLUGOZNZLDEBUIOZOZUJBUKOULZUMZFBUNOB
-      UOOZUPOUQOMZDVDZUUDUROZOZUUDUSOZMZUTZUCZUUEBVAOZUUGOUUIMZULZVEZVBZYLYNLUU
-      PYQYLUIOOUJYLUKOULUMVCVEVFMYLVGOPZQZVHZGVIVJZCRVJYMYOYKUUNUHZYRNZYKUUJUHZ
-      YRNZDUUCVBZQZVHZGVIVJZCRVJAGBUUPLCHAUULUUOBVKOZAUUCUVJUUKADUUCUUJUVJAUUFU
-      UCNZQZUUJUVJNUUJBVLOZOFPUVLUUFBUUJFUUJSABVINUVKHVMAFWHNUVKKVMUVLUUCBVGOZU
-      UFAUUCUVNVNUVKAUUCUUAVQZUVNUUCUVOVNAUUAUUBVOVRAUVNUVNUUAAUVNUUDEBUUDVGOZY
-      TYTSUUDSUVPSABHVPUVNSZIVSVTWAVMAUVKWBWCWDWEWFZWGAUUNUVJAUUNUVJNUUNUVMOFPA
-      UUMBUUNFUUNSHKABWINUUMUVNNABABHWJWKUVNBUUMUVQUUMSWLTWDWEZWMWNAUULWONZUUOW
-      ONZUUPWONAUUKWONZUVTAUUKUUCWSZUUCWONUWBAUUCUVJUUKUVRWPZABEHIJWQUUCUUKWRWT
-      UUKXATUWAAUUNXBVRUULUUOXCWTXDAUVAUVICRAYKRNZQZUUTUVHGVIUWFYLVINZQZUUTUVHU
-      WHUUTQZYMYOUVGUWIYMYOUUSUWHUUTWBZXEUWIYMYOUUSUWJXJUWIUVCUVFUWIUUNUUPNUUQU
-      VCUWIUUOUUPUUNUUOUUPVNUWIUUOUULXFVRUWIUUNRNZUUNUUONUWIAUWKUWIUWFAUWIUWHUW
-      FUWHUUTXGUWFUWGXGTAUWEXGTZAUUNUVJUVSXHTUUNRXITWCUWIUUQUURUWIYMYOUUSUWJXKW
-      EZYSUVCLUUNUUPYPUUNPZYQUVBYRUWNYPUUNYKUWNXLXMXNXOWTUWIYKUUEUAVDZUUGOZUUIM
-      ZUHZYRNZUAUUCVBUVFUWIUWSUAUUCUWIUWOUUCNZQZYKUWOUUKOZUHZUWRYRUXAUXBUWQYKUX
-      ADUWOUUJUWQUUCUUKRUUKSUUFUWOPZUUHUWPUUEUUIUXDUUFUWOUUGUXDXLXPYAZUWIUWTWBZ
-      UWIUWQRNUWTUWIUUEUWPUUIXQVMXRXMUXAUXBUUPNUUQUXCYRNZUXAUULUUPUXBUULUUPVNUX
-      AUULUUOXSVRUXAUWCUWTUXBUULNUWIUWCUWTUWIAUWCUWLUWDTVMUXFUUCUWOUUKXTWTWCUWI
-      UUQUWTUWMVMYSUXGLUXBUUPYPUXBPZYQUXCYRUXHYPUXBYKUXHXLXMXNXOWTYBYCUVEUWSDUA
-      UUCUXDUVDUWRYRUXDUUJUWQYKUXEXMXNYDYEYFYGYHYIYIYJ $.
-  $}
-
-  ${
-    $d a b f h i j k p ph q t u v w x y z $.
-    $d F a b f h i j k p q t u v w x y z $.
-    $d N a b f h i j k p q t u v w x y z $.
-    $d R a b f h i j k p q t u v w x y z $.
-    $d T a b f h i j k p q t u v w x y z $.
+    $d F a $.  $d F f $.  $d F h $.  $d F i $.  $d F q $.  $d F t $.  $d F x $.
+    $d F z $.  $d N a $.  $d N b $.  $d N f $.  $d N h $.  $d N i $.  $d N q $.
+    $d N t $.  $d N x $.  $d N z $.  $d R a $.  $d R f $.  $d R h $.  $d R i $.
+    $d R q $.  $d R t $.  $d R x $.  $d R z $.  $d T f t z $.
+    $d ph f h i q t x z $.  $d a h q t $.  $d b h z $.  $d b q $.  $d b t $.
     spl1pradrootstepbins.r $e |- ( ph -> R e. Field ) $.
     spl1pradrootstepbins.t $e |- ( ph -> T e. ( SubRing ` R ) ) $.
     spl1pradrootstepbins.f $e |- ( ph ->
@@ -561917,8 +559983,8 @@ $)
     spl1pradrootstepbins.n $e |- ( ph -> N e. NN ) $.
     $( The finite extension generated by the roots of the substituted
        polynomial and the roots of unity splits the power binomial for each
-       root of the transported polynomial.  (Contributed by Beckett Kaplinski,
-       1-Dec-2026.) $)
+       root of the transported polynomial.  Proof prepared with AI assistance
+       from OpenAI Codex.  (Contributed by Beckett Kaplinski, 1-Dec-2026.) $)
     spl1pradrootstepbins $p |- ( ph -> E. h e. _V E. q e. Field
       ( h e. ( R RingHom q ) /\ q /FinExt ( q |`s ran h )
       /\ ( ( ( N ( .g ` ( mulGrp ` ( Poly1 ` q ) ) ) ( var1 ` q ) )
@@ -562017,94 +560083,14 @@ $)
       YSYSYRYTUVRYO $.
   $}
 
-  ${
-    $d a b f h i j k p ph q t u v w x y z $.
-    $d F a b f h i j k p q t u v w x y z $.
-    $d N a b f h i j k p q t u v w x y z $.
-    $d R a b f h i j k p q t u v w x y z $.
-    $d T a b f h i j k p q t u v w x y z $.
-    spl1pradrootstepgen.r $e |- ( ph -> R e. Field ) $.
-    spl1pradrootstepgen.t $e |- ( ph -> T e. ( SubRing ` R ) ) $.
-    spl1pradrootstepgen.f $e |- ( ph ->
-      F e. ( Base ` ( Poly1 ` ( R |`s T ) ) ) ) $.
-    spl1pradrootstepgen.s $e |- ( ph -> F e. ( Split1p ` R ) ) $.
-    spl1pradrootstepgen.n $e |- ( ph -> N e. NN ) $.
-    $( A finite extension splits the composition of a split polynomial with a
-       positive power.  The composition is over the transported coefficient
-       subring.  The extension is generated over the embedded field by the
-       roots of the composition and the roots of unity for that power.
-       (Contributed by Beckett Kaplinski, 30-Nov-2026.) $)
-    spl1pradrootstepgen $p |- ( ph -> E. h e. _V E. q e. Field
-      ( h e. ( R RingHom q ) /\ q /FinExt ( q |`s ran h )
-      /\ ( ( ( N ( .g ` ( mulGrp ` ( Poly1 ` q ) ) ) ( var1 ` q ) )
-           ( -g ` ( Poly1 ` q ) ) ( ( algSc ` ( Poly1 ` q ) ) ` ( 1r ` q ) ) )
-           e. ( Split1p ` q )
-       /\ E. f e. ( Base ` ( Poly1 ` ( q |`s ( h " T ) ) ) )
-         ( f e. ( Split1p ` q ) /\ A. x e. ( Base ` q )
-           ( ( ( eval1 ` q ) ` f ) ` x ) =
-           ( ( ( eval1 ` q ) ` ( h o. F ) ) `
-             ( N ( .g ` ( mulGrp ` q ) ) x ) )
-         /\ ( q fldGen ( ran h u.
-             ( ( `' ( ( eval1 ` q ) `
-               ( ( N ( .g ` ( mulGrp ` ( Poly1 ` q ) ) ) ( var1 ` q ) )
-                 ( -g ` ( Poly1 ` q ) )
-                 ( ( algSc ` ( Poly1 ` q ) ) ` ( 1r ` q ) ) ) )
-               " { ( 0g ` q ) } ) u.
-               ( `' ( ( eval1 ` q ) ` f ) " { ( 0g ` q ) } ) ) ) )
-           = ( Base ` q ) ) ) ) ) $=
-      ( cv co wcel cfv cima wrex va crh crn cress cfinext wbr cv1 cpl1 cmgp cmg
-      cur csg cspl1p ccom ce1 ccnv c0g csn wral wceq cbs cun cfldgen w3a cfield
-      cascl cvv wa spl1pradrootstepbins simpr simp1d simp2d simp3d jca reximdva
-      3jca ex reximdv mpd ) AFOZCIOZUBPQZWAWAVTUCZUDPUEUFZHWAUGRWAUHRZUIRUJRPZW
-      AUKRWEVFRZRWEULRZPZWAUMRZQZWFUAOWGRWHPWJQUAVTGUNWAUORZRZUPWAUQRURZSUSZEOZ
-      WJQBOZWPWLRZRHWQWAUIRUJRPWMRUTBWAVARZUSWAWCWIWLRUPWNSWRUPWNSVBVBVCPWSUTVD
-      EWAVTDSUDPUHRVARTZVDZVDZIVETZFVGTWBWDWKWTVHZVDZIVETZFVGTABCDEFGHIUAJKLMNV
-      IAXCXFFVGAXBXEIVEAWAVEQVHZXBXEXGXBVHZWBWDXDXHWBWDXAXGXBVJZVKXHWBWDXAXIVLX
-      HWKWTXHWKWOWTXHWBWDXAXIVMZVKXHWKWOWTXJVMVNVPVQVOVRVS $.
-  $}
-
 
   ${
-    $d a f h i p q t u v w x y $.  $d F a f h i p q t u v w x y $.
-    $d N a f h i p q t u v w x y $.  $d R a f h i p q t u v w x y $.
-    $d T a f h i p q t u v w x y $.  $d a f h i p ph q t u v w x y $.
-    spl1pradrootstep.r $e |- ( ph -> R e. Field ) $.
-    spl1pradrootstep.t $e |- ( ph -> T e. ( SubRing ` R ) ) $.
-    spl1pradrootstep.f $e |- ( ph ->
-      F e. ( Base ` ( Poly1 ` ( R |`s T ) ) ) ) $.
-    spl1pradrootstep.s $e |- ( ph -> F e. ( Split1p ` R ) ) $.
-    spl1pradrootstep.n $e |- ( ph -> N e. NN ) $.
-    $( In a finite extension a split polynomial can be composed with a positive
-       power to give a split polynomial over the transported coefficient
-       subring.  The extension also splits the corresponding roots-of-unity
-       binomial.  (Contributed by Beckett Kaplinski, 30-Nov-2026.) $)
-    spl1pradrootstep $p |- ( ph -> E. h e. _V E. q e. Field
-      ( h e. ( R RingHom q ) /\ q /FinExt ( q |`s ran h )
-      /\ ( ( ( N ( .g ` ( mulGrp ` ( Poly1 ` q ) ) ) ( var1 ` q ) )
-           ( -g ` ( Poly1 ` q ) ) ( ( algSc ` ( Poly1 ` q ) ) ` ( 1r ` q ) ) )
-           e. ( Split1p ` q )
-       /\ E. f e. ( Base ` ( Poly1 ` ( q |`s ( h " T ) ) ) )
-         ( f e. ( Split1p ` q ) /\ A. x e. ( Base ` q )
-           ( ( ( eval1 ` q ) ` f ) ` x ) =
-           ( ( ( eval1 ` q ) ` ( h o. F ) ) `
-             ( N ( .g ` ( mulGrp ` q ) ) x ) ) ) ) ) ) $=
-      ( cv co wcel cfv wrex wa crh crn cress cfinext wbr cv1 cpl1 cmg cur cascl
-      cmgp csg cspl1p ce1 ccom wceq cbs wral c0g csn cun cfldgen w3a cfield cvv
-      ccnv cima spl1pradrootstepgen simpr simp1d simp2d simp3d simpld simprd wi
-      simpl 3simpa a1i reximdv syl mpd jca 3jca ex reximdva ) AFOZCIOZUAPQZWGWG
-      WFUBZUCPUDUEZHWGUFRWGUGRZUKRUHRPWGUIRWKUJRRWKULRPZWGUMRZQZEOZWMQZBOZWOWGU
-      NRZRZRHWQWGUKRUHRPWFGUOWRRRUPBWGUQRZURZWGWIWLWRRVFWGUSRUTZVGWSVFXBVGVAVAV
-      BPWTUPZVCZEWGWFDVGUCPUGRUQRZSZTZVCZIVDSZFVESWHWJWNWPXATZEXESZTZVCZIVDSZFV
-      ESABCDEFGHIJKLMNVHAXIXNFVEAXHXMIVDAWGVDQZTZXHXMXPXHTZWHWJXLXQWHWJXGXPXHVI
-      ZVJXQWHWJXGXRVKXQWNXKXQWNXFXQWHWJXGXRVLZVMXQXFXKXQWNXFXSVNXQXPXFXKVOZXPXH
-      VPXPAXTAXOVPAXDXJEXEXDXJVOAWPXAXCVQVRVSVTVTWAWBWCWDWEVSWA $.
-  $}
-
-  ${
-    $d a b f h k p q w x y z $.  $d F a b f h k p q w x y z $.
-    $d N a b f h k p q w x y z $.  $d R a b f h k p q w x y z $.
-    $d T a b f h k p q w x y z $.  $d V a b f h k p q w x y z $.
-    $d a b f h k p ph q w x y z $.
+    $d F b $.  $d F f $.  $d F h $.  $d F p $.  $d F q $.  $d F x $.  $d F y $.
+    $d N b $.  $d N f $.  $d N h $.  $d N p $.  $d N q $.  $d N w $.  $d N x $.
+    $d N y $.  $d R b $.  $d R f $.  $d R h $.  $d R p $.  $d R q $.  $d R x $.
+    $d R y $.  $d T f $.  $d T p $.  $d T w $.  $d T y $.  $d V k $.  $d V p $.
+    $d V w $.  $d V y $.  $d ph f h p q x y $.  $d b f h p q y $.  $d f w $.
+    $d h k w $.  $d k p $.  $d k y $.  $d q w $.  $d w y $.
     spl1pradfamstepbins.r $e |- ( ph -> R e. Field ) $.
     spl1pradfamstepbins.t $e |- ( ph -> T e. ( SubDRing ` R ) ) $.
     spl1pradfamstepbins.v $e |- ( ph -> V e. Fin ) $.
@@ -562120,8 +560106,9 @@ $)
        splitting field over the transported base.  The generating family in the
        larger field includes both the substituted polynomial and the
        roots-of-unity polynomial.  The extension also splits the power
-       binomials for the roots of the transported polynomial.  (Contributed by
-       Beckett Kaplinski, 1-Dec-2026.) $)
+       binomials for the roots of the transported polynomial.  Proof prepared
+       with AI assistance from OpenAI Codex.  (Contributed by Beckett
+       Kaplinski, 1-Dec-2026.) $)
     spl1pradfamstepbins $p |- ( ph -> E. h e. _V E. q e. Field
       ( h e. ( R RingHom q ) /\ q /FinExt ( q |`s ran h )
       /\ ( A. b e. ( `' ( ( eval1 ` q ) ` ( h o. F ) ) " { ( 0g ` q ) } )
@@ -562192,62 +560179,14 @@ $)
       TUUGYJWTYRYTUUHUUKYJ $.
   $}
 
-  ${
-    $d b f h p q w x y F N R T V ph $.  $d a f h k p q w x y z $.
-    $d F a f h k p q w x y z $.  $d N a f h k p q w x y z $.
-    $d R a f h k p q w x y z $.  $d T a f h k p q w x y z $.
-    $d V a f h k p q w x y z $.  $d a f h k p ph q w x y z $.
-    spl1pradfamstep.r $e |- ( ph -> R e. Field ) $.
-    spl1pradfamstep.t $e |- ( ph -> T e. ( SubDRing ` R ) ) $.
-    spl1pradfamstep.v $e |- ( ph -> V e. Fin ) $.
-    spl1pradfamstep.p $e |- ( ( ph /\ p e. V ) ->
-      ( p e. ( Split1p ` R ) /\ ran ( coe1 ` p ) C_ T ) ) $.
-    spl1pradfamstep.g $e |- ( ph -> ( R fldGen ( T u. U_ p e. V
-      ( `' ( ( eval1 ` R ) ` p ) " { ( 0g ` R ) } ) ) ) = ( Base ` R ) ) $.
-    spl1pradfamstep.f $e |- ( ph ->
-      F e. ( Base ` ( Poly1 ` ( R |`s T ) ) ) ) $.
-    spl1pradfamstep.s $e |- ( ph -> F e. ( Split1p ` R ) ) $.
-    spl1pradfamstep.n $e |- ( ph -> N e. NN ) $.
-    $( A radical step above a finite splitting field gives another finite
-       splitting field over the transported base.  The generating family in the
-       larger field includes the polynomial obtained by composing with the
-       power and the corresponding roots-of-unity polynomial.  (Contributed by
-       Beckett Kaplinski, 1-Dec-2026.) $)
-    spl1pradfamstep $p |- ( ph -> E. h e. _V E. q e. Field
-      ( h e. ( R RingHom q ) /\ q /FinExt ( q |`s ran h )
-      /\ E. f e. ( Base ` ( Poly1 ` ( q |`s ( h " T ) ) ) )
-        ( f e. ( Split1p ` q ) /\ A. x e. ( Base ` q )
-          ( ( ( eval1 ` q ) ` f ) ` x ) =
-          ( ( ( eval1 ` q ) ` ( h o. F ) ) `
-            ( N ( .g ` ( mulGrp ` q ) ) x ) )
-        /\ ( q /FinExt ( q |`s ( h " T ) ) /\ E. w e. Fin
-          ( { ( ( N ( .g ` ( mulGrp ` ( Poly1 ` q ) ) ) ( var1 ` q ) )
-                ( -g ` ( Poly1 ` q ) )
-                ( ( algSc ` ( Poly1 ` q ) ) ` ( 1r ` q ) ) ) , f } C_ w
-          /\ A. y e. w ( y e. ( Split1p ` q )
-            /\ ran ( coe1 ` y ) C_ ( h " T ) )
-          /\ ( q fldGen ( ( h " T ) u. U_ y e. w
-            ( `' ( ( eval1 ` q ) ` y ) " { ( 0g ` q ) } ) ) )
-              = ( Base ` q ) ) ) ) ) ) $=
-      ( vb cv crh co wcel crn cress cfinext wbr cv1 cfv cpl1 cmgp cmg cascl csg
-      cspl1p ccom ce1 ccnv c0g csn cima wral wceq cbs cur cpr wss cco1 ciun cun
-      wa cfldgen w3a wrex cfield spl1pradfamstepbins simpr simp1d simp2d simp3d
-      cfn cvv simprd 3jca ex reximdva reximdv mpd ) AHUCZELUCZUDUEUFZWMWMWLUGUH
-      UEUIUJZJWMUKULWMUMULZUNULUOULUEZUBUCWPUPULZULWPUQULZUEWMURULZUFUBWLIUSWMU
-      TULZULZVAWMVBULVCZVDVEZGUCZWTUFBUCZXEXAULULJXFWMUNULUOULUEXBULVFBWMVGULZV
-      EWMWMWLFVDZUHUEZUIUJWQWMVHULWRULWSUEXEVIDUCZVJCUCZWTUFXKVKULUGXHVJVNCXJVE
-      WMXHCXJXKXAULVAXCVDVLVMVOUEXGVFVPDWDVQVNVPGXIUMULVGULVQZVNZVPZLVRVQZHWEVQ
-      WNWOXLVPZLVRVQZHWEVQABCDEFGHIJKLMUBNOPQRSTUAVSAXOXQHWEAXNXPLVRAWMVRUFVNZX
-      NXPXRXNVNZWNWOXLXSWNWOXMXRXNVTZWAXSWNWOXMXTWBXSXDXLXSWNWOXMXTWCWFWGWHWIWJ
-      WK $.
-  $}
 
   ${
-    $d p w a x $.  $d R p w a x $.  $d p ph w a x $.
+    $d R w $.  $d p w $.
     rhmradfambase.r $e |- ( ph -> R e. Field ) $.
     $( The identity embedding into a field starts the radical-tower
-       construction with an empty splitting family.  (Contributed by Beckett
-       Kaplinski, 1-Dec-2026.) $)
+       construction with an empty splitting family.  Proof prepared with AI
+       assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
+       1-Dec-2026.) $)
     rhmradfambase $p |- ( ph ->
       ( ( _I |` ( Base ` R ) ) e. ( R RingHom R ) /\ R /FinExt R
       /\ E. w e. Fin ( A. p e. w ( p e. ( Split1p ` R )
@@ -562269,12 +560208,15 @@ $)
   $}
 
   ${
-    $d b f h k p q w x y $.  $d A b f h k p q w x y $.
-    $d E b f h k p q w x y $.  $d J b f h k p q w x y $.
-    $d K b f h k p q w x y $.  $d N b f h k p q w x y $.
-    $d R b f h k p q w x y $.  $d T b f h k p q w x y $.
-    $d U b f h k p q w x y $.  $d V b f h k p q w x y $.
-    $d b f h k p ph q w x y $.
+    $d A b $.  $d A f $.  $d A h $.  $d A k $.  $d A p $.  $d A q $.  $d A x $.
+    $d A y $.  $d E b $.  $d E f $.  $d E h $.  $d E k $.  $d E p $.  $d E q $.
+    $d E x $.  $d E y $.  $d J b $.  $d J f $.  $d J h $.  $d J k $.  $d J p $.
+    $d J q $.  $d J x $.  $d J y $.  $d N b $.  $d N f $.  $d N h $.  $d N p $.
+    $d N q $.  $d N w $.  $d N x $.  $d N y $.  $d R b $.  $d R f $.  $d R h $.
+    $d R p $.  $d R q $.  $d R x $.  $d R y $.  $d T b $.  $d T f $.  $d T h $.
+    $d T p $.  $d T q $.  $d T w $.  $d T x $.  $d T y $.  $d U k $.  $d V p $.
+    $d V w $.  $d V y $.  $d ph f h p q x y $.  $d b f h p q y $.  $d f w $.
+    $d h k $.  $d h w $.  $d k q $.  $d q w $.  $d w y $.
     rhmradfamstep.t $e |- T = ( Base ` K ) $.
     rhmradfamstep.r $e |- ( ph -> R /FinExt K ) $.
     rhmradfamstep.v $e |- ( ph -> V e. Fin ) $.
@@ -562292,8 +560234,8 @@ $)
     $( Given an embedding into a finite splitting field, extend it across one
        radical adjunction by enlarging the target to a finite splitting field
        over the transported base.  The new generating family includes the
-       roots-of-unity polynomial.  (Contributed by Beckett Kaplinski,
-       1-Dec-2026.) $)
+       roots-of-unity polynomial.  Proof prepared with AI assistance from
+       OpenAI Codex.  (Contributed by Beckett Kaplinski, 1-Dec-2026.) $)
     rhmradfamstep $p |- ( ph -> E. h e. _V E. q e. Field
       ( h e. ( R RingHom q )
       /\ E. k e. ( ( E |`s ( E fldGen ( U u. { A } ) ) ) RingHom q )
@@ -562354,17 +560296,15 @@ $)
   $}
 
   ${
-    $d a b f h i j k p q r t v w x y $.  $d a b f h i j k p ph q r t v w x y $.
-    $d A a b f h i j k p q r t v w x y $.
-    $d E a b f h i j k p q r t v w x y $.
-    $d J a b f h i j k p q r t v w x y $.
-    $d K a b f h i j k p q r t v w x y $.
-    $d M a b f h i j k p q r t v w x y $.
-    $d N a b f h i j k p q r t v w x y $.
-    $d R a b f h i j k p q r t v w x y $.
-    $d U a b f h i j k p q r t v w x y $.
-    $d V a b f h i j k p q r t v w x y $.
-    $d Z a b f h i j k p q r t v w x y $.
+    $d A h $.  $d A k $.  $d A p $.  $d A q $.  $d A y $.  $d E h $.  $d E k $.
+    $d E p $.  $d E q $.  $d E y $.  $d J h $.  $d J k $.  $d J p $.  $d J q $.
+    $d J y $.  $d K h $.  $d K k $.  $d K p $.  $d K q $.  $d K v $.  $d K w $.
+    $d K y $.  $d N h $.  $d N k $.  $d N p $.  $d N q $.  $d N v $.  $d N w $.
+    $d N y $.  $d R h $.  $d R k $.  $d R p $.  $d R q $.  $d R v $.  $d R w $.
+    $d R x $.  $d R y $.  $d U k $.  $d V p $.  $d V w $.  $d V y $.
+    $d Z w y $.  $d ph h $.  $d ph k $.  $d ph p $.  $d ph q $.  $d ph v $.
+    $d ph w $.  $d ph y $.  $d h k q w y $.  $d h p $.  $d h v $.  $d p q $.
+    $d p y $.  $d q v x $.  $d v w $.  $d v y $.
     rhmradfamcarry.r $e |- ( ph -> R /FinExt K ) $.
     rhmradfamcarry.v $e |- ( ph -> V e. Fin ) $.
     rhmradfamcarry.g $e |- ( ph ->
@@ -562389,7 +560329,8 @@ $)
     $( A radical adjunction extends an embedding into a finite splitting field
        while preserving splitting of earlier roots-of-unity polynomials.  The
        base of the enlarged splitting field is the image of the same subset of
-       the original tower.  (Contributed by Beckett Kaplinski, 1-Dec-2026.) $)
+       the original tower.  Proof prepared with AI assistance from OpenAI
+       Codex.  (Contributed by Beckett Kaplinski, 1-Dec-2026.) $)
     rhmradfamcarry $p |- ( ph -> E. h e. _V E. q e. Field
       ( h e. ( R RingHom q ) /\
         E. k e. ( ( E |`s ( E fldGen ( U u. { A } ) ) ) RingHom q )
@@ -562448,13 +560389,191 @@ $)
   $}
 
   ${
-    $d b d f h i j k p q r s t v w x y z $.
-    $d A b d f h i j k p q r s t v w x y z $.
-    $d E b d f h i j k p q r s t v w x y z $.
-    $d L b d f h i j k p q r s t v w x y z $.
-    $d N b d f h i j k p q r s t v w x y z $.
-    $d T b d f h i j k p q r s t v w x y z $.
-    $d ph b d f h i j k p q r s t v w x y z $.
+    $d E k $.  $d E q $.  $d E v $.  $d E w $.  $d E y $.  $d N k q v $.
+    $d T k $.  $d T q $.  $d T v $.  $d T w $.  $d T y $.  $d k w y $.
+    $d q w $.  $d q y $.
+    rhmradfamtowerlem1.e $e |- ( ph
+      -> E e. Field ) $.
+    rhmradfamtowerlem1.b $e |- ( ph
+      -> ( T ` 0 ) e. ( SubDRing ` E ) ) $.
+    $( Lemma for ~ rhmradfamtower .  At the bottom of the tower, the exponent
+       family is empty and the identity embedding suffices.  Proof prepared
+       with AI assistance from OpenAI Codex.  (Contributed by Beckett
+       Kaplinski, 6-Dec-2026.) $)
+    rhmradfamtowerlem1 $p |- ( ph
+      -> E. q e. Field E. k e. ( ( E |`s ( T ` 0 ) ) RingHom q ) ( ( q
+          /FinExt ( q |`s ( k " ( T ` 0 ) ) ) /\ E. w e. Fin ( A. y e. w ( y
+              e. ( Split1p ` q ) /\ ran ( coe1 ` y ) C_ ( k " ( T ` 0 ) ) )
+            /\ ( q fldGen ( ( k " ( T ` 0 ) ) u. U_ y e. w ( `' ( ( eval1 ` q
+              ) ` y ) " { ( 0g ` q ) } ) ) ) = ( Base ` q ) ) )
+        /\ A. v e. ( N " ( 0 ..^ 0 ) ) ( v e. NN0 /\ ( ( v ( .g ` ( mulGrp `
+              ( Poly1 ` q ) ) ) ( var1 ` q ) ) ( -g ` ( Poly1 ` q ) ) ( (
+              algSc ` ( Poly1 ` q ) ) ` ( 1r ` q ) ) ) e. ( Split1p ` q ) ) )
+      ) $=
+      ( cfv co cfinext wcel wa wceq eqid a1i fveq12d cv cc0 cima cress wbr cco1
+      crn wss wral ce1 ccnv c0g csn ciun cun cfldgen cbs cfn wrex cn0 cpl1 cmgp
+      cspl1p cv1 cmg cur cascl csg cfzo crh cfield id oveq123d breq123d eleq12d
+      eleq2d anbi12d ralbidv imaeq12d iuneq12d uneq12d eqeq12d rexbidv rexbidv2
+      biidd cnveqd sneqd csdrg fldsdrgfld syl2anc cid cres oveq2d breq2d sseq2d
+      imaeq1d anbi2d uneq1d eqeq1d anbi1d rhmradfambase simp1d simp2d cvv elexd
+      ressid syl mpbird simp3d jca wb csubrg sdrgsubrg subrgbas eqsstrd resiima
+      ssid eqtrd eqcomd biimpd mpd c0 ral0 fzo0 imaeq2i eqtri raleq ax-mp mpbir
+      ima0 rspcedvdw ) AIUAZYLFUAZUBELZUCZUDMZNUEZBUAZYLVCLZOZYRUFLUGZYOUHZPZBC
+      UAZUIZYLYOBUUDYRYLUJLZLZUKZYLULLZUMZUCZUNZUOZUPMZYLUQLZQZPZCURUSZPZDUAZUT
+      OZUUTYLVDLZYLVALZVBLZVELZMZYLVFLZUVCVGLZLZUVCVHLZMZYSOZPZDHUBUBVIMZUCZUIZ
+      PZFGYNUDMZYLVJMZUSUVRUVRYOUDMZNUEZYRUVRVCLZOZUUBPZBUUDUIZUVRYOBUUDYRUVRUJ
+      LZLZUKZUVRULLZUMZUCZUNZUOZUPMZUVRUQLZQZPZCURUSZPZUVAUUTUVRVDLZUVRVALZVBLZ
+      VELZMZUVRVFLZUXAVGLZLZUXAVHLZMZUWBOZPZDUVOUIZPZFUVRUVRVJMZUSIUVRVKYLUVRQZ
+      UVQUXMFUVSUXNUXOYMUVSOYMUXNOUVQUXMUXOUVSUXNYMUXOUVRUVRYLUVRVJVJVJVJQUXOVJ
+      RSUVRUVRQUXOUVRRZSUXOVLZVMVPUXOUUSUWSUVPUXLUXOYQUWAUURUWRUXOYLUVRYPUVTNNU
+      XQNNQUXONRSUXOYLUVRYOYOUDUDUDUDQUXOUDRSUXQYOYOQUXOYORSZVMVNUXOUUQUWQCURUX
+      OUUEUWEUUPUWPUXOUUCUWDBUUDUXOYTUWCUUBUUBUXOYRYRYSUWBYRYRQUXOYRRSZUXOYLUVR
+      VCVCVCVCQUXOVCRSUXQTZVOUXOUUBWEVQVRUXOUUNUWNUUOUWOUXOYLUVRUUMUWMUPUPUPUPQ
+      UXOUPRSUXQUXOYOYOUULUWLUXRUXOBUUDUUDUUKUWKUUDUUDQUXOUUDRSUXOUUHUWHUUJUWJU
+      XOUUGUWGUXOYRYRUUFUWFUXOYLUVRUJUJUJUJQUXOUJRSUXQTUXSTWFUXOUUIUWIUXOYLUVRU
+      LULULULQUXOULRSUXQTWGVSVTWAVMUXOYLUVRUQUQUQUQQUXOUQRSUXQTWBVQWCVQUXOUVMUX
+      KDUVOUXOUVAUVAUVLUXJUXOUVAWEUXOUVKUXIYSUWBUXOUVFUXDUVIUXGUVJUXHUXOUVCUXAV
+      HVHVHVHQUXOVHRSUXOYLUVRVAVAVAVAQUXOVARSUXQTZTUXOUUTUUTUVBUWTUVEUXCUXOUVDU
+      XBVEVEVEVEQUXOVERSUXOUVCUXAVBVBVBVBQUXOVBRSUYATTUUTUUTQUXOUUTRSUXOYLUVRVD
+      VDVDVDQUXOVDRSUXQTVMUXOUVGUXEUVHUXFUXOUVCUXAVGVGVGVGQUXOVGRSUYATUXOYLUVRV
+      FVFVFVFQUXOVFRSUXQTTVMUXTVOVQVRVQVQWDAGVKOYNGWHLOZUVRVKOJKYNGWIWJZAUXMUVR
+      UVRWKUWOWLZYNUCZUDMZNUEZUWCUUAUYEUHZPZBUUDUIZUVRUYEUWLUOZUPMZUWOQZPZCURUS
+      ZPZUXLPFUYDUXNYMUYDQZUWSUYPUXLUYQUWAUYGUWRUYOUYQUVTUYFUVRNUYQYOUYEUVRUDUY
+      QYMUYDYNUYQVLWPZWMWNUYQUWQUYNCURUYQUWEUYJUWPUYMUYQUWDUYIBUUDUYQUUBUYHUWCU
+      YQYOUYEUUAUYRWOWQVRUYQUWNUYLUWOUYQUWMUYKUVRUPUYQYOUYEUWLUYRWRWMWSVQWCVQWT
+      AUYDUXNOZUVRUVRNUEZUWCUUAUWOUHZPZBUUDUIZUVRUWOUWLUOZUPMZUWOQZPZCURUSZACUV
+      RBUYCXAZXBAUYPUXLAUVRUVRUWOUDMZNUEZVUHPZUYPAVUKVUHAVUKUYTAUYSUYTVUHVUIXCA
+      VUJUVRUVRNAUVRXDOVUJUVRQAUVRVKUYCXEUWOUVRXDUWORXFXGWNXHAUYSUYTVUHVUIXIXJA
+      VULUYPAUWOUYEQZVULUYPXKAUYEUWOAUYEYNUWOAYNUWOUHUYEYNQAYNUWOUWOAYNGXLLOZYN
+      UWOQAUYBVUNKYNGXMXGYNGUVRUXPXNXGZUWOUWOUHAUWOXQSXOUWOYNXPXGVUOXRXSVUMVUKU
+      YGVUHUYOVUMVUJUYFUVRNVUMUWOUYEUVRUDVUMVLZWMWNVUMVUGUYNCURVUMVUCUYJVUFUYMV
+      UMVUBUYIBUUDVUMVUAUYHUWCVUMUWOUYEUUAVUPWOWQVRVUMVUEUYLUWOVUMVUDUYKUVRUPVU
+      MUWOUYEUWLVUPWRWMWSVQWCVQXGXTYAUXLAUXLUXKDYBUIZUXKDYCUVOYBQUXLVUQXKUVOHYB
+      UCYBUVNYBHUBYDYEHYJYFUXKDUVOYBYGYHYISXJYKYK $.
+  $}
+
+  ${
+    $d A h $.  $d A k $.  $d A p $.  $d A q $.  $d A y $.  $d E f $.  $d E h $.
+    $d E k $.  $d E p $.  $d E q $.  $d E r $.  $d E s $.  $d E v $.  $d E w $.
+    $d E y $.  $d L f $.  $d L h $.  $d L i $.  $d L k $.  $d L p $.  $d L q $.
+    $d L r $.  $d L s $.  $d L v $.  $d L w $.  $d L y $.  $d N d $.  $d N f $.
+    $d N h $.  $d N k $.  $d N p $.  $d N q $.  $d N r $.  $d N s $.  $d N v $.
+    $d N w $.  $d N y $.  $d T f $.  $d T h $.  $d T i $.  $d T k $.  $d T p $.
+    $d T q $.  $d T r $.  $d T s $.  $d T v $.  $d T w $.  $d T x $.  $d T y $.
+    $d ph f $.  $d ph h $.  $d ph i $.  $d ph k $.  $d ph p $.  $d ph q $.
+    $d ph r $.  $d ph s $.  $d ph v $.  $d ph w $.  $d ph y $.
+    $d d h i k q r s w y $.  $d d p $.  $d d v $.  $d f h p x $.  $d f i v $.
+    $d f k $.  $d f q $.  $d f r $.  $d f s $.  $d f w $.  $d f y $.  $d h v $.
+    $d i p $.  $d k x $.  $d p q $.  $d p r $.  $d p s $.  $d p y $.
+    $d q v x $.  $d r v $.  $d r x $.  $d s v $.  $d s x $.  $d v w $.
+    $d v y $.  $d w x $.  $d x y $.
+    rhmradfamtowerlem2.e $e |- ( ph
+      -> E e. Field ) $.
+    rhmradfamtowerlem2.l $e |- ( ph
+      -> L e. NN0 ) $.
+    rhmradfamtowerlem2.n $e |- ( ph
+      -> N : ( 0 ..^ L ) --> NN ) $.
+    rhmradfamtowerlem2.u $e |- ( ( ( ph /\ i e. NN0 )
+        /\ i < L ) -> ( T ` i ) e. ( SubDRing ` E ) ) $.
+    rhmradfamtowerlem2.a $e |- ( ( ( ph /\ i e. NN0 )
+        /\ i < L ) -> ( ( A ` i ) e. ( Base ` E )
+        /\ ( ( N ` i ) ( .g ` ( mulGrp ` E ) ) ( A ` i ) ) e. ( T ` i ) ) ) $.
+    rhmradfamtowerlem2.g $e |- ( ( ( ph /\ i e. NN0 )
+        /\ i < L ) -> ( T ` ( i + 1 ) ) = ( E fldGen ( ( T ` i ) u. { ( A ` i
+          ) } ) ) ) $.
+    $( Lemma for ~ rhmradfamtower .  An embedding that splits the required
+       polynomials through one stage extends to an embedding for the next
+       stage.  Proof prepared with AI assistance from OpenAI Codex.
+       (Contributed by Beckett Kaplinski, 6-Dec-2026.) $)
+    rhmradfamtowerlem2 $p |- ( ( ph
+        /\ ( L e. NN0 /\ i e. NN0 /\ i < L ) )
+      -> ( E. r e. Field E. f e. ( ( E |`s ( T ` i ) ) RingHom r ) ( ( r
+            /FinExt ( r |`s ( f " ( T ` 0 ) ) ) /\ E. s e. Fin ( A. x e. s (
+              x e. ( Split1p ` r ) /\ ran ( coe1 ` x ) C_ ( f " ( T ` 0 ) ) )
+              /\ ( r fldGen ( ( f " ( T ` 0 ) ) u. U_ x e. s ( `' ( ( eval1 `
+              r ) ` x ) " { ( 0g ` r ) } ) ) ) = ( Base ` r ) ) ) /\ A. d e.
+          ( N " ( 0 ..^ i ) ) ( d e. NN0 /\ ( ( d ( .g ` ( mulGrp ` ( Poly1 `
+              r ) ) ) ( var1 ` r ) ) ( -g ` ( Poly1 ` r ) ) ( ( algSc ` (
+              Poly1 ` r ) ) ` ( 1r ` r ) ) ) e. ( Split1p ` r ) ) )
+        -> E. q e. Field E. k e. ( ( E |`s ( T ` ( i + 1 ) ) ) RingHom q ) (
+          ( q /FinExt ( q |`s ( k " ( T ` 0 ) ) ) /\ E. w e. Fin ( A. y e. w
+              ( y e. ( Split1p ` q ) /\ ran ( coe1 ` y ) C_ ( k " ( T ` 0 ) )
+              ) /\ ( q fldGen ( ( k " ( T ` 0 ) ) u. U_ y e. w ( `' ( ( eval1
+              ` q ) ` y ) " { ( 0g ` q ) } ) ) ) = ( Base ` q ) ) ) /\ A. v
+          e. ( N " ( 0 ..^ ( i + 1 ) ) ) ( v e. NN0 /\ ( ( v ( .g ` ( mulGrp
+              ` ( Poly1 ` q ) ) ) ( var1 ` q ) ) ( -g ` ( Poly1 ` q ) ) ( (
+              algSc ` ( Poly1 ` q ) ) ` ( 1r ` q ) ) ) e. ( Split1p ` q ) ) )
+      ) ) $=
+      ( vh vp cn0 wcel cv clt wbr w3a wa cc0 cfv cima cress cfinext cspl1p cco1
+      crn wss wral ce1 ccnv c0g csn ciun cun cfldgen cbs wceq cfn wrex cv1 cpl1
+      co cmgp cmg cur cascl csg cfzo crh c1 caddc cfield simpr simpld simprd wi
+      simpl jca cres ccom cvv syl adantr wf eqid fimassd ressbas2 uneq1d a1i id
+      rhmf fveq12d cnveqd imaeq12d cbviunv uneq2i oveq2d eqtr3d eleq12d sseq12d
+      eqtrd rneqd anbi12d sseq2d mpbid csdrg simp2d simp3d simpll simplr nn0red
+      rspcdva cfz cle ltled 3jca mpbird oveq123d biimprd syld reximdv rexlimdva
+      wb cn mpd ex elfz2nn0 sdrgss radtowerbounds cr 0re nn0ge0 elnnnn0b elfzo0
+      lelttrd ffvelcdmd rhmradfamcarry simp2 simp3 cuz nn0uz eleqtrd fzosplitsn
+      imaeq2d imaundi ffnd fnimasnd uneq2d raleq anbi2d oveq1d rexeqdv ) ALUFUG
+      ZIUHZUFUGZUVHLUIUJZUKZULZOUHZUVMHUHZUMGUNZUOZUPVPZUQUJZBUHZUVMURUNZUGZUVS
+      USUNZUTZUVPVAZULZBNUHZVBZUVMUVPBUWFUVSUVMVCUNZUNZVDZUVMVEUNVFZUOZVGZVHZVI
+      VPZUVMVJUNZVKZULZNVLVMZULZQUHZUFUGZUXAUVMVNUNZUVMVOUNZVQUNVRUNZVPZUVMVSUN
+      UXDVTUNUNZUXDWAUNZVPZUVTUGZULZQMUMUVHWBVPZUOZVBZULZHKUVHGUNZUPVPZUVMWCVPZ
+      VMPUHZUXSJUHZUVOUOZUPVPUQUJCUHZUXSURUNZUGUYBUSUNUTUYAVAULCDUHZVBUXSUYACUY
+      DUYBUXSVCUNUNVDUXSVEUNVFUOVGVHVIVPUXSVJUNVKULDVLVMULZEUHZUFUGZUYFUXSVNUNU
+      XSVOUNZVQUNVRUNVPUXSVSUNUYHVTUNUNUYHWAUNVPUYCUGULZEMUMUVHWDWEVPZWBVPZUOZV
+      BZULZJKUYJGUNZUPVPZUXSWCVPZVMZPWFVMZOWFUVLUVMWFUGZULZUXOUYSHUXRVUAUVNUXRU
+      GZULZUXOUYSVUCUXOULZUWSUYSVUDUVRUWSVUDUWTUXNVUCUXOWGZWHZWIVUDVUCUVRUXNULZ
+      ULZUWSUYSWJVUDVUCVUGVUCUXOWKVUDUVRUXNVUDUVRUWSVUFWHVUDUWTUXNVUEWIWLWLVUHU
+      WRUYSNVLVUHUWFVLUGZULZUWRUYSVUJUWRULZUDUHZUVMUXSWCVPUGZUXTUXPWMVULUVNWNVK
+      ZUYEUYIEUXMUVHMUNZVFZVHZVBZUKZJKKUXPUVHFUNZVFVHVIVPZUPVPZUXSWCVPZVMZULZPW
+      FVMZUDWOVMUYSVUKCDEVUTUVMUXPUDJKUVNUVQUXMVUOUWFUVOPUEVUJUVRUWRVUHUVRVUIVU
+      HVUGUVRVUCVUGWGZUVRUXNWKWPWQWQVUJVUIUWRVUHVUIWGWQVUKUWOUVMUVQVJUNZUEUWFUE
+      UHZUWHUNZVDZUWKUOZVGZVHZVIVPUWPVUKUWNVVNUVMVIVUKUWNVVHUWMVHZVVNVUKUVPVVHU
+      WMVUKUVPUWPVAUVPVVHVKZVUKUXQVJUNZUWPUVNUVOVUKVUBVVQUWPUVNWRVUKUYTVUBVUKUY
+      TVUBVUJUYTUWRVUHUYTVUIVUCUYTVUGVUAUYTVUBUVLUYTWGWQWQWQWQVUJVUBUWRVUHVUBVU
+      IVUCVUBVUGVUAVUBWGWQWQWQWLWIZVVQUWPUXQUVMUVNVVQWSUWPWSZXEWPWTUVPUWPUVQUVM
+      UVQWSVVSXAWPZXBVVOVVNVKVUKUWMVVMVVHBUEUWFUWLVVLUVSVVIVKZUWJVVKUWKUWKVWAUW
+      IVVJVWAUVSVVIUWHUWHUWHUWHVKVWAUWHWSXCVWAXDZXFXGUWKUWKVKVWAUWKWSXCXHXIXJXC
+      XOXKVUKUWGUWQVUJUWRWGZWIXLVUKVVIUWFUGZULZVVIUVTUGZVVIUSUNZUTZUVPVAZVWEUWE
+      VWFVWIULBUWFVVIVWAUWAVWFUWDVWIVWAUVSVVIUVTUVTVWBUVTUVTVKZVWAUVTWSZXCXMVWA
+      UWCVWHUVPUVPVWAUWBVWGVWAUVSVVIUSUSUSUSVKVWAUSWSXCVWBXFXPUVPUVPVKVWAUVPWSX
+      CXNXQVUKUWGVWDVUKUWGUWQVWCWHWQVUKVWDWGYFZWHVWEVWIVWHVVHVAVWEVWFVWIVWLWIVW
+      EUVPVVHVWHVUKVVPVWDVVTWQXRXSVUJKWFUGZUWRVUHVWMVUIVUCVWMVUGVUAVWMVUBUVLVWM
+      UYTUVLAVWMAUVKWKZRWPWQWQWQWQWQVUJUXPKXTUNUGZUWRVUHVWOVUIVUCVWOVUGVUAVWOVU
+      BUVLVWOUYTUVLVWOUVOUXPVAZUVLAUVIULZUVJULZVWOVWPULUVLVWQUVJUVLAUVIVWNUVLUV
+      GUVIUVJAUVKWGZYAZWLUVLUVGUVIUVJVWSYBZWLZVWRVWOVWPUAVWRVWPUXPLGUNVAZVWRAUV
+      HUMLYGVPUGZULVWPVXCULVWRAVXDAUVIUVJYCVWRVXDUVIUVGUVHLYHUJZUKZVWRUVIUVGVXE
+      AUVIUVJYDZVWQUVGUVJAUVGUVISWQWQZVWRUVHLVWRUVHVXGYEVWRLVXHYEVWQUVJWGYIYJVX
+      DVXFYQVWRUVHLUUAXCYKWLAFGIKLRSVWRUXPKVJUNZVAZVUTVXIUGZVWRVWOVXJUAVXIKUXPV
+      XIWSUUBWPVWRVXKVUOVUTKVQUNVRUNVPUXPUGZUBWHWLUCUUCWPWHWLWPZWHWQWQWQWQWQVVR
+      VUJVXKUWRVUHVXKVUIVUCVXKVUGVUAVXKVUBUVLVXKUYTUVLVXKVXLUVLVWRVXKVXLULVXBUB
+      WPZWHWQWQWQWQWQVUJVUOYRUGZUWRVUHVXOVUIVUCVXOVUGVUAVXOVUBUVLVXOUYTUVLUMLWB
+      VPZYRUVHMUVLAVXPYRMWRVWNTWPZUVLUVHVXPUGZUVILYRUGZUVJUKZUVLUVIVXSUVJVWTUVL
+      VXSUVGUMLUIUJZULZUVLUVGVYAUVLAUVGVWNSWPZUVLUMUVHLUMUUDUGUVLUUEXCUVLUVHVWT
+      YEUVLLVYCYEUVLUVIUMUVHYHUJVWTUVHUUFWPVXAUUIWLVXSVYBYQUVLLUUGXCYKVXAYJVXRV
+      XTYQUVLUVHLUUHXCYKZUUJWQWQWQWQWQVUJVXLUWRVUHVXLVUIVUCVXLVUGVUAVXLVUBUVLVX
+      LUYTUVLVXKVXLVXNWIWQWQWQWQWQVUJVWPUWRVUHVWPVUIVUCVWPVUGVUAVWPVUBUVLVWPUYT
+      UVLVWOVWPVXMWIWQWQWQWQWQVVTVUKUYFUXMUGZULUXKUYGUYFUXCUXEVPZUXGUXHVPZUVTUG
+      ZULQUXMUYFUXAUYFVKZUXBUYGUXJVYHVYIUXAUYFUFUFVYIXDZUFUFVKVYIUFWSXCXMVYIUXI
+      VYGUVTUVTVYIUXFVYFUXGUXGUXHUXHUXHUXHVKVYIUXHWSXCVYIUXAUYFUXCUXCUXEUXEUXEU
+      XEVKVYIUXEWSXCVYJUXCUXCVKVYIUXCWSXCYLUXGUXGVKVYIUXGWSXCYLVWJVYIVWKXCXMXQV
+      UKUXNVYEVUJUXNUWRVUHUXNVUIVUHVUGUXNVVGUVRUXNWGWPWQWQWQVUKVYEWGYFUUKVUKVVF
+      UYSUDWOVUKVVFUYSWJVULWOUGVUKVVEUYRPWFVUKVVEVVDUYRVVEVVDWJVUKVUMVVDWGXCVUK
+      VVDUYNJVVCVMZUYRVUKVUSUYNJVVCVUKVUSUYEVURULZUYNVUSVYLWJVUKVUSUYEVURVUNUYE
+      VURUULVUNUYEVURUUMWLXCVUKUYNVYLVUKUYLVUQVKZUYNVYLYQVUJVYMUWRVUHVYMVUIVUCV
+      YMVUGVUAVYMVUBUVLVYMUYTUVLUYLMUXLUVHVFZVHZUOZVUQUVLUYKVYOMUVLUVHUMUUNUNZU
+      GUYKVYOVKUVLUVHUFVYQVWTUFVYQVKUVLUUOXCUUPUMUVHUUQWPUURUVLVYPUXMMVYNUOZVHZ
+      VUQVYPVYSVKUVLMUXLVYNUUSXCUVLVYRVUPUXMUVLVXPUVHMUVLVXPYRMVXQUUTVYDUVAUVBX
+      OXOWQWQWQWQWQVYMUYMVURUYEUYIEUYLVUQUVCUVDWPYMYNYOVUKUYRVYKVUKUYOVVAVKZUYR
+      VYKYQVUJVYTUWRVUHVYTVUIVUCVYTVUGVUAVYTVUBUVLVYTUYTUVLVWRVYTVXBUCWPWQWQWQW
+      QWQVYTUYNJUYQVVCVYTUYPVVBUXSWCVYTUYOVVAKUPVYTXDXKUVEUVFWPYMYNYNYOWQYPYSYT
+      YPWPYSYTYPYP $.
+  $}
+
+  ${
+    $d A f k q r x y $.  $d E d f i j k q r s v w x y $.
+    $d L d f i j k q r s v w x y $.  $d N d f i j k q r s v w x y $.
+    $d T d f i j k q r s v w x y $.  $d ph d f i j k q r s v w x y $.
     rhmradfamtower.e $e |- ( ph -> E e. Field ) $.
     rhmradfamtower.l $e |- ( ph -> L e. NN0 ) $.
     rhmradfamtower.b $e |- ( ph -> ( T ` 0 ) e. ( SubDRing ` E ) ) $.
@@ -562466,10 +560585,12 @@ $)
         ( ( N ` i ) ( .g ` ( mulGrp ` E ) ) ( A ` i ) ) e. ( T ` i ) ) ) $.
     rhmradfamtower.g $e |- ( ( ( ph /\ i e. NN0 ) /\ i < L ) ->
       ( T ` ( i + 1 ) ) = ( E fldGen ( ( T ` i ) u. { ( A ` i ) } ) ) ) $.
-    $( A finite radical tower embeds in a finite splitting field over the image
-       of its bottom field, where every roots-of-unity polynomial for an
-       exponent occurring in the tower splits.  (Contributed by Beckett
-       Kaplinski, 1-Dec-2026.) $)
+    $( Embed a finite radical tower in a finite splitting field over the image
+       of its bottom field.  Every roots-of-unity polynomial for an exponent
+       used in the tower splits there.  The induction starts with
+       ~ rhmradfamtowerlem1 and extends the embedding with
+       ~ rhmradfamtowerlem2 .  Proof prepared with AI assistance from OpenAI
+       Codex.  (Contributed by Beckett Kaplinski, 1-Dec-2026.) $)
     rhmradfamtower $p |- ( ph -> E. q e. Field E. k e.
       ( ( E |`s ( T ` L ) ) RingHom q )
       ( ( q /FinExt ( q |`s ( k " ( T ` 0 ) ) ) /\ E. w e. Fin
@@ -562483,214 +560604,64 @@ $)
           ( -g ` ( Poly1 ` q ) )
           ( ( algSc ` ( Poly1 ` q ) ) ` ( 1r ` q ) ) )
         e. ( Split1p ` q ) ) ) ) $=
-      ( a1i vr vf vx vs vd vj vh vp cv cc0 cfv cima cress co cfinext wbr cspl1p
-      wcel cco1 crn wss wa wral ce1 ccnv c0g csn ciun cun cfldgen cbs wceq wrex
-      cfn cn0 cv1 cpl1 cmgp cmg cur cascl csg cfzo crh cfield id cle w3a nn0red
-      3jca biidd eqid fveq12d oveq123d eleq2d imaeq12d imbi12d ralbidv2 anbi12d
-      wi rexbidv2 rexbidv breq123d eleq12d ralbidv cnveqd sneqd iuneq12d oveq2d
-      breq2d sseq2d anbi2d uneq1d eqeq1d simp2d cvv syl mpbird simp3d jca eqtrd
-      cres wb c0 raleq rspcedvdw simpr simpl simpld simprd adantr wf rspcdva cn
-      mpd biimprd syld reximdv rexlimdva ex leidd c1 uneq12d eqeq12d fldsdrgfld
-      caddc csdrg syl2anc cid imaeq1d anbi1d rhmradfambase simp1d ressid csubrg
-      elexd sdrgsubrg ssid eqsstrd resiima eqcomd biimpd ral0 fzo0 imaeq2i ima0
-      subrgbas eqtri ax-mp clt ccom rhmf fimassd ressbas2 cbviunv uneq2i eqtr3d
-      mpbir rneqd sseq12d mpbid cfz simpll simplr ltled elfz2nn0 radtowerbounds
-      sdrgss cr 0re nn0ge0 elnnnn0b elfzo0 ffvelcdmd rhmradfamcarry simp2 simp3
-      lelttrd cuz nn0uz eleqtrd fzosplitsn imaeq2d imaundi ffnd fnimasnd uneq2d
-      oveq1d rexeqdv com12 a2d fnn0ind ) ALUIZUXMHUIZUJFUKZULZUMUNZUOUPZBUIZUXM
-      UQUKZURZUXSUSUKZUTZUXPVAZVBZBCUIZVCZUXMUXPBUYFUXSUXMVDUKZUKZVEZUXMVFUKZVG
-      ZULZVHZVIZVJUNZUXMVKUKZVLZVBZCVNVMZVBZDUIZVOURZVUBUXMVPUKZUXMVQUKZVRUKZVS
-      UKZUNZUXMVTUKZVUEWAUKZUKZVUEWBUKZUNZUXTURZVBZDKUJJWCUNZULZVCZVBZHIJFUKZUM
-      UNZUXMWDUNZVMZLWEVMZUAUIZVVEUBUIZUXOULZUMUNZUOUPZUCUIZVVEUQUKZURZVVJUSUKZ
-      UTZVVGVAZVBZUCUDUIZVCZVVEVVGUCVVQVVJVVEVDUKZUKZVEZVVEVFUKZVGZULZVHZVIZVJU
-      NZVVEVKUKZVLZVBZUDVNVMZVBZUEUIZVOURZVWMVVEVPUKZVVEVQUKZVRUKZVSUKZUNZVVEVT
-      UKZVWPWAUKZUKZVWPWBUKZUNZVVKURZVBZUEVUQVCZVBZUBVVAVVEWDUNZVMZUAWEVMZVBZVV
-      DAAVXLAWFAJVOURZVXMJJWGUPZWHAVXLWTZAVXMVXMVXNNNAJAJNWIUUAWJAVUAVUODKUJUFU
-      IZWCUNZULZVCZVBZHIVXPFUKZUMUNZUXMWDUNZVMZLWEVMZVWLVXFUEVXRVCZVBZUBVYBVVEW
-      DUNZVMZUAWEVMZVBZWTAVUAVUODKUJUJWCUNZULZVCZVBZHIUXOUMUNZUXMWDUNZVMZLWEVMZ
-      VWLVXFUEVYMVCZVBZUBVYPVVEWDUNZVMZUAWEVMZVBZWTZAVUAVUODKUJGUIZWCUNZULZVCZV
-      BZHIWUGFUKZUMUNZUXMWDUNZVMZLWEVMZVWLVXFUEWUIVCZVBZUBWUMVVEWDUNZVMZUAWEVMZ
-      VBZWTAVUAVUODKUJWUGUUBUUFUNZWCUNZULZVCZVBZHIWVCFUKZUMUNZUXMWDUNZVMZLWEVMZ
-      VWLVXFUEWVEVCZVBZUBWVIVVEWDUNZVMZUAWEVMZVBZWTVXOUFGJJVXPUJVLZAAVYKWUEWVSA
-      WKWVSVYEVYSVYJWUDWVSVYDVYRLWEWVSVXTVYOHVYCVYQWVSUXNVYCURZUXNVYQURZVXTVYOW
-      VSVYCVYQUXNWVSVYBVYPUXMUXMWDWDWDWDVLZWVSWDWLZTZWVSIIVYAUXOUMUMUMUMVLZWVSU
-      MWLZTIIVLZWVSIWLZTWVSVXPUJFFFFVLZWVSFWLZTWVSWFZWMWNZUXMUXMVLZWVSUXMWLZTWN
-      WOWVSVUAVUAVXSVYNWVSVUAWKWVSVUOVUODVXRVYMWVSVUBVXRURZVUBVYMURVUOVUOWVSVXR
-      VYMVUBWVSKKVXQVYLKKVLZWVSKWLZTWVSUJUJVXPUJWCWCWCWCVLZWVSWCWLZTUJUJVLZWVSU
-      JWLZTWWKWNWPZWOWVSVUOWKWQWRWSWSXAXBWVSVYIWUCUAWEWVSVYGWUAUBVYHWUBWVSVVFVY
-      HURZVVFWUBURZVYGWUAWVSVYHWUBVVFWVSVYBVYPVVEVVEWDWDWWDWWLVVEVVEVLZWVSVVEWL
-      ZTWNWOWVSVWLVWLVYFVYTWVSVWLWKWVSVXFVXFUEVXRVYMWVSVWMVXRURZVWMVYMURVXFVXFW
-      VSVXRVYMVWMWXBWOWVSVXFWKWQWRWSWSXAXBWSWQVXPWUGVLZAAVYKWVBWXHAWKWXHVYEWUPV
-      YJWVAWXHVYDWUOLWEWXHVXTWUKHVYCWUNWXHWVTUXNWUNURZVXTWUKWXHVYCWUNUXNWXHVYBW
-      UMUXMUXMWDWDWWBWXHWWCTZWXHIIVYAWULUMUMWWEWXHWWFTWWGWXHWWHTWXHVXPWUGFFWWIW
-      XHWWJTWXHWFZWMWNZWWMWXHWWNTWNWOWXHVUAVUAVXSWUJWXHVUAWKWXHVUOVUODVXRWUIWXH
-      WWOVUBWUIURZVUOVUOWXHVXRWUIVUBWXHKKVXQWUHWWPWXHWWQTWXHUJUJVXPWUGWCWCWWRWX
-      HWWSTWWTWXHWXATWXKWNWPZWOWXHVUOWKWQWRWSWSXAXBWXHVYIWUTUAWEWXHVYGWURUBVYHW
-      USWXHWXCVVFWUSURZVYGWURWXHVYHWUSVVFWXHVYBWUMVVEVVEWDWDWXJWXLWXEWXHWXFTWNW
-      OWXHVWLVWLVYFWUQWXHVWLWKWXHVXFVXFUEVXRWUIWXHWXGVWMWUIURZVXFVXFWXHVXRWUIVW
-      MWXNWOWXHVXFWKWQWRWSWSXAXBWSWQVXPWVCVLZAAVYKWVRWXQAWKWXQVYEWVLVYJWVQWXQVY
-      DWVKLWEWXQVXTWVGHVYCWVJWXQWVTUXNWVJURVXTWVGWXQVYCWVJUXNWXQVYBWVIUXMUXMWDW
-      DWWBWXQWWCTZWXQIIVYAWVHUMUMWWEWXQWWFTWWGWXQWWHTWXQVXPWVCFFWWIWXQWWJTWXQWF
-      ZWMWNZWWMWXQWWNTWNWOWXQVUAVUAVXSWVFWXQVUAWKWXQVUOVUODVXRWVEWXQWWOVUBWVEUR
-      VUOVUOWXQVXRWVEVUBWXQKKVXQWVDWWPWXQWWQTWXQUJUJVXPWVCWCWCWWRWXQWWSTWWTWXQW
-      XATWXSWNWPZWOWXQVUOWKWQWRWSWSXAXBWXQVYIWVPUAWEWXQVYGWVNUBVYHWVOWXQWXCVVFW
-      VOURVYGWVNWXQVYHWVOVVFWXQVYBWVIVVEVVEWDWDWXRWXTWXEWXQWXFTWNWOWXQVWLVWLVYF
-      WVMWXQVWLWKWXQVXFVXFUEVXRWVEWXQWXGVWMWVEURVXFVXFWXQVXRWVEVWMWYAWOWXQVXFWK
-      WQWRWSWSXAXBWSWQVXPJVLZAAVYKVXLWYBAWKWYBVYEVVDVYJVXKWYBVYDVVCLWEWYBVXTVUS
-      HVYCVVBWYBWVTUXNVVBURVXTVUSWYBVYCVVBUXNWYBVYBVVAUXMUXMWDWDWWBWYBWWCTZWYBI
-      IVYAVUTUMUMWWEWYBWWFTWWGWYBWWHTWYBVXPJFFWWIWYBWWJTWYBWFZWMWNZWWMWYBWWNTWN
-      WOWYBVUAVUAVXSVURWYBVUAWKWYBVUOVUODVXRVUQWYBWWOVUBVUQURVUOVUOWYBVXRVUQVUB
-      WYBKKVXQVUPWWPWYBWWQTWYBUJUJVXPJWCWCWWRWYBWWSTWWTWYBWXATWYDWNWPZWOWYBVUOW
-      KWQWRWSWSXAXBWYBVYIVXJUAWEWYBVYGVXHUBVYHVXIWYBWXCVVFVXIURVYGVXHWYBVYHVXIV
-      VFWYBVYBVVAVVEVVEWDWDWYCWYEWXEWYBWXFTWNWOWYBVWLVWLVYFVXGWYBVWLWKWYBVXFVXF
-      UEVXRVUQWYBWXGVWMVUQURVXFVXFWYBVXRVUQVWMWYFWOWYBVXFWKWQWRWSWSXAXBWSWQWUFV
-      XMAVYSWUDAVYRVYPVYPUXPUMUNZUOUPZUXSVYPUQUKZURZUYDVBZBUYFVCZVYPUXPBUYFUXSV
-      YPVDUKZUKZVEZVYPVFUKZVGZULZVHZVIZVJUNZVYPVKUKZVLZVBZCVNVMZVBZVUCVUBVYPVPU
-      KZVYPVQUKZVRUKZVSUKZUNZVYPVTUKZXUHWAUKZUKZXUHWBUKZUNZWYIURZVBZDVYMVCZVBZH
-      VYPVYPWDUNZVMLVYPWEUXMVYPVLZVYOXUTHVYQXVAXVBWWAUXNXVAURVYOXUTXVBVYQXVAUXN
-      XVBVYPVYPUXMVYPWDWDWWBXVBWWCTVYPVYPVLZXVBVYPWLZTXVBWFZWNWOXVBVUAXUFVYNXUS
-      XVBUXRWYHUYTXUEXVBUXMVYPUXQWYGUOUOXVEUOUOVLZXVBUOWLZTXVBUXMVYPUXPUXPUMUMW
-      WEXVBWWFTXVEUXPUXPVLZXVBUXPWLZTZWNXCXVBUYSXUDCVNXVBUYGWYLUYRXUCXVBUYEWYKB
-      UYFXVBUYAWYJUYDUYDXVBUXSUXSUXTWYIUXSUXSVLXVBUXSWLTZXVBUXMVYPUQUQUQUQVLZXV
-      BUQWLZTXVEWMZXDXVBUYDWKWSXEXVBUYPXUAUYQXUBXVBUXMVYPUYOWYTVJVJVJVJVLZXVBVJ
-      WLZTXVEXVBUXPUXPUYNWYSXVJXVBBUYFUYFUYMWYRUYFUYFVLXVBUYFWLTXVBUYJWYOUYLWYQ
-      XVBUYIWYNXVBUXSUXSUYHWYMXVBUXMVYPVDVDVDVDVLZXVBVDWLZTXVEWMXVKWMXFXVBUYKWY
-      PXVBUXMVYPVFVFVFVFVLZXVBVFWLZTXVEWMXGWPXHUUCWNXVBUXMVYPVKVKVKVKVLZXVBVKWL
-      ZTXVEWMUUDWSXBWSXVBVUOXURDVYMXVBVUCVUCVUNXUQXVBVUCWKXVBVUMXUPUXTWYIXVBVUH
-      XUKVUKXUNVULXUOXVBVUEXUHWBWBWBWBVLZXVBWBWLZTXVBUXMVYPVQVQVQVQVLZXVBVQWLZT
-      XVEWMZWMXVBVUBVUBVUDXUGVUGXUJXVBVUFXUIVSVSVSVSVLZXVBVSWLZTXVBVUEXUHVRVRVR
-      VRVLZXVBVRWLZTXWGWMWMVUBVUBVLXVBVUBWLTXVBUXMVYPVPVPVPVPVLZXVBVPWLZTXVEWMW
-      NXVBVUIXULVUJXUMXVBVUEXUHWAWAWAWAVLZXVBWAWLZTXWGWMXVBUXMVYPVTVTVTVTVLZXVB
-      VTWLZTXVEWMWMWNXVNXDWSXEWSWSXAAIWEURZUXOIUUGUKZURZVYPWEURMOUXOIUUEUUHZAXU
-      TVYPVYPUUIXUBYBZUXOULZUMUNZUOUPZWYJUYCXXCVAZVBZBUYFVCZVYPXXCWYSVIZVJUNZXU
-      BVLZVBZCVNVMZVBZXUSVBHXXBXVAUXNXXBVLZXUFXXNXUSXXOWYHXXEXUEXXMXXOWYGXXDVYP
-      UOXXOUXPXXCVYPUMXXOUXNXXBUXOXXOWFUUJZXIXJXXOXUDXXLCVNXXOWYLXXHXUCXXKXXOWY
-      KXXGBUYFXXOUYDXXFWYJXXOUXPXXCUYCXXPXKXLXEXXOXUAXXJXUBXXOWYTXXIVYPVJXXOUXP
-      XXCWYSXXPXMXIXNWSXBWSUUKAXXBXVAURZVYPVYPUOUPZWYJUYCXUBVAZVBZBUYFVCZVYPXUB
-      WYSVIZVJUNZXUBVLZVBZCVNVMZACVYPBXXAUULZUUMAXXNXUSAVYPVYPXUBUMUNZUOUPZXYFV
-      BZXXNAXYIXYFAXYIXXRAXXQXXRXYFXYGXOAXYHVYPVYPUOAVYPXPURXYHVYPVLAVYPWEXXAUU
-      PXUBVYPXPXUBWLUUNXQXJZXRAXXQXXRXYFXYGXSXTAXYJXXNAXUBXXCVLZXYJXXNYCAXXCXUB
-      AXXCUXOXUBAUXOXUBVAXXCUXOVLAUXOXUBXUBAUXOIUUOUKURZUXOXUBVLAXWTXYMOUXOIUUQ
-      XQUXOIVYPXVDUVGXQZXUBXUBVAAXUBUURTUUSXUBUXOUUTXQXYNYAUVAZXYLXYIXXEXYFXXMX
-      YLXYHXXDVYPUOXYLXUBXXCVYPUMXYLWFZXIXJZXYLXYEXXLCVNXYLXYAXXHXYDXXKXYLXXTXX
-      GBUYFXYLXXSXXFWYJXYLXUBXXCUYCXYPXKXLXEXYLXYCXXJXUBXYLXYBXXIVYPVJXYLXUBXXC
-      WYSXYPXMXIXNWSXBWSXQUVBYOXUSAXUSXURDYDVCZXURDUVCVYMYDVLZXUSXYRYCVYMKYDULY
-      DVYLYDKUJUVDUVEKUVFUVHZXURDVYMYDYEUVIUVRTXTYFYFAWUCVYPVYPVVGUMUNZUOUPZVVJ
-      WYIURZVVOVBZUCVVQVCZVYPVVGUCVVQVVJWYMUKZVEZWYQULZVHZVIZVJUNZXUBVLZVBZUDVN
-      VMZVBZVWNVWMXUGXUJUNZXUNXUOUNZWYIURZVBZUEVYMVCZVBZUBXVAVMUAVYPWEVVEVYPVLZ
-      WUAYVAUBWUBXVAYVBWXDVVFXVAURWUAYVAYVBWUBXVAVVFYVBVYPVYPVVEVYPWDWDWWBYVBWW
-      CTXVCYVBXVDTYVBWFZWNWOYVBVWLYUOVYTYUTYVBVVIYUBVWKYUNYVBVVEVYPVVHYUAUOUOYV
-      CXVFYVBXVGTYVBVVEVYPVVGVVGUMUMWWEYVBWWFTYVCVVGVVGVLZYVBVVGWLZTZWNXCYVBVWJ
-      YUMUDVNYVBVVRYUEVWIYULYVBVVPYUDUCVVQYVBVVLYUCVVOVVOYVBVVJVVJVVKWYIVVJVVJV
-      LYVBVVJWLTZYVBVVEVYPUQUQXVLYVBXVMTYVCWMZXDYVBVVOWKWSXEYVBVWGYUKVWHXUBYVBV
-      VEVYPVWFYUJVJVJXVOYVBXVPTYVCYVBVVGVVGVWEYUIYVFYVBUCVVQVVQVWDYUHVVQVVQVLYV
-      BVVQWLTYVBVWAYUGVWCWYQYVBVVTYUFYVBVVJVVJVVSWYMYVBVVEVYPVDVDXVQYVBXVRTYVCW
-      MYVGWMXFYVBVWBWYPYVBVVEVYPVFVFXVSYVBXVTTYVCWMXGWPXHUUCWNYVBVVEVYPVKVKXWAY
-      VBXWBTYVCWMUUDWSXBWSYVBVXFYUSUEVYMYVBVWNVWNVXEYURYVBVWNWKYVBVXDYUQVVKWYIY
-      VBVWSYUPVXBXUNVXCXUOYVBVWPXUHWBWBXWCYVBXWDTYVBVVEVYPVQVQXWEYVBXWFTYVCWMZW
-      MYVBVWMVWMVWOXUGVWRXUJYVBVWQXUIVSVSXWHYVBXWITYVBVWPXUHVRVRXWJYVBXWKTYVIWM
-      WMVWMVWMVLYVBVWMWLTYVBVVEVYPVPVPXWLYVBXWMTYVCWMWNYVBVWTXULVXAXUMYVBVWPXUH
-      WAWAXWNYVBXWOTYVIWMYVBVVEVYPVTVTXWPYVBXWQTYVCWMWMWNYVHXDWSXEWSWSXAXXAAYVA
-      XXEYUCVVNXXCVAZVBZUCVVQVCZVYPXXCYUIVIZVJUNZXUBVLZVBZUDVNVMZVBZYUTVBUBXXBX
-      VAVVFXXBVLZYUOYVRYUTYVSYUBXXEYUNYVQYVSYUAXXDVYPUOYVSVVGXXCVYPUMYVSVVFXXBU
-      XOYVSWFUUJZXIXJYVSYUMYVPUDVNYVSYUEYVLYULYVOYVSYUDYVKUCVVQYVSVVOYVJYUCYVSV
-      VGXXCVVNYVTXKXLXEYVSYUKYVNXUBYVSYUJYVMVYPVJYVSVVGXXCYUIYVTXMXIXNWSXBWSUUK
-      AXXQXXRYUCVVNXUBVAZVBZUCVVQVCZVYPXUBYUIVIZVJUNZXUBVLZVBZUDVNVMZAUDVYPUCXX
-      AUULZUUMAYVRYUTAXYIYWHVBZYVRAXYIYWHAXYIXXRAXXQXXRYWHYWIXOXYKXRAXXQXXRYWHY
-      WIXSXTAYWJYVRAXYLYWJYVRYCXYOXYLXYIXXEYWHYVQXYQXYLYWGYVPUDVNXYLYWCYVLYWFYV
-      OXYLYWBYVKUCVVQXYLYWAYVJYUCXYLXUBXXCVVNXYPXKXLXEXYLYWEYVNXUBXYLYWDYVMVYPV
-      JXYLXUBXXCYUIXYPXMXIXNWSXBWSXQUVBYOYUTAYUTYUSUEYDVCZYUSUEUVCXYSYUTYWKYCXY
-      TYUSUEVYMYDYEUVIUVRTXTYFYFXTTVXMWUGVOURZWUGJUVJUPZWHZAWVBWVRAYWNWVBWVRWTZ
-      AYWNYWOAYWNVBZWVBWVRYWPWVBVBZWVLWVQYWQWVAWVLYWQWVBWVAYWPWVBYGZWUPWVAYGXQY
-      WQYWPWVAWVLWTYWPWVBYHZYWPWUTWVLUAWEYWPVVEWEURZVBZWURWVLUBWUSYXAWXOVBZWURW
-      VLYXBWURVBZVWKWVLYXCVVIVWKYXCVWLWUQYXBWURYGZYIZYJYXCYXBVVIWUQVBZVBZVWKWVL
-      WTYXCYXBYXFYXBWURYHYXCVVIWUQYXCVVIVWKYXEYIYXCVWLWUQYXDYJXTXTYXGVWJWVLUDVN
-      YXGVVQVNURZVBZVWJWVLYXIVWJVBZUGUIZVVEUXMWDUNURZUXNWULYBYXKVVFUVKVLZVUAVUO
-      DWUIWUGKUKZVGZVIZVCZWHZHIIWULWUGEUKZVGVIVJUNZUMUNZUXMWDUNZVMZVBZLWEVMZUGX
-      PVMWVLYXJBCDYXSVVEWULUGHIVVFVVHWUIYXNVVQUXOLUHYXIVVIVWJYXGVVIYXHYXGYXFVVI
-      YXBYXFYGZVVIWUQYHXQYKYKYXIYXHVWJYXGYXHYGYKYXJVWGVVEVVHVKUKZUHVVQUHUIZVVSU
-      KZVEZVWCULZVHZVIZVJUNVWHYXJVWFYYMVVEVJYXJVWFYYGVWEVIZYYMYXJVVGYYGVWEYXJVV
-      GVWHVAVVGYYGVLZYXJWUMVKUKZVWHVVFUXOYXJWXOYYPVWHVVFYLYXJYWTWXOYXJYWTWXOYXI
-      YWTVWJYXGYWTYXHYXBYWTYXFYXAYWTWXOYWPYWTYGYKYKYKYKYXIWXOVWJYXGWXOYXHYXBWXO
-      YXFYXAWXOYGYKYKYKXTYJZYYPVWHWUMVVEVVFYYPWLZVWHWLZUVLXQUVMVVGVWHVVHVVEVVHW
-      LYYSUVNXQZXMYYNYYMVLYXJVWEYYLYYGUCUHVVQVWDYYKVVJYYHVLZVWAYYJVWCVWCUUUAVVT
-      YYIUUUAVVJYYHVVSVVSVVSVVSVLUUUAVVSWLTUUUAWFZWMXFVWCVWCVLUUUAVWCWLTWPUVOUV
-      PTYAXIYXJVVRVWIYXIVWJYGZYJUVQYXJYYHVVQURZVBZYYHVVKURZYYHUSUKZUTZVVGVAZUUU
-      EVVPUUUFUUUIVBUCVVQYYHUUUAVVLUUUFVVOUUUIUUUAVVJYYHVVKVVKUUUBVVKVVKVLZUUUA
-      VVKWLZTXDUUUAVVNUUUHVVGVVGUUUAVVMUUUGUUUAVVJYYHUSUSUSUSVLZUUUAUSWLZTUUUBW
-      MUVSYVDUUUAYVETUVTWSYXJVVRUUUDYXJVVRVWIUUUCYIYKYXJUUUDYGYMZYIUUUEUUUIUUUH
-      YYGVAUUUEUUUFUUUIUUUNYJUUUEVVGYYGUUUHYXJYYOUUUDYYTYKXKUWAYXIXWRVWJYXGXWRY
-      XHYXBXWRYXFYXAXWRWXOYWPXWRYWTYWPAXWRAYWNYHZMXQZYKYKYKYKYKYXIWULXWSURZVWJY
-      XGUUUQYXHYXBUUUQYXFYXAUUUQWXOYWPUUUQYWTYWPUUUQUXOWULVAZYWPAYWLVBZYWMVBZUU
-      UQUUURVBYWPUUUSYWMYWPAYWLUUUOYWPVXMYWLYWMAYWNYGZXOZXTYWPVXMYWLYWMUUVAXSZX
-      TZUUUTUUUQUUURQUUUTUUURWULVUTVAZUUUTAWUGUJJUWBUNURZVBUUURUUVEVBUUUTAUUVFA
-      YWLYWMUWCUUUTUUVFYWLVXMWUGJWGUPZWHZUUUTYWLVXMUUVGAYWLYWMUWDZUUUSVXMYWMAVX
-      MYWLNYKYKZUUUTWUGJUUUTWUGUUVIWIUUUTJUUVJWIUUUSYWMYGUWEWJUUVFUUVHYCUUUTWUG
-      JUWFTXRXTAEFGIJMNUUUTWULIVKUKZVAZYXSUUVKURZUUUTUUUQUUVLQUUVKIWULUUVKWLUWH
-      XQUUUTUUVMYXNYXSIVRUKVSUKUNWULURZRYIXTSUWGXQYIXTXQZYIZYKYKYKYKYKYYQYXIUUV
-      MVWJYXGUUVMYXHYXBUUVMYXFYXAUUVMWXOYWPUUVMYWTYWPUUVMUUVNYWPUUUTUUVMUUVNVBU
-      UVDRXQZYIZYKYKYKYKYKYXIYXNYNURZVWJYXGUUVSYXHYXBUUVSYXFYXAUUVSWXOYWPUUVSYW
-      TYWPVUPYNWUGKYWPAVUPYNKYLUUUOPXQZYWPWUGVUPURZYWLJYNURZYWMWHZYWPYWLUUWBYWM
-      UUVBYWPUUWBVXMUJJUVJUPZVBZYWPVXMUUWDYWPAVXMUUUONXQZYWPUJWUGJUJUWIURYWPUWJ
-      TYWPWUGUUVBWIYWPJUUWFWIYWPYWLUJWUGWGUPUUVBWUGUWKXQUUVCUWRXTUUWBUUWEYCYWPJ
-      UWLTXRUUVCWJUUWAUUWCYCYWPWUGJUWMTXRZUWNZYKYKYKYKYKYXIUUVNVWJYXGUUVNYXHYXB
-      UUVNYXFYXAUUVNWXOYWPUUVNYWTYWPUUVMUUVNUUVQYJZYKYKYKYKYKYXIUUURVWJYXGUUURY
-      XHYXBUUURYXFYXAUUURWXOYWPUUURYWTYWPUUUQUUURUUVOYJZYKYKYKYKYKYYTYXJWXMVBVX
-      FVUCVUBVWOVWRUNZVXBVXCUNZVVKURZVBUEWUIVUBVWMVUBVLZVWNVUCVXEUUWMUUWNVWMVUB
-      VOVOUUWNWFZVOVOVLZUUWNVOWLZTXDUUWNVXDUUWLVVKVVKUUWNVWSUUWKVXBVXBVXCVXCVXC
-      VXCVLUUWNVXCWLTUUWNVWMVUBVWOVWOVWRVWRVWRVWRVLUUWNVWRWLTUUWOVWOVWOVLUUWNVW
-      OWLTWNVXBVXBVLUUWNVXBWLTWNUUUJUUWNUUUKTXDWSYXJWUQWXMYXIWUQVWJYXGWUQYXHYXG
-      YXFWUQYYFVVIWUQYGXQYKYKYKYXJWXMYGYMUWOYXJYYEWVLUGXPYXJYYEWVLWTYXKXPURZYXJ
-      YYDWVKLWEYXJYYDYYCWVKYYDYYCWTYXJYXLYYCYGTYXJYYCWVGHYYBVMZWVKYXJYXRWVGHYYB
-      YXJYXRVUAYXQVBZWVGYXRUUWTWTYXJYXRVUAYXQYXMVUAYXQUWPYXMVUAYXQUWQXTTYXJWVGU
-      UWTYXJWVEYXPVLZWVGUUWTYCYXIUUXAVWJYXGUUXAYXHYXBUUXAYXFYXAUUXAWXOYWPUUXAYW
-      TYWPWVEKWUHWUGVGZVIZULZYXPYWPWVDUUXCKYWPWUGUJUWSUKZURWVDUUXCVLYWPWUGVOUUX
-      EUUVBVOUUXEVLYWPUWTTUXAUJWUGUXBXQUXCYWPUUXDWUIKUUXBULZVIZYXPUUXDUUXGVLYWP
-      KWUHUUXBUXDTYWPUUXFYXOWUIYWPVUPWUGKYWPVUPYNKUUVTUXEUUWGUXFUXGYAYAZYKYKYKY
-      KYKUUXAWVFYXQVUAVUODWVEYXPYEXLXQYPYQYRYXJWVKUUWSYXJWVHYXTVLZWVKUUWSYCYXIU
-      UXIVWJYXGUUXIYXHYXBUUXIYXFYXAUUXIWXOYWPUUXIYWTYWPUUUTUUXIUUVDSXQZYKYKYKYK
-      YKUUXIWVGHWVJYYBUUXIWVIYYAUXMWDUUXIWVHYXTIUMUUXIWFXIZUXHUXIXQYPYQYQYRYKYS
-      YOYTYSXQYOYTYSYSXQYOYWQWUPWVQYWQWVBWUPYWRWUPWVAYHXQYWQYWPWUPWVQWTYWSYWPWU
-      OWVQLWEYWPUXMWEURZVBZWUKWVQHWUNUUXMWXIVBZWUKWVQUUXNWUKVBZUYTWVQUUXOUXRUYT
-      UUXOVUAWUJUUXNWUKYGZYIZYJUUXOUUXNUXRWUJVBZVBZUYTWVQWTUUXOUUXNUUXRUUXNWUKY
-      HUUXOUXRWUJUUXOUXRUYTUUXQYIUUXOVUAWUJUUXPYJXTXTUUXSUYSWVQCVNUUXSUYFVNURZV
-      BZUYSWVQUUYAUYSVBZYXKUXMVVEWDUNURZVVFWULYBYXKUXNUVKVLZVWLVXFUEYXPVCZWHZUB
-      YYAVVEWDUNZVMZVBZUAWEVMZUGXPVMWVQUUYBUCUDUEYXSUXMWULUGUBIUXNUXQWUIYXNUYFU
-      XOUAUHUUYAUXRUYSUUXSUXRUUXTUUXSUUXRUXRUUXNUUXRYGZUXRWUJYHXQYKYKUUYAUUXTUY
-      SUUXSUUXTYGYKUUYBUYPUXMUXQVKUKZUHUYFYYHUYHUKZVEZUYLULZVHZVIZVJUNUYQUUYBUY
-      OUUYQUXMVJUUYBUYOUUYLUYNVIZUUYQUUYBUXPUUYLUYNUUYBUXPUYQVAUXPUUYLVLZUUYBYY
-      PUYQUXNUXOUUYBWXIYYPUYQUXNYLUUYBUUXLWXIUUYBUUXLWXIUUYAUUXLUYSUUXSUUXLUUXT
-      UUXNUUXLUUXRUUXMUUXLWXIYWPUUXLYGYKYKYKYKUUYAWXIUYSUUXSWXIUUXTUUXNWXIUUXRU
-      UXMWXIYGYKYKYKXTYJZYYPUYQWUMUXMUXNYYRUYQWLZUVLXQUVMUXPUYQUXQUXMUXQWLUVUAU
-      VNXQZXMUUYRUUYQVLUUYBUYNUUYPUUYLBUHUYFUYMUUYOUXSYYHVLZUYJUUYNUYLUYLUVUCUY
-      IUUYMUVUCUXSYYHUYHUYHUYHUYHVLUVUCUYHWLTUVUCWFZWMXFUYLUYLVLUVUCUYLWLTWPUVO
-      UVPTYAXIUUYBUYGUYRUUYAUYSYGZYJUVQUUYBYYHUYFURZVBZYYHUXTURZUUUHUXPVAZUVUGU
-      YEUVUHUVUIVBBUYFYYHUVUCUYAUVUHUYDUVUIUVUCUXSYYHUXTUXTUVUDUXTUXTVLZUVUCUXT
-      WLZTXDUVUCUYCUUUHUXPUXPUVUCUYBUUUGUVUCUXSYYHUSUSUUULUVUCUUUMTUVUDWMUVSXVH
-      UVUCXVITUVTWSUUYBUYGUVUFUUYBUYGUYRUVUEYIYKUUYBUVUFYGYMZYIUVUGUVUIUUUHUUYL
-      VAUVUGUVUHUVUIUVULYJUVUGUXPUUYLUUUHUUYBUUYSUVUFUVUBYKXKUWAUUYAXWRUYSUUXSX
-      WRUUXTUUXNXWRUUXRUUXMXWRWXIYWPXWRUUXLUUUPYKYKYKYKYKUUYAUUUQUYSUUXSUUUQUUX
-      TUUXNUUUQUUXRUUXMUUUQWXIYWPUUUQUUXLUUVPYKYKYKYKYKUUYTUUYAUUVMUYSUUXSUUVMU
-      UXTUUXNUUVMUUXRUUXMUUVMWXIYWPUUVMUUXLUUVRYKYKYKYKYKUUYAUUVSUYSUUXSUUVSUUX
-      TUUXNUUVSUUXRUUXMUUVSWXIYWPUUVSUUXLUUWHYKYKYKYKYKUUYAUUVNUYSUUXSUUVNUUXTU
-      UXNUUVNUUXRUUXMUUVNWXIYWPUUVNUUXLUUWIYKYKYKYKYKUUYAUUURUYSUUXSUUURUUXTUUX
-      NUUURUUXRUUXMUUURWXIYWPUUURUUXLUUWJYKYKYKYKYKUVUBUUYBWXPVBVUOVWNVWMVUDVUG
-      UNZVUKVULUNZUXTURZVBDWUIVWMVUBVWMVLZVUCVWNVUNUVUOUVUPVUBVWMVOVOUVUPWFZUUW
-      PUVUPUUWQTXDUVUPVUMUVUNUXTUXTUVUPVUHUVUMVUKVUKVULVULVULVULVLUVUPVULWLTUVU
-      PVUBVWMVUDVUDVUGVUGVUGVUGVLUVUPVUGWLTUVUQVUDVUDVLUVUPVUDWLTWNVUKVUKVLUVUP
-      VUKWLTWNUVUJUVUPUVUKTXDWSUUYBWUJWXPUUYAWUJUYSUUXSWUJUUXTUUXSUUXRWUJUUYKUX
-      RWUJYGXQYKYKYKUUYBWXPYGYMUWOUUYBUUYJWVQUGXPUUYBUUYJWVQWTUUWRUUYBUUYIWVPUA
-      WEUUYBUUYIUUYHWVPUUYIUUYHWTUUYBUUYCUUYHYGTUUYBUUYHWVNUBUUYGVMZWVPUUYBUUYF
-      WVNUBUUYGUUYBUUYFVWLUUYEVBZWVNUUYFUVUSWTUUYBUUYFVWLUUYEUUYDVWLUUYEUWPUUYD
-      VWLUUYEUWQXTTUUYBWVNUVUSUUYBUUXAWVNUVUSYCUUYAUUXAUYSUUXSUUXAUUXTUUXNUUXAU
-      UXRUUXMUUXAWXIYWPUUXAUUXLUUXHYKYKYKYKYKUUXAWVMUUYEVWLVXFUEWVEYXPYEXLXQYPY
-      QYRUUYBWVPUVURUUYBUUXIWVPUVURYCUUYAUUXIUYSUUXSUUXIUUXTUUXNUUXIUUXRUUXMUUX
-      IWXIYWPUUXIUUXLUUXJYKYKYKYKYKUUXIWVNUBWVOUUYGUUXIWVIYYAVVEWDUUXKUXHUXIXQY
-      PYQYQYRYKYSYOYTYSXQYOYTYSYSXQYOXTYTYTUXJUXKUXLXQYOVVDVXKYHXQ $.
+      ( a1i vr vf vx vs vd vj cv cc0 cfv cima cress co cfinext cspl1p wcel cco1
+      wbr crn wss wral ce1 ccnv c0g csn ciun cun cfldgen cbs wceq cfn wrex cpl1
+      wa cn0 cv1 cmgp cmg cur cascl csg cfzo crh cfield id cle w3a nn0red leidd
+      wi 3jca caddc biidd eqid fveq12d oveq123d eleq2d imaeq12d imbi12d anbi12d
+      ralbidv2 rexbidv2 rexbidv rhmradfamtowerlem1 jca simpr rhmradfamtowerlem2
+      c1 clt syl simpl mpd ex com12 a2d fnn0ind ) ALUGZXPHUGZUHFUIZUJZUKULUMUQB
+      UGZXPUNUIZUOXTUPUIURXSUSVMBCUGZUTXPXSBYBXTXPVAUIUIVBXPVCUIVDUJVEVFVGULXPV
+      HUIVIVMCVJVKVMZDUGZVNUOYDXPVOUIXPVLUIZVPUIVQUIULXPVRUIYEVSUIUIYEVTUIULYAU
+      OVMZDKUHJWAULZUJZUTZVMZHIJFUIZUKULZXPWBULZVKZLWCVKZUAUGZYPUBUGZXRUJZUKULU
+      MUQUCUGZYPUNUIZUOYSUPUIURYRUSVMUCUDUGZUTYPYRUCUUAYSYPVAUIUIVBYPVCUIVDUJVE
+      VFVGULYPVHUIVIVMUDVJVKVMZUEUGZVNUOUUCYPVOUIYPVLUIZVPUIVQUIULYPVRUIUUDVSUI
+      UIUUDVTUIULYTUOVMZUEYHUTZVMZUBYLYPWBULZVKZUAWCVKZVMZYOAAUUKAWDAJVNUOZUULJ
+      JWEUQZWFAUUKWIZAUULUULUUMNNAJAJNWGWHWJAYCYFDKUHUFUGZWAULZUJZUTZVMZHIUUOFU
+      IZUKULZXPWBULZVKZLWCVKZUUBUUEUEUUQUTZVMZUBUVAYPWBULZVKZUAWCVKZVMZWIAYCYFD
+      KUHUHWAULZUJZUTZVMZHIXRUKULZXPWBULZVKZLWCVKZUUBUUEUEUVLUTZVMZUBUVOYPWBULZ
+      VKZUAWCVKZVMZWIZAYCYFDKUHGUGZWAULZUJZUTZVMZHIUWFFUIZUKULZXPWBULZVKZLWCVKZ
+      UUBUUEUEUWHUTZVMZUBUWLYPWBULZVKZUAWCVKZVMZWIAYCYFDKUHUWFXGWKULZWAULZUJZUT
+      ZVMZHIUXBFUIZUKULZXPWBULZVKZLWCVKZUUBUUEUEUXDUTZVMZUBUXHYPWBULZVKZUAWCVKZ
+      VMZWIUUNUFGJJUUOUHVIZAAUVJUWDUXRAWLUXRUVDUVRUVIUWCUXRUVCUVQLWCUXRUUSUVNHU
+      VBUVPUXRXQUVBUOZXQUVPUOUUSUVNUXRUVBUVPXQUXRUVAUVOXPXPWBWBWBWBVIZUXRWBWMZT
+      ZUXRIIUUTXRUKUKUKUKVIZUXRUKWMZTIIVIZUXRIWMZTUXRUUOUHFFFFVIZUXRFWMZTUXRWDZ
+      WNWOZXPXPVIZUXRXPWMZTWOWPUXRYCYCUURUVMUXRYCWLUXRYFYFDUUQUVLUXRYDUUQUOZYDU
+      VLUOYFYFUXRUUQUVLYDUXRKKUUPUVKKKVIZUXRKWMZTUXRUHUHUUOUHWAWAWAWAVIZUXRWAWM
+      ZTUHUHVIZUXRUHWMZTUYIWOWQZWPUXRYFWLWRWTWSWSXAXBUXRUVHUWBUAWCUXRUVFUVTUBUV
+      GUWAUXRYQUVGUOZYQUWAUOUVFUVTUXRUVGUWAYQUXRUVAUVOYPYPWBWBUYBUYJYPYPVIZUXRY
+      PWMZTWOWPUXRUUBUUBUVEUVSUXRUUBWLUXRUUEUUEUEUUQUVLUXRUUCUUQUOZUUCUVLUOUUEU
+      UEUXRUUQUVLUUCUYTWPUXRUUEWLWRWTWSWSXAXBWSWRUUOUWFVIZAAUVJUXAVUEAWLVUEUVDU
+      WOUVIUWTVUEUVCUWNLWCVUEUUSUWJHUVBUWMVUEUXSXQUWMUOUUSUWJVUEUVBUWMXQVUEUVAU
+      WLXPXPWBWBUXTVUEUYATZVUEIIUUTUWKUKUKUYCVUEUYDTUYEVUEUYFTVUEUUOUWFFFUYGVUE
+      UYHTVUEWDZWNWOZUYKVUEUYLTWOWPVUEYCYCUURUWIVUEYCWLVUEYFYFDUUQUWHVUEUYMYDUW
+      HUOYFYFVUEUUQUWHYDVUEKKUUPUWGUYNVUEUYOTVUEUHUHUUOUWFWAWAUYPVUEUYQTUYRVUEU
+      YSTVUGWOWQZWPVUEYFWLWRWTWSWSXAXBVUEUVHUWSUAWCVUEUVFUWQUBUVGUWRVUEVUAYQUWR
+      UOUVFUWQVUEUVGUWRYQVUEUVAUWLYPYPWBWBVUFVUHVUBVUEVUCTWOWPVUEUUBUUBUVEUWPVU
+      EUUBWLVUEUUEUUEUEUUQUWHVUEVUDUUCUWHUOUUEUUEVUEUUQUWHUUCVUIWPVUEUUEWLWRWTW
+      SWSXAXBWSWRUUOUXBVIZAAUVJUXQVUJAWLVUJUVDUXKUVIUXPVUJUVCUXJLWCVUJUUSUXFHUV
+      BUXIVUJUXSXQUXIUOUUSUXFVUJUVBUXIXQVUJUVAUXHXPXPWBWBUXTVUJUYATZVUJIIUUTUXG
+      UKUKUYCVUJUYDTUYEVUJUYFTVUJUUOUXBFFUYGVUJUYHTVUJWDZWNWOZUYKVUJUYLTWOWPVUJ
+      YCYCUURUXEVUJYCWLVUJYFYFDUUQUXDVUJUYMYDUXDUOYFYFVUJUUQUXDYDVUJKKUUPUXCUYN
+      VUJUYOTVUJUHUHUUOUXBWAWAUYPVUJUYQTUYRVUJUYSTVULWOWQZWPVUJYFWLWRWTWSWSXAXB
+      VUJUVHUXOUAWCVUJUVFUXMUBUVGUXNVUJVUAYQUXNUOUVFUXMVUJUVGUXNYQVUJUVAUXHYPYP
+      WBWBVUKVUMVUBVUJVUCTWOWPVUJUUBUUBUVEUXLVUJUUBWLVUJUUEUUEUEUUQUXDVUJVUDUUC
+      UXDUOUUEUUEVUJUUQUXDUUCVUNWPVUJUUEWLWRWTWSWSXAXBWSWRUUOJVIZAAUVJUUKVUOAWL
+      VUOUVDYOUVIUUJVUOUVCYNLWCVUOUUSYJHUVBYMVUOUXSXQYMUOUUSYJVUOUVBYMXQVUOUVAY
+      LXPXPWBWBUXTVUOUYATZVUOIIUUTYKUKUKUYCVUOUYDTUYEVUOUYFTVUOUUOJFFUYGVUOUYHT
+      VUOWDZWNWOZUYKVUOUYLTWOWPVUOYCYCUURYIVUOYCWLVUOYFYFDUUQYHVUOUYMYDYHUOYFYF
+      VUOUUQYHYDVUOKKUUPYGUYNVUOUYOTVUOUHUHUUOJWAWAUYPVUOUYQTUYRVUOUYSTVUQWOWQZ
+      WPVUOYFWLWRWTWSWSXAXBVUOUVHUUIUAWCVUOUVFUUGUBUVGUUHVUOVUAYQUUHUOUVFUUGVUO
+      UVGUUHYQVUOUVAYLYPYPWBWBVUPVURVUBVUOVUCTWOWPVUOUUBUUBUVEUUFVUOUUBWLVUOUUE
+      UUEUEUUQYHVUOVUDUUCYHUOUUEUUEVUOUUQYHUUCVUSWPVUOUUEWLWRWTWSWSXAXBWSWRUWEU
+      ULAUVRUWCABCDFHIKLMOXCAUCUDUEFUBIKUAMOXCXDTUULUWFVNUOUWFJXHUQWFZAUXAUXQAV
+      UTUXAUXQWIZAVUTVVAAVUTVMZUXAUXQVVBUXAVMZUXKUXPVVCUWTUXKVVCUXAUWTVVBUXAXEZ
+      UWOUWTXEXIVVCVVBUWTUXKWIVVBUXAXJZAUCBCDEFUBGHIJKUDUALUEMNPQRSXFXIXKVVCUWO
+      UXPVVCUXAUWOVVDUWOUWTXJXIVVCVVBUWOUXPWIVVEABUCUDUEEFHGUBIJKCLUADMNPQRSXFX
+      IXKXDXLXLXMXNXOXIXKYOUUJXJXI $.
   $}
 
   ${
-    $d i j x ph $.  $d A i j x $.  $d G i j x $.  $d N i j x $.  $d R i j x $.
+    $d A i j x $.  $d G i j x $.  $d N i j x $.  $d R j x $.  $d ph j x $.
     ply1unitprimspl.g $e |- G = ( ( mulGrp ` R ) |`s ( Unit ` R ) ) $.
     ply1unitprimspl.r $e |- ( ph -> R e. Field ) $.
     ply1unitprimspl.n $e |- ( ph -> N e. NN ) $.
@@ -562698,8 +560669,9 @@ $)
     ply1unitprimspl.o $e |- ( ph -> ( ( od ` G ) ` A ) = N ) $.
     $( In a field with a primitive root of unity of positive order, the
        corresponding roots-of-unity polynomial splits.  The powers of the
-       primitive root give one distinct root per degree.  (Contributed by
-       Beckett Kaplinski, 3-Dec-2026.) $)
+       primitive root give one distinct root per degree.  Proof prepared with
+       AI assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
+       3-Dec-2026.) $)
     ply1unitprimspl $p |- ( ph -> ( (
       N ( .g ` ( mulGrp ` ( Poly1 ` R ) ) ) ( var1 ` R ) )
       ( -g ` ( Poly1 ` R ) ) ( ( algSc ` ( Poly1 ` R ) ) ` ( 1r ` R ) ) )
@@ -562741,34 +560713,32 @@ $)
       UYEUYDAMUUOCUUREUVRACGUUBUXRUWDUUGUUHUUIUUJXB $.
   $}
 
-  ${
-    $d i j x N $.
-    $( Every positive-degree roots-of-unity polynomial splits over the complex
-       field.  (Contributed by Beckett Kaplinski, 3-Dec-2026.) $)
-    cnfldunitpspl $p |- ( N e. NN -> ( (
-      N ( .g ` ( mulGrp ` ( Poly1 ` CCfld ) ) ) ( var1 ` CCfld ) )
-      ( -g ` ( Poly1 ` CCfld ) )
-      ( ( algSc ` ( Poly1 ` CCfld ) ) ` ( 1r ` CCfld ) ) )
-        e. ( Split1p ` CCfld ) ) $=
-      ( cn wcel c1 cneg c2 co ccnfld cfv cress cnfldfld a1i id csn cc cc0 ax-mp
-      eqid eqcomi cn0 cdiv ccxp cmgp cui cfield cbs cod ccnv cima cdif cnfldbas
-      wa cnfld0 cdr flddrngd drngui oveq2i proot1ex wfn odf ffn elpreima simpld
-      wb wf mpbid unitgrpbas eleqtrdi wceq simprd elsni syl ply1unitprimspl ) A
-      BCZDEFAUAGUBGZHHUCIZHUDIZJGZAVRRZHUECZVNKLVNMVNVOVRUFIZVQVNVOWACZVOVRUGIZ
-      IZANZCZVNVOWCUHWEUICZWBWFULZVRAWCVPOPNUJZJGVRWIVQVPJOHPUKUMVTHUNCKVTHVTMU
-      OQUPUQSWCRZURWGWHVDZVNWCWAUSZWKWATWCVEWLVRWCWAWARWJUTWATWCVAQWAVOWEWCVBQL
-      VFZVCVQWAHVQVRVQRVSVGSVHVNWFWDAVIVNWBWFWMVJWDAVKVLVM $.
-  $}
+  $( Every positive-degree roots-of-unity polynomial splits over the complex
+     field.  Proof prepared with AI assistance from OpenAI Codex.  (Contributed
+     by Beckett Kaplinski, 3-Dec-2026.) $)
+  cnfldunitpspl $p |- ( N e. NN -> ( (
+    N ( .g ` ( mulGrp ` ( Poly1 ` CCfld ) ) ) ( var1 ` CCfld ) )
+    ( -g ` ( Poly1 ` CCfld ) )
+    ( ( algSc ` ( Poly1 ` CCfld ) ) ` ( 1r ` CCfld ) ) )
+      e. ( Split1p ` CCfld ) ) $=
+    ( cn wcel c1 cneg c2 co ccnfld cfv cress eqid cnfldfld a1i id csn cc0 ax-mp
+    cc eqcomi cn0 cdiv ccxp cmgp cui cfield cbs cod ccnv cima cdif cnfldbas cdr
+    wa cnfld0 flddrngd drngui oveq2i proot1ex wb wfn wf odf ffn elpreima simpld
+    mpbid unitgrpbas eleqtrdi wceq simprd elsni syl ply1unitprimspl ) ABCZDEFAU
+    AGUBGZHHUCIZHUDIZJGZAVRKZHUECZVNLMVNNVNVOVRUFIZVQVNVOWACZVOVRUGIZIZAOZCZVNV
+    OWCUHWEUICZWBWFUMZVRAWCVPRPOUJZJGVRWIVQVPJRHPUKUNVTHULCLVTHVTNUOQUPUQSWCKZU
+    RWGWHUSZVNWCWAUTZWKWATWCVAWLVRWCWAWAKWJVBWATWCVCQWAVOWEWCVDQMVFZVEVQWAHVQVR
+    VQKVSVGSVHVNWFWDAVIVNWBWFWMVJWDAVKVLVM $.
 
   ${
-    $d H i j k p r t v w x y $.  $d N i j k p r t v w x y $.
-    $d S i j k p r t v w x y $.  $d i j k p ph r t v w x y $.
+    $d N x $.  $d S x $.
     cnfldrhmunitpspl.s $e |- ( ph -> S e. Field ) $.
     cnfldrhmunitpspl.h $e |- ( ph -> H e. ( CCfld RingHom S ) ) $.
     cnfldrhmunitpspl.n $e |- ( ph -> N e. NN ) $.
     $( Every roots-of-unity polynomial of positive degree splits in a field
-       admitting an embedding of the complex field.  (Contributed by Beckett
-       Kaplinski, 3-Dec-2026.) $)
+       admitting an embedding of the complex field.  Proof prepared with AI
+       assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
+       3-Dec-2026.) $)
     cnfldrhmunitpspl $p |- ( ph -> ( ( N
       ( .g ` ( mulGrp ` ( Poly1 ` S ) ) ) ( var1 ` S ) )
       ( -g ` ( Poly1 ` S ) ) ( ( algSc ` ( Poly1 ` S ) ) ` ( 1r ` S ) ) )
@@ -562780,68 +560750,46 @@ $)
       DUKULUMUN $.
   $}
 
-  ${
-    $d L a b d f g h i j k l m p q r t v w x y z $.
-    $d N a b d f g h i j k l m p q r t v w x y z $.  $d C x y $.  $d Q x y $.
-    $d T x y $.  $d E a b d f g h l m q t x y z $.
-    $d I a b d f g h l m q t x y z $.  $d K a b d f g h l m q t x y z $.
-    $d M a b d f g h l m q t x y z $.  $d T a b d f g h l m q t x y z $.
-    $d V a b d f g h l m q t x y z $.  $d W a b d f g h l m q t x y z $.
-    $d a b d f g h l m ph q t x y z $.  $d K j $.  $d T j $.  $d V j $.
-    $d W j $.  $d i j k p r v w ph $.
-    mplfracccunitpspl.w $e |- W = ( I mPoly CCfld ) $.
-    mplfracccunitpspl.m $e |- M = ( Base ` W ) $.
-    mplfracccunitpspl.e $e |- E = ( RLReg ` W ) $.
-    mplfracccunitpspl.k $e |- K = ( y e. M |->
-      [ <. y , ( 1r ` W ) >. ] ( W ~RL E ) ) $.
-    mplfracccunitpspl.c $e |- C = ( algSc ` W ) $.
-    mplfracccunitpspl.v $e |- V = ( I mVar CCfld ) $.
-    mplfracccunitpspl.q $e |- Q = ( ( mulGrp ` ( Poly1 ` ( Frac ` W ) ) )
-      gsum ( x e. I |-> ( ( var1 ` ( Frac ` W ) )
-        ( -g ` ( Poly1 ` ( Frac ` W ) ) )
-        ( ( algSc ` ( Poly1 ` ( Frac ` W ) ) ) ` ( ( K o. V ) ` x ) ) ) ) ) $.
-    mplfracccunitpspl.t $e |- T = ( ( Frac ` W )
-      fldGen ( ran ( K o. C ) u. ran ( coe1 ` Q ) ) ) $.
-    mplfracccunitpspl.i $e |- ( ph -> I e. Fin ) $.
-    mplfracccunitpspl.l $e |- L = ( ( Frac ` W ) |`s T ) $.
-    mplfracccunitpspl.n $e |- ( ph -> N e. NN ) $.
-    $( The field generated by the complex scalars and the coefficients of the
-       generic root product splits every roots-of-unity polynomial of positive
-       degree.  (Contributed by Beckett Kaplinski, 3-Dec-2026.) $)
-    mplfracccunitpspl $p |- ( ph -> ( ( N
-      ( .g ` ( mulGrp ` ( Poly1 ` L ) ) ) ( var1 ` L ) )
-      ( -g ` ( Poly1 ` L ) ) ( ( algSc ` ( Poly1 ` L ) ) ` ( 1r ` L ) ) )
-        e. ( Split1p ` L ) ) $=
-      ( ccom cfrac cfv cress co cfield wceq a1i wcel csdrg ccnfld cidom fldidom
-      cnfldfld syl mplidom fracfld cspl1p cco1 crn wss ce1 ccnv c0g csn cfldgen
-      cima cun cbs w3a mplfracsplitgen simp2d fldsdrgfld syl2anc eqeltrd simp3d
-      crh simp1d eqid sdrgss sstrd mplfracscarhm simprd oveq2d cnfldrhmunitpspl
-      eleqtrrd ) AJIDUFZLAJNUGUHZFUIUJZUKJWNULAUDUMZAWMUKUNFWMUOUHUNZWNUKUNANAN
-      UPHOUCAUPUKUNZUPUQUNWQAUSUMUPURUTZVAVBAEWMVCUHUNZWPEVDUHVEZFVFZIMUFVEEWMV
-      GUHUHVHWMVIUHVJVLZULZWMFXBVMVKUJWMVNUHZULZVOZABCDEUPFGHIKMNOPQRSTUAUBUCWR
-      VPZVQZFWMVRVSVTAWLUPWNWBUJZUPJWBUJAWPWLXIUNACWTDUPFGHIKNOPQRSUBUCWRAWTFXD
-      AXAXCXEAWSWPXFXGWAWCAWPFXDVFXHXDWMFXDWDWEUTWFWGWHAJWNUPWBWOWIWKUEWJ $.
-  $}
+
+$(
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+  The Abel-Ruffini theorem
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+
+  The pointwise stabilizer of the coefficient field acts as the full
+  symmetric group on the generic roots. The radical tower obstruction
+  excludes those roots. Compare the root-indeterminate theorem ~
+  mplfracccquintic and the coefficient-indeterminate theorem ~
+  mplfracccgenquintic .
+$)
 
   ${
-    $d a b c d f g h i j k p r s x y z ph $.
-    $d A a b c d f g h i j k p r s x y z $.
-    $d B a b c d f g h i j k p r s x y z $.
-    $d D a b c d f g h i j k p r s x y z $.
-    $d E a b c d f g h i j k p r s x y z $.
-    $d H a b c d f g h i j k p r s x y z $.
-    $d I a b c d f g h i j k p r s x y z $.
-    $d J a b c d f g h i j k p r s x y z $.
-    $d K a b c d f g h i j k p r s x y z $.
-    $d M a b c d f g h i j k p r s x y z $.
-    $d N a b c d f g h i j k p r s x y z $.
-    $d P a b c d f g h i j k p r s x y z $.
-    $d R a b c d f g h i j k p r s x y z $.
-    $d S a b c d f g h i j k p r s x y z $.
-    $d V a b c d f g h i j k p r s x y z $.
-    $d W a b c d f g h i j k p r s x y z $.
-    $d X a b c d f g h i j k p r s x y z $.
-    $d Y a b c d f g h i j k p r s x y z $.
+    $d A c $.  $d A d $.  $d A g $.  $d A h $.  $d A i $.  $d A k $.  $d A p $.
+    $d A x $.  $d A y $.  $d A z $.  $d B c $.  $d B d $.  $d B g $.  $d B h $.
+    $d B i $.  $d B k $.  $d B p $.  $d B x $.  $d B y $.  $d B z $.  $d E z $.
+    $d H a $.  $d H c $.  $d H d $.  $d H g $.  $d H h $.  $d H i $.  $d H k $.
+    $d H p $.  $d H r $.  $d H s $.  $d H x $.  $d H y $.  $d H z $.  $d I d $.
+    $d I g $.  $d I k $.  $d I p $.  $d I x $.  $d I y $.  $d I z $.  $d J c $.
+    $d J d $.  $d J g $.  $d J h $.  $d J i $.  $d J k $.  $d J p $.  $d J x $.
+    $d J y $.  $d J z $.  $d K a $.  $d K b $.  $d K c $.  $d K d $.  $d K g $.
+    $d K i $.  $d K k $.  $d K p $.  $d K s $.  $d K x $.  $d K y $.  $d K z $.
+    $d M g z $.  $d N g $.  $d N h $.  $d N i $.  $d N j $.  $d N k $.
+    $d N y $.  $d N z $.  $d P a $.  $d P c $.  $d P d $.  $d P g $.  $d P h $.
+    $d P i $.  $d P k $.  $d P p $.  $d P r $.  $d P s $.  $d P x $.  $d P y $.
+    $d P z $.  $d R a $.  $d R c $.  $d R d $.  $d R g $.  $d R h $.  $d R i $.
+    $d R j $.  $d R k $.  $d R p $.  $d R r $.  $d R s $.  $d R x $.  $d R y $.
+    $d R z $.  $d S c $.  $d S d $.  $d S g $.  $d S h $.  $d S i $.  $d S k $.
+    $d S p $.  $d S x $.  $d S y $.  $d S z $.  $d V c p z $.  $d W a $.
+    $d W b $.  $d W g $.  $d W h $.  $d W i $.  $d W j $.  $d W k $.  $d W y $.
+    $d W z $.  $d X c $.  $d X d $.  $d X g $.  $d X h $.  $d X i $.  $d X k $.
+    $d X p $.  $d X s $.  $d X x $.  $d X y $.  $d X z $.  $d Y z $.
+    $d ph a $.  $d ph c $.  $d ph d $.  $d ph g $.  $d ph h $.  $d ph i $.
+    $d ph k $.  $d ph p $.  $d ph x $.  $d ph y $.  $d ph z $.  $d a b c p z $.
+    $d a d g $.  $d a i j k $.  $d a r s $.  $d a x y $.  $d b d s $.
+    $d b g i $.  $d b j y $.  $d b k $.  $d b x $.  $d c h $.  $d c r $.
+    $d d h z $.  $d g h k $.  $d g j z $.  $d g p r $.  $d g x $.  $d g y $.
+    $d h i $.  $d h p s y $.  $d h x $.  $d i z $.  $d k s $.  $d k z $.
+    $d r z $.  $d s x $.  $d x z $.  $d y z $.
     rhmextminplynoroot.t $e |- ( ph -> ( W ` 0 ) = ( Base ` K ) ) $.
     rhmextminplynoroot.e $e |- ( ph -> R /FinExt K ) $.
     rhmextminplynoroot.n $e |- ( ph -> V e. Fin ) $.
@@ -562890,7 +560838,8 @@ $)
        the complex field, if the source splitting field realizes every
        permutation of at least five indexed roots.  The tower and the specified
        zero are taken in an ambient finite splitting field over the coefficient
-       field.  (Contributed by Beckett Kaplinski, 3-Dec-2026.) $)
+       field.  Proof prepared with AI assistance from OpenAI Codex.
+       (Contributed by Beckett Kaplinski, 3-Dec-2026.) $)
     rhmextminplynoroot $p |- ( ph -> -. B e. ( W ` N ) ) $=
       ( vh vy vj vb va vi vs vx vr cres wceq cfv ce1 ccnv c0g csn cima ccom w3a
       vp cv cbs cun cfldgen co cress crs wrex wcel wn crn wss wf1 syl wa simpld
@@ -562962,26 +560911,26 @@ $)
   $}
 
   ${
-    $d B a b c d f g h i j k l m p q r s t u v w x y z $.
-    $d D a b c d f g h i j k l m p q r s t u v w x y z $.
-    $d H a b c d f g h i j k l m p q r s t u v w x y z $.
-    $d L a b c d f g h i j k l m p q r s t u v w x y z $.
-    $d N a b c d f g h i j k l m p q r s t u v w x y z $.
-    $d S a b c d f g h i j k l m p q r s t u v w x y z $.
-    $d U a b c d f g h i j k l m p q r s t u v w x y z $.
-    $d Y a b c d f g h i j k l m p q r s t u v w x y z $.
-    $d Z a b c d f g h i j k l m p q r s t u v w x y z $.
-    $d A a b d f g h l m q t x y z $.  $d C a b d f g h l m q t x y z $.
-    $d E a b d f g h l m q t x y z $.  $d G a b d f g h l m q t x y z $.
-    $d H a b d f g h l m q t x y z $.  $d I a b d f g h l m q t x y z $.
-    $d K a b d f g h l m q t x y z $.  $d M a b d f g h l m q t x y z $.
-    $d P a b d f g h l m q t x y z $.  $d Q a b d f g h l m q t x y z $.
-    $d T a b d f g h l m q t x y z $.  $d V a b d f g h l m q t x y z $.
-    $d W a b d f g h l m q t x y z $.  $d a b d f g h l m ph q t x y z $.
-    $d j a b d f g h l m q t x y z ph $.  $d J a b d f g h j l m q t x y z $.
-    $d G j $.  $d I j $.  $d P j $.  $d Q j $.  $d K j $.  $d T j $.  $d V j $.
-    $d W j $.  $d c k ph $.  $d c k W $.  $d c k T $.  $d C c k $.  $d G c k $.
-    $d I c k $.  $d J c k $.  $d K c k $.  $d Q c k $.  $d V c k $.
+    $d A d $.  $d A f $.  $d A h $.  $d A t $.  $d A x $.  $d B c $.  $d B k $.
+    $d B q $.  $d B t $.  $d B z $.  $d C d $.  $d C f $.  $d C h $.  $d C t $.
+    $d C x $.  $d C y $.  $d C z $.  $d D c $.  $d D k $.  $d D q $.  $d D t $.
+    $d D z $.  $d E t $.  $d E x $.  $d E y $.  $d G t z $.  $d H c $.
+    $d H k $.  $d H q $.  $d H t $.  $d H z $.  $d I d $.  $d I f $.  $d I h $.
+    $d I k $.  $d I q $.  $d I t $.  $d I x $.  $d I z $.  $d J c $.  $d J f $.
+    $d J k $.  $d J q $.  $d J t $.  $d J z $.  $d K c $.  $d K f $.  $d K k $.
+    $d K q $.  $d K t $.  $d K x $.  $d K y $.  $d K z $.  $d L c z $.
+    $d M d $.  $d M f $.  $d M h $.  $d M t $.  $d M x $.  $d M y $.
+    $d N k t z $.  $d P d $.  $d P f $.  $d P h $.  $d P q $.  $d P t $.
+    $d P x $.  $d P y $.  $d P z $.  $d Q c $.  $d Q f $.  $d Q k $.  $d Q q $.
+    $d Q t $.  $d Q z $.  $d S c $.  $d S k $.  $d S q $.  $d S t $.  $d S z $.
+    $d T c $.  $d T f $.  $d T g $.  $d T k $.  $d T q $.  $d T t $.  $d T z $.
+    $d U t z $.  $d V c $.  $d V d $.  $d V f $.  $d V k $.  $d V q $.
+    $d V t $.  $d V x $.  $d V y $.  $d V z $.  $d W c $.  $d W d $.  $d W f $.
+    $d W g $.  $d W k $.  $d W q $.  $d W t $.  $d W x $.  $d W y $.  $d W z $.
+    $d Y z $.  $d Z k t z $.  $d ph c $.  $d ph d $.  $d ph f $.  $d ph h $.
+    $d ph k $.  $d ph q $.  $d ph t $.  $d ph x $.  $d ph y $.  $d ph z $.
+    $d d f h q x $.  $d f t z $.  $d g t $.  $d g z $.  $d q t $.  $d q y $.
+    $d q z $.  $d t x $.
     mplfracccradnoroot.w $e |- W = ( I mPoly CCfld ) $.
     mplfracccradnoroot.m $e |- M = ( Base ` W ) $.
     mplfracccradnoroot.e $e |- E = ( RLReg ` W ) $.
@@ -563029,8 +560978,9 @@ $)
       ( Z ` ( k + 1 ) ) = ( S fldGen ( ( Z ` k ) u. { ( U ` k ) } ) ) ) $.
     $( No zero of the generic polynomial on at least five independent roots
        over the complex numbers lies at the top of a radical tower in a finite
-       splitting field over the image of the generic coefficient field.
-       (Contributed by Beckett Kaplinski, 3-Dec-2026.) $)
+       splitting field over the image of the generic coefficient field.  Proof
+       prepared with AI assistance from OpenAI Codex.  (Contributed by Beckett
+       Kaplinski, 3-Dec-2026.) $)
     mplfracccradnoroot $p |- ( ph -> -. B e. ( Z ` N ) ) $=
       ( vt ccom cfrac cfv ccnfld cfield wcel cidom cnfldfld a1i fldidom mplidom
       vq syl fracfld cspl1p cco1 crn wss ce1 ccnv c0g csn cima wceq cun cfldgen
@@ -563062,27 +561012,34 @@ $)
   $}
 
   ${
-    $d B a b c d f g h i j k l m p q r s t u v w x y z $.
-    $d D a b c d f g h i j k l m p q r s t u v w x y z $.
-    $d H a b c d f g h i j k l m p q r s t u v w x y z $.
-    $d L a b c d f g h i j k l m p q r s t u v w x y z $.
-    $d N a b c d f g h i j k l m p q r s t u v w x y z $.
-    $d S a b c d f g h i j k l m p q r s t u v w x y z $.
-    $d U a b c d f g h i j k l m p q r s t u v w x y z $.
-    $d Y a b c d f g h i j k l m p q r s t u v w x y z $.
-    $d Z a b c d f g h i j k l m p q r s t u v w x y z $.
-    $d A a b d f g h l m q t x y z $.  $d C a b d f g h l m q t x y z $.
-    $d E a b d f g h l m q t x y z $.  $d G a b d f g h l m q t x y z $.
-    $d H a b d f g h l m q t x y z $.  $d I a b d f g h l m q t x y z $.
-    $d K a b d f g h l m q t x y z $.  $d M a b d f g h l m q t x y z $.
-    $d P a b d f g h l m q t x y z $.  $d Q a b d f g h l m q t x y z $.
-    $d T a b d f g h l m q t x y z $.  $d V a b d f g h l m q t x y z $.
-    $d W a b d f g h l m q t x y z $.  $d a b d f g h l m ph q t x y z $.
-    $d j a b d f g h l m q t x y z ph $.  $d J a b d f g h j l m q t x y z $.
-    $d G j $.  $d I j $.  $d P j $.  $d Q j $.  $d K j $.  $d T j $.  $d V j $.
-    $d W j $.  $d c k ph $.  $d c k W $.  $d c k T $.  $d C c k $.  $d G c k $.
-    $d I c k $.  $d J c k $.  $d K c k $.  $d Q c k $.  $d V c k $.
-    $d i p ph r s u v w $.  $d p Q $.  $d p T $.  $d p W $.
+    $d A d f h x $.  $d B c $.  $d B d $.  $d B f $.  $d B h $.  $d B k $.
+    $d B s $.  $d B u $.  $d B v $.  $d B x $.  $d B y $.  $d B z $.  $d C d $.
+    $d C f $.  $d C h $.  $d C x $.  $d C y $.  $d C z $.  $d E x $.  $d E y $.
+    $d G z $.  $d H c $.  $d H k $.  $d H p $.  $d H z $.  $d I d $.  $d I f $.
+    $d I h $.  $d I k $.  $d I x $.  $d I z $.  $d J c $.  $d J f $.  $d J k $.
+    $d J z $.  $d K c $.  $d K f $.  $d K k $.  $d K x $.  $d K y $.  $d K z $.
+    $d M d $.  $d M f $.  $d M h $.  $d M x $.  $d M y $.  $d N b $.  $d N c $.
+    $d N d $.  $d N f $.  $d N h $.  $d N i $.  $d N k $.  $d N p $.  $d N r $.
+    $d N s $.  $d N u $.  $d N v $.  $d N w $.  $d N x $.  $d N y $.  $d N z $.
+    $d P d $.  $d P f $.  $d P h $.  $d P x $.  $d P y $.  $d P z $.  $d Q c $.
+    $d Q f $.  $d Q k $.  $d Q p $.  $d Q z $.  $d S c $.  $d S d $.  $d S f $.
+    $d S h $.  $d S k $.  $d S p $.  $d S r $.  $d S s $.  $d S u $.  $d S v $.
+    $d S w $.  $d S x $.  $d S y $.  $d S z $.  $d T c $.  $d T f $.  $d T g $.
+    $d T k $.  $d T p $.  $d T z $.  $d U b $.  $d U i $.  $d U r $.  $d U s $.
+    $d U u $.  $d U z $.  $d V c $.  $d V d $.  $d V f $.  $d V k $.  $d V x $.
+    $d V y $.  $d V z $.  $d W c $.  $d W d $.  $d W f $.  $d W g $.  $d W k $.
+    $d W p $.  $d W x $.  $d W y $.  $d W z $.  $d Y k $.  $d Y r $.  $d Y s $.
+    $d Y u $.  $d Y v $.  $d Y w $.  $d Y z $.  $d Z b $.  $d Z c $.  $d Z d $.
+    $d Z f $.  $d Z h $.  $d Z i $.  $d Z k $.  $d Z p $.  $d Z r $.  $d Z s $.
+    $d Z u $.  $d Z v $.  $d Z w $.  $d Z x $.  $d Z y $.  $d Z z $.
+    $d ph c $.  $d ph d $.  $d ph f $.  $d ph h $.  $d ph k $.  $d ph p $.
+    $d ph r $.  $d ph s $.  $d ph u $.  $d ph v $.  $d ph w $.  $d ph x $.
+    $d ph y $.  $d ph z $.  $d b i k s $.  $d b z $.  $d c r s u v z $.
+    $d d f h r x $.  $d d s $.  $d d u $.  $d d v $.  $d f s $.  $d f u $.
+    $d f v $.  $d f z $.  $d g z $.  $d h s $.  $d h u $.  $d h v $.
+    $d k r w $.  $d k u $.  $d k v $.  $d k z $.  $d r y $.  $d s w $.
+    $d s x $.  $d s y $.  $d u w $.  $d u x $.  $d u y $.  $d v w $.  $d v x $.
+    $d v y $.
     mplfracccradical.w $e |- W = ( I mPoly CCfld ) $.
     mplfracccradical.m $e |- M = ( Base ` W ) $.
     mplfracccradical.e $e |- E = ( RLReg ` W ) $.
@@ -563127,8 +561084,8 @@ $)
        over the complex numbers belongs to the final field of any finite tower
        of positive-degree nonzero radical adjunctions over the embedded
        coefficient field.  The polynomial is evaluated in the final field under
-       the coefficient embedding.  (Contributed by Beckett Kaplinski,
-       3-Dec-2026.) $)
+       the coefficient embedding.  Proof prepared with AI assistance from
+       OpenAI Codex.  (Contributed by Beckett Kaplinski, 3-Dec-2026.) $)
     mplfracccradical $p |- ( ph -> -. B e. ( Z ` N ) ) $=
       ( vu vs vr vv vw vb vi vc vp cfv wcel wa cv cc0 cima cress co wbr crn wss
       cco1 wral ce1 ccnv c0g csn cun cfldgen cbs wceq cfn wrex cn0 cpl1 cmg crh
@@ -563219,18 +561176,21 @@ $)
   $}
 
   ${
-    $d B b d f g h k x y z $.  $d b d f g h k x y z $.
-    $d H b d f g h k x y z $.  $d b d f g h k x y z $.
-    $d N b d f g h k x y z $.  $d S b d f g h k x y z $.
-    $d U b d f g h k x y z $.  $d Y b d f g h k x y z $.
-    $d Z b d f g h k x y z $.  $d A b d f g h x y z $.  $d C b d f g h x y z $.
-    $d E b d f g h x y z $.  $d G b d f g h x y z $.  $d H b d f g h x y z $.
-    $d I b d f g h x y z $.  $d K b d f g h x y z $.  $d M b d f g h x y z $.
-    $d P b d f g h x y z $.  $d Q b d f g h x y z $.  $d T b d f g h x y z $.
-    $d V b d f g h x y z $.  $d W b d f g h x y z $.  $d b d f g h ph x y z $.
-    $d b d f g h x y z ph $.  $d J b d f g h x y z $.  $d k ph $.  $d k W $.
-    $d k T $.  $d C k $.  $d G k $.  $d I k $.  $d J k $.  $d K k $.  $d Q k $.
-    $d V k $.  $d b k ph $.  $d b k N $.  $d b k S $.  $d b k U $.
+    $d A d f h x $.  $d B d $.  $d B f $.  $d B h $.  $d B k $.  $d B x $.
+    $d B y $.  $d B z $.  $d C d $.  $d C f $.  $d C h $.  $d C x $.  $d C y $.
+    $d C z $.  $d E x $.  $d E y $.  $d G z $.  $d H k z $.  $d I d $.
+    $d I f $.  $d I h $.  $d I k $.  $d I x $.  $d I z $.  $d J f $.  $d J k $.
+    $d J z $.  $d K f $.  $d K k $.  $d K x $.  $d K y $.  $d K z $.  $d M d $.
+    $d M f $.  $d M h $.  $d M x $.  $d M y $.  $d N b $.  $d N d $.  $d N f $.
+    $d N h $.  $d N k $.  $d N x $.  $d N y $.  $d N z $.  $d P d $.  $d P f $.
+    $d P h $.  $d P x $.  $d P y $.  $d P z $.  $d Q f $.  $d Q k $.  $d Q z $.
+    $d S b $.  $d S d $.  $d S f $.  $d S h $.  $d S k $.  $d S x $.  $d S y $.
+    $d S z $.  $d T f $.  $d T g $.  $d T k $.  $d T z $.  $d U b z $.
+    $d V d $.  $d V f $.  $d V k $.  $d V x $.  $d V y $.  $d V z $.  $d W d $.
+    $d W f $.  $d W g $.  $d W k $.  $d W x $.  $d W y $.  $d W z $.
+    $d Y k z $.  $d Z d $.  $d Z f $.  $d Z h $.  $d Z k $.  $d Z x $.
+    $d Z y $.  $d Z z $.  $d ph d $.  $d ph f $.  $d ph h $.  $d ph k $.
+    $d ph x $.  $d ph y $.  $d ph z $.  $d b k z $.  $d f z $.  $d g z $.
     mplfracccradicalz.w $e |- W = ( I mPoly CCfld ) $.
     mplfracccradicalz.m $e |- M = ( Base ` W ) $.
     mplfracccradicalz.e $e |- E = ( RLReg ` W ) $.
@@ -563274,8 +561234,9 @@ $)
       ( Z ` ( k + 1 ) ) = ( S fldGen ( ( Z ` k ) u. { ( U ` k ) } ) ) ) $.
     $( The generic polynomial over the complex numbers of degree at least five
        has no root in the terminal field of a finite radical tower over its
-       coefficient field.  The radical adjunctions allow zero radicands.
-       (Contributed by Beckett Kaplinski, 3-Dec-2026.) $)
+       coefficient field.  The radical adjunctions allow zero radicands.  Proof
+       prepared with AI assistance from OpenAI Codex.  (Contributed by Beckett
+       Kaplinski, 3-Dec-2026.) $)
     mplfracccradicalz $p |- ( ph -> -. B e. ( Z ` N ) ) $=
       ( vb cc0 cfzo co cv cfv c0g wceq cur cif cmpt cn0 wcel wa clt wbr cbs wne
       cvv eqid id fveq2d eqeq1d ifbid a1i ifeq12d eqtrd w3a simplr adantr nn0zd
@@ -563316,28 +561277,20 @@ $)
   $}
 
   ${
-    $d B a b c d f g h i j k l m p q r s t u v w x y z $.
-    $d D a b c d f g h i j k l m p q r s t u v w x y z $.
-    $d H a b c d f g h i j k l m p q r s t u v w x y z $.
-    $d L a b c d f g h i j k l m p q r s t u v w x y z $.
-    $d N a b c d f g h i j k l m p q r s t u v w x y z $.
-    $d S a b c d f g h i j k l m p q r s t u v w x y z $.
-    $d U a b c d f g h i j k l m p q r s t u v w x y z $.
-    $d Y a b c d f g h i j k l m p q r s t u v w x y z $.
-    $d Z a b c d f g h i j k l m p q r s t u v w x y z $.
-    $d A a b d f g h l m q t x y z $.  $d C a b d f g h l m q t x y z $.
-    $d E a b d f g h l m q t x y z $.  $d G a b d f g h l m q t x y z $.
-    $d H a b d f g h l m q t x y z $.  $d I a b d f g h l m q t x y z $.
-    $d K a b d f g h l m q t x y z $.  $d M a b d f g h l m q t x y z $.
-    $d P a b d f g h l m q t x y z $.  $d Q a b d f g h l m q t x y z $.
-    $d T a b d f g h l m q t x y z $.  $d V a b d f g h l m q t x y z $.
-    $d W a b d f g h l m q t x y z $.  $d a b d f g h l m ph q t x y z $.
-    $d j a b d f g h l m q t x y z ph $.  $d J a b d f g h j l m q t x y z $.
-    $d G j $.  $d I j $.  $d P j $.  $d Q j $.  $d K j $.  $d T j $.  $d V j $.
-    $d W j $.  $d c k ph $.  $d c k W $.  $d c k T $.  $d C c k $.  $d G c k $.
-    $d I c k $.  $d J c k $.  $d K c k $.  $d Q c k $.  $d V c k $.
-    $d i p ph r s u v w $.  $d p Q $.  $d p T $.  $d p W $.  $d b k ph $.
-    $d b k N $.  $d b k S $.  $d b k U $.
+    $d A d f h x $.  $d B d $.  $d B f $.  $d B h $.  $d B k $.  $d B x $.
+    $d B y $.  $d B z $.  $d C d $.  $d C f $.  $d C h $.  $d C x $.  $d C y $.
+    $d C z $.  $d E x $.  $d E y $.  $d G z $.  $d H k z $.  $d I d $.
+    $d I f $.  $d I h $.  $d I k $.  $d I x $.  $d I z $.  $d K f $.  $d K k $.
+    $d K x $.  $d K y $.  $d K z $.  $d M d $.  $d M f $.  $d M h $.  $d M x $.
+    $d M y $.  $d N d $.  $d N f $.  $d N h $.  $d N k $.  $d N x $.  $d N y $.
+    $d N z $.  $d P d $.  $d P f $.  $d P h $.  $d P x $.  $d P y $.  $d P z $.
+    $d Q f $.  $d Q k $.  $d Q z $.  $d S d $.  $d S f $.  $d S h $.  $d S k $.
+    $d S x $.  $d S y $.  $d S z $.  $d T f $.  $d T g $.  $d T k $.  $d T z $.
+    $d U z $.  $d V d $.  $d V f $.  $d V k $.  $d V x $.  $d V y $.  $d V z $.
+    $d W d $.  $d W f $.  $d W g $.  $d W k $.  $d W x $.  $d W y $.  $d W z $.
+    $d Y k z $.  $d Z d $.  $d Z f $.  $d Z h $.  $d Z k $.  $d Z x $.
+    $d Z y $.  $d Z z $.  $d ph d $.  $d ph f $.  $d ph h $.  $d ph k $.
+    $d ph x $.  $d ph y $.  $d ph z $.  $d f z $.  $d g z $.
     mplfracccquintic.index $e |- I = ( 1 ... 5 ) $.
     mplfracccquintic.w $e |- W = ( I mPoly CCfld ) $.
     mplfracccquintic.m $e |- M = ( Base ` W ) $.
@@ -563376,12 +561329,13 @@ $)
       ( ( Y ` k ) ( .g ` ( mulGrp ` S ) ) ( U ` k ) ) e. ( Z ` k ) ) $.
     mplfracccquintic.rads $e |- ( ( ( ph /\ k e. NN0 ) /\ k < N ) ->
       ( Z ` ( k + 1 ) ) = ( S fldGen ( ( Z ` k ) u. { ( U ` k ) } ) ) ) $.
-    $( The generic quintic over the complex numbers is insoluble by radicals.
-       Its five roots are independent indeterminates, and the coefficient field
-       is generated by its coefficients and the complex scalars.  Under any
-       embedding of that field into the terminal field of a finite radical
-       tower with the same ground field, the polynomial has no zero in the
-       terminal field.  (Contributed by Beckett Kaplinski, 3-Dec-2026.) $)
+    $( The root-indeterminate form of the Abel-Ruffini theorem for the generic
+       quintic over the complex numbers.  The polynomial has degree five, and
+       an embedding of its coefficient field as the bottom field of a finite
+       radical tower gives no zero in the terminal field.  See
+       ~ mplfracccgenquintic for the version with independent coefficients.
+       Proof prepared with AI assistance from OpenAI Codex.  (Contributed by
+       Beckett Kaplinski, 3-Dec-2026.) $)
     mplfracccquintic $p |- ( ph ->
       ( ( ( deg1 ` ( Frac ` W ) ) ` Q ) = 5 /\ -. B e. ( Z ` N ) ) ) $=
       ( cfrac cfv cdg1 c5 wceq wcel wn chash cpl1 cascl cbs co cmulr cur cesply
@@ -563403,87 +561357,91 @@ $)
   $}
 
   ${
-    $d a b d f g h k n p x y z ph $.  $d A a b d f g h k n p x y z $.
-    $d B a b d f g h k n p x y z $.  $d C a b d f g h k n p x y z $.
-    $d D a b d f g h k n p x y z $.  $d E a b d f g h k n p x y z $.
-    $d F a b d f g h k n p x y z $.  $d G a b d f g h k n p x y z $.
-    $d H a b d f g h k n p x y z $.  $d I a b d f g h k n p x y z $.
-    $d J a b d f g h k n p x y z $.  $d K a b d f g h k n p x y z $.
-    $d L a b d f g h k n p x y z $.  $d M a b d f g h k n p x y z $.
-    $d N a b d f g h k n p x y z $.  $d O a b d f g h k n p x y z $.
-    $d P a b d f g h k n p x y z $.  $d Q a b d f g h k n p x y z $.
-    $d R a b d f g h k n p x y z $.  $d S a b d f g h k n p x y z $.
-    $d T a b d f g h k n p x y z $.  $d U a b d f g h k n p x y z $.
-    $d V a b d f g h k n p x y z $.  $d W a b d f g h k n p x y z $.
-    $d X a b d f g h k n p x y z $.  $d Y a b d f g h k n p x y z $.
-    $d Z a b d f g h k n p x y z $.
-    mplfracccquinticcoef.index $e |- I = ( 0 ..^ 5 ) $.
-    mplfracccquinticcoef.w $e |- W = ( I mPoly CCfld ) $.
-    mplfracccquinticcoef.m $e |- M = ( Base ` W ) $.
-    mplfracccquinticcoef.e $e |- E = ( RLReg ` W ) $.
-    mplfracccquinticcoef.k $e |- K = ( y e. M |->
+    $d A d f h x $.  $d B d $.  $d B f $.  $d B h $.  $d B k $.  $d B x $.
+    $d B y $.  $d B z $.  $d C d $.  $d C f $.  $d C h $.  $d C x $.  $d C y $.
+    $d C z $.  $d E n $.  $d E p $.  $d E x $.  $d E y $.  $d G z $.
+    $d H k z $.  $d I d $.  $d I f $.  $d I h $.  $d I k $.  $d I x $.
+    $d I z $.  $d J k z $.  $d K b $.  $d K f $.  $d K k $.  $d K x $.
+    $d K y $.  $d K z $.  $d L b $.  $d L x $.  $d M d $.  $d M f $.  $d M h $.
+    $d M n $.  $d M p $.  $d M x $.  $d M y $.  $d N d $.  $d N f $.  $d N h $.
+    $d N k $.  $d N x $.  $d N y $.  $d N z $.  $d P d $.  $d P f $.  $d P h $.
+    $d P x $.  $d P y $.  $d P z $.  $d Q f $.  $d Q k $.  $d Q z $.  $d R p $.
+    $d S d $.  $d S f $.  $d S h $.  $d S k $.  $d S x $.  $d S y $.  $d S z $.
+    $d T f $.  $d T g $.  $d T k $.  $d T z $.  $d U z $.  $d V b $.  $d V d $.
+    $d V f $.  $d V k $.  $d V x $.  $d V y $.  $d V z $.  $d W d $.  $d W f $.
+    $d W g $.  $d W k $.  $d W n $.  $d W p $.  $d W x $.  $d W y $.  $d W z $.
+    $d X n $.  $d Y k z $.  $d Z d $.  $d Z f $.  $d Z h $.  $d Z k $.
+    $d Z x $.  $d Z y $.  $d Z z $.  $d ph b $.  $d ph d $.  $d ph f $.
+    $d ph h $.  $d ph k $.  $d ph p $.  $d ph x $.  $d ph y $.  $d ph z $.
+    $d f z $.  $d g z $.
+    mplfracccgenquinticlem.index $e |- I = ( 0 ..^ 5 ) $.
+    mplfracccgenquinticlem.w $e |- W = ( I mPoly CCfld ) $.
+    mplfracccgenquinticlem.m $e |- M = ( Base ` W ) $.
+    mplfracccgenquinticlem.e $e |- E = ( RLReg ` W ) $.
+    mplfracccgenquinticlem.k $e |- K = ( y e. M |->
       [ <. y , ( 1r ` W ) >. ] ( W ~RL E ) ) $.
-    mplfracccquinticcoef.c $e |- C = ( algSc ` W ) $.
-    mplfracccquinticcoef.v $e |- V = ( I mVar CCfld ) $.
-    mplfracccquinticcoef.p $e |- P = ( Base ` ( SymGrp ` I ) ) $.
-    mplfracccquinticcoef.a $e |- A = ( d e. P , f e. M |-> ( x e.
+    mplfracccgenquinticlem.c $e |- C = ( algSc ` W ) $.
+    mplfracccgenquinticlem.v $e |- V = ( I mVar CCfld ) $.
+    mplfracccgenquinticlem.p $e |- P = ( Base ` ( SymGrp ` I ) ) $.
+    mplfracccgenquinticlem.a $e |- A = ( d e. P , f e. M |-> ( x e.
       { h e. ( NN0 ^m I ) | h finSupp 0 } |-> ( f ` ( x o. d ) ) ) ) $.
-    mplfracccquinticcoef.q $e |- Q = ( ( mulGrp ` ( Poly1 ` ( Frac ` W ) ) )
+    mplfracccgenquinticlem.q $e |- Q = ( ( mulGrp ` ( Poly1 ` ( Frac ` W ) ) )
       gsum ( x e. I |-> ( ( var1 ` ( Frac ` W ) )
         ( -g ` ( Poly1 ` ( Frac ` W ) ) )
         ( ( algSc ` ( Poly1 ` ( Frac ` W ) ) ) ` ( ( K o. V ) ` x ) ) ) ) ) $.
-    mplfracccquinticcoef.t $e |- T = ( ( Frac ` W )
+    mplfracccgenquinticlem.t $e |- T = ( ( Frac ` W )
       fldGen ( ran ( K o. C ) u. ran ( coe1 ` Q ) ) ) $.
-    mplfracccquinticcoef.g $e |-
+    mplfracccgenquinticlem.g $e |-
       G = { g e. ( ( Frac ` W ) RingIso ( Frac ` W ) ) |
       A. z e. T ( g ` z ) = z } $.
-    mplfracccquinticcoef.l $e |- L = ( Frac ` W ) $.
-    mplfracccquinticcoef.f $e |- F = ( ( mulGrp ` ( Poly1 ` W ) ) gsum
+    mplfracccgenquinticlem.l $e |- L = ( Frac ` W ) $.
+    mplfracccgenquinticlem.f $e |- F = ( ( mulGrp ` ( Poly1 ` W ) ) gsum
       ( x e. I |-> ( ( var1 ` W ) ( -g ` ( Poly1 ` W ) )
         ( ( algSc ` ( Poly1 ` W ) ) ` ( V ` x ) ) ) ) ) $.
-    mplfracccquinticcoef.x $e |- X = ( p e. ( M X. E ) |->
+    mplfracccgenquinticlem.x $e |- X = ( p e. ( M X. E ) |->
       [ <. ( R ` ( 1st ` p ) ) , ( R ` ( 2nd ` p ) ) >. ] ( W ~RL E ) ) $.
-    mplfracccquinticcoef.j $e |- J = ( n e. ( Base ` ( Frac ` W ) ) |->
+    mplfracccgenquinticlem.j $e |- J = ( n e. ( Base ` ( Frac ` W ) ) |->
       U. ( X " n ) ) $.
-    mplfracccquinticcoef.o $e |- O = ( b e. NN0 |->
+    mplfracccgenquinticlem.o $e |- O = ( b e. NN0 |->
       if ( b e. ( 0 ... 5 ) ,
         if ( b = 5 , ( 1r ` L ) , ( ( K o. V ) ` b ) ) , ( 0g ` L ) ) ) $.
-    mplfracccquinticcoef.d $e |- D = ( O o. `' ( a e. NN0 |->
+    mplfracccgenquinticlem.d $e |- D = ( O o. `' ( a e. NN0 |->
       ( 1o X. { a } ) ) ) $.
-    mplfracccquinticcoef.r $e |- ( ph -> R e. ( W RingHom W ) ) $.
-    mplfracccquinticcoef.rc $e |- ( ph -> ( R o. C ) = C ) $.
-    mplfracccquinticcoef.rv $e |-
+    mplfracccgenquinticlem.r $e |- ( ph -> R e. ( W RingHom W ) ) $.
+    mplfracccgenquinticlem.rc $e |- ( ph -> ( R o. C ) = C ) $.
+    mplfracccgenquinticlem.rv $e |-
       ( ph -> ( R o. V ) = ( ( coe1 ` F ) |` I ) ) $.
-    mplfracccquinticcoef.field $e |- ( ph -> S e. Field ) $.
-    mplfracccquinticcoef.bottom $e |-
+    mplfracccgenquinticlem.field $e |- ( ph -> S e. Field ) $.
+    mplfracccgenquinticlem.bottom $e |-
       ( ph -> ( Z ` 0 ) e. ( SubDRing ` S ) ) $.
-    mplfracccquinticcoef.last $e |- ( ph -> ( Z ` N ) e. ( SubDRing ` S ) ) $.
-    mplfracccquinticcoef.stages $e |- ( ( ( ph /\ k e. NN0 ) /\ k < N ) ->
+    mplfracccgenquinticlem.end $e |- ( ph -> ( Z ` N ) e. ( SubDRing ` S ) ) $.
+    mplfracccgenquinticlem.stages $e |- ( ( ( ph /\ k e. NN0 ) /\ k < N ) ->
       ( Z ` k ) e. ( SubDRing ` S ) ) $.
-    mplfracccquinticcoef.exp $e |- ( ph -> Y : ( 0 ..^ N ) --> NN ) $.
-    mplfracccquinticcoef.radl $e |- ( ph -> N e. NN0 ) $.
-    mplfracccquinticcoef.rada $e |- ( ( ( ph /\ k e. NN0 ) /\ k < N ) ->
+    mplfracccgenquinticlem.exp $e |- ( ph -> Y : ( 0 ..^ N ) --> NN ) $.
+    mplfracccgenquinticlem.radl $e |- ( ph -> N e. NN0 ) $.
+    mplfracccgenquinticlem.rada $e |- ( ( ( ph /\ k e. NN0 ) /\ k < N ) ->
       ( U ` k ) e. ( Base ` S ) ) $.
-    mplfracccquinticcoef.radp $e |- ( ( ( ph /\ k e. NN0 ) /\ k < N ) ->
+    mplfracccgenquinticlem.radp $e |- ( ( ( ph /\ k e. NN0 ) /\ k < N ) ->
       ( ( Y ` k ) ( .g ` ( mulGrp ` S ) ) ( U ` k ) ) e. ( Z ` k ) ) $.
-    mplfracccquinticcoef.rads $e |- ( ( ( ph /\ k e. NN0 ) /\ k < N ) ->
+    mplfracccgenquinticlem.rads $e |- ( ( ( ph /\ k e. NN0 ) /\ k < N ) ->
       ( Z ` ( k + 1 ) ) = ( S fldGen ( ( Z ` k ) u. { ( U ` k ) } ) ) ) $.
-    mplfracccquinticcoef.map $e |- ( ph -> H e.
+    mplfracccgenquinticlem.map $e |- ( ph -> H e.
       ( L RingHom ( S |`s ( Z ` N ) ) ) ) $.
-    mplfracccquinticcoef.image $e |- ( ph -> ( H " ( Base ` L ) )
+    mplfracccgenquinticlem.image $e |- ( ph -> ( H " ( Base ` L ) )
       = ( Z ` 0 ) ) $.
-    mplfracccquinticcoef.zero $e |- ( ph ->
+    mplfracccgenquinticlem.zero $e |- ( ph ->
       ( ( ( eval1 ` ( S |`s ( Z ` N ) ) ) ` ( H o. D ) ) ` B )
         = ( 0g ` ( S |`s ( Z ` N ) ) ) ) $.
-    $( The generic monic quintic with five independent coefficients over the
-       complex numbers has no root in the terminal field of a finite radical
-       tower over its rational function field of coefficients.  (Contributed by
-       Beckett Kaplinski, 3-Dec-2026.) $)
-    mplfracccquinticcoef $p |- ( ph ->
+    $( Lemma for ~ mplfracccgenquintic .  Transport a root of the polynomial
+       with independent coefficients to a root of the generic root product
+       using the inverse of the coefficient-field isomorphism.  Proof prepared
+       with AI assistance from OpenAI Codex.  (Contributed by Beckett
+       Kaplinski, 3-Dec-2026.) $)
+    mplfracccgenquinticlem $p |- ( ph ->
       ( ( ( deg1 ` L ) ` D ) = 5 /\ -. B e. ( Z ` N ) ) ) $=
       ( cfv c5 wceq wcel ccom ccnfld cpl1 cmgp cv1 cv cascl co cmpt cgsu fveq2i
-      csg eqtr4i crn cco1 cun cfldgen oveq1i cn0 a1i ccnv cc0 cfn mpbir w3a 5nn
-      simp2d ax-mp wb mpbird chash syl eqtrid cress crh crs cres cima cbs csdrg
+      csg eqtr4i cn0 a1i simp2d cc0 cfn mpbir w3a 5nn ax-mp wb mpbird chash syl
+      ccnv eqtrid cress crh crs cco1 cres crn cun cfldgen oveq1i cima cbs csdrg
       wss eqid eqtrd cid cdg1 cmn1 cfrac fveq1i oveq123i mpteq2i oveq12i cfield
       wn 5nn0 cnfldfld mplfraccoefpoly cfzo fzofi eleq1i cn clt 0nn0 nngt0 3jca
       wbr elfzo0 eleqtrrd cle 5re leidd hashfzo0 breqtrrd mplfraccoefiso simp1d
@@ -563492,64 +561450,64 @@ $)
       csn wfo f1ofo foima coass simp3d coeq2d eqcomd eqtr4d wf1 f1cocnv1 coeq1d
       f1of1 mon1pcl ply1rncoe1 wf coe1f frn eqsstrd cores wrel c1o relco releqi
       cxp coi2 eqtrdi fveq2d fveq1d mplfracccradicalz jca ) AHUGUUAWMWMWNWOZFUI
-      UOWMZWPUUIAHUGUUBWMZWPZUYCUEHWQZJWOZABCGTUJUMJWRMHSUAKUDUEUFUGUHWNUKULUPU
-      QURVAVEVFVCVBVLVDVMJULUUCWMZWSWMZWTWMZBUDUYIXAWMZBXBUFUKWQZWMZUYJXCWMZWMZ
-      UYJXHWMZXDZXEZXFXDUGWSWMZWTWMZBUDUGXAWMZUYNUYTXCWMZWMZUYTXHWMZXDZXEZXFXDV
-      IVUAUYKVUGUYSXFUYTUYJWTUGUYIWSVLXGZXGBUDVUFUYRVUBVUDUYLUYPVUEUYQUGUYIXAVL
-      XGUYNVUCUYOUYTUYJXCVUHXGUUDUYTUYJXHVUHXGUUEUUFUUGXIZVNVOMUYIUFGWQZXJJXKWM
-      ZXJZXLZXMXDUGVUMXMXDVJUGUYIVUMXMVLXNXIZUTWNXOWPZAUUJXPZWRUUHWPZAUUKXPZVRV
-      SVTVPVQUULZYCABCDEFGIJLMNOPQRTUBUCUEXQZWQZUDXRUFUHUIUKULUNUOUSVAVBVCVDVEV
-      FVGVHVIVJVKUDXSWPZAVVBXRWNUUMXDZXSWPXRWNUUNUDVVCXSUTUUOXTXPZAXRVVCUDAXRVV
-      CWPZXRXOWPZWNUUPWPZXRWNUUQUVAZYAZAVVFVVGVVHVVFAUURXPVVGAYBXPVVHAVVGVVHYBW
-      NUUSYDXPUUTVVEVVIYEAXRWNUVBXPYFUDVVCWOAUTXPUVCAWNWNUDYGWMZUVDAWNWNUVKWPAU
-      VEXPUVFAVVJVVCYGWMZWNUDVVCYGUTXGAVUOVVKWNWOVUPWNUVGYHYIUVHWAWBWCWDWEAVVAU
-      GMYJXDZLUYDYJXDZYKXDZWPZVVAUYIMYJXDZVVMYKXDZWPZAUCUGVVMYKXDWPVUTVVLUGYKXD
-      WPZVVOWJAVUTVVLUGYLXDWPZVVSAUEUGVVLYLXDWPZVVTAVWAUEVUJWQVUJWOUEUYMWQVUKUD
-      YMWOABCGTUMJWRMSUAKUDUEUFUGUHWNUKULUPVAVEVFVCVBVLVDVMVUIVNVOVUNUTVUPVURVR
-      VSVTUVIUVJZUGVVLUEUVLYHVVLUGVUTUVMYHVVLUGVVMUCVUTUVNUVOVVOVVRYEAVVNVVQVVA
-      VVLVVPVVMYKUGUYIMYJVLXNXNUVPXPUVQAVVAMYNZUCUGYOWMZYNZXRUOWMAVWCUCVUTMYNZY
-      NVWEUCVUTMUVRAVWFVWDUCAVWFVUTVVLYOWMZYNZVWDAMVWGVUTAMUGUVSWMWPZMVWGWOAMUG
-      YPWMZWPZVWIAVWKMUYIYPWMZWPZAJUYIUVTWMWPVWMVULMYQUYMXJJUYIUWAWMWMXQUYIUWCW
-      MUWLYNZWOUYIMVWNXLXMXDUYIYOWMWOYAABCGJWRMTUDUFUHUKULVAVBVCVDVEVFVIVJVVDAV
-      UQWRUWBWPVURWRUWDYHUWEYCVWKVWMYEAVWJVWLMUGUYIYPVLXGUVPXPYFMUGUWFYHMUGVVLV
-      VLYRUWGYHUWHAVWGVWDVUTUWMZVWHVWDWOAVWGVWDVUTUWIZVWOAVWDVWGUEUWIZVWPAVWAVW
-      QVWBVWDVWGUGVVLUEVWDYRZVWGYRUWJYHZVWDVWGUEUWKYHVWGVWDVUTUWNYHVWGVWDVUTUWO
-      YHYSUWHYIWKYSAFVVAJWQZVVMUWAWMZWMZWMFUCHWQZVXAWMZWMVVMUWCWMAFVXBVXDAVWTVX
-      CVXAAVWTUCVUTJWQZWQVXCUCVUTJUWPAVXEHUCAVXEYTVWDYMZHWQZHAVXEVUTUEWQZHWQZVX
-      GAVXEVUTUYGWQZVXIAVXJVXEAUYGJVUTAUYFUYCUYHVUSUWQUWRUWSVXIVXJWOAVUTUEHUWPX
-      PUWTAVXHVXFHAVWDVWGUEUXAZVXHVXFWOAVWQVXKVWSVWDVWGUEUXDYHVWDVWGUEUXBYHUXCY
-      SAVXGYTHWQZHAHXJZVWDYQVXGVXLWOAVXMHXKWMZXJZVWDAUGHAUYFHUYTYOWMZWPZAUYFUYC
-      UYHVUSUVJVXPUYTUGHUYEUYTYRZVXPYRZUYEYRUXEYHZUXFAXOVWDVXNUXGZVXOVWDYQAVXQV
-      YAVXTVXNVXPUYTUGHVWDVXNYRVXSVXRVWRUXHYHXOVWDVXNUXIYHUXJYTHVWDUXKYHHUXLZVX
-      LHWOVYBUJUQXOUXMUQXBUWLUXPXEXQZWQZUXLUJVYCUXNHVYDVQUXOXTHUXQYDUXRYSUWRYIU
-      XSUXTWLYSWFWGWHWIUYAUYB $.
+      UOWMZWPUUIAHUGUUBWMZWPZUYCUEHWQZJWOZABCGTUJUMJWRHSUAKUDUEUFUGUHWNUKULUPUQ
+      URVAVEVFVCVBVLVDVMJULUUCWMZWSWMZWTWMZBUDUYIXAWMZBXBUFUKWQZWMZUYJXCWMZWMZU
+      YJXHWMZXDZXEZXFXDUGWSWMZWTWMZBUDUGXAWMZUYNUYTXCWMZWMZUYTXHWMZXDZXEZXFXDVI
+      VUAUYKVUGUYSXFUYTUYJWTUGUYIWSVLXGZXGBUDVUFUYRVUBVUDUYLUYPVUEUYQUGUYIXAVLX
+      GUYNVUCUYOUYTUYJXCVUHXGUUDUYTUYJXHVUHXGUUEUUFUUGXIZVNVOUTWNXJWPZAUUJXKZWR
+      UUHWPZAUUKXKZVRVSVTVPVQUULZXLABCDEFGIJLMNOPQRTUBUCUEYCZWQZUDXMUFUHUIUKULU
+      NUOUSVAVBVCVDVEVFVGVHVIVJVKUDXNWPZAVUQXMWNUUMXDZXNWPXMWNUUNUDVURXNUTUUOXO
+      XKZAXMVURUDAXMVURWPZXMXJWPZWNUUPWPZXMWNUUQUVAZXPZAVVAVVBVVCVVAAUURXKVVBAX
+      QXKVVCAVVBVVCXQWNUUSXRXKUUTVUTVVDXSAXMWNUVBXKXTUDVURWOAUTXKUVCAWNWNUDYAWM
+      ZUVDAWNWNUVKWPAUVEXKUVFAVVEVURYAWMZWNUDVURYAUTXGAVUJVVFWNWOVUKWNUVGYBYDUV
+      HWAWBWCWDWEAVUPUGMYEXDZLUYDYEXDZYFXDZWPZVUPUYIMYEXDZVVHYFXDZWPZAUCUGVVHYF
+      XDWPVUOVVGUGYFXDWPZVVJWJAVUOVVGUGYGXDWPZVVNAUEUGVVGYGXDWPZVVOAVVPUEUFGWQZ
+      WQVVQWOUEUYMWQJYHWMZUDYIWOABCGTUMJWRMSUAKUDUEUFUGUHWNUKULUPVAVEVFVCVBVLVD
+      VMVUIVNVOUTVUKVUMVRVSVTMUYIVVQYJVVRYJZYKZYLXDUGVVTYLXDVJUGUYIVVTYLVLYMXIU
+      VIUVJZUGVVGUEUVLYBVVGUGVUOUVMYBVVGUGVVHUCVUOUVNUVOVVJVVMXSAVVIVVLVUPVVGVV
+      KVVHYFUGUYIMYEVLYMYMUVPXKUVQAVUPMYNZUCUGYOWMZYNZXMUOWMAVWBUCVUOMYNZYNVWDU
+      CVUOMUVRAVWEVWCUCAVWEVUOVVGYOWMZYNZVWCAMVWFVUOAMUGUVSWMWPZMVWFWOAMUGYPWMZ
+      WPZVWHAVWJMUYIYPWMZWPZAJUYIUVTWMWPVWLVVSMYQUYMYJJUYIUWAWMWMYCUYIUWCWMUWLY
+      NZWOUYIMVWMYKYLXDUYIYOWMWOXPABCGJWRMTUDUFUHUKULVAVBVCVDVEVFVIVJVUSAVULWRU
+      WBWPVUMWRUWDYBUWEXLVWJVWLXSAVWIVWKMUGUYIYPVLXGUVPXKXTMUGUWFYBMUGVVGVVGYRU
+      WGYBUWHAVWFVWCVUOUWMZVWGVWCWOAVWFVWCVUOUWIZVWNAVWCVWFUEUWIZVWOAVVPVWPVWAV
+      WCVWFUGVVGUEVWCYRZVWFYRUWJYBZVWCVWFUEUWKYBVWFVWCVUOUWNYBVWFVWCVUOUWOYBYSU
+      WHYDWKYSAFVUPJWQZVVHUWAWMZWMZWMFUCHWQZVWTWMZWMVVHUWCWMAFVXAVXCAVWSVXBVWTA
+      VWSUCVUOJWQZWQVXBUCVUOJUWPAVXDHUCAVXDYTVWCYIZHWQZHAVXDVUOUEWQZHWQZVXFAVXD
+      VUOUYGWQZVXHAVXIVXDAUYGJVUOAUYFUYCUYHVUNUWQUWRUWSVXHVXIWOAVUOUEHUWPXKUWTA
+      VXGVXEHAVWCVWFUEUXAZVXGVXEWOAVWPVXJVWRVWCVWFUEUXDYBVWCVWFUEUXBYBUXCYSAVXF
+      YTHWQZHAHYJZVWCYQVXFVXKWOAVXLHYHWMZYJZVWCAUGHAUYFHUYTYOWMZWPZAUYFUYCUYHVU
+      NUVJVXOUYTUGHUYEUYTYRZVXOYRZUYEYRUXEYBZUXFAXJVWCVXMUXGZVXNVWCYQAVXPVXTVXS
+      VXMVXOUYTUGHVWCVXMYRVXRVXQVWQUXHYBXJVWCVXMUXIYBUXJYTHVWCUXKYBHUXLZVXKHWOV
+      YAUJUQXJUXMUQXBUWLUXPXEYCZWQZUXLUJVYBUXNHVYCVQUXOXOHUXQXRUXRYSUWRYDUXSUXT
+      WLYSWFWGWHWIUYAUYB $.
   $}
 
   ${
-    $d a b c d e f g h k n p r x y z ph $.
-    $d A a b c d e f g h k n p r x y z $.
-    $d B a b c d e f g h k n p r x y z $.
-    $d C a b c d e f g h k n p r x y z $.
-    $d D a b c d e f g h k n p r x y z $.
-    $d E a b c d e f g h k n p r x y z $.
-    $d F a b c d e f g h k n p r x y z $.
-    $d G a b c d e f g h k n p r x y z $.
-    $d H a b c d e f g h k n p r x y z $.
-    $d I a b c d e f g h k n p r x y z $.  $d a b c d e f g h k n p r x y z $.
-    $d K a b c d e f g h k n p r x y z $.
-    $d L a b c d e f g h k n p r x y z $.
-    $d M a b c d e f g h k n p r x y z $.
-    $d N a b c d e f g h k n p r x y z $.
-    $d O a b c d e f g h k n p r x y z $.
-    $d P a b c d e f g h k n p r x y z $.
-    $d Q a b c d e f g h k n p r x y z $.  $d a b c d e f g h k n p r x y z $.
-    $d S a b c d e f g h k n p r x y z $.
-    $d T a b c d e f g h k n p r x y z $.
-    $d U a b c d e f g h k n p r x y z $.
-    $d V a b c d e f g h k n p r x y z $.
-    $d W a b c d e f g h k n p r x y z $.  $d a b c d e f g h k n p r x y z $.
-    $d Y a b c d e f g h k n p r x y z $.
-    $d Z a b c d e f g h k n p r x y z $.
+    $d A d f h x $.  $d B d $.  $d B f $.  $d B h $.  $d B k $.  $d B r $.
+    $d B x $.  $d B y $.  $d B z $.  $d C b $.  $d C d $.  $d C f $.  $d C h $.
+    $d C k $.  $d C p $.  $d C r $.  $d C x $.  $d C y $.  $d C z $.  $d D r $.
+    $d E c $.  $d E e $.  $d E k $.  $d E n $.  $d E p $.  $d E x $.  $d E y $.
+    $d E z $.  $d F b $.  $d F d $.  $d F f $.  $d F h $.  $d F k $.  $d F p $.
+    $d F r $.  $d F x $.  $d F y $.  $d F z $.  $d G z $.  $d H k z $.
+    $d I b $.  $d I d $.  $d I f $.  $d I h $.  $d I k $.  $d I p $.  $d I r $.
+    $d I x $.  $d I y $.  $d I z $.  $d K b $.  $d K f $.  $d K k $.  $d K x $.
+    $d K y $.  $d K z $.  $d L b $.  $d L r $.  $d L x $.  $d M c $.  $d M d $.
+    $d M e $.  $d M f $.  $d M h $.  $d M k $.  $d M n $.  $d M p $.  $d M x $.
+    $d M y $.  $d M z $.  $d N d $.  $d N f $.  $d N h $.  $d N k $.  $d N r $.
+    $d N x $.  $d N y $.  $d N z $.  $d P d $.  $d P f $.  $d P h $.  $d P x $.
+    $d P y $.  $d P z $.  $d Q f $.  $d Q k $.  $d Q z $.  $d S d $.  $d S f $.
+    $d S h $.  $d S k $.  $d S x $.  $d S y $.  $d S z $.  $d T f $.  $d T g $.
+    $d T k $.  $d T z $.  $d U z $.  $d V b $.  $d V d $.  $d V f $.  $d V h $.
+    $d V k $.  $d V p $.  $d V r $.  $d V x $.  $d V y $.  $d V z $.  $d W b $.
+    $d W c $.  $d W d $.  $d W e $.  $d W f $.  $d W g $.  $d W h $.  $d W k $.
+    $d W n $.  $d W p $.  $d W r $.  $d W x $.  $d W y $.  $d W z $.
+    $d Y k z $.  $d Z d $.  $d Z f $.  $d Z h $.  $d Z k $.  $d Z r $.
+    $d Z x $.  $d Z y $.  $d Z z $.  $d ph b $.  $d ph d $.  $d ph f $.
+    $d ph h $.  $d ph k $.  $d ph p $.  $d ph r $.  $d ph x $.  $d ph y $.
+    $d ph z $.  $d b r $.  $d c e k r z $.  $d c n $.  $d c p $.
+    $d d f h r x $.  $d e n $.  $d f z $.  $d g z $.  $d n r $.  $d p r $.
+    $d r y $.
     mplfracccgenquintic.index $e |- I = ( 0 ..^ 5 ) $.
     mplfracccgenquintic.w $e |- W = ( I mPoly CCfld ) $.
     mplfracccgenquintic.m $e |- M = ( Base ` W ) $.
@@ -563599,34 +561557,37 @@ $)
     mplfracccgenquintic.zero $e |- ( ph ->
       ( ( ( eval1 ` ( S |`s ( Z ` N ) ) ) ` ( H o. D ) ) ` B )
         = ( 0g ` ( S |`s ( Z ` N ) ) ) ) $.
-    $( The monic quintic whose five coefficients below the leading term are
-       independent indeterminates over the complex numbers is insoluble by
-       radicals.  In any finite radical tower over the rational function field
-       in those indeterminates, there is no root in the terminal field.
-       (Contributed by Beckett Kaplinski, 3-Dec-2026.) $)
+    $( The Abel-Ruffini theorem for the generic monic quintic over the complex
+       numbers.  Its five nonleading coefficients are independent
+       indeterminates.  If the coefficient field is embedded as the bottom
+       field of a finite radical tower, the transported polynomial has no zero
+       in the terminal field.  The coefficient-field comparison is
+       ~ mplfraccoefiso and the root-indeterminate version is
+       ~ mplfracccquintic .  Proof prepared with AI assistance from OpenAI
+       Codex.  (Contributed by Beckett Kaplinski, 3-Dec-2026.) $)
     mplfracccgenquintic $p |- ( ph ->
       ( ( ( deg1 ` L ) ` D ) = 5 /\ -. B e. ( Z ` N ) ) ) $=
       ( vr vn ve vc vp cv ccom wceq cco1 cfv cres wa crh co wrex cdg1 wcel wreu
       c5 ccnfld cfield cnfldfld a1i fldcrngd mpllinprodcoefmap reurex syl cfrac
       wn cbs cxp c1st c2nd cop cerl cec cmpt cima cuni id fveq2d opeq12d eceq1d
       cbvmptv imaeq2d unieqd simplr simpr simpld simprd simpll cc0 csdrg adantr
-      cn0 clt wbr jca cfzo cn wf cmgp cmg c1 caddc csn cun mplfracccquinticcoef
-      cfldgen cress ce1 c0g ex rexlimdva mpd ) AWCWHZGWIGWJZUURUHWISWKWLUBWMWJZ
-      WNZWCUIUIWOWPZWQZHUDWRWLWLXAWJFUFUKWLZWSXKWNZAUVAWCUVBWTUVCABGUIXBWCSUBXA
-      UHUPUTVAVHAXBXBXCWSAXDXEXFUOXGUVAWCUVBXHXIAUVAUVEWCUVBAUURUVBWSZWNZUVAUVE
-      UVGUVAWNZBCDEFGHIJUURKLMNOPQWDRSTUAUBWEUIXJWLXLWLZWFUERXMZWFWHZXNWLZUURWL
-      ZUVKXOWLZUURWLZXPZUIRXQWPZXRZXSZWEWHZXTZYAZXSUCUDUEUFUGUHUIUVSUJUKWGULUMU
-      NUOUPUQURUSUTVAVBVCVDVEVFVGVHWFWGUVJUVRWGWHZXNWLZUURWLZUWCXOWLZUURWLZXPZU
-      VQXRUVKUWCWJZUVPUWHUVQUWIUVMUWEUVOUWGUWIUVLUWDUURUWIUVKUWCXNUWIYBZYCYCUWI
-      UVNUWFUURUWIUVKUWCXOUWJYCYCYDYEYFWEWDUVIUWBUVSWDWHZXTZYAUVTUWKWJZUWAUWLUW
-      MUVTUWKUVSUWMYBYGYHYFVIVJAUVFUVAYIUVHUUSUUTUVGUVAYJZYKUVHUUSUUTUWNYLUVHAK
-      XCWSAUVFUVAYMZVKXIUVHAYNUKWLZKYOWLZWSUWOVLXIUVHAUVDUWQWSUWOVMXIUVHQWHZYQW
-      SZWNZUWRUFYRYSZWNZAUWSWNZUXAWNZUWRUKWLZUWQWSUXBUXCUXAUWTUXCUXAUWTAUWSUVHA
-      UWSUWOYPUVHUWSYJYTYPUWTUXAYJYTZVNXIUVHAYNUFUUAWPUUBUJUUCUWOVOXIUVHAUFYQWS
-      UWOVPXIUXBUXDUWRMWLZKXLWLWSUXFVQXIUXBUXDUWRUJWLUXGKUUDWLUUEWLWPUXEWSUXFVR
-      XIUXBUXDUWRUUFUUGWPUKWLKUXEUXGUUHUUIUUKWPWJUXFVSXIUVHAUAUDKUVDUULWPZWOWPW
-      SUWOVTXIUVHAUAUDXLWLXTUWPWJUWOWAXIUVHAFUAHWIUXHUUMWLWLWLUXHUUNWLWJUWOWBXI
-      UUJUUOUUPUUQ $.
+      cn0 clt wbr jca cfzo cn wf cmgp cmg c1 csn cfldgen mplfracccgenquinticlem
+      caddc cun cress ce1 c0g ex rexlimdva mpd ) AWCWHZGWIGWJZUURUHWISWKWLUBWMW
+      JZWNZWCUIUIWOWPZWQZHUDWRWLWLXAWJFUFUKWLZWSXKWNZAUVAWCUVBWTUVCABGUIXBWCSUB
+      XAUHUPUTVAVHAXBXBXCWSAXDXEXFUOXGUVAWCUVBXHXIAUVAUVEWCUVBAUURUVBWSZWNZUVAU
+      VEUVGUVAWNZBCDEFGHIJUURKLMNOPQWDRSTUAUBWEUIXJWLXLWLZWFUERXMZWFWHZXNWLZUUR
+      WLZUVKXOWLZUURWLZXPZUIRXQWPZXRZXSZWEWHZXTZYAZXSUCUDUEUFUGUHUIUVSUJUKWGULU
+      MUNUOUPUQURUSUTVAVBVCVDVEVFVGVHWFWGUVJUVRWGWHZXNWLZUURWLZUWCXOWLZUURWLZXP
+      ZUVQXRUVKUWCWJZUVPUWHUVQUWIUVMUWEUVOUWGUWIUVLUWDUURUWIUVKUWCXNUWIYBZYCYCU
+      WIUVNUWFUURUWIUVKUWCXOUWJYCYCYDYEYFWEWDUVIUWBUVSWDWHZXTZYAUVTUWKWJZUWAUWL
+      UWMUVTUWKUVSUWMYBYGYHYFVIVJAUVFUVAYIUVHUUSUUTUVGUVAYJZYKUVHUUSUUTUWNYLUVH
+      AKXCWSAUVFUVAYMZVKXIUVHAYNUKWLZKYOWLZWSUWOVLXIUVHAUVDUWQWSUWOVMXIUVHQWHZY
+      QWSZWNZUWRUFYRYSZWNZAUWSWNZUXAWNZUWRUKWLZUWQWSUXBUXCUXAUWTUXCUXAUWTAUWSUV
+      HAUWSUWOYPUVHUWSYJYTYPUWTUXAYJYTZVNXIUVHAYNUFUUAWPUUBUJUUCUWOVOXIUVHAUFYQ
+      WSUWOVPXIUXBUXDUWRMWLZKXLWLWSUXFVQXIUXBUXDUWRUJWLUXGKUUDWLUUEWLWPUXEWSUXF
+      VRXIUXBUXDUWRUUFUUJWPUKWLKUXEUXGUUGUUKUUHWPWJUXFVSXIUVHAUAUDKUVDUULWPZWOW
+      PWSUWOVTXIUVHAUAUDXLWLXTUWPWJUWOWAXIUVHAFUAHWIUXHUUMWLWLWLUXHUUNWLWJUWOWB
+      XIUUIUUOUUPUUQ $.
   $}
 
 
