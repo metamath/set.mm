@@ -886473,13 +886473,16 @@ $(
   ~ liouuniq , and ~ liouuniq2 .
 
   In the Goldbach results, a pair consists of two positive integers summing to
-  the target.  A positive-positive pair has both Liouville values equal to
-  one; a negative-negative pair has both equal to minus one.  These terms
-  follow the paragraph after Theorem 1.2 of the paper cited in ~ liougb .
-  The signs refer to function values, not to the summands.  The main results
-  are ~ liougb4 for positive multiples of four, ~ liougb for all even integers
-  greater than two, and ~ liougbprm for positive-positive pairs at twice a
-  prime greater than three.
+  the target.  In a positive-positive pair, each summand has Liouville value
+  one and hence an even number of prime factors by ~ lioueq1 .  In a
+  negative-negative pair, each has Liouville value minus one and hence an odd
+  number of prime factors by ~ lioueqm1 .  Repeated prime factors are counted
+  separately, as in ~ bomzval .  One has zero prime factors and Liouville
+  value one ( ~ liou1 ).  The pair names follow the paragraph after Theorem
+  1.2 of the paper cited in ~ liougb .  The main results are ~ liougb4 for
+  positive multiples of four, ~ liougb for all even integers greater than two,
+  and ~ liougbprm for positive-positive pairs at twice a prime greater than
+  three.
 
 $)
 
@@ -892587,8 +892590,10 @@ $)
 
   ${
     $d P a b $.
-    $( Twice every prime greater than three is the sum of two positive integers
-       at which Liouville's function is one.  Theorem 1.2 of "A Goldbach
+    $( Twice every prime greater than three is the sum of two positive
+       integers, each with an even number of prime factors counted with
+       multiplicity.  Equivalently, Liouville's function takes the value one at
+       each summand ( ~ bomzval and ~ lioueq1 ).  Theorem 1.2 of "A Goldbach
        theorem for the Liouville function",
        ~ https://github.com/CaptainSude/Liouville-Goldbach .  This follows
        directly from ~ liougbprmd .  See ~ liougbprm2 for an alternate version
@@ -892604,10 +892609,12 @@ $)
   ${
     $d p a b $.
     $( The double of every prime other than two and three is a sum of two
-       positive integers at which Liouville's function is one.  This is the
-       restricted universal version of ~ liougbprm .  The proof applies
-       ~ liougbprmd since the primes other than two and three are exactly the
-       primes greater than three.  (Contributed by Zhi Wang, 21-Oct-2026.) $)
+       positive integers, each with an even number of prime factors counted
+       with multiplicity.  Equivalently, Liouville's function takes the value
+       one at each summand ( ~ bomzval and ~ lioueq1 ).  This is the restricted
+       universal version of ~ liougbprm .  The proof applies ~ liougbprmd since
+       the primes other than two and three are exactly the primes greater than
+       three.  (Contributed by Zhi Wang, 21-Oct-2026.) $)
     liougbprm2 $p |- A. p e. ( Prime \ { 2 , 3 } )
       E. a e. NN E. b e. NN ( ( 2 x. p ) = ( a + b ) /\
         ( lam ` a ) = 1 /\ ( lam ` b ) = 1 ) $=
@@ -892697,21 +892704,26 @@ $)
 
   ${
     $d a b n $.
-    $( Every positive multiple of four is the sum of two positive integers at
-       which Liouville's function is minus one.  This is the unnumbered theorem
-       in "The problem" section of "Liouville's Goldbach Problem for Multiples
-       of Four",
+    $( Every positive multiple of four is the sum of two positive integers,
+       each with an odd number of prime factors counted with multiplicity.
+       Equivalently, Liouville's function takes the value minus one at each
+       summand ( ~ bomzval and ~ lioueqm1 ).  This is the unnumbered theorem in
+       "The problem" section of "Liouville's Goldbach Problem for Multiples of
+       Four",
        ~ https://github.com/CaptainSude/Liouville-Goldbach-Multiples-of-Four .
        The proof given here is an alternative to the paper's proof and does not
        invoke Mangerel's bound (equation (1) of that paper; Theorem 1.2 of "On
        a Goldbach-Type Problem for the Liouville Function",
        ~ https://doi.org/10.1093/imrn/rnae149 ).  For a prime greater than
        three, ~ liougb4prmgt3d doubles the summands of a positive-positive pair
-       at twice the prime.  For a positive integer with Liouville value minus
-       one, ~ liougb4nnd uses a prime divisor and scales a negative-negative
-       pair by the quotient.  For value one, ~ liougb4pos uses two equal
-       summands.  See ~ liougb4dvds for the alternate version using
-       divisibility.  (Contributed by Zhi Wang, 17-Oct-2026.) $)
+       at twice the prime.  If the multiplier of four has an odd number of
+       prime factors, ~ liougb4nnd uses a prime divisor and scales a
+       negative-negative pair by the quotient.  If the multiplier has an even
+       number of prime factors, its Liouville value is one by ~ lioueq1 .  In
+       this case ~ liougb4pos uses the multiplier's double as each summand,
+       since doubling adds one prime factor.  See ~ liougb4dvds for the
+       alternate version using divisibility.  (Contributed by Zhi Wang,
+       17-Oct-2026.) $)
     liougb4 $p |- A. n e. NN E. a e. NN E. b e. NN
       ( ( 4 x. n ) = ( a + b ) /\
         ( lam ` a ) = -u 1 /\ ( lam ` b ) = -u 1 ) $=
@@ -892722,8 +892734,10 @@ $)
   ${
     $d N a b $.
     $( Alternate version of ~ liougb4 .  Every positive integer divisible by
-       four is the sum of two positive integers at which Liouville's function
-       is minus one.  Apply ~ liougb4nnd to the positive integer
+       four is the sum of two positive integers, each with an odd number of
+       prime factors counted with multiplicity.  Equivalently, Liouville's
+       function takes the value minus one at each summand ( ~ bomzval and
+       ~ lioueqm1 ).  Apply ~ liougb4nnd to the positive integer
        ` ( N / 4 ) ` .  (Contributed by Zhi Wang, 19-Oct-2026.) $)
     liougb4dvds $p |- ( ( N e. NN /\ 4 || N ) ->
       E. a e. NN E. b e. NN ( N = ( a + b ) /\
@@ -892875,15 +892889,20 @@ $)
 
   ${
     $d N a b $.
-    $( The Liouville-Goldbach theorem: every positive even integer greater than
-       two is a sum of two positive integers at which Liouville's function is
-       minus one.  Theorem 1.1 of "A Goldbach theorem for the Liouville
-       function", ~ https://github.com/CaptainSude/Liouville-Goldbach .  The
-       conjunct ` N e. NN ` states the positive-integer domain explicitly.  The
-       other two conjuncts, ` 2 || N ` and ` 2 < N ` , imply this membership,
-       as explained in ~ liougbd .  The proof reuses the multiples-of-four
-       chain through ~ liougb4nnd .  For odd half-parameters it uses equal
-       summands when their Liouville value is minus one.  Otherwise it scales
+    $( The Liouville-Goldbach theorem says that every positive even integer
+       greater than two is a sum of two positive integers, each with an odd
+       number of prime factors counted with multiplicity.  Equivalently,
+       Liouville's function takes the value minus one at each summand
+       ( ~ bomzval and ~ lioueqm1 ).  Theorem 1.1 of "A Goldbach theorem for
+       the Liouville function",
+       ~ https://github.com/CaptainSude/Liouville-Goldbach .  The conjunct
+       ` N e. NN ` states the positive-integer domain explicitly.  The other
+       two conjuncts, ` 2 || N ` and ` 2 < N ` , imply this membership, as
+       explained in ~ liougbd .  The proof reuses the multiples-of-four chain
+       through ~ liougb4nnd .  When half the target is odd and has an odd
+       number of prime factors, two copies of that half give the required sum.
+       When the half is odd and has an even number of prime factors, its
+       Liouville value is one by ~ lioueq1 .  The proof then scales
        positive-positive pairs at twice a prime from ~ liougbprmd or the
        negative-negative pair at eighteen via ~ liougb3sqd .  The prime case
        uses the odd completion in ~ liouoddval .  See ~ liougbral for the
@@ -892900,9 +892919,11 @@ $)
   ${
     $d a b n $.
     $( Every positive even integer greater than two is a sum of two positive
-       integers with Liouville value minus one.  This closed alternate version
-       of ~ liougb follows by restricted generalization.  (Contributed by Zhi
-       Wang, 20-Oct-2026.) $)
+       integers, each with an odd number of prime factors counted with
+       multiplicity.  Equivalently, Liouville's function takes the value minus
+       one at each summand ( ~ bomzval and ~ lioueqm1 ).  This closed alternate
+       version of ~ liougb follows by restricted generalization.  (Contributed
+       by Zhi Wang, 20-Oct-2026.) $)
     liougbral $p |- A. n e. NN ( ( 2 || n /\ 2 < n ) ->
       E. a e. NN E. b e. NN ( n = ( a + b ) /\
         ( lam ` a ) = -u 1 /\ ( lam ` b ) = -u 1 ) ) $=
