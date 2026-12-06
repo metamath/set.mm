@@ -887069,7 +887069,7 @@ $)
     modlin2subd.1 $e |- ( ph -> A e. RR ) $.
     modlin2subd.2 $e |- ( ph -> B e. RR ) $.
     modlin2subd.3 $e |- ( ph -> C e. RR ) $.
-    modratiod.4 $e |- ( ph -> P e. RR+ ) $.
+    modlin2subd.4 $e |- ( ph -> P e. RR+ ) $.
     ${
       modlin2subd.5 $e |- ( ph -> D e. RR ) $.
       modlin2subd.6 $e |- ( ph -> X e. RR ) $.
@@ -890181,9 +890181,9 @@ $)
 
   ${
     $d A b $.  $d B a b $.  $d M a b $.
-    liougb4n3d.1 $e |- ( ph -> A e. NN ) $.
-    liougb4n3d.2 $e |- ( ph -> B e. NN ) $.
-    liougb4n3d.3 $e |- ( ph -> M = ( A + B ) ) $.
+    liougb4descsignd.1 $e |- ( ph -> A e. NN ) $.
+    liougb4descsignd.2 $e |- ( ph -> B e. NN ) $.
+    liougb4descsignd.3 $e |- ( ph -> M = ( A + B ) ) $.
     liougb4descsignd.4 $e |- ( ph -> -. E. a e. NN E. b e. NN
       ( ( 4 x. M ) = ( a + b ) /\
         ( lam ` a ) = -u 1 /\ ( lam ` b ) = -u 1 ) ) $.
@@ -890827,7 +890827,7 @@ $)
     $d P a b $.
     liou2dblrefld.1 $e |- ( ph -> P e. NN ) $.
     liou2dblrefld.2 $e |- ( ph -> A e. NN ) $.
-    liou2addled.3 $e |- ( ph -> -. E. a e. NN E. b e. NN
+    liou2dblrefld.3 $e |- ( ph -> -. E. a e. NN E. b e. NN
       ( ( 2 x. P ) = ( a + b ) /\
         ( lam ` a ) = 1 /\ ( lam ` b ) = 1 ) ) $.
     ${
@@ -890901,7 +890901,7 @@ $)
     $d P a b $.
     liou2refl3eqd.1 $e |- ( ph -> P e. NN ) $.
     liou2refl3eqd.2 $e |- ( ph -> N e. NN ) $.
-    liou2midrefld.3 $e |- ( ph -> -. E. a e. NN E. b e. NN
+    liou2refl3eqd.3 $e |- ( ph -> -. E. a e. NN E. b e. NN
       ( ( 2 x. P ) = ( a + b ) /\
         ( lam ` a ) = 1 /\ ( lam ` b ) = 1 ) ) $.
     ${
@@ -890982,7 +890982,7 @@ $)
       if ( ( x mod P ) < ( P / 2 ) ,
         ( lam ` ( x mod P ) ) ,
         -u ( lam ` ( P - ( x mod P ) ) ) ) ) $.
-    liouoddmulnegcongd.2 $e |- ( ph -> A e. ZZ ) $.
+    liouoddval.2 $e |- ( ph -> A e. ZZ ) $.
     ${
       $( The odd completion is a function on the integers.  For a positive
          integer modulus, take the remainder of the argument modulo the
@@ -891242,8 +891242,8 @@ $)
       if ( ( x mod P ) < ( P / 2 ) ,
         ( lam ` ( x mod P ) ) ,
         -u ( lam ` ( P - ( x mod P ) ) ) ) ) $.
-    liouodd2lerd.2 $e |- ( ph -> -. 2 || P ) $.
-    liouodd2lerd.3 $e |- ( ph -> -. E. a e. NN E. b e. NN
+    liouodd2led.2 $e |- ( ph -> -. 2 || P ) $.
+    liouodd2led.3 $e |- ( ph -> -. E. a e. NN E. b e. NN
       ( ( 2 x. P ) = ( a + b ) /\
         ( lam ` a ) = 1 /\ ( lam ` b ) = 1 ) ) $.
     ${
@@ -891307,8 +891307,8 @@ $)
       if ( ( x mod P ) < ( P / 2 ) ,
         ( lam ` ( x mod P ) ) ,
         -u ( lam ` ( P - ( x mod P ) ) ) ) ) $.
-    liouodd3eq2d.2 $e |- ( ph -> N e. NN ) $.
-    liouodd3eq2d.3 $e |- ( ph -> -. E. a e. NN E. b e. NN
+    liouodd3led.2 $e |- ( ph -> N e. NN ) $.
+    liouodd3led.3 $e |- ( ph -> -. E. a e. NN E. b e. NN
       ( ( 2 x. P ) = ( a + b ) /\
         ( lam ` a ) = 1 /\ ( lam ` b ) = 1 ) ) $.
     ${
@@ -891501,7 +891501,7 @@ $)
         -u ( lam ` ( P - ( x mod P ) ) ) ) ) $.
     liouodd2nebndd.2 $e |- ( ph -> P e. Prime ) $.
     liouodd2nebndd.3 $e |- ( ph -> 3 < P ) $.
-    liouodd2posrepd.4 $e |- ( ph -> -. E. a e. NN E. b e. NN
+    liouodd2nebndd.4 $e |- ( ph -> -. E. a e. NN E. b e. NN
       ( ( 2 x. P ) = ( a + b ) /\
         ( lam ` a ) = 1 /\ ( lam ` b ) = 1 ) ) $.
     ${
@@ -891692,7 +891692,7 @@ $)
     ${
       $d Q x $.
       liouoddmulcongd.2 $e |- ( ph -> P e. NN ) $.
-      liouoddmulcand.3 $e |- ( ph -> Q e. ZZ ) $.
+      liouoddmulcongd.3 $e |- ( ph -> Q e. ZZ ) $.
       ${
         $d A x $.  $d B x $.
         liouoddmulcongd.4 $e |- ( ph -> A e. ZZ ) $.
@@ -891742,7 +891742,7 @@ $)
     $d P a b $.
     liouoddmul2bid.2 $e |- ( ph -> P e. Prime ) $.
     liouoddmul2bid.3 $e |- ( ph -> 3 < P ) $.
-    liouodd23prodmuld.4 $e |- ( ph -> -. E. a e. NN E. b e. NN
+    liouoddmul2bid.4 $e |- ( ph -> -. E. a e. NN E. b e. NN
       ( ( 2 x. P ) = ( a + b ) /\
         ( lam ` a ) = 1 /\ ( lam ` b ) = 1 ) ) $.
     ${
@@ -891844,12 +891844,12 @@ $)
     liouoddmuldlem1.3 $e |- ( ph -> 3 < P ) $.
     liouoddmuldlem1.4 $e |- ( ph -> Q e. NN ) $.
     liouoddmuldlem1.5 $e |- ( ph -> ( 2 x. Q ) < P ) $.
-    liouoddmuldlem3.6 $e |- ( ph -> N e. NN ) $.
-    liouoddmuldlem3.7 $e |- ( ph -> ( 2 x. N ) < P ) $.
-    liouoddmuldlem3.8 $e |- ( ph -> -. E. a e. NN E. b e. NN
+    liouoddmuldlem1.6 $e |- ( ph -> N e. NN ) $.
+    liouoddmuldlem1.7 $e |- ( ph -> ( 2 x. N ) < P ) $.
+    liouoddmuldlem1.8 $e |- ( ph -> -. E. a e. NN E. b e. NN
       ( ( 2 x. P ) = ( a + b ) /\
         ( lam ` a ) = 1 /\ ( lam ` b ) = 1 ) ) $.
-    liouoddmuldlem3.9 $e |- ( ph -> A. r e. ( 1 ..^ N )
+    liouoddmuldlem1.9 $e |- ( ph -> A. r e. ( 1 ..^ N )
       ( F ` ( Q x. r ) ) = ( ( F ` Q ) x. ( F ` r ) ) ) $.
     ${
       $d D a b $.  $d D r $.  $d D x $.  $d F k z $.  $d K a b $.  $d K k z $.
@@ -892315,7 +892315,7 @@ $)
     $d P a b $.  $d P x $.
     liouoddhalfoddd.1 $e |- ( ph -> P e. Prime ) $.
     liouoddhalfoddd.2 $e |- ( ph -> 3 < P ) $.
-    liouoddprmnqrd.3 $e |- ( ph -> -. E. a e. NN E. b e. NN
+    liouoddhalfoddd.3 $e |- ( ph -> -. E. a e. NN E. b e. NN
       ( ( 2 x. P ) = ( a + b ) /\
         ( lam ` a ) = 1 /\ ( lam ` b ) = 1 ) ) $.
     $( If twice a prime ` P ` greater than three has no positive-positive pair
