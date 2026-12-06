@@ -886512,25 +886512,23 @@ $)
     DBEJZGIPQREABCFKLPSTDGABEMNO $.
 
   ${
-    $d A y $.  $d B y $.  $d F y $.  $d G y $.  $d H y $.  $d P y $.  $d R y $.
-    $d X y $.  $d Y y $.
-    rspcfvovd.1 $e |- ( ph -> A. y e. A ( -. P R y ->
-      ( F ` ( X G y ) ) = ( B H ( F ` y ) ) ) ) $.
-    rspcfvovd.2 $e |- ( ph -> Y e. A ) $.
-    rspcfvovd.3 $e |- ( ph -> -. P R Y ) $.
-    $( Evaluate a restricted universal family at ` Y ` .  Membership in ` A `
-       and the condition ` -. P R Y ` yield
-       ` ( F `` ( X G Y ) ) = ( B H ( F `` Y ) ) ` under ` ph ` .  (Contributed
-       by Zhi Wang, 17-Oct-2026.) $)
-    rspcfvovd $p |- ( ph -> ( F ` ( X G Y ) ) = ( B H ( F ` Y ) ) ) $=
-      ( wbr wn co cfv wceq wi cv breq2 notbid fvoveqeq2 imbi12d rspcdva mpd ) A
-      EKFOZPZJKHQGRDKGRIQSZNAEBUAZFOZPZJUKHQGRDUKGRIQSZTUIUJTBCKUKKSZUMUIUNUJUO
-      ULUHUKKEFUBUCUKKJDGHIUDUELMUFUG $.
-  $}
+    $d A x y $.  $d B y $.  $d C x $.  $d D X x y $.  $d F x y $.  $d G x y $.
+    $d H x y $.  $d P x y $.  $d R x y $.  $d Y y $.
+    ${
+      rspcfvovd.1 $e |- ( ph -> A. y e. A ( -. P R y ->
+        ( F ` ( X G y ) ) = ( B H ( F ` y ) ) ) ) $.
+      rspcfvovd.2 $e |- ( ph -> Y e. A ) $.
+      rspcfvovd.3 $e |- ( ph -> -. P R Y ) $.
+      $( Evaluate a restricted universal family at ` Y ` .  Membership in ` A `
+         and the condition ` -. P R Y ` yield
+         ` ( F `` ( X G Y ) ) = ( B H ( F `` Y ) ) ` under ` ph ` .
+         (Contributed by Zhi Wang, 17-Oct-2026.) $)
+      rspcfvovd $p |- ( ph -> ( F ` ( X G Y ) ) = ( B H ( F ` Y ) ) ) $=
+        ( wbr wn co cfv wceq wi cv breq2 notbid fvoveqeq2 imbi12d rspcdva mpd )
+        AEKFOZPZJKHQGRDKGRIQSZNAEBUAZFOZPZJUKHQGRDUKGRIQSZTUIUJTBCKUKKSZUMUIUNU
+        JUOULUHUKKEFUBUCUKKJDGHIUDUELMUFUG $.
+    $}
 
-  ${
-    $d A x y $.  $d B y $.  $d C x $.  $d D x y $.  $d F x y $.  $d G x y $.
-    $d H x y $.  $d P x y $.  $d R x y $.
     rspc2fvovd.1 $e |- ( ph -> A. x e. C A. y e. D ( -. P R y ->
       ( F ` ( x G y ) ) = ( ( F ` x ) H ( F ` y ) ) ) ) $.
     rspc2fvovd.2 $e |- ( ph -> A e. C ) $.
@@ -889706,7 +889704,7 @@ $)
   $}
 
   ${
-    $d F a b p $.  $d F p x $.
+    $d F a b $.  $d F x $.
     $( Characterize Liouville's function by complex-valued complete
        multiplicativity on rationals and its evaluation formula on
        ` dom Omega ` (see ~ bomdm and ~ liouval ).  Alternate version of
