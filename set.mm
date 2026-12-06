@@ -582116,6 +582116,14 @@ $)
   $}
 
   ${
+    f1fd.1 $e |- ( ph -> F : A -1-1-> B ) $.
+    $( A one-to-one mapping is a mapping.  Deduction form of ~ f1f .
+       (Contributed by BTernaryTau, 5-Dec-2026.) $)
+    f1fd $p |- ( ph -> F : A --> B ) $=
+      ( wf1 wf f1f syl ) ABCDFBCDGEBCDHI $.
+  $}
+
+  ${
     f1imfi.1 $e |- F : A -1-1-> B $.
     $( A one-to-one mapping is a mapping.  Inference form of ~ f1f .
        (Contributed by BTernaryTau, 25-Nov-2026.) $)
