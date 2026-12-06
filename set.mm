@@ -886743,7 +886743,7 @@ $)
 
   $( Every positive integer is a nonzero integer.  (Contributed by Zhi Wang,
      2-Nov-2026.) $)
-  nnznz $p |- ( A e. NN -> A e. ( ZZ \ { 0 } ) ) $=
+  nnznz $p |- ( N e. NN -> N e. ( ZZ \ { 0 } ) ) $=
     ( cn wcel cz cc0 nnz nnne0 eldifsnd ) ABCADEAFAGH $.
 
   ${
@@ -886781,7 +886781,7 @@ $)
 
   $( Every positive integer is a nonzero rational.  (Contributed by Zhi Wang,
      27-Oct-2026.) $)
-  nnqnz $p |- ( A e. NN -> A e. ( QQ \ { 0 } ) ) $=
+  nnqnz $p |- ( N e. NN -> N e. ( QQ \ { 0 } ) ) $=
     ( cn wcel cq cc0 nnq nnne0 eldifsnd ) ABCADEAFAGH $.
 
   ${
@@ -888318,13 +888318,13 @@ $)
   $}
 
   ${
-    $d A p q $.
+    $d N p q $.
     $( Express the signed prime Omega function at a nonzero integer as a sum of
-       prime multiplicities over its prime divisors.  For ` A e. NN ` , this
+       prime multiplicities over its prime divisors.  For ` N e. NN ` , this
        gives the prime-factor count with multiplicity.  (Contributed by Zhi
        Wang, 17-Oct-2026.) $)
-    bomzval $p |- ( A e. ( ZZ \ { 0 } ) ->
-      ( Omega ` A ) = sum_ p e. { q e. Prime | q || A } ( p pCnt A ) ) $=
+    bomzval $p |- ( N e. ( ZZ \ { 0 } ) ->
+      ( Omega ` N ) = sum_ p e. { q e. Prime | q || N } ( p pCnt N ) ) $=
       ( cz cc0 cdif wcel cfv cv cpc co wne cprime crab csu cdvds wbr cq syl2anr
       wceq csn cbom eldifi zq eldifsni eldifsnd bomval wa cabs wb prmz dvdsabsb
       syl cn wn nnabscl syl2anc pceq0 necon2abid pcabs 3bitrrd rabbidva sumeq1d
@@ -888336,21 +888336,21 @@ $)
   $}
 
   ${
-    $d A p q $.  $d B p $.  $d p ph $.
-    bomzss.1 $e |- ( ph -> A e. ( ZZ \ { 0 } ) ) $.
+    $d N p q $.  $d B p $.  $d p ph $.
+    bomzss.1 $e |- ( ph -> N e. ( ZZ \ { 0 } ) ) $.
     bomzss.2 $e |- ( ph -> B C_ Prime ) $.
-    bomzss.3 $e |- ( ph -> { q e. Prime | q || A } C_ B ) $.
+    bomzss.3 $e |- ( ph -> { q e. Prime | q || N } C_ B ) $.
     $( Evaluate the signed prime Omega function of a nonzero integer using a
        set of primes containing all its prime divisors.  (Contributed by Zhi
        Wang, 17-Oct-2026.) $)
-    bomzss $p |- ( ph -> ( Omega ` A ) = sum_ p e. B ( p pCnt A ) ) $=
+    bomzss $p |- ( ph -> ( Omega ` N ) = sum_ p e. B ( p pCnt N ) ) $=
       ( cz cc0 cdif wcel cq syl cpc co wne cprime wceq syl2anr csn eldifi zq cv
       eldifsni eldifsnd crab cdvds wbr wa cabs cfv wb dvdsabsb cn wn id nnabscl
       prmz syl2anc pceq0 necon2abid pcabs neeq1d 3bitrrd rabbidva eqsstrd bomss
-      ) ABCDEABIJUAZKLZBMVIKLFVJBMJVJBILZBMLZBIVIUBZBUCNZBIJUEZUFNGADUDZBOPZJQZ
-      DRUGZVPBUHUIZDRUGZCAVJVSWASFVJVRVTDRVJVPRLZUJZVTVPBUKULZUHUIZVPWDOPZJQVRW
-      BVPILVKVTWEUMVJVPUSVMVPBUNTWCWEWFJWBWBWDUOLZWFJSWEUPUMVJWBUQZVJVKBJQWGVMV
-      OBURUTVPWDVATVBWCWFVQJWBWBVLWFVQSVJWHVNBVPVCTVDVEVFNHVGVH $.
+      ) ACBDEACIJUAZKLZCMVIKLFVJCMJVJCILZCMLZCIVIUBZCUCNZCIJUEZUFNGADUDZCOPZJQZ
+      DRUGZVPCUHUIZDRUGZBAVJVSWASFVJVRVTDRVJVPRLZUJZVTVPCUKULZUHUIZVPWDOPZJQVRW
+      BVPILVKVTWEUMVJVPUSVMVPCUNTWCWEWFJWBWBWDUOLZWFJSWEUPUMVJWBUQZVJVKCJQWGVMV
+      OCURUTVPWDVATVBWCWFVQJWBWBVLWFVQSVJWHVNCVPVCTVDVEVFNHVGVH $.
   $}
 
   ${
@@ -888373,16 +888373,16 @@ $)
       eqtrd mpdan cn cc0 cdif nnznz syl snssi cdvds wbr c2 wb prmuz2 id dvdsprm
       cuz syl2anr rabbidva rabsn bomzss cc pccld nn0cnd oveq1 sumsn nncnd exp1d
       eqimssd oveq2d 1zzd pcid 3eqtr2d ) ADEZAFGZAAHIZAAJKIZHIZJVKVLALBMAHIZBNZ
-      VMVKAALCBVKAUAEAOUBLUCEAPAUDUEADUFVKCMAUGUHZCDQZALVKVSCMARZCDQALVKVRVTCDC
+      VMVKALACBVKAUAEAOUBLUCEAPAUDUEADUFVKCMAUGUHZCDQZALVKVSCMARZCDQALVKVRVTCDC
       MDECMUIUNGEVKVRVTUJVKCMUKVKULZACMUMUOUPCDAUQSVFURVKVMUSEVQVMRVKVMVKAAWAAP
       UTVAVPVMBADBMAAHVBVCTSVKVNAAHVKAVKAAPVDVEVGVKJOEVOJRVKVHJAVITVJ $.
   $}
 
   ${
-    $d A p q $.
+    $d N p q $.
     $( The prime Omega function takes nonnegative integer values.  (Contributed
        by Zhi Wang, 17-Oct-2026.) $)
-    bomnncl $p |- ( A e. NN -> ( Omega ` A ) e. NN0 ) $=
+    bomnncl $p |- ( N e. NN -> ( Omega ` N ) e. NN0 ) $=
       ( vq vp cn wcel cbom cfv cv cdvds wbr cprime crab cpc co csu cn0 cc0 cdif
       cz csn wceq nnznz bomzval prmdvdsfi elrabi sylan ancoms fsumnn0cl eqeltrd
       syl pccl ) ADEZAFGZBHAIJZBKLZCHAMNZCOZPULASQTREUMUQUAAUBABCUCUJULUOUPCABU
@@ -888426,11 +888426,11 @@ $)
     JVAABVNVOVMUNUOUPUQ $.
 
   ${
-    $d A p q $.  $d K p q $.
+    $d A p q $.  $d N p q $.
     $( The signed prime Omega function converts an integer power to an integer
        multiple.  (Contributed by Zhi Wang, 27-Oct-2026.) $)
-    bomexp $p |- ( ( A e. ( QQ \ { 0 } ) /\ K e. ZZ ) ->
-      ( Omega ` ( A ^ K ) ) = ( K x. ( Omega ` A ) ) ) $=
+    bomexp $p |- ( ( A e. ( QQ \ { 0 } ) /\ N e. ZZ ) ->
+      ( Omega ` ( A ^ N ) ) = ( N x. ( Omega ` A ) ) ) $=
       ( vq vp cq cc0 wcel cz wa cv cpc wne cprime csu cmul wss a1i adantr syl
       co csn cdif crab cexp cun cbom cfv wceq ssrab2 unssi sselda eldifsn simpr
       birani pcexp syl3anc sumeq2dv cfn pcqfi simpl qexpclz cc expne0d eldifsnd
@@ -888446,7 +888446,7 @@ $)
 
   $( The signed prime Omega function of an integer power of a prime is its
      exponent.  (Contributed by Zhi Wang, 27-Oct-2026.) $)
-  bomprmexp $p |- ( ( P e. Prime /\ K e. ZZ ) -> ( Omega ` ( P ^ K ) ) = K ) $=
+  bomprmexp $p |- ( ( P e. Prime /\ N e. ZZ ) -> ( Omega ` ( P ^ N ) ) = N ) $=
     ( cprime wcel cz wa cexp co cbom cfv cmul cq cc0 csn cdif cn prmnn nnqnz c1
     wceq syl bomexp sylan bomprm oveq2d zcn mulridd sylan9eq eqtrd ) ACDZBEDZFA
     BGHIJZBAIJZKHZBUJALMNODZUKULUNTUJAPDUOAQARUAABUBUCUJUKUNBSKHBUJUMSBKAUDUEUK
@@ -888515,7 +888515,7 @@ $)
 
   $( The signed prime Omega function takes nonnegative integer values on
      nonzero integers.  (Contributed by Zhi Wang, 27-Oct-2026.) $)
-  bomzcl $p |- ( A e. ( ZZ \ { 0 } ) -> ( Omega ` A ) e. NN0 ) $=
+  bomzcl $p |- ( N e. ( ZZ \ { 0 } ) -> ( Omega ` N ) e. NN0 ) $=
     ( cz cc0 csn cdif wcel cabs cfv cbom cn0 cq eldifi zq syl eldifsni eldifsnd
     wceq bomabs cn wne nnabscl syl2anc bomnncl eqeltrrd ) ABCDEFZAGHZIHZAIHZJUE
     AKCDEFUGUHQUEAKCUEABFZAKFABCDLZAMNABCOZPARNUEUFSFZUGJFUEUIACTULUJUKAUAUBUFU
@@ -888622,7 +888622,7 @@ $)
 
   $( The prime Omega function of a positive integer is positive exactly when
      the input exceeds one.  (Contributed by Zhi Wang, 27-Oct-2026.) $)
-  bomnnpos $p |- ( A e. NN -> ( 0 < ( Omega ` A ) <-> 1 < A ) ) $=
+  bomnnpos $p |- ( N e. NN -> ( 0 < ( Omega ` N ) <-> 1 < N ) ) $=
     ( cn wcel cbom cfv cc0 wne c1 clt wbr bomnn0 necon3bid 0red bomnncl nn0ge0d
     nn0red leltned nngt1ne1 3bitr4d ) ABCZADEZFGAHGFUAIJHAIJTUAFAHAKLTFUATMTUAA
     NPTUAANOQARS $.
@@ -888993,14 +888993,14 @@ $)
 
   $( Liouville's function takes one of two signs on positive integers.
      Specialization of ~ liounzcl .  (Contributed by Zhi Wang, 17-Oct-2026.) $)
-  liounncl $p |- ( A e. NN -> ( lam ` A ) e. { -u 1 , 1 } ) $=
+  liounncl $p |- ( N e. NN -> ( lam ` N ) e. { -u 1 , 1 } ) $=
     ( cn wcel cq cc0 csn cdif cliou cfv c1 cneg cpr nnqnz liounzcl syl ) ABCADE
     FGCAHIJKJLCAMANO $.
 
   $( Liouville's function takes complex values on positive integers.
      Consequence of ~ lioure and ~ recn .  (Contributed by Zhi Wang,
      17-Oct-2026.) $)
-  liounncn $p |- ( A e. NN -> ( lam ` A ) e. CC ) $=
+  liounncn $p |- ( N e. NN -> ( lam ` N ) e. CC ) $=
     ( cn wcel cq cliou cfv cc nnq lioure recnd syl ) ABCADCZAEFZGCAHLMAIJK $.
 
   $( At a nonzero rational, Liouville's function is minus one exactly when it
@@ -889154,8 +889154,8 @@ $)
 
   $( Liouville's function commutes with integer powers of nonzero rational
      inputs.  (Contributed by Zhi Wang, 27-Oct-2026.) $)
-  liouexp $p |- ( ( A e. ( QQ \ { 0 } ) /\ K e. ZZ ) ->
-    ( lam ` ( A ^ K ) ) = ( ( lam ` A ) ^ K ) ) $=
+  liouexp $p |- ( ( A e. ( QQ \ { 0 } ) /\ N e. ZZ ) ->
+    ( lam ` ( A ^ N ) ) = ( ( lam ` A ) ^ N ) ) $=
     ( cq cc0 wcel cz wa cexp co cliou cfv cbom cmul wceq wne syl liouval adantr
     cc zcnd csn cdif c1 cneg eldifsn birani simpld simprd simpr qexpclz syl3anc
     expne0d eldifsnd bomexp bomf ffvelcdmi mulcomd oveq2d neg1cn neg1ne0 pm3.2i
@@ -889195,8 +889195,8 @@ $)
 
   $( Liouville's function commutes with nonnegative integer powers of rational
      inputs.  (Contributed by Zhi Wang, 27-Oct-2026.) $)
-  liouexpnn0 $p |- ( ( A e. QQ /\ K e. NN0 ) ->
-    ( lam ` ( A ^ K ) ) = ( ( lam ` A ) ^ K ) ) $=
+  liouexpnn0 $p |- ( ( A e. QQ /\ N e. NN0 ) ->
+    ( lam ` ( A ^ N ) ) = ( ( lam ` A ) ^ N ) ) $=
     ( cq wcel wa cexp co cliou cfv wceq cc0 liou0 0exp fveq2d 3eqtr4a c1 eqtrdi
     ad2antlr simpr oveq1d cn0 cn wo elnn0 liou1 oveq2 0exp0e1 sylbi 3eqtr4d wne
     jaoi csn cdif cz simpll eldifsnd nn0z liouexp syl2anc pm2.61dane ) ACDZBUAD
@@ -889207,8 +889207,8 @@ $)
 
   $( Liouville's function at an integer power of a prime is the corresponding
      power of minus one.  (Contributed by Zhi Wang, 27-Oct-2026.) $)
-  liouprmexp $p |- ( ( P e. Prime /\ K e. ZZ ) ->
-    ( lam ` ( P ^ K ) ) = ( -u 1 ^ K ) ) $=
+  liouprmexp $p |- ( ( P e. Prime /\ N e. ZZ ) ->
+    ( lam ` ( P ^ N ) ) = ( -u 1 ^ N ) ) $=
     ( cprime wcel cz wa cexp co cliou cfv c1 cneg cq cc0 csn cdif wceq cn prmnn
     nnqnz syl liouexp sylan liouprm eqidd oveqan12d eqtrd ) ACDZBEDZFABGHIJZAIJ
     BGHZKLBGHUHAMNOPDZUIUJUKQUHARDULASATUAABUBUCUHUIAIJKLBBGAUDUIBUEUFUG $.
@@ -889256,31 +889256,31 @@ $)
   $}
 
   ${
-    liouprmdiv1d.1 $e |- ( ph -> A e. NN ) $.
+    liouprmdiv1d.1 $e |- ( ph -> N e. NN ) $.
     liouprmdiv1d.2 $e |- ( ph -> P e. Prime ) $.
-    liouprmdiv1d.3 $e |- ( ph -> P || A ) $.
+    liouprmdiv1d.3 $e |- ( ph -> P || N ) $.
     ${
-      liouprmdiv1d.4 $e |- ( ph -> ( lam ` A ) = -u 1 ) $.
+      liouprmdiv1d.4 $e |- ( ph -> ( lam ` N ) = -u 1 ) $.
       $( A prime divisor of a positive integer at which Liouville's function is
          negative leaves a positive integer quotient at which the function is
          one.  (Contributed by Zhi Wang, 17-Oct-2026.) $)
       liouprmdiv1d $p |- ( ph ->
-        ( ( A / P ) e. NN /\ ( lam ` ( A / P ) ) = 1 ) ) $=
+        ( ( N / P ) e. NN /\ ( lam ` ( N / P ) ) = 1 ) ) $=
         ( cdiv co cn wcel cliou cfv c1 wceq cdvds wbr wb syl cneg prmnn syl2anc
         cprime nndivdvds mpbid cq nnq liouprmdivd negeqd eqtrd negneg1e1 eqtrdi
-        jca ) ABCHIZJKZUNLMZNOACBPQZUOFABJKZCJKZUQUORDACUCKUSECUASBCUDUBUEAUPNT
-        TZNAUPBLMZTUTABCAURBUFKDBUGSEUHAVANTGUIUJUKULUM $.
+        jca ) ACBHIZJKZUNLMZNOABCPQZUOFACJKZBJKZUQUORDABUCKUSEBUASCBUDUBUEAUPNT
+        TZNAUPCLMZTUTACBAURCUFKDCUGSEUHAVANTGUIUJUKULUM $.
     $}
 
-    liouprmdivm1d.4 $e |- ( ph -> ( lam ` A ) = 1 ) $.
+    liouprmdivm1d.4 $e |- ( ph -> ( lam ` N ) = 1 ) $.
     $( If a positive integer has Liouville value one, its quotient by a prime
        divisor is a positive integer with Liouville value minus one.
        (Contributed by Zhi Wang, 20-Oct-2026.) $)
     liouprmdivm1d $p |- ( ph ->
-      ( ( A / P ) e. NN /\ ( lam ` ( A / P ) ) = -u 1 ) ) $=
+      ( ( N / P ) e. NN /\ ( lam ` ( N / P ) ) = -u 1 ) ) $=
       ( cdiv co cn wcel cliou cfv c1 cneg wceq cdvds wbr wb syl prmnn nndivdvds
-      cprime syl2anc mpbid cq nnq liouprmdivd negeqd eqtrd jca ) ABCHIZJKZULLMZ
-      NOPACBQRZUMFABJKZCJKZUOUMSDACUCKUQECUATBCUBUDUEAUNBLMZONOABCAUPBUFKDBUGTE
+      cprime syl2anc mpbid cq nnq liouprmdivd negeqd eqtrd jca ) ACBHIZJKZULLMZ
+      NOPABCQRZUMFACJKZBJKZUOUMSDABUCKUQEBUATCBUBUDUEAUNCLMZONOACBAUPCUFKDCUGTE
       UHAURNGUIUJUK $.
   $}
 
@@ -889342,18 +889342,18 @@ $)
 
   $( A positive integer with Liouville's function value minus one is at least
      two.  (Contributed by Zhi Wang, 27-Oct-2026.) $)
-  lioum1ge2 $p |- ( ( A e. NN /\ ( lam ` A ) = -u 1 ) -> 2 <_ A ) $=
+  lioum1ge2 $p |- ( ( N e. NN /\ ( lam ` N ) = -u 1 ) -> 2 <_ N ) $=
     ( cn wcel cn0 cc0 wne cliou cfv c1 cneg wceq c2 cle nnnn0 nnne0 fveq2 liou1
     wbr eqtrdi 1nn nnneneg mp1i eqnetrd necon2i nn0n0n1ge2 syl2an3an ) ABCADCAE
     FAGHZIJKAIFLAMRANAOAIUGIJAIKZUGIIJUHUGIGHIAIGPQSIBCIIJFUHTIUAUBUCUDAUEUF $.
 
   ${
-    $d A p $.
-    liounegprmexd.1 $e |- ( ph -> A e. ZZ ) $.
-    liounegprmexd.2 $e |- ( ph -> ( lam ` A ) = -u 1 ) $.
+    $d N p $.
+    liounegprmexd.1 $e |- ( ph -> N e. ZZ ) $.
+    liounegprmexd.2 $e |- ( ph -> ( lam ` N ) = -u 1 ) $.
     $( An integer with negative value of Liouville's function has a prime
        divisor.  (Contributed by Zhi Wang, 20-Oct-2026.) $)
-    liounegprmexd $p |- ( ph -> E. p e. Prime p || A ) $=
+    liounegprmexd $p |- ( ph -> E. p e. Prime p || N ) $=
       ( cv cdvds wbr cprime wrex cabs cfv c2 wcel cz cliou wceq syl syl2anc wb
       cuz cle cc0 wne cn c1 cneg lioum1ne0 nnabscl nnzd cq zq liouabs lioum1ge2
       eqtrd 2z eluz1i sylanbrc exprmfct prmz dvdsabsb syl2anr rexbidva mpbird
@@ -889712,13 +889712,13 @@ $)
 
   ${
     lgsprmp1d.1 $e |- ( ph -> P e. ( Prime \ { 2 } ) ) $.
-    lgsprmp1d.2 $e |- ( ph -> R e. ( Prime \ { 2 } ) ) $.
-    lgsprmp1d.3 $e |- ( ph -> R || ( P + 1 ) ) $.
+    lgsprmp1d.2 $e |- ( ph -> Q e. ( Prime \ { 2 } ) ) $.
+    lgsprmp1d.3 $e |- ( ph -> Q || ( P + 1 ) ) $.
     lgsprmp1d.4 $e |- ( ph -> -. 2 || ( ( P - 1 ) / 2 ) ) $.
     $( Let ` P ` be an odd prime for which ` ( ( P - 1 ) / 2 ) ` is odd.  Every
        odd prime divisor of ` ( P + 1 ) ` is a quadratic residue modulo ` P `
        by quadratic reciprocity.  (Contributed by Zhi Wang, 17-Oct-2026.) $)
-    lgsprmp1d $p |- ( ph -> ( R /L P ) = 1 ) $=
+    lgsprmp1d $p |- ( ph -> ( Q /L P ) = 1 ) $=
       ( co c1 c2 cexp cz wcel nnzd cn syl cmul wceq cdvds wbr gausslemma2dlem0a
       clgs cneg cmin cdiv lgscl syl2anc zcnd neg1z a1i cprime csn oddprm nnnn0d
       1cnd expcld cc0 wne neg1ne0 expne0d mulridd cmo caddc subnegd breqtrrd wb
@@ -889754,8 +889754,8 @@ $)
   ${
     lgsdvdsp1div4d.1 $e |- ( ph -> P e. ( Prime \ { 2 } ) ) $.
     lgsdvdsp1div4d.2 $e |- ( ph -> -. 2 || ( ( P - 1 ) / 2 ) ) $.
-    lgsdvdsp1div4d.3 $e |- ( ph -> R e. Prime ) $.
-    lgsdvdsp1div4d.4 $e |- ( ph -> R || ( ( P + 1 ) / 4 ) ) $.
+    lgsdvdsp1div4d.3 $e |- ( ph -> Q e. Prime ) $.
+    lgsdvdsp1div4d.4 $e |- ( ph -> Q || ( ( P + 1 ) / 4 ) ) $.
     $( For an odd prime ` P ` , every prime divisor of ` ( ( P + 1 ) / 4 ) ` is
        a quadratic residue modulo ` P ` .  The hypothesis that
        ` ( ( P - 1 ) / 2 ) ` is odd can be omitted.  Divisibility makes the
@@ -889763,7 +889763,7 @@ $)
        equals the displayed half.  For an odd prime divisor, the displayed
        hypothesis supplies the parity used in the quadratic reciprocity step
        ~ lgsprmp1d .  (Contributed by Zhi Wang, 17-Oct-2026.) $)
-    lgsdvdsp1div4d $p |- ( ph -> ( R /L P ) = 1 ) $=
+    lgsdvdsp1div4d $p |- ( ph -> ( Q /L P ) = 1 ) $=
       ( clgs co c1 wceq c2 cprime wcel adantr c4 cdvds wbr cn nnzd simpr oveq1d
       csn eldifad caddc cdiv breq1dd 2lgsp1div4d eqtrd cdif eldifsnd cmul prmnn
       wne syl peano2nnd nncnd 4nn a1i nnne0d divcan2d oddprmp1div4d dvdsmultr2d
@@ -889893,17 +889893,17 @@ $)
   $}
 
   ${
-    $d P a b u v $.  $d ph u v $.
-    liou2npairm1d.1 $e |- ( ph -> P e. NN ) $.
+    $d N a b u v $.  $d ph u v $.
+    liou2npairm1d.1 $e |- ( ph -> N e. NN ) $.
     liou2npairm1d.2 $e |- ( ph -> -. E. a e. NN E. b e. NN
-      ( ( 2 x. P ) = ( a + b ) /\
+      ( ( 2 x. N ) = ( a + b ) /\
         ( lam ` a ) = 1 /\ ( lam ` b ) = 1 ) ) $.
     $( Absence of a positive-positive pair for Liouville's function at twice a
        positive integer excludes a negative-negative pair at that integer.
        Double both summands using the common scaling implication.  (Contributed
        by Zhi Wang, 20-Oct-2026.) $)
     liou2npairm1d $p |- ( ph -> -. E. u e. NN E. v e. NN
-      ( P = ( u + v ) /\
+      ( N = ( u + v ) /\
         ( lam ` u ) = -u 1 /\ ( lam ` v ) = -u 1 ) ) $=
       ( cv caddc co wceq cliou cfv c1 w3a cn wrex c2 cmul cneg 2nn liou2 oveq2i
       a1i neg1mulneg1e1 eqtri lioupairmulimd wb nncnd mulcomd lioupaireq sylibd
@@ -889913,11 +889913,11 @@ $)
   $}
 
   ${
-    $d A a b u v $.  $d P a b u v $.  $d ph u v $.
-    liougbprmdivd.1 $e |- ( ph -> A e. NN ) $.
+    $d N a b u v $.  $d P a b u v $.  $d ph u v $.
+    liougbprmdivd.1 $e |- ( ph -> N e. NN ) $.
     liougbprmdivd.2 $e |- ( ph -> P e. Prime ) $.
-    liougbprmdivd.3 $e |- ( ph -> P || A ) $.
-    liougbprmdivd.4 $e |- ( ph -> ( lam ` A ) = 1 ) $.
+    liougbprmdivd.3 $e |- ( ph -> P || N ) $.
+    liougbprmdivd.4 $e |- ( ph -> ( lam ` N ) = 1 ) $.
     liougbprmdivd.5 $e |- ( ph -> E. u e. NN E. v e. NN
       ( ( 2 x. P ) = ( u + v ) /\
         ( lam ` u ) = 1 /\ ( lam ` v ) = 1 ) ) $.
@@ -889925,15 +889925,15 @@ $)
        prime to a negative-negative pair at twice a positive multiple at which
        Liouville's function is one.  (Contributed by Zhi Wang, 20-Oct-2026.) $)
     liougbprmdivd $p |- ( ph -> E. a e. NN E. b e. NN
-      ( ( 2 x. A ) = ( a + b ) /\
+      ( ( 2 x. N ) = ( a + b ) /\
         ( lam ` a ) = -u 1 /\ ( lam ` b ) = -u 1 ) ) $=
       ( c2 cmul co cv wceq cliou cn wrex cdiv caddc cfv cneg wcel liouprmdivm1d
       c1 w3a simpld liounncn mullidd syl simprd eqtrd lioupairmulimd mpd cprime
-      wb 2cnd prmnn nncnd mulassd nnne0d divcan2d oveq2d lioupaireq mpbid ) AME
-      NOZDEUAOZNOZFPGPUBOZQFPRUCUGUDZQZGPRUCVLQZUHGSTFSTZMDNOZVKQVMVNUHGSTFSTZA
+      wb 2cnd prmnn nncnd mulassd nnne0d divcan2d oveq2d lioupaireq mpbid ) AMD
+      NOZEDUAOZNOZFPGPUBOZQFPRUCUGUDZQZGPRUCVLQZUHGSTFSTZMENOZVKQVMVNUHGSTFSTZA
       VHCPBPUBOQCPRUCUGQBPRUCUGQUHBSTCSTVOLABCUGVLVIVHFGAVISUEZVIRUCZVLQZADEHIJ
-      KUFZUIZAUGVSNOZVSVLAVRWCVSQWBVRVSVIUJUKULAVRVTWAUMUNUOUPAVJVPQVOVQURAVJME
-      VINOZNOVPAMEVIAUSAEAEUQUEESUEIEUTULZVAZAVIWBVAVBAWDDMNADEADHVAWFAEWEVCVDV
+      KUFZUIZAUGVSNOZVSVLAVRWCVSQWBVRVSVIUJUKULAVRVTWAUMUNUOUPAVJVPQVOVQURAVJMD
+      VINOZNOVPAMDVIAUSADADUQUEDSUEIDUTULZVAZAVIWBVAVBAWDEMNAEDAEHVAWFADWEVCVDV
       EUNVLVPVJFGVFULVG $.
   $}
 
@@ -890064,13 +890064,13 @@ $)
   $}
 
   ${
-    $d A a b $.
+    $d N a b $.
     $( If a positive integer has value one under Liouville's function, its
        quadruple is the sum of two copies of its double, at both of which
        Liouville's function is minus one.  (Contributed by Zhi Wang,
        17-Oct-2026.) $)
-    liougb4pos $p |- ( ( A e. NN /\ ( lam ` A ) = 1 ) ->
-      E. a e. NN E. b e. NN ( ( 4 x. A ) = ( a + b ) /\
+    liougb4pos $p |- ( ( N e. NN /\ ( lam ` N ) = 1 ) ->
+      E. a e. NN E. b e. NN ( ( 4 x. N ) = ( a + b ) /\
         ( lam ` a ) = -u 1 /\ ( lam ` b ) = -u 1 ) ) $=
       ( cn wcel cliou cfv c1 wceq wa c2 cneg c4 2nn a1i simpl caddc 2p2e4 cmul
       co eqcomi liou2 simpr oveq2d neg1cn mulridi eqtrdi lioupairmuld ) ADEZAFG
@@ -890743,10 +890743,10 @@ $)
   $}
 
   ${
-    $d P a b $.  $d P x $.  $d R x $.
+    $d P a b $.  $d P x $.  $d Q x $.
     lioumodprmnqrd.1 $e |- ( ph -> P e. ( Prime \ { 2 } ) ) $.
-    lioumodprmnqrd.2 $e |- ( ph -> R e. Prime ) $.
-    lioumodprmnqrd.3 $e |- ( ph -> R < P ) $.
+    lioumodprmnqrd.2 $e |- ( ph -> Q e. Prime ) $.
+    lioumodprmnqrd.3 $e |- ( ph -> Q < P ) $.
     lioumodprmnqrd.4 $e |- ( ph -> -. E. a e. NN E. b e. NN
       ( ( 4 x. P ) = ( a + b ) /\
         ( lam ` a ) = -u 1 /\ ( lam ` b ) = -u 1 ) ) $.
@@ -890756,7 +890756,7 @@ $)
        it.  Combine the smaller prime's value minus one under Liouville's
        function with ~ lioumodlgs1d .  (Contributed by Zhi Wang,
        17-Oct-2026.) $)
-    lioumodprmnqrd $p |- ( ph -> -. ( R /L P ) = 1 ) $=
+    lioumodprmnqrd $p |- ( ph -> -. ( Q /L P ) = 1 ) $=
       ( vx co c1 wceq cn wcel cv cliou cfv adantr clgs cneg wne 1nn mp1i neneqd
       nnneneg wa cz cmo cmpt eqid clt wbr cprime prmnn gausslemma2dlem0a elfzo1
       cfzo syl syl3anbrc lioumodfzod liouprm eqtr2d c2 csn cdif nnzd simpr cmul
@@ -892438,16 +892438,16 @@ $)
         HBVQVRWAAWBIBQOWCBVBTVCVGVDGVEAVNVOJPVMVHLJABWCVIVMVJVKVL $.
     $}
 
-    $d R x $.
-    liouoddprmnqrd.3 $e |- ( ph -> R e. Prime ) $.
-    liouoddprmnqrd.4 $e |- ( ph -> R < ( P / 2 ) ) $.
+    $d Q x $.
+    liouoddprmnqrd.3 $e |- ( ph -> Q e. Prime ) $.
+    liouoddprmnqrd.4 $e |- ( ph -> Q < ( P / 2 ) ) $.
     liouoddprmnqrd.5 $e |- ( ph -> -. E. a e. NN E. b e. NN
       ( ( 2 x. P ) = ( a + b ) /\
         ( lam ` a ) = 1 /\ ( lam ` b ) = 1 ) ) $.
     $( If ` P ` is a prime greater than three and twice ` P ` has no
        positive-positive pair, no prime below half of ` P ` is a quadratic
        residue modulo ` P ` .  (Contributed by Zhi Wang, 20-Oct-2026.) $)
-    liouoddprmnqrd $p |- ( ph -> -. ( R /L P ) = 1 ) $=
+    liouoddprmnqrd $p |- ( ph -> -. ( Q /L P ) = 1 ) $=
       ( vx co c2 clt wbr cliou cfv cneg wcel syl cz cmo cdiv cmin cif cmpt eqid
       cv cprime cn prmnn nnzd c1 cmul nnred crp ltmuldiv2d mpbird liouoddval1d2
       2rp a1i wceq liouprm eqtrd liouoddnqrd ) AKCBKUAKUHBUBLZBMUCLZNOVFPQBVFUD
@@ -892558,15 +892558,15 @@ $)
   $}
 
   ${
-    $d A a b p u v $.  $d p ph u v $.
-    liougb4nnd.1 $e |- ( ph -> A e. NN ) $.
+    $d N a b p u v $.  $d p ph u v $.
+    liougb4nnd.1 $e |- ( ph -> N e. NN ) $.
     $( Every positive multiple of four has a negative-negative pair for
        Liouville's function.  Deduction version of ~ liougb4 .  The proof
        splits according to the two possible values of Liouville's function at
        the positive integer parameter.  (Contributed by Zhi Wang,
        17-Oct-2026.) $)
     liougb4nnd $p |- ( ph -> E. a e. NN E. b e. NN
-      ( ( 4 x. A ) = ( a + b ) /\
+      ( ( 4 x. N ) = ( a + b ) /\
         ( lam ` a ) = -u 1 /\ ( lam ` b ) = -u 1 ) ) $=
       ( vv vu cliou cfv c1 wceq c4 cmul co cv cn wrex wa wcel c3 cneg caddc w3a
       vp cdvds wbr cprime adantr nnzd simpr liounegprmexd cdiv simpl adantl syl
@@ -892577,7 +892577,7 @@ $)
       cpr wo ) ABHIZJUAZKZLBMNZCODOUBNZKCOHIXAKZDOHIXAKZUCDPQCPQZWTJKZAXBRZUDOZ
       BUEUFZXGUDUGXIBUDXIBABPSZXBEUHZUIAXBUJZUKXIXJUGSZXKRZRZLXJBXJULNZMNZMNZXD
       KXEXFUCDPQCPQZXGXQFGXJXRCDXQXJXQXOXJPSXPXOXIXOXKUMUNZXJUPUOZUQZXQXRPSZXRH
-      IJKZXQBXJXIXLXPXMUHZYBXPXKXIXOXKUJUNXIXBXPXNUHURZUSXQYEYFYHUTXQXOLXJMNZGO
+      IJKZXQXJBXIXLXPXMUHZYBXPXKXIXOXKUJUNXIXBXPXNUHURZUSXQYEYFYHUTXQXOLXJMNZGO
       FOUBNZKGOHIXAKZFOHIXAKZUCFPQGPQZYBXOXJVAKZYMXJTKZXJVBVCISZXOYNRZYMVDYJKYK
       YLUCFPQGPQZGFVEYQYIVDKYMYRVTYQYILVAMNVDYQXJVALMXOYNUJVFVHVGXAVDYIGFVIUOVJ
       XOYORZYMJVAVKZYJKYKYLUCFPQGPQZGFVLYSYIYTKYMUUAVTYSYILTMNYTYSXJTLMXOYOUJVF
@@ -892628,15 +892628,15 @@ $)
   $}
 
   ${
-    $d A a b $.
-    liougb4evend.1 $e |- ( ph -> A e. NN ) $.
+    $d N a b $.
+    liougb4evend.1 $e |- ( ph -> N e. NN ) $.
     ${
-      liougb4evend.2 $e |- ( ph -> 2 || A ) $.
+      liougb4evend.2 $e |- ( ph -> 2 || N ) $.
       $( The double of a positive even integer has a negative-negative pair for
          Liouville's function.  Apply ~ liougb4dvds to the double, which is
          divisible by four.  (Contributed by Zhi Wang, 20-Oct-2026.) $)
       liougb4evend $p |- ( ph -> E. a e. NN E. b e. NN
-        ( ( 2 x. A ) = ( a + b ) /\
+        ( ( 2 x. N ) = ( a + b ) /\
           ( lam ` a ) = -u 1 /\ ( lam ` b ) = -u 1 ) ) $=
         ( c2 cmul co cn wcel c4 cdvds wbr cv wceq cliou cfv wrex cz c1 cneg w3a
         caddc 2nn a1i nnmulcld 2t2e4 nnzd wi 2z dvdscmul mp3an13 sylc eqbrtrrid
@@ -892645,39 +892645,39 @@ $)
         UMUNUOURCDUPUQ $.
     $}
 
-    $d A x y $.  $d a x y $.  $d b x y $.  $d ph x y $.
-    liougb3sqd.2 $e |- ( ph -> 3 || A ) $.
-    liougb3sqd.3 $e |- ( ph -> 3 || ( A / 3 ) ) $.
-    liougb3sqd.4 $e |- ( ph -> ( lam ` A ) = 1 ) $.
-    $( If a positive multiple ` A ` of nine has Liouville value one, twice
-       ` A ` has a negative-negative pair.  Dividing by three twice preserves
+    $d N x y $.  $d a x y $.  $d b x y $.  $d ph x y $.
+    liougb3sqd.2 $e |- ( ph -> 3 || N ) $.
+    liougb3sqd.3 $e |- ( ph -> 3 || ( N / 3 ) ) $.
+    liougb3sqd.4 $e |- ( ph -> ( lam ` N ) = 1 ) $.
+    $( If a positive multiple ` N ` of nine has Liouville value one, twice
+       ` N ` has a negative-negative pair.  Dividing by three twice preserves
        the original sign, so scaling the pair in ~ liougb18 by
-       ` ( ( A / 3 ) / 3 ) ` gives the required pair.  (Contributed by Zhi
+       ` ( ( N / 3 ) / 3 ) ` gives the required pair.  (Contributed by Zhi
        Wang, 20-Oct-2026.) $)
     liougb3sqd $p |- ( ph -> E. a e. NN E. b e. NN
-      ( ( 2 x. A ) = ( a + b ) /\
+      ( ( 2 x. N ) = ( a + b ) /\
         ( lam ` a ) = -u 1 /\ ( lam ` b ) = -u 1 ) ) $=
       ( vx vy c1 c3 co cmul cv wceq cliou cfv cn wrex c8 cdc cdiv caddc cneg c2
       liougb18 wcel cprime 3prm liouprmdivm1d simpld simprd liouprmdiv1d oveq2d
       w3a a1i neg1cn mulridi eqtrdi lioupairmulimd mpi wb mul33div2d lioupaireq
       nncnd syl mpbid ) AKUAUBZBLUCMZLUCMZNMZCODOUDMZPCOQRKUEZPZDOQRVNPZUPDSTCS
       TZUFBNMZVMPVOVPUPDSTCSTZAVIIOJOUDMPIOQRVNPJOQRVNPUPJSTISTVQIJUGAJIVNVNVKV
-      ICDAVKSUHZVKQRZKPZAVJLAVJSUHZVJQRVNPZABLELUIUHAUJUQZFHUKZULWEGAWCWDWFUMUN
+      ICDAVKSUHZVKQRZKPZALVJAVJSUHZVJQRVNPZALBELUIUHAUJUQZFHUKZULWEGAWCWDWFUMUN
       ZULAVNWANMVNKNMVNAWAKVNNAVTWBWGUMUOVNURUSUTVAVBAVLVRPVQVSVCABABEVFVDVNVRV
       LCDVEVGVH $.
   $}
 
   ${
-    $d A a b q w z $.  $d ph q w z $.
-    liougb3divd.1 $e |- ( ph -> A e. NN ) $.
-    liougb3divd.2 $e |- ( ph -> -. 2 || A ) $.
-    liougb3divd.3 $e |- ( ph -> ( lam ` A ) = 1 ) $.
-    liougb3divd.4 $e |- ( ph -> 3 || A ) $.
+    $d N a b q w z $.  $d ph q w z $.
+    liougb3divd.1 $e |- ( ph -> N e. NN ) $.
+    liougb3divd.2 $e |- ( ph -> -. 2 || N ) $.
+    liougb3divd.3 $e |- ( ph -> ( lam ` N ) = 1 ) $.
+    liougb3divd.4 $e |- ( ph -> 3 || N ) $.
     $( An odd positive integer divisible by three with value one under
        Liouville's function has a negative-negative pair at its double.
        (Contributed by Zhi Wang, 20-Oct-2026.) $)
     liougb3divd $p |- ( ph -> E. a e. NN E. b e. NN
-      ( ( 2 x. A ) = ( a + b ) /\
+      ( ( 2 x. N ) = ( a + b ) /\
         ( lam ` a ) = -u 1 /\ ( lam ` b ) = -u 1 ) ) $=
       ( vq c3 cdvds wbr c2 cv wceq cliou cfv cn wcel cprime vw vz cdiv co caddc
       cmul c1 cneg wrex wa adantr simpr liougb3sqd wn 3prm liouprmdivm1d simpld
@@ -892686,7 +892686,7 @@ $)
       cz eldifpr liougbprm2 rspec liougbprmdivd rexlimddv pm2.61dan ) AJBJUCUDZ
       KLZMBUFUDCNDNUEUDOCNPQUGUHZODNPQWIOURDRUICRUIZAWHUJBCDABRSZWHEUKAJBKLZWHH
       UKAWHULABPQUGOZWHGUKUMAWHUNZUJZINWGKLZWJITAWPITUIWNAWGIAWGAWGRSZWGPQWIOZA
-      BJEJTSAUOUSHGUPZUQUTZAWQWRWSVAVBUKWOINTSZWPUJZUJZUAUBBINCDAWKWNXBEVCZWOXA
+      JBEJTSAUOUSHGUPZUQUTZAWQWRWSVAVBUKWOINTSZWPUJZUJZUAUBINBCDAWKWNXBEVCZWOXA
       WPVDZXCINWGBXCXAINVTSXEINVEVFAWGVTSWNXBWTVCXCBXDUTWOXAWPVGZAWGBKLZWNXBAWL
       JVHVIXGHVJJBVKVLVCVMZAWMWNXBGVCXCINTMJVNVOZSZMINUFUDUBNZUANZUEUDOXKPQUGOX
       LPQUGOURUARUIUBRUIZXCXAINMVIZINJVIZXJXEXCINBKLMBKLUNZXNXHAXPWNXBFVCINMBKV
@@ -892694,51 +892694,51 @@ $)
   $}
 
   ${
-    $d A a b $.  $d P a b $.
-    liougb2prmdivd.1 $e |- ( ph -> A e. NN ) $.
-    liougb2prmdivd.2 $e |- ( ph -> ( lam ` A ) = 1 ) $.
+    $d N a b $.  $d P a b $.
+    liougb2prmdivd.1 $e |- ( ph -> N e. NN ) $.
+    liougb2prmdivd.2 $e |- ( ph -> ( lam ` N ) = 1 ) $.
     liougb2prmdivd.3 $e |- ( ph -> P e. Prime ) $.
-    liougb2prmdivd.4 $e |- ( ph -> P || A ) $.
-    $d A w z $.  $d P w z $.  $d a w z $.  $d b w z $.  $d ph w z $.
-    $( If a positive integer ` A ` has Liouville value one and a prime divisor
-       ` P ` , then twice ` A ` is a sum of two positive integers with
-       Liouville value minus one.  For even ` A ` apply ~ liougb4evend .  For
-       odd ` A ` the prime divisor is at least three.  If ` P = 3 ` , apply
+    liougb2prmdivd.4 $e |- ( ph -> P || N ) $.
+    $d N w z $.  $d P w z $.  $d a w z $.  $d b w z $.  $d ph w z $.
+    $( If a positive integer ` N ` has Liouville value one and a prime divisor
+       ` P ` , then twice ` N ` is a sum of two positive integers with
+       Liouville value minus one.  For even ` N ` apply ~ liougb4evend .  For
+       odd ` N ` the prime divisor is at least three.  If ` P = 3 ` , apply
        ~ liougb3divd .  If ` 3 < P ` , ~ liougbprmd gives two summands of
        Liouville value one at twice ` P ` , and ~ liougbprmdivd transfers that
-       pair to twice ` A ` .  (Contributed by Zhi Wang, 20-Oct-2026.) $)
+       pair to twice ` N ` .  (Contributed by Zhi Wang, 20-Oct-2026.) $)
     liougb2prmdivd $p |- ( ph -> E. a e. NN E. b e. NN
-      ( ( 2 x. A ) = ( a + b ) /\
+      ( ( 2 x. N ) = ( a + b ) /\
         ( lam ` a ) = -u 1 /\ ( lam ` b ) = -u 1 ) ) $=
       ( c2 cdvds wbr c3 c1 cfv wcel cv wceq wa adantr vw vz caddc co cmul cliou
       cuz cneg w3a cn wrex simpr liougb4evend cprime eluzp1l sylancr liougbprmd
       cz clt 3z liougbprmdivd wn simprl csn cdif wo syl2an2r eldifsnd oddprmge3
-      wne nbrne2 uzp1 3syl simprr olcnd breq1dd liougb3divd pm2.61ddan ) AJBKLZ
-      CMNUCUDUGOPZJBUEUDDQEQUCUDRDQUFONUHZREQUFOWARUIEUJUKDUJUKAVSSBDEABUJPZVSF
-      TAVSULUMAVTSZUAUBBCDEAWBVTFTACUNPZVTHTZACBKLZVTITABUFONRZVTGTWCCUBUAWEWCM
-      URPVTMCUSLUTAVTULMCUOUPUQVAAVSVBZVTVBZSZSZBDEAWBWJFTAWHWIVCZAWGWJGTWKCMBK
-      WKCMRZVTWKCUNJVDVEPCMUGOPWMVTVFWKCUNJAWDWJHTAWFWJWHCJVJIWLCJBKVKVGVHCVIMC
+      wne nbrne2 uzp1 3syl simprr olcnd breq1dd liougb3divd pm2.61ddan ) AJCKLZ
+      BMNUCUDUGOPZJCUEUDDQEQUCUDRDQUFONUHZREQUFOWARUIEUJUKDUJUKAVSSCDEACUJPZVSF
+      TAVSULUMAVTSZUAUBBCDEAWBVTFTABUNPZVTHTZABCKLZVTITACUFONRZVTGTWCBUBUAWEWCM
+      URPVTMBUSLUTAVTULMBUOUPUQVAAVSVBZVTVBZSZSZCDEAWBWJFTAWHWIVCZAWGWJGTWKBMCK
+      WKBMRZVTWKBUNJVDVEPBMUGOPWMVTVFWKBUNJAWDWJHTAWFWJWHBJVJIWLBJCKVKVGVHBVIMB
       VLVMAWHWIVNVOAWFWJITVPVQVR $.
   $}
 
   ${
-    $d A p $.  $d a p $.  $d b p $.  $d p ph $.  $d A a b $.
-    liougb2nnd.1 $e |- ( ph -> A e. NN ) $.
-    liougb2nnd.2 $e |- ( ph -> 1 < A ) $.
-    $( The double of every positive integer ` A ` greater than one is a sum of
+    $d N p $.  $d a p $.  $d b p $.  $d p ph $.  $d N a b $.
+    liougb2nnd.1 $e |- ( ph -> N e. NN ) $.
+    liougb2nnd.2 $e |- ( ph -> 1 < N ) $.
+    $( The double of every positive integer ` N ` greater than one is a sum of
        two positive integers at which Liouville's function is minus one.  If
-       the value at ` A ` is minus one, take ` A ` as both summands.  Otherwise
-       its value is one by ~ liounncl .  Choose a prime divisor of ` A ` by
+       the value at ` N ` is minus one, take ` N ` as both summands.  Otherwise
+       its value is one by ~ liounncl .  Choose a prime divisor of ` N ` by
        ~ exprmfctd and apply ~ liougb2prmdivd .  (Contributed by Zhi Wang,
        20-Oct-2026.) $)
     liougb2nnd $p |- ( ph -> E. a e. NN E. b e. NN
-      ( ( 2 x. A ) = ( a + b ) /\
+      ( ( 2 x. N ) = ( a + b ) /\
         ( lam ` a ) = -u 1 /\ ( lam ` b ) = -u 1 ) ) $=
       ( vp cliou cfv c1 wceq co cv cn wrex wa wcel adantr simpr cprime c2 caddc
       cneg cmul w3a nncnd 2timesd lioupairexd cdvds wbr exprmfctd simprl simprr
       liougb2prmdivd rexlimddv cpr wo liounncl elpri 3syl mpjaodan ) ABHIZJUCZK
       ZUABUDLZCMDMUBLKCMHIVCKDMHIVCKUEDNOCNOZVBJKZAVDPZBBVCVECDABNQZVDERZVJVHBV
-      HBVJUFUGAVDSZVKUHAVGPZGMBUIUJZVFGTAVMGTOVGABGEFUKRVLGMTQZVMPZPBGMCDVLVIVO
+      HBVJUFUGAVDSZVKUHAVGPZGMBUIUJZVFGTAVMGTOVGABGEFUKRVLGMTQZVMPZPGMBCDVLVIVO
       AVIVGERRVLVGVOAVGSRVLVNVMULVLVNVMUMUNUOAVIVBVCJUPQVDVGUQEBURVBVCJUSUTVA
       $.
   $}
