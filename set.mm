@@ -887927,7 +887927,7 @@ $)
   $}
 
   ${
-    $d N j k $.  $d P j k $.
+    $d N j k $.  $d N j m $.  $d N j n $.  $d P j k $.  $d P j n $.
     $( The positive divisors of ` N ` not divisible by a prime divisor ` P `
        are unchanged when ` N ` is divided by ` P ` .  (Contributed by Zhi
        Wang, 5-Nov-2026.) $)
@@ -887946,10 +887946,7 @@ $)
       THWBVAXBXCVQXFWFVSVQVPXFWLVQWMAVBVCWKVPXFUPWQWRWNADVDSUSRZBIAWAVESVFWHXEW
       MXFWBWJVAXBXCXGBIAWAVGSVHVIVJVNWDVSVRBCJBICIDFVKVLWEVSWBBCJBICIWAFVKVLVM
       $.
-  $}
 
-  ${
-    $d N m t $.  $d N n t $.  $d P n t $.
     $( If a prime ` P ` divides ` N ` , then ` N ` has a positive integer
        square root if and only if its quotient by the square of ` P ` has one.
        For zero or negative ` N ` , neither has such a root.  (Contributed by
@@ -887957,7 +887954,7 @@ $)
     nnsqprmdivb $p |- ( ( P e. Prime /\ P || N ) ->
       ( E. m e. NN N = ( m ^ 2 ) <->
         E. n e. NN ( ( N / P ) / P ) = ( n ^ 2 ) ) ) $=
-      ( vt cv c2 cexp co wceq cn wrex wcel cdvds wa cdiv ad2antrr syl2anc nncnd
+      ( vj cv c2 cexp co wceq cn wrex wcel cdvds wa cdiv ad2antrr syl2anc nncnd
       cmul cprime wbr oveq1 eqeq2d cbvrexvw simpr breqtrd cz wb simpl prmdvdssq
       simplr nnzd mpbird prmnn syl nndivdvds oveq1d dvdszrcl simprd zcnd nnne0d
       divdiv1d sqvald oveq2d eqtr4d sqdivd 3eqtr4d rspceeqv rexlimdva2 nnmulcld
@@ -888125,7 +888122,7 @@ $)
   cbom $a class Omega $.
 
   ${
-    $d p q x $.
+    $d A p q x $.
     $( Define the signed prime Omega function on nonzero rational numbers by
        summing the nonzero prime valuations ` pCnt ` defined in ~ df-pc .  The
        support is finite by ~ pcqfi .  For the equivalent sum over all primes,
@@ -888271,17 +888268,13 @@ $)
        (Contributed by Zhi Wang, 17-Oct-2026.) $)
     df-bom $a |- Omega = ( x e. ( QQ \ { 0 } ) |->
       sum_ p e. { q e. Prime | ( q pCnt x ) =/= 0 } ( p pCnt x ) ) $.
-  $}
 
-  ${
-    $d p q x $.
     $( Signed prime Omega is single-valued and has the nonzero rationals as its
        domain.  (Contributed by Zhi Wang, 17-Oct-2026.) $)
     bomfn $p |- Omega Fn ( QQ \ { 0 } ) $=
       ( vx vq vp cq cc0 csn cdif cv cpc wne cprime crab csu sumex df-bom fnmpti
       co cbom ) ADEFGBHAHIQEJBKLZCHAHIQZCMRSTCNABCOP $.
 
-    $d A p q x $.
     $( Evaluate the signed prime Omega function as a finite sum over its
        nonzero valuations.  See ~ bomval2 for the sum over all primes.
        (Contributed by Zhi Wang, 17-Oct-2026.) $)
@@ -888373,7 +888366,7 @@ $)
   $}
 
   ${
-    $d p q x $.
+    $d A p q $.  $d B p q $.  $d N p q $.  $d P p q $.  $d p q x $.
     $( The signed prime Omega function maps nonzero rationals to integers.
        (Contributed by Zhi Wang, 27-Oct-2026.) $)
     bomf $p |- Omega : ( QQ \ { 0 } ) --> ZZ $=
@@ -888381,10 +888374,7 @@ $)
       co pcqfi wa elrabi eldifsn biimpi pcqcl syl2anr fsumzcl fmpti ) ADEFGZHBI
       AIJREKZBLMZCIAIJRZCNOABCPAIUHQZUJUKCAIBSCIUJQCILQAIDQAIEKTZUKHQULUIBCILUA
       ULUMAIDEUBUCCIAIUDUEUFUG $.
-  $}
 
-  ${
-    $d P p q $.
     $( The prime Omega function has value one at every prime.  (Contributed by
        Zhi Wang, 17-Oct-2026.) $)
     bomprm $p |- ( P e. Prime -> ( Omega ` P ) = 1 ) $=
@@ -888396,7 +888386,6 @@ $)
       MDECMUIUNGEVKVRVTUJVKCMUKVKULZACMUMUOUPCDAUQSVFURVKVMUSEVQVMRVKVMVKAAWAAP
       UTVAVPVMBADBMAAHVBVCTSVKVNAAHVKAVKAAPVDVEVGVKJOEVOJRVKVHJAVITVJ $.
 
-    $d N p q $.
     $( At every positive integer, the prime Omega function has a nonnegative
        integer value.  (Contributed by Zhi Wang, 17-Oct-2026.) $)
     bomnncl $p |- ( N e. NN -> ( Omega ` N ) e. NN0 ) $=
@@ -888404,10 +888393,7 @@ $)
       cz csn wceq nnznz bomzval prmdvdsfi elrabi sylan ancoms fsumnn0cl eqeltrd
       syl pccl ) ADEZAFGZBHAIJZBKLZCHAMNZCOZPULASQTREUMUQUAAUBABCUCUJULUOUPCABU
       DCHUOEZULUPPEZURCHKEULUSUNBCHKUECHAUKUFUGUHUI $.
-  $}
 
-  ${
-    $d A p q $.  $d B p q $.
     $( Complete additivity of the signed prime Omega function on nonzero
        rationals.  Derived by summing ~ pcqmul over the union of the finite
        valuation supports, using ~ fsumadd .  (Contributed by Zhi Wang,
@@ -888659,11 +888645,11 @@ $)
     VFVMBVAVBPVDQ $.
 
   ${
-    $d N p $.
+    $d N x $.  $d x y z $.
     $( The prime Omega function of a positive integer is one exactly at the
        primes.  (Contributed by Zhi Wang, 27-Oct-2026.) $)
     bomeq1 $p |- ( N e. NN -> ( ( Omega ` N ) = 1 <-> N e. Prime ) ) $=
-      ( vp cn wcel cbom cfv c1 wceq cprime wa cv cdvds wbr simpl cc0 0lt1 simpr
+      ( vx cn wcel cbom cfv c1 wceq cprime wa cv cdvds wbr simpl cc0 0lt1 simpr
       clt adantr bomprm breqtrrid wb bompos mpbid exprmfctd wn ltnri breqan12rd
       1re mtbiri wne wi simprl prmnn syl simprr bomdvdslt syl21anc necon1bd mpd
       expr eqeltrrd rexlimddv ex impbid1 ) ACDZAEFZGHZAIDZVFVHVIVFVHJZBKALMZVIB
@@ -888671,10 +888657,7 @@ $)
       AIVRBKEFZVGRMZUFBKAHVRVTGGRMGUIUGVQVJVSGVGGRVPVSGHVKBKTSVOUHUJVRVTBKAVRBK
       CDZVFVKBKAUKZVTULVRVPWAVJVPVKUMZBKUNUOVJVFVQVLSVJVPVKUPWAVFJVKWBVTBKAUQVA
       URUSUTWCVBVCVDATVE $.
-  $}
 
-  ${
-    $d N x $.  $d x y z $.
     $( A positive integer is at least two raised to its prime Omega value.
        (Contributed by Zhi Wang, 27-Oct-2026.) $)
     bomexp2le $p |- ( N e. NN -> ( 2 ^ ( Omega ` N ) ) <_ N ) $=
@@ -888705,7 +888688,7 @@ $)
     IUJUK $.
 
   ${
-    $d F k u v y z $.  $d F k x y z $.  $d J k x y z $.
+    $d F a b t x y z $.  $d F k u v y z $.  $d F p t x y z $.  $d J k x y z $.
     $( The signed prime Omega function maps finite products of nonzero
        rationals to sums.  (Contributed by Zhi Wang, 27-Oct-2026.) $)
     bomprod $p |- ( ( J e. Fin /\ F : J --> ( QQ \ { 0 } ) ) ->
@@ -888738,10 +888721,7 @@ $)
       TIUWGXDUMXAWEUSXBUWBYOUUSXEXFUURUUKYPUUTVBUUQYNYQYTUUPYRXGUVPXHXIXJUUREJF
       JYFUUTAVDUVFAUUTVGUVGUVHUVIUVJYDYFTIUVQYDYFYCXKYBOXNXLXOXPUWAYBUUSOUVRUIU
       URUVSUUTTIUWBUVSUUTYCXKUUSOXNXLXOXPXMXQXRXSCYCBUEYDACCYCAJBXTYAXH $.
-  $}
 
-  ${
-    $d F a b t x y z $.  $d F p t x y z $.
     $( Characterize the signed prime Omega function among complex-valued
        functions on the nonzero rationals by complete additivity and the value
        one on primes.  Prime factorization determines the values on positive
@@ -890022,7 +890002,7 @@ $)
   $}
 
   ${
-    $d a b $.
+    $d K a b $.  $d N a b $.
     $( The decomposition of four as two plus two gives a base instance of
        ~ liougb4 .  (Contributed by Zhi Wang, 17-Oct-2026.) $)
     liougb4base $p |- E. a e. NN E. b e. NN
@@ -890032,7 +890012,6 @@ $)
       wcel eqcomi liou2 lioupairlem1 mptru ) CADBDEFGADHIJKGBDHIJKGLBMNAMNOPPJK
       CABPMTOQRZUECPPEFZGOUFCSUARPHIJKGOUBRZUGUCUD $.
 
-    $d K a b $.
     $( Every positive multiple of eight is a sum of two positive integers at
        which Liouville's function is negative.  (Contributed by Zhi Wang,
        17-Oct-2026.) $)
@@ -890062,10 +890041,7 @@ $)
       IVMVOVKUIUJRPFGHIVMUNRZVPUKVGVLOZSTVIVIAVKBCVGVLQVQVIVHJKVIHJKVIVQVHHVIJV
       GVLUDUEVIUFUOUHSDEVQUPRTDEVQUQRVKSTMKZIVQVRVKURUJRSFGVIIVQUSRTFGVIIVQUTRU
       KVGVHVIHVAEVJVLVBAVCVHVIHVEVFVD $.
-  $}
 
-  ${
-    $d a b $.
     $( A decomposition of eight into two positive integers with negative values
        of Liouville's function.  (Contributed by Zhi Wang, 17-Oct-2026.) $)
     liougb8 $p |- E. a e. NN E. b e. NN
@@ -890122,7 +890098,6 @@ $)
       UBBPQAPQUCUSURRNOUTABURUDRPFUSSTUTURRIJZKUSVAUTCDGURRUEUFUGURUMRDGSUHUIUJ
       UKULTURUNRLMNOKUSUOTUPUQ $.
 
-    $d N a b $.
     $( If a positive integer has value one under Liouville's function, its
        quadruple is the sum of two copies of its double, at both of which
        Liouville's function is minus one.  (Contributed by Zhi Wang,
