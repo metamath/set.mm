@@ -887807,18 +887807,19 @@ $)
 
   ${
     $d D d $.  $d K d k $.  $d N d k $.  $d P d k $.  $d Q d k $.
-    rex2mod23d.1 $e |- ( ph -> K e. NN ) $.
-    rex2mod23d.2 $e |- ( ph -> D e. ZZ ) $.
-    rex2mod23d.3 $e |- ( ph ->
+    mod23exdlem1.1 $e |- ( ph -> K e. NN ) $.
+    mod23exdlem1.2 $e |- ( ph -> D e. ZZ ) $.
+    mod23exdlem1.3 $e |- ( ph ->
       ( ( K < Q /\ ( abs ` D ) e. NN /\ ( abs ` D ) < N ) /\
         ( ( ( ( 2 x. K ) x. N ) mod P ) = ( D mod P ) \/
           ( ( ( 3 x. K ) x. N ) mod P ) = ( ( 2 x. D ) mod P ) ) ) ) $.
-    $( An explicit pair satisfying the displayed bounds and either of the two
-       congruences supplies a positive integer witness below ` Q ` and a
-       nonzero integer witness of absolute value below ` N ` .  Existential
-       introduction for the bounded congruences in ~ mod23exd .  (Contributed
-       by Zhi Wang, 20-Oct-2026.) $)
-    rex2mod23d $p |- ( ph -> E. k e. NN E. d e. ZZ
+    $( Lemma for ~ mod23exdlem2 and ~ mod23exdlem3 .  An explicit pair
+       satisfying the displayed bounds and either of the two congruences
+       supplies a positive integer witness below ` Q ` and a nonzero integer
+       witness of absolute value below ` N ` .  Existential introduction for
+       the bounded congruences in ~ mod23exd .  (Contributed by Zhi Wang,
+       20-Oct-2026.) $)
+    mod23exdlem1 $p |- ( ph -> E. k e. NN E. d e. ZZ
       ( ( k < Q /\ ( abs ` d ) e. NN /\ ( abs ` d ) < N ) /\
         ( ( ( ( 2 x. k ) x. N ) mod P ) = ( d mod P ) \/
           ( ( ( 3 x. k ) x. N ) mod P ) = ( ( 2 x. d ) mod P ) ) ) ) $=
@@ -887835,17 +887836,17 @@ $)
 
   ${
     $d N d k $.  $d P d k $.  $d Q d k $.
-    mod23exdlem1.1 $e |- ( ph -> P e. NN ) $.
-    mod23exdlem1.2 $e |- ( ph -> N e. NN ) $.
-    mod23exdlem1.3 $e |- ( ph -> Q e. NN ) $.
-    mod23exdlem1.4 $e |- ( ph -> -. N || P ) $.
-    mod23exdlem1.5 $e |- ( ph -> ( 2 x. N ) < P ) $.
-    mod23exdlem1.6 $e |- ( ph -> P < ( ( ( 2 x. Q ) - 1 ) x. N ) ) $.
+    mod23exdlem2.1 $e |- ( ph -> P e. NN ) $.
+    mod23exdlem2.2 $e |- ( ph -> N e. NN ) $.
+    mod23exdlem2.3 $e |- ( ph -> Q e. NN ) $.
+    mod23exdlem2.4 $e |- ( ph -> -. N || P ) $.
+    mod23exdlem2.5 $e |- ( ph -> ( 2 x. N ) < P ) $.
+    mod23exdlem2.6 $e |- ( ph -> P < ( ( ( 2 x. Q ) - 1 ) x. N ) ) $.
     $( Lemma for ~ mod23exd .  When ` P ` lies strictly between ` ( 2 x. N ) `
        and ` ( ( ( 2 x. Q ) - 1 ) x. N ) ` and is not divisible by ` N ` , an
        adjacent even multiple of ` N ` supplies the bounded signed congruence
        witnesses.  (Contributed by Zhi Wang, 20-Oct-2026.) $)
-    mod23exdlem1 $p |- ( ph -> E. k e. NN E. d e. ZZ
+    mod23exdlem2 $p |- ( ph -> E. k e. NN E. d e. ZZ
       ( ( k < Q /\ ( abs ` d ) e. NN /\ ( abs ` d ) < N ) /\
         ( ( ( ( 2 x. k ) x. N ) mod P ) = ( d mod P ) \/
           ( ( ( 3 x. k ) x. N ) mod P ) = ( ( 2 x. d ) mod P ) ) ) ) $=
@@ -887853,20 +887854,20 @@ $)
       wceq wo wa cz wrex cneg cle c1 cmin 2nn nnrpd a1i nnmulcld nnred resubcld
       1red fldivbndd simp1d cfzo fzossnn nnzd zmodfzo1d sselid cr modlt syl2anc
       crp caddc flpmodeq eqcomd simp3d simpr mod2mulnegd simpld simp2d 3jca jca
-      simprd orcd rex2mod23d wn mod2mulsubd pm2.61dan ) AMBEUANUBUCZUDOZDUECUFO
-      FUEUGUCZPQWOEUFOUHMDUERNERNBSNFUEBSNUJUIDUERNERNBSNMFUERNBSNUJUKULFUMUNDP
-      UNAWNULZBESNZUOZBCDWMMUANZEFWPWSPQZWSCUFOZWPWTXAULZWRUMQZWRUGUCZPQZXDEUFO
-      ZUHZMWSRNERNBSNWRBSNUJZWPBCWQWMEAEPQWNHTACPQWNITAWMPQZWNAXIMWMUPOZWMMCRNZ
-      UQURNZUFOZABEXLMUSAEHUTZAXKUQAXKAMCMPQAUSVAIVBVCAVEVDKLVFZVGZTAWQPQWNAUQE
-      VHNPWQEVIABEABGVJHJVKVLZTAWQEUFOZWNABVMQEVPQXRABGVCZXNBEVNVOZTABWMERNWQVQ
-      NZUJWNAYABABVMQEVPQYABUJXSXNBEVRVOVSZTAXMWNAXIXJXMXOVTZTAWNWAWBZVGZWCWPXC
-      XEXFWPXBXGXHYDWDZVGWPXAXEXFUHXHUIWSRNERNBSNMWRRNBSNUJZUKWPXAXEXFWPWTXAYEW
-      GWPXCXEXFYFWDWPXCXEXFYFVTWEWPXHYGWPXBXGXHYDVTWHWFWIAWNWJZULZEWQURNZBCDWMU
-      QVQNMUANZEFYIYKPQZYKCUFOZYIYLYMULZYJUMQZYJUGUCZPQZYPEUFOZUHZMYKRNERNBSNYJ
-      BSNUJZYIBCWQWMEAEPQYHHTACPQYHITAXIYHXPTAWQPQYHXQTAXRYHXTTABYAUJYHYBTAXMYH
-      YCTAYHWAWKZVGZWCYIYOYQYRYIYNYSYTUUAWDZVGYIYMYQYRUHYTUIYKRNERNBSNMYJRNBSNU
-      JZUKYIYMYQYRYIYLYMUUBWGYIYOYQYRUUCWDYIYOYQYRUUCVTWEYIYTUUDYIYNYSYTUUAVTWH
-      WFWIWL $.
+      simprd orcd mod23exdlem1 wn mod2mulsubd pm2.61dan ) AMBEUANUBUCZUDOZDUECU
+      FOFUEUGUCZPQWOEUFOUHMDUERNERNBSNFUEBSNUJUIDUERNERNBSNMFUERNBSNUJUKULFUMUN
+      DPUNAWNULZBESNZUOZBCDWMMUANZEFWPWSPQZWSCUFOZWPWTXAULZWRUMQZWRUGUCZPQZXDEU
+      FOZUHZMWSRNERNBSNWRBSNUJZWPBCWQWMEAEPQWNHTACPQWNITAWMPQZWNAXIMWMUPOZWMMCR
+      NZUQURNZUFOZABEXLMUSAEHUTZAXKUQAXKAMCMPQAUSVAIVBVCAVEVDKLVFZVGZTAWQPQWNAU
+      QEVHNPWQEVIABEABGVJHJVKVLZTAWQEUFOZWNABVMQEVPQXRABGVCZXNBEVNVOZTABWMERNWQ
+      VQNZUJWNAYABABVMQEVPQYABUJXSXNBEVRVOVSZTAXMWNAXIXJXMXOVTZTAWNWAWBZVGZWCWP
+      XCXEXFWPXBXGXHYDWDZVGWPXAXEXFUHXHUIWSRNERNBSNMWRRNBSNUJZUKWPXAXEXFWPWTXAY
+      EWGWPXCXEXFYFWDWPXCXEXFYFVTWEWPXHYGWPXBXGXHYDVTWHWFWIAWNWJZULZEWQURNZBCDW
+      MUQVQNMUANZEFYIYKPQZYKCUFOZYIYLYMULZYJUMQZYJUGUCZPQZYPEUFOZUHZMYKRNERNBSN
+      YJBSNUJZYIBCWQWMEAEPQYHHTACPQYHITAXIYHXPTAWQPQYHXQTAXRYHXTTABYAUJYHYBTAXM
+      YHYCTAYHWAWKZVGZWCYIYOYQYRYIYNYSYTUUAWDZVGYIYMYQYRUHYTUIYKRNERNBSNMYJRNBS
+      NUJZUKYIYMYQYRYIYLYMUUBWGYIYOYQYRUUCWDYIYOYQYRUUCVTWEYIYTUUDYIYNYSYTUUAVT
+      WHWFWIWL $.
   $}
 
   ${
@@ -887880,7 +887881,7 @@ $)
     mod23exd.7 $e |- ( ph -> P < ( ( 2 x. Q ) x. N ) ) $.
     mod23exd.8 $e |- ( ph -> -. 3 || Q ) $.
     ${
-      mod23exdlem2.9 $e |- ( ph -> ( ( ( 2 x. Q ) - 1 ) x. N ) < P ) $.
+      mod23exdlem3.9 $e |- ( ph -> ( ( ( 2 x. Q ) - 1 ) x. N ) < P ) $.
       $( Lemma for ~ mod23exd .  For odd positive integers ` N ` and ` P ` and
          a positive integer ` Q ` greater than one and not divisible by three,
          if ` P ` lies strictly between ` ( ( ( 2 x. Q ) - 1 ) x. N ) ` and
@@ -887889,7 +887890,7 @@ $)
          two displayed congruences.  The proof uses the odd coefficients
          adjacent to twice ` Q ` and the halved remainders in
          ~ halfsubmulbndd .  (Contributed by Zhi Wang, 20-Oct-2026.) $)
-      mod23exdlem2 $p |- ( ph -> E. k e. NN E. d e. ZZ
+      mod23exdlem3 $p |- ( ph -> E. k e. NN E. d e. ZZ
         ( ( k < Q /\ ( abs ` d ) e. NN /\ ( abs ` d ) < N ) /\
           ( ( ( ( 2 x. k ) x. N ) mod P ) = ( d mod P ) \/
             ( ( ( 3 x. k ) x. N ) mod P ) = ( ( 2 x. d ) mod P ) ) ) ) $=
@@ -887897,28 +887898,28 @@ $)
         cz wrex cmin cdiv nn2p1m1d simprd simpld adantr 3nn a1i nnzd mod3dblp1d
         nnred nndivmulbndd simp1d halfsubmulbndd simp2d cn0 nnnn0d nn0absid syl
         simpr eqeltrd eqbrtrd 3jca simp3d oveq1d crp nnmulcld nnrpd modeqmodmin
-        cr syl2anc eqtr4d olcd jca rex2mod23d cneg mod3dblm1d nnnegabsbndd 2cnd
-        eqtrd nncnd mulneg2d negeqd negsubdi2d 3eqtrrd mod3ndvdsd mpjaodan ) AC
-        UAPQZUBRZDUCZCUDUEFUCZUFUGZUHSXGEUDUEUIUJXETQETQBPQXFBPQRUAXETQETQBPQUJ
-        XFTQBPQRUKULFUNUODUHUOXCUJRZAXDULZUJCTQZUBUMQZETQZBUPQZUJUQQZBCDXKUAUQQ
-        ZEFXIXOUHSZXOCUDUEZUAXOTQZXKRZXIXKUACAXKUHSZXDAXTXKUACTQZUDUEZAXJUBUPQZ
-        UHSZYCYAUDUEZULZXTYBULZACGJURZUSZUTZVAUAUHSZXIVBVCXICACUHSXDGVAZVFXICXI
-        CYLVDAXDVOVEAYBXDAXTYBYIUSVAVGZVHXIXNAXNUHSZXDAYNXNEUDUEZUJXNTQZXMRZAYN
-        YOYQUIZBYCETQZUPQZUJUQQZUHSZUUAEUDUEZUJUUATQZYTRZUIZABCEGHIKLOMVIZUTZVH
-        ZVAVDXIXQXNUFUGZUHSZUUJEUDUEZUIUJXOTQETQBPQXNBPQRZXRETQZBPQZYPBPQZRZUKX
-        IXQUUKUULXIXPXQXSYMVJAUUKXDAUUJXNUHAXNVKSUUJXNRAXNUUIVLXNVMVNZUUIVPVAAU
-        ULXDAUUJXNEUDUURAYNYOYQUUHVJVQVAVRXIUUQUUMXIUUOXLBPQZUUPXIUUNXLBPXIXRXK
-        ETXIXPXQXSYMVSVTVTAUUSUUPRXDAUUSXMBPQZUUPAXLWESBWASZUUSUUTRAXLAXKEYJHWB
-        VFABIWCZXLBWDWFAYPXMBPAYNYOYQUUHVSVTWGVAWOWHWIWJAXHULZUUAWKZBCDYCUAUQQZ
-        EFUVCUVEUHSZUVECUDUEZUAUVETQZYCRZUVCYCUACAYDXHAYDYEAYFYGYHUTZUTZVAYKUVC
-        VBVCACWESXHACGVFVAUVCCACUNSXHACGVDZVAAXHVOWLAYEXHAYDYEUVJUSVAVGZVHAUVDU
-        NSZXHAUVNUVDUFUGZUHSZUVOEUDUEZAUUAEAUUBUUCUUEAYRUUFUUGUSZVHZAUUBUUCUUEU
-        VRVJWMZVHVAUVCUVGUVPUVQUIUJUVETQETQBPQUVDBPQRZUVHETQZBPQZUJUVDTQZBPQZRZ
-        UKUVCUVGUVPUVQUVCUVFUVGUVIUVMVJAUVPXHAUVNUVPUVQUVTVJVAAUVQXHAUVNUVPUVQU
-        VTVSVAVRUVCUWFUWAUVCUWCYSBPQZUWEUVCUWBYSBPUVCUVHYCETUVCUVFUVGUVIUVMVSVT
-        VTAUWGUWERXHAUWGYSBUPQZBPQZUWEAYSWESUVAUWGUWIRAYSAYCEUVKHWBZVFUVBYSBWDW
-        FAUWHUWDBPAUWDUUDWKYTWKUWHAUJUUAAWNAUUAUVSWPWQAUUDYTAUUBUUCUUEUVRVSWRAB
-        YSABIWPAYSUWJWPWSWTVTWOVAWOWHWIWJACUVLNXAXB $.
+        syl2anc eqtr4d eqtrd olcd jca mod23exdlem1 cneg mod3dblm1d nnnegabsbndd
+        cr 2cnd nncnd mulneg2d negeqd negsubdi2d 3eqtrrd mod3ndvdsd mpjaodan )
+        ACUAPQZUBRZDUCZCUDUEFUCZUFUGZUHSXGEUDUEUIUJXETQETQBPQXFBPQRUAXETQETQBPQ
+        UJXFTQBPQRUKULFUNUODUHUOXCUJRZAXDULZUJCTQZUBUMQZETQZBUPQZUJUQQZBCDXKUAU
+        QQZEFXIXOUHSZXOCUDUEZUAXOTQZXKRZXIXKUACAXKUHSZXDAXTXKUACTQZUDUEZAXJUBUP
+        QZUHSZYCYAUDUEZULZXTYBULZACGJURZUSZUTZVAUAUHSZXIVBVCXICACUHSXDGVAZVFXIC
+        XICYLVDAXDVOVEAYBXDAXTYBYIUSVAVGZVHXIXNAXNUHSZXDAYNXNEUDUEZUJXNTQZXMRZA
+        YNYOYQUIZBYCETQZUPQZUJUQQZUHSZUUAEUDUEZUJUUATQZYTRZUIZABCEGHIKLOMVIZUTZ
+        VHZVAVDXIXQXNUFUGZUHSZUUJEUDUEZUIUJXOTQETQBPQXNBPQRZXRETQZBPQZYPBPQZRZU
+        KXIXQUUKUULXIXPXQXSYMVJAUUKXDAUUJXNUHAXNVKSUUJXNRAXNUUIVLXNVMVNZUUIVPVA
+        AUULXDAUUJXNEUDUURAYNYOYQUUHVJVQVAVRXIUUQUUMXIUUOXLBPQZUUPXIUUNXLBPXIXR
+        XKETXIXPXQXSYMVSVTVTAUUSUUPRXDAUUSXMBPQZUUPAXLWNSBWASZUUSUUTRAXLAXKEYJH
+        WBVFABIWCZXLBWDWEAYPXMBPAYNYOYQUUHVSVTWFVAWGWHWIWJAXHULZUUAWKZBCDYCUAUQ
+        QZEFUVCUVEUHSZUVECUDUEZUAUVETQZYCRZUVCYCUACAYDXHAYDYEAYFYGYHUTZUTZVAYKU
+        VCVBVCACWNSXHACGVFVAUVCCACUNSXHACGVDZVAAXHVOWLAYEXHAYDYEUVJUSVAVGZVHAUV
+        DUNSZXHAUVNUVDUFUGZUHSZUVOEUDUEZAUUAEAUUBUUCUUEAYRUUFUUGUSZVHZAUUBUUCUU
+        EUVRVJWMZVHVAUVCUVGUVPUVQUIUJUVETQETQBPQUVDBPQRZUVHETQZBPQZUJUVDTQZBPQZ
+        RZUKUVCUVGUVPUVQUVCUVFUVGUVIUVMVJAUVPXHAUVNUVPUVQUVTVJVAAUVQXHAUVNUVPUV
+        QUVTVSVAVRUVCUWFUWAUVCUWCYSBPQZUWEUVCUWBYSBPUVCUVHYCETUVCUVFUVGUVIUVMVS
+        VTVTAUWGUWERXHAUWGYSBUPQZBPQZUWEAYSWNSUVAUWGUWIRAYSAYCEUVKHWBZVFUVBYSBW
+        DWEAUWHUWDBPAUWDUUDWKYTWKUWHAUJUUAAWOAUUAUVSWPWQAUUDYTAUUBUUCUUEUVRVSWR
+        ABYSABIWPAYSUWJWPWSWTVTWGVAWGWHWIWJACUVLNXAXB $.
     $}
 
     mod23exd.9 $e |- ( ph -> ( 2 x. N ) < P ) $.
@@ -887931,14 +887932,14 @@ $)
        be omitted.  The bounds ` ( 2 x. N ) < P ` and
        ` P < ( ( 2 x. Q ) x. N ) ` imply it by cancellation since ` N ` is
        positive.  The displayed hypothesis supplies the bound for
-       ~ mod23exdlem2 in the upper interval.  (Contributed by Zhi Wang,
+       ~ mod23exdlem3 in the upper interval.  (Contributed by Zhi Wang,
        20-Oct-2026.) $)
     mod23exd $p |- ( ph -> E. k e. NN E. d e. ZZ
       ( ( k < Q /\ ( abs ` d ) e. NN /\ ( abs ` d ) < N ) /\
         ( ( ( ( 2 x. k ) x. N ) mod P ) = ( d mod P ) \/
           ( ( ( 3 x. k ) x. N ) mod P ) = ( ( 2 x. d ) mod P ) ) ) ) $=
       ( cmul co wbr adantr c2 c1 cmin clt cv cabs cfv cn wcel w3a wceq c3 wo wa
-      cmo cz wrex cdvds wn simpr mod23exdlem2 mod23exdlem1 wne a1i nnzd zmulcld
+      cmo cz wrex cdvds wn simpr mod23exdlem3 mod23exdlem2 wne a1i nnzd zmulcld
       2z 1zzd zsubcld dvdsmul2 syl2anc nbrne1 zred lttri2d mpbid mpjaodan ) AUA
       CQRZUBUCRZEQRZBUDSZDUEZCUDSFUEZUFUGZUHUIWCEUDSUJUAWAQREQRBUORWBBUORUKULWA
       QREQRBUORUAWBQRBUORUKUMUNFUPUQDUHUQBVSUDSZAVTUNBCDEFACUHUIZVTGTAEUHUIZVTH
@@ -889899,15 +889900,16 @@ $)
 
   ${
     $d A a b $.  $d B b $.  $d N a b $.  $d S a b $.
-    lioupairexd.1 $e |- ( ph -> A e. NN ) $.
-    lioupairexd.2 $e |- ( ph -> B e. NN ) $.
-    lioupairexd.3 $e |- ( ph -> N = ( A + B ) ) $.
-    lioupairexd.4 $e |- ( ph -> ( lam ` A ) = S ) $.
-    lioupairexd.5 $e |- ( ph -> ( lam ` B ) = S ) $.
-    $( Explicit positive-integer summands with prescribed common value under
+    lioupairlem1.1 $e |- ( ph -> A e. NN ) $.
+    lioupairlem1.2 $e |- ( ph -> B e. NN ) $.
+    lioupairlem1.3 $e |- ( ph -> N = ( A + B ) ) $.
+    lioupairlem1.4 $e |- ( ph -> ( lam ` A ) = S ) $.
+    lioupairlem1.5 $e |- ( ph -> ( lam ` B ) = S ) $.
+    $( Lemma for ~ lioupairmuld and related equal-sign decompositions.
+       Explicit positive-integer summands with prescribed common value under
        Liouville's function give the corresponding existence statement.
        (Contributed by Zhi Wang, 17-Oct-2026.) $)
-    lioupairexd $p |- ( ph -> E. a e. NN E. b e. NN
+    lioupairlem1 $p |- ( ph -> E. a e. NN E. b e. NN
       ( N = ( a + b ) /\
         ( lam ` a ) = S /\ ( lam ` b ) = S ) ) $=
       ( cv caddc co wceq cliou cfv w3a cn oveq1 fveqeq2 3anbi12d oveq2 3anbi13d
@@ -889918,10 +889920,11 @@ $)
 
   ${
     $d M a $.  $d M b $.  $d N a $.  $d N b $.
-    $( Equality of targets preserves a decomposition into summands with the
+    $( Lemma for ~ liou2npairm1d and related equal-sign decompositions.
+       Equality of targets preserves a decomposition into summands with the
        same value of Liouville's function.  (Contributed by Zhi Wang,
        17-Oct-2026.) $)
-    lioupaireq $p |- ( N = M ->
+    lioupairlem2 $p |- ( N = M ->
       ( E. a e. NN E. b e. NN ( N = ( a + b ) /\
           ( lam ` a ) = S /\ ( lam ` b ) = S ) <->
         E. a e. NN E. b e. NN ( M = ( a + b ) /\
@@ -889947,11 +889950,11 @@ $)
       ( ( N x. K ) = ( a + b ) /\
         ( lam ` a ) = T /\ ( lam ` b ) = T ) ) $=
       ( cmul co cliou wcel nnmulcld caddc oveq1d nncnd adddird eqtrd cq wceq cn
-      cfv nnq syl lioumul syl2anc 3eqtrd lioupairexd ) ABFQRZCFQRZEGFQRZHIABFJL
-      UAACFKLUAAUSBCUBRZFQRUQURUBRAGUTFQMUCABCFABJUDACKUDAFLUDUEUFAUQSUJZBSUJZF
-      SUJZQRZDVCQRZEABUGTZFUGTZVAVDUHABUITVFJBUKULAFUITVGLFUKULZBFUMUNAVBDVCQNU
-      CPUOAURSUJZCSUJZVCQRZVEEACUGTZVGVIVKUHACUITVLKCUKULVHCFUMUNAVJDVCQOUCPUOU
-      P $.
+      cfv nnq syl lioumul syl2anc 3eqtrd lioupairlem1 ) ABFQRZCFQRZEGFQRZHIABFJ
+      LUAACFKLUAAUSBCUBRZFQRUQURUBRAGUTFQMUCABCFABJUDACKUDAFLUDUEUFAUQSUJZBSUJZ
+      FSUJZQRZDVCQRZEABUGTZFUGTZVAVDUHABUITVFJBUKULAFUITVGLFUKULZBFUMUNAVBDVCQN
+      UCPUOAURSUJZCSUJZVCQRZVEEACUGTZVGVIVKUHACUITVLKCUKULVHCFUMUNAVJDVCQOUCPUO
+      UP $.
   $}
 
   ${
@@ -889989,9 +889992,9 @@ $)
        17-Oct-2026.) $)
     liounpair1d $p |- ( ph -> ( lam ` B ) = 1 ) $=
       ( cliou cfv c1 wceq cn wcel cv caddc adantr cneg cpr wo liounncl elpri co
-      3syl w3a wrex wa simpr lioupairexd mtand orcnd ) ACLMZNUAZOZUONOZACPQZUOU
-      PNUBQUQURUCHCUDUOUPNUEUGAUQDERFRSUFOERLMUPOFRLMUPOUHFPUIEPUIJAUQUJBCUPDEF
-      ABPQUQGTAUSUQHTADBCSUFOUQITABLMUPOUQKTAUQUKULUMUN $.
+      3syl w3a wrex wa simpr lioupairlem1 mtand orcnd ) ACLMZNUAZOZUONOZACPQZUO
+      UPNUBQUQURUCHCUDUOUPNUEUGAUQDERFRSUFOERLMUPOFRLMUPOUHFPUIEPUIJAUQUJBCUPDE
+      FABPQUQGTAUSUQHTADBCSUFOUQITABLMUPOUQKTAUQUKULUMUN $.
   $}
 
   ${
@@ -890008,10 +890011,10 @@ $)
       ( N = ( u + v ) /\
         ( lam ` u ) = -u 1 /\ ( lam ` v ) = -u 1 ) ) $=
       ( cv caddc co wceq cliou cfv c1 w3a cn wrex c2 cmul cneg 2nn liou2 oveq2i
-      a1i neg1mulneg1e1 eqtri lioupairmulimd wb nncnd mulcomd lioupaireq sylibd
-      wcel syl mtod ) ADCIBIJKLCIMNOUAZLBIMNUQLPBQRCQRZSDTKZEIFIJKZLEIMNOLZFIMN
-      OLZPFQREQRZHAURDSTKZUTLVAVBPFQREQRZVCABCUQOSDEFSQUNAUBUEZUQSMNZTKZOLAVHUQ
-      UQTKOVGUQUQTUCUDUFUGUEUHAVDUSLVEVCUIADSADGUJASVFUJUKOUSVDEFULUOUMUP $.
+      wcel a1i neg1mulneg1e1 eqtri lioupairmulimd wb nncnd mulcomd lioupairlem2
+      syl sylibd mtod ) ADCIBIJKLCIMNOUAZLBIMNUQLPBQRCQRZSDTKZEIFIJKZLEIMNOLZFI
+      MNOLZPFQREQRZHAURDSTKZUTLVAVBPFQREQRZVCABCUQOSDEFSQUEAUBUFZUQSMNZTKZOLAVH
+      UQUQTKOVGUQUQTUCUDUGUHUFUIAVDUSLVEVCUJADSADGUKASVFUKULOUSVDEFUMUNUOUP $.
   $}
 
   ${
@@ -890031,12 +890034,12 @@ $)
         ( lam ` a ) = -u 1 /\ ( lam ` b ) = -u 1 ) ) $=
       ( c2 cmul co cv wceq cliou cn wrex cdiv caddc cfv cneg wcel lioudivprmm1d
       c1 w3a simpld liounnclcn mullidd syl simprd eqtrd lioupairmulimd mpd 2cnd
-      wb cprime prmnn nncnd mulassd nnne0d divcan2d oveq2d lioupaireq mpbid ) A
-      MDNOZEDUAOZNOZFPGPUBOZQFPRUCUGUDZQZGPRUCVLQZUHGSTFSTZMENOZVKQVMVNUHGSTFST
-      ZAVHCPBPUBOQCPRUCUGQBPRUCUGQUHBSTCSTVOLABCUGVLVIVHFGAVISUEZVIRUCZVLQZADEH
-      IJKUFZUIZAUGVSNOZVSVLAVRWCVSQWBVRVSVIUJUKULAVRVTWAUMUNUOUPAVJVPQVOVQURAVJ
-      MDVINOZNOVPAMDVIAUQADADUSUEDSUEIDUTULZVAZAVIWBVAVBAWDEMNAEDAEHVAWFADWEVCV
-      DVEUNVLVPVJFGVFULVG $.
+      wb cprime prmnn nncnd mulassd nnne0d divcan2d oveq2d lioupairlem2 mpbid )
+      AMDNOZEDUAOZNOZFPGPUBOZQFPRUCUGUDZQZGPRUCVLQZUHGSTFSTZMENOZVKQVMVNUHGSTFS
+      TZAVHCPBPUBOQCPRUCUGQBPRUCUGQUHBSTCSTVOLABCUGVLVIVHFGAVISUEZVIRUCZVLQZADE
+      HIJKUFZUIZAUGVSNOZVSVLAVRWCVSQWBVRVSVIUJUKULAVRVTWAUMUNUOUPAVJVPQVOVQURAV
+      JMDVINOZNOVPAMDVIAUQADADUSUEDSUEIDUTULZVAZAVIWBVAVBAWDEMNAEDAEHVAWFADWEVC
+      VDVEUNVLVPVJFGVFULVG $.
   $}
 
   ${
@@ -890054,11 +890057,11 @@ $)
       ( ( 4 x. ( A x. K ) ) = ( a + b ) /\
         ( lam ` a ) = -u 1 /\ ( lam ` b ) = -u 1 ) ) $=
       ( c4 cmul co cv wceq cliou cfv cn wrex caddc c1 w3a oveq2d neg1cn mulridi
-      cneg eqtrdi lioupairmulimd mpd wb cc 4cn a1i nncnd mulassd lioupaireq syl
-      wcel mpbid ) ALDMNZEMNZFOGOUANZPFOQRUBUGZPZGOQRVDPZUCGSTFSTZLDEMNMNZVCPVE
-      VFUCGSTFSTZAVACOBOUANPCOQRVDPBOQRVDPUCBSTCSTVGKABCVDVDEVAFGIAVDEQRZMNVDUB
-      MNVDAVJUBVDMJUDVDUEUFUHUIUJAVBVHPVGVIUKALDELULUSAUMUNHAEIUOUPVDVHVBFGUQUR
-      UT $.
+      cneg eqtrdi lioupairmulimd mpd wb wcel 4cn a1i nncnd mulassd lioupairlem2
+      cc syl mpbid ) ALDMNZEMNZFOGOUANZPFOQRUBUGZPZGOQRVDPZUCGSTFSTZLDEMNMNZVCP
+      VEVFUCGSTFSTZAVACOBOUANPCOQRVDPBOQRVDPUCBSTCSTVGKABCVDVDEVAFGIAVDEQRZMNVD
+      UBMNVDAVJUBVDMJUDVDUEUFUHUIUJAVBVHPVGVIUKALDELURULAUMUNHAEIUOUPVDVHVBFGUQ
+      USUT $.
   $}
 
   ${
@@ -890069,8 +890072,8 @@ $)
       ( 4 = ( a + b ) /\
         ( lam ` a ) = -u 1 /\ ( lam ` b ) = -u 1 ) $=
       ( c4 cv caddc co wceq cliou cfv c1 cneg w3a cn wrex wtru c2 2nn a1i 2p2e4
-      wcel eqcomi liou2 lioupairexd mptru ) CADBDEFGADHIJKGBDHIJKGLBMNAMNOPPJKC
-      ABPMTOQRZUECPPEFZGOUFCSUARPHIJKGOUBRZUGUCUD $.
+      wcel eqcomi liou2 lioupairlem1 mptru ) CADBDEFGADHIJKGBDHIJKGLBMNAMNOPPJK
+      CABPMTOQRZUECPPEFZGOUFCSUARPHIJKGOUBRZUGUCUD $.
   $}
 
   ${
@@ -890114,8 +890117,8 @@ $)
       ( 8 = ( a + b ) /\
         ( lam ` a ) = -u 1 /\ ( lam ` b ) = -u 1 ) $=
       ( c8 c1 cmul co cv caddc wceq cliou cfv cneg w3a wrex wcel 1nn liougb8mul
-      cn ax-mp wb 8cn mulridi lioupaireq mpbi ) CDEFZAGBGHFZIAGJKDLIZBGJKDLIZMB
-      RNARNZCUFIUGUHMBRNARNZDROUIPDABQSUECIUIUJTCUAUBDLCUEABUCSUD $.
+      cn ax-mp wb 8cn mulridi lioupairlem2 mpbi ) CDEFZAGBGHFZIAGJKDLIZBGJKDLIZ
+      MBRNARNZCUFIUGUHMBRNARNZDROUIPDABQSUECIUIUJTCUAUBDLCUEABUCSUD $.
 
     $( The decomposition of twelve as seven plus five, with Liouville's
        function equal to minus one at both summands.  (Contributed by Zhi Wang,
@@ -890124,9 +890127,9 @@ $)
       ( ; 1 2 = ( a + b ) /\
         ( lam ` a ) = -u 1 /\ ( lam ` b ) = -u 1 ) $=
       ( c1 c2 cdc cv caddc co wceq cliou cfv cneg w3a cn wrex wtru c7 wcel a1i
-      c5 7nn 5nn 7p5e12 eqcomi liou7 liou5 lioupairexd mptru ) CDEZAFBFGHIAFJKC
-      LIBFJKCLIMBNOANOPQTCLUIABQNRPUASTNRPUBSUIQTGHZIPUJUIUCUDSQJKCLIPUESTJKCLI
-      PUFSUGUH $.
+      c5 7nn 5nn 7p5e12 eqcomi liou7 liou5 lioupairlem1 mptru ) CDEZAFBFGHIAFJK
+      CLIBFJKCLIMBNOANOPQTCLUIABQNRPUASTNRPUBSUIQTGHZIPUJUIUCUDSQJKCLIPUESTJKCL
+      IPUFSUGUH $.
 
     $( The decomposition of eighteen as eleven plus seven, with Liouville's
        function equal to minus one at both summands.  (Contributed by Zhi Wang,
@@ -890136,9 +890139,9 @@ $)
         ( lam ` a ) = -u 1 /\ ( lam ` b ) = -u 1 ) $=
       ( c1 c8 cdc cv caddc co wceq cliou cfv cneg cn wrex wtru c7 wcel a1i 1nn0
       7nn w3a 11nn 7nn0 eqid 1nn 7p1e8 nnaddcomli decaddi eqcomi cprime liouprm
-      11prm mp1i liou7 lioupairexd mptru ) CDEZAFBFGHIAFJKCLIBFJKCLIUABMNAMNOCC
-      EZPCLUQABURMQOUBRPMQOTRUQURPGHZIOUSUQCCDURPSSUCURUDPCDTUEUFUGUHUIRURUJQUR
-      JKCLIOULURUKUMPJKCLIOUNRUOUP $.
+      11prm mp1i liou7 lioupairlem1 mptru ) CDEZAFBFGHIAFJKCLIBFJKCLIUABMNAMNOC
+      CEZPCLUQABURMQOUBRPMQOTRUQURPGHZIOUSUQCCDURPSSUCURUDPCDTUEUFUGUHUIRURUJQU
+      RJKCLIOULURUKUMPJKCLIOUNRUOUP $.
 
     $( A decomposition of twenty into two positive integers with negative
        values of Liouville's function.  (Contributed by Zhi Wang,
@@ -890148,9 +890151,9 @@ $)
         ( lam ` a ) = -u 1 /\ ( lam ` b ) = -u 1 ) $=
       ( c1 c7 cdc cprime wcel c2 cc0 cv caddc co wceq cliou cfv cneg cn wrex c3
       a1i w3a 17prm prmnn 3nn 1nn0 7nn0 3nn0 eqid 1p1e2 7p3e10 decaddci2 eqcomi
-      liouprm liou3 lioupairexd ax-mp ) CDEZFGZHIEZAJBJKLMAJNOCPMBJNOCPMUABQRAQ
-      RUBURUQSCPUSABUQUCSQGURUDTUSUQSKLZMURUTUSCDHUQSUEUFUGUQUHUIUJUKULTUQUMSNO
-      CPMURUNTUOUP $.
+      liouprm liou3 lioupairlem1 ax-mp ) CDEZFGZHIEZAJBJKLMAJNOCPMBJNOCPMUABQRA
+      QRUBURUQSCPUSABUQUCSQGURUDTUSUQSKLZMURUTUSCDHUQSUEUFUGUQUHUIUJUKULTUQUMSN
+      OCPMURUNTUOUP $.
 
     $( A decomposition of twenty-eight into two positive integers with negative
        values of Liouville's function.  (Contributed by Zhi Wang,
@@ -890160,9 +890163,9 @@ $)
         ( lam ` a ) = -u 1 /\ ( lam ` b ) = -u 1 ) $=
       ( c2 c3 cdc wcel c8 cv caddc co wceq cliou cfv c1 cneg cn wrex c5 5nn a1i
       cprime w3a 23prm prmnn 2nn0 3nn0 5nn0 3nn 5p3e8 nnaddcomli decaddi eqcomi
-      eqid liouprm liou5 lioupairexd ax-mp ) CDEZUAFZCGEZAHBHIJKAHLMNOKBHLMNOKU
-      BBPQAPQUCUSURRNOUTABURUDRPFUSSTUTURRIJZKUSVAUTCDGURRUEUFUGURUMRDGSUHUIUJU
-      KULTURUNRLMNOKUSUOTUPUQ $.
+      eqid liouprm liou5 lioupairlem1 ax-mp ) CDEZUAFZCGEZAHBHIJKAHLMNOKBHLMNOK
+      UBBPQAPQUCUSURRNOUTABURUDRPFUSSTUTURRIJZKUSVAUTCDGURRUEUFUGURUMRDGSUHUIUJ
+      UKULTURUNRLMNOKUSUOTUPUQ $.
   $}
 
   ${
@@ -890195,13 +890198,13 @@ $)
        Wang, 17-Oct-2026.) $)
     liougb4sum1d $p |- ( ph -> ( lam ` B ) = 1 ) $=
       ( cliou cfv c1 wceq cn wcel c4 cmul co cneg cpr wo liounncl elpri 3syl cv
-      caddc w3a wb nnaddcld eqeltrd nncnd 4nn a1i mulcomd lioupaireq syl mtbird
-      wrex wa adantr simpr liou4 oveq2i neg1cn mulridi eqtri lioupairmuld mtand
-      orcnd ) ACLMZNUAZOZVLNOZACPQZVLVMNUBQVNVOUCHCUDVLVMNUEUFAVNDRSTZEUGZFUGZU
-      HTZOVRLMVMOZVSLMVMOZUIFPUTEPUTZAWCRDSTZVTOWAWBUIFPUTEPUTZJAVQWDOWCWEUJADR
-      ADADBCUHTZPIABCGHUKULUMARRPQZAUNUOUMUPVMWDVQEFUQURUSAVNVAZBCVMVMRDEFABPQV
-      NGVBAVPVNHVBWGWHUNUOADWFOVNIVBABLMVMOVNKVBAVNVCVMRLMZSTZVMOWHWJVMNSTVMWIN
-      VMSVDVEVMVFVGVHUOVIVJVK $.
+      caddc w3a wrex wb nnaddcld eqeltrd nncnd 4nn a1i mulcomd lioupairlem2 syl
+      mtbird wa adantr simpr liou4 oveq2i neg1cn eqtri lioupairmuld mtand orcnd
+      mulridi ) ACLMZNUAZOZVLNOZACPQZVLVMNUBQVNVOUCHCUDVLVMNUEUFAVNDRSTZEUGZFUG
+      ZUHTZOVRLMVMOZVSLMVMOZUIFPUJEPUJZAWCRDSTZVTOWAWBUIFPUJEPUJZJAVQWDOWCWEUKA
+      DRADADBCUHTZPIABCGHULUMUNARRPQZAUOUPUNUQVMWDVQEFURUSUTAVNVAZBCVMVMRDEFABP
+      QVNGVBAVPVNHVBWGWHUOUPADWFOVNIVBABLMVMOVNKVBAVNVCVMRLMZSTZVMOWHWJVMNSTVMW
+      INVMSVDVEVMVFVKVGUPVHVIVJ $.
   $}
 
   ${
@@ -890220,13 +890223,13 @@ $)
        17-Oct-2026.) $)
     liougb4summ1d $p |- ( ph -> ( lam ` B ) = -u 1 ) $=
       ( cliou cfv c1 wceq cn c2 cmul co cneg wcel cpr wo liounncl elpri 3syl cv
-      caddc w3a wrex c4 wb 2cnd mul32d 2t2e4 oveq1i eqtrdi lioupaireq mtbird wa
-      syl adantr 2nn simpr liou2 oveq2i neg1cn mullidi eqtri lioupairmuld mtand
-      a1i olcnd ) ACMNZOUAZPZVOOPZACQUBZVOVPOUCUBVQVRUDICUEVOVPOUFUGAVRRDSTZRST
-      ZEUHZFUHZUITZPWBMNVPPZWCMNVPPZUJFQUKEQUKZAWGULDSTZWDPWEWFUJFQUKEQUKZKAWAW
-      HPWGWIUMAWARRSTZDSTWHARDRAUNZGWKUOWJULDSUPUQURVPWHWAEFUSVBUTAVRVAZBCOVPRV
-      TEFABQUBVRHVCAVSVRIVCRQUBWLVDVMAVTBCUITPVRJVCABMNOPVRLVCAVRVEORMNZSTZVPPW
-      LWNOVPSTVPWMVPOSVFVGVPVHVIVJVMVKVLVN $.
+      caddc w3a wrex c4 2cnd mul32d 2t2e4 oveq1i eqtrdi lioupairlem2 syl mtbird
+      wb wa adantr 2nn a1i simpr liou2 oveq2i neg1cn mullidi eqtri lioupairmuld
+      mtand olcnd ) ACMNZOUAZPZVOOPZACQUBZVOVPOUCUBVQVRUDICUEVOVPOUFUGAVRRDSTZR
+      STZEUHZFUHZUITZPWBMNVPPZWCMNVPPZUJFQUKEQUKZAWGULDSTZWDPWEWFUJFQUKEQUKZKAW
+      AWHPWGWIVAAWARRSTZDSTWHARDRAUMZGWKUNWJULDSUOUPUQVPWHWAEFURUSUTAVRVBZBCOVP
+      RVTEFABQUBVRHVCAVSVRIVCRQUBWLVDVEAVTBCUITPVRJVCABMNOPVRLVCAVRVFORMNZSTZVP
+      PWLWNOVPSTVPWMVPOSVGVHVPVIVJVKVEVLVMVN $.
   $}
 
   ${
@@ -890246,14 +890249,14 @@ $)
       ( co wceq cliou cfv c1 cn c3 wcel adantr c4 cmul cv caddc cneg wrex wn wa
       w3a c2 3nn a1i nnmulcld nnaddcld eqeltrd nncnd mul3splitd eqidd mul3sum4d
       2nn cq nnq liou3mul simpr cc liounnclcn syl eqtr3d negcon1ad liougb4sum1d
-      3syl eqcomd negeqd eqtrd addsum2d liougb4summ1d lioupairexd pm2.18da ) AU
-      ADUBLZEUCZFUCZUDLMVTNOPUEZMWANOWBMUIFQUFEQUFZAWCUGZUHZRUJCUBLZBUDLZUBLZDR
-      CUBLZUDLZWBVSEFWERWGRQSWEUKULZWEWFBWEUJCUJQSWEUTULACQSZWDGTZUMABQSWDHTZUN
-      ZUMWEDWIWEDWIBUDLZQADWPMWDITZWEWIBWERCWKWMUMZWNUNUOZWRUNZWEWICWGDWECWMUPZ
-      WEWGWOUPWEBCDXAWEBWNUPZWQUQZWEWIURUSWEWHNOZWGNOZUEZWBWEWGQSWGVASXDXFMWOWG
-      VBWGVCVKWEXEPWECWGDEFWMWOXCAWDVDZACNOZWBMWDAWBXHAXHPAWLXHVESGCVFVGAWINOZX
-      HUEZPAWLCVASXIXJMGCVBCVCVKJVHVIVLTVJVMVNWEBWJDEFWEDWSUPWNWTWEWIBDWEWIWRUP
-      XBWQVOXGABNOPMWDKTVPVQVR $.
+      3syl eqcomd negeqd eqtrd addsum2d liougb4summ1d lioupairlem1 pm2.18da ) A
+      UADUBLZEUCZFUCZUDLMVTNOPUEZMWANOWBMUIFQUFEQUFZAWCUGZUHZRUJCUBLZBUDLZUBLZD
+      RCUBLZUDLZWBVSEFWERWGRQSWEUKULZWEWFBWEUJCUJQSWEUTULACQSZWDGTZUMABQSWDHTZU
+      NZUMWEDWIWEDWIBUDLZQADWPMWDITZWEWIBWERCWKWMUMZWNUNUOZWRUNZWEWICWGDWECWMUP
+      ZWEWGWOUPWEBCDXAWEBWNUPZWQUQZWEWIURUSWEWHNOZWGNOZUEZWBWEWGQSWGVASXDXFMWOW
+      GVBWGVCVKWEXEPWECWGDEFWMWOXCAWDVDZACNOZWBMWDAWBXHAXHPAWLXHVESGCVFVGAWINOZ
+      XHUEZPAWLCVASXIXJMGCVBCVCVKJVHVIVLTVJVMVNWEBWJDEFWEDWSUPWNWTWEWIBDWEWIWRU
+      PXBWQVOXGABNOPMWDKTVPVQVR $.
   $}
 
   ${
@@ -890296,17 +890299,17 @@ $)
   $}
 
   ${
-    liougb4gapbi.1 $e |- S = { t e. NN | E. a e. NN E. b e. NN
+    liougb4gaplem2.1 $e |- S = { t e. NN | E. a e. NN E. b e. NN
       ( ( M = ( a + b ) /\ ( lam ` a ) = 1 /\ ( lam ` b ) = 1 ) /\
         t = ( b - a ) ) } $.
     ${
       $d D a b t $.  $d D a u v $.  $d M a b t $.  $d M a u v $.  $d b v $.
-      $( Membership in the gap set ` S ` is equivalent to being a positive
-         integer difference ` ( v - u ) ` from a positive-positive pair
-         ` ( u + v ) = M ` .  The equality hypothesis specifies this set; the
-         characterization uses fresh summand variables.  (Contributed by Zhi
-         Wang, 17-Oct-2026.) $)
-      liougb4gapbi $p |- ( D e. S <->
+      $( Lemma for ~ liougb4gaplem2 and ~ liougb4gap0d .  Membership in the gap
+         set ` S ` is equivalent to being a positive integer difference
+         ` ( v - u ) ` from a positive-positive pair ` ( u + v ) = M ` .  The
+         equality hypothesis specifies this set; the characterization uses
+         fresh summand variables.  (Contributed by Zhi Wang, 17-Oct-2026.) $)
+      liougb4gaplem1 $p |- ( D e. S <->
         ( D e. NN /\ E. u e. NN E. v e. NN
           ( ( M = ( u + v ) /\ ( lam ` u ) = 1 /\ ( lam ` v ) = 1 ) /\
             D = ( v - u ) ) ) ) $=
@@ -890322,24 +890325,25 @@ $)
     $}
 
     $d A a b u v $.  $d B b v $.  $d D a b t u v $.  $d M a b t u v $.
-    liougb4gapeld.2 $e |- ( ph -> A e. NN ) $.
-    liougb4gapeld.3 $e |- ( ph -> B e. NN ) $.
-    liougb4gapeld.4 $e |- ( ph -> D e. NN ) $.
-    liougb4gapeld.5 $e |- ( ph -> M = ( A + B ) ) $.
-    liougb4gapeld.6 $e |- ( ph -> ( lam ` A ) = 1 ) $.
-    liougb4gapeld.7 $e |- ( ph -> ( lam ` B ) = 1 ) $.
-    liougb4gapeld.8 $e |- ( ph -> D = ( B - A ) ) $.
-    $( A positive difference between the summands of a positive-positive pair
-       belongs to the gap set characterized in ~ liougb4gapbi .  (Contributed
-       by Zhi Wang, 17-Oct-2026.) $)
-    liougb4gapeld $p |- ( ph -> D e. S ) $=
+    liougb4gaplem2.2 $e |- ( ph -> A e. NN ) $.
+    liougb4gaplem2.3 $e |- ( ph -> B e. NN ) $.
+    liougb4gaplem2.4 $e |- ( ph -> D e. NN ) $.
+    liougb4gaplem2.5 $e |- ( ph -> M = ( A + B ) ) $.
+    liougb4gaplem2.6 $e |- ( ph -> ( lam ` A ) = 1 ) $.
+    liougb4gaplem2.7 $e |- ( ph -> ( lam ` B ) = 1 ) $.
+    liougb4gaplem2.8 $e |- ( ph -> D = ( B - A ) ) $.
+    $( Lemma for ~ liougb4gapdescd and ~ liougb4poseqd .  A positive difference
+       between the summands of a positive-positive pair belongs to the gap set
+       characterized in ~ liougb4gaplem1 .  (Contributed by Zhi Wang,
+       17-Oct-2026.) $)
+    liougb4gaplem2 $p |- ( ph -> D e. S ) $=
       ( co wceq cliou vu vv cn wcel cv caddc cfv c1 w3a cmin wrex oveq1 fveqeq2
-      wa eqeq2d 3anbi12d anbi12d 3anbi13d 3jca 2rspcedvdw liougb4gapbi sylanbrc
-      oveq2 jca ) AEUCUDGUAUEZUBUEZUFRZSZVETUGUHSZVFTUGUHSZUIZEVFVEUJRZSZUNZUBU
-      CUKUAUCUKEFUDMAVNGCVFUFRZSZCTUGUHSZVJUIZEVFCUJRZSZUNGCDUFRZSZVQDTUGUHSZUI
-      ZEDCUJRZSZUNUAUBCDUCUCVECSZVKVRVMVTWGVHVPVIVQVJWGVGVOGVECVFUFULUOVECUHTUM
-      UPWGVLVSEVECVFUJVCUOUQVFDSZVRWDVTWFWHVPWBVJWCVQWHVOWAGVFDCUFVCUOVFDUHTUMU
-      RWHVSWEEVFDCUJULUOUQKLAWDWFAWBVQWCNOPUSQVDUTUBUABEFGHIJVAVB $.
+      eqeq2d 3anbi12d oveq2 anbi12d 3anbi13d 3jca jca 2rspcedvdw liougb4gaplem1
+      wa sylanbrc ) AEUCUDGUAUEZUBUEZUFRZSZVETUGUHSZVFTUGUHSZUIZEVFVEUJRZSZVCZU
+      BUCUKUAUCUKEFUDMAVNGCVFUFRZSZCTUGUHSZVJUIZEVFCUJRZSZVCGCDUFRZSZVQDTUGUHSZ
+      UIZEDCUJRZSZVCUAUBCDUCUCVECSZVKVRVMVTWGVHVPVIVQVJWGVGVOGVECVFUFULUNVECUHT
+      UMUOWGVLVSEVECVFUJUPUNUQVFDSZVRWDVTWFWHVPWBVJWCVQWHVOWAGVFDCUFUPUNVFDUHTU
+      MURWHVSWEEVFDCUJULUNUQKLAWDWFAWBVQWCNOPUSQUTVAUBUABEFGHIJVBVD $.
   $}
 
   ${
@@ -890368,13 +890372,13 @@ $)
         ( cv clt wbr cmin co c3 cdiv breq1 caddc liougb4n3d nncnd mod3sumdivcld
         comraddd cz wcel cc0 cn eqcomd addcld eqeltrrd addsubdiv3d nnzd zsubcld
         cc crp nnrpd 3rp a1i rpdivcld rpgt0d elnnz addsumdiv3d liougb4descsignd
-        sylanbrc liougb4gapeld c1 1lt3 ltdivgt1d breqtrrd rspcedvdw ) ABUAZFUBU
-        CEDUDUEZUFUGUEZFUBUCBWCGWAWCFUBUHACHDUIUEUFUGUEZHEUIUEUFUGUEZWCGHIJKADE
-        HLMOADEHIJLMOPQSUJZAEDHIJMLAHDEADLUKZAEMUKZOUMZQPSUJZTULZAEDHMLWIWJWFTU
-        LZAWCUNUOUPWCUBUCWCUQUOAWEWDUDUEZWCUNADEHADEUIUEZHVDAHWNOURADEWGWHUSUTW
-        GWHVAZAWEWDAWEWLVBAWDWKVBVCUTAWCAWBUFAFWBVERAFNVFUTZUFVEUOAVGVHZVIVJWCV
-        KVNADEHWGWHOVLADEHIJLMOSQVMAEDHIJMLWISPVMAWMWCWOURVOAWCWBFUBAWBUFWPWQVP
-        UFUBUCAVQVHVRRVSVT $.
+        sylanbrc liougb4gaplem2 c1 1lt3 ltdivgt1d breqtrrd rspcedvdw ) ABUAZFUB
+        UCEDUDUEZUFUGUEZFUBUCBWCGWAWCFUBUHACHDUIUEUFUGUEZHEUIUEUFUGUEZWCGHIJKAD
+        EHLMOADEHIJLMOPQSUJZAEDHIJMLAHDEADLUKZAEMUKZOUMZQPSUJZTULZAEDHMLWIWJWFT
+        ULZAWCUNUOUPWCUBUCWCUQUOAWEWDUDUEZWCUNADEHADEUIUEZHVDAHWNOURADEWGWHUSUT
+        WGWHVAZAWEWDAWEWLVBAWDWKVBVCUTAWCAWBUFAFWBVERAFNVFUTZUFVEUOAVGVHZVIVJWC
+        VKVNADEHWGWHOVLADEHIJLMOSQVMAEDHIJMLWISPVMAWMWCWOURVOAWCWBFUBAWBUFWPWQV
+        PUFUBUCAVQVHVRRVSVT $.
     $}
 
     $d M a b t u v $.  $d M u v y $.  $d S u v x y $.  $d a b t u v x $.
@@ -890401,13 +890405,13 @@ $)
     liougb4gap0d $p |- ( ph -> S = (/) ) $=
       ( vy vu vv c1 cn cfv cv co wceq wa wrex vx cuz caddc w3a cmin ssrab3 nnuz
       cliou a1i sseqtrid wcel clt simpllr simplr sseli ad4antlr simprl1 simprl2
-      simprl3 simprr c4 cmul cneg wn ad4antr cdvds liougb4gapdescd liougb4gapbi
-      wbr c3 simprbi adantl r19.29vva uzdesc0d ) AUAJCMANCMUBOZDEPFPUCQZREPUHOZ
-      MRFPUHOZMRUDBPFPEPUEQRSFNTENTBNCGUFZNVORAUGUIUJAUAPZCUKZSZDKPLPUCQRZKPUHO
-      MRZLPUHOMRZUDZVTLPKPUEQRZSZJPVTULVIJCTKLNNWBKPNUKZSZLPNUKZSZWHSJBKPLPVTCD
-      EFGWBWIWKWHUMWJWKWHUNWAVTNUKZAWIWKWHCNVTVSUOUPWCWDWEWGWLUQWCWDWEWGWLURWCW
-      DWEWGWLUSWLWFWGUTAVADVBQVPRVQMVCZRVRWNRUDFNTENTVDWAWIWKWHHVEAVJDVFVIVDWAW
-      IWKWHIVEVGWAWHLNTKNTZAWAWMWOLKBVTCDEFGVHVKVLVMVN $.
+      wbr simprl3 simprr c4 cmul cneg wn ad4antr liougb4gapdescd liougb4gaplem1
+      c3 cdvds simprbi adantl r19.29vva uzdesc0d ) AUAJCMANCMUBOZDEPFPUCQZREPUH
+      OZMRFPUHOZMRUDBPFPEPUEQRSFNTENTBNCGUFZNVORAUGUIUJAUAPZCUKZSZDKPLPUCQRZKPU
+      HOMRZLPUHOMRZUDZVTLPKPUEQRZSZJPVTULUSJCTKLNNWBKPNUKZSZLPNUKZSZWHSJBKPLPVT
+      CDEFGWBWIWKWHUMWJWKWHUNWAVTNUKZAWIWKWHCNVTVSUOUPWCWDWEWGWLUQWCWDWEWGWLURW
+      CWDWEWGWLUTWLWFWGVAAVBDVCQVPRVQMVDZRVRWNRUDFNTENTVEWAWIWKWHHVFAVIDVJUSVEW
+      AWIWKWHIVFVGWAWHLNTKNTZAWAWMWOLKBVTCDEFGVHVKVLVMVN $.
   $}
 
   ${
@@ -890429,14 +890433,14 @@ $)
          17-Oct-2026.) $)
       liougb4poseqd $p |- ( ph -> A = B ) $=
         ( vt wceq cv co cliou cn adantr clt wbr wn caddc cfv w3a cmin wrex crab
-        c1 wa wne eqid liougb4gap0d nne sylibr simpr nnsubd eqidd liougb4gapeld
-        c0 wcel ne0d mtand nncnd comraddd nnred lttri3d mpbir2and ) ABCOBCUAUBZ
-        UCCBUAUBZUCAVJDEPFPUDQOEPRUEUJOFPRUEUJOUFNPFPEPUGQOUKFSUHESUHNSUIZVAULZ
-        AVLVAOVMUCANVLDEFVLUMZLMUNVLVAUOUPZAVJUKZVLCBUGQZVPNBCVQVLDEFVNABSVBZVJ
-        GTZACSVBZVJHTZVPBCVSWAAVJUQURADBCUDQOVJITABRUEUJOZVJJTACRUEUJOZVJKTVPVQ
-        USUTVCVDAVKVMVOAVKUKZVLBCUGQZWDNCBWEVLDEFVNAVTVKHTZAVRVKGTZWDCBWFWGAVKU
-        QURADCBUDQOVKADBCABGVEACHVEIVFTAWCVKKTAWBVKJTWDWEUSUTVCVDABCABGVGACHVGV
-        HVI $.
+        c1 wa wne eqid liougb4gap0d nne sylibr wcel simpr nnsubd liougb4gaplem2
+        c0 eqidd ne0d mtand nncnd comraddd nnred lttri3d mpbir2and ) ABCOBCUAUB
+        ZUCCBUAUBZUCAVJDEPFPUDQOEPRUEUJOFPRUEUJOUFNPFPEPUGQOUKFSUHESUHNSUIZVAUL
+        ZAVLVAOVMUCANVLDEFVLUMZLMUNVLVAUOUPZAVJUKZVLCBUGQZVPNBCVQVLDEFVNABSUQZV
+        JGTZACSUQZVJHTZVPBCVSWAAVJURUSADBCUDQOVJITABRUEUJOZVJJTACRUEUJOZVJKTVPV
+        QVBUTVCVDAVKVMVOAVKUKZVLBCUGQZWDNCBWEVLDEFVNAVTVKHTZAVRVKGTZWDCBWFWGAVK
+        URUSADCBUDQOVKADBCABGVEACHVEIVFTAWCVKKTAWBVKJTWDWEVBUTVCVDABCABGVGACHVG
+        VHVI $.
     $}
 
     liougb4pospaird.6 $e |- ( ph -> -. 3 || M ) $.
@@ -890448,12 +890452,12 @@ $)
         ( lam ` a ) = -u 1 /\ ( lam ` b ) = -u 1 ) ) $=
       ( c4 cmul co caddc wceq cliou cn adantr cv cfv c1 cneg wrex wn wa c8 wcel
       w3a liougb8mul syl wb c2 simpr c3 cdvds wbr liougb4poseqd 2timesd 3eqtr4d
-      oveq1d nncnd oveq2d cc 4cn a1i 2cnd eqtr4d 4t2e8 oveq1i eqtrdi lioupaireq
-      mulassd mpbird pm2.18da ) AMDNOZEUAZFUAZPOZQVRRUBUCUDZQZVSRUBWAQZUJFSUEES
-      UEZAWDUFZUGZWDUHCNOZVTQWBWCUJFSUEESUEZWFCSUIZWHAWIWEHTZCEFUKULWFVQWGQWDWH
-      UMWFVQMUNNOZCNOZWGWFVQMUNCNOZNOWLWFDWMMNWFBCPOZCCPODWMWFBCCPWFBCDEFABSUIW
-      EGTWJADWNQWEITZABRUBUCQWEJTACRUBUCQWEKTAWEUOAUPDUQURUFWELTUSVBWOWFCWFCWJV
-      CZUTVAVDWFMUNCMVEUIWFVFVGWFVHWPVNVIWKUHCNVJVKVLWAWGVQEFVMULVOVP $.
+      oveq1d nncnd oveq2d 4cn a1i 2cnd mulassd eqtr4d 4t2e8 oveq1i lioupairlem2
+      cc eqtrdi mpbird pm2.18da ) AMDNOZEUAZFUAZPOZQVRRUBUCUDZQZVSRUBWAQZUJFSUE
+      ESUEZAWDUFZUGZWDUHCNOZVTQWBWCUJFSUEESUEZWFCSUIZWHAWIWEHTZCEFUKULWFVQWGQWD
+      WHUMWFVQMUNNOZCNOZWGWFVQMUNCNOZNOWLWFDWMMNWFBCPOZCCPODWMWFBCCPWFBCDEFABSU
+      IWEGTWJADWNQWEITZABRUBUCQWEJTACRUBUCQWEKTAWEUOAUPDUQURUFWELTUSVBWOWFCWFCW
+      JVCZUTVAVDWFMUNCMVMUIWFVEVFWFVGWPVHVIWKUHCNVJVKVNWAWGVQEFVLULVOVP $.
   $}
 
   ${
@@ -890926,10 +890930,10 @@ $)
       liou2addm1d $p |- ( ph -> ( lam ` ( P + A ) ) = -u 1 ) $=
         ( caddc co cliou cfv c1 wceq cn wcel cv adantr cpr wo nnaddcld liounncl
         cneg elpri 3syl c2 cmul w3a wrex wa cmin nnsubd 2timesd nppcan3d eqtr4d
-        nncnd liou2refl1d simpr lioupairexd mtand olcnd ) ACBKLZMNZOUEZPZVEOPZA
-        VDQRZVEVFOUARVGVHUBACBFGUCZVDUDVEVFOUFUGAVHUHCUILZDSESKLPDSMNOPESMNOPUJ
-        EQUKDQUKIAVHULCBUMLZVDOVKDEAVLQRVHABCGFHUNTAVIVHVJTAVKVLVDKLZPVHAVKCCKL
-        VMACACFURZUOACBCVNABGURVNUPUQTAVLMNOPVHABCDEFGHIJUSTAVHUTVAVBVC $.
+        nncnd liou2refl1d simpr lioupairlem1 mtand olcnd ) ACBKLZMNZOUEZPZVEOPZ
+        AVDQRZVEVFOUARVGVHUBACBFGUCZVDUDVEVFOUFUGAVHUHCUILZDSESKLPDSMNOPESMNOPU
+        JEQUKDQUKIAVHULCBUMLZVDOVKDEAVLQRVHABCGFHUNTAVIVHVJTAVKVLVDKLZPVHAVKCCK
+        LVMACACFURZUOACBCVNABGURVNUPUQTAVLMNOPVHABCDEFGHIJUSTAVHUTVAVBVC $.
     $}
 
     $d P a b $.
@@ -891278,15 +891282,15 @@ $)
   $}
 
   ${
-    liouoddifnegd.1 $e |- ( ph -> P e. NN ) $.
-    liouoddifnegd.2 $e |- ( ph -> A e. NN ) $.
-    liouoddifnegd.3 $e |- ( ph -> A < P ) $.
-    liouoddifnegd.4 $e |- ( ph -> A =/= ( P / 2 ) ) $.
-    $( For a positive integer modulus ` P ` , reflecting a positive integer
-       ` A < P ` to ` ( P - A ) ` negates the piecewise expression in
-       ~ liouoddval , provided ` A =/= ( P / 2 ) ` .  (Contributed by Zhi Wang,
-       20-Oct-2026.) $)
-    liouoddifnegd $p |- ( ph -> if ( ( P - A ) < ( P / 2 ) ,
+    liouoddnegdlem.1 $e |- ( ph -> P e. NN ) $.
+    liouoddnegdlem.2 $e |- ( ph -> A e. NN ) $.
+    liouoddnegdlem.3 $e |- ( ph -> A < P ) $.
+    liouoddnegdlem.4 $e |- ( ph -> A =/= ( P / 2 ) ) $.
+    $( Lemma for ~ liouoddnegd .  For a positive integer modulus ` P ` ,
+       reflecting a positive integer ` A < P ` to ` ( P - A ) ` negates the
+       piecewise expression in ~ liouoddval , provided ` A =/= ( P / 2 ) ` .
+       (Contributed by Zhi Wang, 20-Oct-2026.) $)
+    liouoddnegdlem $p |- ( ph -> if ( ( P - A ) < ( P / 2 ) ,
       ( lam ` ( P - A ) ) , -u ( lam ` ( P - ( P - A ) ) ) )
       = -u if ( A < ( P / 2 ) , ( lam ` A ) , -u ( lam ` ( P - A ) ) ) ) $=
       ( cmin co clt wbr cliou cfv cneg wa cr wcel adantr wceq negeqd cdiv nnred
@@ -891317,17 +891321,17 @@ $)
       cmo cif liouoddval cn dvdsmod0 sylan crp rphalfcld rpgt0d eqbrtrd iftrued
       nnrpd fveq2d liou0 eqtrdi 3eqtrd znegcld cr wb zred negmod0 syl2anc mpbid
       eqtr4d liouoddcongd negeqd neg0 3eqtr4d wn c1 cfzo simpr zmodfzo1d sselid
-      fzossnn elfzolt2 syl nnzd evend2 nelne2 liouoddifnegd negmodndvdsd breq1d
-      wne mtbid oveq2d ifbieq12d eqtrd pm2.61dan ) ADCUAJZCKELZCELZKZUBAWOUCZWQ
-      MWPWRWSWQCDUFNZDUDUENZOJZWTPLZDWTQNZPLZKZUGZXCMWSBCDEFACRSZWOITZUHWSXBXCX
-      FWSWTMXAOADUISZWOWTMUBZGDCUJUKZWSXAWSDADULSZWOADGUQTZUMUNUOUPWSXCMPLMWSWT
-      MPXLURUSUTVAZWSBCKCDEFWSCXIVBXIWSCKDUFNZMWTWSXKXPMUBZXLWSCVCSXMXKXQVDWSCX
-      IVEXNCDVFVGVHXLVIVJWSWRMKMWSWQMXOVKVLUTVMAWOVNZUCZXDXAOJZXEDXDQNZPLZKZUGZ
-      XGKWPWRXSWTDAXJXRGTZXSVODVPNZUIWTDVTXSCDAXHXRITZYEAXRVQZVRZVSZXSWTYFSWTDO
-      JYIWTVODWAWBXSWTRSXARSZVNZWTXAWIXSWTYJWCAYLXRAUDDUAJZYKHADRSYMYKVDADGWCDW
-      DWBWJTWTXARWEVGWFXSWPXPXAOJZXPPLZDXPQNZPLZKZUGYDXSBCKDEFXSCYGVBUHXSYNXTYO
-      YRXEYCXSXPXDXAOXSCDYGYEYHWGZWHXSXPXDPYSURXSYQYBXSYPYAPXSXPXDDQYSWKURVKWLW
-      MXSWQXGXSBCDEFYGUHVKVMWN $.
+      fzossnn elfzolt2 syl nnzd evend2 mtbid nelne2 liouoddnegdlem negmodndvdsd
+      wne breq1d oveq2d ifbieq12d eqtrd pm2.61dan ) ADCUAJZCKELZCELZKZUBAWOUCZW
+      QMWPWRWSWQCDUFNZDUDUENZOJZWTPLZDWTQNZPLZKZUGZXCMWSBCDEFACRSZWOITZUHWSXBXC
+      XFWSWTMXAOADUISZWOWTMUBZGDCUJUKZWSXAWSDADULSZWOADGUQTZUMUNUOUPWSXCMPLMWSW
+      TMPXLURUSUTVAZWSBCKCDEFWSCXIVBXIWSCKDUFNZMWTWSXKXPMUBZXLWSCVCSXMXKXQVDWSC
+      XIVEXNCDVFVGVHXLVIVJWSWRMKMWSWQMXOVKVLUTVMAWOVNZUCZXDXAOJZXEDXDQNZPLZKZUG
+      ZXGKWPWRXSWTDAXJXRGTZXSVODVPNZUIWTDVTXSCDAXHXRITZYEAXRVQZVRZVSZXSWTYFSWTD
+      OJYIWTVODWAWBXSWTRSXARSZVNZWTXAWIXSWTYJWCAYLXRAUDDUAJZYKHADRSYMYKVDADGWCD
+      WDWBWETWTXARWFVGWGXSWPXPXAOJZXPPLZDXPQNZPLZKZUGYDXSBCKDEFXSCYGVBUHXSYNXTY
+      OYRXEYCXSXPXDXAOXSCDYGYEYHWHZWJXSXPXDPYSURXSYQYBXSYPYAPXSXPXDDQYSWKURVKWL
+      WMXSWQXGXSBCDEFYGUHVKVMWN $.
   $}
 
   ${
@@ -892631,11 +892635,11 @@ $)
           ( lam ` a ) = -u 1 /\ ( lam ` b ) = -u 1 ) ) $=
         ( vr vx c2 cmul co cv wceq cliou cfv c1 w3a cn wrex wcel caddc cneg 2nn
         c4 liougbprmd a1i cc liounnclcn syl mullidd liou2 eqtrdi lioupairmulimd
-        mpd wb nncnd cprime prmnn mulcld mulcomd mul22d eqtrd lioupaireq mpbid
-        ) AIBJKZIJKZCLDLUAKZMCLNOPUBZMZDLNOVHMZQDRSCRSZUDBJKZVGMVIVJQDRSCRSZAVE
-        GLHLUAKMGLNOPMHLNOPMQHRSGRSVKABGHEFUEAHGPVHIVECDIRTAUCUFZAPINOZJKVOVHAV
-        OAIRTVOUGTVNIUHUIUJUKULUMUNAVFVLMVKVMUOAVFIVEJKVLAVEIAIBAIVNUPZABABUQTB
-        RTEBURUIUPZUSVPUTABVQVAVBVHVLVFCDVCUIVD $.
+        mpd nncnd cprime prmnn mulcld mulcomd mul22d eqtrd lioupairlem2 mpbid
+        wb ) AIBJKZIJKZCLDLUAKZMCLNOPUBZMZDLNOVHMZQDRSCRSZUDBJKZVGMVIVJQDRSCRSZ
+        AVEGLHLUAKMGLNOPMHLNOPMQHRSGRSVKABGHEFUEAHGPVHIVECDIRTAUCUFZAPINOZJKVOV
+        HAVOAIRTVOUGTVNIUHUIUJUKULUMUNAVFVLMVKVMVDAVFIVEJKVLAVEIAIBAIVNUOZABABU
+        PTBRTEBUQUIUOZURVPUSABVQUTVAVHVLVFCDVBUIVC $.
     $}
 
     $( Alternate proof of ~ liougb4prmgt3d by gap descent and quadratic
@@ -892673,20 +892677,20 @@ $)
       ( vv vu cliou cfv c1 wceq c4 cmul co cv cn wrex wa wcel c3 cneg caddc w3a
       vp cdvds wbr cprime adantr nnzd simpr liounegprmexd cdiv simpl adantl syl
       prmnn nncnd lioudivprm1d simpld simprd c2 c5 cuz c8 liougb8 oveq2d eqtrdi
-      4t2e8 lioupaireq mpbiri cdc liougb12 4t3e12 clt 3re a1i 5re eluzelre 3lt5
-      wb eluzle ltletrd liougb4prmgt3d prm23ge5 mpjao3dan liougb4mulposd nnne0d
-      cr divcan2d mpbid rexlimddv liougb4pos sylan liounncl elpri 3syl mpjaodan
-      cpr wo ) ABHIZJUAZKZLBMNZCODOUBNZKCOHIXAKZDOHIXAKZUCDPQCPQZWTJKZAXBRZUDOZ
-      BUEUFZXGUDUGXIBUDXIBABPSZXBEUHZUIAXBUJZUKXIXJUGSZXKRZRZLXJBXJULNZMNZMNZXD
-      KXEXFUCDPQCPQZXGXQFGXJXRCDXQXJXQXOXJPSXPXOXIXOXKUMUNZXJUPUOZUQZXQXRPSZXRH
-      IJKZXQXJBXIXLXPXMUHZYBXPXKXIXOXKUJUNXIXBXPXNUHURZUSXQYEYFYHUTXQXOLXJMNZGO
-      FOUBNZKGOHIXAKZFOHIXAKZUCFPQGPQZYBXOXJVAKZYMXJTKZXJVBVCISZXOYNRZYMVDYJKYK
-      YLUCFPQGPQZGFVEYQYIVDKYMYRVTYQYILVAMNVDYQXJVALMXOYNUJVFVHVGXAVDYIGFVIUOVJ
-      XOYORZYMJVAVKZYJKYKYLUCFPQGPQZGFVLYSYIYTKYMUUAVTYSYILTMNYTYSXJTLMXOYOUJVF
-      VMVGXAYTYIGFVIUOVJXOYPRXJGFXOYPUMYPTXJVNUFXOYPTVBXJTWHSYPVOVPVBWHSYPVQVPV
-      BXJVRTVBVNUFYPVSVPVBXJWAWBUNWCXJWDWEUOWFXQXTXCKYAXGVTXQXSBLMXQBXJXQBYGUQY
-      DXQXJYCWGWIVFXAXCXTCDVIUOWJWKAXLXHXGEBCDWLWMAXLWTXAJWRSXBXHWSEBWNWTXAJWOW
-      PWQ $.
+      wb 4t2e8 lioupairlem2 mpbiri cdc liougb12 4t3e12 clt 3re a1i 5re eluzelre
+      cr eluzle ltletrd liougb4prmgt3d prm23ge5 mpjao3dan liougb4mulposd nnne0d
+      3lt5 divcan2d mpbid rexlimddv liougb4pos sylan cpr wo liounncl elpri 3syl
+      mpjaodan ) ABHIZJUAZKZLBMNZCODOUBNZKCOHIXAKZDOHIXAKZUCDPQCPQZWTJKZAXBRZUD
+      OZBUEUFZXGUDUGXIBUDXIBABPSZXBEUHZUIAXBUJZUKXIXJUGSZXKRZRZLXJBXJULNZMNZMNZ
+      XDKXEXFUCDPQCPQZXGXQFGXJXRCDXQXJXQXOXJPSXPXOXIXOXKUMUNZXJUPUOZUQZXQXRPSZX
+      RHIJKZXQXJBXIXLXPXMUHZYBXPXKXIXOXKUJUNXIXBXPXNUHURZUSXQYEYFYHUTXQXOLXJMNZ
+      GOFOUBNZKGOHIXAKZFOHIXAKZUCFPQGPQZYBXOXJVAKZYMXJTKZXJVBVCISZXOYNRZYMVDYJK
+      YKYLUCFPQGPQZGFVEYQYIVDKYMYRVHYQYILVAMNVDYQXJVALMXOYNUJVFVIVGXAVDYIGFVJUO
+      VKXOYORZYMJVAVLZYJKYKYLUCFPQGPQZGFVMYSYIYTKYMUUAVHYSYILTMNYTYSXJTLMXOYOUJ
+      VFVNVGXAYTYIGFVJUOVKXOYPRXJGFXOYPUMYPTXJVOUFXOYPTVBXJTVTSYPVPVQVBVTSYPVRV
+      QVBXJVSTVBVOUFYPWHVQVBXJWAWBUNWCXJWDWEUOWFXQXTXCKYAXGVHXQXSBLMXQBXJXQBYGU
+      QYDXQXJYCWGWIVFXAXCXTCDVJUOWJWKAXLXHXGEBCDWLWMAXLWTXAJWNSXBXHWOEBWPWTXAJW
+      QWRWS $.
   $}
 
   ${
@@ -892724,9 +892728,9 @@ $)
         ( lam ` a ) = -u 1 /\ ( lam ` b ) = -u 1 ) ) $=
       ( cn wcel c4 cdvds wbr co cv wceq cliou cfv c1 cneg w3a wrex wb 4nn nncnd
       wa cdiv caddc nndivdvds mpan2 biimpa liougb4nnd simpl a1i nnne0d divcan2d
-      cmul lioupaireq syl mpbid ) ADEZFAGHZUAZFAFUBIZULIZBJCJUCIZKBJLMNOKZCJLMN
-      OKZPCDQBDQZAVAKVBVCPCDQBDQZURUSBCUPUQUSDEZUPFDEZUQVFRSAFUDUEUFUGURUTAKVDV
-      ERURAFURAUPUQUHTURFVGURSUIZTURFVHUJUKNOAUTBCUMUNUO $.
+      cmul lioupairlem2 syl mpbid ) ADEZFAGHZUAZFAFUBIZULIZBJCJUCIZKBJLMNOKZCJL
+      MNOKZPCDQBDQZAVAKVBVCPCDQBDQZURUSBCUPUQUSDEZUPFDEZUQVFRSAFUDUEUFUGURUTAKV
+      DVERURAFURAUPUQUHTURFVGURSUIZTURFVHUJUKNOAUTBCUMUNUO $.
   $}
 
   ${
@@ -892761,12 +892765,12 @@ $)
         ( lam ` a ) = -u 1 /\ ( lam ` b ) = -u 1 ) ) $=
       ( vx vy c1 c3 co cmul cv wceq cliou cfv cn wrex c8 cdc cdiv caddc cneg c2
       liougb18 wcel cprime 3prm lioudivprmm1d simpld simprd lioudivprm1d oveq2d
-      w3a a1i neg1cn mulridi eqtrdi lioupairmulimd mpi wb mul33div2d lioupaireq
-      nncnd syl mpbid ) AKUAUBZBLUCMZLUCMZNMZCODOUDMZPCOQRKUEZPZDOQRVNPZUPDSTCS
-      TZUFBNMZVMPVOVPUPDSTCSTZAVIIOJOUDMPIOQRVNPJOQRVNPUPJSTISTVQIJUGAJIVNVNVKV
-      ICDAVKSUHZVKQRZKPZALVJAVJSUHZVJQRVNPZALBELUIUHAUJUQZFHUKZULWEGAWCWDWFUMUN
-      ZULAVNWANMVNKNMVNAWAKVNNAVTWBWGUMUOVNURUSUTVAVBAVLVRPVQVSVCABABEVFVDVNVRV
-      LCDVEVGVH $.
+      w3a neg1cn mulridi eqtrdi lioupairmulimd wb nncnd mul33div2d lioupairlem2
+      a1i mpi syl mpbid ) AKUAUBZBLUCMZLUCMZNMZCODOUDMZPCOQRKUEZPZDOQRVNPZUPDST
+      CSTZUFBNMZVMPVOVPUPDSTCSTZAVIIOJOUDMPIOQRVNPJOQRVNPUPJSTISTVQIJUGAJIVNVNV
+      KVICDAVKSUHZVKQRZKPZALVJAVJSUHZVJQRVNPZALBELUIUHAUJVEZFHUKZULWEGAWCWDWFUM
+      UNZULAVNWANMVNKNMVNAWAKVNNAVTWBWGUMUOVNUQURUSUTVFAVLVRPVQVSVAABABEVBVCVNV
+      RVLCDVDVGVH $.
   $}
 
   ${
@@ -892837,11 +892841,11 @@ $)
       ( ( 2 x. N ) = ( a + b ) /\
         ( lam ` a ) = -u 1 /\ ( lam ` b ) = -u 1 ) ) $=
       ( vp cliou cfv c1 wceq co cv cn wrex wa wcel adantr simpr cprime c2 caddc
-      cneg cmul w3a nncnd 2timesd lioupairexd cdvds wbr exprmfctd simprl simprr
-      liougb2prmdivd rexlimddv cpr wo liounncl elpri 3syl mpjaodan ) ABHIZJUCZK
-      ZUABUDLZCMDMUBLKCMHIVCKDMHIVCKUEDNOCNOZVBJKZAVDPZBBVCVECDABNQZVDERZVJVHBV
-      HBVJUFUGAVDSZVKUHAVGPZGMBUIUJZVFGTAVMGTOVGABGEFUKRVLGMTQZVMPZPGMBCDVLVIVO
-      AVIVGERRVLVGVOAVGSRVLVNVMULVLVNVMUMUNUOAVIVBVCJUPQVDVGUQEBURVBVCJUSUTVA
+      cneg w3a nncnd 2timesd lioupairlem1 cdvds exprmfctd simprl liougb2prmdivd
+      cmul wbr simprr rexlimddv cpr wo liounncl elpri 3syl mpjaodan ) ABHIZJUCZ
+      KZUABULLZCMDMUBLKCMHIVCKDMHIVCKUDDNOCNOZVBJKZAVDPZBBVCVECDABNQZVDERZVJVHB
+      VHBVJUEUFAVDSZVKUGAVGPZGMBUHUMZVFGTAVMGTOVGABGEFUIRVLGMTQZVMPZPGMBCDVLVIV
+      OAVIVGERRVLVGVOAVGSRVLVNVMUJVLVNVMUNUKUOAVIVBVCJUPQVDVGUQEBURVBVCJUSUTVA
       $.
   $}
 
@@ -892861,10 +892865,10 @@ $)
       ( c2 co cv wceq cliou cfv c1 w3a cn wrex wcel clt wbr syl cdiv cmul caddc
       cneg cuz cz cdvds wb evenelz evend2 zcnd 2cnd crp 2rp a1i rpne0d divcan2d
       mpbid breqtrrd zred ltmulgt11d mpbird eluz2b1 sylanbrc eluz2nn liougb2nnd
-      lioupaireq ) AGBGUAHZUBHZCIDIUCHZJCIKLMUDZJZDIKLVKJZNDOPCOPZBVJJVLVMNDOPC
-      OPZAVHCDAVHGUELQZVHOQAVHUFQZMVHRSZVPAGBUGSZVQEABUFQZVSVQUHAVSVTEBUITZBUJT
-      URZAVRGVIRSAGBVIRFABGABWAUKAULAGGUMQAUNUOZUPUQZUSAVHGAVHWBUTWCVAVBZVHVCVD
-      VHVETWEVFAVIBJVNVOUHWDVKBVICDVGTUR $.
+      lioupairlem2 ) AGBGUAHZUBHZCIDIUCHZJCIKLMUDZJZDIKLVKJZNDOPCOPZBVJJVLVMNDO
+      PCOPZAVHCDAVHGUELQZVHOQAVHUFQZMVHRSZVPAGBUGSZVQEABUFQZVSVQUHAVSVTEBUITZBU
+      JTURZAVRGVIRSAGBVIRFABGABWAUKAULAGGUMQAUNUOZUPUQZUSAVHGAVHWBUTWCVAVBZVHVC
+      VDVHVETWEVFAVIBJVNVOUHWDVKBVICDVGTUR $.
   $}
 
   ${
