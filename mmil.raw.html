@@ -4071,9 +4071,8 @@ that we are evaluating functions within their domains.
 
 <tr>
   <td>caofass</td>
-  <td><i>none</i></td>
-  <td>presumably provable with added conditions similar to those
-  in ~ ofvalg</td>
+  <td>~ caofassg</td>
+  <td>adds set existence conditions</td>
 </tr>
 
 <tr>
@@ -4084,8 +4083,8 @@ that we are evaluating functions within their domains.
 
 <tr>
   <td>caofdir</td>
-  <td><i>none</i></td>
-  <td>this should be directly analogous to caofdi and ~ caofdig</td>
+  <td>~ caofdirg</td>
+  <td>adds set existence conditions</td>
 </tr>
 
 <tr>
@@ -5058,8 +5057,12 @@ middle in its proof.</TD>
 brdom2 , bren2 , domdifsn</TD>
 <TD><I>none</I></TD>
 <TD>Many aspects of strict dominance as developed in set.mm rely
-on excluded middle and a different definition would be needed if
-we wanted strict dominance to have the expected properties.</TD>
+on excluded middle. Perhaps if we want strict dominance
+we could consider a definition such as "B strictly dominates
+A iff A is in one to one correspondence with a proper subset
+of B" where "proper subset", presumably, uses a definition
+such as there being an element of B which is not an element of
+the subset.</TD>
 </TR>
 
 <TR>
@@ -14226,32 +14229,14 @@ intuitionistic and it is lightly used in set.mm</TD>
 </tr>
 
 <tr>
-  <td>srabase</td>
-  <td>~ srabaseg</td>
-  <td>adds set existence condition</td>
-</tr>
-
-<tr>
   <td>sraaddg</td>
   <td>~ sraaddgg</td>
   <td>adds set existence condition</td>
 </tr>
 
 <tr>
-  <td>sramulr</td>
-  <td>~ sramulrg</td>
-  <td>adds set existence condition</td>
-</tr>
-
-<tr>
   <td>srasca</td>
   <td>~ srascag</td>
-  <td>adds set existence condition</td>
-</tr>
-
-<tr>
-  <td>sravsca</td>
-  <td>~ sravscag</td>
   <td>adds set existence condition</td>
 </tr>
 
@@ -14282,12 +14267,6 @@ intuitionistic and it is lightly used in set.mm</TD>
 <tr>
   <td>sralmod0</td>
   <td>~ sralmod0g</td>
-  <td>adds set existence condition</td>
-</tr>
-
-<tr>
-  <td>rlmval</td>
-  <td>~ rlmvalg</td>
   <td>adds set existence condition</td>
 </tr>
 
@@ -14601,12 +14580,6 @@ intuitionistic and it is lightly used in set.mm</TD>
 </tr>
 
 <tr>
-  <td>zlmbas</td>
-  <td>~ zlmbasg</td>
-  <td>adds set existence condition</td>
-</tr>
-
-<tr>
   <td>zlmplusg</td>
   <td>~ zlmplusgg</td>
   <td>adds set existence condition</td>
@@ -14709,24 +14682,6 @@ intuitionistic and it is lightly used in set.mm</TD>
 </tr>
 
 <tr>
-  <td>sraassab</td>
-  <td><i>none</i></td>
-  <td>presumably provable if we define Cntr</td>
-</tr>
-
-<tr>
-  <td>sraassa</td>
-  <td><i>none</i></td>
-  <td>the set.mm proof uses sraassab</td>
-</tr>
-
-<tr>
-  <td>rlmassa</td>
-  <td><i>none</i></td>
-  <td>the set.mm proof uses sraassa</td>
-</tr>
-
-<tr>
   <td>asclval</td>
   <td>~ asclvald</td>
   <td>requires that ` W ` is a left module and a ring</td>
@@ -14747,9 +14702,7 @@ intuitionistic and it is lightly used in set.mm</TD>
 <tr>
   <td>zlmassa</td>
   <td><i>none</i></td>
-  <td>The set.mm proof uses zlmlmod . It also uses zlmbas
-  in a way which might not be possible to replace with
-  ~ zlmbasg .</td>
+  <td>The set.mm proof uses zlmlmod .</td>
 </tr>
 
 <tr>
@@ -14858,16 +14811,6 @@ intuitionistic and it is lightly used in set.mm</TD>
 </tr>
 
 <tr>
-  <td>psrlmod</td>
-  <td><i>none</i></td>
-  <td>The set.mm proof uses caofdir and caofass . Adding
-  set existence conditions, as ~ caofdig does, would not
-  seem to need a change to the statement of psrlmod .
-  There would appear to be no need for ` I ` to be
-  finite.</td>
-</tr>
-
-<tr>
   <td>psr1cl</td>
   <td>~ psr1clfi</td>
   <td>requires a finite index set</td>
@@ -14906,8 +14849,7 @@ intuitionistic and it is lightly used in set.mm</TD>
 <tr>
   <td>psrass23l</td>
   <td><i>none</i></td>
-  <td>depends on a variety of ` mPwSer ` and ` gsum ` theorems,
-  as well as scalar field theorems like psrvscaval</td>
+  <td>the set.mm proof uses gsummulc2</td>
 </tr>
 
 <tr>
@@ -14919,8 +14861,7 @@ intuitionistic and it is lightly used in set.mm</TD>
 <tr>
   <td>psrass23</td>
   <td><i>none</i></td>
-  <td>depends on a variety of ` mPwSer ` and ` gsum ` theorems,
-  as well as scalar field theorems like psrvscaval</td>
+  <td>the set.mm proof uses gsummulc2 and psrass23l</td>
 </tr>
 
 <tr>
@@ -14946,7 +14887,7 @@ intuitionistic and it is lightly used in set.mm</TD>
 <tr>
   <td>psrassa</td>
   <td><i>none</i></td>
-  <td>the set.mm proof uses psrlmod and psrass23</td>
+  <td>the set.mm proof uses psrass23</td>
 </tr>
 
 <tr>
@@ -15112,7 +15053,7 @@ intuitionistic and it is lightly used in set.mm</TD>
 <tr>
   <td>mpllmod , mpllmodd</td>
   <td><i>none</i></td>
-  <td>the set.mm proof uses psrlmod and mpllss</td>
+  <td>may be possible now that we have ~ psrlmod and ~ mpllssfi</td>
 </tr>
 
 <tr>
@@ -19897,15 +19838,83 @@ intuitionistic and it is lightly used in set.mm</TD>
 </tr>
 
 <tr>
-  <td>irrapx1 and lemmas</td>
+  <td>fphpd</td>
   <td><i>none</i></td>
-  <td>There are parts about the maximum of two real numbers
-  which should work (but with a change in notation).  There
-  are parts about modulus on real numbers which may need to
-  specify irrational numbers or something.  The use of
-  ctbnfien may be adaptable as the subset involved appears
-  to be a decidable subset.  Irrational presumably needs to
-  be expressed as being apart from any rational number.</td>
+  <td>the theorem is stated in terms of strict dominance, but
+  even if we defined that, it isn't clear that this sort
+  of pigeonhole principle would apply - there is no restriction
+  to finite sets</td>
+</tr>
+
+<tr>
+  <td>fphpdo</td>
+  <td><i>none</i></td>
+  <td>the set.mm proof uses fphpd and real number trichotomy</td>
+</tr>
+
+<tr>
+  <td>irrapxlem1</td>
+  <td><i>none</i></td>
+  <td>The set.mm proof uses fphpdo . Because of the equally
+  spaced nature of the sections, it seems likely there is
+  a proof which doesn't use a pigeonhole principle as general
+  as fphpdo .</td>
+</tr>
+
+<tr>
+  <td>irrapxlem2</td>
+  <td><i>none</i></td>
+  <td>the set.mm proof uses irrapxlem1 . It uses flcl which
+  can presumably be replaced by ~ flapcl .  It uses intfrac
+  and modelico for which we probably want analogues to
+  ~ intqfrac and ~ modqelico which accept arguments which
+  are rational or irrational.</td>
+</tr>
+
+<tr>
+  <td>irrapxlem3</td>
+  <td><i>none</i></td>
+  <td>the set.mm proof uses irrapxlem2 . It uses flcl which
+  can presumably be replaced by ~ flapcl .  It uses flword2 ,
+  modfrac and modcl for which we probably want analogues to
+  ~ flqword2 , ~ modqfrac and ~ modqcl which accept arguments which
+  are rational or irrational.</td>
+</tr>
+
+<tr>
+  <td>irrapxlem4</td>
+  <td><i>none</i></td>
+  <td>The set.mm proof uses irrapxlem3 . It uses flge0nn0
+  for which we probably want an analogue to
+  ~ flqge0nn0 which accepts arguments which
+  are rational or irrational. It uses fllep1 which can be
+  replaced by ~ flaplelt .  The use of max2 can be changed
+  to ~ maxle2 with similar changes throughout for the
+  maximum of two real numbers.</td>
+</tr>
+
+<tr>
+  <td>irrapxlem5</td>
+  <td><i>none</i></td>
+  <td>The set.mm proof uses irrapxlem4 .  The notes there apply
+  here too, but there don't seem to be new issues.</td>
+</tr>
+
+<tr>
+  <td>irrapxlem6</td>
+  <td><i>none</i></td>
+  <td>the set.mm proof should work once we have irrapxlem5</td>
+</tr>
+
+<tr>
+  <td>irrapx1</td>
+  <td><i>none</i></td>
+  <td>The set.mm proof uses irrapxlem6 .
+  The use of rencldnfi and ctbnfien may be adaptable, using
+  theorems like ~ ctinf , ~ ctssdc , or similar theorems which
+  could be proved, but even although we seem to have enough
+  decidability to make this work, various details would need
+  to change from set.mm.</td>
 </tr>
 
 <tr>
@@ -19919,11 +19928,9 @@ intuitionistic and it is lightly used in set.mm</TD>
   <td>pellexlem5</td>
   <td><i>none</i></td>
   <td>We'll need to figure out whether there is a version
-  of fiphp3d which works (or a way to replace it).  There's
-  also work to be done on the floor functions (which
-  probably involve some theorems - ~ nonsq or something
-  along those lines - which let us divide into two cases
-  both of which work - for example ~ flqcl and ~ flapcl ).
+  of fiphp3d which works (or a way to replace it).  The use
+  of the floor functions can presumably be adapted using
+  ~ sqrtrirr , ~ flapcl and similar theorems.
   There's a usage of sbth which will need to be looked into.</td>
 </tr>
 
