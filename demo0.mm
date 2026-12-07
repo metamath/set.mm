@@ -7,8 +7,8 @@ $( Metamath is a formal language and associated computer program for
    https://github.com/metamath/set.mm, and feel free to ask questions at
    https://groups.google.com/g/metamath. $)
 
-$( The database demo0.mm was created by Norman Megill.  This is the version
-   of 1-Jan-2004. $)
+$( The database demo0.mm was created by Norman Megill.
+   This is the version of 1-Jan-2004. $)
 
 
 $( !

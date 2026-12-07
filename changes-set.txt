@@ -24,7 +24,6 @@ proposed  dfss2     sseqin
 proposed  dfss3f    dfss2f
 proposed  dfss6     dfss3
 proposed  dfss3     dfss2
-proposed  fidmfisupp fdmfifsupp merge duplicate theorems
 proposed  grplmulf1o grpladdf1o
 proposed  df-rgmod  df-rlm
 proposed  crglmod   crlm
@@ -101,6 +100,96 @@ Date      Old         New         Notes
                                   removed antecedent
  7-Dec-26 uniqs       [same]      Weakened antecedent
  7-Dec-26 rnresequniqs [same]     Weakened antecedent
+29-Nov-26 hirstL-ax3  mend-3      Moved from JU's mathbox to main set.mm
+29-Nov-26 ax3h        mend-ax3    Moved from JU's mathbox to main set.mm
+23-Nov-26 ---         ---         Moved section "Polynomial quotient and
+                                  polynomial remainder" from TA's mathbox
+                                  to main set.mm
+23-Nov-26 riotaeqbidva [same]     Moved from TA's mathbox to main set.mm
+23-Nov-26 nn0disj01   [same]      Moved from TA's mathbox to main set.mm
+23-Nov-26 nn0split01  [same]      Moved from TA's mathbox to main set.mm
+23-Nov-26 gsumtp      [same]      Moved from TA's mathbox to main set.mm
+23-Nov-26 grpidcld    [same]      Moved from TA's mathbox to main set.mm
+23-Nov-26 grpsubcld   [same]      Moved from TA's mathbox to main set.mm
+23-Nov-26 subrgmcld   [same]      Moved from TA's mathbox to main set.mm
+23-Nov-26 lmhmghmd    [same]      Moved from TA's mathbox to main set.mm
+23-Nov-26 imaslmod    [same]      Moved from TA's mathbox to main set.mm
+23-Nov-26 imasmhm     [same]      Moved from TA's mathbox to main set.mm
+23-Nov-26 imasghm     [same]      Moved from TA's mathbox to main set.mm
+23-Nov-26 imasrhm     [same]      Moved from TA's mathbox to main set.mm
+23-Nov-26 imaslmhm    [same]      Moved from TA's mathbox to main set.mm
+23-Nov-26 eqgvscpbl   [same]      Moved from TA's mathbox to main set.mm
+23-Nov-26 qusvscpbl   [same]      Moved from TA's mathbox to main set.mm
+23-Nov-26 qusvsval    [same]      Moved from TA's mathbox to main set.mm
+23-Nov-26 quslmod     [same]      Moved from TA's mathbox to main set.mm
+23-Nov-26 quslmhm     [same]      Moved from TA's mathbox to main set.mm
+23-Nov-26 lmhmqusker  [same]      Moved from TA's mathbox to main set.mm
+23-Nov-26 lmicqusker  [same]      Moved from TA's mathbox to main set.mm
+23-Nov-26 ressasclcl  [same]      Moved from TA's mathbox to main set.mm
+23-Nov-26 evl1fpws    [same]      Moved from TA's mathbox to main set.mm
+23-Nov-26 deg1le1     [same]      Moved from TA's mathbox to main set.mm
+23-Nov-26 ressdeg1    [same]      Moved from TA's mathbox to main set.mm
+23-Nov-26 deg1addlt   [same]      Moved from TA's mathbox to main set.mm
+23-Nov-26 evl1deg1    [same]      Moved from TA's mathbox to main set.mm
+23-Nov-26 evl1deg2    [same]      Moved from TA's mathbox to main set.mm
+23-Nov-26 evl1deg3    [same]      Moved from TA's mathbox to main set.mm
+23-Nov-26 evls1degle1 [same]      Moved from TA's mathbox to main set.mm
+23-Nov-26 ressply10g  [same]      Moved from TA's mathbox to main set.mm
+23-Nov-26 ressply1mon1p [same]    Moved from TA's mathbox to main set.mm
+23-Nov-26 ressply1invg [same]     Moved from TA's mathbox to main set.mm
+23-Nov-26 ressply1sub [same]      Moved from TA's mathbox to main set.mm
+23-Nov-26 evls1subd   [same]      Moved from TA's mathbox to main set.mm
+22-Nov-26 bru3sqbru2  [same]      Moved from AV's mathbox to main set.mm
+22-Nov-26 cbru        [same]      Moved from AV's mathbox to main set.mm
+22-Nov-26 df-bru      [same]      Moved from AV's mathbox to main set.mm
+22-Nov-26 bruval      [same]      Moved from AV's mathbox to main set.mm
+22-Nov-26 brucn       [same]      Moved from AV's mathbox to main set.mm
+22-Nov-26 bruval2     [same]      Moved from AV's mathbox to main set.mm
+22-Nov-26 bruval3     [same]      Moved from AV's mathbox to main set.mm
+22-Nov-26 bruvalexp   [same]      Moved from AV's mathbox to main set.mm
+22-Nov-26 bru1        [same]      Moved from AV's mathbox to main set.mm
+22-Nov-26 bru2        [same]      Moved from AV's mathbox to main set.mm
+22-Nov-26 bru4        [same]      Moved from AV's mathbox to main set.mm
+22-Nov-26 bru3val     [same]      Moved from AV's mathbox to main set.mm
+22-Nov-26 bru3cj      [same]      Moved from AV's mathbox to main set.mm
+22-Nov-26 bru3sq      [same]      Moved from AV's mathbox to main set.mm
+22-Nov-26 bru3eq      [same]      Moved from AV's mathbox to main set.mm
+22-Nov-26 bru3sqbru   [same]      Moved from AV's mathbox to main set.mm
+20-Nov-26 expgt0b     [same]      Moved from TA's mathbox to main set.mm
+18-Nov-26 mptssALT    mptss       Moved from TA's mathbox to main set.mm
+15-Nov-26 df-ply1     [same]      Add EuclF component
+14-Nov-26 funcnvpr    [same]      Remove sethood antecedent
+14-Nov-26 funcnvtp    [same]      Remove sethood antecedents
+14-Nov-26 funcnvqp    [same]      Remove sethood antecedents
+12-Nov-26 jaodd       [same]      Moved from SN's mathbox to main set.mm
+12-Nov-26 syl3an12    [same]      Moved from SN's mathbox to main set.mm
+12-Nov-26 oexpreposd  [same]      Moved from SN's mathbox to main set.mm
+ 8-Nov-26 rru         rur
+ 8-Nov-26 cardprcALT  [same]      Moved from AD's mathbox to main set.mm
+ 8-Nov-26 cardprcr    [same]      Moved from AD's mathbox to main set.mm
+ 8-Nov-26 onprcALT    [same]      Moved from AD's mathbox to main set.mm
+ 8-Nov-26 onprcr      [same]      Moved from AD's mathbox to main set.mm
+ 8-Nov-26 nelpr       [same]      Moved from TA's mathbox to main set.mm
+ 8-Nov-26 absex       [same]      Moved from SN's mathbox to main set.mm
+ 8-Nov-26 df-cnfld    [same]      Add EuclF component
+31-Oct-26 rngunsnply  [same]      Moved from SO's mathbox to main set.mm
+31-Oct-26 cnsrplycl   [same]      Moved from SO's mathbox to main set.mm
+31-Oct-26 cnsrexpcl   [same]      Moved from SO's mathbox to main set.mm
+31-Oct-26 fsumcnsrcl  [same]      Moved from SO's mathbox to main set.mm
+29-Oct-26 brneqtrd    [same]      Moved from GS's mathbox to main set.mm
+29-Oct-26 frinfm      frinf       Moved from JM's mathbox to main set.mm
+29-Oct-26 welb        [same]      Moved from JM's mathbox to main set.mm
+26-Oct-26 relopabv    ---         obsolete; use relopab instead
+26-Oct-26 eu6w        [same]      Moved from SN's mathbox to main set.mm
+26-Oct-26 nfa1w       [same]      Moved from SN's mathbox to main set.mm
+24-Oct-26 imasgim     [same]      Moved from SO's mathbox to main set.mm
+24-Oct-26 rnmposs     [same]      Moved from TA's mathbox to main set.mm
+22-Oct-26 fidmfisupp  ---         deleted; duplicate of fdmfifsupp
+21-Oct-26 iotain      [same]      Moved from ATS's mathbox to main set.mm
+21-Oct-26 nvelim      [same]      Moved from AV's mathbox to main set.mm
+17-Oct-26 iotan0      [same]      Remove sethood requirement from antecedent
+14-Oct-26 flt4lem*    [same]      Revise to `( A gcd B ) = 1` to shorten overall
+10-Oct-26 f1od2       [same]      Moved from TA's mathbox to main set.mm
 30-Sep-26 cnvssb      [same]      Moved from RP's mathbox to main set.mm
 29-Sep-26 fununiq     [same]      Moved from SF's mathbox to main set.mm
 24-Sep-26 r1omfv      dfhf2       Moved from BTT's mathbox to main set.mm

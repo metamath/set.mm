@@ -4034,6 +4034,7 @@ that we are evaluating functions within their domains.
 <TR>
 <TD>ofval</TD>
 <TD>~ ofvalg </TD>
+<td>adds condition that ` ( C R D ) ` is a set</td>
 </TR>
 
 <tr>
@@ -4070,9 +4071,8 @@ that we are evaluating functions within their domains.
 
 <tr>
   <td>caofass</td>
-  <td><i>none</i></td>
-  <td>presumably provable with added conditions similar to those
-  in ~ ofvalg</td>
+  <td>~ caofassg</td>
+  <td>adds set existence conditions</td>
 </tr>
 
 <tr>
@@ -4083,8 +4083,8 @@ that we are evaluating functions within their domains.
 
 <tr>
   <td>caofdir</td>
-  <td><i>none</i></td>
-  <td>this should be directly analogous to caofdi and ~ caofdig</td>
+  <td>~ caofdirg</td>
+  <td>adds set existence conditions</td>
 </tr>
 
 <tr>
@@ -5057,8 +5057,12 @@ middle in its proof.</TD>
 brdom2 , bren2 , domdifsn</TD>
 <TD><I>none</I></TD>
 <TD>Many aspects of strict dominance as developed in set.mm rely
-on excluded middle and a different definition would be needed if
-we wanted strict dominance to have the expected properties.</TD>
+on excluded middle. Perhaps if we want strict dominance
+we could consider a definition such as "B strictly dominates
+A iff A is in one to one correspondence with a proper subset
+of B" where "proper subset", presumably, uses a definition
+such as there being an element of B which is not an element of
+the subset.</TD>
 </TR>
 
 <TR>
@@ -5548,23 +5552,54 @@ that rabfi implies excluded middle</TD>
   <td>the set.mm proof uses fofi</td>
 </tr>
 
+<tr>
+  <td>df-fsupp</td>
+  <td>~ df-fsuppfi</td>
+  <td>the set.mm definition is likely to have the desired
+  properties only in the presence of double negation elimination</td>
+</tr>
+
+<tr>
+  <td>isfsupp</td>
+  <td>~ isfsuppfi</td>
+  <td>reflects ~ df-fsuppfi definition</td>
+</tr>
+
+<tr>
+  <td>isfsuppd</td>
+  <td>~ isfsuppfid</td>
+  <td>reflects ~ df-fsuppfi definition</td>
+</tr>
+
+<tr>
+  <td>funisfsupp</td>
+  <td>~ funisfsuppdc</td>
+  <td>adds decidability conditions</td>
+</tr>
+
+<tr>
+  <td>fsuppimp , fsuppimpd</td>
+  <td>~ funisfsuppdc</td>
+  <td>if the goal is to connect ` finSupp ` ( ~ df-fsuppfi )
+  with ` supp ` ( ~ df-supp ) we do not have any way to do
+  that with conditions weaker than the  ~ funisfsuppdc
+  ones.</td>
+</tr>
+
 <TR>
   <TD>fisuppfi</TD>
   <TD>~ preimaf1ofi</TD>
-  <TD>The set.mm proof of fisuppfi uses ssfi</TD>
+  <TD>The set.mm proof of fisuppfi uses ssfi ; compare with
+  ~ fdmfifsupp which is based on a different concept
+  of finitely supported</TD>
 </TR>
-
-<tr>
-  <td>fidmfisupp</td>
-  <td><i>none</i></td>
-  <td>additional decidability conditions would apparently
-  be needed; the set.mm proof uses fisuppfi</td>
-</tr>
 
 <tr>
   <td>finnzfsuppd</td>
   <td><i>none</i></td>
-  <td>additional conditions would apparently be needed</td>
+  <td>this theorem as stated would appear to require that ` A `
+  is a decidable subset of ` D ` but ~ isfsuppfid is similar
+  and has no such requirement</td>
 </tr>
 
 <tr>
@@ -5574,27 +5609,15 @@ that rabfi implies excluded middle</TD>
 </tr>
 
 <tr>
-  <td>fdmfifsupp</td>
-  <td><i>none</i></td>
-  <td>additional conditions would apparently be needed</td>
-</tr>
-
-<tr>
-  <td>fsuppmptdm</td>
-  <td><i>none</i></td>
-  <td>the set.mm proof uses fdmfifsupp</td>
-</tr>
-
-<tr>
   <td>fndmfisuppfi</td>
   <td><i>none</i></td>
   <td>the set.mm proof uses fdmfisuppfi</td>
 </tr>
 
 <tr>
-  <td>fndmfifsupp</td>
+  <td>suppeqfsuppbi</td>
   <td><i>none</i></td>
-  <td>the set.mm proof uses fdmfifsupp</td>
+  <td>would appear to need additional conditions</td>
 </tr>
 
 <tr>
@@ -5602,7 +5625,7 @@ that rabfi implies excluded middle</TD>
   <td><i>none</i></td>
   <td>although we could prove a modified version of this,
   perhaps it is easier for proofs just to use
-  ~ ssfidc plus ~ funisfsupp</td>
+  ~ ssfidc plus ~ funisfsuppdc</td>
 </tr>
 
 <tr>
@@ -5629,10 +5652,18 @@ that rabfi implies excluded middle</TD>
 <tr>
   <td>fsuppssov1</td>
   <td><i>none</i></td>
-  <td>First step is perhaps to figure out
-  suppssov1 (get our version of suppssov1 similar to
-  the set.mm one and so on). The set.mm proof also
-  uses fsuppsssuppgd .</td>
+  <td>possibly provable but the proof would be different
+  from the set.mm proof</td>
+</tr>
+
+<tr>
+  <td>fsuppxpfi</td>
+  <td><i>none</i></td>
+  <td>Based on how this is used in set.mm it looks like we can add
+  decidable equality for the domains but would like to avoid
+  it for the codomains. Therefore, we'll want to figure out
+  a way to state the conclusion in terms of ` finSupp `
+  somehow.</td>
 </tr>
 
 <tr>
@@ -5654,16 +5685,9 @@ that rabfi implies excluded middle</TD>
 </tr>
 
 <tr>
-  <td>snopfsupp</td>
-  <td>~ snopfsuppdc</td>
-  <td>adds a decidability condition</td>
-</tr>
-
-<tr>
   <td>funsnfsupp</td>
   <td><i>none</i></td>
-  <td>would apparently be provable if ` DECID Y = Z ` were
-  added</td>
+  <td>probably provable using ~ isfsuppfid</td>
 </tr>
 
 <tr>
@@ -5681,21 +5705,30 @@ that rabfi implies excluded middle</TD>
 <tr>
   <td>ressuppfi</td>
   <td><i>none</i></td>
-  <td>although the set.mm proof will not work as-is, the
-  ` ( dom F \ B ) e. Fin ` condition may go a significant
-  part of the way towards making this provable</td>
+  <td>it is worth looking at whether the
+  ` ( dom F \ B ) e. Fin ` condition helps relative to
+  similar theorems</td>
 </tr>
 
 <tr>
   <td>resfsupp</td>
   <td><i>none</i></td>
-  <td>the set.mm proof uses ressuppfi</td>
+  <td>it is worth looking at whether the
+  ` ( dom F \ B ) e. Fin ` condition helps relative to
+  similar theorems</td>
 </tr>
 
 <tr>
   <td>resfifsupp</td>
   <td><i>none</i></td>
   <td>presumably needs additional conditions</td>
+</tr>
+
+<tr>
+  <td>ffsuppbi</td>
+  <td><i>none</i></td>
+  <td>In many cases ~ fsuppeq may be close as we can get, but if
+  ` S ` and ` I ` have decidable equality, see ~ funisfsuppdc .</td>
 </tr>
 
 <tr>
@@ -5713,30 +5746,22 @@ that rabfi implies excluded middle</TD>
 </tr>
 
 <tr>
-  <td>fsuppcolem</td>
+  <td>fsuppcolem , fsuppco</td>
   <td><i>none</i></td>
-  <td>not needed; see fsuppco</td>
-</tr>
-
-<tr>
-  <td>fsuppco</td>
-  <td>~ fsuppcorn</td>
-  <td>adds a set existence condition and more importantly
-  the ` ( F supp Z ) C_ ran G ` condition</td>
+  <td>would seem to need a set existence condition and perhaps
+  ` dom F C_ ran G ` or something like that</td>
 </tr>
 
 <tr>
   <td>fsuppco2</td>
   <td><i>none</i></td>
-  <td>perhaps would need additional conditions such as
-  those at ~ fsuppcorn</td>
+  <td>perhaps would need additional conditions</td>
 </tr>
 
 <tr>
   <td>fsuppcor</td>
   <td><i>none</i></td>
-  <td>perhaps would need additional conditions such as
-  those at ~ fsuppcorn</td>
+  <td>perhaps would need additional conditions</td>
 </tr>
 
 <tr>
@@ -7828,6 +7853,21 @@ favor of theorems in deduction form.</TD>
 <TD><I>none</I></TD>
 <TD>Presumably provable from ~ arch but unused in set.mm.</TD>
 </TR>
+
+<tr>
+  <td>fcdmnn0fsupp</td>
+  <td>~ fcdmnn0fsuppfi</td>
+  <td>adds condition that ` I ` is finite (a version with
+  ` I ` having decidable equality would be possible with
+  basically the same proof)</td>
+</tr>
+
+<tr>
+  <td>fcdmnn0fsuppg</td>
+  <td>~ fcdmnn0fsuppfi</td>
+  <td>to avoid ~ ax-coll we would need a version of ~ funisfsuppdc
+  which does not use ~ ax-coll</td>
+</tr>
 
 <TR>
 <TD>suprzcl</TD>
@@ -12150,7 +12190,9 @@ intuitionistic and it is lightly used in set.mm</TD>
 <TR>
   <TD>ressplusg</TD>
   <TD>~ ressplusgd</TD>
-  <TD>adds set existence condition for ` G `</TD>
+  <TD>adds set existence condition for ` G ` . It would probably
+  be possible to remove that condition using theorems such
+  as ~ slotm and ~ ressmex</TD>
 </TR>
 
 <TR>
@@ -14187,32 +14229,14 @@ intuitionistic and it is lightly used in set.mm</TD>
 </tr>
 
 <tr>
-  <td>srabase</td>
-  <td>~ srabaseg</td>
-  <td>adds set existence condition</td>
-</tr>
-
-<tr>
   <td>sraaddg</td>
   <td>~ sraaddgg</td>
   <td>adds set existence condition</td>
 </tr>
 
 <tr>
-  <td>sramulr</td>
-  <td>~ sramulrg</td>
-  <td>adds set existence condition</td>
-</tr>
-
-<tr>
   <td>srasca</td>
   <td>~ srascag</td>
-  <td>adds set existence condition</td>
-</tr>
-
-<tr>
-  <td>sravsca</td>
-  <td>~ sravscag</td>
   <td>adds set existence condition</td>
 </tr>
 
@@ -14243,12 +14267,6 @@ intuitionistic and it is lightly used in set.mm</TD>
 <tr>
   <td>sralmod0</td>
   <td>~ sralmod0g</td>
-  <td>adds set existence condition</td>
-</tr>
-
-<tr>
-  <td>rlmval</td>
-  <td>~ rlmvalg</td>
   <td>adds set existence condition</td>
 </tr>
 
@@ -14562,12 +14580,6 @@ intuitionistic and it is lightly used in set.mm</TD>
 </tr>
 
 <tr>
-  <td>zlmbas</td>
-  <td>~ zlmbasg</td>
-  <td>adds set existence condition</td>
-</tr>
-
-<tr>
   <td>zlmplusg</td>
   <td>~ zlmplusgg</td>
   <td>adds set existence condition</td>
@@ -14670,24 +14682,6 @@ intuitionistic and it is lightly used in set.mm</TD>
 </tr>
 
 <tr>
-  <td>sraassab</td>
-  <td><i>none</i></td>
-  <td>presumably provable if we define Cntr</td>
-</tr>
-
-<tr>
-  <td>sraassa</td>
-  <td><i>none</i></td>
-  <td>the set.mm proof uses sraassab</td>
-</tr>
-
-<tr>
-  <td>rlmassa</td>
-  <td><i>none</i></td>
-  <td>the set.mm proof uses sraassa</td>
-</tr>
-
-<tr>
   <td>asclval</td>
   <td>~ asclvald</td>
   <td>requires that ` W ` is a left module and a ring</td>
@@ -14708,24 +14702,17 @@ intuitionistic and it is lightly used in set.mm</TD>
 <tr>
   <td>zlmassa</td>
   <td><i>none</i></td>
-  <td>The set.mm proof uses zlmlmod . It also uses zlmbas
-  in a way which might not be possible to replace with
-  ~ zlmbasg .</td>
+  <td>The set.mm proof uses zlmlmod .</td>
 </tr>
 
 <tr>
-  <td>df-mvr</td>
+  <td id="missing-df-opsr">df-opsr</td>
   <td><i>none</i></td>
-  <td>it appears that the set.mm definition might work (most theorems
-  will need ` i e. Fin ` conditions but that's how we expect to use
-  this definition)</td>
-</tr>
-
-<tr>
-  <td>df-mpl</td>
-  <td>~ df-mplcoe</td>
-  <td>our definition does not assume decidable equality for
-  coefficients</td>
+  <td>Defining an order on polynomials requires an order on the
+  underlying ring, and we'll need a slot for lt as the set.mm
+  mechanism of defining lt in terms of ` le ` will not work
+  for rings such as the reals (per ~ ltlenmkv ).  For now we
+  just have unordered polynomials ( ~ df-psr ) not ordered ones.</td>
 </tr>
 
 <tr>
@@ -14735,11 +14722,16 @@ intuitionistic and it is lightly used in set.mm</TD>
 </tr>
 
 <tr>
+  <td>psrbagfsupp</td>
+  <td>~ psrbagfsuppfi</td>
+  <td>requires that the index set is finite</td>
+</tr>
+
+<tr>
   <td>snifpsrbag</td>
-  <td><i>none</i></td>
-  <td>we do not have some of the theorems used in this proof
-  and it appears that if anything like this is possible, it
-  would need some decidable equality conditions added</td>
+  <td>~ snifpsrbagfi</td>
+  <td>adds conditions that the index set is finite and that
+  ` X ` is an element of the index set</td>
 </tr>
 
 <tr>
@@ -14747,6 +14739,7 @@ intuitionistic and it is lightly used in set.mm</TD>
   <td>~ psrbagaddclfi</td>
   <td>for a finite index set</td>
 </tr>
+
 <tr>
   <td><i>in general</i></td>
   <td>the set.mm proof uses fsuppunfi and replacing it
@@ -14756,14 +14749,15 @@ intuitionistic and it is lightly used in set.mm</TD>
 
 <tr>
   <td>psrbaglefi</td>
-  <td>~ psrbaglefifi</td>
+  <td>~ psrbaglefimap</td>
   <td>requires that the index set is finite</td>
 </tr>
 
 <tr>
   <td>psrbagleadd1</td>
-  <td><i>none</i></td>
-  <td>the set.mm proof uses psrbagaddcl</td>
+  <td>~ psrbagleadd1fi</td>
+  <td>requires that the index set is finite and put into
+  deduction form</td>
 </tr>
 
 <tr>
@@ -14780,14 +14774,8 @@ intuitionistic and it is lightly used in set.mm</TD>
 
 <tr>
   <td>psrbas</td>
-  <td>~ psrbasg</td>
+  <td>~ psrbasg , ~ psrbasfi</td>
   <td>adds set existence condition</td>
-</tr>
-
-<tr>
-  <td>psrplusg</td>
-  <td>~ psrplusgg</td>
-  <td>adds set existence conditions</td>
 </tr>
 
 <tr>
@@ -14801,12 +14789,6 @@ intuitionistic and it is lightly used in set.mm</TD>
   <td>rhmpsrlem2</td>
   <td>~ rhmpsrfilem2</td>
   <td>adds condition that ` I ` is finite</td>
-</tr>
-
-<tr>
-  <td>psrmulr</td>
-  <td>~ psrmulrg</td>
-  <td>adds set existence conditions</td>
 </tr>
 
 <tr>
@@ -14826,43 +14808,6 @@ intuitionistic and it is lightly used in set.mm</TD>
   <td>psrmulcl</td>
   <td>~ psrmulclfi</td>
   <td>requires a finite index set</td>
-</tr>
-
-<tr>
-  <td>psrsca</td>
-  <td><i>none</i></td>
-  <td>should be possible now that we have ~ psrmulrg</td>
-</tr>
-
-<tr>
-  <td>psrvscafval</td>
-  <td><i>none</i></td>
-  <td>presumably provable with added set existence conditions
-  (analogous to ~ psrplusgg )</td>
-</tr>
-
-<tr>
-  <td>psrvsca</td>
-  <td><i>none</i></td>
-  <td>the set.mm proof uses psrvscafval</td>
-</tr>
-
-<tr>
-  <td>psrvscaval</td>
-  <td><i>none</i></td>
-  <td>the set.mm proof uses psrvsca</td>
-</tr>
-
-<tr>
-  <td>psrvscacl</td>
-  <td><i>none</i></td>
-  <td>the set.mm proof uses psrvsca</td>
-</tr>
-
-<tr>
-  <td>psrlmod</td>
-  <td><i>none</i></td>
-  <td>the set.mm proof uses psrvsca</td>
 </tr>
 
 <tr>
@@ -14890,16 +14835,21 @@ intuitionistic and it is lightly used in set.mm</TD>
 </tr>
 
 <tr>
-  <td>psrdi , psrdir</td>
-  <td><i>none</i></td>
-  <td>depends on a variety of ` mPwSer ` and ` gsum ` theorems</td>
+  <td>psrdi</td>
+  <td>~ psrdifi</td>
+  <td>requires a finite index set</td>
+</tr>
+
+<tr>
+  <td>psrdir</td>
+  <td>~ psrdirfi</td>
+  <td>requires a finite index set</td>
 </tr>
 
 <tr>
   <td>psrass23l</td>
   <td><i>none</i></td>
-  <td>depends on a variety of ` mPwSer ` and ` gsum ` theorems,
-  as well as scalar field theorems like psrvscaval</td>
+  <td>the set.mm proof uses gsummulc2</td>
 </tr>
 
 <tr>
@@ -14911,55 +14861,101 @@ intuitionistic and it is lightly used in set.mm</TD>
 <tr>
   <td>psrass23</td>
   <td><i>none</i></td>
-  <td>depends on a variety of ` mPwSer ` and ` gsum ` theorems,
-  as well as scalar field theorems like psrvscaval</td>
+  <td>the set.mm proof uses gsummulc2 and psrass23l</td>
 </tr>
 
 <tr>
   <td>psrring</td>
+  <td>~ psrringfi</td>
+  <td>requires a finite index set</td>
+</tr>
+
+<tr>
+  <td>psr1</td>
+  <td>psr1fi</td>
+  <td>requires a finite index set and changes ` D ` to
+  ` NN0 ^m I `</td>
+</tr>
+
+<tr>
+  <td>psrcrng</td>
   <td><i>none</i></td>
-  <td>the set.mm proof uses psrdi and psrdir</td>
+  <td>presumably provable (for a finite number of variables)
+  if we have psrcom</td>
+</tr>
+
+<tr>
+  <td>psrassa</td>
+  <td><i>none</i></td>
+  <td>the set.mm proof uses psrass23</td>
+</tr>
+
+<tr>
+  <td>resspsrbas</td>
+  <td>~ resspsrbasg</td>
+  <td>adds a set existence condition</td>
+</tr>
+
+<tr>
+  <td>resspsrmul</td>
+  <td>~ resspsrmulfi</td>
+  <td>adds condition that the index set is finite</td>
+</tr>
+
+<tr>
+  <td>subrgpsr</td>
+  <td>~ subrgpsrfi</td>
+  <td>adds condition that the index set is finite</td>
+</tr>
+
+<tr>
+  <td>mvrid</td>
+  <td>~ mvridfi</td>
+  <td>adds requirement that the index set is finite</td>
+</tr>
+
+<tr>
+  <td>mvrf</td>
+  <td>~ mvrffi</td>
+  <td>adds requirement that the index set is finite</td>
+</tr>
+
+<tr>
+  <td>mvrf1</td>
+  <td>~ mvrf1fi</td>
+  <td>adds requirement that the index set is finite</td>
+</tr>
+
+<tr>
+  <td>mvrcl2</td>
+  <td>~ mvrcl2fi</td>
+  <td>adds requirement that the index set is finite</td>
 </tr>
 
 <tr>
   <td>mplval</td>
-  <td>~ mplvalcoe</td>
-  <td>adds set existence conditions and changes the expansion
-  of the value to reflect ~ df-mplcoe</td>
+  <td>~ mplvalg</td>
+  <td>adds set existence conditions</td>
 </tr>
 
 <tr>
-  <td>mplbas</td>
-  <td>~ mplbascoe</td>
-  <td>adds set existence conditions and changes the expansion
-  of the value to reflect ~ df-mplcoe</td>
+  <td>mvrcl</td>
+  <td>~ mvrclfi</td>
+  <td>adds requirement that the index set is finite</td>
 </tr>
 
 <tr>
-  <td>mplelbas</td>
-  <td>~ mplelbascoe</td>
-  <td>adds set existence conditions and changes the expansion
-  of the value to reflect ~ df-mplcoe</td>
-</tr>
-
-<tr>
-  <td>mvrcl , mvrf2</td>
-  <td><i>none</i></td>
-  <td>may be feasible (with ` I e. W ` changed to ` I e. Fin ` )
-  if we define mVar</td>
-</tr>
-
-<tr>
-  <td>mplelsfi</td>
-  <td><i>none</i></td>
-  <td>it may be possible to come up with a replacement which takes
-  into account the way ~ df-mplcoe works</td>
+  <td>mvrf2</td>
+  <td>~ mvrf2fi</td>
+  <td>adds requirement that the index set is finite</td>
 </tr>
 
 <tr>
   <td>mplval2</td>
   <td>~ mplval2g</td>
-  <td>adds set existence conditions</td>
+  <td>adds set existence conditions. It would probably be
+  possible to remove those conditions using theorems such
+  as ~ ressmex and ~ elmpocl</td>
 </tr>
 
 <tr>
@@ -14975,16 +14971,20 @@ intuitionistic and it is lightly used in set.mm</TD>
 
 <tr>
   <td>mpllss</td>
-  <td><i>none</i></td>
-  <td>Add a minimum, would require development of scalar multiplication
-  for power series. But it does not seem to require multiplication
-  of two polynomials.</td>
+  <td>~ mpllssfi</td>
+  <td>requires a finite index set</td>
 </tr>
 
 <tr>
-  <td>mplsubrglem , mplsubrg</td>
-  <td><i>none</i></td>
-  <td>would require development of multiplication of two polynomials</td>
+  <td>mplsubrglem</td>
+  <td>~ mplsubrglemcl</td>
+  <td>removes several hypotheses</td>
+</tr>
+
+<tr>
+  <td>mplsubrg</td>
+  <td>~ mplsubrgfi</td>
+  <td>requires a finite index set</td>
 </tr>
 
 <tr>
@@ -14996,14 +14996,14 @@ intuitionistic and it is lightly used in set.mm</TD>
 <tr>
   <td>mplplusg</td>
   <td>~ mplplusgg</td>
-  <td>adds set existence conditions</td>
+  <td>adds set existence conditions.  It would probably be
+  possible to remove those conditions if we prove ressplusg</td>
 </tr>
 
 <tr>
   <td>mplmulr</td>
-  <td><i>none</i></td>
-  <td>should be provable (with set existence conditions) in a manner
-  similar to ~ mplplusgg</td>
+  <td>~ mplmulrg</td>
+  <td>adds set existence conditions</td>
 </tr>
 
 <tr>
@@ -15013,15 +15013,23 @@ intuitionistic and it is lightly used in set.mm</TD>
 </tr>
 
 <tr>
-  <td>mplmul</td>
-  <td><i>none</i></td>
-  <td>the set.mm proof uses psrmulfval and mplmulr</td>
+  <td>mpl1</td>
+  <td>~ mpl1fi</td>
+  <td>requires the polynomial to have a finite number of
+  variables</td>
 </tr>
 
 <tr>
-  <td>mpl1</td>
+  <td>mplsca</td>
   <td><i>none</i></td>
-  <td>the set.mm proof uses mplsubrg and psr1</td>
+  <td>since we have ~ ressscag it would appear we just
+  need psrsca</td>
+</tr>
+
+<tr>
+  <td>mplvsca2</td>
+  <td><i>none</i></td>
+  <td>the set.mm theorem would seem to only need small changes</td>
 </tr>
 
 <tr>
@@ -15043,15 +15051,226 @@ intuitionistic and it is lightly used in set.mm</TD>
 </tr>
 
 <tr>
-  <td>mpllmod</td>
+  <td>mpllmod , mpllmodd</td>
   <td><i>none</i></td>
-  <td>the set.mm proof uses psrlmod and mpllss</td>
+  <td>may be possible now that we have ~ psrlmod and ~ mpllssfi</td>
 </tr>
 
 <tr>
   <td>mplring</td>
+  <td>~ mplringfi</td>
+  <td>requires polynomials to have a finite number of
+  variables</td>
+</tr>
+
+<tr>
+  <td>mpllvec</td>
   <td><i>none</i></td>
-  <td>the set.mm proof uses mplsubrg</td>
+  <td>would appear to be feasible given development of
+  vector spaces, mplsca , and mpllmod</td>
+</tr>
+
+<tr>
+  <td>mplcrng , mplcrngd</td>
+  <td><i>none</i></td>
+  <td>would appear to be feasible if we have psrcrng</td>
+</tr>
+
+<tr>
+  <td>mplassa</td>
+  <td><i>none</i></td>
+  <td>would appear to be feasible if we have psrassa</td>
+</tr>
+
+<tr>
+  <td>mplringd</td>
+  <td>~ mplringfid</td>
+  <td>requires polynomials to have a finite number of
+  variables</td>
+</tr>
+
+<tr>
+  <td>mplascl0 , mplascl1</td>
+  <td><i>none</i></td>
+  <td>the set.mm proof uses mpllmodd</td>
+</tr>
+
+<tr>
+  <td>ressmplbas2</td>
+  <td>~ ressmplbas2fi</td>
+  <td>requires a finite index set</td>
+</tr>
+
+<tr>
+  <td>ressmplbas</td>
+  <td>~ ressmplbasfi</td>
+  <td>requires a finite index set</td>
+</tr>
+
+<tr>
+  <td>ressmplmul</td>
+  <td><i>none</i></td>
+  <td>presumably could be proved with a proof similar to
+  ~ ressmpladd</td>
+</tr>
+
+<tr>
+  <td>ressmplvsca</td>
+  <td><i>none</i></td>
+  <td>presumably could be proved with a proof similar to
+  ~ ressmpladd</td>
+</tr>
+
+<tr>
+  <td>subrgmpl</td>
+  <td><i>none</i></td>
+  <td>apparently provable</td>
+</tr>
+
+<tr>
+  <td>mplsubrgcl</td>
+  <td><i>none</i></td>
+  <td>apparently provable if ` I ` is constrained to be finite</td>
+</tr>
+
+<tr>
+  <td>subrgmvrf</td>
+  <td><i>none</i></td>
+  <td>apparently provable if ` I ` is constrained to be finite</td>
+</tr>
+
+<tr>
+  <td>mplmon</td>
+  <td>~ mplmonfi</td>
+  <td>requires a finite index set</td>
+</tr>
+
+<tr>
+  <td>mplmonmul</td>
+  <td>~ mplmonmulfi</td>
+  <td>for a finite index set</td>
+</tr>
+
+<tr>
+  <td>evlslem4</td>
+  <td><i>none</i></td>
+  <td>this would appear to be doable only if the ring has
+  decidable equality</td>
+</tr>
+
+<tr>
+  <td>psrbagev1</td>
+  <td>~ psrbagev1fi</td>
+  <td>for a finite index set</td>
+</tr>
+
+<tr>
+  <td>psrbagev2</td>
+  <td>~ psrbagev2fi</td>
+  <td>for a finite index set</td>
+</tr>
+
+<tr>
+  <td>evlslem2</td>
+  <td><i>none</i></td>
+  <td>the set.mm proof uses evlslem4</td>
+</tr>
+
+<tr>
+  <td>evlslem3</td>
+  <td><i>none</i></td>
+  <td>the set.mm proof uses mplmon2cl and gsumpt .  The usages of
+  ` if ` should be fine due to ~ psrbagdceq .  The references to
+  the support of a function may be unneeeded because ~ gsumclfi needs
+  finite rather than finitely supported.</td>
+</tr>
+
+<tr>
+  <td>evlslem6</td>
+  <td><i>none</i></td>
+  <td>It would appear that a slightly modified version of the
+  set.mm proof would work.  The use of suppssfifsupp and related
+  steps could apparently be replaced by ~ fdmfifsupp (although
+  looking at where this is used, finitely supported may not be needed
+  and finite might be better).</td>
+</tr>
+
+<tr>
+  <td>evlslem1</td>
+  <td><i>none</i></td>
+  <td>the set.mm proof uses mplascl , evlslem3 , mplassa , mplsca ,
+  evlslem6 , evlslem2 , and gsumpt</td>
+</tr>
+
+<tr>
+  <td>evlseu</td>
+  <td><i>none</i></td>
+  <td>the set.mm proof uses evlslem1 , mplasclf , aspval2 ,
+  and mplbas2</td>
+</tr>
+
+<tr>
+  <td>evlsval2</td>
+  <td><i>none</i></td>
+  <td>the set.mm proof uses evlseu and pwsdiagrhm</td>
+</tr>
+
+<tr>
+  <td>evlsrhm</td>
+  <td><i>none</i></td>
+  <td>the set.mm proof uses evlsval2</td>
+</tr>
+
+<tr>
+  <td>df-psr1</td>
+  <td>~ df-psr1psr</td>
+  <td>Defined in terms of ` mPwSer ` rather than ordPwSer as
+  discussed at the <a href="#missing-df-opsr" >df-opsr entry</a></td>
+</tr>
+
+<tr>
+  <td>psr1val</td>
+  <td>~ psr1valpsr</td>
+  <td>uses ` mPwSer ` instead of ordPwSer</td>
+</tr>
+
+<tr>
+  <td>psr1crng</td>
+  <td><i>none</i></td>
+  <td>would appear to be provable if we have psrcrng</td>
+</tr>
+
+<tr>
+  <td>psr1assa</td>
+  <td><i>none</i></td>
+  <td>would appear to be provable if we have psrassa</td>
+</tr>
+
+<tr>
+  <td>psr1tos</td>
+  <td><i>none</i></td>
+  <td>would need more work on ordered structures in general
+  as well as the power series specific issues described at
+  the <a href="#missing-df-opsr" >df-opsr entry</a></td>
+</tr>
+
+<tr>
+  <td>ply1val</td>
+  <td>~ ply1valg</td>
+  <td>adds set existence condition</td>
+</tr>
+
+<tr>
+  <td>ply1crng</td>
+  <td><i>none</i></td>
+  <td>would appear to be provable if we have psr1crng
+  (we have ~ subrgcrng )</td>
+</tr>
+
+<tr>
+  <td>ply1assa</td>
+  <td><i>none</i></td>
+  <td>may be possible once we have psr1assa</td>
 </tr>
 
 <TR>
@@ -17722,7 +17941,9 @@ intuitionistic and it is lightly used in set.mm</TD>
   <td>lgsqrlem1</td>
   <td><i>none</i></td>
   <td>the set.mm proof uses evl1vard , evl1expd ,
-  evl1scad , ply1scl1 , and evl1subd</td>
+  evl1scad , ply1scl1 , and evl1subd . Although there
+  is a reference to deg1 it does not seem to be used
+  until lgsqrlem4 .</td>
 </tr>
 
 <tr>
@@ -17744,7 +17965,10 @@ intuitionistic and it is lightly used in set.mm</TD>
   deg1pw , deg1sub , deg1nn0clb , and fta1g .
   The use of sbth can apparently be replaced
   by ~ fisbth as this proof already shows that both
-  sets are finite.</td>
+  sets are finite. Perhaps the most graceful way to handle degree
+  will be to speak in terms of an upper bound on the degree
+  (that is, an exponent beyond which all coefficients are
+  zero), which is perhaps a good fit for fta1g .</td>
 </tr>
 
 <tr>
@@ -19576,6 +19800,12 @@ intuitionistic and it is lightly used in set.mm</TD>
 </tr>
 
 <tr>
+  <td>suppiniseg</td>
+  <td>~ suppinisegdc</td>
+  <td>adds decidability condition and is in deduction form</td>
+</tr>
+
+<tr>
   <td>ballotth</td>
   <td>~ ballotfi</td>
   <td>The theorem is in terms of finite subsets of an
@@ -19608,15 +19838,83 @@ intuitionistic and it is lightly used in set.mm</TD>
 </tr>
 
 <tr>
-  <td>irrapx1 and lemmas</td>
+  <td>fphpd</td>
   <td><i>none</i></td>
-  <td>There are parts about the maximum of two real numbers
-  which should work (but with a change in notation).  There
-  are parts about modulus on real numbers which may need to
-  specify irrational numbers or something.  The use of
-  ctbnfien may be adaptable as the subset involved appears
-  to be a decidable subset.  Irrational presumably needs to
-  be expressed as being apart from any rational number.</td>
+  <td>the theorem is stated in terms of strict dominance, but
+  even if we defined that, it isn't clear that this sort
+  of pigeonhole principle would apply - there is no restriction
+  to finite sets</td>
+</tr>
+
+<tr>
+  <td>fphpdo</td>
+  <td><i>none</i></td>
+  <td>the set.mm proof uses fphpd and real number trichotomy</td>
+</tr>
+
+<tr>
+  <td>irrapxlem1</td>
+  <td><i>none</i></td>
+  <td>The set.mm proof uses fphpdo . Because of the equally
+  spaced nature of the sections, it seems likely there is
+  a proof which doesn't use a pigeonhole principle as general
+  as fphpdo .</td>
+</tr>
+
+<tr>
+  <td>irrapxlem2</td>
+  <td><i>none</i></td>
+  <td>the set.mm proof uses irrapxlem1 . It uses flcl which
+  can presumably be replaced by ~ flapcl .  It uses intfrac
+  and modelico for which we probably want analogues to
+  ~ intqfrac and ~ modqelico which accept arguments which
+  are rational or irrational.</td>
+</tr>
+
+<tr>
+  <td>irrapxlem3</td>
+  <td><i>none</i></td>
+  <td>the set.mm proof uses irrapxlem2 . It uses flcl which
+  can presumably be replaced by ~ flapcl .  It uses flword2 ,
+  modfrac and modcl for which we probably want analogues to
+  ~ flqword2 , ~ modqfrac and ~ modqcl which accept arguments which
+  are rational or irrational.</td>
+</tr>
+
+<tr>
+  <td>irrapxlem4</td>
+  <td><i>none</i></td>
+  <td>The set.mm proof uses irrapxlem3 . It uses flge0nn0
+  for which we probably want an analogue to
+  ~ flqge0nn0 which accepts arguments which
+  are rational or irrational. It uses fllep1 which can be
+  replaced by ~ flaplelt .  The use of max2 can be changed
+  to ~ maxle2 with similar changes throughout for the
+  maximum of two real numbers.</td>
+</tr>
+
+<tr>
+  <td>irrapxlem5</td>
+  <td><i>none</i></td>
+  <td>The set.mm proof uses irrapxlem4 .  The notes there apply
+  here too, but there don't seem to be new issues.</td>
+</tr>
+
+<tr>
+  <td>irrapxlem6</td>
+  <td><i>none</i></td>
+  <td>the set.mm proof should work once we have irrapxlem5</td>
+</tr>
+
+<tr>
+  <td>irrapx1</td>
+  <td><i>none</i></td>
+  <td>The set.mm proof uses irrapxlem6 .
+  The use of rencldnfi and ctbnfien may be adaptable, using
+  theorems like ~ ctinf , ~ ctssdc , or similar theorems which
+  could be proved, but even although we seem to have enough
+  decidability to make this work, various details would need
+  to change from set.mm.</td>
 </tr>
 
 <tr>
@@ -19630,11 +19928,9 @@ intuitionistic and it is lightly used in set.mm</TD>
   <td>pellexlem5</td>
   <td><i>none</i></td>
   <td>We'll need to figure out whether there is a version
-  of fiphp3d which works (or a way to replace it).  There's
-  also work to be done on the floor functions (which
-  probably involve some theorems - ~ nonsq or something
-  along those lines - which let us divide into two cases
-  both of which work - for example ~ flqcl and ~ flapcl ).
+  of fiphp3d which works (or a way to replace it).  The use
+  of the floor functions can presumably be adapted using
+  ~ sqrtrirr , ~ flapcl and similar theorems.
   There's a usage of sbth which will need to be looked into.</td>
 </tr>
 
