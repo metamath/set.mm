@@ -861647,9 +861647,23 @@ $)
     ( c3 cn wcel cbru cfv cc caz ccnfld csubrg 3nn brucn azsubrg mp2b ) ABCADEZ
     FCNGEHIECJAKNLM $.
 
-  $( Obsolete theorem as of 20-Nov-2026.  The square of the basic 3rd root of
-     unity is an Eisenstein integer.  (Contributed by AV, 26-Oct-2026.)
-     (Proof modification is discouraged.)  (New usage is discouraged.) $)
+  $( The square of the basic cube root of unity is an Eisenstein integer.
+     (Contributed by AV, 26-Oct-2026.)  Proof prepared with AI assistance from
+     OpenAI Codex.  (Revised by Beckett Kaplinski, 28-Nov-2026.) $)
+  ezbrusqcl $p |- ( ( bRoU ` 3 ) ^ 2 ) e. ( Z[] ` ( bRoU ` 3 ) ) $=
+    ( c3 cbru cfv c2 cexp co cneg cmul caddc neg1cn wcel ax-mp neg1z ccnfld syl
+    c1 wa zelaz syl2anc syl3anc caz eqid bru3sqbru2 cn 3nn brucn mulcli addcomi
+    cc eqtri cz csubrg simpl azsubrg simprl adcnelaz cnfldmul subrgmcl cnfldadd
+    wi simprr subrgacl ex mp2an eqeltri ) ABCZDEFZPGZVHVFHFZIFZVFUACZVGVIVHIFVJ
+    VFVFUBUCVIVHVHVFJAUDKVFUIKZUEAUFLZUGJUHUJVHUKKZVNVJVKKZMMVLVNVNQZVOUTVMVLVP
+    VOVLVPQZVKNULCKZVHVKKZVIVKKZVOVQVLVRVLVPUMZVFUNOZVQVLVNVSWAVLVNVNUOVHVFRSVQ
+    VRVSVFVKKZVTWBVQVLVNVSWAVLVNVNVAVHVFRSVQVLWCWAVFUPOVKNHVHVFUQURTVKINVHVIUSV
+    BTVCLVDVE $.
+
+  $( Obsolete version of ~ ezbrusqcl as of 28-Nov-2026.  The square of the
+     basic 3rd root of unity is an Eisenstein integer.  (Contributed by AV,
+     26-Oct-2026.)  (Proof modification is discouraged.)
+     (New usage is discouraged.) $)
   bru3sqezOLD $p |- ( ( bRoU ` 3 ) ^ 2 ) e. ( Z[]l ` ( bRoU ` 3 ) ) $=
     ( c3 cbru cfv c2 cexp co c1 cneg cmin claz eqid bru3sqbru cc wcel wa cn 3nn
     brucn ax-mp cz neg1z zellaz mp2an adcnellaz pm3.2i lazsubcl mp2 eqeltri ) A
@@ -861765,45 +861779,28 @@ $)
     AYOUUOYQHXAUUOYOXAYOUUMWJWKUJXAWSDHGZYOFGUUPUUQXAWSDYOXAWLUUNUUMWMXAUURSYOF
     UURSNXADWSSWHWNWOWPQUJWQXAXRSUUJUUKUULWGWRPRVPWRWR $.
 
-  $( The square of the basic cube root of unity is an Eisenstein integer.
-     Proof prepared with AI assistance from OpenAI Codex.  (Contributed by
-     Beckett Kaplinski, 28-Nov-2026.) $)
-  ezbrusqcl $p |- ( ( bRoU ` 3 ) ^ 2 ) e. ( Z[] ` ( bRoU ` 3 ) ) $=
-    ( c3 cbru cfv c2 cexp co cneg cmul caddc neg1cn wcel ax-mp neg1z ccnfld syl
-    c1 wa zelaz syl2anc syl3anc caz eqid bru3sqbru2 cn 3nn brucn mulcli addcomi
-    cc eqtri cz csubrg simpl azsubrg simprl adcnelaz cnfldmul subrgmcl cnfldadd
-    wi simprr subrgacl ex mp2an eqeltri ) ABCZDEFZPGZVHVFHFZIFZVFUACZVGVIVHIFVJ
-    VFVFUBUCVIVHVHVFJAUDKVFUIKZUEAUFLZUGJUHUJVHUKKZVNVJVKKZMMVLVNVNQZVOUTVMVLVP
-    VOVLVPQZVKNULCKZVHVKKZVIVKKZVOVQVLVRVLVPUMZVFUNOZVQVLVNVSWAVLVNVNUOVHVFRSVQ
-    VRVSVFVKKZVTWBVQVLVNVSWAVLVNVNVAVHVFRSVQVLWCWAVFUPOVKNHVHVFUQURTVKINVHVIUSV
-    BTVCLVDVE $.
-
   ${
-    $d a b A $.  $d a b R $.  $d a b $.
+    $d A a b $.  $d R a b $.
     ezcjcl.r $e |- R = ( Z[] ` ( bRoU ` 3 ) ) $.
     $( The Eisenstein integers are closed under complex conjugation.  Proof
        prepared with AI assistance from OpenAI Codex.  (Contributed by Beckett
-       Kaplinski, 28-Nov-2026.) $)
+       Kaplinski, 28-Nov-2026.)  (Proof shortened by AV, 7-Dec-2026.) $)
     ezcjcl $p |- ( A e. R -> ( * ` A ) e. R ) $=
-      ( va vb c3 cfv cc wcel ccj co wa cv cmul caddc wceq cz wrex adantl ex 3nn
-      cbru wi cn brucn ax-mp caz c2 cexp eqid bru3cj ezbrusqcl eqeltri eleqtrri
-      eleq2i ezlbru3b biimpi adantr biimtrid fveq2 ad2antrl simpl mulcl syl2anr
-      zcn cjaddd zre cjred cjmuld oveq1d eqtrd oveq12d sylan9eqr zelaz ad2ant2r
-      cr eleqtrrdi simpr anim12ci ccnfld csubrg eqcomi a1i azsubrg syl eqeltrrd
-      simprl syl2anc eleqtrdi simprr cnfldmul subrgmcl syl3anc sylc jca eqeltrd
-      cnfldadd subrgacl rexlimdvva syld mp2an ) FUBGZHIZXBJGZBIZABIAJGBIUCFUDIF
-      UBGHIUAFUEUFXDXBUGGZBXDXBUHUIKXFXBXBUJUKULUMCUNXBHIZXBJGZBIZLZABIZADMZEMZ
-      XBNKZOKZPZEQRDQRZAJGZBIZXKAXBUGGZIZXJXQBXTACUOXGYAXQUCXIXGYAXQAXFIZADMZEM
-      ZXBNKOKPEQRDQRZXCYBYEADEUPUQSTURUSXJXPXSDEQQXJXLQIZXMQIZLZLZXPXSYIXPLXRXL
-      XMXHNKZOKZBXPYIXRXOJGZYKAXOJUTYIYLXLJGZXNJGZOKYKYIXLXNYFXLHIXJYGXLVEVAYHX
-      MHIZXGXNHIXJYGYOYFXMVESZXGXIVBZXMXBVCVDVFYIYMXLYNYJOYIXLYFXLVPIXJYGXLVGVA
-      VHYIYNXMJGZXHNKYJYIXMXBYHYOXJYPSXJXGYHYQURZVIYIYRXMXHNYIXMYHXMVPIZXJYGYTY
-      FXMVGSSVHVJVKVLVKVMYIYKBIZXPYIXGXLBIZYJBIZLUUAYSYIUUBUUCYIXLXTBXGYFXLXTIX
-      IYGXLXBVNVOCVQYIXGYGXILUUCYSXJXIYHYGXGXIVRYFYGVRVSXCYDQIZXELZYDXDNKZBIZXC
-      UUELZBVTWAGZIZYDBIXEUUGUUHXFBUUIXFBPZUUHBXFCWBWCUUHXCXFUUIIZXCUUEVBZXBWDW
-      EWFUUHYDXFBUUHXCUUDYDXFIUUMXCUUDXEWGYDXBVNWHBXFCWBWIXCUUDXEWJBVTNYDXDWKWL
-      WMTWNWOXCYCBIZUUGLZYCUUFOKBIZXCUUOLZUUJUUNUUGUUPUUQXFBUUIUUKUUQBXFCWBWCUU
-      QXCUULXCUUOVBXBWDWEWFXCUUNUUGWGXCUUNUUGWJBOVTYCUUFWQWRWMTWNURWPTWSWTXA $.
+      ( va vb wcel cv c3 cfv cmul co caddc cz wrex ccj cc wa zcn adantl ccnfld
+      cbru wceq caz eleq2i ezlbru3b bitri wi cn brucn ax-mp cexp ezbrusqcl eqid
+      3nn c2 bru3cj 3eltr4i fveq2 ad2antrl simpl mulcl syl2anr cjaddd zre cjred
+      adantr cjmuld oveq1d eqtrd oveq12d sylan9eqr csubrg ezsubrg eqeltri zelaz
+      cr ad2ant2r eleqtrrdi simpr anim12ci a1i adantrr simprr subrgmcld syl2anc
+      cnfldmul cnfldadd subrgacl mp3an2i eqeltrd ex rexlimdvva mp2an sylbi ) AB
+      FZADGZEGZHUAIZJKZLKZUBZEMNDMNZAOIZBFZWOAWRUCIZFXBBXEACUDADEUEUFWRPFZWROIZ
+      BFZXBXDUGHUHFXFUNHUIUJWRUOUKKXEXGBULWRWRUMUPCUQXFXHQZXAXDDEMMXIWPMFZWQMFZ
+      QZQZXAXDXMXAQXCWPWQXGJKZLKZBXAXMXCWTOIZXOAWTOURXMXPWPOIZWSOIZLKXOXMWPWSXJ
+      WPPFXIXKWPRUSXLWQPFZXFWSPFXIXKXSXJWQRSZXFXHUTZWQWRVAVBVCXMXQWPXRXNLXMWPXJ
+      WPVPFXIXKWPVDUSVEXMXRWQOIZXGJKXNXMWQWRXLXSXIXTSXIXFXLYAVFZVGXMYBWQXGJXMWQ
+      XLWQVPFZXIXKYDXJWQVDSSVEVHVIVJVIVKXMXOBFZXABTVLIZFZXMWPBFXNBFZYEBXEYFCVMV
+      NZXMWPXEBXFXJWPXEFXHXKWPWRVOVQCVRXMXFXKXHQZYHYCXIXHXLXKXFXHVSXJXKVSVTXFYJ
+      QZBTJWQXGWFYGYKYIWAYKWQXEBXFXKWQXEFXHWQWRVOWBCVRXFXKXHWCWDWEBLTWPXNWGWHWI
+      VFWJWKWLWMWN $.
   $}
 
   ${
