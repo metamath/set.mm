@@ -266561,8 +266561,8 @@ $)
     OXPVCXTCWAXOXOMXEVFVGVHVIVJVK $.
 
   ${
-    $d A u $.  $d A v $.  $d A x $.  $d A y $.  $d H u $.  $d H v $.  $d H x $.
-    $d H y $.  $d R x y $.  $d S u v $.  $d ph u v $.  $d u v y $.  $d u x $.
+    $d A u v y $.  $d A x $.  $d H u x $.  $d H v $.  $d H y $.  $d R x y $.
+    $d S u $.  $d S v $.  $d ph u $.  $d ph v $.
     rimirred.h $e |- ( ph -> H e. ( R RingIso S ) ) $.
     rimirred.a $e |- ( ph -> A e. ( Irred ` R ) ) $.
     $( A ring isomorphism preserves irreducibility.  Proof prepared with AI
@@ -539225,10 +539225,10 @@ $)
   $}
 
   ${
-    $d B p $.  $d B u $.  $d B v $.  $d B x $.  $d D p $.  $d E p $.  $d E u $.
-    $d E v $.  $d E x $.  $d F i u v $.  $d J p $.  $d N p $.  $d P x $.
-    $d R i $.  $d R p $.  $d R u $.  $d R v $.  $d R x $.  $d S i p u v $.
-    $d ph i p u v $.  $d u x $.  $d v x $.
+    $d B p u v $.  $d B x $.  $d D p $.  $d E p $.  $d E u x $.  $d E v $.
+    $d F i u $.  $d F v $.  $d J p $.  $d N p $.  $d P x $.  $d R i p $.
+    $d R u $.  $d R v x $.  $d S i v $.  $d S p $.  $d S u $.  $d ph i $.
+    $d ph p $.  $d ph u $.  $d ph v $.
     rhmfracf.b $e |- B = ( Base ` R ) $.
     rhmfracf.e $e |- E = ( RLReg ` R ) $.
     rhmfracf.d $e |- D = ( Base ` S ) $.
@@ -539984,8 +539984,7 @@ $)
   $}
 
   ${
-    $d B t y $.  $d R p t x y $.  $d T p t x y $.  $d ph f p t y $.
-    $d f p t x y $.
+    $d B t y $.  $d R p t x y $.  $d T p t x y $.  $d ph f p t y $.  $d f x $.
     rimfixfldgen.b $e |- B = ( Base ` R ) $.
     rimfixfldgen.r $e |- ( ph -> R e. DivRing ) $.
     rimfixfldgen.t $e |- ( ph -> T C_ B ) $.
@@ -540185,11 +540184,11 @@ $)
 
 
   ${
-    $d B g x y z $.  $d C d $.  $d C f $.  $d C g $.  $d C t $.  $d C x $.
-    $d C y $.  $d I x y $.  $d K d $.  $d K t $.  $d K x $.  $d K y $.
-    $d P d $.  $d P f $.  $d P t $.  $d P x $.  $d P y $.  $d R g $.
-    $d T g z $.  $d Z f g $.  $d ph d $.  $d ph f $.  $d ph t $.  $d ph x $.
-    $d ph y $.  $d ph z $.  $d d t $.  $d f g t z $.  $d f x y $.
+    $d B g x y z $.  $d C d t $.  $d C f g $.  $d C x $.  $d C y $.  $d I x $.
+    $d I y $.  $d K d $.  $d K t $.  $d K x $.  $d K y $.  $d P d $.
+    $d P f t $.  $d P x $.  $d P y $.  $d R g $.  $d T g $.  $d T z $.
+    $d Z f $.  $d Z g $.  $d ph d $.  $d ph f x $.  $d ph t z $.  $d ph y $.
+    $d f y $.  $d f z $.  $d g t $.
     rimfixrootghm.b $e |- B = ( Base ` R ) $.
     rimfixrootghm.c $e |- C = { g e. ( R RingIso R ) |
       A. z e. T ( g ` z ) = z } $.
@@ -540286,12 +540285,12 @@ $)
 
 
   ${
-    $d A a g z $.  $d C f $.  $d C g $.  $d C t $.  $d C x $.  $d D t $.
-    $d E t $.  $d E z $.  $d F a $.  $d F t $.  $d F z $.  $d H t $.  $d P g $.
-    $d P t $.  $d P z $.  $d R a g $.  $d S a g $.  $d T a g $.  $d U a $.
-    $d U f $.  $d U g $.  $d X t $.  $d X z $.  $d Z g $.  $d Z t $.  $d Z x $.
-    $d ph d $.  $d ph g $.  $d ph t $.  $d ph z $.  $d d g t $.  $d d x $.
-    $d d z $.  $d f t $.  $d t x $.
+    $d A a g z $.  $d C f t $.  $d C g $.  $d C x $.  $d D t $.  $d E t $.
+    $d E z $.  $d F a $.  $d F t $.  $d F z $.  $d H t $.  $d P g t $.
+    $d P z $.  $d R a $.  $d R g $.  $d S a $.  $d S g $.  $d T a $.  $d T g $.
+    $d U a $.  $d U f $.  $d U g $.  $d X t $.  $d X z $.  $d Z g $.
+    $d Z t x $.  $d ph d g $.  $d ph t $.  $d ph z $.  $d d t $.  $d d x $.
+    $d d z $.
     rimrootpermlift.d $e |- D = { g e. ( ( R |`s U ) RingIso ( R |`s U ) ) |
       A. z e. T ( g ` z ) = z } $.
     rimrootpermlift.e $e |- E = { g e. ( S RingIso S ) |
@@ -541400,13 +541399,12 @@ $)
   $}
 
   ${
-    $d A f x $.  $d B f k x $.  $d D k $.  $d D p $.  $d D u $.  $d E f $.
-    $d E i $.  $d E k $.  $d E p $.  $d E u $.  $d E x $.  $d F k $.  $d F u $.
-    $d G i $.  $d L f $.  $d L i $.  $d L k $.  $d L p $.  $d L u $.  $d L x $.
-    $d N x $.  $d R f i x $.  $d T k $.  $d T u $.  $d X p $.  $d X u $.
-    $d X x $.  $d Z p $.  $d Z u $.  $d Z x $.  $d ph f $.  $d ph i $.
-    $d ph k $.  $d ph p $.  $d ph u $.  $d ph x $.  $d f i k x $.  $d f u $.
-    $d p u $.  $d u x $.
+    $d A f x $.  $d B f k $.  $d B x $.  $d D k $.  $d D p u $.  $d E f i $.
+    $d E k x $.  $d E p $.  $d E u $.  $d F k $.  $d F u $.  $d G i $.
+    $d L f u $.  $d L i k $.  $d L p $.  $d L x $.  $d N x $.  $d R f $.
+    $d R i x $.  $d T k $.  $d T u $.  $d X p $.  $d X u x $.  $d Z p $.
+    $d Z u $.  $d Z x $.  $d ph f $.  $d ph i $.  $d ph k $.  $d ph p $.
+    $d ph u $.  $d ph x $.
     rimradicalnoroot.b $e |- B = ( Base ` R ) $.
     rimradicalnoroot.g $e |- G = ( ( SymGrp ` B ) |`s
       { f e. ( R RingIso R ) | A. x e. ( E ` 0 ) ( f ` x ) = x } ) $.
@@ -544156,9 +544154,8 @@ $)
 
 
   ${
-    $d F q $.  $d F t $.  $d F v $.  $d F x $.  $d R q $.  $d R t $.  $d R v $.
-    $d R x $.  $d S q $.  $d S t $.  $d S v $.  $d S x $.  $d ph q x $.
-    $d q v x $.  $d t x $.
+    $d F q v x $.  $d F t $.  $d R q $.  $d R t x $.  $d R v $.  $d S q $.
+    $d S t $.  $d S v $.  $d S x $.  $d ph q $.  $d ph x $.
     rhmmaxkerrnsdrg.r $e |- ( ph -> R e. CRing ) $.
     rhmmaxkerrnsdrg.n $e |- ( ph -> R e. NzRing ) $.
     rhmmaxkerrnsdrg.s $e |- ( ph -> S e. DivRing ) $.
@@ -549848,22 +549845,18 @@ $)
   $}
 
   ${
-    $d A a $.  $d A b $.  $d A d $.  $d A f $.  $d A h $.  $d A l $.  $d A m $.
-    $d A t $.  $d A x $.  $d C a $.  $d C b $.  $d C d $.  $d C f $.  $d C h $.
-    $d C m $.  $d C t $.  $d C x $.  $d C y $.  $d D a $.  $d D b $.  $d D d $.
-    $d D f $.  $d D h $.  $d D l $.  $d D m $.  $d D t $.  $d D x $.  $d D y $.
-    $d E a $.  $d E b $.  $d E l $.  $d E m $.  $d E t $.  $d E x $.  $d E y $.
-    $d I a $.  $d I b $.  $d I d $.  $d I f $.  $d I h $.  $d I l $.  $d I x $.
-    $d K l $.  $d K m $.  $d K t $.  $d K y $.  $d M a $.  $d M b $.  $d M d $.
-    $d M f $.  $d M h $.  $d M l $.  $d M m $.  $d M t $.  $d M x $.  $d M y $.
-    $d P d f h x $.  $d R a $.  $d R b $.  $d R d $.  $d R f $.  $d R h $.
-    $d R m $.  $d R x $.  $d V a $.  $d V b $.  $d V d $.  $d V f $.  $d V l $.
-    $d V t $.  $d V x $.  $d V y $.  $d W a $.  $d W b $.  $d W d $.  $d W f $.
-    $d W l $.  $d W m $.  $d W t $.  $d W x $.  $d W y $.  $d ph a $.
-    $d ph b $.  $d ph d $.  $d ph f $.  $d ph h $.  $d ph l $.  $d ph m $.
-    $d ph t $.  $d ph x $.  $d ph y $.  $d a b f l x $.  $d a m $.  $d a t $.
-    $d b m $.  $d b t $.  $d d f h m $.  $d d l $.  $d f t $.  $d h l $.
-    $d l y $.  $d m x $.  $d m y $.  $d t x $.
+    $d A a b f l x $.  $d A d h m $.  $d A t $.  $d C a m $.  $d C b t $.
+    $d C d f $.  $d C h x $.  $d C y $.  $d D a t $.  $d D b m $.  $d D d l $.
+    $d D f h $.  $d D x $.  $d D y $.  $d E a $.  $d E b $.  $d E l y $.
+    $d E m x $.  $d E t $.  $d I a $.  $d I b $.  $d I d x $.  $d I f $.
+    $d I h l $.  $d K l $.  $d K m y $.  $d K t $.  $d M a $.  $d M b $.
+    $d M d $.  $d M f m $.  $d M h $.  $d M l $.  $d M t x $.  $d M y $.
+    $d P d $.  $d P f $.  $d P h $.  $d P x $.  $d R a $.  $d R b $.  $d R d $.
+    $d R f $.  $d R h $.  $d R m $.  $d R x $.  $d V a $.  $d V b $.  $d V d $.
+    $d V f t $.  $d V l $.  $d V x $.  $d V y $.  $d W a $.  $d W b $.
+    $d W d $.  $d W f $.  $d W l $.  $d W m $.  $d W t $.  $d W x $.  $d W y $.
+    $d ph a $.  $d ph b $.  $d ph d $.  $d ph f $.  $d ph h $.  $d ph l $.
+    $d ph m $.  $d ph t $.  $d ph x $.  $d ph y $.
     mplfracpermlift.w $e |- W = ( I mPoly R ) $.
     mplfracpermlift.m $e |- M = ( Base ` W ) $.
     mplfracpermlift.e $e |- E = ( RLReg ` W ) $.
@@ -550685,19 +550678,18 @@ $)
 
 
   ${
-    $d A d $.  $d A f $.  $d A h $.  $d A t $.  $d A x $.  $d C a $.  $d C b $.
-    $d C d $.  $d C f $.  $d C h $.  $d C t $.  $d C x $.  $d C y $.  $d C z $.
-    $d E t $.  $d E x $.  $d E y $.  $d G a t $.  $d I b $.  $d I d $.
-    $d I f $.  $d I h $.  $d I x $.  $d K a $.  $d K b $.  $d K t $.  $d K x $.
-    $d K y $.  $d K z $.  $d M d $.  $d M f $.  $d M h $.  $d M t $.  $d M x $.
-    $d M y $.  $d P a $.  $d P b $.  $d P d $.  $d P f $.  $d P h $.  $d P t $.
-    $d P x $.  $d P y $.  $d P z $.  $d Q b $.  $d R d f h x $.  $d T g $.
-    $d V a $.  $d V b $.  $d V d $.  $d V f $.  $d V t $.  $d V x $.  $d V y $.
-    $d V z $.  $d W a $.  $d W b $.  $d W d $.  $d W f $.  $d W g $.  $d W t $.
-    $d W x $.  $d W y $.  $d W z $.  $d ph a $.  $d ph b $.  $d ph d $.
-    $d ph f $.  $d ph h $.  $d ph q $.  $d ph t $.  $d ph x $.  $d ph y $.
-    $d ph z $.  $d a q t $.  $d b q x $.  $d b t $.  $d d f h q $.  $d f t x $.
-    $d g t z $.  $d q y $.  $d q z $.
+    $d A d f h x $.  $d A t $.  $d C a t $.  $d C b x $.  $d C d $.  $d C f $.
+    $d C h $.  $d C y $.  $d C z $.  $d E t x $.  $d E y $.  $d G a $.
+    $d G t $.  $d I b $.  $d I d $.  $d I f $.  $d I h $.  $d I x $.  $d K a $.
+    $d K b t $.  $d K x $.  $d K y $.  $d K z $.  $d M d $.  $d M f t $.
+    $d M h $.  $d M x $.  $d M y $.  $d P a $.  $d P b $.  $d P d $.  $d P f $.
+    $d P h $.  $d P t z $.  $d P x $.  $d P y $.  $d Q b $.  $d R d $.
+    $d R f $.  $d R h $.  $d R x $.  $d T g $.  $d V a $.  $d V b $.  $d V d $.
+    $d V f $.  $d V t $.  $d V x $.  $d V y $.  $d V z $.  $d W a $.  $d W b $.
+    $d W d $.  $d W f $.  $d W g t $.  $d W x $.  $d W y $.  $d W z $.
+    $d ph a q $.  $d ph b $.  $d ph d $.  $d ph f $.  $d ph h $.  $d ph t $.
+    $d ph x $.  $d ph y $.  $d ph z $.  $d b q $.  $d d q $.  $d f q $.
+    $d g z $.  $d h q $.  $d q t $.  $d q x $.  $d q y $.  $d q z $.
     mplfracpermbase.w $e |- W = ( I mPoly R ) $.
     mplfracpermbase.m $e |- M = ( Base ` W ) $.
     mplfracpermbase.e $e |- E = ( RLReg ` W ) $.
@@ -553452,8 +553444,8 @@ $)
 
 
   ${
-    $d A x y $.  $d E x y $.  $d F z $.  $d U x $.  $d U y $.  $d U z $.
-    $d ph x y $.  $d x z $.
+    $d A x y $.  $d E x $.  $d E y $.  $d F z $.  $d U x z $.  $d U y $.
+    $d ph x $.  $d ph y $.
     finextendoiso.a $e |- A = ( ( subringAlg ` E ) ` ( Base ` F ) ) $.
     finextendoiso.e $e |- ( ph -> E /FinExt F ) $.
     finextendoiso.u $e |- ( ph -> U e. ( E RingHom E ) ) $.
@@ -553490,7 +553482,7 @@ $)
 
   ${
     $d D d f z $.  $d H d f $.  $d K z $.  $d R g z $.  $d T g z $.
-    $d U g z $.  $d ph d f z $.  $d d f g z $.
+    $d U g z $.  $d ph d f z $.  $d d f g $.
     finextrestabfo.a $e |- A = ( ( subringAlg ` R ) ` T ) $.
     finextrestabfo.t $e |- T = ( Base ` K ) $.
     finextrestabfo.c $e |- C = { g e. ( R RingIso R ) |
@@ -556017,9 +556009,8 @@ $)
   $}
 
   ${
-    $d R h $.  $d R p $.  $d R r $.  $d R s $.  $d T h $.  $d T p $.  $d T r $.
-    $d T s $.  $d X h $.  $d X p $.  $d X r $.  $d X s $.  $d Y h p $.
-    $d ph p $.  $d h p r $.  $d h s $.  $d p s $.
+    $d R h p r $.  $d R s $.  $d T h s $.  $d T p $.  $d T r $.  $d X h $.
+    $d X p s $.  $d X r $.  $d Y h $.  $d Y p $.  $d ph p $.
     rhmminplyroot.r $e |- ( ph -> R e. Field ) $.
     rhmminplyroot.t $e |- ( ph -> T e. ( SubDRing ` R ) ) $.
     rhmminplyroot.x $e |- ( ph -> X e. ( Base ` R ) ) $.
@@ -556054,11 +556045,11 @@ $)
 
 
   ${
-    $d A p $.  $d A q $.  $d A x $.  $d A y $.  $d B p $.  $d D k $.  $d D p $.
-    $d D x $.  $d D y $.  $d E k $.  $d E p $.  $d E q $.  $d E x $.  $d E y $.
-    $d F k $.  $d F p $.  $d F q $.  $d F x $.  $d F y $.  $d G k $.
-    $d H k p y $.  $d J k $.  $d J p $.  $d J x $.  $d J y $.  $d L x $.
-    $d O p $.  $d O q $.  $d P p $.  $d P q $.  $d T p $.  $d U k y $.
+    $d A p y $.  $d A q $.  $d A x $.  $d B p $.  $d D k p $.  $d D x $.
+    $d D y $.  $d E k y $.  $d E p $.  $d E q $.  $d E x $.  $d F k $.
+    $d F p $.  $d F q $.  $d F x $.  $d F y $.  $d G k $.  $d H k $.  $d H p $.
+    $d H y $.  $d J k $.  $d J p $.  $d J x $.  $d J y $.  $d L x $.  $d O p $.
+    $d O q $.  $d P p $.  $d P q $.  $d T p $.  $d U k $.  $d U y $.
     $d ph p $.  $d ph q $.  $d ph x $.  $d ph y $.
     rhmextadjoinsplit.o $e |- O = ( E evalSub1 F ) $.
     rhmextadjoinsplit.p $e |- P = ( Poly1 ` ( E |`s F ) ) $.
@@ -556311,8 +556302,9 @@ $(
   Split monic polynomials
 -.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
 
-  A split monic polynomial is a finite product of monic linear factors. The
+  A split monic polynomial is a finite product of monic linear factors.  The
   indexed form in ~ spl1pdegprod allows roots to repeat.
+
 $)
 
   $c Split1p $.
@@ -556324,9 +556316,10 @@ $)
     $d p r w $.
 
     $( Define the monic univariate polynomials that split into linear factors
-       over a ring.  The empty product is the unit polynomial.  Definition
-       prepared with AI assistance from OpenAI Codex.  (Contributed by Beckett
-       Kaplinski, 29-Nov-2026.) $)
+       over a ring.  The empty product is the unit polynomial, as in ~ spl1p1 .
+       See ~ spl1pmul1 for closure under multiplication by a monic linear
+       factor.  Definition prepared with AI assistance from OpenAI Codex.
+       (Contributed by Beckett Kaplinski, 29-Nov-2026.) $)
     df-spl1p $a |- Split1p = ( r e. _V |-> ran
       ( w e. Word { p e. ( Monic1p ` r ) |
         ( ( deg1 ` r ) ` p ) = 1 } |-> ( ( mulGrp ` ( Poly1 ` r ) )
@@ -556354,11 +556347,11 @@ $)
   $}
 
   ${
-    $d A p $.  $d A x $.  $d B p $.  $d D k $.  $d D p $.  $d D r $.  $d D w $.
-    $d D x $.  $d E k $.  $d E p $.  $d E w $.  $d E x $.  $d F k $.  $d F p $.
-    $d F w $.  $d F x $.  $d G k $.  $d H k p w $.  $d J k $.  $d J p $.
-    $d J w $.  $d J x $.  $d O p $.  $d P p $.  $d T p $.  $d T w $.  $d T x $.
-    $d U k w $.  $d ph p $.  $d ph w $.  $d ph x $.  $d p r $.  $d r w x $.
+    $d A p $.  $d A x $.  $d B p $.  $d D k p w $.  $d D r x $.  $d E k $.
+    $d E p $.  $d E w x $.  $d F k $.  $d F p $.  $d F w $.  $d F x $.
+    $d G k $.  $d H k $.  $d H p $.  $d H w $.  $d J k $.  $d J p $.  $d J w $.
+    $d J x $.  $d O p $.  $d P p $.  $d T p $.  $d T w $.  $d T x $.  $d U k $.
+    $d U w $.  $d ph p $.  $d ph w $.  $d ph x $.  $d p r $.  $d r w $.
     rhmextadjoinspl1p.o $e |- O = ( E evalSub1 F ) $.
     rhmextadjoinspl1p.p $e |- P = ( Poly1 ` ( E |`s F ) ) $.
     rhmextadjoinspl1p.b $e |- B = ( Base ` E ) $.
@@ -556522,10 +556515,10 @@ $)
   $}
 
   ${
-    $d A g $.  $d A w $.  $d A x $.  $d H g $.  $d H w $.  $d H x $.  $d H z $.
-    $d P w $.  $d P x $.  $d P z $.  $d R g $.  $d R p $.  $d R r $.  $d R w $.
-    $d R x $.  $d T z $.  $d U g $.  $d U w $.  $d U x $.  $d ph w x $.
-    $d g w $.  $d r w x $.
+    $d A g w $.  $d A x $.  $d H g $.  $d H w x $.  $d H z $.  $d P w $.
+    $d P x $.  $d P z $.  $d R g $.  $d R p $.  $d R r w $.  $d R x $.
+    $d T z $.  $d U g $.  $d U w $.  $d U x $.  $d ph w $.  $d ph x $.
+    $d r x $.
     rhmextadjoinbasespl1p.t $e |- T = ( Base ` K ) $.
     rhmextadjoinbasespl1p.e $e |- ( ph -> R /FinExt K ) $.
     rhmextadjoinbasespl1p.u $e |- ( ph -> U e. ( SubDRing ` R ) ) $.
@@ -556639,7 +556632,7 @@ $)
   $}
 
   ${
-    $d F v w $.  $d L p v w $.  $d R p $.  $d R v $.  $d R w $.  $d R x $.
+    $d F v w $.  $d L p v $.  $d L w $.  $d R p w $.  $d R v $.  $d R x $.
     $d ph w $.  $d p x $.
     spl1pmul1.r $e |- ( ph -> R e. Ring ) $.
     spl1pmul1.f $e |- ( ph -> F e. ( Split1p ` R ) ) $.
@@ -556852,9 +556845,8 @@ $)
   $}
 
   ${
-    $d F w z $.  $d I w x z $.  $d R j $.  $d R p $.  $d R q $.  $d R w $.
-    $d R x $.  $d R z $.  $d ph w x $.  $d j w x z $.  $d p q w $.  $d p x $.
-    $d q x $.
+    $d F w z $.  $d I w x $.  $d I z $.  $d R j w $.  $d R p q x $.  $d R z $.
+    $d ph w $.  $d ph x $.  $d j x z $.  $d p w $.  $d q w $.
     spl1pdegprod.i $e |- I = ( 0 ..^ ( ( deg1 ` R ) ` F ) ) $.
     spl1pdegprod.r $e |- ( ph -> R e. Field ) $.
     spl1pdegprod.f $e |- ( ph -> F e. ( Split1p ` R ) ) $.
@@ -557494,9 +557486,8 @@ $)
 
 
   ${
-    $d F f x $.  $d R f $.  $d R x $.  $d R y $.  $d T f $.  $d T x $.
-    $d T y $.  $d T z $.  $d X f $.  $d X x $.  $d X y $.  $d ph f x $.
-    $d f y z $.
+    $d F f x $.  $d R f y $.  $d R x $.  $d T f z $.  $d T x $.  $d T y $.
+    $d X f $.  $d X x $.  $d X y $.  $d ph f $.  $d ph x $.  $d y z $.
     minplyeqorbit.r $e |- ( ph -> R e. Field ) $.
     minplyeqorbit.t $e |- ( ph -> T e. ( SubDRing ` R ) ) $.
     minplyeqorbit.f $e |- ( ph -> F e. ( Monic1p ` R ) ) $.
@@ -557535,21 +557526,18 @@ $)
   $}
 
   ${
-    $d A d $.  $d A f $.  $d A h $.  $d A t $.  $d A x $.  $d C d $.  $d C f $.
-    $d C h $.  $d C t $.  $d C x $.  $d C y $.  $d C z $.  $d E t $.  $d E x $.
-    $d E y $.  $d G t $.  $d I d $.  $d I f $.  $d I h $.  $d I j $.  $d I q $.
-    $d I t $.  $d I x $.  $d J b f j q t $.  $d K b $.  $d K f $.  $d K j $.
-    $d K q $.  $d K t $.  $d K x $.  $d K y $.  $d K z $.  $d M d $.  $d M f $.
-    $d M h $.  $d M t $.  $d M x $.  $d M y $.  $d P d $.  $d P f $.  $d P h $.
-    $d P q $.  $d P t $.  $d P x $.  $d P y $.  $d P z $.  $d Q b f j q t $.
-    $d R d f h x $.  $d T b $.  $d T f $.  $d T g $.  $d T j $.  $d T q $.
-    $d T t $.  $d T z $.  $d V b $.  $d V d $.  $d V f $.  $d V j $.  $d V q $.
-    $d V t $.  $d V x $.  $d V y $.  $d V z $.  $d W b $.  $d W d $.  $d W f $.
-    $d W g $.  $d W j $.  $d W q $.  $d W t $.  $d W x $.  $d W y $.  $d W z $.
-    $d ph b $.  $d ph d $.  $d ph f $.  $d ph h $.  $d ph j $.  $d ph q $.
-    $d ph t $.  $d ph x $.  $d ph y $.  $d ph z $.  $d d q $.  $d f z $.
-    $d g t z $.  $d h q $.  $d j z $.  $d q x $.  $d q y $.  $d q z $.
-    $d t x $.
+    $d A d f h x $.  $d A t $.  $d C d $.  $d C f t z $.  $d C h $.  $d C x $.
+    $d C y $.  $d E t x $.  $d E y $.  $d G t $.  $d I d q $.  $d I f j $.
+    $d I h $.  $d I t $.  $d I x $.  $d J b f q $.  $d J j t $.  $d K b j $.
+    $d K f $.  $d K q t $.  $d K x $.  $d K y $.  $d K z $.  $d M d $.
+    $d M f $.  $d M h $.  $d M t $.  $d M x $.  $d M y $.  $d P d $.  $d P f $.
+    $d P h q $.  $d P t $.  $d P x $.  $d P y $.  $d P z $.  $d Q b t $.
+    $d Q f $.  $d Q j q $.  $d R d $.  $d R f $.  $d R h $.  $d R x $.
+    $d T b $.  $d T f $.  $d T g t $.  $d T j z $.  $d T q $.  $d V b $.
+    $d V d $.  $d V f $.  $d V j $.  $d V q x $.  $d V t $.  $d V y $.
+    $d V z $.  $d W b $.  $d W d $.  $d W f $.  $d W g z $.  $d W j $.
+    $d W q y $.  $d W t $.  $d W x $.  $d ph b $.  $d ph d $.  $d ph f $.
+    $d ph h $.  $d ph j $.  $d ph q z $.  $d ph t $.  $d ph x $.  $d ph y $.
     mplfracminply.w $e |- W = ( I mPoly R ) $.
     mplfracminply.m $e |- M = ( Base ` W ) $.
     mplfracminply.e $e |- E = ( RLReg ` W ) $.
@@ -557719,10 +557707,9 @@ $)
 
 
   ${
-    $d F a $.  $d F r $.  $d F w $.  $d F x $.  $d J w x $.  $d R a $.
-    $d R j $.  $d R k $.  $d R p $.  $d R r $.  $d R w $.  $d R x $.  $d Y a $.
-    $d ph r w x $.  $d a j w x $.  $d j r $.  $d k p w $.  $d k x $.
-    $d p r x $.
+    $d F a w x $.  $d F r $.  $d J w $.  $d J x $.  $d R a j $.  $d R k p w $.
+    $d R r x $.  $d Y a $.  $d ph r w $.  $d ph x $.  $d j r $.  $d j w $.
+    $d j x $.  $d k x $.  $d p r $.  $d p x $.
     spl1psubst.r $e |- ( ph -> R e. Field ) $.
     spl1psubst.f $e |- ( ph -> F e. ( Split1p ` R ) ) $.
     spl1psubst.j $e |- ( ph ->
@@ -557826,8 +557813,8 @@ $)
   $}
 
   ${
-    $d F w x $.  $d R j $.  $d R k $.  $d R p $.  $d R v $.  $d R w $.
-    $d R x $.  $d ph w x $.  $d j v w x $.  $d k p w $.  $d k x $.  $d p x $.
+    $d F w x $.  $d R j v w $.  $d R k p x $.  $d ph w $.  $d ph x $.
+    $d j x $.  $d k w $.  $d p w $.  $d v x $.
     spl1prootfin.r $e |- ( ph -> R e. Field ) $.
     spl1prootfin.p $e |- ( ph -> F e. ( Base ` ( Poly1 ` R ) ) ) $.
     spl1prootfin.s $e |- ( ph -> F e. ( Split1p ` R ) ) $.
@@ -557856,9 +557843,9 @@ $)
 
 
   ${
-    $d F v w x $.  $d R j $.  $d R k $.  $d R p $.  $d R v $.  $d R w $.
-    $d R x $.  $d T k v w x $.  $d U w $.  $d ph w x $.  $d j k v w x $.
-    $d k p $.  $d p w $.  $d p x $.
+    $d F v w x $.  $d R j k v $.  $d R p w $.  $d R x $.  $d T k w $.
+    $d T v $.  $d T x $.  $d U w $.  $d ph w $.  $d ph x $.  $d j w $.
+    $d j x $.  $d k p x $.
     spl1pfinext.u $e |- U = ( R fldGen ( T u.
       ( `' ( ( eval1 ` R ) ` F ) " { ( 0g ` R ) } ) ) ) $.
     spl1pfinext.r $e |- ( ph -> R e. Field ) $.
@@ -558044,12 +558031,11 @@ $)
   $}
 
   ${
-    $d C f h k y $.  $d K z $.  $d R c $.  $d R f $.  $d R g $.  $d R h $.
-    $d R k $.  $d R y $.  $d R z $.  $d T c $.  $d T f $.  $d T g $.  $d T h $.
-    $d T k $.  $d T y $.  $d T z $.  $d V c k z $.  $d X c $.  $d X f $.
-    $d X h $.  $d X k $.  $d X y $.  $d X z $.  $d ph c $.  $d ph f $.
-    $d ph h $.  $d ph k $.  $d ph y $.  $d ph z $.  $d c h k y z $.
-    $d f g k $.  $d f z $.  $d g z $.
+    $d C f h k y $.  $d K z $.  $d R c h z $.  $d R f g $.  $d R k $.
+    $d R y $.  $d T c k $.  $d T f z $.  $d T g $.  $d T h $.  $d T y $.
+    $d V c $.  $d V k z $.  $d X c y $.  $d X f $.  $d X h $.  $d X k $.
+    $d X z $.  $d ph c $.  $d ph f $.  $d ph h $.  $d ph k $.  $d ph y z $.
+    $d g k $.  $d g z $.
     rimminplyorbit.a $e |- A = ( ( subringAlg ` R ) ` T ) $.
     rimminplyorbit.t $e |- T = ( Base ` K ) $.
     rimminplyorbit.c $e |- C = { g e. ( R RingIso R ) |
@@ -558344,10 +558330,10 @@ $)
 
 
   ${
-    $d F a $.  $d F h $.  $d F j $.  $d F k $.  $d F m $.  $d F p $.  $d F q $.
-    $d F s $.  $d F t $.  $d R a $.  $d R h $.  $d R j $.  $d R k $.  $d R m $.
-    $d R p $.  $d R q $.  $d R s $.  $d R t $.  $d ph a h j m p s t $.
-    $d a h j k m q s t $.
+    $d F a h j k m q s t $.  $d F p $.  $d R a p $.  $d R h $.  $d R j $.
+    $d R k $.  $d R m $.  $d R q $.  $d R s $.  $d R t $.  $d ph a $.
+    $d ph h p $.  $d ph j $.  $d ph m $.  $d ph s $.  $d ph t $.  $d j p $.
+    $d m p $.  $d p s $.  $d p t $.
     ply1splitstep.r $e |- ( ph -> R e. Field ) $.
     ply1splitstep.m $e |- ( ph -> F e. ( Monic1p ` R ) ) $.
     ply1splitstep.n $e |- ( ph -> ( ( deg1 ` R ) ` F ) =/= 0 ) $.
@@ -558728,8 +558714,8 @@ $)
 
 
   ${
-    $d H k $.  $d H x $.  $d H y $.  $d R x $.  $d S x y $.  $d T x $.
-    $d V k $.  $d V x $.  $d V y $.  $d W x y $.  $d ph x y $.  $d k x $.
+    $d H k x $.  $d H y $.  $d R x $.  $d S x y $.  $d T x $.  $d V k $.
+    $d V x $.  $d V y $.  $d W x $.  $d W y $.  $d ph x $.  $d ph y $.
     spl1pfamim.w $e |- W = ran ( k e. V |-> ( H o. k ) ) $.
     spl1pfamim.r $e |- ( ph -> R e. Field ) $.
     spl1pfamim.s $e |- ( ph -> S e. Field ) $.
@@ -558883,16 +558869,15 @@ $)
 
 
   ${
-    $d A g z $.  $d C c $.  $d C d $.  $d C f $.  $d C g $.  $d C t $.
-    $d C x $.  $d C y $.  $d C z $.  $d D c $.  $d D f $.  $d D t $.  $d D z $.
-    $d E t z $.  $d F t z $.  $d H f t $.  $d I d $.  $d I f $.  $d I g $.
-    $d I t $.  $d I y $.  $d I z $.  $d K z $.  $d L d $.  $d L t $.  $d L y $.
-    $d P c $.  $d P f $.  $d P x $.  $d P z $.  $d R c $.  $d R f $.  $d R g $.
-    $d R x $.  $d R y $.  $d R z $.  $d S g $.  $d T c $.  $d T f $.  $d T g $.
-    $d T z $.  $d U f g z $.  $d V c f z $.  $d X t z $.  $d Z f $.  $d Z g $.
-    $d Z t $.  $d Z x $.  $d ph c $.  $d ph d $.  $d ph f $.  $d ph g $.
-    $d ph t $.  $d ph x $.  $d ph y $.  $d ph z $.  $d d g t z $.  $d f g y $.
-    $d g x $.  $d x y z $.
+    $d A g z $.  $d C c f z $.  $d C d g t $.  $d C x y $.  $d D c $.
+    $d D f t $.  $d D z $.  $d E t z $.  $d F t $.  $d F z $.  $d H f $.
+    $d H t $.  $d I d z $.  $d I f g y $.  $d I t $.  $d K z $.  $d L d $.
+    $d L t $.  $d L y $.  $d P c $.  $d P f $.  $d P x z $.  $d R c $.
+    $d R f $.  $d R g x $.  $d R y z $.  $d S g $.  $d T c $.  $d T f $.
+    $d T g $.  $d T z $.  $d U f $.  $d U g $.  $d U z $.  $d V c $.  $d V f $.
+    $d V z $.  $d X t $.  $d X z $.  $d Z f $.  $d Z g $.  $d Z t $.  $d Z x $.
+    $d ph c $.  $d ph d $.  $d ph f $.  $d ph g $.  $d ph t $.  $d ph x $.
+    $d ph y $.  $d ph z $.
     rhmextsplpolyact.t $e |- T = ( Base ` K ) $.
     rhmextsplpolyact.c $e |- C = { g e. ( R RingIso R ) |
       A. z e. T ( g ` z ) = z } $.
@@ -559019,12 +559004,10 @@ $)
 
 
   ${
-    $d R a $.  $d R f $.  $d R g $.  $d R h $.  $d R k $.  $d R p $.  $d R q $.
-    $d R t $.  $d R u $.  $d R x $.  $d R y $.  $d R z $.  $d S f k q x $.
-    $d ph a $.  $d ph g $.  $d ph h $.  $d ph p $.  $d ph t $.  $d ph u $.
-    $d ph x $.  $d ph y $.  $d ph z $.  $d a f g h k q t u y z $.  $d f p $.
-    $d h p $.  $d k p $.  $d p q $.  $d p t $.  $d p y $.  $d p z $.  $d x y $.
-    $d x z $.
+    $d R a f g h k q t u y z $.  $d R p $.  $d R x $.  $d S f x $.  $d S k $.
+    $d S q $.  $d ph a $.  $d ph g $.  $d ph h p $.  $d ph t $.  $d ph u $.
+    $d ph x y $.  $d ph z $.  $d f p $.  $d k p $.  $d k x $.  $d p q $.
+    $d p t $.  $d p y $.  $d p z $.  $d q x $.  $d x z $.
     ply1splitfin.r $e |- ( ph -> R e. Field ) $.
     ply1splitfin.s $e |- ( ph -> S C_ ( Monic1p ` R ) ) $.
     ply1splitfin.n $e |- ( ph -> S e. Fin ) $.
@@ -559092,11 +559075,10 @@ $)
   $}
 
   ${
-    $d H c $.  $d H f $.  $d H g $.  $d H p $.  $d H u $.  $d H v $.  $d H y $.
-    $d Q f $.  $d Q g $.  $d Q p $.  $d Q u $.  $d Q v $.  $d Q y $.
-    $d R u v $.  $d S c $.  $d S f $.  $d S g $.  $d S p $.  $d S u $.
-    $d S v $.  $d S y $.  $d ph f p y $.  $d c f g p y $.  $d c u $.
-    $d f u v $.  $d g u $.
+    $d H c f g p y $.  $d H u v $.  $d Q f u $.  $d Q g $.  $d Q p $.
+    $d Q v $.  $d Q y $.  $d R u $.  $d R v $.  $d S c u $.  $d S f v $.
+    $d S g $.  $d S p $.  $d S y $.  $d ph f $.  $d ph p $.  $d ph y $.
+    $d g u $.
     ply1splfinim.r $e |- ( ph -> R e. Field ) $.
     ply1splfinim.q $e |- ( ph -> Q e. Field ) $.
     ply1splfinim.h $e |- ( ph -> H e. ( R RingHom Q ) ) $.
@@ -559171,10 +559153,9 @@ $)
   $}
 
   ${
-    $d R f $.  $d R g $.  $d R h $.  $d R k $.  $d R q $.  $d R u $.  $d R v $.
-    $d S f $.  $d S g $.  $d S h $.  $d S k $.  $d S q $.  $d S u $.  $d S v $.
-    $d ph f k q $.  $d f g k q $.  $d f h u v $.  $d h k $.  $d h q $.
-    $d k u $.  $d k v $.  $d q u $.  $d q v $.
+    $d R f g k q $.  $d R h u v $.  $d S f h $.  $d S g $.  $d S k u $.
+    $d S q v $.  $d ph f $.  $d ph k $.  $d ph q $.  $d f u $.  $d f v $.
+    $d h k $.  $d h q $.  $d k v $.  $d q u $.
     ply1splitfinext.r $e |- ( ph -> R e. Field ) $.
     ply1splitfinext.s $e |- ( ph -> S C_ ( Monic1p ` R ) ) $.
     ply1splitfinext.f $e |- ( ph -> S e. Fin ) $.
@@ -559247,19 +559228,19 @@ $(
 -.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
 
   Specialization proves that the nonleading coefficients of the generic root
-  product are algebraically independent. The resulting substitution extends
-  to the fraction-field isomorphism ~ mplfraccoefiso , which transports the
-  generic monic polynomial by ~ mplfraccoefpoly .
+  product are algebraically independent.  The resulting substitution extends
+  to the fraction-field isomorphism ~ mplfraccoefiso .  The isomorphism
+  transports the generic monic polynomial by ~ mplfraccoefpoly .
+
 $)
 
   ${
-    $d A x $.  $d G k u $.  $d I x $.  $d N a $.  $d N f $.  $d N k $.
-    $d N p $.  $d N u $.  $d N x $.  $d N y $.  $d P a $.  $d P b $.  $d P c $.
-    $d P f $.  $d P k $.  $d P p $.  $d P u $.  $d P x $.  $d P y $.  $d V a $.
-    $d V f $.  $d V k $.  $d V p $.  $d V u $.  $d V x $.  $d V y $.
-    $d ph c $.  $d ph k $.  $d ph p $.  $d ph u $.  $d ph x $.  $d ph y $.
-    $d a b f k p u $.  $d a x $.  $d a y $.  $d b c $.  $d b x $.  $d b y $.
-    $d f n x $.  $d k n $.  $d k x $.  $d n p $.  $d n u $.  $d u x $.
+    $d A x $.  $d G k u $.  $d I x $.  $d N a f k p $.  $d N u x $.  $d N y $.
+    $d P a b u $.  $d P c $.  $d P f x $.  $d P k $.  $d P p $.  $d P y $.
+    $d V a x $.  $d V f u $.  $d V k $.  $d V p $.  $d V y $.  $d ph c $.
+    $d ph k x $.  $d ph p u $.  $d ph y $.  $d a y $.  $d b c $.  $d b f $.
+    $d b k $.  $d b p $.  $d b x $.  $d b y $.  $d f n $.  $d k n $.  $d n p $.
+    $d n u $.  $d n x $.
     mpllinprodcoeffind.p $e |- P = ( I mPoly R ) $.
     mpllinprodcoeffind.a $e |- A = ( algSc ` P ) $.
     mpllinprodcoeffind.v $e |- V = ( I mVar R ) $.
@@ -559965,16 +559946,16 @@ $(
 -.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
 
   To use the radical tower obstruction, embed the tower in a finite splitting
-  field where the required roots-of-unity polynomials split. The induction is
-  organized in ~ rhmradfamtower .
+  field where the required roots-of-unity polynomials split.  The induction
+  in ~ rhmradfamtower enlarges the splitting field one tower stage at a time.
+
 $)
 
   ${
-    $d F a $.  $d F f $.  $d F h $.  $d F i $.  $d F q $.  $d F t $.  $d F x $.
-    $d F z $.  $d N a $.  $d N b $.  $d N f $.  $d N h $.  $d N i $.  $d N q $.
-    $d N t $.  $d N x $.  $d N z $.  $d R a $.  $d R f $.  $d R h $.  $d R i $.
-    $d R q $.  $d R t $.  $d R x $.  $d R z $.  $d T f t z $.
-    $d ph f h i q t x z $.  $d a h q t $.  $d b h z $.  $d b q $.  $d b t $.
+    $d F a h q t $.  $d F f i x z $.  $d N a $.  $d N b h z $.  $d N f q $.
+    $d N i t $.  $d N x $.  $d R a $.  $d R f h $.  $d R i q $.  $d R t x $.
+    $d R z $.  $d T f t $.  $d T z $.  $d ph f $.  $d ph h i $.  $d ph q x $.
+    $d ph t z $.  $d b q $.  $d b t $.  $d h x $.  $d q z $.
     spl1pradrootstepbins.r $e |- ( ph -> R e. Field ) $.
     spl1pradrootstepbins.t $e |- ( ph -> T e. ( SubRing ` R ) ) $.
     spl1pradrootstepbins.f $e |- ( ph ->
@@ -560085,12 +560066,12 @@ $)
 
 
   ${
-    $d F b $.  $d F f $.  $d F h $.  $d F p $.  $d F q $.  $d F x $.  $d F y $.
-    $d N b $.  $d N f $.  $d N h $.  $d N p $.  $d N q $.  $d N w $.  $d N x $.
-    $d N y $.  $d R b $.  $d R f $.  $d R h $.  $d R p $.  $d R q $.  $d R x $.
-    $d R y $.  $d T f $.  $d T p $.  $d T w $.  $d T y $.  $d V k $.  $d V p $.
-    $d V w $.  $d V y $.  $d ph f h p q x y $.  $d b f h p q y $.  $d f w $.
-    $d h k w $.  $d k p $.  $d k y $.  $d q w $.  $d w y $.
+    $d F b f h p q y $.  $d F x $.  $d N b $.  $d N f w $.  $d N h x $.
+    $d N p $.  $d N q $.  $d N y $.  $d R b $.  $d R f x $.  $d R h $.
+    $d R p $.  $d R q $.  $d R y $.  $d T f $.  $d T p $.  $d T w y $.
+    $d V k p $.  $d V w $.  $d V y $.  $d ph f $.  $d ph h $.  $d ph p x $.
+    $d ph q $.  $d ph y $.  $d h k w $.  $d k y $.  $d q w $.  $d q x $.
+    $d x y $.
     spl1pradfamstepbins.r $e |- ( ph -> R e. Field ) $.
     spl1pradfamstepbins.t $e |- ( ph -> T e. ( SubDRing ` R ) ) $.
     spl1pradfamstepbins.v $e |- ( ph -> V e. Fin ) $.
@@ -560208,15 +560189,14 @@ $)
   $}
 
   ${
-    $d A b $.  $d A f $.  $d A h $.  $d A k $.  $d A p $.  $d A q $.  $d A x $.
-    $d A y $.  $d E b $.  $d E f $.  $d E h $.  $d E k $.  $d E p $.  $d E q $.
-    $d E x $.  $d E y $.  $d J b $.  $d J f $.  $d J h $.  $d J k $.  $d J p $.
-    $d J q $.  $d J x $.  $d J y $.  $d N b $.  $d N f $.  $d N h $.  $d N p $.
-    $d N q $.  $d N w $.  $d N x $.  $d N y $.  $d R b $.  $d R f $.  $d R h $.
-    $d R p $.  $d R q $.  $d R x $.  $d R y $.  $d T b $.  $d T f $.  $d T h $.
-    $d T p $.  $d T q $.  $d T w $.  $d T x $.  $d T y $.  $d U k $.  $d V p $.
-    $d V w $.  $d V y $.  $d ph f h p q x y $.  $d b f h p q y $.  $d f w $.
-    $d h k $.  $d h w $.  $d k q $.  $d q w $.  $d w y $.
+    $d A b f h p q y $.  $d A k $.  $d A x $.  $d E b $.  $d E f x $.
+    $d E h k $.  $d E p $.  $d E q $.  $d E y $.  $d J b $.  $d J f $.
+    $d J h x $.  $d J k q $.  $d J p $.  $d J y $.  $d N b $.  $d N f w $.
+    $d N h $.  $d N p x $.  $d N q $.  $d N y $.  $d R b $.  $d R f $.
+    $d R h $.  $d R p $.  $d R q x $.  $d R y $.  $d T b $.  $d T f $.
+    $d T h w $.  $d T p $.  $d T q $.  $d T x y $.  $d U k $.  $d V p $.
+    $d V w y $.  $d ph f $.  $d ph h $.  $d ph p $.  $d ph q $.  $d ph x $.
+    $d ph y $.  $d q w $.
     rhmradfamstep.t $e |- T = ( Base ` K ) $.
     rhmradfamstep.r $e |- ( ph -> R /FinExt K ) $.
     rhmradfamstep.v $e |- ( ph -> V e. Fin ) $.
@@ -560296,15 +560276,13 @@ $)
   $}
 
   ${
-    $d A h $.  $d A k $.  $d A p $.  $d A q $.  $d A y $.  $d E h $.  $d E k $.
-    $d E p $.  $d E q $.  $d E y $.  $d J h $.  $d J k $.  $d J p $.  $d J q $.
-    $d J y $.  $d K h $.  $d K k $.  $d K p $.  $d K q $.  $d K v $.  $d K w $.
-    $d K y $.  $d N h $.  $d N k $.  $d N p $.  $d N q $.  $d N v $.  $d N w $.
-    $d N y $.  $d R h $.  $d R k $.  $d R p $.  $d R q $.  $d R v $.  $d R w $.
-    $d R x $.  $d R y $.  $d U k $.  $d V p $.  $d V w $.  $d V y $.
-    $d Z w y $.  $d ph h $.  $d ph k $.  $d ph p $.  $d ph q $.  $d ph v $.
-    $d ph w $.  $d ph y $.  $d h k q w y $.  $d h p $.  $d h v $.  $d p q $.
-    $d p y $.  $d q v x $.  $d v w $.  $d v y $.
+    $d A h k q y $.  $d A p $.  $d E h p $.  $d E k $.  $d E q $.  $d E y $.
+    $d J h $.  $d J k $.  $d J p q $.  $d J y $.  $d K h v w $.  $d K k $.
+    $d K p y $.  $d K q $.  $d N h $.  $d N k w $.  $d N p $.  $d N q v $.
+    $d N y $.  $d R h $.  $d R k $.  $d R p $.  $d R q w $.  $d R v x $.
+    $d R y $.  $d U k $.  $d V p $.  $d V w y $.  $d Z w $.  $d Z y $.
+    $d ph h $.  $d ph k $.  $d ph p $.  $d ph q $.  $d ph v y $.  $d ph w $.
+    $d q x $.
     rhmradfamcarry.r $e |- ( ph -> R /FinExt K ) $.
     rhmradfamcarry.v $e |- ( ph -> V e. Fin ) $.
     rhmradfamcarry.g $e |- ( ph ->
@@ -560756,40 +560734,37 @@ $(
   The Abel-Ruffini theorem
 -.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
 
-  The pointwise stabilizer of the coefficient field acts as the full
-  symmetric group on the generic roots. The radical tower obstruction
-  excludes those roots. Compare the root-indeterminate theorem ~
-  mplfracccquintic and the coefficient-indeterminate theorem ~
-  mplfracccgenquintic .
+  The automorphisms fixing the coefficient field act as the full symmetric
+  group on the generic roots.  When the required roots of unity are present,
+  the images of the stabilizers contain the alternating group by
+  ~ rimradicalalt .  The resulting root obstruction ~ rimradicalnoroot gives
+  ~ mplfracccquintic with independent roots.  The coefficient isomorphism
+  ~ mplfraccoefiso transfers the result to the polynomial with independent
+  coefficients in ~ mplfracccgenquintic .
+
 $)
 
   ${
-    $d A c $.  $d A d $.  $d A g $.  $d A h $.  $d A i $.  $d A k $.  $d A p $.
-    $d A x $.  $d A y $.  $d A z $.  $d B c $.  $d B d $.  $d B g $.  $d B h $.
-    $d B i $.  $d B k $.  $d B p $.  $d B x $.  $d B y $.  $d B z $.  $d E z $.
-    $d H a $.  $d H c $.  $d H d $.  $d H g $.  $d H h $.  $d H i $.  $d H k $.
-    $d H p $.  $d H r $.  $d H s $.  $d H x $.  $d H y $.  $d H z $.  $d I d $.
-    $d I g $.  $d I k $.  $d I p $.  $d I x $.  $d I y $.  $d I z $.  $d J c $.
-    $d J d $.  $d J g $.  $d J h $.  $d J i $.  $d J k $.  $d J p $.  $d J x $.
-    $d J y $.  $d J z $.  $d K a $.  $d K b $.  $d K c $.  $d K d $.  $d K g $.
-    $d K i $.  $d K k $.  $d K p $.  $d K s $.  $d K x $.  $d K y $.  $d K z $.
-    $d M g z $.  $d N g $.  $d N h $.  $d N i $.  $d N j $.  $d N k $.
-    $d N y $.  $d N z $.  $d P a $.  $d P c $.  $d P d $.  $d P g $.  $d P h $.
-    $d P i $.  $d P k $.  $d P p $.  $d P r $.  $d P s $.  $d P x $.  $d P y $.
-    $d P z $.  $d R a $.  $d R c $.  $d R d $.  $d R g $.  $d R h $.  $d R i $.
-    $d R j $.  $d R k $.  $d R p $.  $d R r $.  $d R s $.  $d R x $.  $d R y $.
-    $d R z $.  $d S c $.  $d S d $.  $d S g $.  $d S h $.  $d S i $.  $d S k $.
-    $d S p $.  $d S x $.  $d S y $.  $d S z $.  $d V c p z $.  $d W a $.
-    $d W b $.  $d W g $.  $d W h $.  $d W i $.  $d W j $.  $d W k $.  $d W y $.
-    $d W z $.  $d X c $.  $d X d $.  $d X g $.  $d X h $.  $d X i $.  $d X k $.
-    $d X p $.  $d X s $.  $d X x $.  $d X y $.  $d X z $.  $d Y z $.
-    $d ph a $.  $d ph c $.  $d ph d $.  $d ph g $.  $d ph h $.  $d ph i $.
-    $d ph k $.  $d ph p $.  $d ph x $.  $d ph y $.  $d ph z $.  $d a b c p z $.
-    $d a d g $.  $d a i j k $.  $d a r s $.  $d a x y $.  $d b d s $.
-    $d b g i $.  $d b j y $.  $d b k $.  $d b x $.  $d c h $.  $d c r $.
-    $d d h z $.  $d g h k $.  $d g j z $.  $d g p r $.  $d g x $.  $d g y $.
-    $d h i $.  $d h p s y $.  $d h x $.  $d i z $.  $d k s $.  $d k z $.
-    $d r z $.  $d s x $.  $d x z $.  $d y z $.
+    $d A c h p z $.  $d A d g $.  $d A i k $.  $d A x y $.  $d B c $.
+    $d B d h $.  $d B g i z $.  $d B k $.  $d B p y $.  $d B x $.  $d E z $.
+    $d H a c r $.  $d H d s $.  $d H g h k $.  $d H i $.  $d H p $.
+    $d H x z $.  $d H y $.  $d I d z $.  $d I g p $.  $d I k $.  $d I x $.
+    $d I y $.  $d J c $.  $d J d $.  $d J g x $.  $d J h i $.  $d J k z $.
+    $d J p $.  $d J y $.  $d K a b d $.  $d K c $.  $d K g y $.  $d K i $.
+    $d K k s $.  $d K p $.  $d K x $.  $d K z $.  $d M g $.  $d M z $.
+    $d N g j $.  $d N h y $.  $d N i $.  $d N k $.  $d N z $.  $d P a g $.
+    $d P c $.  $d P d $.  $d P h s x $.  $d P i $.  $d P k $.  $d P p r $.
+    $d P y z $.  $d R a i j $.  $d R c $.  $d R d $.  $d R g r $.  $d R h $.
+    $d R k $.  $d R p s $.  $d R x $.  $d R y $.  $d R z $.  $d S c $.
+    $d S d $.  $d S g $.  $d S h $.  $d S i $.  $d S k $.  $d S p $.  $d S x $.
+    $d S y $.  $d S z $.  $d V c $.  $d V p $.  $d V z $.  $d W a k $.
+    $d W b g $.  $d W h $.  $d W i $.  $d W j y $.  $d W z $.  $d X c $.
+    $d X d $.  $d X g $.  $d X h $.  $d X i $.  $d X k $.  $d X p $.
+    $d X s y $.  $d X x $.  $d X z $.  $d Y z $.  $d ph a p $.  $d ph c $.
+    $d ph d $.  $d ph g $.  $d ph h $.  $d ph i $.  $d ph k $.  $d ph x $.
+    $d ph y $.  $d ph z $.  $d a s $.  $d a x $.  $d a y $.  $d a z $.
+    $d b c $.  $d b i $.  $d b j k $.  $d b p $.  $d b s $.  $d b x $.
+    $d b y $.  $d b z $.  $d j z $.  $d r s $.  $d r z $.
     rhmextminplynoroot.t $e |- ( ph -> ( W ` 0 ) = ( Base ` K ) ) $.
     rhmextminplynoroot.e $e |- ( ph -> R /FinExt K ) $.
     rhmextminplynoroot.n $e |- ( ph -> V e. Fin ) $.
@@ -560911,26 +560886,24 @@ $)
   $}
 
   ${
-    $d A d $.  $d A f $.  $d A h $.  $d A t $.  $d A x $.  $d B c $.  $d B k $.
-    $d B q $.  $d B t $.  $d B z $.  $d C d $.  $d C f $.  $d C h $.  $d C t $.
-    $d C x $.  $d C y $.  $d C z $.  $d D c $.  $d D k $.  $d D q $.  $d D t $.
-    $d D z $.  $d E t $.  $d E x $.  $d E y $.  $d G t z $.  $d H c $.
-    $d H k $.  $d H q $.  $d H t $.  $d H z $.  $d I d $.  $d I f $.  $d I h $.
-    $d I k $.  $d I q $.  $d I t $.  $d I x $.  $d I z $.  $d J c $.  $d J f $.
-    $d J k $.  $d J q $.  $d J t $.  $d J z $.  $d K c $.  $d K f $.  $d K k $.
-    $d K q $.  $d K t $.  $d K x $.  $d K y $.  $d K z $.  $d L c z $.
-    $d M d $.  $d M f $.  $d M h $.  $d M t $.  $d M x $.  $d M y $.
-    $d N k t z $.  $d P d $.  $d P f $.  $d P h $.  $d P q $.  $d P t $.
+    $d A d f h x $.  $d A t $.  $d B c z $.  $d B k t $.  $d B q $.  $d C d $.
+    $d C f t z $.  $d C h $.  $d C x $.  $d C y $.  $d D c $.  $d D k z $.
+    $d D q t $.  $d E t x $.  $d E y $.  $d G t $.  $d G z $.  $d H c $.
+    $d H k $.  $d H q z $.  $d H t $.  $d I d q $.  $d I f $.  $d I h $.
+    $d I k $.  $d I t $.  $d I x $.  $d I z $.  $d J c $.  $d J f q $.
+    $d J k $.  $d J t $.  $d J z $.  $d K c $.  $d K f $.  $d K k $.
+    $d K q x $.  $d K t $.  $d K y $.  $d K z $.  $d L c $.  $d L z $.
+    $d M d $.  $d M f $.  $d M h $.  $d M t $.  $d M x $.  $d M y $.  $d N k $.
+    $d N t $.  $d N z $.  $d P d $.  $d P f $.  $d P h q $.  $d P t $.
     $d P x $.  $d P y $.  $d P z $.  $d Q c $.  $d Q f $.  $d Q k $.  $d Q q $.
     $d Q t $.  $d Q z $.  $d S c $.  $d S k $.  $d S q $.  $d S t $.  $d S z $.
-    $d T c $.  $d T f $.  $d T g $.  $d T k $.  $d T q $.  $d T t $.  $d T z $.
-    $d U t z $.  $d V c $.  $d V d $.  $d V f $.  $d V k $.  $d V q $.
-    $d V t $.  $d V x $.  $d V y $.  $d V z $.  $d W c $.  $d W d $.  $d W f $.
-    $d W g $.  $d W k $.  $d W q $.  $d W t $.  $d W x $.  $d W y $.  $d W z $.
-    $d Y z $.  $d Z k t z $.  $d ph c $.  $d ph d $.  $d ph f $.  $d ph h $.
-    $d ph k $.  $d ph q $.  $d ph t $.  $d ph x $.  $d ph y $.  $d ph z $.
-    $d d f h q x $.  $d f t z $.  $d g t $.  $d g z $.  $d q t $.  $d q y $.
-    $d q z $.  $d t x $.
+    $d T c $.  $d T f $.  $d T g t $.  $d T k $.  $d T q $.  $d T z $.
+    $d U t $.  $d U z $.  $d V c $.  $d V d $.  $d V f $.  $d V k $.
+    $d V q y $.  $d V t $.  $d V x $.  $d V z $.  $d W c $.  $d W d $.
+    $d W f $.  $d W g z $.  $d W k $.  $d W q $.  $d W t $.  $d W x $.
+    $d W y $.  $d Y z $.  $d Z k $.  $d Z t $.  $d Z z $.  $d ph c $.
+    $d ph d $.  $d ph f $.  $d ph h $.  $d ph k $.  $d ph q $.  $d ph t $.
+    $d ph x $.  $d ph y $.  $d ph z $.
     mplfracccradnoroot.w $e |- W = ( I mPoly CCfld ) $.
     mplfracccradnoroot.m $e |- M = ( Base ` W ) $.
     mplfracccradnoroot.e $e |- E = ( RLReg ` W ) $.
@@ -561012,34 +560985,28 @@ $)
   $}
 
   ${
-    $d A d f h x $.  $d B c $.  $d B d $.  $d B f $.  $d B h $.  $d B k $.
-    $d B s $.  $d B u $.  $d B v $.  $d B x $.  $d B y $.  $d B z $.  $d C d $.
-    $d C f $.  $d C h $.  $d C x $.  $d C y $.  $d C z $.  $d E x $.  $d E y $.
-    $d G z $.  $d H c $.  $d H k $.  $d H p $.  $d H z $.  $d I d $.  $d I f $.
-    $d I h $.  $d I k $.  $d I x $.  $d I z $.  $d J c $.  $d J f $.  $d J k $.
-    $d J z $.  $d K c $.  $d K f $.  $d K k $.  $d K x $.  $d K y $.  $d K z $.
-    $d M d $.  $d M f $.  $d M h $.  $d M x $.  $d M y $.  $d N b $.  $d N c $.
-    $d N d $.  $d N f $.  $d N h $.  $d N i $.  $d N k $.  $d N p $.  $d N r $.
-    $d N s $.  $d N u $.  $d N v $.  $d N w $.  $d N x $.  $d N y $.  $d N z $.
-    $d P d $.  $d P f $.  $d P h $.  $d P x $.  $d P y $.  $d P z $.  $d Q c $.
-    $d Q f $.  $d Q k $.  $d Q p $.  $d Q z $.  $d S c $.  $d S d $.  $d S f $.
-    $d S h $.  $d S k $.  $d S p $.  $d S r $.  $d S s $.  $d S u $.  $d S v $.
-    $d S w $.  $d S x $.  $d S y $.  $d S z $.  $d T c $.  $d T f $.  $d T g $.
-    $d T k $.  $d T p $.  $d T z $.  $d U b $.  $d U i $.  $d U r $.  $d U s $.
-    $d U u $.  $d U z $.  $d V c $.  $d V d $.  $d V f $.  $d V k $.  $d V x $.
-    $d V y $.  $d V z $.  $d W c $.  $d W d $.  $d W f $.  $d W g $.  $d W k $.
-    $d W p $.  $d W x $.  $d W y $.  $d W z $.  $d Y k $.  $d Y r $.  $d Y s $.
-    $d Y u $.  $d Y v $.  $d Y w $.  $d Y z $.  $d Z b $.  $d Z c $.  $d Z d $.
-    $d Z f $.  $d Z h $.  $d Z i $.  $d Z k $.  $d Z p $.  $d Z r $.  $d Z s $.
-    $d Z u $.  $d Z v $.  $d Z w $.  $d Z x $.  $d Z y $.  $d Z z $.
-    $d ph c $.  $d ph d $.  $d ph f $.  $d ph h $.  $d ph k $.  $d ph p $.
-    $d ph r $.  $d ph s $.  $d ph u $.  $d ph v $.  $d ph w $.  $d ph x $.
-    $d ph y $.  $d ph z $.  $d b i k s $.  $d b z $.  $d c r s u v z $.
-    $d d f h r x $.  $d d s $.  $d d u $.  $d d v $.  $d f s $.  $d f u $.
-    $d f v $.  $d f z $.  $d g z $.  $d h s $.  $d h u $.  $d h v $.
-    $d k r w $.  $d k u $.  $d k v $.  $d k z $.  $d r y $.  $d s w $.
-    $d s x $.  $d s y $.  $d u w $.  $d u x $.  $d u y $.  $d v w $.  $d v x $.
-    $d v y $.
+    $d A d f h x $.  $d B c s u v z $.  $d B d $.  $d B f $.  $d B h $.
+    $d B k $.  $d B x $.  $d B y $.  $d C d $.  $d C f z $.  $d C h $.
+    $d C x $.  $d C y $.  $d E x $.  $d E y $.  $d G z $.  $d H c $.
+    $d H k z $.  $d H p $.  $d I d $.  $d I f $.  $d I h $.  $d I k $.
+    $d I x $.  $d I z $.  $d J c $.  $d J f $.  $d J k $.  $d J z $.  $d K c $.
+    $d K f $.  $d K k $.  $d K x $.  $d K y $.  $d K z $.  $d M d $.  $d M f $.
+    $d M h $.  $d M x $.  $d M y $.  $d N b i k s $.  $d N c r $.  $d N d u $.
+    $d N f v $.  $d N h $.  $d N p $.  $d N w $.  $d N x $.  $d N y $.
+    $d N z $.  $d P d $.  $d P f $.  $d P h $.  $d P x $.  $d P y $.  $d P z $.
+    $d Q c $.  $d Q f $.  $d Q k $.  $d Q p $.  $d Q z $.  $d S c $.
+    $d S d r s $.  $d S f u $.  $d S h v $.  $d S k w $.  $d S p $.  $d S x $.
+    $d S y $.  $d S z $.  $d T c $.  $d T f $.  $d T g z $.  $d T k $.
+    $d T p $.  $d U b z $.  $d U i $.  $d U r u $.  $d U s $.  $d V c $.
+    $d V d $.  $d V f $.  $d V k $.  $d V x $.  $d V y $.  $d V z $.  $d W c $.
+    $d W d $.  $d W f $.  $d W g $.  $d W k $.  $d W p $.  $d W x $.  $d W y $.
+    $d W z $.  $d Y k r v $.  $d Y s w $.  $d Y u $.  $d Y z $.  $d Z b $.
+    $d Z c $.  $d Z d v $.  $d Z f r $.  $d Z h s $.  $d Z i $.  $d Z k u $.
+    $d Z p $.  $d Z w $.  $d Z x $.  $d Z y $.  $d Z z $.  $d ph c $.
+    $d ph d $.  $d ph f s $.  $d ph h r $.  $d ph k $.  $d ph p $.
+    $d ph u w $.  $d ph v x $.  $d ph y $.  $d ph z $.  $d h u $.  $d r w $.
+    $d r x $.  $d r y $.  $d r z $.  $d s x $.  $d s y $.  $d u x $.  $d u y $.
+    $d v w $.  $d v y $.
     mplfracccradical.w $e |- W = ( I mPoly CCfld ) $.
     mplfracccradical.m $e |- M = ( Base ` W ) $.
     mplfracccradical.e $e |- E = ( RLReg ` W ) $.
@@ -561176,21 +561143,21 @@ $)
   $}
 
   ${
-    $d A d f h x $.  $d B d $.  $d B f $.  $d B h $.  $d B k $.  $d B x $.
-    $d B y $.  $d B z $.  $d C d $.  $d C f $.  $d C h $.  $d C x $.  $d C y $.
-    $d C z $.  $d E x $.  $d E y $.  $d G z $.  $d H k z $.  $d I d $.
-    $d I f $.  $d I h $.  $d I k $.  $d I x $.  $d I z $.  $d J f $.  $d J k $.
-    $d J z $.  $d K f $.  $d K k $.  $d K x $.  $d K y $.  $d K z $.  $d M d $.
-    $d M f $.  $d M h $.  $d M x $.  $d M y $.  $d N b $.  $d N d $.  $d N f $.
-    $d N h $.  $d N k $.  $d N x $.  $d N y $.  $d N z $.  $d P d $.  $d P f $.
-    $d P h $.  $d P x $.  $d P y $.  $d P z $.  $d Q f $.  $d Q k $.  $d Q z $.
-    $d S b $.  $d S d $.  $d S f $.  $d S h $.  $d S k $.  $d S x $.  $d S y $.
-    $d S z $.  $d T f $.  $d T g $.  $d T k $.  $d T z $.  $d U b z $.
+    $d A d f h x $.  $d B d $.  $d B f z $.  $d B h $.  $d B k $.  $d B x $.
+    $d B y $.  $d C d $.  $d C f $.  $d C h $.  $d C x $.  $d C y $.  $d C z $.
+    $d E x $.  $d E y $.  $d G z $.  $d H k z $.  $d I d $.  $d I f $.
+    $d I h $.  $d I k $.  $d I x $.  $d I z $.  $d J f $.  $d J k $.  $d J z $.
+    $d K f $.  $d K k $.  $d K x $.  $d K y $.  $d K z $.  $d M d $.  $d M f $.
+    $d M h $.  $d M x $.  $d M y $.  $d N b k $.  $d N d $.  $d N f $.
+    $d N h $.  $d N x $.  $d N y $.  $d N z $.  $d P d $.  $d P f $.  $d P h $.
+    $d P x $.  $d P y $.  $d P z $.  $d Q f $.  $d Q k $.  $d Q z $.
+    $d S b z $.  $d S d $.  $d S f $.  $d S h $.  $d S k $.  $d S x $.
+    $d S y $.  $d T f $.  $d T g z $.  $d T k $.  $d U b $.  $d U z $.
     $d V d $.  $d V f $.  $d V k $.  $d V x $.  $d V y $.  $d V z $.  $d W d $.
-    $d W f $.  $d W g $.  $d W k $.  $d W x $.  $d W y $.  $d W z $.
-    $d Y k z $.  $d Z d $.  $d Z f $.  $d Z h $.  $d Z k $.  $d Z x $.
-    $d Z y $.  $d Z z $.  $d ph d $.  $d ph f $.  $d ph h $.  $d ph k $.
-    $d ph x $.  $d ph y $.  $d ph z $.  $d b k z $.  $d f z $.  $d g z $.
+    $d W f $.  $d W g $.  $d W k $.  $d W x $.  $d W y $.  $d W z $.  $d Y k $.
+    $d Y z $.  $d Z d $.  $d Z f $.  $d Z h $.  $d Z k $.  $d Z x $.  $d Z y $.
+    $d Z z $.  $d ph d $.  $d ph f $.  $d ph h $.  $d ph k $.  $d ph x $.
+    $d ph y $.  $d ph z $.
     mplfracccradicalz.w $e |- W = ( I mPoly CCfld ) $.
     mplfracccradicalz.m $e |- M = ( Base ` W ) $.
     mplfracccradicalz.e $e |- E = ( RLReg ` W ) $.
@@ -561277,20 +561244,20 @@ $)
   $}
 
   ${
-    $d A d f h x $.  $d B d $.  $d B f $.  $d B h $.  $d B k $.  $d B x $.
-    $d B y $.  $d B z $.  $d C d $.  $d C f $.  $d C h $.  $d C x $.  $d C y $.
-    $d C z $.  $d E x $.  $d E y $.  $d G z $.  $d H k z $.  $d I d $.
-    $d I f $.  $d I h $.  $d I k $.  $d I x $.  $d I z $.  $d K f $.  $d K k $.
-    $d K x $.  $d K y $.  $d K z $.  $d M d $.  $d M f $.  $d M h $.  $d M x $.
-    $d M y $.  $d N d $.  $d N f $.  $d N h $.  $d N k $.  $d N x $.  $d N y $.
-    $d N z $.  $d P d $.  $d P f $.  $d P h $.  $d P x $.  $d P y $.  $d P z $.
-    $d Q f $.  $d Q k $.  $d Q z $.  $d S d $.  $d S f $.  $d S h $.  $d S k $.
-    $d S x $.  $d S y $.  $d S z $.  $d T f $.  $d T g $.  $d T k $.  $d T z $.
-    $d U z $.  $d V d $.  $d V f $.  $d V k $.  $d V x $.  $d V y $.  $d V z $.
-    $d W d $.  $d W f $.  $d W g $.  $d W k $.  $d W x $.  $d W y $.  $d W z $.
-    $d Y k z $.  $d Z d $.  $d Z f $.  $d Z h $.  $d Z k $.  $d Z x $.
-    $d Z y $.  $d Z z $.  $d ph d $.  $d ph f $.  $d ph h $.  $d ph k $.
-    $d ph x $.  $d ph y $.  $d ph z $.  $d f z $.  $d g z $.
+    $d A d f h x $.  $d B d $.  $d B f z $.  $d B h $.  $d B k $.  $d B x $.
+    $d B y $.  $d C d $.  $d C f $.  $d C h $.  $d C x $.  $d C y $.  $d C z $.
+    $d E x $.  $d E y $.  $d G z $.  $d H k z $.  $d I d $.  $d I f $.
+    $d I h $.  $d I k $.  $d I x $.  $d I z $.  $d K f $.  $d K k $.  $d K x $.
+    $d K y $.  $d K z $.  $d M d $.  $d M f $.  $d M h $.  $d M x $.  $d M y $.
+    $d N d $.  $d N f $.  $d N h $.  $d N k $.  $d N x $.  $d N y $.  $d N z $.
+    $d P d $.  $d P f $.  $d P h $.  $d P x $.  $d P y $.  $d P z $.  $d Q f $.
+    $d Q k $.  $d Q z $.  $d S d $.  $d S f $.  $d S h $.  $d S k $.  $d S x $.
+    $d S y $.  $d S z $.  $d T f $.  $d T g z $.  $d T k $.  $d U z $.
+    $d V d $.  $d V f $.  $d V k $.  $d V x $.  $d V y $.  $d V z $.  $d W d $.
+    $d W f $.  $d W g $.  $d W k $.  $d W x $.  $d W y $.  $d W z $.  $d Y k $.
+    $d Y z $.  $d Z d $.  $d Z f $.  $d Z h $.  $d Z k $.  $d Z x $.  $d Z y $.
+    $d Z z $.  $d ph d $.  $d ph f $.  $d ph h $.  $d ph k $.  $d ph x $.
+    $d ph y $.  $d ph z $.
     mplfracccquintic.index $e |- I = ( 1 ... 5 ) $.
     mplfracccquintic.w $e |- W = ( I mPoly CCfld ) $.
     mplfracccquintic.m $e |- M = ( Base ` W ) $.
@@ -561337,7 +561304,8 @@ $)
        Proof prepared with AI assistance from OpenAI Codex.  (Contributed by
        Beckett Kaplinski, 3-Dec-2026.) $)
     mplfracccquintic $p |- ( ph ->
-      ( ( ( deg1 ` ( Frac ` W ) ) ` Q ) = 5 /\ -. B e. ( Z ` N ) ) ) $=
+      ( ( ( deg1 ` ( Frac ` W ) ) ` Q ) = 5
+        /\ -. B e. ( Z ` N ) ) ) $=
       ( cfrac cfv cdg1 c5 wceq wcel wn chash cpl1 cascl cbs co cmulr cur cesply
       cevl cmgp cmg csg cminusg cv1 ccom eqid c1 cfz cfn a1i fzfi eqeltrd cidom
       cfield ccnfld cnfldfld fldidom syl mplidom fracfld mplfracvarf1 vietadeg1
@@ -561357,23 +561325,22 @@ $)
   $}
 
   ${
-    $d A d f h x $.  $d B d $.  $d B f $.  $d B h $.  $d B k $.  $d B x $.
-    $d B y $.  $d B z $.  $d C d $.  $d C f $.  $d C h $.  $d C x $.  $d C y $.
-    $d C z $.  $d E n $.  $d E p $.  $d E x $.  $d E y $.  $d G z $.
-    $d H k z $.  $d I d $.  $d I f $.  $d I h $.  $d I k $.  $d I x $.
-    $d I z $.  $d J k z $.  $d K b $.  $d K f $.  $d K k $.  $d K x $.
-    $d K y $.  $d K z $.  $d L b $.  $d L x $.  $d M d $.  $d M f $.  $d M h $.
-    $d M n $.  $d M p $.  $d M x $.  $d M y $.  $d N d $.  $d N f $.  $d N h $.
-    $d N k $.  $d N x $.  $d N y $.  $d N z $.  $d P d $.  $d P f $.  $d P h $.
-    $d P x $.  $d P y $.  $d P z $.  $d Q f $.  $d Q k $.  $d Q z $.  $d R p $.
-    $d S d $.  $d S f $.  $d S h $.  $d S k $.  $d S x $.  $d S y $.  $d S z $.
-    $d T f $.  $d T g $.  $d T k $.  $d T z $.  $d U z $.  $d V b $.  $d V d $.
-    $d V f $.  $d V k $.  $d V x $.  $d V y $.  $d V z $.  $d W d $.  $d W f $.
-    $d W g $.  $d W k $.  $d W n $.  $d W p $.  $d W x $.  $d W y $.  $d W z $.
-    $d X n $.  $d Y k z $.  $d Z d $.  $d Z f $.  $d Z h $.  $d Z k $.
-    $d Z x $.  $d Z y $.  $d Z z $.  $d ph b $.  $d ph d $.  $d ph f $.
-    $d ph h $.  $d ph k $.  $d ph p $.  $d ph x $.  $d ph y $.  $d ph z $.
-    $d f z $.  $d g z $.
+    $d A d f h x $.  $d B d $.  $d B f z $.  $d B h $.  $d B k $.  $d B x $.
+    $d B y $.  $d C d $.  $d C f $.  $d C h $.  $d C x $.  $d C y $.  $d C z $.
+    $d E n $.  $d E p $.  $d E x $.  $d E y $.  $d G z $.  $d H k z $.
+    $d I d $.  $d I f $.  $d I h $.  $d I k $.  $d I x $.  $d I z $.  $d J k $.
+    $d J z $.  $d K b $.  $d K f $.  $d K k $.  $d K x $.  $d K y $.  $d K z $.
+    $d L b $.  $d L x $.  $d M d $.  $d M f $.  $d M h $.  $d M n $.  $d M p $.
+    $d M x $.  $d M y $.  $d N d $.  $d N f $.  $d N h $.  $d N k $.  $d N x $.
+    $d N y $.  $d N z $.  $d P d $.  $d P f $.  $d P h $.  $d P x $.  $d P y $.
+    $d P z $.  $d Q f $.  $d Q k $.  $d Q z $.  $d R p $.  $d S d $.  $d S f $.
+    $d S h $.  $d S k $.  $d S x $.  $d S y $.  $d S z $.  $d T f $.
+    $d T g z $.  $d T k $.  $d U z $.  $d V b $.  $d V d $.  $d V f $.
+    $d V k $.  $d V x $.  $d V y $.  $d V z $.  $d W d $.  $d W f $.  $d W g $.
+    $d W k $.  $d W n $.  $d W p $.  $d W x $.  $d W y $.  $d W z $.  $d X n $.
+    $d Y k $.  $d Y z $.  $d Z d $.  $d Z f $.  $d Z h $.  $d Z k $.  $d Z x $.
+    $d Z y $.  $d Z z $.  $d ph b $.  $d ph d $.  $d ph f $.  $d ph h $.
+    $d ph k $.  $d ph p $.  $d ph x $.  $d ph y $.  $d ph z $.
     mplfracccgenquinticlem.index $e |- I = ( 0 ..^ 5 ) $.
     mplfracccgenquinticlem.w $e |- W = ( I mPoly CCfld ) $.
     mplfracccgenquinticlem.m $e |- M = ( Base ` W ) $.
@@ -561484,30 +561451,27 @@ $)
   $}
 
   ${
-    $d A d f h x $.  $d B d $.  $d B f $.  $d B h $.  $d B k $.  $d B r $.
-    $d B x $.  $d B y $.  $d B z $.  $d C b $.  $d C d $.  $d C f $.  $d C h $.
-    $d C k $.  $d C p $.  $d C r $.  $d C x $.  $d C y $.  $d C z $.  $d D r $.
-    $d E c $.  $d E e $.  $d E k $.  $d E n $.  $d E p $.  $d E x $.  $d E y $.
-    $d E z $.  $d F b $.  $d F d $.  $d F f $.  $d F h $.  $d F k $.  $d F p $.
-    $d F r $.  $d F x $.  $d F y $.  $d F z $.  $d G z $.  $d H k z $.
-    $d I b $.  $d I d $.  $d I f $.  $d I h $.  $d I k $.  $d I p $.  $d I r $.
-    $d I x $.  $d I y $.  $d I z $.  $d K b $.  $d K f $.  $d K k $.  $d K x $.
-    $d K y $.  $d K z $.  $d L b $.  $d L r $.  $d L x $.  $d M c $.  $d M d $.
-    $d M e $.  $d M f $.  $d M h $.  $d M k $.  $d M n $.  $d M p $.  $d M x $.
-    $d M y $.  $d M z $.  $d N d $.  $d N f $.  $d N h $.  $d N k $.  $d N r $.
-    $d N x $.  $d N y $.  $d N z $.  $d P d $.  $d P f $.  $d P h $.  $d P x $.
-    $d P y $.  $d P z $.  $d Q f $.  $d Q k $.  $d Q z $.  $d S d $.  $d S f $.
-    $d S h $.  $d S k $.  $d S x $.  $d S y $.  $d S z $.  $d T f $.  $d T g $.
-    $d T k $.  $d T z $.  $d U z $.  $d V b $.  $d V d $.  $d V f $.  $d V h $.
-    $d V k $.  $d V p $.  $d V r $.  $d V x $.  $d V y $.  $d V z $.  $d W b $.
-    $d W c $.  $d W d $.  $d W e $.  $d W f $.  $d W g $.  $d W h $.  $d W k $.
-    $d W n $.  $d W p $.  $d W r $.  $d W x $.  $d W y $.  $d W z $.
-    $d Y k z $.  $d Z d $.  $d Z f $.  $d Z h $.  $d Z k $.  $d Z r $.
-    $d Z x $.  $d Z y $.  $d Z z $.  $d ph b $.  $d ph d $.  $d ph f $.
-    $d ph h $.  $d ph k $.  $d ph p $.  $d ph r $.  $d ph x $.  $d ph y $.
-    $d ph z $.  $d b r $.  $d c e k r z $.  $d c n $.  $d c p $.
-    $d d f h r x $.  $d e n $.  $d f z $.  $d g z $.  $d n r $.  $d p r $.
-    $d r y $.
+    $d A d f h x $.  $d B d r $.  $d B f z $.  $d B h $.  $d B k $.  $d B x $.
+    $d B y $.  $d C b r $.  $d C d $.  $d C f $.  $d C h $.  $d C k z $.
+    $d C p $.  $d C x $.  $d C y $.  $d D r $.  $d E c e k $.  $d E n $.
+    $d E p $.  $d E x $.  $d E y $.  $d E z $.  $d F b $.  $d F d $.
+    $d F f r $.  $d F h $.  $d F k $.  $d F p $.  $d F x $.  $d F y $.
+    $d F z $.  $d G z $.  $d H k $.  $d H z $.  $d I b $.  $d I d $.  $d I f $.
+    $d I h r $.  $d I k $.  $d I p $.  $d I x $.  $d I y $.  $d I z $.
+    $d K b $.  $d K f $.  $d K k $.  $d K x $.  $d K y $.  $d K z $.  $d L b $.
+    $d L r x $.  $d M c n $.  $d M d $.  $d M e z $.  $d M f $.  $d M h $.
+    $d M k $.  $d M p $.  $d M x $.  $d M y $.  $d N d $.  $d N f $.  $d N h $.
+    $d N k r $.  $d N x $.  $d N y $.  $d N z $.  $d P d $.  $d P f $.
+    $d P h $.  $d P x $.  $d P y $.  $d P z $.  $d Q f $.  $d Q k $.  $d Q z $.
+    $d S d $.  $d S f $.  $d S h $.  $d S k $.  $d S x $.  $d S y $.  $d S z $.
+    $d T f $.  $d T g z $.  $d T k $.  $d U z $.  $d V b $.  $d V d $.
+    $d V f $.  $d V h $.  $d V k $.  $d V p r $.  $d V x $.  $d V y $.
+    $d V z $.  $d W b $.  $d W c p $.  $d W d $.  $d W e n r $.  $d W f $.
+    $d W g $.  $d W h $.  $d W k $.  $d W x $.  $d W y $.  $d W z $.  $d Y k $.
+    $d Y z $.  $d Z d $.  $d Z f $.  $d Z h $.  $d Z k $.  $d Z r y $.
+    $d Z x $.  $d Z z $.  $d ph b $.  $d ph d $.  $d ph f $.  $d ph h $.
+    $d ph k $.  $d ph p $.  $d ph r z $.  $d ph x $.  $d ph y $.  $d c r $.
+    $d c z $.
     mplfracccgenquintic.index $e |- I = ( 0 ..^ 5 ) $.
     mplfracccgenquintic.w $e |- W = ( I mPoly CCfld ) $.
     mplfracccgenquintic.m $e |- M = ( Base ` W ) $.
@@ -561559,14 +561523,18 @@ $)
         = ( 0g ` ( S |`s ( Z ` N ) ) ) ) $.
     $( The Abel-Ruffini theorem for the generic monic quintic over the complex
        numbers.  Its five nonleading coefficients are independent
-       indeterminates.  If the coefficient field is embedded as the bottom
-       field of a finite radical tower, the transported polynomial has no zero
-       in the terminal field.  The coefficient-field comparison is
+       indeterminates.  The function ` Z ` lists the subfields of the tower.
+       At each step the next subfield is generated by adjoining the element
+       listed by ` U ` , whose positive integral power with exponent listed by
+       ` Y ` lies in the current subfield.  If the coefficient field is
+       embedded as the bottom field, the transported polynomial has no zero in
+       the terminal field.  The coefficient-field comparison is
        ~ mplfraccoefiso and the root-indeterminate version is
        ~ mplfracccquintic .  Proof prepared with AI assistance from OpenAI
        Codex.  (Contributed by Beckett Kaplinski, 3-Dec-2026.) $)
     mplfracccgenquintic $p |- ( ph ->
-      ( ( ( deg1 ` L ) ` D ) = 5 /\ -. B e. ( Z ` N ) ) ) $=
+      ( ( ( deg1 ` L ) ` D ) = 5
+        /\ -. B e. ( Z ` N ) ) ) $=
       ( vr vn ve vc vp cv ccom wceq cco1 cfv cres wa crh co wrex cdg1 wcel wreu
       c5 ccnfld cfield cnfldfld a1i fldcrngd mpllinprodcoefmap reurex syl cfrac
       wn cbs cxp c1st c2nd cop cerl cec cmpt cima cuni id fveq2d opeq12d eceq1d
