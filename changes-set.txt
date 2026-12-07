@@ -94,6 +94,13 @@ make a github issue.)
 
 DONE:
 Date      Old         New         Notes
+ 7-Dec-26 brcnvep     [same]      Moved from PM's mathbox to main set.mm
+ 7-Dec-26 cnvepres    [same]      Moved from PM's mathbox to main set.mm
+ 7-Dec-26 cnvepresex  [same]      Moved from PM's mathbox to main set.mm
+ 7-Dec-26 cnvepima    [same]      Moved from PM's mathbox to main set.mm;
+                                  removed antecedent
+ 7-Dec-26 uniqs       [same]      Weakened antecedent
+ 7-Dec-26 rnresequniqs [same]     Weakened antecedent
 30-Sep-26 cnvssb      [same]      Moved from RP's mathbox to main set.mm
 29-Sep-26 fununiq     [same]      Moved from SF's mathbox to main set.mm
 24-Sep-26 r1omfv      dfhf2       Moved from BTT's mathbox to main set.mm
