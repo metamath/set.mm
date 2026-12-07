@@ -58708,12 +58708,19 @@ $)
       ( wrel ccnv wbr wb relbrcnvg ax-mp ) CEABCFGBACGHDABCIJ $.
   $}
 
-
-  $( Characterizarion of the converse epsilon relation.  (Contributed by Peter
-     Mazsa, 30-Jan-2018.) $)
+  $( Characterization of converse epsilon when the containing class is a set.
+     Specialization of ~ brcnvepbi by ~ elex .  (Contributed by Peter Mazsa,
+     30-Jan-2018.) $)
   brcnvep $p |- ( A e. V -> ( A `' _E B <-> B e. A ) ) $=
     ( cep ccnv wbr wcel rele relbrcnv epelg bitrid ) ABDEFBADFACGBAGABDHIBACJK
     $.
+
+  $( Converse epsilon agrees with membership in a set.  The sethood of the
+     containing class follows from ~ relcnv and ~ brrelex1i .  Specializes to
+     ~ brcnvep by ~ elex .  (Contributed by Peter Mazsa, 7-Dec-2026.) $)
+  brcnvepbi $p |- ( A `' _E B <-> ( A e. _V /\ B e. A ) ) $=
+    ( cep ccnv wbr cvv wcel relcnv brrelex1i brcnvep biadanii ) ABCDZEAFGBAGABL
+    CHIABFJK $.
 
   ${
     $d A x y $.
@@ -78408,13 +78415,23 @@ $)
     ( wrel cdm crn cxp wss cvv wcel wa relssdmrn xpexg ssexg syl2an ) ADAAEZAFZ
     GZHRIJAIJPBJQCJKALPQBCMARINO $.
 
-  $( A relation is a set if and only if both its domain and range are sets.
-     Only the reverse implication needs ` R ` to be a relation, see
-     ~ reldmrnex .  (Contributed by Peter Mazsa, 10-Oct-2026.) $)
+  $( A relation is a set if and only if its domain and range are sets.
+     Specialization of ~ resvexdmrnb by ~ dfrel3 .  Only the reverse
+     implication requires relationhood; see ~ reldmrnex .  (Contributed by
+     Peter Mazsa, 10-Oct-2026.) $)
   relexdmrnb $p |- ( Rel R ->
                      ( R e. _V <-> ( dom R e. _V /\ ran R e. _V ) ) ) $=
     ( wrel cvv wcel cdm crn wa dmexg rnexg jca adantl reldmrnex impbida ) ABZAC
     DZAECDZAFCDZGZORNOPQACHACIJKACCLM $.
+
+  $( The relational restriction of a class is a set if and only if its domain
+     and range are sets.  Extends ~ relexdmrnb by ~ relres , ~ dmresv and
+     ~ rnresv ; specializes back to ~ relexdmrnb by ~ dfrel3 .  (Contributed by
+     Peter Mazsa, 7-Dec-2026.) $)
+  resvexdmrnb $p |- ( ( R |` _V ) e. _V <-> ( dom R e. _V /\ ran R e. _V ) ) $=
+    ( cvv cres wcel cdm wa wrel wb relres relexdmrnb ax-mp dmresv eleq1i rnresv
+    crn anbi12i bitri ) ABCZBDZREZBDZROZBDZFZAEZBDZAOZBDZFRGSUDHABIRJKUAUFUCUHT
+    UEBALMUBUGBANMPQ $.
 
   $( A function is a set if and only if its domain is a set.  The forward
      implication holds without functionhood by ~ dmexg .  The reverse
@@ -78471,6 +78488,15 @@ $)
       ( cvv wcel crn rnexg ax-mp ) ACDAECDBACFG $.
   $}
 
+  $( Converse epsilon is a proper class: its range is the universal class by
+     ~ df-rn , ~ dmcnvcnv and ~ dmep .  Together with ~ snex and ~ cnvepresex ,
+     this establishes the strict generalizations of ~ imaexg by ~ imaexgen and
+     of ~ ecexg by ~ ecexgen ; see ~ eccnvepex for an application.
+     (Contributed by Peter Mazsa, 7-Dec-2026.) $)
+  cnvepprc $p |- -. `' _E e. _V $=
+    ( cep ccnv cvv wcel crn cdm df-rn dmcnvcnv dmep 3eqtri vprc eqneltri rnexg
+    mto ) ABZCDOEZCDPCCPOBFAFCOGAHIJKLOCMN $.
+
   $( The identity function is a proper class.  This means, for example, that we
      cannot use it as a member of the class of continuous functions unless it
      is restricted to a set, as in ~ idcn .  (Contributed by NM,
@@ -78485,10 +78511,9 @@ $)
     ( wcel cid cres cxp wss cvv idssxp sqxpexg ssexg sylancr ) ABCDAEZAAFZGNHCM
     HCAIABJMNHKL $.
 
-  $( If the restriction of a class to another class is a set, then the image of
-     the restricting class under restricted class is also a set.
-     Generalization of ~ imaexg , which requires that the entire class, and not
-     just its restriction, be a set.  (Contributed by Peter Mazsa,
+  $( If the restriction of a class to another class is a set, then its
+     corresponding image is a set.  Generalization of ~ imaexg by ~ resexg ;
+     for strictness, see ~ cnvepprc .  (Contributed by Peter Mazsa,
      10-Oct-2026.) $)
   imaexgen $p |- ( ( A |` B ) e. V -> ( A " B ) e. _V ) $=
     ( cres wcel cima crn cvv df-ima rnexg eqeltrid ) ABDZCEABFLGHABILCJK $.
@@ -90738,11 +90763,10 @@ $)
       ABDCMN $.
   $}
 
-  $( Existence of a coset whenever the corresponding singleton restriction is a
-     set.  This generalizes ~ ecexg : the entire relation need not be a set.
-     The converse also holds, as shown by ~ ecexb .  For an application to a
-     proper-class relation, see ~ eccnvepex .  (Contributed by Peter Mazsa,
-     22-Feb-2023.) $)
+  $( A coset is a set whenever its corresponding singleton restriction is a
+     set.  Generalization of ~ ecexg by ~ resexg ; for strictness, see
+     ~ cnvepprc .  See ~ eccnvepex for an application and ~ ecexb for the
+     converse.  (Contributed by Peter Mazsa, 22-Feb-2023.) $)
   ecexgen $p |- ( ( R |` { A } ) e. V -> [ A ] R e. _V ) $=
     ( csn cres wcel cec cima cvv df-ec imaexgen eqeltrid ) BADZECFABGBMHIABJBMC
     KL $.
@@ -90756,12 +90780,11 @@ $)
     ( csn cres cvv wcel cima cec cdm wb snex dmresexg imaexb mp2b eleq1i bitr4i
     df-ec ) BACZDZEFZBRGZEFZABHZEFREFSIEFTUBJAKBRELBREMNUCUAEABQOP $.
 
-  $( Every coset of the converse epsilon relation is a set, although the
-     converse epsilon relation itself is a proper class.  By ~ cnvepresex , its
-     restriction to any singleton is a set; hence ~ ecexgen establishes the
-     coset's existence without requiring sethood of the entire relation.  This
-     illustrates the genuine generality of ~ ecexgen over ~ ecexg .
-     (Contributed by Peter Mazsa, 22-Mar-2023.) $)
+  $( Every coset of converse epsilon is a set, although converse epsilon itself
+     is a proper class by ~ cnvepprc .  Application of ~ ecexgen and
+     ~ cnvepresex , demonstrating the generality of ~ ecexgen over ~ ecexg .
+     Together with ~ uniqs and ~ qsid , yields the unconditional image identity
+     ~ cnvepima .  (Contributed by Peter Mazsa, 22-Mar-2023.) $)
   eccnvepex $p |- [ A ] `' _E e. _V $=
     ( csn cvv wcel cep ccnv cres cec snex cnvepresex ecexgen mp2b ) ABZCDEFZMGC
     DANHCDAIMCJANCKL $.
@@ -91448,12 +91471,55 @@ $)
   $}
 
   ${
+    $d A x $.  $d R x $.  $d V x $.
+    $( If the image of a class is a set, every indexed coset is a set.
+       Establishes the generalization of ~ uniqsimaex by ~ uniqs ; for
+       strictness, see ~ ideceximanex .  (Contributed by Peter Mazsa,
+       7-Dec-2026.) $)
+    imaecex $p |- ( ( R " A ) e. V -> A. x e. A [ x ] R e. _V ) $=
+      ( cima wcel cv cec cvv wss df-ec snssi imass2 eqsstrid ssexg sylan expcom
+      csn syl ralrimiv ) CBEZDFZAGZCHZIFZABUCBFZUBUEUFUDUAJUBUEUFUDCUCRZEZUAUCC
+      KUFUGBJUHUAJUCBLUGBCMSNUDUADOPQT $.
+  $}
+
+  ${
+    $d A x y z $.  $d R x y z $.  $d x y z $.
+    $( The union of a quotient is the image of the indexed elements whose
+       cosets are sets.  Full image recovery follows in ~ uniqs by ~ rabid2im
+       and ~ elex .  See ~ imaecex for a sufficient condition for the sethood
+       of all indexed cosets.  (Contributed by Peter Mazsa, 7-Dec-2026.) $)
+    uniqsima $p |- U. ( A /. R ) = ( R " { x e. A | [ x ] R e. _V } ) $=
+      ( vy vz cqs cuni cv cec cvv wcel crab csn cima ciun wceq wrex cab 3eqtr2i
+      wa df-qs anass eceq1 eleq1d elrab anbi1i eqvisset pm4.71ri anbi2i 3bitr4i
+      rexbii2 abbii eqtr4i unieqi dfiun2g simprbi mprg df-ec a1i iuneq2i imaiun
+      iunid imaeq2i ) BCFZGZDAHZCIZJKZABLZCDHZMZNZOZCDVIVKOZNCVINVEEHVJCIZPZDVI
+      QZERZGZDVIVOOZVMVDVRVDVPDBQZERVRDEBCUAVQWAEVPVPDVIBVJBKZVOJKZTZVPTWBWCVPT
+      ZTVJVIKZVPTWBVPTWBWCVPUBWFWDVPVHWCAVJBVFVJPVGVOJVFVJCUCUDUEZUFVPWEWBVPWCE
+      VOUGUHUIUJUKULUMUNWCVTVSPDVIDEVIVOJUOWFWBWCWGUPUQDVIVOVLVOVLPWFVJCURUSUTS
+      DCVIVKVAVNVICDVIVBVCS $.
+  $}
+
+  ${
+    $d A x $.  $d R x $.  $d V x $.
+    $( The union of a quotient equals the image whenever every indexed coset is
+       a set.  Specialization of ~ uniqsima by ~ rabid2im and ~ elex .
+       Generalizes ~ uniqsimaex by ~ imaecex ; see ~ ideceximanex for
+       strictness and ~ cnvepima and ~ uniqsid for applications.  (Contributed
+       by Peter Mazsa, 7-Dec-2026.) $)
+    uniqs $p |- ( A. x e. A [ x ] R e. V -> U. ( A /. R ) = ( R " A ) ) $=
+      ( cec wcel wral cqs cuni cvv crab cima uniqsima wceq elex ralimi rabid2im
+      cv syl eqcomd imaeq2d eqtrid ) ARCEZDFZABGZBCHICUCJFZABKZLCBLABCMUEUGBCUE
+      BUGUEUFABGBUGNUDUFABUCDOPUFABQSTUAUB $.
+  $}
+
+  ${
     $d A x y $.  $d R x y $.  $d V x $.
-    $( The union of a quotient set equals the image of its indexing class
-       whenever that image is a set.  This strengthens ~ uniqsw : sethood of
-       ` R ` is sufficient but not necessary.  (Contributed by Peter Mazsa,
+    $( The union of a quotient equals the image whenever the image is a set.
+       Special case of ~ uniqs by ~ imaecex ; generalizes ~ uniqsw by
+       ~ imaexg .  See ~ ideceximanex and ~ idimaexnex for the respective
+       strictness demonstrations.  (Contributed by Peter Mazsa,
        11-Oct-2026.) $)
-    uniqs $p |- ( ( R " A ) e. V -> U. ( A /. R ) = ( R " A ) ) $=
+    uniqsimaex $p |- ( ( R " A ) e. V -> U. ( A /. R ) = ( R " A ) ) $=
       ( vy vx cima wcel cv cec wceq wrex cab cuni ciun cqs cvv wral wss csn syl
       df-ec snssi imass2 eqsstrid ssexg sylan expcom ralrimiv dfiun2g df-qs a1i
       eqcomd unieqi iuneq2i imaiun iunid imaeq2i 3eqtr2ri 3eqtr4g ) BAFZCGZDHEH
@@ -91462,12 +91528,43 @@ $)
       DABUJUMVFEAVKNBEAVJNZFUTEAVCVKVCVKJVIVLUKUNEBAVJUOVMABEAUPUQURUS $.
   $}
 
-  $( The union of a quotient set.  More restrictive antecedent; kept for
-     backward compatibility; for new work, prefer ~ uniqs .  (Contributed by
-     NM, 9-Dec-2008.)  (Proof shortened by AV, 25-Nov-2025.) $)
+  $( The union of a quotient equals the image whenever the class is a set.
+     Special case of ~ uniqsimaex by ~ imaexg .  See ~ idimaexnex for
+     strictness.  (Contributed by NM, 9-Dec-2008.)  (Proof shortened by AV,
+     25-Nov-2025.) $)
   uniqsw $p |- ( R e. V -> U. ( A /. R ) = ( R " A ) ) $=
-    ( wcel cima cvv cqs cuni wceq imaexg uniqs syl ) BCDBAEZFDABGHMIBACJABFKL
-    $.
+    ( wcel cima cvv cqs cuni wceq imaexg uniqsimaex syl ) BCDBAEZFDABGHMIBACJAB
+    FKL $.
+
+  $( Every coset of the identity relation indexed by the universal class is a
+     singleton, but their union is a proper class.  Demonstrates the strict
+     generalization of ~ uniqsimaex by ~ uniqs , via ~ imaecex .  See ~ ecidsn
+     and ~ imai , and ~ uniqsid for the resulting unconditional recovery
+     identity.  (Contributed by Peter Mazsa, 7-Dec-2026.) $)
+  ideceximanex $p |- ( A. x e. _V [ x ] _I e. _V /\ -. ( _I " _V ) e. _V ) $=
+    ( cv cid cec cvv wcel wral cima csn ecidsn snex eqeltri rgenw imai eqneltri
+    wn vprc pm3.2i ) ABZCDZEFZAEGCEHZEFPUAAETSIESJSKLMUBEEENQOR $.
+
+  $( Restricting the indexing class to a singleton gives a set-valued image of
+     the identity relation, although the relation itself is a proper class.
+     Demonstrates the strict generalization of ~ uniqsw by ~ uniqsimaex , via
+     ~ imaexg .  (Contributed by Peter Mazsa, 7-Dec-2026.) $)
+  idimaexnex $p |- ( ( _I " { (/) } ) e. _V /\ -. _I e. _V ) $=
+    ( cid c0 csn cima cvv wcel wn imai snex eqeltri iprc pm3.2i ) ABCZDZEFAEFGN
+    MEMHBIJKL $.
+
+  ${
+    $d A x $.
+    $( The union of the quotient of a class by the identity relation is the
+       class itself.  Application of ~ uniqs by ~ ecidsn , ~ vsnex and ~ imai .
+       See ~ ideceximanex for the strictness demonstration with a proper-class
+       image.  (Contributed by Peter Mazsa, 24-Oct-2026.)  Generalized by
+       removing the antecedent.  (Revised by Peter Mazsa, 7-Dec-2026.) $)
+    uniqsid $p |- U. ( A /. _I ) = A $=
+      ( vx cid cqs cuni cima cv cec cvv wcel wral wceq csn ecidsn vsnex eqeltri
+      rgenw uniqs ax-mp imai eqtri ) ACDEZCAFZABGZCHZIJZBAKUBUCLUFBAUEUDMIUDNBO
+      PQBACIRSATUA $.
+  $}
 
   ${
     $d x y A $.  $d x y ph $.  $d x y R $.
@@ -91533,14 +91630,26 @@ $)
 
   ${
     $d x y A $.
-    $( A set is equal to its quotient set modulo the converse membership
-       relation.  (Note: the converse membership relation is not an equivalence
-       relation.)  (Contributed by NM, 13-Aug-1995.)  (Revised by Mario
-       Carneiro, 9-Jul-2014.) $)
+    $( A class is equal to its quotient modulo converse epsilon.  Converse
+       epsilon is not an equivalence relation.  Together with ~ uniqs and
+       ~ eccnvepex , yields ~ cnvepima .  (Contributed by NM, 13-Aug-1995.)
+       (Revised by Mario Carneiro, 9-Jul-2014.) $)
     qsid $p |- ( A /. `' _E ) = A $=
       ( vy vx cep ccnv cqs cv cec wceq wrex wcel vex eqeq2i equcom bitri rexbii
       ecid elqs risset 3bitr4i eqriv ) BADEZFZABGZCGZUBHZIZCAJUEUDIZCAJUDUCKUDA
       KUGUHCAUGUDUEIUHUFUEUDUECLQMBCNOPCAUDUBBLRCUDASTUA $.
+  $}
+
+  ${
+    $d A x y $.
+    $( The image of a class under converse epsilon is its union.  Application
+       of ~ uniqs , ~ eccnvepex and ~ qsid .  (Contributed by Peter Mazsa,
+       22-Mar-2023.)  Generalized by removing the antecedent.  (Revised by
+       Peter Mazsa, 7-Dec-2026.) $)
+    cnvepima $p |- ( `' _E " A ) = U. A $=
+      ( vx cep ccnv cqs cuni cima cec cvv wcel wral eccnvepex rgenw uniqs ax-mp
+      cv wceq qsid unieqi eqtr3i ) ACDZEZFZUAAGZAFBPZUAHIJZBAKUCUDQUFBAUELMBAUA
+      INOUBAARST $.
   $}
 
   ${
@@ -641155,8 +641264,8 @@ $)
   $( The range of a restriction is equal to the union of the quotient set.
      (Contributed by Peter Mazsa, 19-May-2018.) $)
   rnresequniqs $p |- ( ( R " A ) e. V -> ran ( R |` A ) = U. ( A /. R ) ) $=
-    ( cima wcel cqs cuni cres crn uniqs df-ima eqtr2di ) BADZCEABFGMBAHIABCJBAK
-    L $.
+    ( cima wcel cqs cuni cres crn uniqsimaex df-ima eqtr2di ) BADZCEABFGMBAHIAB
+    CJBAKL $.
 
   ${
     $d A x y $.
@@ -641167,13 +641276,6 @@ $)
       c0 wn n0el dmeqi eqeq1i 3bitr4i ) BDCDZEZBFCAGUCAEUDHCBIZJZAKQAERLMANZJZA
       KUDCBAOCBASUHUFAUGUECBAPTUAUB $.
   $}
-
-  $( The image of converse epsilon.  (Contributed by Peter Mazsa,
-     22-Mar-2023.) $)
-  cnvepima $p |- ( A e. V -> ( `' _E " A ) = U. A ) $=
-    ( wcel cep ccnv cqs cuni cima cres wceq cnvepresex imaexgen uniqs 3syl qsid
-    cvv unieqi eqtr3di ) ABCZADEZFZGZTAHZAGSTAIPCUCPCUBUCJABKTAPLATPMNUAAAOQR
-    $.
 
   $( Sufficient condition for the intersection relation to be a set.
      (Contributed by Peter Mazsa, 24-Nov-2019.) $)
