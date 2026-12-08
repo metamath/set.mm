@@ -496100,29 +496100,17 @@ htmldef "t*rec" as "<IMG SRC='t.gif' WIDTH=7 HEIGHT=19 ALT=' t' TITLE='t'>" +
 /* End of Drahflow's mathbox */
 
 /* Mathbox of Adrian Ducourtial */
-htmldef "CloneOp" as
-    "CloneOp";
-  althtmldef "CloneOp" as "CloneOp";
-  latexdef "CloneOp" as "\mathrm{CloneOp}";
-htmldef "prj" as
-    "prj";
-  althtmldef "prj" as "prj";
-  latexdef "prj" as "\mathrm{prj}";
-htmldef "suppos" as
-    "suppos";
-  althtmldef "suppos" as "suppos";
-  latexdef "suppos" as "\mathrm{suppos}";
 htmldef "PolTop" as
     "PolTop";
   althtmldef "PolTop" as "PolTop";
   latexdef "PolTop" as "\mathrm{PolTop}";
 htmldef "Sgm0" as
     "Sgm0";
-  althtmldef "Sgm0" as "Sgm0";
+  althtmldef "Sgm0" as "&#x1D6BA;<SUP>0</SUP>";
   latexdef "Sgm0" as "\mathbf\Sigma^0";
 htmldef "Pi0" as
     "Pi0";
-  althtmldef "Pi0" as "Pi0";
+  althtmldef "Pi0" as "&#x1D6B7;<SUP>0</SUP>";
   latexdef "Pi0" as "\mathbf\Pi^0";
 /* End of Adrian Ducourtial's mathbox */
 
@@ -598395,17 +598383,6 @@ $)
     ps ) -> ps ) ) $=
     ( wi antnestlaw3lem con4i impbii ) ABDCDCDZACDBDBDZIHACBEFHIABCEFG $.
 
-  $( Alternative proof of ~ antnest from the valid schema
-     ` ( ( ( ( T. -> ph ) -> ph ) -> ps ) -> ps ) ` using laws of nested
-     antecedents.  Our proof uses only the laws ~ antnestlaw1 and
-     ~ antnestlaw3 .  (Contributed by Adrian Ducourtial, 5-Dec-2025.)
-     (Proof modification is discouraged.)  (New usage is discouraged.) $)
-  antnestALT $p |- ( ( ( ( ( ( T. -> ph ) -> ps ) -> ps ) -> ph ) -> ps ) -> ps
-    ) $=
-    ( wtru wi pm2.27 syl mptru antnestlaw3 antnestlaw1 imbi1i bitr4i bitri mpbi
-    ) CADZADZBDBDZNBDZBDZADBDBDZPCOPCAEOBEFGPRBDZADZADZSPQADZADUBNABHUAUCATQANB
-    IJJKRBAHLM $.
-
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
@@ -598586,80 +598563,8 @@ $)
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
-  Clone theory
-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
-$)
-
-  $( Token for the function of the class of operations on a set. $)
-  $c CloneOp $.
-
-  $( Syntax for the function of the class of operations on a set. $)
-  ccloneop $a class CloneOp $.
-
-  ${
-    $d a n x $.
-    $( Define the function that sends a set to the class of clone-theoretic
-       operations on the set.  For convenience, we take an operation on ` a `
-       to be a function on finite sequences of elements of ` a ` (rather than
-       tuples) with values in ` a ` .  Following line 6 of [Szendrei] p. 11,
-       the arity ` n ` of an operation (here, the length of the sequences at
-       which the operation is defined) is always finite and nonzero, whence
-       ` n ` is taken to be a nonzero finite ordinal.  (Contributed by Adrian
-       Ducourtial, 3-Apr-2025.) $)
-    df-cloneop $a |- CloneOp = ( a e. _V |-> { x | E. n e. ( _om \ 1o ) x e. (
-                  a ^m ( a ^m n ) ) } ) $.
-  $}
-
-  $( Token for the function of projections on sets. $)
-  $c prj $.
-
-  $( Syntax for the function of projections on sets. $)
-  cprj $a class prj $.
-
-  ${
-    $d a i n x $.
-    $( Define the function that, for a set ` a ` , arity ` n ` , and index
-       ` i ` , returns the ` i ` -th ` n ` -ary projection on ` a ` .  This is
-       the ` n ` -ary operation on ` a ` that, for any sequence of ` n `
-       elements of ` a ` , returns the element having index ` i ` .
-       (Contributed by Adrian Ducourtial, 3-Apr-2025.) $)
-    df-prj $a |- prj = ( a e. _V |-> ( n e. ( _om \ 1o ) , i e. n |-> ( x e. (
-              a ^m n ) |-> ( x ` i ) ) ) ) $.
-  $}
-
-  $( Token for the function of superpositions. $)
-  $c suppos $.
-
-  $( Syntax for the function of superpositions. $)
-  csuppos $a class suppos $.
-
-  ${
-    $d a f g i m n x $.
-    $( Define the function that, when given an ` n ` -ary operation ` f ` and
-       ` n ` many ` m ` -ary operations ` ( g `` (/) ) ` , ...,
-       ` ( g `` U. n ) ` , returns the superposition of ` f ` with the
-       ` ( g `` i ) ` , itself another ` m ` -ary operation on ` a ` .  Given
-       ` x ` (a sequence of ` m ` arguments in ` a ` ), the superposition
-       effectively applies each of the ` ( g `` i ) ` to ` x ` , then applies
-       ` f ` to the resulting sequence of ` n ` function values.  This can be
-       seen as a generalized version of function composition; see paragraph 3
-       of [Szendrei] p. 11.  (Contributed by Adrian Ducourtial, 3-Apr-2025.) $)
-    df-suppos $a |- suppos = ( a e. _V |-> ( n e. ( _om \ 1o ) , m e. ( _om \
-                   1o ) |-> ( f e. ( a ^m ( a ^m n ) ) , g e. ( ( a ^m ( a ^m m
-                   ) ) ^m n ) |-> ( x e. ( a ^m m ) |-> ( f ` ( i e. n |-> ( (
-                   g ` i ) ` x ) ) ) ) ) ) ) $.
-  $}
-
-$(
-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
   Descriptive set theory
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
-$)
-
-$(
--.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
-  Polish spaces and the Borel hierarchy
--.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
 $)
 
   $c PolTop $.  $( Constant for the class of Polish topologies $)
