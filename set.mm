@@ -48667,6 +48667,36 @@ $)
      31-Dec-1993.) $)
   df-br $a |- ( A R B <-> <. A , B >. e. R ) $.
 
+  $( If either endpoint is a proper class, the ordered pair is empty and the
+     binary relation statement tests membership of the empty set rather than a
+     genuine ordered pair.  See ~ brn0elex12 for the resulting sethood
+     condition.  (Contributed by Peter Mazsa, 7-Dec-2026.) $)
+  brprcbi $p |- ( -. ( A e. _V /\ B e. _V ) ->
+                  ( A R B <-> (/) e. R ) ) $=
+    ( wbr cop wcel cvv wa wn c0 df-br opprc eleq1d bitrid ) ABCDABEZCFAGFBGFHIZ
+    JCFABCKPOJCABLMN $.
+
+  $( If a class does not contain the empty set, then two classes related by it
+     are sets.  Application of ~ brprcbi .  Generalizes ~ brrelex12 by
+     ~ 0nelrel0 ; for strictness, see ~ vdif0nrel .  See ~ brn0elex1 and
+     ~ brn0elex2 for individual endpoint sethood.  (Contributed by Peter Mazsa,
+     7-Dec-2026.) $)
+  brn0elex12 $p |- ( ( -. (/) e. R /\ A R B ) -> ( A e. _V /\ B e. _V ) ) $=
+    ( wbr c0 wcel wn cvv wa brprcbi biimpcd con1d impcom ) ABCDZECFZGAHFBHFIZNP
+    OPGNOABCJKLM $.
+
+  $( First endpoint sethood.  Consequence of ~ brn0elex12 ; generalizes
+     ~ brrelex1 by ~ 0nelrel0 .  See ~ vdif0nrel .  (Contributed by Peter
+     Mazsa, 8-Dec-2026.) $)
+  brn0elex1 $p |- ( ( -. (/) e. R /\ A R B ) -> A e. _V ) $=
+    ( c0 wcel wn wbr wa cvv brn0elex12 simpld ) DCEFABCGHAIEBIEABCJK $.
+
+  $( Second endpoint sethood.  Consequence of ~ brn0elex12 ; generalizes
+     ~ brrelex2 by ~ 0nelrel0 .  See ~ vdif0nrel .  (Contributed by Peter
+     Mazsa, 8-Dec-2026.) $)
+  brn0elex2 $p |- ( ( -. (/) e. R /\ A R B ) -> B e. _V ) $=
+    ( c0 wcel wn wbr wa cvv brn0elex12 simprd ) DCEFABCGHAIEBIEABCJK $.
+
   $( Equality theorem for binary relations.  (Contributed by NM,
      4-Jun-1995.) $)
   breq $p |- ( R = S -> ( A R B <-> A S B ) ) $=
@@ -55257,20 +55287,22 @@ $)
   pwvabrel $p |- ~P ( _V X. _V ) = { x | Rel x } $=
     ( cv wrel cvv cxp cpw wcel wb pwvrel elv eqabi ) ABZCZADDEFZLNGMHALDIJK $.
 
-  $( Two classes related by a binary relation are sets.  (Contributed by Mario
+  $( Two classes related by a binary relation are sets.  Special case of
+     ~ brn0elex12 by ~ 0nelrel0 .  See ~ vdif0nrel .  (Contributed by Mario
      Carneiro, 26-Apr-2015.) $)
   brrelex12 $p |- ( ( Rel R /\ A R B ) -> ( A e. _V /\ B e. _V ) ) $=
     ( wrel wbr wa cvv cxp wcel wss df-rel biimpi ssbrd imp brxp sylib ) CDZABCE
     ZFABGGHZEZAGIBGIFQRTQCSABQCSJCKLMNABGGOP $.
 
   $( If two classes are related by a binary relation, then the first class is a
-     set.  (Contributed by NM, 18-May-2004.)  (Revised by Mario Carneiro,
-     26-Apr-2015.) $)
+     set.  Special case of ~ brn0elex1 by ~ 0nelrel0 .  (Contributed by NM,
+     18-May-2004.)  (Revised by Mario Carneiro, 26-Apr-2015.) $)
   brrelex1 $p |- ( ( Rel R /\ A R B ) -> A e. _V ) $=
     ( wrel wbr wa cvv wcel brrelex12 simpld ) CDABCEFAGHBGHABCIJ $.
 
   $( If two classes are related by a binary relation, then the second class is
-     a set.  (Contributed by Mario Carneiro, 26-Apr-2015.) $)
+     a set.  Special case of ~ brn0elex2 by ~ 0nelrel0 .  (Contributed by Mario
+     Carneiro, 26-Apr-2015.) $)
   brrelex2 $p |- ( ( Rel R /\ A R B ) -> B e. _V ) $=
     ( wrel wbr wa cvv wcel brrelex12 simprd ) CDABCEFAGHBGHABCIJ $.
 
@@ -55307,8 +55339,10 @@ $)
       ( wbr cvv wcel brrelex1i mto ) ABCFAGHEABCDIJ $.
   $}
 
-  $( A binary relation does not contain the empty set.  (Contributed by AV,
-     15-Nov-2021.)  (Revised by BJ, 14-Jul-2023.) $)
+  $( A binary relation does not contain the empty set.  Establishes the
+     generalizations in ~ brn0elex12 , ~ brcnvn0el and ~ elecn0el .  The
+     converse fails by ~ vdif0nrel .  (Contributed by AV, 15-Nov-2021.)
+     (Revised by BJ, 14-Jul-2023.) $)
   0nelrel0 $p |- ( Rel R -> -. (/) e. R ) $=
     ( wrel cvv cxp c0 wss df-rel biimpi wcel wn 0nelxp a1i ssneldd ) ABZACCDZEN
     AOFAGHEOIJNCCKLM $.
@@ -55317,6 +55351,29 @@ $)
      15-Nov-2021.) $)
   0nelrel $p |- ( Rel R -> (/) e/ R ) $=
     ( wrel c0 wcel wn wnel 0nelrel0 df-nel sylibr ) ABCADECAFAGCAHI $.
+
+  $( The converse of ~ 0nelrel0 fails: a class that does not contain the empty
+     set need not be a relation.  Take the class of all nonempty sets as a
+     counterexample.  This class does not contain the empty set, but it
+     contains the singleton of the empty set.  Since this singleton is not an
+     ordered pair by ~ 0nelelxp and every member of a relation must be an
+     ordered pair by ~ df-rel , this class is not a relation.  Nevertheless, it
+     includes the Cartesian square of the universal class and thus induces the
+     same binary predicate as that relation.  This illustrates that the binary
+     predicate induced by a class does not determine whether the class itself
+     is a relation: its members other than ordered pairs and the empty set are
+     invisible to the binary predicate.  See ~ brn0elresv and ~ brdif0resv .
+     Demonstrates, via ~ 0nelrel0 , the strict generalizations in
+     ~ brn0elex12 , ~ brcnvn0el and ~ elecn0el .  (Contributed by Peter Mazsa,
+     7-Dec-2026.) $)
+  vdif0nrel $p |- ( -. (/) e. ( _V \ { (/) } ) /\
+                    -. Rel ( _V \ { (/) } ) /\
+                    ( _V X. _V ) C_ ( _V \ { (/) } ) ) $=
+    ( c0 cvv csn cdif wcel wn wrel cxp wss neldifsn snid 0nelelxp df-rel biimpi
+    0ex mt2 wne p0ex 0nep0 mpbir2an necomi eldifsn a1i mto ssv ssdifsn 3pm3.2i
+    sseldd 0nelxp ) ABACZDZEFUKGZFBBHZUKIZABJULUJUMEZUOAUJEAOKBBUJLPULUKUMUJULU
+    KUMIUKMNUJUKEZULUPUJBEUJAQRAUJSUAUJBAUBTUCUHUDUNUMBIAUMEFUMUEBBUIUMBAUFTUG
+    $.
 
   ${
     $d x y A $.  $d x y B $.
@@ -57947,6 +58004,24 @@ $)
     ( wcel cop cres wa wbr opelres df-br anbi2i 3bitr4g ) CEFBCGZDAHZFBAFZODFZI
     BCPJQBCDJZIABCDEKBCPLSRQBCDLMN $.
 
+  $( Binary relation on the restriction to the universal class.  The
+     restriction retains precisely the genuine ordered pairs.  See ~ brn0elresv
+     for the case where the class does not contain the empty set.  See also
+     ~ elecresv .  (Contributed by Peter Mazsa, 8-Dec-2026.) $)
+  brresvbi $p |- ( A ( R |` _V ) B <->
+                   ( A R B /\ ( A e. _V /\ B e. _V ) ) ) $=
+    ( cvv cres wbr cxp cin wa wcel df-res breqi brin brxp anbi2i 3bitri ) ABCDE
+    ZFABCDDGZHZFABCFZABRFZITADJBDJIZIABQSCDKLABCRMUAUBTABDDNOP $.
+
+  $( If a class does not contain the empty set, its restriction to the
+     universal class induces the same binary relation predicate.  Application
+     of ~ brresvbi and ~ brn0elex12 .  See ~ brdif0resv for unconditional
+     recovery after removing the empty set.  See ~ elecn0el for an application
+     to coset membership.  (Contributed by Peter Mazsa, 8-Dec-2026.) $)
+  brn0elresv $p |- ( -. (/) e. R -> ( A R B <-> A ( R |` _V ) B ) ) $=
+    ( c0 wcel wn wbr cvv wa cres brn0elex12 ex pm4.71d brresvbi bitr4di ) DCEFZ
+    ABCGZQAHEBHEIZIABCHJGPQRPQRABCKLMABCNO $.
+
   ${
     opelresi.1 $e |- C e. _V $.
     $( Ordered pair membership in a restriction.  Exercise 13 of
@@ -58081,6 +58156,15 @@ $)
   relresOLD $p |- Rel ( A |` B ) $=
     ( cres cvv cxp wss wrel cin df-res inss2 eqsstri relxp relss mp2 ) ABCZBDEZ
     FPGOGOAPHPABIAPJKBDLOPMN $.
+
+  $( Removing the empty set from a class induces the same binary predicate as
+     restricting the class to the universal class.  Application of ~ brn0elresv
+     and ~ resdifcom .  (Contributed by Peter Mazsa, 8-Dec-2026.) $)
+  brdif0resv $p |- ( A ( R \ { (/) } ) B <-> A ( R |` _V ) B ) $=
+    ( c0 csn cdif wbr cvv cres wcel wn neldifsn brn0elresv ax-mp resdifcom wceq
+    wb wrel relres 0nelrel0 difsn eqtr3i breqi bitri ) ABCDEZFZGZABUFHIZGZABCHI
+    ZGDUFJKUGUIQDCLABUFMNABUHUJUJUEFZUHUJCHUEODUJJKZUKUJPUJRULCHSUJTNDUJUANUBUC
+    UD $.
 
   $( Absorption law for restriction.  Exercise 17 of [TakeutiZaring] p. 25.
      (Contributed by NM, 9-Aug-1994.) $)
@@ -58987,8 +59071,18 @@ $)
       ( vy vx cv wbr ccnv df-cnv relopabi ) BDCDAECBAFCBAGH $.
   $}
 
+  $( When a class does not contain the empty set, taking its converse
+     interchanges the arguments of the induced binary predicate.  Generalizes
+     ~ relbrcnvg by ~ 0nelrel0 ; for strictness, see ~ vdif0nrel .
+     (Contributed by Peter Mazsa, 8-Dec-2026.) $)
+  brcnvn0el $p |- ( -. (/) e. R -> ( A `' R B <-> B R A ) ) $=
+    ( c0 wcel wn cvv wa ccnv wbr relcnv brrelex12i a1i brn0elex12 ancomd brcnvg
+    wi ex wb pm5.21ndd ) DCEFZAGEZBGEZHZABCIZJZBACJZUFUDQUAABUECKLMUAUGUDUAUGHU
+    CUBBACNORUDUFUGSQUAABGGCPMT $.
+
   $( When ` R ` is a relation, the sethood assumptions on ~ brcnv can be
-     omitted.  (Contributed by Mario Carneiro, 28-Apr-2015.) $)
+     omitted.  Special case of ~ brcnvn0el by ~ 0nelrel0 ; see ~ vdif0nrel .
+     (Contributed by Mario Carneiro, 28-Apr-2015.) $)
   relbrcnvg $p |- ( Rel R -> ( A `' R B <-> B R A ) ) $=
     ( wrel cvv wcel wa ccnv wbr wi relcnv brrelex12i a1i brrelex12 ancomd ex wb
     brcnvg pm5.21ndd ) CDZAEFZBEFZGZABCHZIZBACIZUEUCJTABUDCKLMTUFUCTUFGUBUABACN
@@ -91728,8 +91822,27 @@ $)
       ( cvv wcel cec wbr wb elecg mp2an ) AFGBFGABCHGBACIJDEABCFFKL $.
   $}
 
-  $( Membership in an equivalence class when ` R ` is a relation.  (Contributed
-     by Mario Carneiro, 11-Sep-2015.) $)
+  $( Membership in a coset of an arbitrary class is equivalent to the
+     corresponding binary relation statement for its restriction to the
+     universal class.  Application of ~ elecg and ~ brresvbi .  See ~ elecn0el
+     for the case where the class does not contain the empty set.  (Contributed
+     by Peter Mazsa, 8-Dec-2026.) $)
+  elecresv $p |- ( A e. [ B ] R <-> B ( R |` _V ) A ) $=
+    ( cec wcel wbr cvv wa cres ecexr elex jca wb elecg ancoms biadanii biancomi
+    brresvbi bitr4i ) ABCDZEZBACFZBGEZAGEZHZHBACGIFUAUBUEUAUEUBUAUCUDABCJATKLUD
+    UCUAUBMABCGGNOPQBACRS $.
+
+  $( When a class does not contain the empty set, membership in a coset agrees
+     with its binary relation predicate.  Application of ~ elecresv and
+     ~ brn0elresv .  Generalizes ~ relelec by ~ 0nelrel0 ; for strictness, see
+     ~ vdif0nrel .  (Contributed by Peter Mazsa, 8-Dec-2026.) $)
+  elecn0el $p |- ( -. (/) e. R -> ( A e. [ B ] R <-> B R A ) ) $=
+    ( c0 wcel wn cec cvv cres wbr elecresv brn0elresv bitr4id ) DCEFABCGEBACHIJ
+    BACJABCKBACLM $.
+
+  $( Membership in an equivalence class when ` R ` is a relation.  Special case
+     of ~ elecn0el by ~ 0nelrel0 ; see ~ vdif0nrel .  (Contributed by Mario
+     Carneiro, 11-Sep-2015.) $)
   relelec $p |- ( Rel R -> ( A e. [ B ] R <-> B R A ) ) $=
     ( wrel cec wcel wbr cvv wa ecexr jca adantl brrelex12 ancomd elecg pm5.21nd
     elex ) CDZABCEZFZBACGZAHFZBHFZIZTUDRTUBUCASQABCJKLRUAIUCUBBACMNABCHHOP $.
