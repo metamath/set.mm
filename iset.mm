@@ -72350,6 +72350,22 @@ $)
       ( wfun cv cfn wcel cdm wss cdif cima csn w3a wex cfsupp wbr wa cvv simprd
       wb relfsupp brrelex12i isfsuppfi 3syl mpbid ) ACFZBGZHIUICJZKCUJUILMDNKOB
       PZACDQRZUHUKSZEAULCTIDTISULUMUBECDQUCUDBCTTDUEUFUGUA $.
+
+    ${
+      $d F j k w $.  $d Z j k w $.  $d j ph w $.
+      $( A finitely supported function has a finite subset of its domain such
+         that function values outside that subset equal zero.  (Contributed by
+         Jim Kingdon, 8-Dec-2026.) $)
+      fsuppssal $p |- ( ph -> E. w ( w e. Fin /\ w C_ dom F
+          /\ A. k e. ( dom F \ w ) ( F ` k ) = Z ) ) $=
+        ( vj cv cfn wcel cdm wss cdif cima w3a wex cfv wceq wral wa csn simplr3
+        fsuppfiss simpr1 simpr2 fsuppfund funfnd ad2antrr simpr fnfvima syl3anc
+        wfn difssd sseldd elsni syl ralrimiva fveqeq2 cbvralv sylib 3jca eximdv
+        ex mpd ) ABHZIJZVEDKZLZDVGVEMZNZEUAZLZOZBPVFVHCHZDQERZCVISZOZBPABDEFUCA
+        VMVQBAVMVQAVMTZVFVHVPAVFVHVLUDAVFVHVLUEVRGHZDQZERZGVISVPVRWAGVIVRVSVIJZ
+        TZVTVKJWAWCVJVKVTVFVHVLAWBUBWCDVGULZVIVGLWBVTVJJAWDVMWBADADEFUFUGUHWCVG
+        VEUMVRWBUIVGVIDVSUJUKUNVTEUOUPUQWAVOGCVIVSVNEDURUSUTVAVCVBVD $.
+    $}
   $}
 
   ${
