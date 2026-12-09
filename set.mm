@@ -495769,6 +495769,9 @@ htmldef "_FL" as "&#x1D439;<SUB>&#x1D43F;</SUB>";
 htmldef "_L" as "&#x1D43F;";
   althtmldef "_L" as "&#x1D43F;";
   latexdef "_L" as "L";
+htmldef "OdL" as "Od<SUB>&#x1D43F;</SUB>";
+  althtmldef "OdL" as "Od<SUB>&#x1D43F;</SUB>";
+  latexdef "OdL" as "\mathrm{Od}_L";
 htmldef "AcyclicGraph" as "AcyclicGraph";
   althtmldef "AcyclicGraph" as "AcyclicGraph";
   latexdef "AcyclicGraph" as "\mathrm{AcyclicGraph}";
@@ -582589,6 +582592,22 @@ $)
        'ax-12' 'ax-13' 'ax-ext' 'ax-sep' 'ax-nul'; $)
   $}
 
+  ${
+    f1fd.1 $e |- ( ph -> F : A -1-1-> B ) $.
+    $( A one-to-one mapping is a mapping.  Deduction form of ~ f1f .
+       (Contributed by BTernaryTau, 5-Dec-2026.) $)
+    f1fd $p |- ( ph -> F : A --> B ) $=
+      ( wf1 wf f1f syl ) ABCDFBCDGEBCDHI $.
+  $}
+
+  ${
+    f1imfi.1 $e |- F : A -1-1-> B $.
+    $( A one-to-one mapping is a mapping.  Inference form of ~ f1f .
+       (Contributed by BTernaryTau, 25-Nov-2026.) $)
+    f1imfi $p |- F : A --> B $=
+      ( wf1 wf f1f ax-mp ) ABCEABCFDABCGH $.
+  $}
+
   $( If the image under a one-to-one function exists, then the corresponding
      preimage also exists.  (Contributed by BTernaryTau, 21-Jun-2026.) $)
   f1preimaex $p |- ( ( F : A -1-1-> B /\ C C_ A /\ ( F " C ) e. V ) ->
@@ -583565,10 +583584,10 @@ $)
     rncardr1prc $p |- ( CHOICE -> -. ran ( card o. R1 ) e. _V ) $=
       ( vx vy wac ccrd cr1 ccom crn cvv wcel con0 onprc wf1 wfn cdm wceq dfac10
       wf wi wfun cv cen wbr crab cint df-card funmpt2 df-fn mpbiran sylbb2 r111
-      ax-mp fnfco sylancl dffn3 sylib wsmo smobeth smo11 mpan2 f1dmex 3syl mtoi
-      f1f ex ) CDEFZGZHIZJHIZKCJVFVEQZJVFVELZVGVHRCVEJMZVICDHMZJHEQZVKCDNHOZVLP
-      VLDSVNAHBTATUAUBBJUCUDDABUEUFDHUGUHUIJHELVMUJJHEVCUKHJDEULUMJVEUNUOVIVEUP
-      VJUQJVFVEURUSVJVGVHJVFHVEUTVDVAVB $.
+      f1imfi fnfco sylancl dffn3 sylib wsmo smobeth smo11 mpan2 f1dmex ex 3syl
+      mtoi ) CDEFZGZHIZJHIZKCJVEVDQZJVEVDLZVFVGRCVDJMZVHCDHMZJHEQVJCDNHOZVKPVKD
+      SVLAHBTATUAUBBJUCUDDABUEUFDHUGUHUIJHEUJUKHJDEULUMJVDUNUOVHVDUPVIUQJVEVDUR
+      USVIVFVGJVEHVDUTVAVBVC $.
     $( $j usage 'rncardr1prc' avoids 'ax-ac' 'ax-ac2'; $)
   $}
 
@@ -583853,6 +583872,12 @@ $)
   1olt9o $p |- 1o e. 9o $=
     ( c1o c2o wcel c9o csuc con0 sucidg ax-mp df-2o eleqtrri 2olt9o wa wi ontr1
     1on 9on mp2an ) ABCZBDCZADCZAAEZBAFCAUACOAFGHIJKDFCRSLTMPABDNHQ $.
+
+  $( Ordinal 0 is less than ordinal 9.  (Contributed by BTernaryTau,
+     24-Nov-2026.) $)
+  0lt9o $p |- (/) e. 9o $=
+    ( c0 c9o wcel wne c8o csuc df-9o nsuceq0 eqnetri wb 9on on0eln0 ax-mp mpbir
+    con0 ) ABCZBADZBEFAGEHIBOCPQJKBLMN $.
 
 
 $(
@@ -585338,6 +585363,41 @@ $)
       JBXAXBWHWIWJCXBKZWRXTKAYIWQXSJCXBBWKWIWJUBUCUAWLWNABCDEFGWOWP $.
   $}
 
+  ${
+    gldopcgt1sslem.1 $e |- ( ph ->
+        ( N e. S \/ ( ~F ` <. N , A , B >. ) C_ A ) ) $.
+    gldopcgt1sslem.2 $e |- ( ph -> ( ~F ` <. P , A , B >. ) = C ) $.
+    gldopcgt1sslem.3 $e |- C C_ A $.
+    gldopcgt1sslem.4 $e |- S = suc P $.
+    $( Lemma for ~ gldopcgt1ss .  (Contributed by BTernaryTau, 7-Nov-2026.) $)
+    gldopcgt1sslem $p |- ( ph -> ( N e. P \/ ( ~F ` <. N , A , B >. ) C_ A ) )
+        $=
+      ( wcel cotp cgdlopc cfv wss wo wceq csuc elsuci eleq2s wa oteq1 sylan9eqr
+      fveq2d eqsstrdi ex orim2d syl5 wi olc a1i mpjaod ) AGFLZGELZGBCMZNOZBPZQZ
+      URUNUOGERZQZAUSVAGESFGETKUAAUTURUOAUTURAUTUBUQDBUTAUQEBCMZNODUTUPVBNGEBCU
+      CUEIUDJUFUGUHUIURUSUJAURUOUKULHUM $.
+  $}
+
+  ${
+    gldopcgt1ss.1 $e |- ( ph -> 1o e. N ) $.
+    gldopcgt1ss.2 $e |- ( ph -> N e. 9o ) $.
+    gldopcgt1ss.3 $e |- ( ph -> A e. V ) $.
+    gldopcgt1ss.4 $e |- ( ph -> B e. W ) $.
+    $( The value of the combined G&ouml;del operations function is a subset of
+       its second argument when its first argument is greater than 1.
+       (Contributed by BTernaryTau, 7-Nov-2026.) $)
+    gldopcgt1ss $p |- ( ph -> ( ~F ` <. N , A , B >. ) C_ A ) $=
+      ( c2o wcel cfv cep cin c3o c4o inss1 gldopcgt1sslem c1o cotp cgdlopc cdif
+      wss cres c5o cdm c6o ccnv c7o ccnv2 ccnv3 gdlopcfv8 df-9o gdlopcfv7 df-8o
+      c8o gdlopcfv6 df-7o gdlopcfv5 df-6o gdlopcfv4 resss df-5o gdlopcfv3 difss
+      c9o orcd df-4o gdlopcfv2 df-3o csuc wn con0 wa onnbtwn ax-mp imnani df-2o
+      1on syl eleq2i sylnibr orcnd ) ADKLZDBCUAUBMBUDZABCBNOKPDABCBCUCPQDABCBCU
+      EQUFDABCBCUGZOUFUHDABCBCUIZOUHUJDABCBCUKMZOUJUQDABCBCULMZOUQVGDADVGLWFHVH
+      ABCEFIJUMBWJRUNSABCEFIJUOBWIRUPSABCEFIJURBWHRUSSABCEFIJUTBWGRVASABCEFIJVB
+      BCVCVDSABCEFIJVEBCVFVISABCEFIJVJBNRVKSADTVLZLZWEATDLZWLVMGWMWLTVNLWMWLVOV
+      MVTTDVPVQVRWAKWKDVSWBWCWD $.
+  $}
+
 
 $(
 -.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
@@ -585354,6 +585414,7 @@ $)
   $c _K3 $.  $( Third argument of the ` _J ` function $)
   $c _FL $.  $( Constructible sets function $)
   $c _L $.  $( Class of constructible sets $)
+  $c OdL $.  $( Order of a constructible set $)
 
   $( Extend the definition of a class to include the lexicographical ordering
      of ` On X. On ` . $)
@@ -585390,6 +585451,10 @@ $)
   $( Extend the definition of a class to include the class of all constructible
      sets. $)
   cl $a class _L $.
+
+  $( Extend the definition of a class to include the order of a constructible
+     set function. $)
+  codl $a class OdL $.
 
   ${
     $d x y $.
@@ -585471,6 +585536,18 @@ $)
   $( Define the class of all constructible sets.  Definition 15.15 of
      [TakeutiZaring] p. 158.  (Contributed by BTernaryTau, 3-Sep-2026.) $)
   df-l $a |- _L = ( _FL " On ) $.
+
+  ${
+    $d x y $.
+    $( Define the order function on the class of constructible sets.  This
+       function takes a constructible set and returns the least ordinal at
+       which that set is the value of the constructible sets function ` _FL `
+       (see ~ df-fnl ).  This ordinal is the first stage at which the set is
+       constructed and is referred to as the order of that set.  Based on
+       Definition 15.18(1) of [TakeutiZaring] p. 159.  (Contributed by
+       BTernaryTau, 24-Nov-2026.) $)
+    df-odl $a |- OdL = ( x e. _L |-> |^| { y e. On | ( _FL ` y ) = x } ) $.
+  $}
 
   ${
     $d x y $.
@@ -585574,6 +585651,12 @@ $)
     VAAMNZPVAVBVBQVBAAMRVBSTUAUMCUOUOUBUCUDAUMDCUOUEUFEUPUJUNUQUKUGUMACDUPEUHUI
     UL $.
 
+  $( Function values of ` _J0 ` are ordinals.  (Contributed by BTernaryTau,
+     25-Nov-2026.) $)
+  j0on $p |- ( _J0 ` A ) e. On $=
+    ( con0 cxp ccj0 cr0 cep wiso wf1o wf j0iso isof1o f1of mp2b 0elon f0cli ) B
+    BCZBADPBEFDGPBDHPBDIJPBEFDKPBDLMNO $.
+
   ${
     $d x y z $.  $d F y z $.
     j00smo.1 $e |- F = ( x e. On |-> ( _J0 ` <. (/) , x >. ) ) $.
@@ -585601,26 +585684,25 @@ $)
     maxssj0 $p |- ( ( A e. On /\ B e. On ) ->
         ( A u. B ) C_ ( _J0 ` <. A , B >. ) ) $=
       ( vx con0 wcel wa c0 cun cop cr0 wbr ccj0 cfv wss wceq cep wb fvex syl wn
-      cxp wiso wf1o wf j0iso isof1o f1of mp2b 0elon f0cli onun2 opelxpd opelxpi
-      a1i isorel mpan syl2anc epeli bitrdi cv cmpt wfn wsmo fnmpti j00smo smogt
-      eqid mp3an12 opeq2 fveq2d fvmpt sseqtrd ontr2 sylancl mpand sylbid onelss
-      wi mpsylsyld eqcom biimpi uneq1 0un eqtrdi opeq12d sseq2d syl5ibcom clexo
-      simpl simpr brr0d word eloni ordirr 3syl eleq1i sylnibr orel1 olc impbid1
-      wo bitrd mpbirand brlexod intnand adantl onunel 3anidm23 mtbird orel2 orc
-      3bitrd wne on0eln0 adantr df-ne xor3 nbior sylbir mpjaod ) ADEZBDEZFZGABH
-      ZIZABIZJKZYDYFLMZNZAGOZYHDEZYCYGYDYHEZYIDDUAZDYFLYMDJPLUBZYMDLUCYMDLUDUEY
-      MDJPLUFYMDLUGUHUIUJZYCYGYELMZYHEZYLYCYGYPYHPKZYQYCYEYMEZYFYMEZYGYRQZYCGYD
-      DDGDEYCUIUNZABUKZULABDDUMYNYSYTFUUAUEYMDYEYFJPLUOUPUQYPYHYFLRURUSYCYDYPNZ
-      YQYLYCYDDEZUUDUUCUUEYDYDCDGCUTZIZLMZVAZMZYPUUIDVBUUIVCUUEYDUUJNCDUUHUUIUU
-      GLRUUIVGZVDCUUIUUKVEDYDUUIVFVHCYDUUHYPDUUIUUFYDOUUGYELUUFYDGVIVJUUKYELRVK
-      VLSZYCUUEYKUUDYQFYLVRUUCYOYDYPYHVMVNVOVPYHYDVQVSYCUUDYJYIUULYJYPYHYDYJYEY
-      FLYJGAYDBYJGAOZAGVTWAYJYDGBHBAGBWBBWCWDWEVJWFWGYCYGYJTZQZYGYJXAZYCYGGAEZU
-      UNYCYGYEYFWHKZUUQUUMYDBEZFZXAZUUQYCYGGYDHZYDOZUURUVCYCYDWCZUNYCYGUVBYDEZU
-      VCUURFZXAZUVFYCGYDABUUBUUCYAYBWIZYAYBWJZWKYCUVETZUVGUVFQYCYDYDEZUVEYCUUEY
-      DWLUVKTUUCYDWMYDWNWOUVBYDYDUVDWPWQUVJUVGUVFUVEUVFWRUVFUVEWSWTSXBXCYCGYDAB
-      UUBUUCUVHUVIXDYCUUTTZUVAUUQQYCUUSUUMYCUUSABEZBBEZFZYBUVOTYAYBUVNUVMYBBWLU
-      VNTBWMBWNSXEXFYAYBUUSUVOQABBXGXHXIXEUVLUVAUUQUUTUUQXJUUQUUTXKWTSXLYCUUQAG
-      XMZUUNYAUUQUVPQYBAXNXOAGXPUSXBUUOYGYJQTUUPYGYJXQYGYJXRXSSXT $.
+      j0on cxp 0elon onun2 opelxpd opelxpi wiso j0iso isorel mpan syl2anc epeli
+      a1i bitrdi cv cmpt wfn wsmo eqid fnmpti j00smo smogt mp3an12 opeq2 fveq2d
+      fvmpt sseqtrd wi ontr2 sylancl mpand sylbid onelss mpsylsyld eqcom biimpi
+      uneq1 0un eqtrdi opeq12d sseq2d syl5ibcom wo clexo simpl simpr brr0d word
+      eloni ordirr 3syl eleq1i sylnibr orel1 olc impbid1 bitrd mpbirand brlexod
+      intnand adantl onunel 3anidm23 mtbird orel2 orc 3bitrd wne on0eln0 adantr
+      df-ne xor3 nbior sylbir mpjaod ) ADEZBDEZFZGABHZIZABIZJKZXSYALMZNZAGOZYCD
+      EZXRYBXSYCEZYDYAUAZXRYBXTLMZYCEZYGXRYBYIYCPKZYJXRXTDDUBZEZYAYLEZYBYKQZXRG
+      XSDDGDEXRUCUMZABUDZUEABDDUFYLDJPLUGYMYNFYOUHYLDXTYAJPLUIUJUKYIYCYALRULUNX
+      RXSYINZYJYGXRXSDEZYRYQYSXSXSCDGCUOZIZLMZUPZMZYIUUCDUQUUCURYSXSUUDNCDUUBUU
+      CUUALRUUCUSZUTCUUCUUEVADXSUUCVBVCCXSUUBYIDUUCYTXSOUUAXTLYTXSGVDVEUUEXTLRV
+      FVGSZXRYSYFYRYJFYGVHYQYHXSYIYCVIVJVKVLYCXSVMVNXRYRYEYDUUFYEYIYCXSYEXTYALY
+      EGAXSBYEGAOZAGVOVPYEXSGBHBAGBVQBVRVSVTVEWAWBXRYBYETZQZYBYEWCZXRYBGAEZUUHX
+      RYBXTYAWDKZUUKUUGXSBEZFZWCZUUKXRYBGXSHZXSOZUULUUQXRXSVRZUMXRYBUUPXSEZUUQU
+      ULFZWCZUUTXRGXSABYPYQXPXQWEZXPXQWFZWGXRUUSTZUVAUUTQXRXSXSEZUUSXRYSXSWHUVE
+      TYQXSWIXSWJWKUUPXSXSUURWLWMUVDUVAUUTUUSUUTWNUUTUUSWOWPSWQWRXRGXSABYPYQUVB
+      UVCWSXRUUNTZUUOUUKQXRUUMUUGXRUUMABEZBBEZFZXQUVITXPXQUVHUVGXQBWHUVHTBWIBWJ
+      SWTXAXPXQUUMUVIQABBXBXCXDWTUVFUUOUUKUUNUUKXEUUKUUNXFWPSXGXRUUKAGXHZUUHXPU
+      UKUVJQXQAXIXJAGXKUNWQUUIYBYEQTUUJYBYEXLYBYEXMXNSXO $.
   $}
 
   ${
@@ -585629,22 +585711,22 @@ $)
     j0ltalephlem $p |- ( ( A e. On /\ B e. On ) ->
         ( _J0 ` <. A , B >. ) ~<_ ( suc ( A u. B ) X. suc ( A u. B ) ) ) $=
       ( vx vy con0 wcel wa cop ccj0 cr0 ccnv csn wbr cvv cep cin wss wb syl2anc
-      wf1o cfv cima cen cun csuc cxp cdom cres fvex wiso j0iso opelxpi wceq crn
-      imassrn cdm dfdm4 dmr0ss eqsstrri sstri sseqin2 mpbi eqcomi ineq2i isof1o
-      epini wf f1of mp2b 0elon f0cli onssi eqtr2i isoini2 sylancr f1ocnv f1oeng
-      3syl onun2 onsuc syl xpexd cv wi simplrl simplrr simplll simpllr eliniseg
-      wral opex ax-mp bilani r0maxss unssad onsssuc mpbid opelxpd ex ralrimivva
-      unssbd ssrel2 sylibr ssdomg sylc endomtr ) AEFZBEFZGZABHZIUAZJKZXJLZUBZUC
-      MZXNABUDZUEZXQUFZUGMZXKXRUGMXIXKNFXKXNIXNUHZKZTZXOXJIUIZXIXNXKJOXTUJZXNXK
-      XTTYBXIEEUFZEJOIUJZXJYEFYDUKABEEULYEEXNXKJOIXJYEXNPZXNXNYEQZYGXNUMXNXLUNZ
-      YEXLXMUOYIJUPYEJUQURUSUTZXNYEVAVBVCEOKXKLUBZPEXKPZXKYKXKEXKYCVFVDXKEQYLXK
-      UMXKYEEXJIYFYEEITYEEIVGUKYEEJOIVEYEEIVHVIVJVKVLXKEVAVBVMVNVOXNXKJOXTVEXNX
-      KXTVPVRXKXNNYAVQVOXIXRNFXNXRQZXSXIXQXQEEXIXPEFZXQEFABVSZXPVTWAZYPWBXICWCZ
-      DWCZHZXNFZYSXRFZWDZDEWJCEWJZYMXIUUBCDEEXIYQEFZYREFZGZGZYTUUAUUGYTGZYQYRXQ
-      XQUUHYQXPQZYQXQFZUUHYQYRXPUUHYQYRABXIUUDUUEYTWEZXIUUDUUEYTWFZXGXHUUFYTWGZ
-      XGXHUUFYTWHZYTYSXJJMZUUGXJNFYTUUORABWKJXJYSNYQYRWKWIWLWMWNZWOUUHUUDYNUUIU
-      UJRUUKUUHXGXHYNUUMUUNYOSZYQXPWPSWQUUHYRXPQZYRXQFZUUHYQYRXPUUPXAUUHUUEYNUU
-      RUUSRUULUUQYRXPWPSWQWRWSWTYHYMUUCRYJCDEEXNXRXBWLXCXNXRNXDXEXKXNXRXFS $.
+      cima cfv cen cun csuc cxp cdom cres wf1o fvex wiso j0iso opelxpi wceq crn
+      imassrn dfdm4 dmr0ss eqsstrri sstri sseqin2 mpbi eqcomi epini ineq2i j0on
+      cdm onssi eqtr2i isoini2 sylancr isof1o f1ocnv 3syl onun2 onsuc syl xpexd
+      f1oeng cv wral simplrl simplrr simplll simpllr opex eliniseg ax-mp bilani
+      wi r0maxss unssad onsssuc mpbid unssbd ex ralrimivva ssrel2 sylibr ssdomg
+      opelxpd sylc endomtr ) AEFZBEFZGZABHZIUAZJKZXFLZTZUBMZXJABUCZUDZXMUEZUFMZ
+      XGXNUFMXEXGNFXGXJIXJUGZKZUHZXKXFIUIZXEXJXGJOXPUJZXJXGXPUHXRXEEEUEZEJOIUJX
+      FYAFXTUKABEEULYAEXJXGJOIXFYAXJPZXJXJYAQZYBXJUMXJXHUNZYAXHXIUOYDJVFYAJUPUQ
+      URUSZXJYAUTVAVBEOKXGLTZPEXGPZXGYFXGEXGXSVCVDXGEQYGXGUMXGXFVEVGXGEUTVAVHVI
+      VJXJXGJOXPVKXJXGXPVLVMXGXJNXQVRVJXEXNNFXJXNQZXOXEXMXMEEXEXLEFZXMEFABVNZXL
+      VOVPZYKVQXECVSZDVSZHZXJFZYNXNFZWIZDEVTCEVTZYHXEYQCDEEXEYLEFZYMEFZGZGZYOYP
+      UUBYOGZYLYMXMXMUUCYLXLQZYLXMFZUUCYLYMXLUUCYLYMABXEYSYTYOWAZXEYSYTYOWBZXCX
+      DUUAYOWCZXCXDUUAYOWDZYOYNXFJMZUUBXFNFYOUUJRABWEJXFYNNYLYMWEWFWGWHWJZWKUUC
+      YSYIUUDUUERUUFUUCXCXDYIUUHUUIYJSZYLXLWLSWMUUCYMXLQZYMXMFZUUCYLYMXLUUKWNUU
+      CYTYIUUMUUNRUUGUULYMXLWLSWMWTWOWPYCYHYRRYECDEEXJXNWQWGWRXJXNNWSXAXGXJXNXB
+      S $.
   $}
 
   $( The value of ` _J0 ` is less than an aleph if its two arguments are less
@@ -585652,28 +585734,26 @@ $)
      (Contributed by BTernaryTau, 25-Sep-2026.) $)
   j0ltaleph $p |- ( ( A e. ( aleph ` C ) /\ B e. ( aleph ` C ) ) ->
       ( _J0 ` <. A , B >. ) e. ( aleph ` C ) ) $=
-    ( con0 wcel cale cfv wa ccj0 wi com cdom wbr wn csdm wb omelon cxp cfn syl
-    cop w3a wo cr0 cep wiso wf1o wf j0iso f1of mp2b 0elon f0cli domtriord mp2an
-    isof1o con2bii sdomel sylbir orri csuc alephon anim12i 3adant3 j0ltalephlem
-    cun oneli xpfi anidms domfi sylan expcom cdm onenon infinfnum biimpri nsyli
-    ccrd onun2 3syl sylibd cen infxpidm2 ex domentr syl6an onunel mp3an3 syl2an
-    onsuc ibir wlim alephislim limsuc sylbi 3ad2ant3 alephsdom stoic3 domsdomtr
-    mpbid jctird syl6 syld mpan sylibrd wss alephgeom biimpi 3ad2antl3 jaod mpi
-    sselda 3expia com12 wceq alephfnon fndmi eleq2i ndmfv sylnbir nel02 pm2.21d
-    c0 intnanrd pm2.61i ) CDEZACFGZEZBYGEZHZABUAZIGZYGEZJYJYFYMYHYIYFYMYHYIYFUB
-    ZKYLLMZYLKEZUCYMYOYPYONYLKOMZYPYOYQKDEZYLDEZYOYQNPQDDRZDYKIYTDUDUEIUFYTDIUG
-    YTDIUHUIYTDUDUEIUPYTDIUJUKULUMZKYLUNUOUQYSYRYQYPJUUAQYLKURUOUSUTYNYOYMYPYNY
-    OYLYGOMZYMYNYOKABVFZVAZLMZUUBYNADEZBDEZHZYOUUEJYHYIUUHYFYHUUFYIUUGYGACVBZVG
-    ZYGBUUIVGZVCZVDZUUHYOUUDSEZNZUUEUUHUUNYLSEZYOUUHYLUUDUUDRZLMZUUNUUPJABVEZUU
-    NUURUUPUUNUUQSEZUURUUPUUNUUTUUDUUDVHVIUUQYLVJVKVLTUUPNZYOYSYLVRVMZEUVAYOPUU
-    AYLVNYLVOUKVPVQUUHUUDUVBEZUUOUUEPUUHUUCDEZUUDDEZUVCABVSZUUCWJZUUDVNVTZUUDVO
-    TWATYNUUEYLUUDLMZUUDYGOMZHUUBYNUUEUVIUVJYNUUHUUEUVIJUUMUUHUURUUEUUQUUDWBMZU
-    VIUUSUUHUUEUVKUUHUVCUUEUVKUVHUUDWCVKWDYLUUQUUDWEWFTYNUUDYGEZUVJYNUUCYGEZUVL
-    YHYIUVMYFYJUVMYHUUFUUGUVMYJPZYIUUJUUKUUFUUGYGDEUVNUUIABYGWGWHWIWKVDYFYHUVMU
-    VLPZYIYFYGWLUVOCWMYGUUCWNWOWPWTYHYIUVEYFUVLUVJPYJUUHUVDUVEUULUVFUVGVTUUDCWQ
-    WRWTXAYLUUDYGWSXBXCYFYHYMUUBPZYIYSYFUVPUUAYLCWQXDWPXEYNYPYMYFYHYPYMYIYFKYGY
-    LYFKYGXFCXGXHXLXIWDXJXKXMXNYFNZYJYMUVQYHYIUVQYGYCXOZYHNYFCFVMZEUVRUVSDCDFXP
-    XQXRCFXSXTYGAYATYDYBYE $.
+    ( con0 wcel cale cfv wa wi com cdom wbr wn csdm omelon mp2an oneli cfn syl
+    wb cop ccj0 w3a wo j0on domtriord con2bii sdomel sylbir cun alephon anim12i
+    orri csuc 3adant3 cxp j0ltalephlem xpfi anidms domfi expcom ccrd cdm onenon
+    sylan infinfnum mp2b biimpri nsyli onun2 onsuc 3syl sylibd cen infxpidm2 ex
+    domentr syl6an onunel mp3an3 syl2an ibir wlim alephislim limsuc sylbi mpbid
+    3ad2ant3 alephsdom stoic3 jctird domsdomtr syl6 syld mpan sylibrd alephgeom
+    wss biimpi sselda 3ad2antl3 jaod mpi 3expia com12 c0 alephfnon fndmi eleq2i
+    wceq ndmfv sylnbir nel02 intnanrd pm2.21d pm2.61i ) CDEZACFGZEZBXREZHZABUAZ
+    UBGZXREZIYAXQYDXSXTXQYDXSXTXQUCZJYCKLZYCJEZUDYDYFYGYFMYCJNLZYGYFYHJDEZYCDEZ
+    YFYHMTOYBUEZJYCUFPUGYJYIYHYGIYKOYCJUHPUIUMYEYFYDYGYEYFYCXRNLZYDYEYFJABUJZUN
+    ZKLZYLYEADEZBDEZHZYFYOIXSXTYRXQXSYPXTYQXRACUKZQZXRBYSQZULZUOZYRYFYNREZMZYOY
+    RUUDYCREZYFYRYCYNYNUPZKLZUUDUUFIABUQZUUDUUHUUFUUDUUGREZUUHUUFUUDUUJYNYNURUS
+    UUGYCUTVEVASUUFMZYFYJYCVBVCZEUUKYFTYKYCVDYCVFVGVHVIYRYNUULEZUUEYOTYRYMDEZYN
+    DEZUUMABVJZYMVKZYNVDVLZYNVFSVMSYEYOYCYNKLZYNXRNLZHYLYEYOUUSUUTYEYRYOUUSIUUC
+    YRUUHYOUUGYNVNLZUUSUUIYRYOUVAYRUUMYOUVAUURYNVOVEVPYCUUGYNVQVRSYEYNXREZUUTYE
+    YMXREZUVBXSXTUVCXQYAUVCXSYPYQUVCYATZXTYTUUAYPYQXRDEUVDYSABXRVSVTWAWBUOXQXSU
+    VCUVBTZXTXQXRWCUVECWDXRYMWEWFWHWGXSXTUUOXQUVBUUTTYAYRUUNUUOUUBUUPUUQVLYNCWI
+    WJWGWKYCYNXRWLWMWNXQXSYDYLTZXTYJXQUVFYKYCCWIWOWHWPYEYGYDXQXSYGYDXTXQJXRYCXQ
+    JXRWRCWQWSWTXAVPXBXCXDXEXQMZYAYDUVGXSXTUVGXRXFXJZXSMXQCFVCZEUVHUVIDCDFXGXHX
+    ICFXKXLXRAXMSXNXOXP $.
 
   ${
     $d n x y z $.
@@ -585690,24 +585770,53 @@ $)
   $}
 
   ${
+    $d ph n x y $.  $d A n x y $.  $d N n x y $.
+    jval2.1 $e |- ( ph -> A e. ( On X. On ) ) $.
+    jval2.2 $e |- ( ph -> N e. 9o ) $.
+    $( The value of ` _J ` at an ordered pair.  See ~ jval for a version where
+       the argument is an ordered triple.  (Contributed by BTernaryTau,
+       24-Nov-2026.) $)
+    jval2 $p |- ( ph -> ( _J ` <. A , N >. ) = ( ( 9o .o ( _J0 ` A ) ) +o N ) )
+        $=
+      ( vx vy vn con0 c9o cv cop ccj0 cfv comu co coa cj cvv wceq opelxpd ovexd
+      cxp cotp df-ot eqeq2i vex opth2 simplbi fveq2 oveq2d oveq1d syl simplbiim
+      opex oveq2 eqtrd sylbi adantl df-j mpt3fvd ) AFGHIIJJFKZGKZLZMNZOPZHKZQPZ
+      RSBCLZJBMNZOPZCQPZABCIIUCJDEUAAVKCQUBVIVBVCVGUDZTZVLVHTZAVNVIVDVGLZTZVOVM
+      VPVIVBVCVGUEUFVQVLVFCQPZVHVQBVDTZVLVRTVQVSCVGTZBCVDVGVBVCUOHUGUHZUIVSVKVF
+      CQVSVJVEJOBVDMUJUKULUMVQVSVTVRVHTWACVGVFQUPUNUQURUSFGHUTVA $.
+  $}
+
+  ${
+    jval.1 $e |- ( ph -> A e. On ) $.
+    jval.2 $e |- ( ph -> B e. On ) $.
+    jval.3 $e |- ( ph -> N e. 9o ) $.
+    $( The value of ` _J ` at an ordered triple.  See ~ jval2 for a version
+       where the argument is an ordered pair.  (Contributed by BTernaryTau,
+       24-Nov-2026.) $)
+    jval $p |- ( ph -> ( _J ` <. A , B , N >. ) =
+        ( ( 9o .o ( _J0 ` <. A , B >. ) ) +o N ) ) $=
+      ( cotp cj cfv cop c9o ccj0 comu co coa df-ot fveq2i con0 opelxpd eqtrid
+      jval2 ) ABCDHZIJBCKZDKZIJLUDMJNODPOUCUEIBCDQRAUDDABCSSEFTGUBUA $.
+  $}
+
+  ${
     $d w z $.  $d n w x y $.
     $( ` _J ` is a one-to-one function.  Part of Proposition 15.3 of
        [TakeutiZaring] p. 155.  (Contributed by BTernaryTau, 6-Oct-2026.) $)
     jf1 $p |- _J : ( ( On X. On ) X. 9o ) -1-1-> On $=
-      ( vw vz con0 cxp c9o c1st cfv ccj0 comu co c2nd coa wcel wral wceq wi 9on
-      ax-mp wa a1i cj wf1 cv wf1o wf cr0 cep wiso j0iso isof1o f1of 0elon f0cli
-      omcl mp2an xp2nd onelon sylancr oacl rgen w3a c0 wne csuc nsuceq0 eqnetri
-      c8o df-9o 3ad2ant1 3ad2ant2 simp3 omeueq xp1st f1of1 f1veqaeq mpan syl2an
-      anim1d 3adant3 mpd wb xpopth mpbid 3expia rgen2 dfj2 2fveq3 fveq2 oveq12d
-      oveq2d f1mpt mpbir2an ) CCDZEDZCUAUBEAUCZFGZHGZIJZWOKGZLJZCMZAWNNWTEBUCZF
-      GZHGZIJZXBKGZLJZOZWOXBOZPZBWNNAWNNXAAWNWOWNMZWRCMZWSCMZXAECMZWQCMZXLQWMCW
-      PHWMCHUDZWMCHUEWMCUFUGHUHXPUIWMCUFUGHUJRZWMCHUKRZULUMZEWQUNUOXKXNWSEMZXMQ
-      WOWMEUPZEWSUQURWRWSUSURUTXJABWNWNXKXBWNMZXHXIXKYBXHVAZWPXCOZWSXFOZSZXIYCW
-      QXDOZYESZYFYCEWQWSXDXFXNYCQTEVBVCYCEVGVDVBVHVGVEVFTXOYCXSTXKYBXTXHYAVIXDC
-      MYCWMCXCHXRULUMTYBXKXFEMXHXBWMEUPVJXKYBXHVKVLXKYBYHYFPXHXKYBSYGYDYEXKWPWM
-      MZXCWMMZYGYDPZYBWOWMEVMXBWMEVMWMCHUBZYIYJSYKXPYLXQWMCHVNRWMCWPXCHVOVPVQVR
-      VSVTXKYBYFXIWAXHWOXBWMEWMEWBVSWCWDWEABWNCWTXGUAAWFXIWRXEWSXFLXIWQXDEIWOXB
-      HFWGWJWOXBKWHWIWKWL $.
+      ( vw vz con0 cxp c9o cj c1st cfv ccj0 comu co c2nd coa wcel wral wceq 9on
+      wi wa a1i wf1 cv j0on omcl mp2an xp2nd onelon sylancr oacl w3a c0 wne c8o
+      rgen csuc df-9o nsuceq0 eqnetri 3ad2ant1 3ad2ant2 simp3 omeueq xp1st wf1o
+      cr0 cep wiso j0iso isof1o ax-mp f1of1 f1veqaeq mpan syl2an anim1d 3adant3
+      mpd wb xpopth mpbid 3expia rgen2 dfj2 2fveq3 fveq2 oveq12d f1mpt mpbir2an
+      oveq2d ) CCDZEDZCFUAEAUBZGHZIHZJKZWLLHZMKZCNZAWKOWQEBUBZGHZIHZJKZWSLHZMKZ
+      PZWLWSPZRZBWKOAWKOWRAWKWLWKNZWOCNZWPCNZWRECNZWNCNZXIQWMUCZEWNUDUEXHXKWPEN
+      ZXJQWLWJEUFZEWPUGUHWOWPUIUHUNXGABWKWKXHWSWKNZXEXFXHXPXEUJZWMWTPZWPXCPZSZX
+      FXQWNXAPZXSSZXTXQEWNWPXAXCXKXQQTEUKULXQEUMUOUKUPUMUQURTXLXQXMTXHXPXNXEXOU
+      SXACNXQWTUCTXPXHXCENXEWSWJEUFUTXHXPXEVAVBXHXPYBXTRXEXHXPSYAXRXSXHWMWJNZWT
+      WJNZYAXRRZXPWLWJEVCWSWJEVCWJCIUAZYCYDSYEWJCIVDZYFWJCVEVFIVGYGVHWJCVEVFIVI
+      VJWJCIVKVJWJCWMWTIVLVMVNVOVPVQXHXPXTXFVRXEWLWSWJEWJEVSVPVTWAWBABWKCWQXDFA
+      WCXFWOXBWPXCMXFWNXAEJWLWSIGWDWIWLWSLWEWFWGWH $.
   $}
 
   ${
@@ -585731,32 +585840,50 @@ $)
       XNXQXDYMYNWGWLVNWHWIWJBAWTXIIBWMWNWOWPWTFIWQWR $.
   $}
 
+  $( Function values of ` _J ` are ordinals.  (Contributed by BTernaryTau,
+     25-Nov-2026.) $)
+  jon $p |- ( _J ` A ) e. On $=
+    ( con0 cxp c9o cj jf1 f1imfi 0elon f0cli ) BBCDCZBAEJBEFGHI $.
+
+  ${
+    maxssj.1 $e |- ( ph -> A e. On ) $.
+    maxssj.2 $e |- ( ph -> B e. On ) $.
+    maxssj.3 $e |- ( ph -> N e. 9o ) $.
+    $( The value of ` _J ` is at least the maximum of its first two arguments.
+       (Contributed by BTernaryTau, 25-Nov-2026.) $)
+    maxssj $p |- ( ph -> ( A u. B ) C_ ( _J ` <. A , B , N >. ) ) $=
+      ( cun c9o cop ccj0 cfv comu co con0 wcel wss 9on mp2an sylancr cj maxssj0
+      coa cotp syl2anc j0on wa c0 0lt9o omword2 mpan2 omcl onelon oaword1 sstrd
+      sstrid jval sseqtrrd ) ABCHZIBCJZKLZMNZDUCNZBCDUDUALAUSVAVCABOPCOPUSVAQEF
+      BCUBUEAVAVBVCVAOPZIOPZVAVBQZUTUFZRVDVEUGUHIPVFUIVAIUJUKSAVBOPZDOPZVBVCQVE
+      VDVHRVGIVAULSAVEDIPVIRGIDUMTVBDUNTUPUOABCDEFGUQUR $.
+  $}
+
   ${
     $d n x y z $.
     $( Alternate definition of ` _K1 ` using maps-to notation.  (Contributed by
        BTernaryTau, 9-Oct-2026.) $)
     dfk12 $p |- _K1 = ( x e. On |-> ( 1st ` ( 1st ` ( `' _J ` x ) ) ) ) $=
-      ( vz vy vn cv con0 wcel cotp cj cfv wceq wrex c9o wa copab wi jf1o adantr
-      w3a cvv ccnv c1st ck1 simpl simpllr simpr simplr simplll eqcom cxp otelxp
-      cmpt wb wf1o f1ocnvfvb mp3an1 sylanbr c2nd vex 3pm3.2i oteqimp mpi simp1d
+      ( vz vy vn cv con0 wcel cotp cj cfv wceq wrex c9o wa copab wi w3a cvv vex
+      adantr ccnv c1st ck1 cmpt simpl simpllr simpr simplr simplll eqcom cxp wb
+      otelxp wf1o jf1o f1ocnvfvb mp3an1 sylanbr c2nd 3pm3.2i oteqimp mpi simp1d
       eqcomd biimtrdi biimtrid syl31anc rexlimdva impr f1ocnvdm mpan xp1st 3syl
       jca eleq1 adantl mpbird oteq3 eqeq2d oteq2 syl ot1st2nd eqtr4d 2rspcedvdw
-      xp2nd oteq1 biimprd imbitrrdi reximdva syldan mpd f1of ax-mp 0elon mpbiri
-      f0cli rexlimivw jccil impbii opabbii df-k1 pm4.71ri eqtri df-mpt 3eqtr4i
-      wf ) AEZFGZBEZFGZXGXICEZDEZHZIJZKZCFLZDMLZNZNZABOZXHXIXGIUAJZUBJZUBJZKZNZ
-      ABOUCAFYCULXSYEABXSYEXSXHYDXHXRUDXHXJXQYDXHXJNZXPYDDMYFXLMGZNZXOYDCFYHXKF
-      GZNZXJYIYGXHXOYDPXHXJYGYIUEZYHYIUFZYFYGYIUGZXHXJYGYIUHZXOXNXGKZXJYIYGSZXH
-      NZYDXGXNUIZYQYOYAXMKZYDYPXMFFUJZMUJZGZXHYOYSUMZXIXKXLFFMUKUUAFIUNZUUBXHUU
-      CQUUAFXMXGIUOUPUQZYSYCXIYSYCXIKZYBURJZXKKZYAURJZXLKZYSXITGZXKTGZXLTGZSUUF
-      UUHUUJSUUKUULUUMBUSCUSDUSUTXIXKXLYATTTVAVBVCVDVEVFVGVHVHVIVNYEXRXHYEXJXQY
-      EXJYCFGZXHUUNYDXHYAUUAGZYBYTGZUUNUUDXHUUOQUUAFXGIVJVKZYAYTMVLZYBFFVLVMRYD
-      XJUUNUMXHXIYCFVOVPVQZYEYSCFLZDMLZXQYEYSYAXIXKUUIHZKYAXIUUGUUIHZKDCUUIUUGM
-      FXLUUIKXMUVBYAXLUUIXIXKVRVSXKUUGKUVBUVCYAXKUUGXIUUIVTVSXHUUIMGZYDXHUUOUVD
-      UUQYAYTMWEWARXHUUGFGZYDXHUUOUUPUVEUUQUURYBFFWEVMRYEYAYCUUGUUIHZUVCXHYAUVF
-      KZYDXHUUOUVGUUQYAFFMWBWARYDUVCUVFKXHXIYCUUGUUIWFVPWCWDXHYDXJUVAXQPUUSYFUU
-      TXPDMYHYSXOCFYJXJYIYGXHYSXOPYKYLYMYNYQYSYOXOYQYOYSUUEWGYRWHVGWIWIWJWKVNXQ
-      XHXJXPXHDMXOXHCFXOXHXNFGUUAFXMIUUDUUAFIXFQUUAFIWLWMWNWPXGXNFVOWOWQWQVPZWR
-      WSWTUCXRABOXTBCADXAXRXSABXRXHUVHXBWTXCABFYCXDXE $.
+      xp2nd oteq1 biimprd imbitrrdi reximdva syldan mpd mpbiri rexlimivw impbii
+      jon jccil opabbii df-k1 pm4.71ri eqtri df-mpt 3eqtr4i ) AEZFGZBEZFGZXCXEC
+      EZDEZHZIJZKZCFLZDMLZNZNZABOZXDXEXCIUAJZUBJZUBJZKZNZABOUCAFXSUDXOYAABXOYAX
+      OXDXTXDXNUEXDXFXMXTXDXFNZXLXTDMYBXHMGZNZXKXTCFYDXGFGZNZXFYEYCXDXKXTPXDXFY
+      CYEUFZYDYEUGZYBYCYEUHZXDXFYCYEUIZXKXJXCKZXFYEYCQZXDNZXTXCXJUJZYMYKXQXIKZX
+      TYLXIFFUKZMUKZGZXDYKYOULZXEXGXHFFMUMYQFIUNZYRXDYSUOYQFXIXCIUPUQURZYOXSXEY
+      OXSXEKZXRUSJZXGKZXQUSJZXHKZYOXERGZXGRGZXHRGZQUUBUUDUUFQUUGUUHUUIBSCSDSUTX
+      EXGXHXQRRRVAVBVCVDVEVFVGVHVHVIVNYAXNXDYAXFXMYAXFXSFGZXDUUJXTXDXQYQGZXRYPG
+      ZUUJYTXDUUKUOYQFXCIVJVKZXQYPMVLZXRFFVLVMTXTXFUUJULXDXEXSFVOVPVQZYAYOCFLZD
+      MLZXMYAYOXQXEXGUUEHZKXQXEUUCUUEHZKDCUUEUUCMFXHUUEKXIUURXQXHUUEXEXGVRVSXGU
+      UCKUURUUSXQXGUUCXEUUEVTVSXDUUEMGZXTXDUUKUUTUUMXQYPMWEWATXDUUCFGZXTXDUUKUU
+      LUVAUUMUUNXRFFWEVMTYAXQXSUUCUUEHZUUSXDXQUVBKZXTXDUUKUVCUUMXQFFMWBWATXTUUS
+      UVBKXDXEXSUUCUUEWFVPWCWDXDXTXFUUQXMPUUOYBUUPXLDMYDYOXKCFYFXFYEYCXDYOXKPYG
+      YHYIYJYMYOYKXKYMYKYOUUAWGYNWHVGWIWIWJWKVNXMXDXFXLXDDMXKXDCFXKXDXJFGXIWOXC
+      XJFVOWLWMWMVPZWPWNWQUCXNABOXPBCADWRXNXOABXNXDUVDWSWQWTABFXSXAXB $.
   $}
 
   ${
@@ -585764,27 +585891,26 @@ $)
     $( Alternate definition of ` _K2 ` using maps-to notation.  (Contributed by
        BTernaryTau, 10-Oct-2026.) $)
     dfk22 $p |- _K2 = ( x e. On |-> ( 2nd ` ( 1st ` ( `' _J ` x ) ) ) ) $=
-      ( vy vz vn cv con0 wcel cotp cj cfv wceq wrex c9o wa copab wi jf1o adantr
-      w3a cvv ccnv c1st c2nd ck2 cmpt simpl simpr simpllr simplr simplll cxp wb
-      eqcom otelxp wf1o f1ocnvfvb mp3an1 sylanbr vex 3pm3.2i oteqimp mpi simp2d
+      ( vy vz vn cv con0 wcel cotp cj cfv wceq wrex c9o wa copab wi w3a cvv vex
+      adantr ccnv c1st c2nd ck2 simpl simpr simpllr simplr simplll eqcom cxp wb
+      cmpt otelxp wf1o jf1o f1ocnvfvb mp3an1 sylanbr 3pm3.2i oteqimp mpi simp2d
       eqcomd biimtrdi biimtrid syl31anc rexlimdva impr jca f1ocnvdm xp1st xp2nd
       mpan eleq1 adantl mpbird oteq3 eqeq2d oteq1 syl ot1st2nd oteq2 2rspcedvdw
-      3syl eqtr4d biimprd imbitrrdi reximdva syldan mpd f1of ax-mp 0elon mpbiri
-      f0cli rexlimivw jccil impbii opabbii df-k2 pm4.71ri eqtri df-mpt 3eqtr4i
-      wf ) AEZFGZBEZFGZXGCEZXIDEZHZIJZKZCFLZDMLZNZNZABOZXHXIXGIUAJZUBJZUCJZKZNZ
-      ABOUDAFYCUEXSYEABXSYEXSXHYDXHXRUFXHXJXQYDXHXJNZXPYDDMYFXLMGZNZXOYDCFYHXKF
-      GZNZYIXJYGXHXOYDPYHYIUGZXHXJYGYIUHZYFYGYIUIZXHXJYGYIUJZXOXNXGKZYIXJYGSZXH
-      NZYDXGXNUMZYQYOYAXMKZYDYPXMFFUKZMUKZGZXHYOYSULZXKXIXLFFMUNUUAFIUOZUUBXHUU
-      CQUUAFXMXGIUPUQURZYSYCXIYSYBUBJZXKKZYCXIKZYAUCJZXLKZYSXKTGZXITGZXLTGZSUUG
-      UUHUUJSUUKUULUUMCUSBUSDUSUTXKXIXLYATTTVAVBVCVDVEVFVGVHVHVIVJYEXRXHYEXJXQY
-      EXJYCFGZXHUUNYDXHYAUUAGZYBYTGZUUNUUDXHUUOQUUAFXGIVKVNZYAYTMVLZYBFFVMWERYD
-      XJUUNULXHXIYCFVOVPVQZYEYSCFLZDMLZXQYEYSYAXKXIUUIHZKYAUUFXIUUIHZKDCUUIUUFM
-      FXLUUIKXMUVBYAXLUUIXKXIVRVSXKUUFKUVBUVCYAXKUUFXIUUIVTVSXHUUIMGZYDXHUUOUVD
-      UUQYAYTMVMWARXHUUFFGZYDXHUUOUUPUVEUUQUURYBFFVLWERYEYAUUFYCUUIHZUVCXHYAUVF
-      KZYDXHUUOUVGUUQYAFFMWBWARYDUVCUVFKXHXIYCUUFUUIWCVPWFWDXHYDXJUVAXQPUUSYFUU
-      TXPDMYHYSXOCFYJYIXJYGXHYSXOPYKYLYMYNYQYSYOXOYQYOYSUUEWGYRWHVGWIWIWJWKVJXQ
-      XHXJXPXHDMXOXHCFXOXHXNFGUUAFXMIUUDUUAFIXFQUUAFIWLWMWNWPXGXNFVOWOWQWQVPZWR
-      WSWTUDXRABOXTCBADXAXRXSABXRXHUVHXBWTXCABFYCXDXE $.
+      3syl eqtr4d biimprd imbitrrdi reximdva syldan mpd mpbiri rexlimivw impbii
+      jon jccil opabbii df-k2 pm4.71ri eqtri df-mpt 3eqtr4i ) AEZFGZBEZFGZXCCEZ
+      XEDEZHZIJZKZCFLZDMLZNZNZABOZXDXEXCIUAJZUBJZUCJZKZNZABOUDAFXSUMXOYAABXOYAX
+      OXDXTXDXNUEXDXFXMXTXDXFNZXLXTDMYBXHMGZNZXKXTCFYDXGFGZNZYEXFYCXDXKXTPYDYEU
+      FZXDXFYCYEUGZYBYCYEUHZXDXFYCYEUIZXKXJXCKZYEXFYCQZXDNZXTXCXJUJZYMYKXQXIKZX
+      TYLXIFFUKZMUKZGZXDYKYOULZXGXEXHFFMUNYQFIUOZYRXDYSUPYQFXIXCIUQURUSZYOXSXEY
+      OXRUBJZXGKZXSXEKZXQUCJZXHKZYOXGRGZXERGZXHRGZQUUCUUDUUFQUUGUUHUUICSBSDSUTX
+      GXEXHXQRRRVAVBVCVDVEVFVGVHVHVIVJYAXNXDYAXFXMYAXFXSFGZXDUUJXTXDXQYQGZXRYPG
+      ZUUJYTXDUUKUPYQFXCIVKVNZXQYPMVLZXRFFVMWETXTXFUUJULXDXEXSFVOVPVQZYAYOCFLZD
+      MLZXMYAYOXQXGXEUUEHZKXQUUBXEUUEHZKDCUUEUUBMFXHUUEKXIUURXQXHUUEXGXEVRVSXGU
+      UBKUURUUSXQXGUUBXEUUEVTVSXDUUEMGZXTXDUUKUUTUUMXQYPMVMWATXDUUBFGZXTXDUUKUU
+      LUVAUUMUUNXRFFVLWETYAXQUUBXSUUEHZUUSXDXQUVBKZXTXDUUKUVCUUMXQFFMWBWATXTUUS
+      UVBKXDXEXSUUBUUEWCVPWFWDXDXTXFUUQXMPUUOYBUUPXLDMYDYOXKCFYFYEXFYCXDYOXKPYG
+      YHYIYJYMYOYKXKYMYKYOUUAWGYNWHVGWIWIWJWKVJXMXDXFXLXDDMXKXDCFXKXDXJFGXIWOXC
+      XJFVOWLWMWMVPZWPWNWQUDXNABOXPCBADWRXNXOABXNXDUVDWSWQWTABFXSXAXB $.
   $}
 
   ${
@@ -585792,27 +585918,26 @@ $)
     $( Alternate definition of ` _K3 ` using maps-to notation.  (Contributed by
        BTernaryTau, 10-Oct-2026.) $)
     dfk32 $p |- _K3 = ( x e. On |-> ( 2nd ` ( `' _J ` x ) ) ) $=
-      ( vn vz vy cv con0 wcel c9o cotp cj cfv wceq wrex wa copab wi jf1o adantr
-      w3a cvv ccnv c2nd ck3 simpl simplr simpr simpllr simplll eqcom cxp otelxp
-      cmpt wb wf1o f1ocnvfvb mp3an1 sylanbr c1st vex 3pm3.2i oteqimp mpi simp3d
+      ( vn vz vy cv con0 wcel c9o cotp cj cfv wceq wrex wa copab wi w3a cvv vex
+      adantr ccnv c2nd ck3 cmpt simpl simplr simpr simpllr simplll eqcom cxp wb
+      otelxp wf1o jf1o f1ocnvfvb mp3an1 sylanbr c1st 3pm3.2i oteqimp mpi simp3d
       eqcomd biimtrdi biimtrid syl31anc rexlimdva impr jca f1ocnvdm xp2nd eleq1
       mpan syl adantl mpbird oteq1 eqeq2d oteq2 xp1st ot1st2nd oteq3 2rspcedvdw
-      3syl eqtr4d biimprd imbitrrdi reximdva syldan mpd f1of ax-mp 0elon mpbiri
-      f0cli rexlimivw jccil impbii opabbii df-k3 pm4.71ri eqtri df-mpt 3eqtr4i
-      wf ) AEZFGZBEZHGZXGCEZDEZXIIZJKZLZDFMZCFMZNZNZABOZXHXIXGJUAKZUBKZLZNZABOU
-      CAFYBULXSYDABXSYDXSXHYCXHXRUDXHXJXQYCXHXJNZXPYCCFYEXKFGZNZXOYCDFYGXLFGZNZ
-      YFYHXJXHXOYCPYEYFYHUEZYGYHUFZXHXJYFYHUGZXHXJYFYHUHZXOXNXGLZYFYHXJSZXHNZYC
-      XGXNUIZYPYNYAXMLZYCYOXMFFUJZHUJZGZXHYNYRUMZXKXLXIFFHUKYTFJUNZUUAXHUUBQYTF
-      XMXGJUOUPUQZYRYBXIYRYAURKZURKZXKLZUUEUBKZXLLZYBXILZYRXKTGZXLTGZXITGZSUUGU
-      UIUUJSUUKUULUUMCUSDUSBUSUTXKXLXIYATTTVAVBVCVDVEVFVGVHVHVIVJYDXRXHYDXJXQYD
-      XJYBHGZXHUUNYCXHYAYTGZUUNUUCXHUUOQYTFXGJVKVNZYAYSHVLVORYCXJUUNUMXHXIYBHVM
-      VPVQZYDYRDFMZCFMZXQYDYRYAUUFXLXIIZLYAUUFUUHXIIZLCDUUFUUHFFXKUUFLXMUUTYAXK
-      UUFXLXIVRVSXLUUHLUUTUVAYAXLUUHUUFXIVTVSXHUUFFGZYCXHUUOUUEYSGZUVBUUPYAYSHW
-      AZUUEFFWAWERXHUUHFGZYCXHUUOUVCUVEUUPUVDUUEFFVLWERYDYAUUFUUHYBIZUVAXHYAUVF
-      LZYCXHUUOUVGUUPYAFFHWBVORYCUVAUVFLXHXIYBUUFUUHWCVPWFWDXHYCXJUUSXQPUUQYEUU
-      RXPCFYGYRXODFYIYFYHXJXHYRXOPYJYKYLYMYPYRYNXOYPYNYRUUDWGYQWHVGWIWIWJWKVJXQ
-      XHXJXPXHCFXOXHDFXOXHXNFGYTFXMJUUCYTFJXFQYTFJWLWMWNWPXGXNFVMWOWQWQVPZWRWSW
-      TUCXRABOXTCDABXAXRXSABXRXHUVHXBWTXCABFYBXDXE $.
+      3syl eqtr4d biimprd imbitrrdi reximdva syldan mpd mpbiri rexlimivw impbii
+      jon jccil opabbii df-k3 pm4.71ri eqtri df-mpt 3eqtr4i ) AEZFGZBEZHGZXCCEZ
+      DEZXEIZJKZLZDFMZCFMZNZNZABOZXDXEXCJUAKZUBKZLZNZABOUCAFXRUDXOXTABXOXTXOXDX
+      SXDXNUEXDXFXMXSXDXFNZXLXSCFYAXGFGZNZXKXSDFYCXHFGZNZYBYDXFXDXKXSPYAYBYDUFZ
+      YCYDUGZXDXFYBYDUHZXDXFYBYDUIZXKXJXCLZYBYDXFQZXDNZXSXCXJUJZYLYJXQXILZXSYKX
+      IFFUKZHUKZGZXDYJYNULZXGXHXEFFHUMYPFJUNZYQXDYRUOYPFXIXCJUPUQURZYNXRXEYNXQU
+      SKZUSKZXGLZUUAUBKZXHLZXRXELZYNXGRGZXHRGZXERGZQUUCUUEUUFQUUGUUHUUICSDSBSUT
+      XGXHXEXQRRRVAVBVCVDVEVFVGVHVHVIVJXTXNXDXTXFXMXTXFXRHGZXDUUJXSXDXQYPGZUUJY
+      SXDUUKUOYPFXCJVKVNZXQYOHVLVOTXSXFUUJULXDXEXRHVMVPVQZXTYNDFMZCFMZXMXTYNXQU
+      UBXHXEIZLXQUUBUUDXEIZLCDUUBUUDFFXGUUBLXIUUPXQXGUUBXHXEVRVSXHUUDLUUPUUQXQX
+      HUUDUUBXEVTVSXDUUBFGZXSXDUUKUUAYOGZUURUULXQYOHWAZUUAFFWAWETXDUUDFGZXSXDUU
+      KUUSUVAUULUUTUUAFFVLWETXTXQUUBUUDXRIZUUQXDXQUVBLZXSXDUUKUVCUULXQFFHWBVOTX
+      SUUQUVBLXDXEXRUUBUUDWCVPWFWDXDXSXFUUOXMPUUMYAUUNXLCFYCYNXKDFYEYBYDXFXDYNX
+      KPYFYGYHYIYLYNYJXKYLYJYNYTWGYMWHVGWIWIWJWKVJXMXDXFXLXDCFXKXDDFXKXDXJFGXIW
+      OXCXJFVMWLWMWMVPZWPWNWQUCXNABOXPCDABWRXNXOABXNXDUVDWSWQWTABFXRXAXB $.
   $}
 
   ${
@@ -585870,22 +585995,71 @@ $)
   $}
 
   ${
+    kj.1 $e |- ( ph -> A e. On ) $.
+    kj.2 $e |- ( ph -> B e. On ) $.
+    kj.3 $e |- ( ph -> N e. 9o ) $.
+    $( Identity laws for the ` _K1 ` , ` _K2 ` , and ` _K3 ` functions.
+       Corollary 15.9 of [TakeutiZaring] p. 156.  (Contributed by BTernaryTau,
+       23-Nov-2026.) $)
+    k1k2k3j $p |- ( ph -> ( ( _K1 ` ( _J ` <. A , B , N >. ) ) = A /\
+        ( _K2 ` ( _J ` <. A , B , N >. ) ) = B /\
+        ( _K3 ` ( _J ` <. A , B , N >. ) ) = N ) ) $=
+      ( cotp cj cfv ck1 ck2 ck3 wceq con0 cxp c9o wcel otelxp fvex w3a mpbir3an
+      syl3anbrc k1on k2on k39o wf1 wa jf1 jon jk1k2k3 f1veqaeq mpi mpan sylancl
+      ax-mp eqcomd otth sylib ) ABCDHZIJZKJZVALJZVAMJZHZUTNVBBNVCCNVDDNUAAUTVEA
+      UTOOPQPZRZVEVFRZUTVENZABORCORDQRVGEFGBCDOOQSUCVHVBORVCORVDQRVAUDVAUEVAUFV
+      BVCVDOOQSUBVFOIUGZVGVHUHZVIUIVJVKUHVAVEIJNZVIVAORVLUTUJVAUKUPVFOUTVEIULUM
+      UNUOUQVBVCBCVDDVAKTVALTVAMTURUS $.
+  $}
+
+  ${
+    k1j.1 $e |- ( ph -> A e. On ) $.
+    k1j.2 $e |- ( ph -> B e. On ) $.
+    k1j.3 $e |- ( ph -> N e. 9o ) $.
+    $( Identity law for the ` _K1 ` function.  Corollary 15.9(1) of
+       [TakeutiZaring] p. 156.  (Contributed by BTernaryTau, 25-Nov-2026.) $)
+    k1j $p |- ( ph -> ( _K1 ` ( _J ` <. A , B , N >. ) ) = A ) $=
+      ( cotp cj cfv ck1 wceq ck2 ck3 k1k2k3j simp1d ) ABCDHIJZKJBLQMJCLQNJDLABC
+      DEFGOP $.
+  $}
+
+  ${
+    k2j.1 $e |- ( ph -> A e. On ) $.
+    k2j.2 $e |- ( ph -> B e. On ) $.
+    k2j.3 $e |- ( ph -> N e. 9o ) $.
+    $( Identity law for the ` _K2 ` function.  Corollary 15.9(2) of
+       [TakeutiZaring] p. 156.  (Contributed by BTernaryTau, 25-Nov-2026.) $)
+    k2j $p |- ( ph -> ( _K2 ` ( _J ` <. A , B , N >. ) ) = B ) $=
+      ( cotp cj cfv ck1 wceq ck2 ck3 k1k2k3j simp2d ) ABCDHIJZKJBLQMJCLQNJDLABC
+      DEFGOP $.
+  $}
+
+  ${
+    k3j.1 $e |- ( ph -> A e. On ) $.
+    k3j.2 $e |- ( ph -> B e. On ) $.
+    k3j.3 $e |- ( ph -> N e. 9o ) $.
+    $( Identity law for the ` _K3 ` function.  Corollary 15.9(3) of
+       [TakeutiZaring] p. 156.  (Contributed by BTernaryTau, 24-Nov-2026.) $)
+    k3j $p |- ( ph -> ( _K3 ` ( _J ` <. A , B , N >. ) ) = N ) $=
+      ( cotp cj cfv ck1 wceq ck2 ck3 k1k2k3j simp3d ) ABCDHIJZKJBLQMJCLQNJDLABC
+      DEFGOP $.
+  $}
+
+  ${
     $d A n x y $.
     $( An upper bound on the value of ` _J0 ` .  (Contributed by BTernaryTau,
        12-Oct-2026.) $)
     j0le $p |- ( A e. On -> ( _J0 ` <. ( _K1 ` A ) , ( _K2 ` A ) >. ) C_ A ) $=
       ( vx vy vn con0 wcel cfv cop ccj0 c9o comu co wss 9on mp2an coa cv adantl
-      a1i wceq ck1 ck2 cxp cr0 cep wiso wf1o j0iso isof1o f1of mp2b 0elon f0cli
-      wf wa c0 wne ck3 k39o ne0ii on0eln0 ax-mp mpbir omword2 mpan2 omcl onelon
-      wb oaword1 cotp cj jk1k2k3 cvv k1on k2on ovexd opeq1 fveq2d oveq2d oveq1d
-      opeq2 oveq2 df-j mpt3fvot2d eqtrd sseqtrrid sstrid ) AEFZAUAGZAUBGZHZIGZJ
-      WLKLZAWLEFZJEFZWLWMMZEEUCZEWKIWQEUDUEIUFWQEIUGWQEIUNUHWQEUDUEIUIWQEIUJUKU
-      LUMZNWNWOUOUPJFZWPWSJUPUQZAURGZJAUSZUTWOWSWTVHNJVAVBVCWLJVDVEOWHWMXAPLZWM
-      AWMEFZXAEFZWMXCMWOWNXDNWRJWLVFOWOXAJFZXENXBJXAVGOWMXAVIOWHAWIWJXAVJVKGXCA
-      VLWHBCDEEJJBQZCQZHZIGZKLZDQZPLZWIWJXAVKJWIXHHZIGZKLZXLPLZWMXLPLZXCVMWIEFW
-      HAVNSWJEFWHAVOSXFWHXBSWHWMXAPVPWIXGTZXQXMTWHXSXPXKXLPXSXOXJJKXSXNXIIWIXGX
-      HVQVRVSVTRWJXHTZXRXQTWHXTWMXPXLPXTWLXOJKXTWKXNIWJXHWIWAVRVSVTRXAXLTXCXRTW
-      HXAXLWMPWBRBCDWCWDWEWFWG $.
+      a1i wceq ck1 ck2 j0on wa c0 wne k39o ne0ii wb on0eln0 ax-mp mpbir omword2
+      ck3 mpan2 omcl onelon oaword1 cotp cj jk1k2k3 cvv k1on ovexd opeq1 fveq2d
+      k2on oveq2d oveq1d opeq2 oveq2 df-j mpt3fvot2d eqtrd sseqtrrid sstrid ) A
+      EFZAUAGZAUBGZHZIGZJWAKLZAWAEFZJEFZWAWBMZVTUCZNWCWDUDUEJFZWEWGJUEUFZAUNGZJ
+      AUGZUHWDWGWHUINJUJUKULWAJUMUOOVQWBWIPLZWBAWBEFZWIEFZWBWKMWDWCWLNWFJWAUPOW
+      DWIJFZWMNWJJWIUQOWBWIUROVQAVRVSWIUSUTGWKAVAVQBCDEEJJBQZCQZHZIGZKLZDQZPLZV
+      RVSWIUTJVRWPHZIGZKLZWTPLZWBWTPLZWKVBVREFVQAVCSVSEFVQAVGSWNVQWJSVQWBWIPVDV
+      RWOTZXEXATVQXGXDWSWTPXGXCWRJKXGXBWQIVRWOWPVEVFVHVIRVSWPTZXFXETVQXHWBXDWTP
+      XHWAXCJKXHVTXBIVSWPVRVJVFVHVIRWIWTTWKXFTVQWIWTWBPVKRBCDVLVMVNVOVP $.
   $}
 
   ${
@@ -585895,18 +586069,17 @@ $)
     k3n0j0lt $p |- ( ( A e. On /\ (/) e. ( _K3 ` A ) ) ->
         ( _J0 ` <. ( _K1 ` A ) , ( _K2 ` A ) >. ) e. A ) $=
       ( vx vy vn con0 wcel c0 cfv wa c9o cop ccj0 comu co coa 9on mp2an wceq cv
-      a1i ck3 ck1 ck2 wb cxp cr0 cep wiso wf1o wf j0iso isof1o f1of 0elon f0cli
-      mp2b omcl k39o onelon oaord1 bilani cotp cj jk1k2k3 k1on k2on ovexd opeq1
-      cvv fveq2d oveq2d oveq1d adantl opeq2 oveq2 mpt3fvot2d eqtrd eleqtrrd wss
-      df-j adantr wne ne0ii on0eln0 ax-mp mpbir omword2 mpan2 wi ontr2 mpan mpd
-      mpani ) AEFZGAUAHZFZIZJAUBHZAUCHZKZLHZMNZAFZXAAFZWQXBXBWOONZAWPXBXEFZWNXB
-      EFZWOEFZWPXFUDJEFZXAEFZXGPEEUEZEWTLXKEUFUGLUHXKELUIXKELUJUKXKEUFUGLULXKEL
-      UMUPUNUOZJXAUQQXIWOJFZXHPAURZJWOUSQXBWOUTQVAWNAXERWPWNAWRWSWOVBVCHXEAVDWN
-      BCDEEJJBSZCSZKZLHZMNZDSZONZWRWSWOVCJWRXPKZLHZMNZXTONZXBXTONZXEVIWREFWNAVE
-      TWSEFWNAVFTXMWNXNTWNXBWOOVGWRXORZYEYARWNYGYDXSXTOYGYCXRJMYGYBXQLWRXOXPVHV
-      JVKVLVMWSXPRZYFYERWNYHXBYDXTOYHXAYCJMYHWTYBLWSXPWRVNVJVKVLVMWOXTRXEYFRWNW
-      OXTXBOVOVMBCDVTVPVQWAVRWQXAXBVSZXCXDXJXIYIXLPXJXIIGJFZYIYJJGWBZWOJXNWCXIY
-      JYKUDPJWDWEWFXAJWGWHQWNYIXCIXDWIZWPXJWNYLXLXAXBAWJWKWAWMWL $.
+      a1i ck3 ck1 ck2 j0on omcl k39o onelon oaord1 bilani cotp jk1k2k3 cvv k1on
+      wb cj k2on ovexd opeq1 fveq2d oveq2d oveq1d adantl opeq2 oveq2 mpt3fvot2d
+      df-j eqtrd adantr eleqtrrd wss ne0ii on0eln0 ax-mp mpbir omword2 mpan2 wi
+      wne ontr2 mpan mpani mpd ) AEFZGAUAHZFZIZJAUBHZAUCHZKZLHZMNZAFZWJAFZWFWKW
+      KWDONZAWEWKWNFZWCWKEFZWDEFZWEWOUNJEFZWJEFZWPPWIUDZJWJUEQWRWDJFZWQPAUFZJWD
+      UGQWKWDUHQUIWCAWNRWEWCAWGWHWDUJUOHWNAUKWCBCDEEJJBSZCSZKZLHZMNZDSZONZWGWHW
+      DUOJWGXDKZLHZMNZXHONZWKXHONZWNULWGEFWCAUMTWHEFWCAUPTXAWCXBTWCWKWDOUQWGXCR
+      ZXMXIRWCXOXLXGXHOXOXKXFJMXOXJXELWGXCXDURUSUTVAVBWHXDRZXNXMRWCXPWKXLXHOXPW
+      JXKJMXPWIXJLWHXDWGVCUSUTVAVBWDXHRWNXNRWCWDXHWKOVDVBBCDVFVEVGVHVIWFWJWKVJZ
+      WLWMWSWRXQWTPWSWRIGJFZXQXRJGVRZWDJXBVKWRXRXSUNPJVLVMVNWJJVOVPQWCXQWLIWMVQ
+      ZWEWSWCXTWTWJWKAVSVTVHWAWB $.
   $}
 
   $( The value of ` _K1 ` is bounded by its argument.  Part of Proposition
@@ -585947,19 +586120,18 @@ $)
     $( Lemma for ~ jltaleph .  (Contributed by BTernaryTau, 16-Oct-2026.) $)
     jltalephlem $p |- ( ( C e. 9o /\ _om ~<_ ( _J0 ` <. A , B >. ) ) ->
         ( ( 9o .o ( _J0 ` <. A , B >. ) ) +o C ) ~~ ( _J0 ` <. A , B >. ) ) $=
-      ( c9o wcel com ccj0 cdom wbr wa cen cxp con0 9on cr0 cep mp2b 9onn entr
-      co cop cfv comu coa wiso wf1o j0iso isof1o 0elon f0cli omxpen mp2an elexi
-      wf f1of fvex xpcomen entri cfn nnfi fict domtr mpan c0 wne c8o csuc df-9o
-      nsuceq0 eqnetri ccrd cdm onenon ax-mp infxpabs mpanl1 mpdan sylancr ensym
-      mpanr1 domentr sylan2 cdju omcl oneli simpr elnn mpan2 3syl sylan mp3an2i
-      onadju infdjuabs syl2an2r adantl syl2anc ) CDEZFABUAZGUBZHIZJDWSUCTZCUDTZ
-      XAKIZXAWSKIZXBWSKIWTWQFXAHIZXCWTXDXEWTXAWSDLZKIXFWSKIZXDXADWSLZXFDMEZWSME
-      ZXAXHKINMMLZMWRGXKMOPGUEXKMGUFXKMGUNUGXKMOPGUHXKMGUOQUIUJZDWSUKULDWSDFRUM
-      WRGUPUQURWTDWSHIZXGDFHIZWTXMDFEZDUSEXNRDUTDVAQDFWSVBVCWTDVDVEZXMXGDVFVGVD
-      VHVFVIVJWSVKVLZEZWTXPXMJXGXJXRXLWSVMVNWSDVOVPVTVQXAXFWSSVRZXDWTWSXAKIXEXA
-      WSVSFWSXAWAWBVQWQXBXACWCZKIZXEXTXAKIZXCWQXAMEZCMEYAXIXJYCNXLDWSWDULZDCNWE
-      XACWLVRXAXQEZWQXEJXECXAHIZYBYCYEYDXAVMVNWQXEWFWQCFHIZXEYFWQCFEZCUSEYGWQXO
-      YHRCDWGWHCUTCVAWICFXAVBWJXACWMWKXBXTXASWNWBWTXDWQXSWOXBXAWSSWP $.
+      ( c9o wcel com ccj0 cdom wbr wa cen cxp con0 9on mp2an 9onn cfn nnfi entr
+      co cop cfv comu j0on omxpen elexi fvex xpcomen entri fict mp2b domtr mpan
+      coa c0 wne c8o csuc df-9o nsuceq0 eqnetri ccrd cdm onenon infxpabs mpanl1
+      ax-mp mpanr1 mpdan sylancr ensym sylan2 cdju omcl oneli onadju simpr elnn
+      domentr mpan2 3syl sylan infdjuabs mp3an2i syl2an2r adantl syl2anc ) CDEZ
+      FABUAZGUBZHIZJDWJUCTZCUNTZWLKIZWLWJKIZWMWJKIWKWHFWLHIZWNWKWOWPWKWLWJDLZKI
+      WQWJKIZWOWLDWJLZWQDMEZWJMEZWLWSKINWIUDZDWJUEODWJDFPUFWIGUGUHUIWKDWJHIZWRD
+      FHIZWKXCDFEZDQEXDPDRDUJUKDFWJULUMWKDUOUPZXCWRDUQURUOUSUQUTVAWJVBVCZEZWKXF
+      XCJWRXAXHXBWJVDVGWJDVEVFVHVIWLWQWJSVJZWOWKWJWLKIWPWLWJVKFWJWLVSVLVIWHWMWL
+      CVMZKIZWPXJWLKIZWNWHWLMEZCMEXKWTXAXMNXBDWJVNOZDCNVOWLCVPVJWLXGEZWHWPJWPCW
+      LHIZXLXMXOXNWLVDVGWHWPVQWHCFHIZWPXPWHCFEZCQEXQWHXEXRPCDVRVTCRCUJWACFWLULW
+      BWLCWCWDWMXJWLSWEVLWKWOWHXIWFWMWLWJSWG $.
   $}
 
   ${
@@ -585969,28 +586141,26 @@ $)
        (Contributed by BTernaryTau, 16-Oct-2026.) $)
     jltaleph $p |- ( ( A e. ( aleph ` D ) /\ B e. ( aleph ` D ) /\ C e. 9o ) ->
         ( _J ` <. A , B , C >. ) e. ( aleph ` D ) ) $=
-      ( cale cfv wcel c9o ccj0 com cj wa comu co coa wceq con0 adantr wn wbr vx
-      vy vn w3a cop cotp cvv alephon oneli 3ad2ant1 3ad2ant2 simp3 ovexd fveq2d
-      cv opeq1 oveq2d oveq1d adantl opeq2 oveq2 mpt3fvot2d anim1ci c0 alephfnon
-      df-j cdm fndmi eleq2i ndmfv sylnbir nel02 syl con4i alephgeom bilani 9onn
-      wss nnmcl mpan elnn mpan2 nnacl syl2an sseldd syl2anc eqeltrd csdm cen wb
-      cdom cxp cr0 wiso wf1o wf j0iso isof1o f1of mp2b 0elon f0cli onfin notbid
-      cep cfn ccrd onenon infinfnum ax-mp jltalephlem sylan2b 3ad2antl3 eqbrtrd
-      bitr3d j0ltaleph alephsdom sylancr 3adant3 ensdomtr wf1 jf1 f1f pm2.61dan
-      mpbid mpbird ) ADEFZGZBYGGZCHGZUDZABUEZIFZJGZABCUFZKFZYGGZYKYNLZYPHYMMNZC
-      ONZYGYKYPYTPZYNYKUAUBUCQQHHUAUOZUBUOZUEZIFZMNZUCUOZONZABCKHAUUCUEZIFZMNZU
-      UGONZYSUUGONZYTUGYHYIAQGYJYGADUHZUIUJYIYHBQGYJYGBUUNUIUKYHYIYJULZYKYSCOUM
-      AUUBPZUULUUHPYKUUPUUKUUFUUGOUUPUUJUUEHMUUPUUIUUDIAUUBUUCUPUNUQURUSBUUCPZU
-      UMUULPYKUUQYSUUKUUGOUUQYMUUJHMUUQYLUUIIBUUCAUTUNUQURUSCUUGPYTUUMPYKCUUGYS
-      OVAUSUAUBUCVFVBZRYRYNYJLZDQGZYTYGGYKYJYNUUOVCYKUUTYNYHYIUUTYJUUTYHUUTSYGV
-      DPZYHSUUTDEVGZGUVAUVBQDQEVEVHVIDEVJVKYGAVLVMVNZUJRUUSUUTLJYGYTUUTJYGVRUUS
-      DVOVPUUSYTJGZUUTYNYSJGZCJGZUVDYJHJGZYNUVEVQHYMVSVTYJUVGUVFVQCHWAWBYSCWCWD
-      RWEWFWGYKYNSZLZYQYPYGWHTZUVIYPYMWITYMYGWHTZUVJUVIYPYTYMWIYKUUAUVHUURRYJYH
-      UVHYTYMWITZYIUVHYJJYMWKTZUVLYMQGZUVHUVMWJQQWLZQYLIUVOQWMXEIWNUVOQIWOUVOQI
-      WPWQUVOQWMXEIWRUVOQIWSWTXAXBZUVNYMXFGZSZUVHUVMUVNUVQYNYMXCXDUVNYMXGVGGUVR
-      UVMWJYMXHYMXIVMXOXJABCXKXLXMXNYKUVKUVHYHYIUVKYJYHYILYMYGGZUVKABDXPYHUVSUV
-      KWJZYIYHUVNUUTUVTUVPUVCYMDXQXRRYEXSRYPYMYGXTWFYKYQUVJWJZUVHYHYIUWAYJYHYPQ
-      GUUTUWAUVOHWLZQYOKUWBQKYAUWBQKWPYBUWBQKYCXJXAXBUVCYPDXQXRUJRYFYD $.
+      ( cale cfv wcel c9o ccj0 com wa comu co coa wceq con0 adantr wn wbr wb vx
+      vy vn w3a cop cj cv cvv alephon oneli 3ad2ant1 3ad2ant2 simp3 ovexd opeq1
+      cotp fveq2d oveq2d oveq1d adantl opeq2 oveq2 mpt3fvot2d anim1ci alephfnon
+      df-j c0 cdm fndmi eleq2i ndmfv sylnbir nel02 syl con4i wss alephgeom 9onn
+      bilani nnmcl mpan elnn mpan2 nnacl syl2an sseldd syl2anc eqeltrd csdm cen
+      cdom j0on cfn onfin notbid ccrd onenon infinfnum bitr3d ax-mp jltalephlem
+      sylan2b 3ad2antl3 eqbrtrd j0ltaleph sylancr mpbid 3adant3 ensdomtr mpbird
+      alephsdom jon pm2.61dan ) ADEFZGZBXNGZCHGZUDZABUEZIFZJGZABCUPZUFFZXNGZXRY
+      AKZYCHXTLMZCNMZXNXRYCYGOZYAXRUAUBUCPPHHUAUGZUBUGZUEZIFZLMZUCUGZNMZABCUFHA
+      YJUEZIFZLMZYNNMZYFYNNMZYGUHXOXPAPGXQXNADUIZUJUKXPXOBPGXQXNBUUAUJULXOXPXQU
+      MZXRYFCNUNAYIOZYSYOOXRUUCYRYMYNNUUCYQYLHLUUCYPYKIAYIYJUOUQURUSUTBYJOZYTYS
+      OXRUUDYFYRYNNUUDXTYQHLUUDXSYPIBYJAVAUQURUSUTCYNOYGYTOXRCYNYFNVBUTUAUBUCVF
+      VCZQYEYAXQKZDPGZYGXNGXRXQYAUUBVDXRUUGYAXOXPUUGXQUUGXOUUGRXNVGOZXORUUGDEVH
+      ZGUUHUUIPDPEVEVIVJDEVKVLXNAVMVNVOZUKQUUFUUGKJXNYGUUGJXNVPUUFDVQVSUUFYGJGZ
+      UUGYAYFJGZCJGZUUKXQHJGZYAUULVRHXTVTWAXQUUNUUMVRCHWBWCYFCWDWEQWFWGWHXRYARZ
+      KZYDYCXNWISZUUPYCXTWJSXTXNWISZUUQUUPYCYGXTWJXRYHUUOUUEQXQXOUUOYGXTWJSZXPU
+      UOXQJXTWKSZUUSXTPGZUUOUUTTXSWLZUVAXTWMGZRZUUOUUTUVAUVCYAXTWNWOUVAXTWPVHGU
+      VDUUTTXTWQXTWRVNWSWTABCXAXBXCXDXRUURUUOXOXPUURXQXOXPKXTXNGZUURABDXEXOUVEU
+      URTZXPXOUVAUUGUVFUVBUUJXTDXKXFQXGXHQYCXTXNXIWGXRYDUUQTZUUOXOXPUVGXQXOYCPG
+      UUGUVGYBXLUUJYCDXKXFUKQXJXM $.
   $}
 
   ${
@@ -586032,6 +586202,190 @@ $)
       DZXEADWFCDZYCWGVGWFVHDYDAVIVHWFVJVKTWFVLTZAVMVOVNRQXMWSXGWJFZXHXMWRXGWKWJ
       YBXMWLANXSSVFWHYFXHLXLWHXGAIWGWEYCXGADYEAVPVOVNRQVQSQWEWJJDZWGIVRZWEYGICV
       SYHXRCIVTTIACWAWBRWHXIPWCWDQ $.
+  $}
+
+  ${
+    $d x y $.
+    $( The order of a constructible set function is a function on the class of
+       constructible sets.  (Contributed by BTernaryTau, 25-Nov-2026.) $)
+    odlfn $p |- OdL Fn _L $=
+      ( vx vy vz cv cfnl cfv wceq con0 crab cint wcel codl cl df-odl fnmpt wrex
+      wfn cima wfun cvv cdm ck3 c0 crn ck1 ck2 cotp cgdlopc cif cmpt tfr1 fnfun
+      df-fnl ax-mp fvelima mpan df-l eleq2s onintrab2 sylib mprg ) ADEFBDZGZAHI
+      JZHKZLMQBMBMVDLHBANOVBMKVCAHPZVEVFVBEHRZMESZVBVGKVFEHQVHECTCDZUAZUBFZUCGV
+      IUDVKVJUEFVIFVJUFFVIFUGUHFUIUJCUMUKHEULUNAVBHEUOUPUQURVCAUSUTVA $.
+  $}
+
+  ${
+    $d A x y $.
+    $( The order of a constructible set.  (Contributed by BTernaryTau,
+       24-Nov-2026.) $)
+    odlval $p |- ( A e. _L -> ( OdL ` A ) = |^| { x e. On | ( _FL ` x ) = A } )
+        $=
+      ( vy vz cv cfnl cfv wceq con0 crab cint cl codl eqeq2 rabbidv inteqd wcel
+      df-odl wrex cima wfun wfn cvv cdm ck3 crn ck1 ck2 cotp cgdlopc cif df-fnl
+      c0 cmpt tfr1 fnfun ax-mp fvelima mpan df-l eleq2s onintrab2 sylib fvmpt3
+      ) CBAEFGZCEZHZAIJZKZVEBHZAIJZKLMIVFBHZVHVKVLVGVJAIVFBVENOPCARVFLQVGAISZVI
+      IQVMVFFITZLFUAZVFVNQVMFIUBVOFDUCDEZUDZUEGZUMHVPUFVRVQUGGVPGVQUHGVPGUIUJGU
+      KUNDULUOIFUPUQAVFIFURUSUTVAVGAVBVCVD $.
+  $}
+
+  ${
+    $d y z $.  $d A x $.
+    $( The order of a constructible set is an ordinal.  (Contributed by
+       BTernaryTau, 24-Nov-2026.) $)
+    odlon $p |- ( OdL ` A ) e. On $=
+      ( vx vw vy vz cl wcel codl cfv con0 cv cfnl wceq crab cint wrex cima df-l
+      odlval c0 eleq2i wfn wss wb cvv cdm ck3 crn ck1 ck2 cotp cgdlopc cif cmpt
+      df-fnl tfr1 ssid fvelimab mp2an sylbb onintrab2 sylib eqeltrd wn fvmptndm
+      df-odl 0elon eqeltrdi pm2.61i ) AFGZAHIZJGVJVKBKLIAMZBJNOZJBASVJVLBJPZVMJ
+      GVJALJQZGZVNFVOARUALJUBJJUCVPVNUDLCUECKZUFZUGIZTMVQUHVSVRUIIVQIVRUJIVQIUK
+      ULIUMUNCUOUPJUQBJJALURUSUTVLBVAVBVCVJVDVKTJDFEKLIDKMEJNOHADEVFVEVGVHVI $.
+  $}
+
+  ${
+    $d A x $.
+    $( Identity law for the order of a constructible set function.  Proposition
+       15.19(1) of [TakeutiZaring] p. 160.  (Contributed by BTernaryTau,
+       24-Nov-2026.) $)
+    fnlodl $p |- ( A e. _L <-> A = ( _FL ` ( OdL ` A ) ) ) $=
+      ( vx vy cl wcel codl cfv cfnl wceq con0 crab cint odlval fveq2d wrex cima
+      cv df-l crn mp2an eleq2i wfn wss wb cvv cdm ck3 ck1 ck2 cotp cgdlopc cmpt
+      c0 df-fnl tfr1 ssid fvelimab sylbb nfcv nfrab1 nfint nffv fveqeq2 onminsb
+      cif nfeq1 syl eqtr2d odlon fnima ax-mp eqtr2i eleqtri eleq1 mpbiri impbii
+      fnfvelrn ) ADEZAAFGZHGZIZVRVTBQZHGAIZBJKZLZHGZAVRVSWEHBAMNVRWCBJOZWFAIZVR
+      AHJPZEZWGDWIARUAHJUBZJJUCWJWGUDHCUECQZUFZUGGZUMIWLSWNWMUHGWLGWMUIGWLGUJUK
+      GVEULCUNUOZJUPBJJAHUQTURWCWHBBWFABWEHBHUSBWDWCBJUTVAVBVFWBWEAHVCVDVGVHWAV
+      RVTDEVTHSZDWKVSJEVTWPEWOAVIJVSHVQTDWIWPRWKWIWPIWOJHVJVKVLVMAVTDVNVOVP $.
+  $}
+
+  ${
+    $d x y $.  $d A x $.
+    $( The value of ` _FL ` at an ordinal is a subset of the image of that
+       ordinal under ` _FL ` .  Proposition 15.20(1) of [TakeutiZaring] p. 160.
+       (Contributed by BTernaryTau, 7-Nov-2026.) $)
+    fnlssima $p |- ( A e. On -> ( _FL ` A ) C_ ( _FL " A ) ) $=
+      ( vx vy cfnl cfv cima wss wceq fveq2 imaeq2 sseq12d con0 wcel c1o cgdlopc
+      c0 wa sylan2 cvv fvexd cv ck3 w3o wral wi wo wne word c9o 9on k39o onelon
+      wn wb mp2an onordi ord1eln01 ax-mp neanior bitr2i biimp orrd df-3or mpbir
+      fnlfvk30 eqimssd a1d ex ck1 ck2 cpr cotp 0lt1o eleq2 ne0i fnlfvk3n0 oteq1
+      mpbiri fveq2d adantl eqtrd wtru gdlopcfv1 eqtrdi k3n0k1lt wfn cdm crn cif
+      mptru cmpt df-fnl tfr1 simpr fnfvimad syldan k3n0k2lt prssd eqsstrd simp3
+      a1i w3a ontr1 mpan 3adant3 rspcdva gldopcgt1ss sseq1d mpbird sstrd imass2
+      id k1le syl 3ad2ant1 syld3an3 3exp 3jaod mpi tfis3 ) BUAZDEZDYAFZGZCUAZDE
+      ZDYEFZGZADEZDAFZGBCAYAYEHYBYFYCYGYAYEDIYAYEDJKYAAHYBYIYCYJYAADIYAADJKYALM
+      ZYAUBEZPHZYLNHZNYLMZUCZYHCYAUDZYDUEZYPYMYNUFZYOUFZYSUMZYOUNZYTYOYLPUGZYLN
+      UGQZUUAYLUHYOUUDUNYLUILMYLUIMZYLLMZUJYAUKZUIYLULUOZUPYLUQURYLPYLNUSUTUUBY
+      SYOUUAYOVAVBURYMYNYOVCVDYKYMYRYNYOYKYMYRYKYMQZYDYQUUIYBYCYAVEVFVGVHYKYNYR
+      YKYNQZYDYQUUJYBYAVIEZDEZYAVJEZDEZVKZYCUUJYBNUULUUNVLZOEZUUOUUJYBYLUULUUNV
+      LZOEZUUQYNYKPYLMZYBUUSHZYNUUTPNMZVMYLNPVNVRZUUTYKUUCUVAYLPVOYAVPZRRYNUUSU
+      UQHYKYNUURUUPOYLNUULUUNVQVSVTWAUUQUUOHWBUULUUNSSWBUUKDTWBUUMDTWCWJWDYNYKU
+      UTUUOYCGUVCYKUUTQUULUUNYCYKUUTUUKYAMZUULYCMYAWEZYKUVEQZLUUKYADDLWFZUVGDBS
+      YAWGZUBEZPHYAWHUVJUVIVIEYAEUVIVJEYAEVLOEWIWKBWLWMZXAYAUUKULYKUVEWNWOWPYKU
+      UTUUMYAMZUUNYCMYAWQYKUVLQZLUUMYADUVHUVMUVKXAYAUUMULYKUVLWNWOWPWRRWSVGVHYK
+      YOYQYDYKYOYQUULDUUKFZGZYDYKYOYQXBYHUVOCYAUUKYEUUKHYFUULYGUVNYEUUKDIYEUUKD
+      JKYKYOYQWTYKYOUVEYQYOYKUUTUVEUVBYOUUTVMUUFUVBYOQUUTUEUUHPNYLXCURXDUVFRXEX
+      FYKYOUVOXBZYBUVNYCUVPYBUULUVNYKYOYBUULGZUVOYKYOQUVQUUSUULGZYOUVRYKYOUULUU
+      NYLSSYOXLUUEYOUUGXAYOUUKDTYOUUMDTXGVTYOYKUUCUVQUVRUNYLNVOYKUUCQYBUUSUULUV
+      DXHRXIXEYKYOUVOWTXJYKYOUVNYCGZUVOYKUUKYAGUVSYAXMUUKYADXKXNXOXJXPXQXRXSXT
+      $.
+  $}
+
+  ${
+    $d A x y $.
+    $( The image of an ordinal under ` _FL ` is transitive.  Proposition
+       15.21(1) of [TakeutiZaring] p. 160.  (Contributed by BTernaryTau,
+       23-Nov-2026.) $)
+    trfnlima $p |- ( Ord A -> Tr ( _FL " A ) ) $=
+      ( vx vy vz word cv cfnl cima wss wral wtr wcel cfv wceq wrex con0 wfn cvv
+      wb syl cdm ck3 c0 crn ck1 ck2 cotp cgdlopc cif cmpt tfr1 ordsson fvelimab
+      df-fnl sylancr wa ordelon fnlssima imass2 sstrd sseq1 syl5ibcom rexlimdva
+      ordelss sylbid ralrimiv dftr3 sylibr ) AEZBFZGAHZIZBVKJVKKVIVLBVKVIVJVKLZ
+      CFZGMZVJNZCAOZVLVIGPQAPIVMVQSGDRDFZUAZUBMZUCNVRUDVTVSUEMVRMVSUFMVRMUGUHMU
+      IUJDUNUKAULCPAVJGUMUOVIVPVLCAVIVNALUPZVOVKIVPVLWAVOGVNHZVKWAVNPLVOWBIAVNU
+      QVNURTWAVNAIWBVKIAVNVDVNAGUSTUTVOVJVKVAVBVCVEVFBVKVGVH $.
+  $}
+
+  $( The class of constructible sets is transitive.  Proposition 15.22(1) of
+     [TakeutiZaring] p. 161.  (Contributed by BTernaryTau, 23-Nov-2026.) $)
+  trl $p |- Tr _L $=
+    ( cl wtr cfnl con0 cima word ordon trfnlima ax-mp wceq wb df-l treq mpbir )
+    ABZCDEZBZDFQGDHIAPJOQKLAPMIN $.
+
+  ${
+    $d ph x $.  $d B x $.  $d A x y $.
+    odlltodl.1 $e |- ( ph -> A e. _L ) $.
+    odlltodl.2 $e |- ( ph -> B e. _L ) $.
+    odlltodl.3 $e |- ( ph -> A e. B ) $.
+    $( If one constructible set is a member of another, then its order is less
+       than the other constructible set's order.  Proposition 15.23(1) of
+       [TakeutiZaring] p. 161.  (Contributed by BTernaryTau, 25-Nov-2026.) $)
+    odlltodl $p |- ( ph -> ( OdL ` A ) e. ( OdL ` B ) ) $=
+      ( vx vz vy cv cfnl cfv wceq codl wcel con0 wss odlon wa wi fnlssima ax-mp
+      cima wrex cl fnlodl sylib eleqtrd sselid wfn cvv cdm ck3 crn ck1 ck2 cotp
+      wb c0 cgdlopc cif cmpt df-fnl tfr1 onssi fvelimab mp2an crab cint fveqeq2
+      oneli onintss adantl odlval syl sseq1d adantr sylibrd sylan2 simprl ontr2
+      impr syl2anc rexlimddv ) AGJZKLBMZBNLZCNLZOZGWHABKWHUCZOZWFGWHUDZAWHKLZWJ
+      BWHPOZWMWJQCRZWHUAUBABCWMFACUEOCWMMECUFUGUHUIKPUJWHPQWKWLURKHUKHJZULZUMLZ
+      USMWPUNWRWQUOLWPLWQUPLWPLUQUTLVAVBHVCVDWHWOVEGPWHBKVFVGUGAWEWHOZWFSSWGWEQ
+      ZWSWIAWSWFWTWSAWEPOZWFWTTWHWEWOVKAXASWFIJZKLBMZIPVHVIZWEQZWTXAWFXETAXCWFI
+      WEXBWEBKVJVLVMAWTXEURXAAWGXDWEABUEOWGXDMDIBVNVOVPVQVRVSWBAWSWFVTWGPOWNWTW
+      SSWITBRWOWGWEWHWAVGWCWD $.
+  $}
+
+  ${
+    gdlopcl.1 $e |- ( ph -> (/) e. N ) $.
+    gdlopcl.2 $e |- ( ph -> N e. 9o ) $.
+    gdlopcl.3 $e |- ( ph -> A e. _L ) $.
+    gdlopcl.4 $e |- ( ph -> B e. _L ) $.
+    $( Every G&ouml;del operation returns a constructible set when its last two
+       arguments are constructible.  Proposition 15.25(1) of [TakeutiZaring]
+       p. 161.  (Contributed by BTernaryTau, 25-Nov-2026.) $)
+    gdlopcl $p |- ( ph -> ( ~F ` <. N , A , B >. ) e. _L ) $=
+      ( vx cotp cgdlopc cfv codl cfnl cl con0 wcel c0 wceq fveq2d ck3 ck1 odlon
+      cj ck2 wne jon a1i k3j ne0d eqnetrd fnlfvk3n0 sylancr fnlodl sylib eqtr4d
+      k2j oteq3d oteq1d k1j oteq2d 3eqtr3rd eqtr2d cima wfn wss cvv cdm crn cif
+      cv cmpt df-fnl tfr1 ssid fnfvima mp3an df-l eleqtrri eqeltrdi ) ADBCJZKLZ
+      BMLZCMLZDJZUDLZNLZOAWGWFUALZWFUBLZNLZWFUELZNLZJZKLZWBAWFPQZWHRUFWGWNSWEUG
+      ZAWHDRAWCWDDWCPQABUCUHZWDPQACUCUHZFUIZADREUJUKWFULUMAWMWAKAWHBCJWHBWLJWAW
+      MACWLWHBACWDNLZWLACOQCWTSHCUNUOAWKWDNAWCWDDWQWRFUQTUPURAWHDBCWSUSABWJWHWL
+      ABWCNLZWJABOQBXASGBUNUOAWIWCNAWCWDDWQWRFUTTUPVAVBTVCWGNPVDZONPVEPPVFWOWGX
+      BQNIVGIVKZVHZUALZRSXCVIXEXDUBLXCLXDUELXCLJKLVJVLIVMVNPVOWPPPNWFVPVQVRVSVT
+      $.
+  $}
+
+  ${
+    $d ph y $.  $d v w $.  $d A x $.  $d A y $.  $d A z $.
+    sslssell.1 $e |- ( ph -> A C_ _L ) $.
+    sslssell.2 $e |- ( ph -> A e. V ) $.
+    $( Every set of constructible sets has a constructible superset.
+       Proposition 15.26(1) of [TakeutiZaring] p. 162.  (Contributed by
+       BTernaryTau, 25-Nov-2026.) $)
+    sslssell $p |- ( ph -> E. x e. _L A C_ x ) $=
+      ( vu vz c0 codl cfv cfnl cl wcel wss cv con0 cvv wceq a1i vy vw cima cuni
+      vv csuc cotp cj wrex wfn cdm ck3 crn ck1 ck2 cgdlopc cif cmpt df-fnl tfr1
+      ssid fnfvima mp3an df-l eleqtrri wa onssi 0elon word wtru nftru wfun crab
+      jon cint df-odl funmpt2 odlon funimassd mptru ssorduni ax-mp wb funimaexg
+      sylancr uniexd elong syl mpbiri onsuc 0lt9o maxssj unssbd adantr onsucuni
+      odlfn simpr mp3an2ani sselid sseldd mp3an12i sselda fnlodl sylib fnlfvk30
+      c9o k3j 3eltr4d ex ssrdv sseq2 rspcev ) AIJCUCZUDZUFZIUGZUHKZLKZMNCXROZCB
+      PZOZBMUIXRLQUCZMLQUJZQQOXQQNZXRYBNLGRGPZUKZULKZISYEUMYGYFUNKYEKYFUOKYEKUG
+      UPKUQURGUSUTZQVAXPVNZQQLXQVBVCVDVEAUACXRAUAPZCNZYJXRNAYKVFZYJJKZLKZLXQUCZ
+      YJXRYCXQQOYLYMXQNYNYONYHXQYIVGYLXOXQYMAXOXQOYKAIXOXQAIXOIIQNAVHTZAXNQNZXO
+      QNAYQXNVIZXMQOZYRYSVJHCQJHVKJVLZVJUBMUEPLKUBPSUEQVMVOJUBUEVPVQZTHPZJKQNVJ
+      UUBCNVFUUBVRTVSVTZXMWAWBAXNRNYQYRWCAXMRAYTCDNXMRNUUAFJCDWDWEWFXNRWGWHWIXN
+      WJWHZIXFNAWKTZWLWMWNYLXMXOYMYSXMXOOUUCXMWOWBJMUJACMOYKYKYMXMNWPEAYKWQMCJY
+      JVBWRWSWTQXQLYMVBXAYLYJMNYJYNSACMYJEXBYJXCXDAXRYOSZYKAYDXQULKISUUFYIAIXOI
+      YPUUDUUEXGXQXEWEWNXHXIXJYAXSBXRMXTXRCXKXLWE $.
+  $}
+
+  ${
+    $d x y $.
+    $( The class of constructible sets is almost universal.  (Contributed by
+       BTernaryTau, 25-Nov-2026.) $)
+    lalmuni $p |- A. x ( x C_ _L -> E. y e. _L x C_ y ) $=
+      ( cv cl wss wrex wi cvv id wcel vex a1i sslssell ax-gen ) ACZDEZOBCEBDFGA
+      PBOHPIOHJPAKLMN $.
   $}
 
 
