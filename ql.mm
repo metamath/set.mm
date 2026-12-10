@@ -7,7 +7,8 @@ $( Metamath is a formal language and associated computer program for
    https://github.com/metamath/set.mm, and feel free to ask questions at
    https://groups.google.com/g/metamath. $)
 
-$( The database ql.mm was created by Norman Megill on 9-Aug-1997. $)
+$( The database ql.mm was created by Norman Megill on 9-Aug-1997.
+   This is the version of 12-Jul-2015. $)
 
 
 $( !
