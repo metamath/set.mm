@@ -168718,6 +168718,34 @@ $)
     $}
   $}
 
+  ${
+    $d k A $.  $d k B $.  $d k G $.  $d k M $.  $d k ph $.
+    gfsumunsnd.b $e |- B = ( Base ` G ) $.
+    gfsumunsnd.p $e |- .+ = ( +g ` G ) $.
+    gfsumunsnd.g $e |- ( ph -> G e. CMnd ) $.
+    gfsumunsnd.a $e |- ( ph -> A e. Fin ) $.
+    gfsumunsnd.f $e |- ( ( ph /\ k e. A ) -> X e. B ) $.
+    gfsumunsnd.m $e |- ( ph -> M e. V ) $.
+    gfsumunsnd.d $e |- ( ph -> -. M e. A ) $.
+    gfsumunsnd.y $e |- ( ph -> Y e. B ) $.
+    gfsumunsnd.s $e |- ( ( ph /\ k = M ) -> X = Y ) $.
+    ${
+      gfsumunsnfd.0 $e |- F/_ k Y $.
+      $( Append an element to a finite group sum, using bound-variable
+         hypotheses instead of distinct variable conditions.  (Contributed by
+         Mario Carneiro, 19-Dec-2014.)  (Revised by AV, 11-Dec-2019.) $)
+      gfsumunsnfd $p |- ( ph -> ( G gfsum ( k e. ( A u. { M } ) |-> X ) ) =
+        ( ( G gfsum ( k e. A |-> X ) ) .+ Y ) ) $=
+        ( csn cun cmpt cgfsu co wcel wn unsnfi syl3anc cv wo elun wa wceq elsni
+        sylan2 adantr eqeltrd jaodan sylan2b c0 disjsn sylibr gfsummptfidmsplit
+        cfn cin eqidd nfv gfsumsnfd oveq2d eqtrd ) AFEBGUAZUBZIUCUDUEFEBIUCUDUE
+        ZFEVLIUCUDUEZDUEVNJDUEAVMCBVLDEFIKLMABVEUFGHUFGBUFUGZVMVEUFNPQBGHUHUIEU
+        JZVMUFAVQBUFZVQVLUFZUKICUFZVQBVLULAVRVTVSOAVSUMIJCVSAVQGUNIJUNVQGUOSUPA
+        JCUFVSRUQURUSUTAVPBVLVFVAUNQBGVBVCAVMVGVDAVOJVNDAICJEFGHKMPRSAEVHTVIVJV
+        K $.
+    $}
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
