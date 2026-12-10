@@ -34512,21 +34512,6 @@ $)
       ZUIBJZCKZBUHULUIAJZCKZUKUNACDEMUKUOUMIZCKUPUNIUJUQCUJUQUIABNOPUOUMCQRSUHU
       NBIUKUNUICUAZBJZUHBUIBCUBUHURUSBICDEUCURBUDRUEUFUG $.
     $( $j usage 'elabgt' avoids 'ax-10' 'ax-11' 'ax-12'; $)
-
-    $( Obsolete version of ~ elabgt as of 1-Dec-2025.  (Contributed by NM,
-       7-Nov-2005.)  (Proof shortened by Andrew Salmon, 8-Jun-2011.)  Reduce
-       axiom usage.  (Revised by GG, 12-Oct-2024.)  (Proof shortened by Wolf
-       Lammen, 11-May-2025.)  (Proof modification is discouraged.)
-       (New usage is discouraged.) $)
-    elabgtOLD $p |- ( ( A e. B /\ A. x ( x = A -> ( ph <-> ps ) ) ) ->
-                 ( A e. { x | ph } <-> ps ) ) $=
-      ( wcel cv wceq wb wi wal wa cab elab6g adantr elisset biimp imim3i al2imi
-      wex 19.23v imbitrdi syl7 com3r imp biimpr imim2i com23 alimi 19.21v sylib
-      adantl impbid bitrd ) DEFZCGDHZABIZJZCKZLZDACMFZUPAJZCKZBUOVAVCIUSACDENOU
-      TVCBUOUSVCBJUSVCUOBUOUPCTZUSVCBCDEPUSVCUPBJZCKVDBJURVBVECUQABUPABQRSUPBCU
-      AUBUCUDUEUSBVCJZUOUSBVBJZCKVFURVGCURUPBAUQBAJUPABUFUGUHUIBVBCUJUKULUMUN
-      $.
-    $( $j usage 'elabgtOLD' avoids 'ax-10' 'ax-11' 'ax-12'; $)
   $}
 
   ${
