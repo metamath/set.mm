@@ -168496,6 +168496,21 @@ $)
       VRXQYE $.
   $}
 
+  ${
+    gzsumgfsum1.b $e |- B = ( Base ` G ) $.
+    gzsumgfsum1.g $e |- ( ph -> G e. CMnd ) $.
+    gzsumgfsum1.n $e |- ( ph -> N e. NN0 ) $.
+    gzsumgfsum1.f $e |- ( ph -> F : ( 1 ... N ) --> B ) $.
+    $( On an integer range starting at one, ` gzsum ` and ` gfsum ` agree.
+       (Contributed by Jim Kingdon, 25-Mar-2026.) $)
+    gzsumgfsum1 $p |- ( ph -> ( G gzsum F ) = ( G gfsum F ) ) $=
+      ( cgfsu co cid c1 cfz cres cgzsu wf1o wceq syl oveq2d ccom 1zzd nn0zd cfv
+      fzfigd chash f1oi cn0 wcel hashfz1 f1oeq2d mpbiri gfsumval fcoi1 eqtr2d
+      wf ) ADCJKDCLMENKZOZUAZPKDCPKAUQBCURDFGIAMEAUBAEHUCUEAMUQUFUDZNKZUQURQUQU
+      QURQUQUGAVAUQUQURAUTEMNAEUHUIUTERHEUJSTUKULUMAUSCDPAUQBCUPUSCRIUQBCUNSTUO
+      $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
