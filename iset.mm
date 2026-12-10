@@ -168388,7 +168388,41 @@ $)
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
-  Finite group sum over unordered finite set
+  Iterated sum over an unordered finite set
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+$)
+
+  $c gfsum $.
+
+  $( Extend class notation to include group sums over finite sets. $)
+  cgfsu $a class gfsum $.
+
+  ${
+    $d w f x g $.
+    $( Define the finite group sum (iterated sum) over an unordered finite set.
+
+       Given ` G gsum F ` where ` F : A --> ( Base `` G ) ` , the set of
+       indices is ` A ` and the values are given by ` F ` at each index.  For
+       this notation, ` A ` is a finite set and ` G ` is a commutative monoid,
+       and the sum adds up these elements in some order (the sum does not
+       depend on the order).
+
+       For a sum indexed by consecutive integers (and thus defining an order
+       for the sum), see ~ df-gzsum .
+
+       We will later, in ~ df-gsumfsupp , define a similar sum, but over a
+       finitely supported function.  It will cover a finite domain as a special
+       case but doing the finite sum case first will make it easier to prove
+       the needed theorems.  (Contributed by Jim Kingdon, 23-Mar-2026.) $)
+    df-gfsum $a |- gfsum = ( w e. CMnd , f e. _V |-> ( iota x
+        ( dom f e. Fin /\ E. g ( g : ( 1 ... ( # ` dom f ) )
+        -1-1-onto-> dom f /\ x = ( w gzsum ( f o. g ) ) ) ) ) ) $.
+  $}
+
+
+$(
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+  Iterated sum over a finitely supported function
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
 $)
 
@@ -217934,6 +217968,10 @@ htmldef "gzsum" as " <IMG SRC='csigma.gif' WIDTH=11 HEIGHT=19 " +
     "ALT=' gzsum' TITLE='gzsum'><sub><i>gz</i></sub> ";
   althtmldef "gzsum" as " &Sigma;<sub><i>gz</i></sub> ";
   latexdef "gzsum" as "\sum_{gz}";
+htmldef "gfsum" as " <IMG SRC='csigma.gif' WIDTH=11 HEIGHT=19 " +
+    "ALT=' gfsum' TITLE='gfsum'><sub><i>gf</i></sub> ";
+  althtmldef "gfsum" as " &Sigma;<sub><i>gf</i></sub> ";
+  latexdef "gfsum" as "\sum_{gf}";
 htmldef '"s' as " <IMG SRC='backquote.gif' WIDTH=7 HEIGHT=19 ALT=' " + '"' +
     "' TITLE='" + '"' + "'><sub><i>s</i></sub> ";
   althtmldef '"s' as ' &ldquo;<sub><i>s</i></sub> ';
