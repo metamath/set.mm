@@ -168744,6 +168744,14 @@ $)
         JCUFVSRUQURUSUTAVPBVLVFVAUNQBGVBVCAVMVGVDAVOJVNDAICJEFGHKMPRSAEVHTVIVJV
         K $.
     $}
+
+    $d k Y $.
+    $( Append an element to a finite group sum.  (Contributed by Mario
+       Carneiro, 19-Dec-2014.)  (Revised by AV, 2-Jan-2019.)  (Proof shortened
+       by AV, 11-Dec-2019.) $)
+    gfsumunsnd $p |- ( ph -> ( G gfsum ( k e. ( A u. { M } ) |-> X ) ) =
+      ( ( G gfsum ( k e. A |-> X ) ) .+ Y ) ) $=
+      ( nfcv gfsumunsnfd ) ABCDEFGHIJKLMNOPQRSEJTUA $.
   $}
 
 
