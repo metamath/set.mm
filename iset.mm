@@ -168686,6 +168686,38 @@ $)
       VYQUVQDSVYRDBYTWTULUKAUWAUWFHQAGUVTEIAWVEUVTESWVFEBYTWTULUKUNWO $.
   $}
 
+  ${
+    $d k M $.
+    gfsumsnd.b $e |- B = ( Base ` G ) $.
+    gfsumsnd.g $e |- ( ph -> G e. CMnd ) $.
+    gfsumsnd.m $e |- ( ph -> M e. V ) $.
+    gfsumsnd.c $e |- ( ph -> C e. B ) $.
+    gfsumsnd.s $e |- ( ( ph /\ k = M ) -> A = C ) $.
+    ${
+      $d A q $.  $d B q $.  $d C q $.  $d M k q $.  $d ph q $.
+      gfsumsnfd.p $e |- F/ k ph $.
+      gfsumsnfd.c $e |- F/_ k C $.
+      $( Group sum of a singleton, deduction form, using bound-variable
+         hypotheses instead of distinct variable conditions.  (Contributed by
+         Mario Carneiro, 19-Dec-2014.)  (Revised by Thierry Arnoux,
+         28-Mar-2018.)  (Revised by AV, 11-Dec-2019.) $)
+      gfsumsnfd $p |- ( ph -> ( G gfsum ( k e. { M } |-> A ) ) = C ) $=
+        ( vq co c0 wcel wceq csn cmpt cgfsu cres cfv cplusg c0g eqid wf cun csb
+        cv wa wral elsni ex syl5 ralrimi nfcsb1v nfeq csbeq1a eqeq1d rspc mpan9
+        adantr eqeltrd cbvmpt fmptd uncom un0 eqtri feq2i sylibr cfn 0fi a1i wn
+        nfcv noel gfsump1 res0 oveq2i ccmn gfsum0 syl eqtrid cvv nfv vex simpll
+        nfan wnfc simpr simplr eqtrd syl2anc csbiedf snidg fvmptd2 oveq12d cmnd
+        cmnmndd mndlid 3eqtrd ) AFEGUAZBUBZUCQFXFRUDZUCQZGXFUEZFUFUEZQFUGUEZDXJ
+        QZDACXJXFFHRGIXJUHZJAXECXFUIRXEUJZCXFUIAPXEEPULZBUKZCXFAXOXESZUMXPDCABD
+        TZEXEUNXQXPDTZAXREXENEULZXESXTGTZAXRXTGUOAYAXRMUPUQURXRXSEXOXEEXPDEXOBU
+        SZOUTXTXOTZBXPDEXOBVAZVBVCVDADCSZXQLVEVFEPXEBXPPBVRYBYDVGZVHXNXECXFXNXE
+        RUJXERXEVIXEVJVKVLVMRVNSAVOVPKGRSVQAGVSVPVTAXHXKXIDXJAXHFRUCQZXKXGRFUCX
+        FWAWBAFWCSYGXKTJFWDWEWFAPGXPDXEXFCYFAXOGTZUMZEXOBDWGAYHENYHEWHWKEDWLYIO
+        VPXOWGSYIPWIVPYIYCUMZAYAXRAYHYCWJYJXTXOGYIYCWMAYHYCWNWOMWPWQAGHSGXESKGH
+        WRWELWSWTAFXASYEXLDTAFJXBLCXJFDXKIXMXKUHXCWPXD $.
+    $}
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
