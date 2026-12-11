@@ -900693,11 +900693,9 @@ $)
   $}
 
   ${
-    $d A i $.  $d B i $.  $d C i $.  $d D i $.  $d E i $.  $d F i $.  $d G i $.
-    $d H i $.  $d I i $.  $d A j $.  $d B j $.  $d C j $.  $d D j $.  $d E j $.
-    $d F j $.  $d G j $.  $d H j $.  $d I j $.  $d i j $.  $d A x $.  $d B x $.
-    $d C x $.  $d D x $.  $d E x $.  $d F x $.  $d G x $.  $d H x $.  $d I x $.
-    $d V x $.  $d i x $.  $d j x $.  $d ph x $.
+    $d A i j x $.  $d B i j x $.  $d C i j x $.  $d D i j x $.  $d E i j x $.
+    $d F i j x $.  $d G i j x $.  $d H i j x $.  $d I i j x $.  $d V x $.
+    $d ph x $.
     m3actd.1 $e |- A e. RR $.
     m3actd.2 $e |- B e. RR $.
     m3actd.3 $e |- C e. RR $.
@@ -900736,7 +900734,7 @@ $)
   $}
 
   ${
-    $d V n $.  $d V x $.  $d n x $.
+    $d V n x $.
     rr3eta.1 $e |- V e. ( RR ^m ( 1 ... 3 ) ) $.
     $( Reconstruct any real 3-vector from its three coordinates.  (Contributed
        by Mingli Yuan, 11-Dec-2026.) $)
@@ -900896,40 +900894,45 @@ $)
       MWSXAUFXEXFUAUBVLULVNVOVPVQWTULURWBVKWTVBVRVSVTWA $.
   $}
 
+  $( Commute two nested conditional operators that test the same inner
+     condition.  Compare ~ ififcom .  (Contributed by Jiamin Zhao,
+     11-Dec-2026.) $)
+  ififcom2 $p |- if ( ph , if ( ps , A , B ) , if ( ps , C , D ) )
+              = if ( ps , if ( ph , A , C ) , if ( ph , B , D ) ) $=
+    ( cif wceq iftrue ifeq12d eqtr4d wn iffalse pm2.61i ) BABCDGZBEFGZGZBACEGZA
+    DFGZGZHBQRTBAOCPEBCDIBEFIJBRSIKBLZQSTUAAODPFBCDMBEFMJBRSMKN $.
+
   ${
-    $d A i $.  $d B i $.  $d C i $.  $d A j $.  $d B j $.  $d C j $.  $d i j $.
+    $d A i j $.  $d B i j $.  $d C i j $.
     m3coldet.1 $e |- A e. ( RR ^m ( 1 ... 3 ) ) $.
     m3coldet.2 $e |- B e. ( RR ^m ( 1 ... 3 ) ) $.
     m3coldet.3 $e |- C e. ( RR ^m ( 1 ... 3 ) ) $.
-    $( Determinant of the real matrix with columns A, B, C. Compare the rows in
-       ~ trippmdet .  (Contributed by Mingli Yuan, 11-Dec-2026.) $)
+    $( The determinant of the real 3 by 3 matrix with columns ` A ` , ` B ` ,
+       ` C ` is their scalar triple product.  The matrix is the transpose of
+       the one in ~ trippmdet , so this follows by ~ mdettpos .  (Contributed
+       by Mingli Yuan, 11-Dec-2026.) $)
     m3coldet $p |- ( ( ( 1 ... 3 ) maDet RRfld ) ` ( i e. ( 1 ... 3 ) , j e. (
       1 ... 3 ) |-> if ( i = 1 , if ( j = 1 , ( A ` 1 ) , if ( j = 2 , ( B ` 1
       ) , ( C ` 1 ) ) ) , if ( i = 2 , if ( j = 1 , ( A ` 2 ) , if ( j = 2 , (
       B ` 2 ) , ( C ` 2 ) ) ) , if ( j = 1 , ( A ` 3 ) , if ( j = 2 , ( B ` 3 )
       , ( C ` 3 ) ) ) ) ) ) ) = ( B ( tripp ` A ) C ) $=
-      ( c1 wceq cfv cif wcel wtru mptru cr iftrue ifeq12d eqtr4d iffalse c3 cfz
-      co cv c2 cmpo crefld cmdat ctripp ctpos ccrg cmat cbs cfield a1i fldcrngd
-      refld cmap rr3fv1cld rr3fv2cld rr3fv3cld m3colcl eqid mdettpos tposmpo wa
-      mp2an biid wn pm2.61i ifbieq2i eqtri mpoeq3ia fveq2i eqtr3i trippmdet ) D
-      EIUAUBUCZVQDUDZIJZEUDZIJZIAKZVTUEJZIBKZICKZLZLZVRUEJZWAUEAKZWCUEBKZUECKZL
-      ZLZWAUAAKZWCUABKZUACKZLZLZLZLZUFZVQUGUHUCZKZEDVQVQWAVSWBWHWIWNLZLZWCVSWDW
-      HWJWOLZLZVSWEWHWKWPLZLZLZLZUFZXBKZBCAUIKUCXAUJZXBKZXCXMUGUKMZXAVQUGULUCZU
-      MKZMXOXCJXPNUGUGUNMNUQUOUPOWBWDWEWIDEWJWKWNWOWPWBPMNAAPVQURUCZMNFUOZUSOWD
-      PMNBBXSMNGUOZUSOWEPMNCCXSMNHUOZUSOWIPMNAXTUTOWJPMNBYAUTOWKPMNCYBUTOWNPMNA
-      XTVAOWOPMNBYAVAOWPPMNCYBVAOVBXQXRXBUGXAVQXBVCXQVCXRVCVDVGXNXLXBXNEDVQVQWT
-      UFXLDEVQVQWTXAXAVCVEEDVQVQWTXKWTXKJVTVQMVRVQMVFWTVSWGWAXDWCXFXHLZLZLZXKVS
-      VSWSYDWGVSVHWSWAXDWHWLWQLZLZYDWAWSYGJWAWSXDYGWAWHWMWIWRWNWAWIWLQWAWNWQQRW
-      AXDYFQSWAVIZWSYFYGYHWHWMWLWRWQWAWIWLTWAWNWQTRWAXDYFTSVJWAWAYFYCXDWAVHZWCY
-      FYCJWCYFXFYCWCWHWLWJWQWOWCWJWKQWCWOWPQRWCXFXHQZSWCVIZYFXHYCYKWHWLWKWQWPWC
-      WJWKTWCWOWPTRWCXFXHTZSVJVKVLVKYEWAXEVSWFYCLZLZXKWAYEYNJWAYEXEYNWAVSWGWBYD
-      XDWAWBWFQWAXDYCQRWAXEYMQSYHYEYMYNYHVSWGWFYDYCWAWBWFTWAXDYCTRWAXEYMTSVJWAW
-      AYMXJXEYIWCYMXJJWCYMXGXJWCVSWFWDYCXFWCWDWEQYJRWCXGXIQSYKYMXIXJYKVSWFWEYCX
-      HWCWDWETYLRWCXGXITSVJVKVLVLUOVMVLVNVOABCEDFGHVPVL $.
+      ( c1 co wceq cfv c2 cif crefld wcel wtru a1i mptru cr c3 cfz cmdat ctripp
+      cv cmpo ctpos ccrg cmat cbs cfield fldcrngd rr3fv1cld rr3fv2cld rr3fv3cld
+      refld cmap m3colcl eqid mdettpos mp2an tposmpo wa ififcom2 ifbieq2i eqtri
+      biid mpoeq3ia fveq2i eqtr3i trippmdet ) DEIUAUBJZVLDUEZIKZEUEZIKZIALZVOMK
+      ZIBLZICLZNZNZVMMKZVPMALZVRMBLZMCLZNZNVPUAALZVRUABLZUACLZNZNNZNZUFZVLOUCJZ
+      LZEDVLVLVPVNVQWCWDWHNZNZVRVNVSWCWEWINZNVNVTWCWFWJNZNNZNZUFZWOLZBCAUDLJWNU
+      GZWOLZWPXDOUHPZWNVLOUIJZUJLZPXFWPKXGQOOUKPQUPRULSVQVSVTWDDEWEWFWHWIWJVQTP
+      QAATVLUQJZPQFRZUMSVSTPQBBXJPQGRZUMSVTTPQCCXJPQHRZUMSWDTPQAXKUNSWETPQBXLUN
+      SWFTPQCXMUNSWHTPQAXKUOSWITPQBXLUOSWJTPQCXMUOSURXHXIWOOWNVLWOUSXHUSXIUSUTV
+      AXEXCWOXEEDVLVLWMUFXCDEVLVLWMWNWNUSVBEDVLVLWMXBWMXBKVOVLPVMVLPVCWMVNWBVPW
+      QVRWSWTNZNZNZXBVNVNWLXOWBVNVGWLVPWQWCWGWKNZNXOWCVPWDWGWHWKVDVPVPXQXNWQVPV
+      GZWCVRWEWFWIWJVDVEVFVEXPVPWRVNWAXNNZNXBVNVPVQWAWQXNVDVPVPXSXAWRXRVNVRVSVT
+      WSWTVDVEVFVFRVHVFVIVJABCEDFGHVKVF $.
   $}
 
   ${
-    $d A i $.  $d B i $.  $d C i $.  $d A j $.  $d B j $.  $d C j $.  $d i j $.
+    $d A i j $.  $d B i j $.  $d C i j $.
     m3colexp.1 $e |- A e. ( RR ^m ( 1 ... 3 ) ) $.
     m3colexp.2 $e |- B e. ( RR ^m ( 1 ... 3 ) ) $.
     m3colexp.3 $e |- C e. ( RR ^m ( 1 ... 3 ) ) $.
@@ -900959,13 +900962,12 @@ $)
     $( A real 3 by 3 matrix with determinant D is a unit whenever D is nonzero.
        (Contributed by Mingli Yuan, 11-Dec-2026.) $)
     m3detunit $p |- ( D =/= 0 -> M e. ( Unit ` ( ( 1 ... 3 ) Mat RRfld ) ) ) $=
-      ( cc0 wne c1 co crefld cui cfv wcel cr wa eqid rebase ax-mp a1i wb mpbird
-      c3 cfz cmat cmdat ccrg cbs cdr cfield refld isfld mpbi simpri pm3.2i wceq
-      mdetcl id eqnetrd jca simpli re0g drngunit matunit ) AEFZBGUAUBHZIUCHZJKZ
-      LZBVDIUDHZKZIJKZLZVCVKVIMLZVIEFZNZVCVLVMVLVCIUELZBVEUFKZLZNZVLVOVQIUGLZVO
-      IUHLVSVONUIIUJUKZULCUMZVEVPVHIMBVDVHOZVEOZVPOZPUOQRVCVIAEVIAUNVCDRVCUPUQU
-      RVKVNSZVCVSWEVSVOVTUSMIVJVIEPVJOZUTVAQRTVGVKSZVCVRWGWAVEVPVHIVFBVDVJWCWBW
-      DVFOWFVBQRT $.
+      ( cc0 wne c1 c3 co crefld cui cfv wcel cr a1i eqid rebase syl2anc mpbird
+      wb cfz cmat cmdat wa ccrg cbs cfield refld fldcrngd mdetcl id eqnetrd jca
+      wceq cdr flddrngd re0g drngunit syl matunit ) AEFZBGHUAIZJUBIZKLZMZBVBJUC
+      IZLZJKLZMZVAVIVGNMZVGEFZUDZVAVJVKVAJUEMZBVCUFLZMZVJVAJJUGMVAUHOZUIZVOVACO
+      ZVCVNVFJNBVBVFPZVCPZVNPZQUJRVAVGAEVGAUNVADOVAUKULUMVAJUOMVIVLTVAJVPUPNJVH
+      VGEQVHPZUQURUSSVAVMVOVEVITVQVRVCVNVFJVDBVBVHVTVSWAVDPWBUTRS $.
   $}
 
   ${
@@ -901012,55 +901014,57 @@ $)
 
   ${
     $d H x $.  $d I x $.  $d J x $.  $d U x $.
-    q6pull3d.1 $e |- H e. ( RR ^m ( 1 ... 3 ) ) $.
-    q6pull3d.2 $e |- I e. ( RR ^m ( 1 ... 3 ) ) $.
-    q6pull3d.3 $e |- J e. ( RR ^m ( 1 ... 3 ) ) $.
-    q6pull3d.4 $e |- B e. RR $.
-    q6pull3d.5 $e |- C e. RR $.
-    q6pull3d.6 $e |- D e. RR $.
-    q6pull3d.7 $e |- E e. RR $.
-    q6pull3d.8 $e |- F e. RR $.
-    q6pull3d.9 $e |- G e. RR $.
-    q6pull3d.10 $e |- ( ph -> U e. ( RR ^m ( 1 ... 3 ) ) ) $.
-    q6pull3d.11 $e |- ( ph -> ( x e. ( 1 ... 3 ) |-> if ( x = 1 , ( ( ( H ` 1 )
-      x. ( U ` 1 ) ) + ( ( ( I ` 1 ) x. ( U ` 2 ) ) + ( ( J ` 1 ) x. ( U ` 3 )
-      ) ) ) , if ( x = 2 , ( ( ( H ` 2 ) x. ( U ` 1 ) ) + ( ( ( I ` 2 ) x. ( U
-      ` 2 ) ) + ( ( J ` 2 ) x. ( U ` 3 ) ) ) ) , ( ( ( H ` 3 ) x. ( U ` 1 ) ) +
-      ( ( ( I ` 3 ) x. ( U ` 2 ) ) + ( ( J ` 3 ) x. ( U ` 3 ) ) ) ) ) ) ) = P )
-      $.
-    q6pull3d.12 $e |- ( ( ( ( ( ( P ` 1 ) x. ( P ` 1 ) ) x. B ) + ( ( ( P ` 1 )
-      x. ( P ` 2 ) ) x. E ) ) + ( ( ( P ` 2 ) x. ( P ` 2 ) ) x. C ) ) + ( ( ( (
-      ( P ` 3 ) x. ( P ` 3 ) ) x. D ) + ( ( ( P ` 2 ) x. ( P ` 3 ) ) x. F ) ) +
-      ( ( ( P ` 3 ) x. ( P ` 1 ) ) x. G ) ) ) = 0 $.
-    $( Pull a homogeneous quadratic incidence back by a real linear map with
-       columns H, I, J. Only its value on U is needed.  No invertibility
-       assumption.  (Contributed by Mingli Yuan, 11-Dec-2026.) $)
-    q6pull3d $p |- ( ph -> ( ( ( ( ( ( ( ( H ` 1 ) x. ( H ` 1 ) ) x. B ) + ( (
-      ( H ` 1 ) x. ( H ` 2 ) ) x. E ) ) + ( ( ( H ` 2 ) x. ( H ` 2 ) ) x. C ) )
-      + ( ( ( ( ( H ` 3 ) x. ( H ` 3 ) ) x. D ) + ( ( ( H ` 2 ) x. ( H ` 3 ) )
-      x. F ) ) + ( ( ( H ` 3 ) x. ( H ` 1 ) ) x. G ) ) ) x. ( ( U ` 1 ) x. ( U
-      ` 1 ) ) ) + ( ( ( ( ( ( ( ( I ` 1 ) x. ( I ` 1 ) ) x. B ) + ( ( ( I ` 1 )
-      x. ( I ` 2 ) ) x. E ) ) + ( ( ( I ` 2 ) x. ( I ` 2 ) ) x. C ) ) + ( ( ( (
-      ( I ` 3 ) x. ( I ` 3 ) ) x. D ) + ( ( ( I ` 2 ) x. ( I ` 3 ) ) x. F ) ) +
-      ( ( ( I ` 3 ) x. ( I ` 1 ) ) x. G ) ) ) x. ( ( U ` 2 ) x. ( U ` 2 ) ) ) +
-      ( ( ( ( ( ( ( ( J ` 1 ) x. ( J ` 1 ) ) x. B ) + ( ( ( J ` 1 ) x. ( J ` 2
-      ) ) x. E ) ) + ( ( ( J ` 2 ) x. ( J ` 2 ) ) x. C ) ) + ( ( ( ( ( J ` 3 )
-      x. ( J ` 3 ) ) x. D ) + ( ( ( J ` 2 ) x. ( J ` 3 ) ) x. F ) ) + ( ( ( J `
-      3 ) x. ( J ` 1 ) ) x. G ) ) ) x. ( ( U ` 3 ) x. ( U ` 3 ) ) ) + ( ( ( ( (
-      ( ( ( ( H ` 1 ) x. ( I ` 1 ) ) x. B ) + ( ( ( I ` 1 ) x. ( H ` 1 ) ) x. B
-      ) ) + ( ( ( ( H ` 1 ) x. ( I ` 2 ) ) x. E ) + ( ( ( I ` 1 ) x. ( H ` 2 )
-      ) x. E ) ) ) + ( ( ( ( H ` 2 ) x. ( I ` 2 ) ) x. C ) + ( ( ( I ` 2 ) x. (
-      H ` 2 ) ) x. C ) ) ) + ( ( ( ( ( ( H ` 3 ) x. ( I ` 3 ) ) x. D ) + ( ( (
-      I ` 3 ) x. ( H ` 3 ) ) x. D ) ) + ( ( ( ( H ` 2 ) x. ( I ` 3 ) ) x. F ) +
-      ( ( ( I ` 2 ) x. ( H ` 3 ) ) x. F ) ) ) + ( ( ( ( H ` 3 ) x. ( I ` 1 ) )
-      x. G ) + ( ( ( I ` 3 ) x. ( H ` 1 ) ) x. G ) ) ) ) x. ( ( U ` 1 ) x. ( U
-      ` 2 ) ) ) + ( ( ( ( ( ( ( ( ( I ` 1 ) x. ( J ` 1 ) ) x. B ) + ( ( ( J ` 1
-      ) x. ( I ` 1 ) ) x. B ) ) + ( ( ( ( I ` 1 ) x. ( J ` 2 ) ) x. E ) + ( ( (
-      J ` 1 ) x. ( I ` 2 ) ) x. E ) ) ) + ( ( ( ( I ` 2 ) x. ( J ` 2 ) ) x. C )
-      + ( ( ( J ` 2 ) x. ( I ` 2 ) ) x. C ) ) ) + ( ( ( ( ( ( I ` 3 ) x. ( J `
-      3 ) ) x. D ) + ( ( ( J ` 3 ) x. ( I ` 3 ) ) x. D ) ) + ( ( ( ( I ` 2 ) x.
-      ( J ` 3 ) ) x. F ) + ( ( ( J ` 2 ) x. ( I ` 3 ) ) x. F ) ) ) + ( ( ( ( I
-      ` 3 ) x. ( J ` 1 ) ) x. G ) + ( ( ( J ` 3 ) x. ( I ` 1 ) ) x. G ) ) ) )
+    quad6pull3d.1 $e |- H e. ( RR ^m ( 1 ... 3 ) ) $.
+    quad6pull3d.2 $e |- I e. ( RR ^m ( 1 ... 3 ) ) $.
+    quad6pull3d.3 $e |- J e. ( RR ^m ( 1 ... 3 ) ) $.
+    quad6pull3d.4 $e |- B e. RR $.
+    quad6pull3d.5 $e |- C e. RR $.
+    quad6pull3d.6 $e |- D e. RR $.
+    quad6pull3d.7 $e |- E e. RR $.
+    quad6pull3d.8 $e |- F e. RR $.
+    quad6pull3d.9 $e |- G e. RR $.
+    quad6pull3d.10 $e |- ( ph -> U e. ( RR ^m ( 1 ... 3 ) ) ) $.
+    quad6pull3d.11 $e |- ( ph -> ( x e. ( 1 ... 3 ) |-> if ( x = 1 , ( ( ( H `
+      1 ) x. ( U ` 1 ) ) + ( ( ( I ` 1 ) x. ( U ` 2 ) ) + ( ( J ` 1 ) x. ( U `
+      3 ) ) ) ) , if ( x = 2 , ( ( ( H ` 2 ) x. ( U ` 1 ) ) + ( ( ( I ` 2 ) x.
+      ( U ` 2 ) ) + ( ( J ` 2 ) x. ( U ` 3 ) ) ) ) , ( ( ( H ` 3 ) x. ( U ` 1 )
+      ) + ( ( ( I ` 3 ) x. ( U ` 2 ) ) + ( ( J ` 3 ) x. ( U ` 3 ) ) ) ) ) ) ) =
+      P ) $.
+    quad6pull3d.12 $e |- ( ( ( ( ( ( P ` 1 ) x. ( P ` 1 ) ) x. B ) + ( ( ( P `
+      1 ) x. ( P ` 2 ) ) x. E ) ) + ( ( ( P ` 2 ) x. ( P ` 2 ) ) x. C ) ) + ( (
+      ( ( ( P ` 3 ) x. ( P ` 3 ) ) x. D ) + ( ( ( P ` 2 ) x. ( P ` 3 ) ) x. F )
+      ) + ( ( ( P ` 3 ) x. ( P ` 1 ) ) x. G ) ) ) = 0 $.
+    $( Pull back the incidence of ` P ` on a conic along a real linear map with
+       columns ` H ` , ` I ` , ` J ` , where ` P ` is the image of ` U ` : the
+       result is a quadratic form in the coordinates of ` U ` , in the layout
+       of ~ quad6addlem .  No invertibility assumption.  (Contributed by Mingli
+       Yuan, 11-Dec-2026.) $)
+    quad6pull3d $p |- ( ph -> ( ( ( ( ( ( ( ( H ` 1 ) x. ( H ` 1 ) ) x. B ) + (
+      ( ( H ` 1 ) x. ( H ` 2 ) ) x. E ) ) + ( ( ( H ` 2 ) x. ( H ` 2 ) ) x. C )
+      ) + ( ( ( ( ( H ` 3 ) x. ( H ` 3 ) ) x. D ) + ( ( ( H ` 2 ) x. ( H ` 3 )
+      ) x. F ) ) + ( ( ( H ` 3 ) x. ( H ` 1 ) ) x. G ) ) ) x. ( ( U ` 1 ) x. (
+      U ` 1 ) ) ) + ( ( ( ( ( ( ( ( I ` 1 ) x. ( I ` 1 ) ) x. B ) + ( ( ( I ` 1
+      ) x. ( I ` 2 ) ) x. E ) ) + ( ( ( I ` 2 ) x. ( I ` 2 ) ) x. C ) ) + ( ( (
+      ( ( I ` 3 ) x. ( I ` 3 ) ) x. D ) + ( ( ( I ` 2 ) x. ( I ` 3 ) ) x. F ) )
+      + ( ( ( I ` 3 ) x. ( I ` 1 ) ) x. G ) ) ) x. ( ( U ` 2 ) x. ( U ` 2 ) ) )
+      + ( ( ( ( ( ( ( ( J ` 1 ) x. ( J ` 1 ) ) x. B ) + ( ( ( J ` 1 ) x. ( J `
+      2 ) ) x. E ) ) + ( ( ( J ` 2 ) x. ( J ` 2 ) ) x. C ) ) + ( ( ( ( ( J ` 3
+      ) x. ( J ` 3 ) ) x. D ) + ( ( ( J ` 2 ) x. ( J ` 3 ) ) x. F ) ) + ( ( ( J
+      ` 3 ) x. ( J ` 1 ) ) x. G ) ) ) x. ( ( U ` 3 ) x. ( U ` 3 ) ) ) + ( ( ( (
+      ( ( ( ( ( H ` 1 ) x. ( I ` 1 ) ) x. B ) + ( ( ( I ` 1 ) x. ( H ` 1 ) ) x.
+      B ) ) + ( ( ( ( H ` 1 ) x. ( I ` 2 ) ) x. E ) + ( ( ( I ` 1 ) x. ( H ` 2
+      ) ) x. E ) ) ) + ( ( ( ( H ` 2 ) x. ( I ` 2 ) ) x. C ) + ( ( ( I ` 2 ) x.
+      ( H ` 2 ) ) x. C ) ) ) + ( ( ( ( ( ( H ` 3 ) x. ( I ` 3 ) ) x. D ) + ( (
+      ( I ` 3 ) x. ( H ` 3 ) ) x. D ) ) + ( ( ( ( H ` 2 ) x. ( I ` 3 ) ) x. F )
+      + ( ( ( I ` 2 ) x. ( H ` 3 ) ) x. F ) ) ) + ( ( ( ( H ` 3 ) x. ( I ` 1 )
+      ) x. G ) + ( ( ( I ` 3 ) x. ( H ` 1 ) ) x. G ) ) ) ) x. ( ( U ` 1 ) x. (
+      U ` 2 ) ) ) + ( ( ( ( ( ( ( ( ( I ` 1 ) x. ( J ` 1 ) ) x. B ) + ( ( ( J `
+      1 ) x. ( I ` 1 ) ) x. B ) ) + ( ( ( ( I ` 1 ) x. ( J ` 2 ) ) x. E ) + ( (
+      ( J ` 1 ) x. ( I ` 2 ) ) x. E ) ) ) + ( ( ( ( I ` 2 ) x. ( J ` 2 ) ) x. C
+      ) + ( ( ( J ` 2 ) x. ( I ` 2 ) ) x. C ) ) ) + ( ( ( ( ( ( I ` 3 ) x. ( J
+      ` 3 ) ) x. D ) + ( ( ( J ` 3 ) x. ( I ` 3 ) ) x. D ) ) + ( ( ( ( I ` 2 )
+      x. ( J ` 3 ) ) x. F ) + ( ( ( J ` 2 ) x. ( I ` 3 ) ) x. F ) ) ) + ( ( ( (
+      I ` 3 ) x. ( J ` 1 ) ) x. G ) + ( ( ( J ` 3 ) x. ( I ` 1 ) ) x. G ) ) ) )
       x. ( ( U ` 2 ) x. ( U ` 3 ) ) ) + ( ( ( ( ( ( ( ( J ` 1 ) x. ( H ` 1 ) )
       x. B ) + ( ( ( H ` 1 ) x. ( J ` 1 ) ) x. B ) ) + ( ( ( ( J ` 1 ) x. ( H `
       2 ) ) x. E ) + ( ( ( H ` 1 ) x. ( J ` 2 ) ) x. E ) ) ) + ( ( ( ( J ` 2 )
@@ -901108,6 +901112,104 @@ $)
       XRXSXTAXRAWKWLUUIUWBVKVLAXSAWOWPUUKUWCVKVLAXTAWSWTUUMUWDVKVLVNAUWOUWIUVJU
       WPAUWLUWNUWPUWQWHURAULUWJFUDWAWBWCZUWTWDWFAYDUVMIUHAXKUVCYAUVJUHUWSUWTWDW
       FWDAYGUVPJUHAYAUVJXEUUTUHUWTUWRWDWFWDWDUVSUMVPAUEURWCWC $.
+  $}
+
+  ${
+    quad6diag0d.1 $e |- ( ph -> ( ( A x. M ) + ( ( B x. N ) + ( ( C x. O )
+      + R ) ) ) = S ) $.
+    quad6diag0d.2 $e |- ( ph -> A = 0 ) $.
+    quad6diag0d.3 $e |- ( ph -> B = 0 ) $.
+    quad6diag0d.4 $e |- ( ph -> C = 0 ) $.
+    $( Replace three leading coefficients known to be zero by literal zeros in
+       a sum written in the layout of ~ quad6addlem , without restating the
+       remaining summand ` R ` .  (Contributed by Jiamin Zhao, 11-Dec-2026.) $)
+    quad6diag0d $p |- ( ph -> ( ( 0 x. M ) + ( ( 0 x. N ) + ( ( 0 x. O ) +
+      R ) ) ) = S ) $=
+      ( cmul co caddc cc0 oveq1d oveq12d eqtr3d ) ABGNOZCHNOZDINOZEPOZPOZPOQGNO
+      ZQHNOZQINOZEPOZPOZPOFAUAUFUEUJPABQGNKRAUBUGUDUIPACQHNLRAUCUHEPADQINMRRSSJ
+      T $.
+  $}
+
+  ${
+    $d H x $.  $d I x $.  $d J x $.  $d U x $.
+    quad6pull3zd.1 $e |- H e. ( RR ^m ( 1 ... 3 ) ) $.
+    quad6pull3zd.2 $e |- I e. ( RR ^m ( 1 ... 3 ) ) $.
+    quad6pull3zd.3 $e |- J e. ( RR ^m ( 1 ... 3 ) ) $.
+    quad6pull3zd.4 $e |- B e. RR $.
+    quad6pull3zd.5 $e |- C e. RR $.
+    quad6pull3zd.6 $e |- D e. RR $.
+    quad6pull3zd.7 $e |- E e. RR $.
+    quad6pull3zd.8 $e |- F e. RR $.
+    quad6pull3zd.9 $e |- G e. RR $.
+    quad6pull3zd.10 $e |- ( ( ( ( ( ( H ` 1 ) x. ( H ` 1 ) ) x. B ) + ( ( ( H `
+      1 ) x. ( H ` 2 ) ) x. E ) ) + ( ( ( H ` 2 ) x. ( H ` 2 ) ) x. C ) ) + ( (
+      ( ( ( H ` 3 ) x. ( H ` 3 ) ) x. D ) + ( ( ( H ` 2 ) x. ( H ` 3 ) ) x. F )
+      ) + ( ( ( H ` 3 ) x. ( H ` 1 ) ) x. G ) ) ) = 0 $.
+    quad6pull3zd.11 $e |- ( ( ( ( ( ( I ` 1 ) x. ( I ` 1 ) ) x. B ) + ( ( ( I `
+      1 ) x. ( I ` 2 ) ) x. E ) ) + ( ( ( I ` 2 ) x. ( I ` 2 ) ) x. C ) ) + ( (
+      ( ( ( I ` 3 ) x. ( I ` 3 ) ) x. D ) + ( ( ( I ` 2 ) x. ( I ` 3 ) ) x. F )
+      ) + ( ( ( I ` 3 ) x. ( I ` 1 ) ) x. G ) ) ) = 0 $.
+    quad6pull3zd.12 $e |- ( ( ( ( ( ( J ` 1 ) x. ( J ` 1 ) ) x. B ) + ( ( ( J `
+      1 ) x. ( J ` 2 ) ) x. E ) ) + ( ( ( J ` 2 ) x. ( J ` 2 ) ) x. C ) ) + ( (
+      ( ( ( J ` 3 ) x. ( J ` 3 ) ) x. D ) + ( ( ( J ` 2 ) x. ( J ` 3 ) ) x. F )
+      ) + ( ( ( J ` 3 ) x. ( J ` 1 ) ) x. G ) ) ) = 0 $.
+    quad6pull3zd.13 $e |- ( ph -> U e. ( RR ^m ( 1 ... 3 ) ) ) $.
+    quad6pull3zd.14 $e |- ( ph -> ( x e. ( 1 ... 3 ) |-> if ( x = 1 , ( ( ( H `
+      1 ) x. ( U ` 1 ) ) + ( ( ( I ` 1 ) x. ( U ` 2 ) ) + ( ( J ` 1 ) x. ( U `
+      3 ) ) ) ) , if ( x = 2 , ( ( ( H ` 2 ) x. ( U ` 1 ) ) + ( ( ( I ` 2 ) x.
+      ( U ` 2 ) ) + ( ( J ` 2 ) x. ( U ` 3 ) ) ) ) , ( ( ( H ` 3 ) x. ( U ` 1 )
+      ) + ( ( ( I ` 3 ) x. ( U ` 2 ) ) + ( ( J ` 3 ) x. ( U ` 3 ) ) ) ) ) ) ) =
+      P ) $.
+    quad6pull3zd.15 $e |- ( ( ( ( ( ( P ` 1 ) x. ( P ` 1 ) ) x. B ) + ( ( ( P `
+      1 ) x. ( P ` 2 ) ) x. E ) ) + ( ( ( P ` 2 ) x. ( P ` 2 ) ) x. C ) ) + ( (
+      ( ( ( P ` 3 ) x. ( P ` 3 ) ) x. D ) + ( ( ( P ` 2 ) x. ( P ` 3 ) ) x. F )
+      ) + ( ( ( P ` 3 ) x. ( P ` 1 ) ) x. G ) ) ) = 0 $.
+    $( Pull back the incidence of ` P ` on a conic along a real linear map
+       whose columns ` H ` , ` I ` , ` J ` lie on the same conic, where ` P `
+       is the image of ` U ` : the pulled-back form has a literal zero
+       diagonal.  Specialization of ~ quad6pull3d .  No invertibility
+       assumption.  (Contributed by Jiamin Zhao, 11-Dec-2026.) $)
+    quad6pull3zd $p |- ( ph -> ( ( 0 x. ( ( U ` 1 ) x. ( U ` 1 ) ) ) + ( ( 0 x.
+      ( ( U ` 2 ) x. ( U ` 2 ) ) ) + ( ( 0 x. ( ( U ` 3 ) x. ( U ` 3 ) ) ) + (
+      ( ( ( ( ( ( ( ( H ` 1 ) x. ( I ` 1 ) ) x. B ) + ( ( ( I ` 1 ) x. ( H ` 1
+      ) ) x. B ) ) + ( ( ( ( H ` 1 ) x. ( I ` 2 ) ) x. E ) + ( ( ( I ` 1 ) x. (
+      H ` 2 ) ) x. E ) ) ) + ( ( ( ( H ` 2 ) x. ( I ` 2 ) ) x. C ) + ( ( ( I `
+      2 ) x. ( H ` 2 ) ) x. C ) ) ) + ( ( ( ( ( ( H ` 3 ) x. ( I ` 3 ) ) x. D )
+      + ( ( ( I ` 3 ) x. ( H ` 3 ) ) x. D ) ) + ( ( ( ( H ` 2 ) x. ( I ` 3 ) )
+      x. F ) + ( ( ( I ` 2 ) x. ( H ` 3 ) ) x. F ) ) ) + ( ( ( ( H ` 3 ) x. ( I
+      ` 1 ) ) x. G ) + ( ( ( I ` 3 ) x. ( H ` 1 ) ) x. G ) ) ) ) x. ( ( U ` 1 )
+      x. ( U ` 2 ) ) ) + ( ( ( ( ( ( ( ( ( I ` 1 ) x. ( J ` 1 ) ) x. B ) + ( (
+      ( J ` 1 ) x. ( I ` 1 ) ) x. B ) ) + ( ( ( ( I ` 1 ) x. ( J ` 2 ) ) x. E )
+      + ( ( ( J ` 1 ) x. ( I ` 2 ) ) x. E ) ) ) + ( ( ( ( I ` 2 ) x. ( J ` 2 )
+      ) x. C ) + ( ( ( J ` 2 ) x. ( I ` 2 ) ) x. C ) ) ) + ( ( ( ( ( ( I ` 3 )
+      x. ( J ` 3 ) ) x. D ) + ( ( ( J ` 3 ) x. ( I ` 3 ) ) x. D ) ) + ( ( ( ( I
+      ` 2 ) x. ( J ` 3 ) ) x. F ) + ( ( ( J ` 2 ) x. ( I ` 3 ) ) x. F ) ) ) + (
+      ( ( ( I ` 3 ) x. ( J ` 1 ) ) x. G ) + ( ( ( J ` 3 ) x. ( I ` 1 ) ) x. G )
+      ) ) ) x. ( ( U ` 2 ) x. ( U ` 3 ) ) ) + ( ( ( ( ( ( ( ( J ` 1 ) x. ( H `
+      1 ) ) x. B ) + ( ( ( H ` 1 ) x. ( J ` 1 ) ) x. B ) ) + ( ( ( ( J ` 1 ) x.
+      ( H ` 2 ) ) x. E ) + ( ( ( H ` 1 ) x. ( J ` 2 ) ) x. E ) ) ) + ( ( ( ( J
+      ` 2 ) x. ( H ` 2 ) ) x. C ) + ( ( ( H ` 2 ) x. ( J ` 2 ) ) x. C ) ) ) + (
+      ( ( ( ( ( J ` 3 ) x. ( H ` 3 ) ) x. D ) + ( ( ( H ` 3 ) x. ( J ` 3 ) ) x.
+      D ) ) + ( ( ( ( J ` 2 ) x. ( H ` 3 ) ) x. F ) + ( ( ( H ` 2 ) x. ( J ` 3
+      ) ) x. F ) ) ) + ( ( ( ( J ` 3 ) x. ( H ` 1 ) ) x. G ) + ( ( ( H ` 3 ) x.
+      ( J ` 1 ) ) x. G ) ) ) ) x. ( ( U ` 3 ) x. ( U ` 1 ) ) ) ) ) ) ) ) = 0 )
+      $=
+      ( c1 cfv cmul co c2 caddc c3 cc0 quad6pull3d wceq a1i quad6diag0d ) AUIKU
+      JZVAUKULCUKULVAUMKUJZUKULHUKULUNULVBVBUKULDUKULUNULUOKUJZVCUKULEUKULVBVCU
+      KULIUKULUNULVCVAUKULJUKULUNULUNULZUILUJZVEUKULCUKULVEUMLUJZUKULHUKULUNULV
+      FVFUKULDUKULUNULUOLUJZVGUKULEUKULVFVGUKULIUKULUNULVGVEUKULJUKULUNULUNULZU
+      IMUJZVIUKULCUKULVIUMMUJZUKULHUKULUNULVJVJUKULDUKULUNULUOMUJZVKUKULEUKULVJ
+      VKUKULIUKULUNULVKVIUKULJUKULUNULUNULZVAVEUKULCUKULVEVAUKULCUKULUNULVAVFUK
+      ULHUKULVEVBUKULHUKULUNULUNULVBVFUKULDUKULVFVBUKULDUKULUNULUNULVCVGUKULEUK
+      ULVGVCUKULEUKULUNULVBVGUKULIUKULVFVCUKULIUKULUNULUNULVCVEUKULJUKULVGVAUKU
+      LJUKULUNULUNULUNULUIGUJZUMGUJZUKULUKULVEVIUKULCUKULVIVEUKULCUKULUNULVEVJU
+      KULHUKULVIVFUKULHUKULUNULUNULVFVJUKULDUKULVJVFUKULDUKULUNULUNULVGVKUKULEU
+      KULVKVGUKULEUKULUNULVFVKUKULIUKULVJVGUKULIUKULUNULUNULVGVIUKULJUKULVKVEUK
+      ULJUKULUNULUNULUNULVNUOGUJZUKULUKULVIVAUKULCUKULVAVIUKULCUKULUNULVIVBUKUL
+      HUKULVAVJUKULHUKULUNULUNULVJVBUKULDUKULVBVJUKULDUKULUNULUNULVKVCUKULEUKUL
+      VCVKUKULEUKULUNULVJVCUKULIUKULVBVKUKULIUKULUNULUNULVKVAUKULJUKULVCVIUKULJ
+      UKULUNULUNULUNULVOVMUKULUKULUNULUNULUPVMVMUKULVNVNUKULVOVOUKULABCDEFGHIJK
+      LMNOPQRSTUAUBUFUGUHUQVDUPURAUCUSVHUPURAUDUSVLUPURAUEUSUT $.
   $}
 
   ${
@@ -901160,38 +901262,6 @@ $)
       VHVFWHVCVDZAYBVECXQVJVHVFWFVCVDZAYCVEDXSVJVHVFWMVCVDZAYDVEEYAVJVHVFWJVCVD
       ZAYEVECXQVKVHVFWLVCVDZAYFVEDXSVKVHVFWGVCVDZAYGVEEYAVKVHVFVLUSAWNVTWAWBWNV
       TUMACDELMNVMVFUOUSWCWDUMZAWBUFUMYHUFWBVNVOVTWAWBUFVPVQVFUS $.
-  $}
-
-  ${
-    trippstd3d.1 $e |- ( ph -> U e. ( RR ^m ( 1 ... 3 ) ) ) $.
-    trippstd3d.2 $e |- ( ph -> V e. ( RR ^m ( 1 ... 3 ) ) ) $.
-    $( Evaluate a scalar triple product with one standard basis vector as a two
-       by two minor.  The distinguished coordinate is 3.  (Contributed by
-       Mingli Yuan, 11-Dec-2026.) $)
-    trippstd3d $p |- ( ph -> ( V ( tripp ` U ) ( k e. ( 1 ... 3 ) |-> if ( k =
-      1 , 0 , if ( k = 2 , 0 , 1 ) ) ) ) = ( ( ( U ` 1 ) x. ( V ` 2 ) ) - ( ( U
-      ` 2 ) x. ( V ` 1 ) ) ) ) $=
-      ( c1 co wceq cc0 cfv cmul cmin wtru tru cr wcel a1i oveq12i eqtrd cfz cif
-      c3 cv c2 cmpt ctripp caddc wa cmap a1d imp wf wral 0re 1re rgen eqid fmpt
-      ifcli mpbi reex ovex elmap mpbir adantl crosspdotd ex cneg elexi fvmptif3
-      mpi simp3i rr3fv1cld recnd rr3fv2cld mulcld mulridd simp2i mul01d oveq12d
-      rr3fv3cld subid1d simp1i df-neg eqcomi 0m0e0 negcld addridd negsubd ) ADC
-      GUCUAHZCUDZGIZJWLUEIZJGUBZUBZUFZBUGKHZGBKZUEDKZLHZUCWQKZLHZWSUCDKZLHZUEWQ
-      KZLHZMHZUEBKZXDLHZGWQKZLHZXIGDKZLHZXBLHZMHZUCBKZXMLHZXFLHZXQWTLHZXKLHZMHZ
-      UHHZUHHZXAXNMHZANWRYDIZOANYFANUIZBDWQANBPWKUJHZQZAYINEUKULZANDYHQZAYKNFUK
-      ULZNWQYHQZAYMNYMWKPWQUMZWPPQZCWKUNYNYOCWKYOWLWKQWMJWOPUOWNJGPUOUPUTUTRUQC
-      WKPWPWQWQURUSVAPWKWQVBGUCUAVCVDVERVFVGVHVLAYDXAXNVIZUHHYEAXHXAYCYPUHAXHXA
-      JMHXAAXCXAXGJMAXCXAGLHZXAXCYQIAXAXAXBGLWSWSWTWTLWSURZWTURZSXKJIZXFJIZXBGI
-      ZJJGCJPUOVJZUUCGPUPVJVKZVMZSRAXAAWSWTAWSANWSPQZOANUUFYGBYJVNVHVLVOZAWTANW
-      TPQZOANUUHYGDYLVPVHVLVOZVQZVRTAXGXEJLHZJXGUUKIAXEXEXFJLWSWSXDXDLYRXDURZSY
-      TUUAUUBUUDVSZSRAXEAWSXDUUGAXDANXDPQZOANUUNYGDYLWBVHVLVOZVQVTTWAAXAUUJWCTA
-      YCYPJUHHYPAXPYPYBJUHAXPJXNMHZYPAXLJXOXNMAXLXJJLHZJXLUUQIAXJXJXKJLXIXIXDXD
-      LXIURZUULSYTUUAUUBUUDWDZSRAXJAXIXDAXIANXIPQZOANUUTYGBYJVPVHVLVOZUUOVQVTTA
-      XOXNGLHZXNXOUVBIAXNXNXBGLXIXIXMXMLUURXMURZSUUESRAXNAXIXMUVAAXMANXMPQZOANU
-      VDYGDYLVNVHVLVOZVQZVRTWAUUPYPIAYPUUPXNWEWFRTAYBJJMHZJAXSJYAJMAXSXRJLHZJXS
-      UVHIAXRXRXFJLXQXQXMXMLXQURZUVCSUUMSRAXRAXQXMAXQANXQPQZOANUVJYGBYJWBVHVLVO
-      ZUVEVQVTTAYAXTJLHZJYAUVLIAXTXTXKJLXQXQWTWTLUVIYSSUUSSRAXTAXQWTUVKUUIVQVTT
-      WAUVGJIAWGRTWAAYPAXNUVFWHWITWAAXAXNUUJUVFWJTT $.
   $}
 
   ${
@@ -901260,6 +901330,57 @@ $)
   $}
 
   ${
+    trippstd3d.1 $e |- ( ph -> U e. ( RR ^m ( 1 ... 3 ) ) ) $.
+    trippstd3d.2 $e |- ( ph -> V e. ( RR ^m ( 1 ... 3 ) ) ) $.
+    $( Evaluate a scalar triple product with one standard basis vector as a two
+       by two minor.  The distinguished coordinate is 3.  (Contributed by
+       Mingli Yuan, 11-Dec-2026.) $)
+    trippstd3d $p |- ( ph -> ( V ( tripp ` U ) ( k e. ( 1 ... 3 ) |-> if ( k =
+      1 , 0 , if ( k = 2 , 0 , 1 ) ) ) ) = ( ( ( U ` 1 ) x. ( V ` 2 ) ) - ( ( U
+      ` 2 ) x. ( V ` 1 ) ) ) ) $=
+      ( c1 co wceq cc0 cfv cmul cmin wtru tru cr wcel a1i oveq12i eqtrd cfz cif
+      c3 cv c2 cmpt ctripp caddc wa cmap a1d imp wf wral 0re 1re rgen eqid fmpt
+      ifcli mpbi reex ovex elmap mpbir adantl crosspdotd ex cneg elexi fvmptif3
+      mpi simp3i rr3fv1cld recnd rr3fv2cld mulcld mulridd simp2i mul01d oveq12d
+      rr3fv3cld subid1d simp1i df-neg eqcomi 0m0e0 negcld addridd negsubd ) ADC
+      GUCUAHZCUDZGIZJWLUEIZJGUBZUBZUFZBUGKHZGBKZUEDKZLHZUCWQKZLHZWSUCDKZLHZUEWQ
+      KZLHZMHZUEBKZXDLHZGWQKZLHZXIGDKZLHZXBLHZMHZUCBKZXMLHZXFLHZXQWTLHZXKLHZMHZ
+      UHHZUHHZXAXNMHZANWRYDIZOANYFANUIZBDWQANBPWKUJHZQZAYINEUKULZANDYHQZAYKNFUK
+      ULZNWQYHQZAYMNYMWKPWQUMZWPPQZCWKUNYNYOCWKYOWLWKQWMJWOPUOWNJGPUOUPUTUTRUQC
+      WKPWPWQWQURUSVAPWKWQVBGUCUAVCVDVERVFVGVHVLAYDXAXNVIZUHHYEAXHXAYCYPUHAXHXA
+      JMHXAAXCXAXGJMAXCXAGLHZXAXCYQIAXAXAXBGLWSWSWTWTLWSURZWTURZSXKJIZXFJIZXBGI
+      ZJJGCJPUOVJZUUCGPUPVJVKZVMZSRAXAAWSWTAWSANWSPQZOANUUFYGBYJVNVHVLVOZAWTANW
+      TPQZOANUUHYGDYLVPVHVLVOZVQZVRTAXGXEJLHZJXGUUKIAXEXEXFJLWSWSXDXDLYRXDURZSY
+      TUUAUUBUUDVSZSRAXEAWSXDUUGAXDANXDPQZOANUUNYGDYLWBVHVLVOZVQVTTWAAXAUUJWCTA
+      YCYPJUHHYPAXPYPYBJUHAXPJXNMHZYPAXLJXOXNMAXLXJJLHZJXLUUQIAXJXJXKJLXIXIXDXD
+      LXIURZUULSYTUUAUUBUUDWDZSRAXJAXIXDAXIANXIPQZOANUUTYGBYJVPVHVLVOZUUOVQVTTA
+      XOXNGLHZXNXOUVBIAXNXNXBGLXIXIXMXMLUURXMURZSUUESRAXNAXIXMUVAAXMANXMPQZOANU
+      VDYGDYLVNVHVLVOZVQZVRTWAUUPYPIAYPUUPXNWEWFRTAYBJJMHZJAXSJYAJMAXSXRJLHZJXS
+      UVHIAXRXRXFJLXQXQXMXMLXQURZUVCSUUMSRAXRAXQXMAXQANXQPQZOANUVJYGBYJWBVHVLVO
+      ZUVEVQVTTAYAXTJLHZJYAUVLIAXTXTXKJLXQXQWTWTLUVIYSSUUSSRAXTAXQWTUVKUUIVQVTT
+      WAUVGJIAWGRTWAAYPAXNUVFWHWITWAAXAXNUUJUVFWJTT $.
+  $}
+
+  ${
+    trippstd4d.1 $e |- ( ph -> U e. ( RR ^m ( 1 ... 3 ) ) ) $.
+    $( Evaluate a scalar triple product with two standard basis vectors as a
+       coordinate.  The distinguished coordinate is 1.  (Contributed by Mingli
+       Yuan, 11-Dec-2026.) $)
+    trippstd4d $p |- ( ph -> ( U ( tripp ` ( k e. ( 1 ... 3 ) |-> if ( k = 1 ,
+      0 , if ( k = 2 , 0 , 1 ) ) ) ) ( k e. ( 1 ... 3 ) |-> if ( k = 1 , 0 , if
+      ( k = 2 , 1 , 0 ) ) ) ) = ( U ` 1 ) ) $=
+      ( c1 c3 cfz co wceq cc0 c2 cif cfv cmul cmin cr wcel 0re a1i eqtrd ctripp
+      cv cmpt cmap wf wral ifcli rgen eqid fmpt mpbi reex ovex elmap trippstd2d
+      1re mpbir elexi fvmptif3 simp3i oveq2d rr3fv1cld mulridd simp1i rr3fv3cld
+      recnd oveq1d mul02d oveq12d subid1d ) ABCEFGHZCUBZEIZJVLKIZEJLLUCCVKVMJVN
+      JELZLZUCZUAMHEBMZFVQMZNHZEVQMZFBMZNHZOHZVRABCVQDVQPVKUDHQZAWEVKPVQUEZVPPQ
+      ZCVKUFWFWGCVKWGVLVKQVMJVOPRVNJEPRUPUGUGSUHCVKPVPVQVQUIUJUKPVKVQULEFGUMUNU
+      QSUOAWDVRJOHVRAVTVRWCJOAVTVRENHVRAVSEVRNVSEIZAWAJIZKVQMJIZWHJJECJPRURZWKE
+      PUPURUSZUTSVAAVRAVRABDVBVFZVCTAWCJWBNHJAWAJWBNWIAWIWJWHWLVDSVGAWBAWBABDVE
+      VFVHTVIAVRWMVJTT $.
+  $}
+
+  ${
     trippstd5d.1 $e |- ( ph -> V e. ( RR ^m ( 1 ... 3 ) ) ) $.
     $( Evaluate a scalar triple product with two standard basis vectors as a
        coordinate.  The distinguished coordinate is 2.  (Contributed by Mingli
@@ -901295,25 +901416,6 @@ $)
       VRKOHVRAVSVRWBKOAVSEVRNHVRAVQEVRNVQEIZAEVPMKIZWGVTKIZKEKBKPRURZEPUPURWJUS
       ZUTSVAAVRAVRACDVBVFZVCTAWBKWANHKAVTKWANWIAWHWGWIWKVDSVAAWAAWAACDVEVFVGTVH
       AVRWLVITT $.
-  $}
-
-  ${
-    trippstd4d.1 $e |- ( ph -> U e. ( RR ^m ( 1 ... 3 ) ) ) $.
-    $( Evaluate a scalar triple product with two standard basis vectors as a
-       coordinate.  The distinguished coordinate is 1.  (Contributed by Mingli
-       Yuan, 11-Dec-2026.) $)
-    trippstd4d $p |- ( ph -> ( U ( tripp ` ( k e. ( 1 ... 3 ) |-> if ( k = 1 ,
-      0 , if ( k = 2 , 0 , 1 ) ) ) ) ( k e. ( 1 ... 3 ) |-> if ( k = 1 , 0 , if
-      ( k = 2 , 1 , 0 ) ) ) ) = ( U ` 1 ) ) $=
-      ( c1 c3 cfz co wceq cc0 c2 cif cfv cmul cmin cr wcel 0re a1i eqtrd ctripp
-      cv cmpt cmap wf wral ifcli rgen eqid fmpt mpbi reex ovex elmap trippstd2d
-      1re mpbir elexi fvmptif3 simp3i oveq2d rr3fv1cld mulridd simp1i rr3fv3cld
-      recnd oveq1d mul02d oveq12d subid1d ) ABCEFGHZCUBZEIZJVLKIZEJLLUCCVKVMJVN
-      JELZLZUCZUAMHEBMZFVQMZNHZEVQMZFBMZNHZOHZVRABCVQDVQPVKUDHQZAWEVKPVQUEZVPPQ
-      ZCVKUFWFWGCVKWGVLVKQVMJVOPRVNJEPRUPUGUGSUHCVKPVPVQVQUIUJUKPVKVQULEFGUMUNU
-      QSUOAWDVRJOHVRAVTVRWCJOAVTVRENHVRAVSEVRNVSEIZAWAJIZKVQMJIZWHJJECJPRURZWKE
-      PUPURUSZUTSVAAVRAVRABDVBVFZVCTAWCJWBNHJAWAJWBNWIAWIWJWHWLVDSVGAWBAWBABDVE
-      VFVHTVIAVRWMVJTT $.
   $}
 
   ${
@@ -901357,54 +901459,54 @@ $)
   $}
 
   ${
-    q6mixedne.1 $e |- H e. ( RR ^m ( 1 ... 3 ) ) $.
-    q6mixedne.2 $e |- I e. ( RR ^m ( 1 ... 3 ) ) $.
-    q6mixedne.3 $e |- J e. ( RR ^m ( 1 ... 3 ) ) $.
-    q6mixedne.4 $e |- B e. RR $.
-    q6mixedne.5 $e |- C e. RR $.
-    q6mixedne.6 $e |- D e. RR $.
-    q6mixedne.7 $e |- E e. RR $.
-    q6mixedne.8 $e |- F e. RR $.
-    q6mixedne.9 $e |- G e. RR $.
-    q6mixedne.10 $e |- ( ( ( ( ( ( H ` 1 ) x. ( H ` 1 ) ) x. B ) + ( ( ( H ` 1
-      ) x. ( H ` 2 ) ) x. E ) ) + ( ( ( H ` 2 ) x. ( H ` 2 ) ) x. C ) ) + ( ( (
-      ( ( H ` 3 ) x. ( H ` 3 ) ) x. D ) + ( ( ( H ` 2 ) x. ( H ` 3 ) ) x. F ) )
-      + ( ( ( H ` 3 ) x. ( H ` 1 ) ) x. G ) ) ) = 0 $.
-    q6mixedne.11 $e |- ( ( ( ( ( ( I ` 1 ) x. ( I ` 1 ) ) x. B ) + ( ( ( I ` 1
-      ) x. ( I ` 2 ) ) x. E ) ) + ( ( ( I ` 2 ) x. ( I ` 2 ) ) x. C ) ) + ( ( (
-      ( ( I ` 3 ) x. ( I ` 3 ) ) x. D ) + ( ( ( I ` 2 ) x. ( I ` 3 ) ) x. F ) )
-      + ( ( ( I ` 3 ) x. ( I ` 1 ) ) x. G ) ) ) = 0 $.
-    q6mixedne.12 $e |- ( ( ( ( ( ( J ` 1 ) x. ( J ` 1 ) ) x. B ) + ( ( ( J ` 1
-      ) x. ( J ` 2 ) ) x. E ) ) + ( ( ( J ` 2 ) x. ( J ` 2 ) ) x. C ) ) + ( ( (
-      ( ( J ` 3 ) x. ( J ` 3 ) ) x. D ) + ( ( ( J ` 2 ) x. ( J ` 3 ) ) x. F ) )
-      + ( ( ( J ` 3 ) x. ( J ` 1 ) ) x. G ) ) ) = 0 $.
-    q6mixedne.13 $e |- -. ( B = 0 /\ ( C = 0 /\ ( D = 0 /\ ( E = 0 /\ ( F = 0
-      /\ G = 0 ) ) ) ) ) $.
+    quad6mixedne.1 $e |- H e. ( RR ^m ( 1 ... 3 ) ) $.
+    quad6mixedne.2 $e |- I e. ( RR ^m ( 1 ... 3 ) ) $.
+    quad6mixedne.3 $e |- J e. ( RR ^m ( 1 ... 3 ) ) $.
+    quad6mixedne.4 $e |- B e. RR $.
+    quad6mixedne.5 $e |- C e. RR $.
+    quad6mixedne.6 $e |- D e. RR $.
+    quad6mixedne.7 $e |- E e. RR $.
+    quad6mixedne.8 $e |- F e. RR $.
+    quad6mixedne.9 $e |- G e. RR $.
+    quad6mixedne.10 $e |- ( ( ( ( ( ( H ` 1 ) x. ( H ` 1 ) ) x. B ) + ( ( ( H `
+      1 ) x. ( H ` 2 ) ) x. E ) ) + ( ( ( H ` 2 ) x. ( H ` 2 ) ) x. C ) ) + ( (
+      ( ( ( H ` 3 ) x. ( H ` 3 ) ) x. D ) + ( ( ( H ` 2 ) x. ( H ` 3 ) ) x. F )
+      ) + ( ( ( H ` 3 ) x. ( H ` 1 ) ) x. G ) ) ) = 0 $.
+    quad6mixedne.11 $e |- ( ( ( ( ( ( I ` 1 ) x. ( I ` 1 ) ) x. B ) + ( ( ( I `
+      1 ) x. ( I ` 2 ) ) x. E ) ) + ( ( ( I ` 2 ) x. ( I ` 2 ) ) x. C ) ) + ( (
+      ( ( ( I ` 3 ) x. ( I ` 3 ) ) x. D ) + ( ( ( I ` 2 ) x. ( I ` 3 ) ) x. F )
+      ) + ( ( ( I ` 3 ) x. ( I ` 1 ) ) x. G ) ) ) = 0 $.
+    quad6mixedne.12 $e |- ( ( ( ( ( ( J ` 1 ) x. ( J ` 1 ) ) x. B ) + ( ( ( J `
+      1 ) x. ( J ` 2 ) ) x. E ) ) + ( ( ( J ` 2 ) x. ( J ` 2 ) ) x. C ) ) + ( (
+      ( ( ( J ` 3 ) x. ( J ` 3 ) ) x. D ) + ( ( ( J ` 2 ) x. ( J ` 3 ) ) x. F )
+      ) + ( ( ( J ` 3 ) x. ( J ` 1 ) ) x. G ) ) ) = 0 $.
+    quad6mixedne.13 $e |- -. ( B = 0 /\ ( C = 0 /\ ( D = 0 /\ ( E = 0 /\ ( F =
+      0 /\ G = 0 ) ) ) ) ) $.
     $( For a nonzero conic through three independent vectors, at least one of
        the three pairwise polar values is nonzero.  No claim is made about each
        value separately.  (Contributed by Mingli Yuan, 11-Dec-2026.) $)
-    q6mixedne $p |- ( ( I ( tripp ` H ) J ) =/= 0 -> ( ( ( ( ( ( ( ( H ` 1 ) x.
-      ( I ` 1 ) ) x. B ) + ( ( ( I ` 1 ) x. ( H ` 1 ) ) x. B ) ) + ( ( ( ( H `
-      1 ) x. ( I ` 2 ) ) x. E ) + ( ( ( I ` 1 ) x. ( H ` 2 ) ) x. E ) ) ) + ( (
-      ( ( H ` 2 ) x. ( I ` 2 ) ) x. C ) + ( ( ( I ` 2 ) x. ( H ` 2 ) ) x. C ) )
-      ) + ( ( ( ( ( ( H ` 3 ) x. ( I ` 3 ) ) x. D ) + ( ( ( I ` 3 ) x. ( H ` 3
-      ) ) x. D ) ) + ( ( ( ( H ` 2 ) x. ( I ` 3 ) ) x. F ) + ( ( ( I ` 2 ) x. (
-      H ` 3 ) ) x. F ) ) ) + ( ( ( ( H ` 3 ) x. ( I ` 1 ) ) x. G ) + ( ( ( I `
-      3 ) x. ( H ` 1 ) ) x. G ) ) ) ) =/= 0 \/ ( ( ( ( ( ( ( I ` 1 ) x. ( J ` 1
-      ) ) x. B ) + ( ( ( J ` 1 ) x. ( I ` 1 ) ) x. B ) ) + ( ( ( ( I ` 1 ) x. (
-      J ` 2 ) ) x. E ) + ( ( ( J ` 1 ) x. ( I ` 2 ) ) x. E ) ) ) + ( ( ( ( I `
-      2 ) x. ( J ` 2 ) ) x. C ) + ( ( ( J ` 2 ) x. ( I ` 2 ) ) x. C ) ) ) + ( (
-      ( ( ( ( I ` 3 ) x. ( J ` 3 ) ) x. D ) + ( ( ( J ` 3 ) x. ( I ` 3 ) ) x. D
-      ) ) + ( ( ( ( I ` 2 ) x. ( J ` 3 ) ) x. F ) + ( ( ( J ` 2 ) x. ( I ` 3 )
-      ) x. F ) ) ) + ( ( ( ( I ` 3 ) x. ( J ` 1 ) ) x. G ) + ( ( ( J ` 3 ) x. (
-      I ` 1 ) ) x. G ) ) ) ) =/= 0 \/ ( ( ( ( ( ( ( J ` 1 ) x. ( H ` 1 ) ) x. B
-      ) + ( ( ( H ` 1 ) x. ( J ` 1 ) ) x. B ) ) + ( ( ( ( J ` 1 ) x. ( H ` 2 )
-      ) x. E ) + ( ( ( H ` 1 ) x. ( J ` 2 ) ) x. E ) ) ) + ( ( ( ( J ` 2 ) x. (
-      H ` 2 ) ) x. C ) + ( ( ( H ` 2 ) x. ( J ` 2 ) ) x. C ) ) ) + ( ( ( ( ( (
-      J ` 3 ) x. ( H ` 3 ) ) x. D ) + ( ( ( H ` 3 ) x. ( J ` 3 ) ) x. D ) ) + (
-      ( ( ( J ` 2 ) x. ( H ` 3 ) ) x. F ) + ( ( ( H ` 2 ) x. ( J ` 3 ) ) x. F )
-      ) ) + ( ( ( ( J ` 3 ) x. ( H ` 1 ) ) x. G ) + ( ( ( H ` 3 ) x. ( J ` 1 )
-      ) x. G ) ) ) ) =/= 0 ) ) $=
+    quad6mixedne $p |- ( ( I ( tripp ` H ) J ) =/= 0 -> ( ( ( ( ( ( ( ( H ` 1 )
+      x. ( I ` 1 ) ) x. B ) + ( ( ( I ` 1 ) x. ( H ` 1 ) ) x. B ) ) + ( ( ( ( H
+      ` 1 ) x. ( I ` 2 ) ) x. E ) + ( ( ( I ` 1 ) x. ( H ` 2 ) ) x. E ) ) ) + (
+      ( ( ( H ` 2 ) x. ( I ` 2 ) ) x. C ) + ( ( ( I ` 2 ) x. ( H ` 2 ) ) x. C )
+      ) ) + ( ( ( ( ( ( H ` 3 ) x. ( I ` 3 ) ) x. D ) + ( ( ( I ` 3 ) x. ( H `
+      3 ) ) x. D ) ) + ( ( ( ( H ` 2 ) x. ( I ` 3 ) ) x. F ) + ( ( ( I ` 2 ) x.
+      ( H ` 3 ) ) x. F ) ) ) + ( ( ( ( H ` 3 ) x. ( I ` 1 ) ) x. G ) + ( ( ( I
+      ` 3 ) x. ( H ` 1 ) ) x. G ) ) ) ) =/= 0 \/ ( ( ( ( ( ( ( I ` 1 ) x. ( J `
+      1 ) ) x. B ) + ( ( ( J ` 1 ) x. ( I ` 1 ) ) x. B ) ) + ( ( ( ( I ` 1 ) x.
+      ( J ` 2 ) ) x. E ) + ( ( ( J ` 1 ) x. ( I ` 2 ) ) x. E ) ) ) + ( ( ( ( I
+      ` 2 ) x. ( J ` 2 ) ) x. C ) + ( ( ( J ` 2 ) x. ( I ` 2 ) ) x. C ) ) ) + (
+      ( ( ( ( ( I ` 3 ) x. ( J ` 3 ) ) x. D ) + ( ( ( J ` 3 ) x. ( I ` 3 ) ) x.
+      D ) ) + ( ( ( ( I ` 2 ) x. ( J ` 3 ) ) x. F ) + ( ( ( J ` 2 ) x. ( I ` 3
+      ) ) x. F ) ) ) + ( ( ( ( I ` 3 ) x. ( J ` 1 ) ) x. G ) + ( ( ( J ` 3 ) x.
+      ( I ` 1 ) ) x. G ) ) ) ) =/= 0 \/ ( ( ( ( ( ( ( J ` 1 ) x. ( H ` 1 ) ) x.
+      B ) + ( ( ( H ` 1 ) x. ( J ` 1 ) ) x. B ) ) + ( ( ( ( J ` 1 ) x. ( H ` 2
+      ) ) x. E ) + ( ( ( H ` 1 ) x. ( J ` 2 ) ) x. E ) ) ) + ( ( ( ( J ` 2 ) x.
+      ( H ` 2 ) ) x. C ) + ( ( ( H ` 2 ) x. ( J ` 2 ) ) x. C ) ) ) + ( ( ( ( (
+      ( J ` 3 ) x. ( H ` 3 ) ) x. D ) + ( ( ( H ` 3 ) x. ( J ` 3 ) ) x. D ) ) +
+      ( ( ( ( J ` 2 ) x. ( H ` 3 ) ) x. F ) + ( ( ( H ` 2 ) x. ( J ` 3 ) ) x. F
+      ) ) ) + ( ( ( ( J ` 3 ) x. ( H ` 1 ) ) x. G ) + ( ( ( H ` 3 ) x. ( J ` 1
+      ) ) x. G ) ) ) ) =/= 0 ) ) $=
       ( ctripp cfv co cc0 wne c1 cmul caddc c2 c3 wceq wn w3o w3a wcel wtru cfz
       wa cr cmap a1i rr3fv1cld rr3fv2cld rr3fv3cld cmin trippcof3 neeq1i sylibr
       mptru id cramercovnd 3jca adantr simpr mtand 3ianor sylib df-ne 3orbi123i
@@ -901432,24 +901534,24 @@ $)
   $}
 
   ${
-    q6polarcl.1 $e |- X e. ( RR ^m ( 1 ... 3 ) ) $.
-    q6polarcl.2 $e |- Y e. ( RR ^m ( 1 ... 3 ) ) $.
-    q6polarcl.3 $e |- B e. RR $.
-    q6polarcl.4 $e |- C e. RR $.
-    q6polarcl.5 $e |- D e. RR $.
-    q6polarcl.6 $e |- E e. RR $.
-    q6polarcl.7 $e |- F e. RR $.
-    q6polarcl.8 $e |- G e. RR $.
+    quad6polarcl.1 $e |- X e. ( RR ^m ( 1 ... 3 ) ) $.
+    quad6polarcl.2 $e |- Y e. ( RR ^m ( 1 ... 3 ) ) $.
+    quad6polarcl.3 $e |- B e. RR $.
+    quad6polarcl.4 $e |- C e. RR $.
+    quad6polarcl.5 $e |- D e. RR $.
+    quad6polarcl.6 $e |- E e. RR $.
+    quad6polarcl.7 $e |- F e. RR $.
+    quad6polarcl.8 $e |- G e. RR $.
     $( The polar value of a real ternary quadratic form at two real vectors is
        real.  (Contributed by Mingli Yuan, 11-Dec-2026.) $)
-    q6polarcl $p |- ( ( ( ( ( ( ( X ` 1 ) x. ( Y ` 1 ) ) x. B ) + ( ( ( Y ` 1 )
-      x. ( X ` 1 ) ) x. B ) ) + ( ( ( ( X ` 1 ) x. ( Y ` 2 ) ) x. E ) + ( ( ( Y
-      ` 1 ) x. ( X ` 2 ) ) x. E ) ) ) + ( ( ( ( X ` 2 ) x. ( Y ` 2 ) ) x. C ) +
-      ( ( ( Y ` 2 ) x. ( X ` 2 ) ) x. C ) ) ) + ( ( ( ( ( ( X ` 3 ) x. ( Y ` 3
-      ) ) x. D ) + ( ( ( Y ` 3 ) x. ( X ` 3 ) ) x. D ) ) + ( ( ( ( X ` 2 ) x. (
-      Y ` 3 ) ) x. F ) + ( ( ( Y ` 2 ) x. ( X ` 3 ) ) x. F ) ) ) + ( ( ( ( X `
-      3 ) x. ( Y ` 1 ) ) x. G ) + ( ( ( Y ` 3 ) x. ( X ` 1 ) ) x. G ) ) ) ) e.
-      RR $=
+    quad6polarcl $p |- ( ( ( ( ( ( ( X ` 1 ) x. ( Y ` 1 ) ) x. B ) + ( ( ( Y `
+      1 ) x. ( X ` 1 ) ) x. B ) ) + ( ( ( ( X ` 1 ) x. ( Y ` 2 ) ) x. E ) + ( (
+      ( Y ` 1 ) x. ( X ` 2 ) ) x. E ) ) ) + ( ( ( ( X ` 2 ) x. ( Y ` 2 ) ) x. C
+      ) + ( ( ( Y ` 2 ) x. ( X ` 2 ) ) x. C ) ) ) + ( ( ( ( ( ( X ` 3 ) x. ( Y
+      ` 3 ) ) x. D ) + ( ( ( Y ` 3 ) x. ( X ` 3 ) ) x. D ) ) + ( ( ( ( X ` 2 )
+      x. ( Y ` 3 ) ) x. F ) + ( ( ( Y ` 2 ) x. ( X ` 3 ) ) x. F ) ) ) + ( ( ( (
+      X ` 3 ) x. ( Y ` 1 ) ) x. G ) + ( ( ( Y ` 3 ) x. ( X ` 1 ) ) x. G ) ) ) )
+      e. RR $=
       ( cmul co remulcli readdcli c1 cfv caddc c2 c3 cr wcel wtru cfz rr3fv1cld
       cmap a1i mptru rr3fv2cld rr3fv3cld ) UAGUBZUAHUBZQRZAQRZUQUPQRZAQRZUCRZUP
       UDHUBZQRZDQRZUQUDGUBZQRZDQRZUCRZUCRZVFVCQRZBQRZVCVFQRZBQRZUCRZUCRUEGUBZUE
@@ -901463,39 +901565,40 @@ $)
 
   ${
     $d U k $.  $d V k $.  $d W k $.  $d k ph $.
-    q6normbrd.1 $e |- ( ph -> U e. ( RR ^m ( 1 ... 3 ) ) ) $.
-    q6normbrd.2 $e |- ( ph -> V e. ( RR ^m ( 1 ... 3 ) ) ) $.
-    q6normbrd.3 $e |- ( ph -> W e. ( RR ^m ( 1 ... 3 ) ) ) $.
-    q6normbrd.4 $e |- J e. RR $.
-    q6normbrd.5 $e |- K e. RR $.
-    q6normbrd.6 $e |- L e. RR $.
-    q6normbrd.7 $e |- ( ph -> ( ( 0 x. ( ( U ` 1 ) x. ( U ` 1 ) ) ) + ( ( 0 x.
-      ( ( U ` 2 ) x. ( U ` 2 ) ) ) + ( ( 0 x. ( ( U ` 3 ) x. ( U ` 3 ) ) ) + (
-      ( J x. ( ( U ` 1 ) x. ( U ` 2 ) ) ) + ( ( K x. ( ( U ` 2 ) x. ( U ` 3 ) )
-      ) + ( L x. ( ( U ` 3 ) x. ( U ` 1 ) ) ) ) ) ) ) ) = 0 ) $.
-    q6normbrd.8 $e |- ( ph -> ( ( 0 x. ( ( V ` 1 ) x. ( V ` 1 ) ) ) + ( ( 0 x.
-      ( ( V ` 2 ) x. ( V ` 2 ) ) ) + ( ( 0 x. ( ( V ` 3 ) x. ( V ` 3 ) ) ) + (
-      ( J x. ( ( V ` 1 ) x. ( V ` 2 ) ) ) + ( ( K x. ( ( V ` 2 ) x. ( V ` 3 ) )
-      ) + ( L x. ( ( V ` 3 ) x. ( V ` 1 ) ) ) ) ) ) ) ) = 0 ) $.
-    q6normbrd.9 $e |- ( ph -> ( ( 0 x. ( ( W ` 1 ) x. ( W ` 1 ) ) ) + ( ( 0 x.
-      ( ( W ` 2 ) x. ( W ` 2 ) ) ) + ( ( 0 x. ( ( W ` 3 ) x. ( W ` 3 ) ) ) + (
-      ( J x. ( ( W ` 1 ) x. ( W ` 2 ) ) ) + ( ( K x. ( ( W ` 2 ) x. ( W ` 3 ) )
-      ) + ( L x. ( ( W ` 3 ) x. ( W ` 1 ) ) ) ) ) ) ) ) = 0 ) $.
-    q6normbrd.10 $e |- ( ph -> ( J =/= 0 \/ K =/= 0 \/ L =/= 0 ) ) $.
-    $( Normalized bracket identity for three real vectors on a quadratic form
-       having zero diagonal and some nonzero mixed coefficient.  Combine
-       ~ pascalbrlem33 , ~ pascalbrlem34 and ~ pascalbrlem35 .  (Contributed by
-       Mingli Yuan, 11-Dec-2026.) $)
-    q6normbrd $p |- ( ph -> ( ( ( ( ( ( U ` 1 ) x. ( V ` 2 ) ) x. ( ( V ` 2 )
-      x. ( W ` 3 ) ) ) + ( ( ( V ` 3 ) x. ( W ` 2 ) ) x. ( ( U ` 2 ) x. ( V ` 1
-      ) ) ) ) - ( ( ( ( U ` 1 ) x. ( V ` 2 ) ) x. ( ( V ` 3 ) x. ( W ` 2 ) ) )
-      + ( ( ( V ` 2 ) x. ( W ` 3 ) ) x. ( ( U ` 2 ) x. ( V ` 1 ) ) ) ) ) x. ( (
-      ( U ` 1 ) x. ( W ` 3 ) ) - ( ( W ` 1 ) x. ( U ` 3 ) ) ) ) = ( ( ( ( U ` 1
-      ) x. ( V ` 2 ) ) x. ( W ` 3 ) ) x. ( ( ( ( ( ( U ` 1 ) x. ( V ` 2 ) ) x.
-      ( W ` 3 ) ) + ( ( ( U ` 2 ) x. ( V ` 3 ) ) x. ( W ` 1 ) ) ) + ( ( ( U ` 3
-      ) x. ( V ` 1 ) ) x. ( W ` 2 ) ) ) - ( ( ( ( ( U ` 3 ) x. ( V ` 2 ) ) x. (
-      W ` 1 ) ) + ( ( ( U ` 2 ) x. ( V ` 1 ) ) x. ( W ` 3 ) ) ) + ( ( ( U ` 1 )
-      x. ( V ` 3 ) ) x. ( W ` 2 ) ) ) ) ) ) $=
+    pascalbrnormd.1 $e |- ( ph -> U e. ( RR ^m ( 1 ... 3 ) ) ) $.
+    pascalbrnormd.2 $e |- ( ph -> V e. ( RR ^m ( 1 ... 3 ) ) ) $.
+    pascalbrnormd.3 $e |- ( ph -> W e. ( RR ^m ( 1 ... 3 ) ) ) $.
+    pascalbrnormd.4 $e |- J e. RR $.
+    pascalbrnormd.5 $e |- K e. RR $.
+    pascalbrnormd.6 $e |- L e. RR $.
+    pascalbrnormd.7 $e |- ( ph -> ( ( 0 x. ( ( U ` 1 ) x. ( U ` 1 ) ) ) + ( ( 0
+      x. ( ( U ` 2 ) x. ( U ` 2 ) ) ) + ( ( 0 x. ( ( U ` 3 ) x. ( U ` 3 ) ) ) +
+      ( ( J x. ( ( U ` 1 ) x. ( U ` 2 ) ) ) + ( ( K x. ( ( U ` 2 ) x. ( U ` 3 )
+      ) ) + ( L x. ( ( U ` 3 ) x. ( U ` 1 ) ) ) ) ) ) ) ) = 0 ) $.
+    pascalbrnormd.8 $e |- ( ph -> ( ( 0 x. ( ( V ` 1 ) x. ( V ` 1 ) ) ) + ( ( 0
+      x. ( ( V ` 2 ) x. ( V ` 2 ) ) ) + ( ( 0 x. ( ( V ` 3 ) x. ( V ` 3 ) ) ) +
+      ( ( J x. ( ( V ` 1 ) x. ( V ` 2 ) ) ) + ( ( K x. ( ( V ` 2 ) x. ( V ` 3 )
+      ) ) + ( L x. ( ( V ` 3 ) x. ( V ` 1 ) ) ) ) ) ) ) ) = 0 ) $.
+    pascalbrnormd.9 $e |- ( ph -> ( ( 0 x. ( ( W ` 1 ) x. ( W ` 1 ) ) ) + ( ( 0
+      x. ( ( W ` 2 ) x. ( W ` 2 ) ) ) + ( ( 0 x. ( ( W ` 3 ) x. ( W ` 3 ) ) ) +
+      ( ( J x. ( ( W ` 1 ) x. ( W ` 2 ) ) ) + ( ( K x. ( ( W ` 2 ) x. ( W ` 3 )
+      ) ) + ( L x. ( ( W ` 3 ) x. ( W ` 1 ) ) ) ) ) ) ) ) = 0 ) $.
+    pascalbrnormd.10 $e |- ( ph -> ( J =/= 0 \/ K =/= 0 \/ L =/= 0 ) ) $.
+    $( Lemma for ~ pascalbrlem36 .  Normalized bracket identity for three real
+       vectors ` U ` , ` V ` , ` W ` on a conic whose quadratic form has
+       literal zero diagonal coefficients and mixed coefficients ` J ` ,
+       ` K ` , ` L ` , not all zero.  Combine ~ pascalbrlem33 , ~ pascalbrlem34
+       and ~ pascalbrlem35 .  (Contributed by Mingli Yuan, 11-Dec-2026.) $)
+    pascalbrnormd $p |- ( ph -> ( ( ( ( ( ( U ` 1 ) x. ( V ` 2 ) ) x. ( ( V ` 2
+      ) x. ( W ` 3 ) ) ) + ( ( ( V ` 3 ) x. ( W ` 2 ) ) x. ( ( U ` 2 ) x. ( V `
+      1 ) ) ) ) - ( ( ( ( U ` 1 ) x. ( V ` 2 ) ) x. ( ( V ` 3 ) x. ( W ` 2 ) )
+      ) + ( ( ( V ` 2 ) x. ( W ` 3 ) ) x. ( ( U ` 2 ) x. ( V ` 1 ) ) ) ) ) x. (
+      ( ( U ` 1 ) x. ( W ` 3 ) ) - ( ( W ` 1 ) x. ( U ` 3 ) ) ) ) = ( ( ( ( U `
+      1 ) x. ( V ` 2 ) ) x. ( W ` 3 ) ) x. ( ( ( ( ( ( U ` 1 ) x. ( V ` 2 ) )
+      x. ( W ` 3 ) ) + ( ( ( U ` 2 ) x. ( V ` 3 ) ) x. ( W ` 1 ) ) ) + ( ( ( U
+      ` 3 ) x. ( V ` 1 ) ) x. ( W ` 2 ) ) ) - ( ( ( ( ( U ` 3 ) x. ( V ` 2 ) )
+      x. ( W ` 1 ) ) + ( ( ( U ` 2 ) x. ( V ` 1 ) ) x. ( W ` 3 ) ) ) + ( ( ( U
+      ` 1 ) x. ( V ` 3 ) ) x. ( W ` 2 ) ) ) ) ) ) $=
       ( co cmul cc0 vk c1 c3 cfz cv wceq cfv c2 cif cmpt ctripp caddc cmin wtru
       tru cr wcel wa a1d imp rr3fv1cld ex mpi rr3fv2cld rr3fv3cld pascalbrlem33
       a1i 0re 1re recni mulcli mul02i mul01i oveq2i eqtri oveq12i pascalbrlem35
@@ -901596,38 +901699,41 @@ $)
   $}
 
   ${
-    $d A i $.  $d B i $.  $d C i $.  $d A j $.  $d B j $.  $d C j $.  $d i j $.
-    $d A x $.  $d B x $.  $d C x $.  $d U x $.  $d V x $.  $d W x $.  $d k x $.
-    $d ph x $.
-    brframeleftd.1 $e |- A e. ( RR ^m ( 1 ... 3 ) ) $.
-    brframeleftd.2 $e |- B e. ( RR ^m ( 1 ... 3 ) ) $.
-    brframeleftd.3 $e |- C e. ( RR ^m ( 1 ... 3 ) ) $.
-    brframeleftd.4 $e |- ( ph -> U e. ( RR ^m ( 1 ... 3 ) ) ) $.
-    brframeleftd.5 $e |- ( ph -> V e. ( RR ^m ( 1 ... 3 ) ) ) $.
-    brframeleftd.6 $e |- ( ph -> W e. ( RR ^m ( 1 ... 3 ) ) ) $.
-    brframeleftd.7 $e |- ( ph -> ( x e. ( 1 ... 3 ) |-> if ( x = 1 , ( ( ( A `
-      1 ) x. ( U ` 1 ) ) + ( ( ( B ` 1 ) x. ( U ` 2 ) ) + ( ( C ` 1 ) x. ( U `
-      3 ) ) ) ) , if ( x = 2 , ( ( ( A ` 2 ) x. ( U ` 1 ) ) + ( ( ( B ` 2 ) x.
-      ( U ` 2 ) ) + ( ( C ` 2 ) x. ( U ` 3 ) ) ) ) , ( ( ( A ` 3 ) x. ( U ` 1 )
-      ) + ( ( ( B ` 3 ) x. ( U ` 2 ) ) + ( ( C ` 3 ) x. ( U ` 3 ) ) ) ) ) ) ) =
-      X ) $.
-    brframeleftd.8 $e |- ( ph -> ( x e. ( 1 ... 3 ) |-> if ( x = 1 , ( ( ( A `
-      1 ) x. ( V ` 1 ) ) + ( ( ( B ` 1 ) x. ( V ` 2 ) ) + ( ( C ` 1 ) x. ( V `
-      3 ) ) ) ) , if ( x = 2 , ( ( ( A ` 2 ) x. ( V ` 1 ) ) + ( ( ( B ` 2 ) x.
-      ( V ` 2 ) ) + ( ( C ` 2 ) x. ( V ` 3 ) ) ) ) , ( ( ( A ` 3 ) x. ( V ` 1 )
-      ) + ( ( ( B ` 3 ) x. ( V ` 2 ) ) + ( ( C ` 3 ) x. ( V ` 3 ) ) ) ) ) ) ) =
-      Y ) $.
-    brframeleftd.9 $e |- ( ph -> ( x e. ( 1 ... 3 ) |-> if ( x = 1 , ( ( ( A `
-      1 ) x. ( W ` 1 ) ) + ( ( ( B ` 1 ) x. ( W ` 2 ) ) + ( ( C ` 1 ) x. ( W `
-      3 ) ) ) ) , if ( x = 2 , ( ( ( A ` 2 ) x. ( W ` 1 ) ) + ( ( ( B ` 2 ) x.
-      ( W ` 2 ) ) + ( ( C ` 2 ) x. ( W ` 3 ) ) ) ) , ( ( ( A ` 3 ) x. ( W ` 1 )
-      ) + ( ( ( B ` 3 ) x. ( W ` 2 ) ) + ( ( C ` 3 ) x. ( W ` 3 ) ) ) ) ) ) ) =
-      Z ) $.
-    $( Three two by two minors give the bracket product of a six-vector
-       configuration in a specified frame.  The fourth power of the determinant
-       is retained.  (Contributed by Mingli Yuan, 11-Dec-2026.) $)
-    brframeleftd $p |- ( ph -> ( ( ( ( B ( tripp ` A ) C ) x. ( Y ( tripp ` X )
-      C ) ) x. ( Z ( tripp ` Y ) A ) ) x. ( X ( tripp ` Z ) B ) ) = ( ( ( B (
+    $d A i j $.  $d A x $.  $d B i j $.  $d B x $.  $d C i j $.  $d C x $.
+    $d U x $.  $d V x $.  $d W x $.  $d k x $.  $d ph x $.
+    pascalbrfrlhsd.1 $e |- A e. ( RR ^m ( 1 ... 3 ) ) $.
+    pascalbrfrlhsd.2 $e |- B e. ( RR ^m ( 1 ... 3 ) ) $.
+    pascalbrfrlhsd.3 $e |- C e. ( RR ^m ( 1 ... 3 ) ) $.
+    pascalbrfrlhsd.4 $e |- ( ph -> U e. ( RR ^m ( 1 ... 3 ) ) ) $.
+    pascalbrfrlhsd.5 $e |- ( ph -> V e. ( RR ^m ( 1 ... 3 ) ) ) $.
+    pascalbrfrlhsd.6 $e |- ( ph -> W e. ( RR ^m ( 1 ... 3 ) ) ) $.
+    pascalbrfrlhsd.7 $e |- ( ph -> ( x e. ( 1 ... 3 ) |-> if ( x = 1 , ( ( ( A
+      ` 1 ) x. ( U ` 1 ) ) + ( ( ( B ` 1 ) x. ( U ` 2 ) ) + ( ( C ` 1 ) x. ( U
+      ` 3 ) ) ) ) , if ( x = 2 , ( ( ( A ` 2 ) x. ( U ` 1 ) ) + ( ( ( B ` 2 )
+      x. ( U ` 2 ) ) + ( ( C ` 2 ) x. ( U ` 3 ) ) ) ) , ( ( ( A ` 3 ) x. ( U `
+      1 ) ) + ( ( ( B ` 3 ) x. ( U ` 2 ) ) + ( ( C ` 3 ) x. ( U ` 3 ) ) ) ) ) )
+      ) = X ) $.
+    pascalbrfrlhsd.8 $e |- ( ph -> ( x e. ( 1 ... 3 ) |-> if ( x = 1 , ( ( ( A
+      ` 1 ) x. ( V ` 1 ) ) + ( ( ( B ` 1 ) x. ( V ` 2 ) ) + ( ( C ` 1 ) x. ( V
+      ` 3 ) ) ) ) , if ( x = 2 , ( ( ( A ` 2 ) x. ( V ` 1 ) ) + ( ( ( B ` 2 )
+      x. ( V ` 2 ) ) + ( ( C ` 2 ) x. ( V ` 3 ) ) ) ) , ( ( ( A ` 3 ) x. ( V `
+      1 ) ) + ( ( ( B ` 3 ) x. ( V ` 2 ) ) + ( ( C ` 3 ) x. ( V ` 3 ) ) ) ) ) )
+      ) = Y ) $.
+    pascalbrfrlhsd.9 $e |- ( ph -> ( x e. ( 1 ... 3 ) |-> if ( x = 1 , ( ( ( A
+      ` 1 ) x. ( W ` 1 ) ) + ( ( ( B ` 1 ) x. ( W ` 2 ) ) + ( ( C ` 1 ) x. ( W
+      ` 3 ) ) ) ) , if ( x = 2 , ( ( ( A ` 2 ) x. ( W ` 1 ) ) + ( ( ( B ` 2 )
+      x. ( W ` 2 ) ) + ( ( C ` 2 ) x. ( W ` 3 ) ) ) ) , ( ( ( A ` 3 ) x. ( W `
+      1 ) ) + ( ( ( B ` 3 ) x. ( W ` 2 ) ) + ( ( C ` 3 ) x. ( W ` 3 ) ) ) ) ) )
+      ) = Z ) $.
+    $( Lemma for ~ pascalbrlem36 .  Left side of the bracket identity for the
+       six vectors ` A ` , ` B ` , ` C ` , ` X ` , ` Y ` , ` Z ` , where
+       ` X ` , ` Y ` , ` Z ` are the images of ` U ` , ` V ` , ` W ` under the
+       linear map with columns ` A ` , ` B ` , ` C ` : the fourth power of the
+       determinant times an expression in two by two minors of the coordinates.
+       No invertibility assumption.  (Contributed by Mingli Yuan,
+       11-Dec-2026.) $)
+    pascalbrfrlhsd $p |- ( ph -> ( ( ( ( B ( tripp ` A ) C ) x. ( Y ( tripp ` X
+      ) C ) ) x. ( Z ( tripp ` Y ) A ) ) x. ( X ( tripp ` Z ) B ) ) = ( ( ( B (
       tripp ` A ) C ) x. ( ( B ( tripp ` A ) C ) x. ( ( B ( tripp ` A ) C ) x.
       ( B ( tripp ` A ) C ) ) ) ) x. ( ( ( ( ( ( U ` 1 ) x. ( V ` 2 ) ) x. ( (
       V ` 2 ) x. ( W ` 3 ) ) ) + ( ( ( V ` 3 ) x. ( W ` 2 ) ) x. ( ( U ` 2 ) x.
@@ -901687,37 +901793,37 @@ $)
   $}
 
   ${
-    $d A i $.  $d B i $.  $d C i $.  $d A j $.  $d B j $.  $d C j $.  $d i j $.
-    $d A x $.  $d B x $.  $d C x $.  $d U x $.  $d V x $.  $d W x $.  $d k x $.
-    $d ph x $.
-    brframerightd.1 $e |- A e. ( RR ^m ( 1 ... 3 ) ) $.
-    brframerightd.2 $e |- B e. ( RR ^m ( 1 ... 3 ) ) $.
-    brframerightd.3 $e |- C e. ( RR ^m ( 1 ... 3 ) ) $.
-    brframerightd.4 $e |- ( ph -> U e. ( RR ^m ( 1 ... 3 ) ) ) $.
-    brframerightd.5 $e |- ( ph -> V e. ( RR ^m ( 1 ... 3 ) ) ) $.
-    brframerightd.6 $e |- ( ph -> W e. ( RR ^m ( 1 ... 3 ) ) ) $.
-    brframerightd.7 $e |- ( ph -> ( x e. ( 1 ... 3 ) |-> if ( x = 1 , ( ( ( A `
-      1 ) x. ( U ` 1 ) ) + ( ( ( B ` 1 ) x. ( U ` 2 ) ) + ( ( C ` 1 ) x. ( U `
-      3 ) ) ) ) , if ( x = 2 , ( ( ( A ` 2 ) x. ( U ` 1 ) ) + ( ( ( B ` 2 ) x.
-      ( U ` 2 ) ) + ( ( C ` 2 ) x. ( U ` 3 ) ) ) ) , ( ( ( A ` 3 ) x. ( U ` 1 )
-      ) + ( ( ( B ` 3 ) x. ( U ` 2 ) ) + ( ( C ` 3 ) x. ( U ` 3 ) ) ) ) ) ) ) =
-      X ) $.
-    brframerightd.8 $e |- ( ph -> ( x e. ( 1 ... 3 ) |-> if ( x = 1 , ( ( ( A `
-      1 ) x. ( V ` 1 ) ) + ( ( ( B ` 1 ) x. ( V ` 2 ) ) + ( ( C ` 1 ) x. ( V `
-      3 ) ) ) ) , if ( x = 2 , ( ( ( A ` 2 ) x. ( V ` 1 ) ) + ( ( ( B ` 2 ) x.
-      ( V ` 2 ) ) + ( ( C ` 2 ) x. ( V ` 3 ) ) ) ) , ( ( ( A ` 3 ) x. ( V ` 1 )
-      ) + ( ( ( B ` 3 ) x. ( V ` 2 ) ) + ( ( C ` 3 ) x. ( V ` 3 ) ) ) ) ) ) ) =
-      Y ) $.
-    brframerightd.9 $e |- ( ph -> ( x e. ( 1 ... 3 ) |-> if ( x = 1 , ( ( ( A `
-      1 ) x. ( W ` 1 ) ) + ( ( ( B ` 1 ) x. ( W ` 2 ) ) + ( ( C ` 1 ) x. ( W `
-      3 ) ) ) ) , if ( x = 2 , ( ( ( A ` 2 ) x. ( W ` 1 ) ) + ( ( ( B ` 2 ) x.
-      ( W ` 2 ) ) + ( ( C ` 2 ) x. ( W ` 3 ) ) ) ) , ( ( ( A ` 3 ) x. ( W ` 1 )
-      ) + ( ( ( B ` 3 ) x. ( W ` 2 ) ) + ( ( C ` 3 ) x. ( W ` 3 ) ) ) ) ) ) ) =
-      Z ) $.
-    $( A determinant and three coordinates give the bracket product of a
-       six-vector configuration in a specified frame.  The fourth power of the
-       determinant is retained.  (Contributed by Mingli Yuan, 11-Dec-2026.) $)
-    brframerightd $p |- ( ph -> ( ( ( B ( tripp ` A ) C ) x. ( ( B ( tripp ` A
+    $d A i j $.  $d A x $.  $d B i j $.  $d B x $.  $d C i j $.  $d C x $.
+    $d U x $.  $d V x $.  $d W x $.  $d k x $.  $d ph x $.
+    pascalbrfrrhsd.1 $e |- A e. ( RR ^m ( 1 ... 3 ) ) $.
+    pascalbrfrrhsd.2 $e |- B e. ( RR ^m ( 1 ... 3 ) ) $.
+    pascalbrfrrhsd.3 $e |- C e. ( RR ^m ( 1 ... 3 ) ) $.
+    pascalbrfrrhsd.4 $e |- ( ph -> U e. ( RR ^m ( 1 ... 3 ) ) ) $.
+    pascalbrfrrhsd.5 $e |- ( ph -> V e. ( RR ^m ( 1 ... 3 ) ) ) $.
+    pascalbrfrrhsd.6 $e |- ( ph -> W e. ( RR ^m ( 1 ... 3 ) ) ) $.
+    pascalbrfrrhsd.7 $e |- ( ph -> ( x e. ( 1 ... 3 ) |-> if ( x = 1 , ( ( ( A
+      ` 1 ) x. ( U ` 1 ) ) + ( ( ( B ` 1 ) x. ( U ` 2 ) ) + ( ( C ` 1 ) x. ( U
+      ` 3 ) ) ) ) , if ( x = 2 , ( ( ( A ` 2 ) x. ( U ` 1 ) ) + ( ( ( B ` 2 )
+      x. ( U ` 2 ) ) + ( ( C ` 2 ) x. ( U ` 3 ) ) ) ) , ( ( ( A ` 3 ) x. ( U `
+      1 ) ) + ( ( ( B ` 3 ) x. ( U ` 2 ) ) + ( ( C ` 3 ) x. ( U ` 3 ) ) ) ) ) )
+      ) = X ) $.
+    pascalbrfrrhsd.8 $e |- ( ph -> ( x e. ( 1 ... 3 ) |-> if ( x = 1 , ( ( ( A
+      ` 1 ) x. ( V ` 1 ) ) + ( ( ( B ` 1 ) x. ( V ` 2 ) ) + ( ( C ` 1 ) x. ( V
+      ` 3 ) ) ) ) , if ( x = 2 , ( ( ( A ` 2 ) x. ( V ` 1 ) ) + ( ( ( B ` 2 )
+      x. ( V ` 2 ) ) + ( ( C ` 2 ) x. ( V ` 3 ) ) ) ) , ( ( ( A ` 3 ) x. ( V `
+      1 ) ) + ( ( ( B ` 3 ) x. ( V ` 2 ) ) + ( ( C ` 3 ) x. ( V ` 3 ) ) ) ) ) )
+      ) = Y ) $.
+    pascalbrfrrhsd.9 $e |- ( ph -> ( x e. ( 1 ... 3 ) |-> if ( x = 1 , ( ( ( A
+      ` 1 ) x. ( W ` 1 ) ) + ( ( ( B ` 1 ) x. ( W ` 2 ) ) + ( ( C ` 1 ) x. ( W
+      ` 3 ) ) ) ) , if ( x = 2 , ( ( ( A ` 2 ) x. ( W ` 1 ) ) + ( ( ( B ` 2 )
+      x. ( W ` 2 ) ) + ( ( C ` 2 ) x. ( W ` 3 ) ) ) ) , ( ( ( A ` 3 ) x. ( W `
+      1 ) ) + ( ( ( B ` 3 ) x. ( W ` 2 ) ) + ( ( C ` 3 ) x. ( W ` 3 ) ) ) ) ) )
+      ) = Z ) $.
+    $( Lemma for ~ pascalbrlem36 .  Right side of the bracket identity for the
+       configuration of ~ pascalbrfrlhsd : the fourth power of the determinant
+       times an expression in a determinant and three coordinates.  No
+       invertibility assumption.  (Contributed by Mingli Yuan, 11-Dec-2026.) $)
+    pascalbrfrrhsd $p |- ( ph -> ( ( ( B ( tripp ` A ) C ) x. ( ( B ( tripp ` A
       ) C ) x. ( ( B ( tripp ` A ) C ) x. ( B ( tripp ` A ) C ) ) ) ) x. ( ( (
       ( U ` 1 ) x. ( V ` 2 ) ) x. ( W ` 3 ) ) x. ( ( ( ( ( ( U ` 1 ) x. ( V ` 2
       ) ) x. ( W ` 3 ) ) + ( ( ( U ` 2 ) x. ( V ` 3 ) ) x. ( W ` 1 ) ) ) + ( (
@@ -901791,114 +901897,100 @@ $)
 
   ${
     $d H x $.  $d I x $.  $d J x $.  $d U x $.  $d V x $.  $d W x $.
-    q6framebr.1 $e |- H e. ( RR ^m ( 1 ... 3 ) ) $.
-    q6framebr.2 $e |- I e. ( RR ^m ( 1 ... 3 ) ) $.
-    q6framebr.3 $e |- J e. ( RR ^m ( 1 ... 3 ) ) $.
-    q6framebr.4 $e |- ( ( I ( tripp ` H ) J ) =/= 0 -> U e. ( RR ^m ( 1 ... 3 )
-      ) ) $.
-    q6framebr.5 $e |- ( ( I ( tripp ` H ) J ) =/= 0 -> V e. ( RR ^m ( 1 ... 3 )
-      ) ) $.
-    q6framebr.6 $e |- ( ( I ( tripp ` H ) J ) =/= 0 -> W e. ( RR ^m ( 1 ... 3 )
-      ) ) $.
-    q6framebr.7 $e |- ( ( I ( tripp ` H ) J ) =/= 0 -> ( x e. ( 1 ... 3 ) |->
-      if ( x = 1 , ( ( ( H ` 1 ) x. ( U ` 1 ) ) + ( ( ( I ` 1 ) x. ( U ` 2 ) )
-      + ( ( J ` 1 ) x. ( U ` 3 ) ) ) ) , if ( x = 2 , ( ( ( H ` 2 ) x. ( U ` 1
-      ) ) + ( ( ( I ` 2 ) x. ( U ` 2 ) ) + ( ( J ` 2 ) x. ( U ` 3 ) ) ) ) , ( (
-      ( H ` 3 ) x. ( U ` 1 ) ) + ( ( ( I ` 3 ) x. ( U ` 2 ) ) + ( ( J ` 3 ) x.
-      ( U ` 3 ) ) ) ) ) ) ) = X ) $.
-    q6framebr.8 $e |- ( ( I ( tripp ` H ) J ) =/= 0 -> ( x e. ( 1 ... 3 ) |->
-      if ( x = 1 , ( ( ( H ` 1 ) x. ( V ` 1 ) ) + ( ( ( I ` 1 ) x. ( V ` 2 ) )
-      + ( ( J ` 1 ) x. ( V ` 3 ) ) ) ) , if ( x = 2 , ( ( ( H ` 2 ) x. ( V ` 1
-      ) ) + ( ( ( I ` 2 ) x. ( V ` 2 ) ) + ( ( J ` 2 ) x. ( V ` 3 ) ) ) ) , ( (
-      ( H ` 3 ) x. ( V ` 1 ) ) + ( ( ( I ` 3 ) x. ( V ` 2 ) ) + ( ( J ` 3 ) x.
-      ( V ` 3 ) ) ) ) ) ) ) = Y ) $.
-    q6framebr.9 $e |- ( ( I ( tripp ` H ) J ) =/= 0 -> ( x e. ( 1 ... 3 ) |->
-      if ( x = 1 , ( ( ( H ` 1 ) x. ( W ` 1 ) ) + ( ( ( I ` 1 ) x. ( W ` 2 ) )
-      + ( ( J ` 1 ) x. ( W ` 3 ) ) ) ) , if ( x = 2 , ( ( ( H ` 2 ) x. ( W ` 1
-      ) ) + ( ( ( I ` 2 ) x. ( W ` 2 ) ) + ( ( J ` 2 ) x. ( W ` 3 ) ) ) ) , ( (
-      ( H ` 3 ) x. ( W ` 1 ) ) + ( ( ( I ` 3 ) x. ( W ` 2 ) ) + ( ( J ` 3 ) x.
-      ( W ` 3 ) ) ) ) ) ) ) = Z ) $.
-    q6framebr.10 $e |- B e. RR $.
-    q6framebr.11 $e |- C e. RR $.
-    q6framebr.12 $e |- D e. RR $.
-    q6framebr.13 $e |- E e. RR $.
-    q6framebr.14 $e |- F e. RR $.
-    q6framebr.15 $e |- G e. RR $.
-    q6framebr.16 $e |- ( ( ( ( ( ( H ` 1 ) x. ( H ` 1 ) ) x. B ) + ( ( ( H ` 1
-      ) x. ( H ` 2 ) ) x. E ) ) + ( ( ( H ` 2 ) x. ( H ` 2 ) ) x. C ) ) + ( ( (
-      ( ( H ` 3 ) x. ( H ` 3 ) ) x. D ) + ( ( ( H ` 2 ) x. ( H ` 3 ) ) x. F ) )
-      + ( ( ( H ` 3 ) x. ( H ` 1 ) ) x. G ) ) ) = 0 $.
-    q6framebr.17 $e |- ( ( ( ( ( ( I ` 1 ) x. ( I ` 1 ) ) x. B ) + ( ( ( I ` 1
-      ) x. ( I ` 2 ) ) x. E ) ) + ( ( ( I ` 2 ) x. ( I ` 2 ) ) x. C ) ) + ( ( (
-      ( ( I ` 3 ) x. ( I ` 3 ) ) x. D ) + ( ( ( I ` 2 ) x. ( I ` 3 ) ) x. F ) )
-      + ( ( ( I ` 3 ) x. ( I ` 1 ) ) x. G ) ) ) = 0 $.
-    q6framebr.18 $e |- ( ( ( ( ( ( J ` 1 ) x. ( J ` 1 ) ) x. B ) + ( ( ( J ` 1
-      ) x. ( J ` 2 ) ) x. E ) ) + ( ( ( J ` 2 ) x. ( J ` 2 ) ) x. C ) ) + ( ( (
-      ( ( J ` 3 ) x. ( J ` 3 ) ) x. D ) + ( ( ( J ` 2 ) x. ( J ` 3 ) ) x. F ) )
-      + ( ( ( J ` 3 ) x. ( J ` 1 ) ) x. G ) ) ) = 0 $.
-    q6framebr.19 $e |- ( ( ( ( ( ( X ` 1 ) x. ( X ` 1 ) ) x. B ) + ( ( ( X ` 1
-      ) x. ( X ` 2 ) ) x. E ) ) + ( ( ( X ` 2 ) x. ( X ` 2 ) ) x. C ) ) + ( ( (
-      ( ( X ` 3 ) x. ( X ` 3 ) ) x. D ) + ( ( ( X ` 2 ) x. ( X ` 3 ) ) x. F ) )
-      + ( ( ( X ` 3 ) x. ( X ` 1 ) ) x. G ) ) ) = 0 $.
-    q6framebr.20 $e |- ( ( ( ( ( ( Y ` 1 ) x. ( Y ` 1 ) ) x. B ) + ( ( ( Y ` 1
-      ) x. ( Y ` 2 ) ) x. E ) ) + ( ( ( Y ` 2 ) x. ( Y ` 2 ) ) x. C ) ) + ( ( (
-      ( ( Y ` 3 ) x. ( Y ` 3 ) ) x. D ) + ( ( ( Y ` 2 ) x. ( Y ` 3 ) ) x. F ) )
-      + ( ( ( Y ` 3 ) x. ( Y ` 1 ) ) x. G ) ) ) = 0 $.
-    q6framebr.21 $e |- ( ( ( ( ( ( Z ` 1 ) x. ( Z ` 1 ) ) x. B ) + ( ( ( Z ` 1
-      ) x. ( Z ` 2 ) ) x. E ) ) + ( ( ( Z ` 2 ) x. ( Z ` 2 ) ) x. C ) ) + ( ( (
-      ( ( Z ` 3 ) x. ( Z ` 3 ) ) x. D ) + ( ( ( Z ` 2 ) x. ( Z ` 3 ) ) x. F ) )
-      + ( ( ( Z ` 3 ) x. ( Z ` 1 ) ) x. G ) ) ) = 0 $.
-    q6framebr.22 $e |- -. ( B = 0 /\ ( C = 0 /\ ( D = 0 /\ ( E = 0 /\ ( F = 0
-      /\ G = 0 ) ) ) ) ) $.
-    $( The normalized identity for a conic through three frame vectors and
-       three points with specified coordinates.  Separate the pullback of each
-       incidence from the pure coordinate identity.  (Contributed by Mingli
-       Yuan, 11-Dec-2026.) $)
-    q6framebr $p |- ( ( I ( tripp ` H ) J ) =/= 0 -> ( ( ( ( ( ( U ` 1 ) x. ( V
-      ` 2 ) ) x. ( ( V ` 2 ) x. ( W ` 3 ) ) ) + ( ( ( V ` 3 ) x. ( W ` 2 ) ) x.
-      ( ( U ` 2 ) x. ( V ` 1 ) ) ) ) - ( ( ( ( U ` 1 ) x. ( V ` 2 ) ) x. ( ( V
-      ` 3 ) x. ( W ` 2 ) ) ) + ( ( ( V ` 2 ) x. ( W ` 3 ) ) x. ( ( U ` 2 ) x. (
-      V ` 1 ) ) ) ) ) x. ( ( ( U ` 1 ) x. ( W ` 3 ) ) - ( ( W ` 1 ) x. ( U ` 3
-      ) ) ) ) = ( ( ( ( U ` 1 ) x. ( V ` 2 ) ) x. ( W ` 3 ) ) x. ( ( ( ( ( ( U
-      ` 1 ) x. ( V ` 2 ) ) x. ( W ` 3 ) ) + ( ( ( U ` 2 ) x. ( V ` 3 ) ) x. ( W
-      ` 1 ) ) ) + ( ( ( U ` 3 ) x. ( V ` 1 ) ) x. ( W ` 2 ) ) ) - ( ( ( ( ( U `
-      3 ) x. ( V ` 2 ) ) x. ( W ` 1 ) ) + ( ( ( U ` 2 ) x. ( V ` 1 ) ) x. ( W `
-      3 ) ) ) + ( ( ( U ` 1 ) x. ( V ` 3 ) ) x. ( W ` 2 ) ) ) ) ) ) $=
-      ( ctripp cfv co cc0 wne c1 cmul caddc c2 c3 q6polarcl wceq oveq1d oveq12d
-      a1i q6pull3d eqtr3d q6mixedne q6normbrd ) JKIUSUTVAVBVCZEVDIUTZVDJUTZVEVA
-      BVEVAVTVSVEVABVEVAVFVAVSVGJUTZVEVAFVEVAVTVGIUTZVEVAFVEVAVFVAVFVAWBWAVEVAC
-      VEVAWAWBVEVACVEVAVFVAVFVAVHIUTZVHJUTZVEVADVEVAWDWCVEVADVEVAVFVAWBWDVEVAGV
-      EVAWAWCVEVAGVEVAVFVAVFVAWCVTVEVAHVEVAWDVSVEVAHVEVAVFVAVFVAVFVAZVTVDKUTZVE
-      VABVEVAWFVTVEVABVEVAVFVAVTVGKUTZVEVAFVEVAWFWAVEVAFVEVAVFVAVFVAWAWGVEVACVE
-      VAWGWAVEVACVEVAVFVAVFVAWDVHKUTZVEVADVEVAWHWDVEVADVEVAVFVAWAWHVEVAGVEVAWGW
-      DVEVAGVEVAVFVAVFVAWDWFVEVAHVEVAWHVTVEVAHVEVAVFVAVFVAVFVAZWFVSVEVABVEVAVSW
-      FVEVABVEVAVFVAWFWBVEVAFVEVAVSWGVEVAFVEVAVFVAVFVAWGWBVEVACVEVAWBWGVEVACVEV
-      AVFVAVFVAWHWCVEVADVEVAWCWHVEVADVEVAVFVAWGWCVEVAGVEVAWBWHVEVAGVEVAVFVAVFVA
-      WHVSVEVAHVEVAWCWFVEVAHVEVAVFVAVFVAVFVAZLMTUAUBBCDFGHIJQRUFUGUHUIUJUKVIBCD
-      FGHJKRSUFUGUHUIUJUKVIBCDFGHKISQUFUGUHUIUJUKVIVRVSVSVEVABVEVAVSWBVEVAFVEVA
-      VFVAWBWBVEVACVEVAVFVAWCWCVEVADVEVAWBWCVEVAGVEVAVFVAWCVSVEVAHVEVAVFVAVFVAZ
-      VDEUTZWLVEVAZVEVAZVTVTVEVABVEVAVTWAVEVAFVEVAVFVAWAWAVEVACVEVAVFVAWDWDVEVA
-      DVEVAWAWDVEVAGVEVAVFVAWDVTVEVAHVEVAVFVAVFVAZVGEUTZWPVEVAZVEVAZWFWFVEVABVE
-      VAWFWGVEVAFVEVAVFVAWGWGVEVACVEVAVFVAWHWHVEVADVEVAWGWHVEVAGVEVAVFVAWHWFVEV
-      AHVEVAVFVAVFVAZVHEUTZWTVEVAZVEVAZWEWLWPVEVAVEVAWIWPWTVEVAVEVAWJWTWLVEVAVE
-      VAVFVAVFVAZVFVAZVFVAZVFVAVBWMVEVAZVBWQVEVAZVBXAVEVAZXCVFVAZVFVAZVFVAVBVRW
-      NXFXEXJVFVRWKVBWMVEWKVBVJVRULVMZVKVRWRXGXDXIVFVRWOVBWQVEWOVBVJVRUMVMZVKVR
-      XBXHXCVFVRWSVBXAVEWSVBVJVRUNVMZVKVKVLVLVRABCDNEFGHIJKQRSUFUGUHUIUJUKTUCUO
-      VNVOVRWKVDLUTZXNVEVAZVEVAZWOVGLUTZXQVEVAZVEVAZWSVHLUTZXTVEVAZVEVAZWEXNXQV
-      EVAVEVAWIXQXTVEVAVEVAWJXTXNVEVAVEVAVFVAVFVAZVFVAZVFVAZVFVAVBXOVEVAZVBXRVE
-      VAZVBYAVEVAZYCVFVAZVFVAZVFVAVBVRXPYFYEYJVFVRWKVBXOVEXKVKVRXSYGYDYIVFVRWOV
-      BXRVEXLVKVRYBYHYCVFVRWSVBYAVEXMVKVKVLVLVRABCDOLFGHIJKQRSUFUGUHUIUJUKUAUDU
-      PVNVOVRWKVDMUTZYKVEVAZVEVAZWOVGMUTZYNVEVAZVEVAZWSVHMUTZYQVEVAZVEVAZWEYKYN
-      VEVAVEVAWIYNYQVEVAVEVAWJYQYKVEVAVEVAVFVAVFVAZVFVAZVFVAZVFVAVBYLVEVAZVBYOV
-      EVAZVBYRVEVAZYTVFVAZVFVAZVFVAVBVRYMUUCUUBUUGVFVRWKVBYLVEXKVKVRYPUUDUUAUUF
-      VFVRWOVBYOVEXLVKVRYSUUEYTVFVRWSVBYRVEXMVKVKVLVLVRABCDPMFGHIJKQRSUFUGUHUIU
-      JUKUBUEUQVNVOBCDFGHIJKQRSUFUGUHUIUJUKULUMUNURVPVQ $.
+    pascalbrfrnorm.1 $e |- H e. ( RR ^m ( 1 ... 3 ) ) $.
+    pascalbrfrnorm.2 $e |- I e. ( RR ^m ( 1 ... 3 ) ) $.
+    pascalbrfrnorm.3 $e |- J e. ( RR ^m ( 1 ... 3 ) ) $.
+    pascalbrfrnorm.4 $e |- ( ( I ( tripp ` H ) J ) =/= 0 -> U e. ( RR ^m ( 1
+      ... 3 ) ) ) $.
+    pascalbrfrnorm.5 $e |- ( ( I ( tripp ` H ) J ) =/= 0 -> V e. ( RR ^m ( 1
+      ... 3 ) ) ) $.
+    pascalbrfrnorm.6 $e |- ( ( I ( tripp ` H ) J ) =/= 0 -> W e. ( RR ^m ( 1
+      ... 3 ) ) ) $.
+    pascalbrfrnorm.7 $e |- ( ( I ( tripp ` H ) J ) =/= 0 -> ( x e. ( 1 ... 3 )
+      |-> if ( x = 1 , ( ( ( H ` 1 ) x. ( U ` 1 ) ) + ( ( ( I ` 1 ) x. ( U ` 2
+      ) ) + ( ( J ` 1 ) x. ( U ` 3 ) ) ) ) , if ( x = 2 , ( ( ( H ` 2 ) x. ( U
+      ` 1 ) ) + ( ( ( I ` 2 ) x. ( U ` 2 ) ) + ( ( J ` 2 ) x. ( U ` 3 ) ) ) ) ,
+      ( ( ( H ` 3 ) x. ( U ` 1 ) ) + ( ( ( I ` 3 ) x. ( U ` 2 ) ) + ( ( J ` 3 )
+      x. ( U ` 3 ) ) ) ) ) ) ) = X ) $.
+    pascalbrfrnorm.8 $e |- ( ( I ( tripp ` H ) J ) =/= 0 -> ( x e. ( 1 ... 3 )
+      |-> if ( x = 1 , ( ( ( H ` 1 ) x. ( V ` 1 ) ) + ( ( ( I ` 1 ) x. ( V ` 2
+      ) ) + ( ( J ` 1 ) x. ( V ` 3 ) ) ) ) , if ( x = 2 , ( ( ( H ` 2 ) x. ( V
+      ` 1 ) ) + ( ( ( I ` 2 ) x. ( V ` 2 ) ) + ( ( J ` 2 ) x. ( V ` 3 ) ) ) ) ,
+      ( ( ( H ` 3 ) x. ( V ` 1 ) ) + ( ( ( I ` 3 ) x. ( V ` 2 ) ) + ( ( J ` 3 )
+      x. ( V ` 3 ) ) ) ) ) ) ) = Y ) $.
+    pascalbrfrnorm.9 $e |- ( ( I ( tripp ` H ) J ) =/= 0 -> ( x e. ( 1 ... 3 )
+      |-> if ( x = 1 , ( ( ( H ` 1 ) x. ( W ` 1 ) ) + ( ( ( I ` 1 ) x. ( W ` 2
+      ) ) + ( ( J ` 1 ) x. ( W ` 3 ) ) ) ) , if ( x = 2 , ( ( ( H ` 2 ) x. ( W
+      ` 1 ) ) + ( ( ( I ` 2 ) x. ( W ` 2 ) ) + ( ( J ` 2 ) x. ( W ` 3 ) ) ) ) ,
+      ( ( ( H ` 3 ) x. ( W ` 1 ) ) + ( ( ( I ` 3 ) x. ( W ` 2 ) ) + ( ( J ` 3 )
+      x. ( W ` 3 ) ) ) ) ) ) ) = Z ) $.
+    pascalbrfrnorm.10 $e |- B e. RR $.
+    pascalbrfrnorm.11 $e |- C e. RR $.
+    pascalbrfrnorm.12 $e |- D e. RR $.
+    pascalbrfrnorm.13 $e |- E e. RR $.
+    pascalbrfrnorm.14 $e |- F e. RR $.
+    pascalbrfrnorm.15 $e |- G e. RR $.
+    pascalbrfrnorm.16 $e |- ( ( ( ( ( ( H ` 1 ) x. ( H ` 1 ) ) x. B ) + ( ( ( H
+      ` 1 ) x. ( H ` 2 ) ) x. E ) ) + ( ( ( H ` 2 ) x. ( H ` 2 ) ) x. C ) ) + (
+      ( ( ( ( H ` 3 ) x. ( H ` 3 ) ) x. D ) + ( ( ( H ` 2 ) x. ( H ` 3 ) ) x. F
+      ) ) + ( ( ( H ` 3 ) x. ( H ` 1 ) ) x. G ) ) ) = 0 $.
+    pascalbrfrnorm.17 $e |- ( ( ( ( ( ( I ` 1 ) x. ( I ` 1 ) ) x. B ) + ( ( ( I
+      ` 1 ) x. ( I ` 2 ) ) x. E ) ) + ( ( ( I ` 2 ) x. ( I ` 2 ) ) x. C ) ) + (
+      ( ( ( ( I ` 3 ) x. ( I ` 3 ) ) x. D ) + ( ( ( I ` 2 ) x. ( I ` 3 ) ) x. F
+      ) ) + ( ( ( I ` 3 ) x. ( I ` 1 ) ) x. G ) ) ) = 0 $.
+    pascalbrfrnorm.18 $e |- ( ( ( ( ( ( J ` 1 ) x. ( J ` 1 ) ) x. B ) + ( ( ( J
+      ` 1 ) x. ( J ` 2 ) ) x. E ) ) + ( ( ( J ` 2 ) x. ( J ` 2 ) ) x. C ) ) + (
+      ( ( ( ( J ` 3 ) x. ( J ` 3 ) ) x. D ) + ( ( ( J ` 2 ) x. ( J ` 3 ) ) x. F
+      ) ) + ( ( ( J ` 3 ) x. ( J ` 1 ) ) x. G ) ) ) = 0 $.
+    pascalbrfrnorm.19 $e |- ( ( ( ( ( ( X ` 1 ) x. ( X ` 1 ) ) x. B ) + ( ( ( X
+      ` 1 ) x. ( X ` 2 ) ) x. E ) ) + ( ( ( X ` 2 ) x. ( X ` 2 ) ) x. C ) ) + (
+      ( ( ( ( X ` 3 ) x. ( X ` 3 ) ) x. D ) + ( ( ( X ` 2 ) x. ( X ` 3 ) ) x. F
+      ) ) + ( ( ( X ` 3 ) x. ( X ` 1 ) ) x. G ) ) ) = 0 $.
+    pascalbrfrnorm.20 $e |- ( ( ( ( ( ( Y ` 1 ) x. ( Y ` 1 ) ) x. B ) + ( ( ( Y
+      ` 1 ) x. ( Y ` 2 ) ) x. E ) ) + ( ( ( Y ` 2 ) x. ( Y ` 2 ) ) x. C ) ) + (
+      ( ( ( ( Y ` 3 ) x. ( Y ` 3 ) ) x. D ) + ( ( ( Y ` 2 ) x. ( Y ` 3 ) ) x. F
+      ) ) + ( ( ( Y ` 3 ) x. ( Y ` 1 ) ) x. G ) ) ) = 0 $.
+    pascalbrfrnorm.21 $e |- ( ( ( ( ( ( Z ` 1 ) x. ( Z ` 1 ) ) x. B ) + ( ( ( Z
+      ` 1 ) x. ( Z ` 2 ) ) x. E ) ) + ( ( ( Z ` 2 ) x. ( Z ` 2 ) ) x. C ) ) + (
+      ( ( ( ( Z ` 3 ) x. ( Z ` 3 ) ) x. D ) + ( ( ( Z ` 2 ) x. ( Z ` 3 ) ) x. F
+      ) ) + ( ( ( Z ` 3 ) x. ( Z ` 1 ) ) x. G ) ) ) = 0 $.
+    pascalbrfrnorm.22 $e |- -. ( B = 0 /\ ( C = 0 /\ ( D = 0 /\ ( E = 0 /\ ( F
+      = 0 /\ G = 0 ) ) ) ) ) $.
+    $( Lemma for ~ pascalbrlem36 .  The normalized identity of ~ pascalbrnormd
+       for the coordinates ` U ` , ` V ` , ` W ` of three points ` X ` ,
+       ` Y ` , ` Z ` on a nonzero conic through the frame vectors ` H ` ,
+       ` I ` , ` J ` .  Each incidence is pulled back by ~ quad6pull3zd , and
+       ~ quad6mixedne supplies a nonzero mixed coefficient.  (Contributed by
+       Mingli Yuan, 11-Dec-2026.) $)
+    pascalbrfrnorm $p |- ( ( I ( tripp ` H ) J ) =/= 0 -> ( ( ( ( ( ( U ` 1 )
+      x. ( V ` 2 ) ) x. ( ( V ` 2 ) x. ( W ` 3 ) ) ) + ( ( ( V ` 3 ) x. ( W ` 2
+      ) ) x. ( ( U ` 2 ) x. ( V ` 1 ) ) ) ) - ( ( ( ( U ` 1 ) x. ( V ` 2 ) ) x.
+      ( ( V ` 3 ) x. ( W ` 2 ) ) ) + ( ( ( V ` 2 ) x. ( W ` 3 ) ) x. ( ( U ` 2
+      ) x. ( V ` 1 ) ) ) ) ) x. ( ( ( U ` 1 ) x. ( W ` 3 ) ) - ( ( W ` 1 ) x. (
+      U ` 3 ) ) ) ) = ( ( ( ( U ` 1 ) x. ( V ` 2 ) ) x. ( W ` 3 ) ) x. ( ( ( (
+      ( ( U ` 1 ) x. ( V ` 2 ) ) x. ( W ` 3 ) ) + ( ( ( U ` 2 ) x. ( V ` 3 ) )
+      x. ( W ` 1 ) ) ) + ( ( ( U ` 3 ) x. ( V ` 1 ) ) x. ( W ` 2 ) ) ) - ( ( (
+      ( ( U ` 3 ) x. ( V ` 2 ) ) x. ( W ` 1 ) ) + ( ( ( U ` 2 ) x. ( V ` 1 ) )
+      x. ( W ` 3 ) ) ) + ( ( ( U ` 1 ) x. ( V ` 3 ) ) x. ( W ` 2 ) ) ) ) ) ) $=
+      ( ctripp cfv co cc0 wne cmul caddc quad6polarcl quad6pull3zd quad6mixedne
+      c1 c2 c3 pascalbrnormd ) JKIUSUTVAVBVCZEVIIUTZVIJUTZVDVABVDVAVOVNVDVABVDV
+      AVEVAVNVJJUTZVDVAFVDVAVOVJIUTZVDVAFVDVAVEVAVEVAVQVPVDVACVDVAVPVQVDVACVDVA
+      VEVAVEVAVKIUTZVKJUTZVDVADVDVAVSVRVDVADVDVAVEVAVQVSVDVAGVDVAVPVRVDVAGVDVAV
+      EVAVEVAVRVOVDVAHVDVAVSVNVDVAHVDVAVEVAVEVAVEVAVOVIKUTZVDVABVDVAVTVOVDVABVD
+      VAVEVAVOVJKUTZVDVAFVDVAVTVPVDVAFVDVAVEVAVEVAVPWAVDVACVDVAWAVPVDVACVDVAVEV
+      AVEVAVSVKKUTZVDVADVDVAWBVSVDVADVDVAVEVAVPWBVDVAGVDVAWAVSVDVAGVDVAVEVAVEVA
+      VSVTVDVAHVDVAWBVOVDVAHVDVAVEVAVEVAVEVAVTVNVDVABVDVAVNVTVDVABVDVAVEVAVTVQV
+      DVAFVDVAVNWAVDVAFVDVAVEVAVEVAWAVQVDVACVDVAVQWAVDVACVDVAVEVAVEVAWBVRVDVADV
+      DVAVRWBVDVADVDVAVEVAWAVRVDVAGVDVAVQWBVDVAGVDVAVEVAVEVAWBVNVDVAHVDVAVRVTVD
+      VAHVDVAVEVAVEVAVEVALMTUAUBBCDFGHIJQRUFUGUHUIUJUKVFBCDFGHJKRSUFUGUHUIUJUKV
+      FBCDFGHKISQUFUGUHUIUJUKVFVMABCDNEFGHIJKQRSUFUGUHUIUJUKULUMUNTUCUOVGVMABCD
+      OLFGHIJKQRSUFUGUHUIUJUKULUMUNUAUDUPVGVMABCDPMFGHIJKQRSUFUGUHUIUJUKULUMUNU
+      BUEUQVGBCDFGHIJKQRSUFUGUHUIUJUKULUMUNURVHVL $.
   $}
 
   ${
-    $d H i $.  $d I i $.  $d J i $.  $d H j $.  $d I j $.  $d J j $.  $d i j $.
-    $d H x $.  $d I x $.  $d J x $.  $d U x $.  $d V x $.  $d W x $.  $d i x $.
-    $d j x $.
+    $d H i j x $.  $d I i j x $.  $d J i j x $.  $d U x $.  $d V x $.
+    $d W x $.
     pascalbrfr.1 $e |- H e. ( RR ^m ( 1 ... 3 ) ) $.
     pascalbrfr.2 $e |- I e. ( RR ^m ( 1 ... 3 ) ) $.
     pascalbrfr.3 $e |- J e. ( RR ^m ( 1 ... 3 ) ) $.
@@ -901958,9 +902050,10 @@ $)
       + ( ( ( Z ` 3 ) x. ( Z ` 1 ) ) x. G ) ) ) = 0 $.
     pascalbrfr.22 $e |- -. ( B = 0 /\ ( C = 0 /\ ( D = 0 /\ ( E = 0 /\ ( F = 0
       /\ G = 0 ) ) ) ) ) $.
-    $( Bracket identity for six arbitrary real vectors on a common nonzero
-       quadratic form given coordinates of three in the other three.  Use the
-       normalized identity and both transport laws.  (Contributed by Mingli
+    $( Lemma for ~ pascalbrlem36 .  Bracket identity for six real vectors on a
+       common nonzero conic, given the coordinates ` U ` , ` V ` , ` W ` of
+       three of them in the frame of the other three.  Combine ~ pascalbrfrnorm
+       with ~ pascalbrfrlhsd and ~ pascalbrfrrhsd .  (Contributed by Mingli
        Yuan, 11-Dec-2026.) $)
     pascalbrfr $p |- ( ( I ( tripp ` H ) J ) =/= 0 -> ( ( ( ( I ( tripp ` H ) J
       ) x. ( Y ( tripp ` X ) J ) ) x. ( Z ( tripp ` Y ) H ) ) x. ( X ( tripp `
@@ -901968,26 +902061,26 @@ $)
       ( tripp ` I ) H ) ) x. ( X ( tripp ` J ) I ) ) ) $=
       ( vx ctripp cfv co cc0 wne cmul c1 c2 caddc cmin cfz wceq cif cmpo crefld
       c3 cv cop cmvmul cmpt cr wcel wtru cmap a1i rr3fv1cld rr3fv2cld rr3fv3cld
-      mptru m3actd eqtr3d brframeleftd q6framebr oveq2d eqtrd brframerightd ) K
-      LJVAVBZVCZVDVEZWRPLOVAVBZVCVFVCQJPVAVBVCVFVCOKQVAVBVCVFVCZWRWRWRWRVFVCVFV
-      CVFVCZVGDVBZVHMVBZVFVCZVPNVBZVFVCZXGVHDVBZVPMVBZVFVCVGNVBZVFVCVIVCVPDVBZV
-      GMVBZVFVCVHNVBZVFVCVIVCXKXDVFVCXJVFVCXHXLVFVCZXFVFVCVIVCXCXIVFVCXMVFVCVIV
-      CVJVCVFVCZVFVCZPQWTVCPLWQVCVFVCQJKVAVBVCVFVCOKLVAVBVCVFVCWSXAXBXEXDXFVFVC
-      ZVFVCXIXMVFVCZXNVFVCVIVCXEXRVFVCXQXNVFVCVIVCVJVCXCXFVFVCXJXKVFVCVJVCVFVCZ
-      VFVCXPWSUTJKLDMNOPQRSTUAUBUCWSEFVGVPVKVCZXTEVQZVGVLFVQZVGVLZVGJVBZYBVHVLZ
-      VGKVBZVGLVBZVMVMYAVHVLYCVHJVBZYEVHKVBZVHLVBZVMVMYCVPJVBZYEVPKVBZVPLVBZVMV
-      MVMVMVNZDVOXTXTVRVSVCZVCUTXTUTVQZVGVLZYDXCVFVCYFXHVFVCYGXKVFVCVIVCVIVCYPV
-      HVLZYHXCVFVCYIXHVFVCYJXKVFVCVIVCVIVCYKXCVFVCYLXHVFVCYMXKVFVCVIVCVIVCVMVMV
-      TOWSUTYDYFYGYHEFYIYJYKYLYMDYDWAWBWCJJWAXTWDVCZWBWCRWEZWFWIZYFWAWBWCKKYSWB
-      WCSWEZWFWIZYGWAWBWCLLYSWBWCTWEZWFWIZYHWAWBWCJYTWGWIZYIWAWBWCKUUBWGWIZYJWA
-      WBWCLUUDWGWIZYKWAWBWCJYTWHWIZYLWAWBWCKUUBWHWIZYMWAWBWCLUUDWHWIZUAWJUDWKZW
-      SYNMYOVCUTXTYQYDXLVFVCYFXDVFVCYGXIVFVCVIVCVIVCYRYHXLVFVCYIXDVFVCYJXIVFVCV
-      IVCVIVCYKXLVFVCYLXDVFVCYMXIVFVCVIVCVIVCVMVMVTPWSUTYDYFYGYHEFYIYJYKYLYMMUU
-      AUUCUUEUUFUUGUUHUUIUUJUUKUBWJUEWKZWSYNNYOVCUTXTYQYDXJVFVCYFXMVFVCYGXFVFVC
-      VIVCVIVCYRYHXJVFVCYIXMVFVCYJXFVFVCVIVCVIVCYKXJVFVCYLXMVFVCYMXFVFVCVIVCVIV
-      CVMVMVTQWSUTYDYFYGYHEFYIYJYKYLYMNUUAUUCUUEUUFUUGUUHUUIUUJUUKUCWJUFWKZWLWS
-      XSXOXBVFUTABCDGHIJKLMNOPQRSTUAUBUCUULUUMUUNUGUHUIUJUKULUMUNUOUPUQURUSWMWN
-      WOWSUTJKLDMNOPQRSTUAUBUCUULUUMUUNWPWO $.
+      mptru m3actd eqtr3d pascalbrfrlhsd pascalbrfrnorm oveq2d pascalbrfrrhsd
+      eqtrd ) KLJVAVBZVCZVDVEZWRPLOVAVBZVCVFVCQJPVAVBVCVFVCOKQVAVBVCVFVCZWRWRWR
+      WRVFVCVFVCVFVCZVGDVBZVHMVBZVFVCZVPNVBZVFVCZXGVHDVBZVPMVBZVFVCVGNVBZVFVCVI
+      VCVPDVBZVGMVBZVFVCVHNVBZVFVCVIVCXKXDVFVCXJVFVCXHXLVFVCZXFVFVCVIVCXCXIVFVC
+      XMVFVCVIVCVJVCVFVCZVFVCZPQWTVCPLWQVCVFVCQJKVAVBVCVFVCOKLVAVBVCVFVCWSXAXBX
+      EXDXFVFVCZVFVCXIXMVFVCZXNVFVCVIVCXEXRVFVCXQXNVFVCVIVCVJVCXCXFVFVCXJXKVFVC
+      VJVCVFVCZVFVCXPWSUTJKLDMNOPQRSTUAUBUCWSEFVGVPVKVCZXTEVQZVGVLFVQZVGVLZVGJV
+      BZYBVHVLZVGKVBZVGLVBZVMVMYAVHVLYCVHJVBZYEVHKVBZVHLVBZVMVMYCVPJVBZYEVPKVBZ
+      VPLVBZVMVMVMVMVNZDVOXTXTVRVSVCZVCUTXTUTVQZVGVLZYDXCVFVCYFXHVFVCYGXKVFVCVI
+      VCVIVCYPVHVLZYHXCVFVCYIXHVFVCYJXKVFVCVIVCVIVCYKXCVFVCYLXHVFVCYMXKVFVCVIVC
+      VIVCVMVMVTOWSUTYDYFYGYHEFYIYJYKYLYMDYDWAWBWCJJWAXTWDVCZWBWCRWEZWFWIZYFWAW
+      BWCKKYSWBWCSWEZWFWIZYGWAWBWCLLYSWBWCTWEZWFWIZYHWAWBWCJYTWGWIZYIWAWBWCKUUB
+      WGWIZYJWAWBWCLUUDWGWIZYKWAWBWCJYTWHWIZYLWAWBWCKUUBWHWIZYMWAWBWCLUUDWHWIZU
+      AWJUDWKZWSYNMYOVCUTXTYQYDXLVFVCYFXDVFVCYGXIVFVCVIVCVIVCYRYHXLVFVCYIXDVFVC
+      YJXIVFVCVIVCVIVCYKXLVFVCYLXDVFVCYMXIVFVCVIVCVIVCVMVMVTPWSUTYDYFYGYHEFYIYJ
+      YKYLYMMUUAUUCUUEUUFUUGUUHUUIUUJUUKUBWJUEWKZWSYNNYOVCUTXTYQYDXJVFVCYFXMVFV
+      CYGXFVFVCVIVCVIVCYRYHXJVFVCYIXMVFVCYJXFVFVCVIVCVIVCYKXJVFVCYLXMVFVCYMXFVF
+      VCVIVCVIVCVMVMVTQWSUTYDYFYGYHEFYIYJYKYLYMNUUAUUCUUEUUFUUGUUHUUIUUJUUKUCWJ
+      UFWKZWLWSXSXOXBVFUTABCDGHIJKLMNOPQRSTUAUBUCUULUUMUUNUGUHUIUJUKULUMUNUOUPU
+      QURUSWMWNWPWSUTJKLDMNOPQRSTUAUBUCUULUUMUUNWOWP $.
   $}
 
   ${
