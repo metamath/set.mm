@@ -168858,6 +168858,23 @@ $)
   $}
 
   ${
+    $d A u v $.  $d S x $.  $d T x $.  $d ph x $.  $d u v x $.
+    gsumfsuppmolemfi.dc $e |- ( ph -> A. u e. A A. v e. A DECID u = v ) $.
+    gsumfsuppmolemfi.s $e |- ( ph -> S C_ A ) $.
+    gsumfsuppmolemfi.t $e |- ( ph -> T C_ A ) $.
+    gsumfsuppmolemfi.sfi $e |- ( ph -> S e. Fin ) $.
+    gsumfsuppmolemfi.tfi $e |- ( ph -> T e. Fin ) $.
+    $( Lemma for ~ gsumfsuppmo .  There are only finitely many indexes at which
+       the value we are summing could be nonzero.  (Contributed by Jim Kingdon,
+       4-Dec-2026.) $)
+    gsumfsuppmolemfi $p |- ( ph -> ( S u. T ) e. Fin ) $=
+      ( vx cfn wcel cin cun cv wdc wral adantr wa weq sselda wss elssdc syl2anc
+      ralrimiva infidc unfiin syl3anc ) AEMNZFMNZEFOMNZEFPMNJKAUKLQZFNRZLESUMJA
+      UOLEAUNENZUACBFDUNACBUBRBDSCDSUPGTAEDUNHUCAFDUDUPITAULUPKTUEUGLEFUHUFEFUI
+      UJ $.
+  $}
+
+  ${
     $d B p q r s $.  $d F f g w x $.  $d F g h p q r s x y $.  $d G g x $.
     $d W f g w x $.  $d W g h p q r s x y $.  $d g h p ph q r s x y $.
     gsumvalfi.b $e |- B = ( Base ` W ) $.
