@@ -182,6 +182,7 @@ Date      Old         New         Notes
 21-Oct-26 nvelim      [same]      Moved from AV's mathbox to main set.mm
 17-Oct-26 iotan0      [same]      Remove sethood requirement from antecedent
 14-Oct-26 flt4lem*    [same]      Revise to `( A gcd B ) = 1` to shorten overall
+11-Oct-26 psgnid      [same]      Moved from TA's mathbox to main set.mm
 10-Oct-26 f1od2       [same]      Moved from TA's mathbox to main set.mm
 30-Sep-26 cnvssb      [same]      Moved from RP's mathbox to main set.mm
 29-Sep-26 fununiq     [same]      Moved from SF's mathbox to main set.mm
