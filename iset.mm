@@ -169224,6 +169224,48 @@ $)
   $}
 
   ${
+    $d .0. f g k s x $.  $d A k s x $.  $d A u v $.  $d F f g k s x $.
+    $d G f g k s x $.  $d W f g k s x $.  $d k ph s x $.
+    gsumresfsupp.b $e |- B = ( Base ` G ) $.
+    gsumresfsupp.z $e |- .0. = ( 0g ` G ) $.
+    gsumresfsupp.g $e |- ( ph -> G e. CMnd ) $.
+    gsumresfsupp.a $e |- ( ph -> A e. V ) $.
+    gsumresfsupp.f $e |- ( ph -> F : A --> B ) $.
+    gsumresfsupp.dc $e |- ( ph -> A. u e. A A. v e. A DECID u = v ) $.
+    gsumresfsupp.w $e |- ( ph -> W e. Fin ) $.
+    gsumresfsupp.wss $e |- ( ph -> W C_ A ) $.
+    gsumresfsupp.w0 $e |- ( ph -> A. k e. ( A \ W ) ( F ` k ) = .0. ) $.
+    $( Extend a finite group sum by padding outside with zeroes.  (Contributed
+       by Mario Carneiro, 15-Dec-2014.)  (Revised by Mario Carneiro,
+       24-Apr-2016.)  (Revised by AV, 3-Jun-2019.)  (Revised by Jim Kingdon,
+       10-Dec-2026.) $)
+    gsumresfsupp $p |- ( ph -> ( G gsum ( F |` W ) ) = ( G gsum F ) ) $=
+      ( vs vx vg vf cgsu co cv cdm wss cfv c0g wceq cdif wral cres w3a cfn wrex
+      cgfsu cio ccmn wcel cvv fexd weu cmnmndd mndidcl syl r19.21bi gsumfsuppeu
+      cmnd isfsuppf sseq2d difeq1d eqcomi a1i eqeq2d raleqbidv 3anbi12d rexbidv
+      eubidv mpbird euiotaex fveq2 ralbidv oveq1 3anbi23d iotabidv fveq1 eqeq1d
+      fdmd dmeq reseq1 oveq2d 3anbi123d df-gsumfsupp ovmpog sseq1 difeq2 reseq2
+      syl3anc raleqdv sseqtrrd wb eqeq2i bicomi fssresd gsumgfsum 3jca gsumclfi
+      rspcedvdw eqeq1 3anbi3d iota2 syl2anc mpbid eqtr2d ) AHGUEUFZUAUGZGUHZUIZ
+      FUGZGUJZHUKUJZULZFXTXSUMZUNZUBUGZHGXSUOZUSUFZULZUPZUAUQURZUBUTZHGJUOZUEUF
+      ZAHVAVBGVCVBYNVCVBZXRYNULNADEIGPOVDZAYMUBVEZYQAYSXSDUIZYCKULZFDXSUMZUNZYK
+      UPZUAUQURZUBVEAUBBCDEFGHKUALMNPADEFGVCJKPYRAHVKVBKEVBAHNVFEHKLMVGVHRSAUUA
+      FDJUMZTVIVLQVJAYMUUEUBAYLUUDUAUQAYAYTYGUUCYKAXTDXSADEGPWKZVMAYEUUAFYFUUBA
+      XTDXSUUGVNAYDKYCYDKULAKYDMVOVPVQVRVSVTWAWBZYMUBWCVHUCUDHGVAVCXSUDUGZUHZUI
+      ZYBUUIUJZUCUGZUKUJZULZFUUJXSUMZUNZYHUUMUUIXSUOZUSUFZULZUPZUAUQURZUBUTYNUE
+      UUKUULYDULZFUUPUNZYHHUURUSUFZULZUPZUAUQURZUBUTVCUUMHULZUVBUVHUBUVIUVAUVGU
+      AUQUVIUUQUVDUUTUVFUUKUVIUUOUVCFUUPUVIUUNYDUULUUMHUKWDVQWEUVIUUSUVEYHUUMHU
+      URUSWFVQWGVTWHUUIGULZUVHYMUBUVJUVGYLUAUQUVJUUKYAUVDYGUVFYKUVJUUJXTXSUUIGW
+      LZVMUVJUVCYEFUUPYFUVJUUJXTXSUVKVNUVJUULYCYDYBUUIGWIWJVRUVJUVEYJYHUVJUURYI
+      HUSUUIGXSWMWNVQWOVTWHUBUCUDFUAWPWQXAAYAYGYPYJULZUPZUAUQURZYNYPULZAUVMJXTU
+      IZYEFXTJUMZUNZYPHYOUSUFZULZUPUAJUQXSJULZYAUVPYGUVRUVLUVTXSJXTWRUWAYEFYFUV
+      QXSJXTWSXBUWAYJUVSYPUWAYIYOHUSXSJGWTWNVQWORAUVPUVRUVTAJDXTSUUGXCAUVRUUAFU
+      UFUNTAYEUUAFUVQUUFAXTDJUUGVNYEUUAXDAUUAYEKYDYCMXEXFVPVRWBAJEYOHLNRADEJGPS
+      XGZXHXIXKAYPEVBYSUVNUVOXDAJEYOHKLMNRUWBXJUUHYMUVNUBYPEYHYPULZYLUVMUAUQUWC
+      YKUVLYAYGYHYPYJXLXMVTXNXOXPXQ $.
+  $}
+
+  ${
     $d A x $.  $d B x $.  $d ph x $.  $d .+ x $.
     gsummptfidmadd.b $e |- B = ( Base ` G ) $.
     gsummptfidmadd.p $e |- .+ = ( +g ` G ) $.
