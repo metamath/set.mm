@@ -168934,6 +168934,28 @@ $)
         RVMYGXOYIUCXNUGYFXMXOXRVOWPYIGUCXNYKVRVSWAYDXBYEXSYCWNWRXBWBVNYFXMXOXRW
         BWFWCWCWDWEWGXDXHBUAXJXCXGKTXJXBXFWNWRWSXEXAWHWIWJWKWL $.
     $}
+
+    ${
+      $d .0. k s t x $.  $d A k s t x $.  $d A u v $.  $d F k s t x $.
+      $d W k s t x $.  $d ph s t x $.
+      $( There is exactly one possible value for the group sum over a finitely
+         supported function.  (Contributed by Jim Kingdon, 8-Dec-2026.) $)
+      gsumfsuppeu $p |- ( ph -> E! x E. s e. Fin ( s C_ A /\
+          A. k e. ( A \ s ) ( F ` k ) = .0. /\
+          x = ( W gfsum ( F |` s ) ) ) ) $=
+        ( cv wceq cfn vt wss cfv cdif wral cres cgfsu w3a wrex wex wmo weu wcel
+        co cdm fsuppssal ccmn adantr simpr1 simpr2 fdmd sseqtrd fssresd gfsumcl
+        wa wf sseq1 difeq2 raleqdv reseq2 oveq2d eqeq2d 3anbi123d difeq1d mpbid
+        simpr3 wb eqidd 3jca rspcedvdw eqeq1 3anbi3d rexbidv spcegv gsumfsuppmo
+        sylc exlimddv eu5 sylanbrc ) AKRZEUBZGRHUCJSZGEWJUDZUEZBRZIHWJUFZUGUNZS
+        ZUHZKTUIZBUJZWTBUKWTBULAUARZTUMZXBHUOZUBZWLGXDXBUDZUEZUHZXAUAAUAGHJPUPA
+        XHVEZIHXBUFZUGUNZFUMWKWNXKWQSZUHZKTUIZXAXIXBFXJIJLMAIUQUMXHNURAXCXEXGUS
+        ZXIEFXBHAEFHVFXHOURXIXBXDEAXCXEXGUTAXDESXHAEFHOVAZURVBZVCVDXIXMXBEUBZWL
+        GEXBUDZUEZXKXKSZUHKXBTWJXBSZWKXRWNXTXLYAWJXBEVGYBWLGWMXSWJXBEVHVIYBWQXK
+        XKYBWPXJIUGWJXBHVJVKVLVMXOXIXRXTYAXQXIXGXTAXCXEXGVPAXGXTVQXHAWLGXFXSAXD
+        EXBXPVNVIURVOXIXKVRVSVTWTXNBXKFWOXKSZWSXMKTYCWRXLWKWNWOXKWQWAWBWCWDWFWG
+        ABCDEFGHIJKLMNOPQWEWTBWHWI $.
+    $}
   $}
 
   ${
