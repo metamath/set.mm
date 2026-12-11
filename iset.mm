@@ -168910,6 +168910,30 @@ $)
           WCXQVPVSWAWB $.
       $}
     $}
+
+    ${
+      $d .0. j k s t x y $.  $d A j k s t x y $.  $d A u v $.
+      $d F j k s t x y $.  $d W j k s t x y $.  $d ph j s t x y $.
+      $( There is at most one possible value for the group sum over a finitely
+         supported function.  (Contributed by Jim Kingdon, 8-Dec-2026.) $)
+      gsumfsuppmo $p |- ( ph -> E* x E. s e. Fin ( s C_ A /\
+          A. k e. ( A \ s ) ( F ` k ) = .0. /\
+          x = ( W gfsum ( F |` s ) ) ) ) $=
+        ( cv wceq cfn vy vt vj wss cfv cdif wral cres cgfsu co w3a wrex wal wmo
+        wa wi difeq2 raleqdv reseq2 oveq2d eqeq2d 3anbi123d cbvrexv anbi2i wcel
+        sseq1 ccmn ad4antr wf cfsupp wbr simp-4r simpr1 ad2antrr simpr2 fveqeq2
+        wdc cbvralv sylib simplr gsumfsuppmolem simpr3 rexlimdva2 impd biimtrid
+        3eqtr4d alrimivv eqeq1 3anbi3d rexbidv mo4 sylibr ) AKRZEUDZGRZHUEJSZGE
+        WMUFZUGZBRZIHWMUHZUIUJZSZUKZKTULZWNWRUARZXASZUKZKTULZUOZWSXESZUPZUAUMBU
+        MXDBUNAXKBUAXIXDUBRZEUDZWPGEXLUFZUGZXEIHXLUHZUIUJZSZUKZUBTULZUOAXJXHXTX
+        DXGXSKUBTWMXLSZWNXMWRXOXFXRWMXLEVFYAWPGWQXNWMXLEUQURYAXAXQXEYAWTXPIUIWM
+        XLHUSUTVAVBVCVDAXDXTXJAXCXTXJUPKTAWMTVEZUOZXCUOZXSXJUBTYDXLTVEZUOZXSUOZ
+        XAXQWSXEYGCDEFWMXLUCHIJLMAIVGVEYBXCYEXSNVHAEFHVIYBXCYEXSOVHAHJVJVKYBXCY
+        EXSPVHADRCRSVQCEUGDEUGYBXCYEXSQVHAYBXCYEXSVLYDWNYEXSYCWNWRXBVMVNYDUCRZH
+        UEJSZUCWQUGZYEXSYDWRYJYCWNWRXBVOWPYIGUCWQWOYHJHVPZVRVSVNYDYEXSVTYFXMXOX
+        RVMYGXOYIUCXNUGYFXMXOXRVOWPYIGUCXNYKVRVSWAYDXBYEXSYCWNWRXBWBVNYFXMXOXRW
+        BWFWCWCWDWEWGXDXHBUAXJXCXGKTXJXBXFWNWRWSXEXAWHWIWJWKWL $.
+    $}
   $}
 
   ${
