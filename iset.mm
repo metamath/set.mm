@@ -159255,9 +159255,9 @@ $)
        sum of the elements, evaluated left-to-right, i.e.,
        ` ( ( F `` 1 ) + ( F `` 2 ) ) + ( F `` 3 ) ` , etc.
 
-       3.  This definition does not handle other cases.  But see ~ df-gsumfi
-       for the case where ` A ` is a finite set (which need not specify an
-       order) and ` G ` is a commutative monoid.
+       3.  This definition does not handle other cases.  But see ~ df-gsumfsupp
+       for the case where ` F ` is finitely supported (which need not specify
+       an order) and ` G ` is a commutative monoid.
 
        (Contributed by FL, 5-Sep-2010.)  (Revised by Mario Carneiro,
        7-Dec-2014.)  (Revised by Jim Kingdon, 27-Jun-2025.) $)
@@ -168829,25 +168829,32 @@ $)
 
   $c gsum $.
 
-  $( Extend class notation to include group sums over finite sets. $)
+  $( Extend class notation to include iterated sums over finitely supported
+     functions. $)
   cgsu $a class gsum $.
 
   ${
-    $d w f x g $.
-    $( Define the finite group sum (iterated sum) over an unordered finite set.
+    $d f k s w x $.
+    $( Define the finite group sum (iterated sum) over an unordered finitely
+       supported function.
 
        Given ` G gsum F ` where ` F : A --> ( Base `` G ) ` , the set of
        indices is ` A ` and the values are given by ` F ` at each index.  For
-       this notation, ` A ` is a finite set and ` G ` is a commutative monoid,
-       and the sum adds up these elements in some order (the sum does not
-       depend on the order).
+       this notation, ` F ` is finitely supported and ` G ` is a commutative
+       monoid, and the sum adds up these elements in some order (the sum does
+       not depend on the order).
+
+       Because of ~ fdmfifsupp , ` A ` being finite is sufficient to satisfy
+       the finitely supported condition, and many of our theorems, such as
+       ~ gsumvalfi , are for ` A ` being finite.
 
        For a sum indexed by consecutive integers (and thus defining an order
        for the sum), see ~ df-gzsum .  (Contributed by Jim Kingdon,
        23-Mar-2026.) $)
-    df-gsumfi $a |- gsum = ( w e. CMnd , f e. _V |-> ( iota x
-        ( dom f e. Fin /\ E. g ( g : ( 1 ... ( # ` dom f ) )
-        -1-1-onto-> dom f /\ x = ( w gzsum ( f o. g ) ) ) ) ) ) $.
+    df-gsumfsupp $a |- gsum = ( w e. CMnd , f e. _V |-> ( iota x
+        E. s e. Fin ( s C_ dom f /\
+        A. k e. ( dom f \ s ) ( f ` k ) = ( 0g ` w ) /\
+        x = ( w gfsum ( f |` s ) ) ) ) ) $.
   $}
 
   ${
