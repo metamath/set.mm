@@ -168875,6 +168875,44 @@ $)
   $}
 
   ${
+    gsumfsuppmo.b $e |- B = ( Base ` W ) $.
+    gsumfsuppmo.z $e |- .0. = ( 0g ` W ) $.
+    gsumfsuppmo.w $e |- ( ph -> W e. CMnd ) $.
+    gsumfsuppmo.f $e |- ( ph -> F : A --> B ) $.
+    gsumfsuppmo.s $e |- ( ph -> F finSupp .0. ) $.
+    gsumfsuppmo.dc $e |- ( ph -> A. u e. A A. v e. A DECID u = v ) $.
+
+    ${
+      $d .0. k $.  $d A u v $.  $d F k $.  $d S k $.  $d T k $.  $d k ph $.
+      gsumfsuppmolem.sfi $e |- ( ph -> S e. Fin ) $.
+      gsumfsuppmolem.s $e |- ( ph -> S C_ A ) $.
+      gsumfsuppmolem.s0 $e |- ( ph -> A. k e. ( A \ S ) ( F ` k ) = .0. ) $.
+      gsumfsuppmolem.tfi $e |- ( ph -> T e. Fin ) $.
+      gsumfsuppmolem.t $e |- ( ph -> T C_ A ) $.
+      gsumfsuppmolem.t0 $e |- ( ph -> A. k e. ( A \ T ) ( F ` k ) = .0. ) $.
+      ${
+        $( Lemma for ~ gsumfsuppmo .  Showing that any two possible values of
+           the group sum are equal.  (Contributed by Jim Kingdon,
+           8-Dec-2026.) $)
+        gsumfsuppmolem $p |- ( ph
+            -> ( W gfsum ( F |` S ) ) = ( W gfsum ( F |` T ) ) ) $=
+          ( cun cres cgfsu co gsumfsuppmolemfi unssd fssresd cfv wceq cdif wcel
+          cv wa simpr eldifad fvresd wi elun sseld jaod biimtrid adantr eldifbd
+          wo mpd eldifd r19.21bi syldan eqtrd ralrimiva ssun1 gfsumres resabs1d
+          wss a1i oveq2d ssun2 eqtr3d 3eqtr3d ) AJIFGUDZUEZFUEZUFUGJWDUFUGZJIFU
+          EZUFUGJIGUEZUFUGZAHWCEWDJFKLMNABCDFGQSUBRUAUHZADEWCIOAFGDSUBUIUJZAHUO
+          ZWDUKZKULZHWCFUMZAWLWOUNZUPZWMWLIUKZKWQWLWCIWQWLWCFAWPUQZURZUSAWPWLDF
+          UMZUNWRKULZWQWLDFWQWLWCUNZWLDUNZWTAXCXDUTZWPXCWLFUNZWLGUNZVGAXDWLFGVA
+          AXFXDXGAFDWLSVBAGDWLUBVBVCVDZVEVHWQWLWCFWSVFVIAXBHXATVJVKVLVMRFWCVQAF
+          GVNVRZVOAWEWGJUFAIFWCXIVPVSAJWDGUEZUFUGWFWIAHWCEWDJGKLMNWJWKAWNHWCGUM
+          ZAWLXKUNZUPZWMWRKXMWLWCIXMWLWCGAXLUQZURZUSAXLWLDGUMZUNXBXMWLDGXMXCXDX
+          OAXEXLXHVEVHXMWLWCGXNVFVIAXBHXPUCVJVKVLVMUAGWCVQAGFVTVRZVOAXJWHJUFAIG
+          WCXQVPVSWAWB $.
+      $}
+    $}
+  $}
+
+  ${
     $d B p q r s $.  $d F f g w x $.  $d F g h p q r s x y $.  $d G g x $.
     $d W f g w x $.  $d W g h p q r s x y $.  $d g h p ph q r s x y $.
     gsumvalfi.b $e |- B = ( Base ` W ) $.
