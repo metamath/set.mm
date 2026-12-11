@@ -169198,6 +169198,32 @@ $)
   $}
 
   ${
+    $d A w y z $.  $d F w y z $.  $d G w y z $.  $d ph w y z $.
+    gsumgfsum.b $e |- B = ( Base ` G ) $.
+    gsumgfsum.g $e |- ( ph -> G e. CMnd ) $.
+    gsumgfsum.a $e |- ( ph -> A e. Fin ) $.
+    gsumgfsum.f $e |- ( ph -> F : A --> B ) $.
+    $( On a finite set, ` gsum ` and ` gfsum ` give the same results.
+       (Contributed by Jim Kingdon, 11-Dec-2026.) $)
+    gsumgfsum $p |- ( ph -> ( G gsum F ) = ( G gfsum F ) ) $=
+      ( cres cgsu co cgfsu cv wceq c0 reseq2 oveq2d eqeq12d wa vw vy vz csn cun
+      c0g cfv ccmn wcel gsum0cmn syl gfsum0 eqtr4d res0 oveq2i 3eqtr4g cfn cdif
+      wss cplusg simpr ssun1 a1i resabs1d 3eqtr4d oveq1d eqid ad3antrrr simplrl
+      wf simplrr eldifad snssd unssd fssresd simpllr eldifbd gsump1 findcard2sd
+      gfsump1 ex wfn ffnd fnresdm 3eqtr3d ) AEDBJZKLZEWFMLZEDKLEDMLAEDUANZJZKLZ
+      EWJMLZOEDPJZKLZEWMMLZOEDUBNZJZKLZEWQMLZOZEDWPUCNZUDZUEZJZKLZEXDMLZOZWGWHO
+      UAUBUCBWIPOZWKWNWLWOXHWJWMEKWIPDQZRXHWJWMEMXIRSWIWPOZWKWRWLWSXJWJWQEKWIWP
+      DQZRXJWJWQEMXKRSWIXCOZWKXEWLXFXLWJXDEKWIXCDQZRXLWJXDEMXMRSWIBOZWKWGWLWHXN
+      WJWFEKWIBDQZRXNWJWFEMXORSAEPKLZEPMLZWNWOAXPEUFUGZXQAEUHUIZXPXROGEUJUKAXSX
+      QXROGEULUKUMWMPEKDUNZUOWMPEMXTUOUPAWPUQUIZTZWPBUSZXABWPURUIZTZTZWTXGYFWTT
+      ZEXDWPJZKLZXAXDUGZEUTUGZLEYHMLZYJYKLXEXFYGYIYLYJYKYGWRWSYIYLYFWTVAYGYHWQE
+      KYGDWPXCWPXCUSYGWPXBVBVCVDZRYGYHWQEMYMRVEVFYGCYKXDEBWPXAFYKVGZAXSYAYEWTGV
+      HZYGBCXCDABCDVJYAYEWTIVHYGWPXBBYBYCYDWTVIYGXABYGXABWPYBYCYDWTVKZVLZVMVNVO
+      ZAYAYEWTVPZYQYGXABWPYPVQZVRYGCYKXDEBWPXAFYNYOYRYSYQYTVTVEWAHVSAWFDEKADBWB
+      WFDOABCDIWCBDWDUKZRAWFDEMUUARWE $.
+  $}
+
+  ${
     $d A x $.  $d B x $.  $d ph x $.  $d .+ x $.
     gsummptfidmadd.b $e |- B = ( Base ` G ) $.
     gsummptfidmadd.p $e |- .+ = ( +g ` G ) $.
