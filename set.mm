@@ -136319,6 +136319,12 @@ $)
         ( cc wcel cc0 wne cdiv co cmul wceq divdiv1 syl122anc ) ABJKCJKCLMDJKDL
         MBCNODNOBCDPONOQEFHGIBCDRS $.
 
+      $( Division into a fraction.  (Contributed by Glauco Siliprandi,
+         24-Dec-2020.) $)
+      divdiv3d $p |- ( ph -> ( ( A / B ) / C ) = ( A / ( C x. B ) ) ) $=
+        ( cdiv co cmul divdiv1d mulcomd oveq2d eqtrd ) ABCJKDJKBCDLKZJKBDCLKZJK
+        ABCDEFGHIMAQRBJACDFGNOP $.
+
       $( Division by a fraction.  (Contributed by Mario Carneiro,
          27-May-2016.) $)
       divdiv2d $p |- ( ph -> ( A / ( B / C ) ) = ( ( A x. C ) / B ) ) $=
@@ -149452,6 +149458,18 @@ $)
     ( cioo co wcel cr clt wbr w3a wa cxr wb eliooxr elioo2 syl ibi 3simpc ) ABC
     DEFZAGFZBAHIZACHIZJZUAUBKSUCSBLFCLFKSUCMABCNBCAOPQTUAUBRP $.
 
+  $( An element of a closed interval is greater than its lower bound.
+     (Contributed by Glauco Siliprandi, 11-Dec-2019.) $)
+  ioogtlb $p |- ( ( A e. RR* /\ B e. RR* /\ C e. ( A (,) B ) ) -> A < C ) $=
+    ( cxr wcel cioo co clt wbr wa cr w3a elioo2 simp2 biimtrdi 3impia ) ADEZBDE
+    ZCABFGEZACHIZQRJSCKEZTCBHIZLTABCMUATUBNOP $.
+
+  $( An element of an open interval is less than its upper bound.  (Contributed
+     by Glauco Siliprandi, 11-Dec-2019.) $)
+  iooltub $p |- ( ( A e. RR* /\ B e. RR* /\ C e. ( A (,) B ) ) -> C < B ) $=
+    ( cxr wcel cioo co clt wbr wa cr w3a elioo2 simp3 biimtrdi 3impia ) ADEZBDE
+    ZCABFGEZCBHIZQRJSCKEZACHIZTLTABCMUAUBTNOP $.
+
   $( Membership in an open interval of extended reals.  (Contributed by NM,
      8-Jun-2007.)  (Revised by Mario Carneiro, 28-Apr-2015.) $)
   elioo4g $p |- ( C e. ( A (,) B ) <->
@@ -149485,6 +149503,18 @@ $)
     LVHNCIJZCOIJZVLNACNDEVLUCPUTVAVGUDVBVDVEVFUEZUTNAKJVAVGAUFUGVBVDVEVFUHZQVLC
     BOVOVAVJUTVGVKRODEVLUIPVBVDVEVFUKZVABOIJUTVGBULRQVLVDVHVMVNGTVOCUJUMUNVPVQU
     OUPVHVDVEVFCMUQURUS $.
+
+  $( An element of a left-open right-closed interval is larger than its lower
+     bound.  (Contributed by Glauco Siliprandi, 11-Dec-2019.) $)
+  iocgtlb $p |- ( ( A e. RR* /\ B e. RR* /\ C e. ( A (,] B ) ) -> A < C ) $=
+    ( cxr wcel cioc co clt wbr wa cle w3a elioc1 simp2 biimtrdi 3impia ) ADEZBD
+    EZCABFGEZACHIZQRJSCDEZTCBKIZLTABCMUATUBNOP $.
+
+  $( An element of a left-open right-closed interval is smaller than or equal
+     to its upper bound.  (Contributed by Glauco Siliprandi, 11-Dec-2019.) $)
+  iocleub $p |- ( ( A e. RR* /\ B e. RR* /\ C e. ( A (,] B ) ) -> C <_ B ) $=
+    ( cxr wcel cioc co cle wbr wa clt w3a elioc1 simp3 biimtrdi 3impia ) ADEZBD
+    EZCABFGEZCBHIZQRJSCDEZACKIZTLTABCMUAUBTNOP $.
 
   $( Membership in a closed-below, open-above real interval.  (Contributed by
      Paul Chapman, 21-Jan-2008.)  (Revised by Mario Carneiro, 14-Jun-2014.) $)
@@ -190179,6 +190209,29 @@ $)
     ZUTVKDJEFZDUTDVEVBNFZEFZVKVMDBCZUTVEBCZVBBCZVOVKMOUTVDAUBPZUTVAAUCPZDVEVBUD
     RUTVNJDEAUEUFUGUIQVPUTVFBCZVCBCZVJVLUJOUTVPVQWAOVSDVESTZUTVPVRWBOVTDVBSTDVF
     VCUHRUKULUTVHDJKFZVFKFZVIUTWAVHWEMZWCVPWAJBCWFOUMDVFJUNUOUPWDJVFKUQURQUS $.
+
+  $( Triple-angle formula for sine, in pure sine form.  (Contributed by Ender
+     Ting, 16-Mar-2026.) $)
+  sin3t $p |- ( A e. CC -> ( sin ` ( 3 x. A ) ) = ( ( 3 x. ( sin ` A ) ) - ( 4
+                x. ( ( sin ` A ) ^ 3 ) ) ) ) $=
+    ( wcel c3 cmul co csin cfv c2 c1 caddc ccos c4 cexp cmin wceq mulcld oveq2d
+    3eqtrd a1i oveq12d cc df-3 oveq1i 2cnd 1cnd id adddird eqtrid fveq2d sinadd
+    syl2anc sin2t oveq1d sincl coscl coscld mullid sqvald sqcld sincossq eqtr3d
+    mulassd mvlladdd subdid mulridd cn0 2nn0 expp1d mulcomd 3eqtrrd 3nn0 expcld
+    eqtrd cos2tsin subdird addsub4d 2p1e3 2p2e4 eqcomi 3eqtr4rd 3eqtr2d ) AUABZ
+    CADEZFGHADEZIADEZJEZFGZWDFGZWEKGZDEZWDKGZWEFGZDEZJEZCAFGZDEZLWOCMEZDEZNEZWB
+    WCWFFWBWCHIJEZADEWFCWTADUBUCWBHIAWBUDZWBUEZWBUFZUGUHUIWBWDUABWEUABWGWNOWBHA
+    XAXCPWBIAXBXCPZWDWEUJUKWBWNHWODEZHWQDEZNEZIWODEZHWOHMEZDEZWODEZNEZJEXEXHJEZ
+    XFXKJEZNEWSWBWJXGWMXLJWBWJHWOAKGZDEZDEZWIDEHXPWIDEZDEZXGWBWHXQWIDAULUMWBHXP
+    WIXAWBWOXOAUNZAUOZPWBWEXDUPVBWBXSHWOIXINEZDEZDEHWOWQNEZDEXGWBXRYCHDWBXRXPXO
+    DEWOXOXODEZDEYCWBWIXOXPDWBWEAKAUQZUIQWBWOXOXOXTYAYAVBWBYEYBWODWBXOHMEZYEYBW
+    BXOYAURWBXIYGIWBWOXTUSZWBXOYAUSAUTVCVAQRQWBYCYDHDWBYCWOIDEZWOXIDEZNEYDWBWOI
+    XIXTXBYHVDWBYIWOYJWQNWBWOXTVEWBWQWOWTMEXIWODEZYJWBCWTWOMCWTOWBUBSQWBWOHXTHV
+    FBWBVGSVHWBXIWOYHXTVIZVJZTVMQWBHWOWQXAXTWBWOCXTCVFBWBVKSVLZVDRRWBWMIXJNEZWO
+    DEXLWBWKYOWLWODAVNWBWEAFYFUITWBIXJWOXBWBHXIXAYHPZXTVOVMTWBXEXHXFXKWBHWOXAXT
+    PWBIWOXBXTPWBHWQXAYNPWBXJWOYPXTPVPWBXMWPXNWRNWBWTWODEXMWPWBHIWOXAXBXTUGWBWT
+    CWODWTCOWBVQSUMVAWBHHJEZWQDEXFXFJEWRXNWBHHWQXAXAYNUGWBLYQWQDLYQOWBYQLVRVSSU
+    MWBXKXFXFJWBXKHYKDEHYJDEXFWBHXIWOXAYHXTVBWBYKYJHDYLQWBYJWQHDYMQRQVTTWAR $.
 
   $( The sine of a real number lies between -1 and 1.  Equation 18 of [Gleason]
      p. 311.  (Contributed by NM, 16-Jan-2006.) $)
@@ -388873,6 +388926,21 @@ $)
     EVDUPHQZVCVFVDBCVEVHLUDUPVDUEOUPUFSUGTUNVAUSPHQPUTPUSHUHRUNUSAUJUKTUIUNVCUN
     UPVGULUMSS $.
 
+  $( Sine of a number subtracted from ` _pi ` .  (Contributed by SN,
+     19-Nov-2025.) $)
+  sinpim $p |- ( A e. CC -> ( sin ` ( _pi - A ) ) = ( sin ` A ) ) $=
+    ( cc wcel cpi cmin cneg csin cfv wceq picn a1i subcld sinneg syl negsubdi2d
+    co id fveq2d sincl sinmpi eqcomd negcon1ad 3eqtr3d ) ABCZADEPZFZGHZUEGHZFZD
+    AEPZGHAGHZUDUEBCUGUIIUDADUDQZDBCUDJKZLUEMNUDUFUJGUDADULUMORUDUKUHASUDUHUKFA
+    TUAUBUC $.
+
+  $( Cosine of a number subtracted from ` _pi ` .  (Contributed by SN,
+     19-Nov-2025.) $)
+  cospim $p |- ( A e. CC -> ( cos ` ( _pi - A ) ) = -u ( cos ` A ) ) $=
+    ( cc wcel cpi cmin cneg ccos cfv wceq picn a1i subcld cosneg syl negsubdi2d
+    co id fveq2d cosmpi 3eqtr3d ) ABCZADEPZFZGHZUBGHZDAEPZGHAGHFUAUBBCUDUEIUAAD
+    UAQZDBCUAJKZLUBMNUAUCUFGUAADUGUHORAST $.
+
   $( The exponential function at ` _i ` times a real number less ` _pi ` .
      (Contributed by Paul Chapman, 15-Mar-2008.) $)
   efimpi $p |- ( A e. CC ->
@@ -390765,6 +390833,17 @@ $)
     EVCVDVNUDQZVDVEUERVCVFVLLVCVDVEVLVOVCNBCVKBCVLBCUFVCVKVCVDVNUGQNVKUHUIVCVDV
     NUJUKSVCVHAVIVMMATVCVIVMGHZLHZVMVCVEVPLAULSVCVMBCVMDEVQVMPVCVMVAVMUMCVBAUNU
     OQVCVMAUPUQVMTRURUSUT $.
+
+  ${
+    efiargd.1 $e |- ( ph -> A e. CC ) $.
+    efiargd.2 $e |- ( ph -> A =/= 0 ) $.
+    $( The exponential of the "arg" function ` Im o. log ` , deduction version.
+       (Contributed by Thierry Arnoux, 5-Nov-2025.) $)
+    efiargd $p |- ( ph -> ( exp ` ( _i x. ( Im ` ( log ` A ) ) ) )
+                         = ( A / ( abs ` A ) ) ) $=
+      ( cc wcel cc0 wne ci clog cfv cim cmul co cabs cdiv wceq efiarg syl2anc
+      ce ) ABEFBGHIBJKLKMNTKBBOKPNQCDBRS $.
+  $}
 
   ${
     cosargd.1 $e |- ( ph -> X e. CC ) $.
@@ -520604,6 +520683,774 @@ $)
       $.
   $}
 
+
+$(
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+  Morley's trisector theorem: trigonometric proof
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+$)
+
+  ${
+    $d A x y $.  $d B x y $.
+    sinang.1 $e |- F
+        = ( x e. ( CC \ { 0 } ) , y e. ( CC \ { 0 } )
+        |-> ( Im ` ( log ` ( y / x ) ) ) ) $.
+    $( The sine of the signed angle from ` A ` to ` B ` is the imaginary part
+       of the unit vector in the direction of ` ( B / A ) ` . ` F ` is the
+       signed angle function, as in ~ ang2exp .  (Contributed by JAG,
+       12-Dec-2026.) $)
+    sinang $p |- ( ( ( A e. CC /\ A =/= 0 ) /\ ( B e. CC /\ B =/= 0 ) )
+        -> ( sin ` ( A F B ) )
+        = ( Im ` ( ( B / A ) / ( abs ` ( B / A ) ) ) ) ) $=
+      ( cc wcel cc0 wne wa co csin cfv cdiv clog cim simpll simplr simprl eqtrd
+      cabs simprr angvald fveq2d wceq divcld divne0d sinarg syl2anc ) CGHCIJKDG
+      HDIJKKCDELMNDCOLPNQNMNDCOLDCOLUBNOLQNCGHCIJKDGHDIJKKCDELDCOLPNQNMCGHCIJKD
+      GHDIJKKABECDFCGHCIJDGHDIJKRCGHCIJDGHDIJKSCGHCIJKDGHDIJTCGHCIJKDGHDIJUCUDU
+      ECGHCIJKDGHDIJKKDCOLGHDCOLIJDCOLPNQNMNDCOLDCOLUBNOLQNUFCGHCIJKDGHDIJKKDCC
+      GHCIJKDGHDIJTCGHCIJDGHDIJKRCGHCIJDGHDIJKSUGCGHCIJKDGHDIJKKDCCGHCIJKDGHDIJ
+      TCGHCIJDGHDIJKRCGHCIJKDGHDIJUCCGHCIJDGHDIJKSUHDCOLUIUJUA $.
+
+    $( The sine of the signed angle from ` A ` to ` B ` is the imaginary part
+       of ` ( B / A ) ` divided by its absolute value.  (Contributed by JAG,
+       12-Dec-2026.) $)
+    sinangdiv $p |- ( ( ( A e. CC /\ A =/= 0 ) /\ ( B e. CC /\ B =/= 0 ) )
+        -> ( sin ` ( A F B ) )
+        = ( ( Im ` ( B / A ) ) / ( abs ` ( B / A ) ) ) ) $=
+      ( cc wcel cc0 wne wa co cfv cdiv cabs cim simprl simpll simplr divcld
+      csin sinang abscld simprr divne0d absne0d imdivd eqtrd ) CGHCIJKDGHDIJKKC
+      DELUAMDCNLDCNLOMNLPMDCNLPMDCNLOMNLABCDEFUBCGHCIJKDGHDIJKKDCNLOMDCNLCGHCIJ
+      KDGHDIJKKDCNLCGHCIJKDGHDIJKKDCCGHCIJKDGHDIJQCGHCIJDGHDIJKRCGHCIJDGHDIJKST
+      UCCGHCIJKDGHDIJKKDCCGHCIJKDGHDIJQCGHCIJDGHDIJKRCGHCIJDGHDIJKSTCGHCIJKDGHD
+      IJKKDCNLCGHCIJKDGHDIJKKDCCGHCIJKDGHDIJQCGHCIJDGHDIJKRCGHCIJDGHDIJKSTCGHCI
+      JKDGHDIJKKDCCGHCIJKDGHDIJQCGHCIJDGHDIJKRCGHCIJKDGHDIJUDCGHCIJDGHDIJKSUEUF
+      UGUH $.
+
+    $( The sine of the signed angle from ` A ` to ` B ` in terms of the
+       imaginary part of ` ( B / A ) ` and the absolute values of ` A ` and
+       ` B ` .  (Contributed by JAG, 12-Dec-2026.) $)
+    sinangabsdiv $p |- ( ( ( A e. CC /\ A =/= 0 ) /\ ( B e. CC /\ B =/= 0 ) )
+        -> ( sin ` ( A F B ) )
+        = ( ( Im ` ( B / A ) ) / ( ( abs ` B ) / ( abs ` A ) ) ) ) $=
+      ( cc wcel cc0 wne wa co csin cfv cdiv cim cabs sinangdiv simprl simpll
+      simplr absdivd oveq2d eqtrd ) CGHCIJKDGHDIJKKCDELMNDCOLPNDCOLQNOLDCOLPNDQ
+      NCQNOLOLABCDEFRCGHCIJKDGHDIJKKDCOLQNDQNCQNOLDCOLPNOCGHCIJKDGHDIJKKDCCGHCI
+      JKDGHDIJSCGHCIJDGHDIJKTCGHCIJDGHDIJKUAUBUCUD $.
+  $}
+
+  $( Simplification of a quotient of absolute values, used in ~ sinangarea .
+     (Contributed by JAG, 12-Dec-2026.) $)
+  sinangareaalg $p |- ( ( ( A e. CC /\ A =/= 0 ) /\ ( B e. CC /\ B =/= 0 ) )
+      -> ( ( ( Im ` ( ( * ` A ) x. B ) ) / ( ( abs ` A ) ^ 2 ) )
+      / ( ( abs ` B ) / ( abs ` A ) ) )
+      = ( ( Im ` ( ( * ` A ) x. B ) ) / ( ( abs ` A ) x. ( abs ` B ) ) ) ) $=
+    ( cc wcel cc0 wne wa ccj cfv cmul co cim cabs cexp cdiv simpll simprl recnd
+    c2 abscld cjcld mulcld imcld sqcld simpl simprd absne0d divcld wb sqne0 syl
+    mpbird simprr divne0d divdiv3d sqvald oveq2d mulassd eqcomd divcan1d oveq1d
+    eqtrd mulcomd 3eqtrd ) ACDAEFGBCDBEFGGAHIBJKLIAMISNKOKBMIAMIOKOKAHIBJKLIBMI
+    AMIOKAMISNKJKOKAHIBJKLIAMIBMIJKOKACDAEFGBCDBEFGGAHIBJKLIAMISNKBMIAMIOKACDAE
+    FGBCDBEFGGAHIBJKLIACDAEFGBCDBEFGGAHIBJKACDAEFGBCDBEFGGAHIBACDAEFGBCDBEFGGAA
+    CDAEFBCDBEFGPUAACDAEFGBCDBEFQUBUCRACDAEFGBCDBEFGGAMIACDAEFGBCDBEFGGAMIACDAE
+    FGBCDBEFGGAACDAEFBCDBEFGPTRUDACDAEFGBCDBEFGGBMIAMIACDAEFGBCDBEFGGBMIACDAEFG
+    BCDBEFGGBACDAEFGBCDBEFQTRACDAEFGBCDBEFGGAMIACDAEFGBCDBEFGGAACDAEFBCDBEFGPTR
+    ACDAEFGBCDBEFGGAACDAEFBCDBEFGPACDAEFGBCDBEFGGACDAEFACDAEFGBCDBEFGUEUFUGUHAC
+    DAEFGBCDBEFGGAMISNKEFAMIEFACDAEFGBCDBEFGGAACDAEFBCDBEFGPACDAEFGBCDBEFGGACDA
+    EFACDAEFGBCDBEFGUEUFUGACDAEFGBCDBEFGGAMICDAMISNKEFAMIEFUIACDAEFGBCDBEFGGAMI
+    ACDAEFGBCDBEFGGAACDAEFBCDBEFGPTRAMIUJUKULACDAEFGBCDBEFGGBMIAMIACDAEFGBCDBEF
+    GGBMIACDAEFGBCDBEFGGBACDAEFGBCDBEFQTRACDAEFGBCDBEFGGAMIACDAEFGBCDBEFGGAACDA
+    EFBCDBEFGPTRACDAEFGBCDBEFGGBACDAEFGBCDBEFQACDAEFGBCDBEFUMUGACDAEFGBCDBEFGGA
+    ACDAEFBCDBEFGPACDAEFGBCDBEFGGACDAEFACDAEFGBCDBEFGUEUFUGUNUOACDAEFGBCDBEFGGB
+    MIAMIOKAMISNKJKAMIBMIJKAHIBJKLIOACDAEFGBCDBEFGGBMIAMIOKAMISNKJKBMIAMIOKAMIJ
+    KAMIJKBMIAMIJKAMIBMIJKACDAEFGBCDBEFGGBMIAMIOKAMISNKJKBMIAMIOKAMIAMIJKJKBMIA
+    MIOKAMIJKAMIJKACDAEFGBCDBEFGGAMISNKAMIAMIJKBMIAMIOKJACDAEFGBCDBEFGGAMIACDAE
+    FGBCDBEFGGAMIACDAEFGBCDBEFGGAACDAEFBCDBEFGPTRUPUQACDAEFGBCDBEFGGBMIAMIOKAMI
+    JKAMIJKBMIAMIOKAMIAMIJKJKACDAEFGBCDBEFGGBMIAMIOKAMIAMIACDAEFGBCDBEFGGBMIAMI
+    ACDAEFGBCDBEFGGBMIACDAEFGBCDBEFGGBACDAEFGBCDBEFQTRACDAEFGBCDBEFGGAMIACDAEFG
+    BCDBEFGGAACDAEFBCDBEFGPTRACDAEFGBCDBEFGGAACDAEFBCDBEFGPACDAEFGBCDBEFGGACDAE
+    FACDAEFGBCDBEFGUEUFUGUHACDAEFGBCDBEFGGAMIACDAEFGBCDBEFGGAACDAEFBCDBEFGPTRAC
+    DAEFGBCDBEFGGAMIACDAEFGBCDBEFGGAACDAEFBCDBEFGPTRURUSVBACDAEFGBCDBEFGGBMIAMI
+    OKAMIJKBMIAMIJACDAEFGBCDBEFGGBMIAMIACDAEFGBCDBEFGGBMIACDAEFGBCDBEFGGBACDAEF
+    GBCDBEFQTRACDAEFGBCDBEFGGAMIACDAEFGBCDBEFGGAACDAEFBCDBEFGPTRACDAEFGBCDBEFGG
+    AACDAEFBCDBEFGPACDAEFGBCDBEFGGACDAEFACDAEFGBCDBEFGUEUFUGUTVAACDAEFGBCDBEFGG
+    BMIAMIACDAEFGBCDBEFGGBMIACDAEFGBCDBEFGGBACDAEFGBCDBEFQTRACDAEFGBCDBEFGGAMIA
+    CDAEFGBCDBEFGGAACDAEFBCDBEFGPTRVCVDUQVB $.
+
+  ${
+    $d A x y $.  $d B x y $.
+    sinangarea.1 $e |- F
+        = ( x e. ( CC \ { 0 } ) , y e. ( CC \ { 0 } )
+        |-> ( Im ` ( log ` ( y / x ) ) ) ) $.
+    $( The sine of the signed angle from ` A ` to ` B ` is the signed area
+       ` ( Im `` ( ( * `` A ) x. B ) ) ` of the parallelogram spanned by ` A `
+       and ` B ` , divided by the product of their absolute values. ` F ` is
+       the signed angle function, as in ~ ang2exp .  (Contributed by JAG,
+       12-Dec-2026.) $)
+    sinangarea $p |- ( ( ( A e. CC /\ A =/= 0 ) /\ ( B e. CC /\ B =/= 0 ) )
+        -> ( sin ` ( A F B ) )
+        = ( ( Im ` ( ( * ` A ) x. B ) )
+        / ( ( abs ` A ) x. ( abs ` B ) ) ) ) $=
+      ( cc wcel cc0 wne wa co csin cfv ccj cmul cim cabs cdiv eqtrd imdivcjabs2
+      c2 cexp sinangabsdiv wceq adantrr oveq1d sinangareaalg ) CGHCIJKZDGHZDIJZ
+      KKZCDELMNZCONDPLQNZCRNZUBUCLSLZDRNZUOSLZSLZUNUOUQPLSLULUMDCSLQNZURSLUSABC
+      DEFUDULUTUPURSUIUJUTUPUEUKCDUAUFUGTCDUHT $.
+  $}
+
+  $( The side vectors at the vertices ` A ` and ` B ` of a triangle with
+     distinct vertices ` A ` , ` B ` , ` C ` are nonzero complex numbers.
+     (Contributed by JAG, 12-Dec-2026.) $)
+  lawsinside $p |- ( ( ( A e. CC /\ B e. CC /\ C e. CC )
+      /\ ( A =/= B /\ A =/= C /\ B =/= C ) )
+      -> ( ( ( ( B - A ) e. CC /\ ( B - A ) =/= 0 )
+      /\ ( ( C - A ) e. CC /\ ( C - A ) =/= 0 ) )
+      /\ ( ( ( C - B ) e. CC /\ ( C - B ) =/= 0 )
+      /\ ( ( A - B ) e. CC /\ ( A - B ) =/= 0 ) ) ) ) $=
+    ( cc wcel w3a wne wa co cc0 simpl simp2d simp1d subcld simpr necomd subne0d
+    cmin jca simp3d ) ADEBDECDEFABGACGBCGFHBARIDEBARIJGHCARIDECARIJGHHCBRIDECBR
+    IJGHABRIDEABRIJGHHADEBDECDEFABGACGBCGFHBARIDEBARIJGHCARIDECARIJGHADEBDECDEF
+    ABGACGBCGFHBARIDEBARIJGADEBDECDEFABGACGBCGFHBAADEBDECDEFABGACGBCGFHADEBDECD
+    EADEBDECDEFABGACGBCGFKLADEBDECDEFABGACGBCGFHADEBDECDEADEBDECDEFABGACGBCGFKM
+    NADEBDECDEFABGACGBCGFHBAADEBDECDEFABGACGBCGFHADEBDECDEADEBDECDEFABGACGBCGFK
+    LADEBDECDEFABGACGBCGFHADEBDECDEADEBDECDEFABGACGBCGFKMADEBDECDEFABGACGBCGFHA
+    BADEBDECDEFABGACGBCGFHABGACGBCGADEBDECDEFABGACGBCGFOMPQSADEBDECDEFABGACGBCG
+    FHCARIDECARIJGADEBDECDEFABGACGBCGFHCAADEBDECDEFABGACGBCGFHADEBDECDEADEBDECD
+    EFABGACGBCGFKTADEBDECDEFABGACGBCGFHADEBDECDEADEBDECDEFABGACGBCGFKMNADEBDECD
+    EFABGACGBCGFHCAADEBDECDEFABGACGBCGFHADEBDECDEADEBDECDEFABGACGBCGFKTADEBDECD
+    EFABGACGBCGFHADEBDECDEADEBDECDEFABGACGBCGFKMADEBDECDEFABGACGBCGFHACADEBDECD
+    EFABGACGBCGFHABGACGBCGADEBDECDEFABGACGBCGFOLPQSSADEBDECDEFABGACGBCGFHCBRIDE
+    CBRIJGHABRIDEABRIJGHADEBDECDEFABGACGBCGFHCBRIDECBRIJGADEBDECDEFABGACGBCGFHC
+    BADEBDECDEFABGACGBCGFHADEBDECDEADEBDECDEFABGACGBCGFKTADEBDECDEFABGACGBCGFHA
+    DEBDECDEADEBDECDEFABGACGBCGFKLNADEBDECDEFABGACGBCGFHCBADEBDECDEFABGACGBCGFH
+    ADEBDECDEADEBDECDEFABGACGBCGFKTADEBDECDEFABGACGBCGFHADEBDECDEADEBDECDEFABGA
+    CGBCGFKLADEBDECDEFABGACGBCGFHBCADEBDECDEFABGACGBCGFHABGACGBCGADEBDECDEFABGA
+    CGBCGFOTPQSADEBDECDEFABGACGBCGFHABRIDEABRIJGADEBDECDEFABGACGBCGFHABADEBDECD
+    EFABGACGBCGFHADEBDECDEADEBDECDEFABGACGBCGFKMADEBDECDEFABGACGBCGFHADEBDECDEA
+    DEBDECDEFABGACGBCGFKLNADEBDECDEFABGACGBCGFHABADEBDECDEFABGACGBCGFHADEBDECDE
+    ADEBDECDEFABGACGBCGFKMADEBDECDEFABGACGBCGFHADEBDECDEADEBDECDEFABGACGBCGFKLA
+    DEBDECDEFABGACGBCGFHABGACGBCGADEBDECDEFABGACGBCGFOMQSSS $.
+
+  $( Cancellation of a factor of the denominator.  (Contributed by JAG,
+     12-Dec-2026.) $)
+  lawsinalg $p |- ( ( A e. CC /\ ( B e. CC /\ B =/= 0 )
+      /\ ( C e. CC /\ C =/= 0 ) )
+      -> ( B x. ( A / ( B x. C ) ) ) = ( A / C ) ) $=
+    ( cc wcel cc0 wne wa w3a cmul cdiv simp1 simp2 simpld simp3 simprd divdiv1d
+    co eqcomd oveq2d divcld divassd divcan2d oveq1d 3eqtrd ) ADEZBDEZBFGZHZCDEZ
+    CFGZHZIZBABCJRKRZJRBABKRZCKRZJRZBUOJRZCKRZACKRUMUNUPBJUMUPUNUMABCUFUIULLZUM
+    UGUHUFUIULMZNZUMUJUKUFUIULOZNZUMUGUHVAPZUMUJUKVCPZQSTUMUSUQUMBUOCVBUMABUTVB
+    VEUAVDVFUBSUMURACKUMABUTVBVEUCUDUE $.
+
+  ${
+    $d A x y $.  $d B x y $.  $d C x y $.
+    lawsin.1 $e |- F
+        = ( x e. ( CC \ { 0 } ) , y e. ( CC \ { 0 } )
+        |-> ( Im ` ( log ` ( y / x ) ) ) ) $.
+    lawsin.2 $e |- X = ( abs ` ( B - C ) ) $.
+    lawsin.3 $e |- Y = ( abs ` ( A - C ) ) $.
+    lawsin.4 $e |- O = ( ( B - A ) F ( C - A ) ) $.
+    lawsin.5 $e |- P = ( ( C - B ) F ( A - B ) ) $.
+    $( Law of sines for a triangle with distinct vertices ` A ` , ` B ` , ` C `
+       in the complex plane. ` X ` and ` Y ` are the lengths of the sides
+       opposite ` A ` and ` B ` , and ` O ` and ` P ` are the signed angles at
+       ` A ` and ` B ` . ` F ` is the signed angle function, as in ~ ang2exp .
+       Compare the law of cosines ~ lawcos .  (Contributed by JAG,
+       12-Dec-2026.) $)
+    lawsin $p |- ( ( ( A e. CC /\ B e. CC /\ C e. CC )
+        /\ ( A =/= B /\ A =/= C /\ B =/= C ) )
+        -> ( X x. ( sin ` P ) ) = ( Y x. ( sin ` O ) ) ) $=
+      ( cc wcel cfv cmul co w3a wne csin cmin ccj cim cabs cdiv wceq a1i simp2d
+      wa simpl simp3d abssubd eqtrd fveq2i cc0 lawsinside simprd sinangarea syl
+      eqtrid oveq12d simpld cjcld mulcld imcld recnd absne0d jca 3jca lawsinalg
+      abscld lawsinarea eqcomd simp1d mulcomd oveq2d 3eqtrd ) CPQZDPQZEPQZUAZCD
+      UBCEUBDEUBUAZULZIFUCRZSTZEDUDTZUERZCDUDTZSTZUFRZWKUGRZUHTZDCUDTZUERZECUDT
+      ZSTZUFRZWPUGRZUHTZJHUCRZSTZWFWHWIUGRZWMXEWNSTUHTZSTZWOWFIXEWGXFSWFIDEUDTU
+      GRZXEIXHUIWFLUJWFDEWFWAWBWCWDWEUMZUKZWFWAWBWCXIUNZUOUPWFWGWIWKGTZUCRZXFFX
+      LUCOUQWFWIPQZWIURUBZULZWKPQZWKURUBZULZULZXMXFUIWFWPPQZWPURUBZULZWRPQZWRUR
+      UBZULZULZXTCDEUSZUTZABWIWKGKVAVBVCVDWFWMPQZXEPQZXEURUBZULZWNPQZWNURUBZULZ
+      UAXGWOUIWFYJYMYPWFWMWFWLWFWJWKWFWIWFXNXOWFXPXSYIVEZVEZVFWFXQXRWFXPXSYIUTZ
+      VEZVGVHVIWFYKYLWFXEWFWIYRVNVIWFWIYRWFXNXOYQUTVJVKWFYNYOWFWNWFWKYTVNVIWFWK
+      YTWFXQXRYSUTVJVKVLWMXEWNVMVBUPWFWMWTWNXAUHWFWTWMWFWDWTWMUIXICDEVOVBVPWFCD
+      WFWAWBWCXIVQZXJUOVDWFXDXBWFXDWRUGRZWTXAUUBSTZUHTZSTUUBWTUUBXASTZUHTZSTZXB
+      WFJUUBXCUUDSWFJCEUDTUGRZUUBJUUHUIWFMUJWFCEUUAXKUOUPWFXCWPWRGTZUCRZUUDHUUI
+      UCNUQWFYGUUJUUDUIWFYGXTYHVEZABWPWRGKVAVBVCVDWFUUDUUFUUBSWFUUCUUEWTUHWFXAU
+      UBWFXAWFWPWFYAYBWFYCYFUUKVEZVEZVNVIZWFUUBWFWRWFYDYEWFYCYFUUKUTZVEZVNVIZVR
+      VSVSWFWTPQZUUBPQZUUBURUBZULZXAPQZXAURUBZULZUAUUGXBUIWFUURUVAUVDWFWTWFWSWF
+      WQWRWFWPUUMVFUUPVGVHVIWFUUSUUTUUQWFWRUUPWFYDYEUUOUTVJVKWFUVBUVCUUNWFWPUUM
+      WFYAYBUULUTVJVKVLWTUUBXAVMVBVTVPVT $.
+  $}
+
+  $( The product of the sines of a sum and of a difference is a difference of
+     two squares.  (Contributed by JAG, 12-Dec-2026.) $)
+  sinaddsub $p |- ( ( A e. CC /\ B e. CC )
+      -> ( ( sin ` ( A + B ) ) x. ( sin ` ( A - B ) ) )
+      = ( ( ( sin ` A ) ^ 2 ) - ( ( sin ` B ) ^ 2 ) ) ) $=
+    ( cc wcel caddc co csin cmin cmul ccos c2 cexp oveq12d wceq sincl mulcld c1
+    cfv sqcld eqtrd sinadd sinsub adantr coscl adantl subsq eqtr4d sqmuld simpr
+    wa syl2anc sincossq syl mvlladdd oveq2d eqidd mul1subeqd 3eqtrd oveq1d 1cnd
+    simpl subcld mulcomd nnncan2 syl3anc ) ACDZBCDZUJZABEFGRZABHFGRZIFZAGRZBJRZ
+    IFZKLFZAJRZBGRZIFZKLFZHFZVLKLFZVQKLFZHFZVHVKVNVREFZVNVRHFZIFZVTVHVIWDVJWEIA
+    BUAABUBMVHVNCDVRCDVTWFNVHVLVMVFVLCDVGAOUCZVGVMCDVFBUDUEZPVHVPVQVFVPCDVGAUDU
+    CZVGVQCDVFBOUEZPVNVRUFUKUGVHVTWAWAWBIFZHFZWBWKHFZHFZWCVHVOWLVSWMHVHVOWAVMKL
+    FZIFWAQWBHFZIFWLVHVLVMWGWHUHVHWOWPWAIVHWBWOQVHVQWJSZVHVMWHSVHVGWBWOEFQNVFVG
+    UIBULUMUNUOVHWAWBWKVHVLWGSZWQVHWKUPUQURVHVSVPKLFZWBIFQWAHFZWBIFZWMVHVPVQWIW
+    JUHVHWSWTWBIVHWAWSQWRVHVPWISVHVFWAWSEFQNVFVGVAAULUMUNUSVHXAWBWTIFWMVHWTWBVH
+    QWAVHUTWRVBWQVCVHWBWAWKWQWRVHWBWAWQWRVCUQTURMVHWACDWBCDWKCDWNWCNWRWQVHWAWBW
+    RWQPWAWBWKVDVETT $.
+
+  $( Triple-angle formula for sine, in product form.  See ~ sin3t for the
+     polynomial form.  (Contributed by JAG, 12-Dec-2026.) $)
+  sin3tprod $p |- ( A e. CC -> ( sin ` ( 3 x. A ) )
+      = ( 4 x. ( ( ( sin ` A ) x. ( sin ` ( ( _pi / 3 ) + A ) ) )
+      x. ( sin ` ( ( _pi / 3 ) - A ) ) ) ) ) $=
+    ( cc wcel c3 cmul co csin cfv c4 cexp cmin cpi cdiv c2 picn 3cn a1i wceq c6
+    oveq2d caddc sin3t id sincld divcli addcld subcld mulassd sinaddsub syl2anc
+    3ne0 ccos c1 2cn 2ne0 reccli subdii halfthird oveq2i eqtr3i divreci oveq12i
+    csqrt 6cn nnne0i 3eqtr4i fveq2i coshalfpim ax-mp sincos6thpi simpri 3eqtr3i
+    6nn oveq1i 3re 3pos sqrtpclii recni sqdivi eqtri cc0 cle wbr ltleii sqsqrti
+    0re sq2 3eqtri oveq1d eqtrd 4cn 4ne0 sqcld subdid cn0 4nn0 nn0cn mulcld wne
+    mp1i divassd divcan2d eqtr3d mulcomd df-3 sincl 2nn0 expp1d 3eqtrrd oveq12d
+    3eqtrd eqtr4d ) ABCZDAEFGHDAGHZEFZIXNDJFZEFZKFZIXNLDMFZAUAFZGHZEFXSAKFZGHZE
+    FZEFZAUBXMYEIXNDIMFZXNNJFZKFZEFZEFZXRXMYDYIIEXMYDXNYAYCEFZEFYIXMXNYAYCXMAXM
+    UCZUDZXMXTXMXSAXSBCZXMLDOPUKUEZQZYLUFUDXMYBXMXSAYPYLUGUDUHXMYKYHXNEXMYKXSGH
+    ZNJFZYGKFZYHXMYNXMYKYSRYPYLXSAUIUJXMYRYFYGKYRYFRXMYRDVCHZNJFZNNJFZMFZDUUBMF
+    YFYRYTNMFZNJFUUCYQUUDNJLNMFZXSKFZULHZLSMFZULHZYQUUDUUFUUHULLUMNMFZEFZLUMDMF
+    ZEFZKFZLUMSMFZEFZUUFUUHLUUJUULKFZEFUUNUUPLUUJUULONUNUOUPDPUKUPUQUUQUUOLEURU
+    SUTUUEUUKXSUUMKLNOUNUOVALDOPUKVAVBLSOVDSVMVEVAVFVGYNUUGYQRYOXSVHVIUUHGHUUJR
+    UUIUUDRVJVKVLVNYTNYTDVOVPVQVRUNUOVSVTUUADUUBMWADWBWCUUADRWADWFVOVPWDDVOWEVI
+    VNUUBIDMWGUSWHQWIWJTWJTXMYJIXNYFEFZXNYGEFZKFZEFIUUREFZIUUSEFZKFXRXMYIUUTIEX
+    MXNYFYGYMYFBCXMDIPWKWLUEQZXMXNYMWMZWNTXMIUURUUSIWOCIBCXMWPIWQWTZXMXNYFYMUVC
+    WRXMXNYGYMUVDWRWNXMUVAXOUVBXQKXMUVAXNDEFZXOXMIUVFIMFZEFUVAUVFXMUVGUURIEXMXN
+    DIYMDBCXMPQZUVEIWAWSXMWLQZXATXMUVFIXMXNDYMUVHWRUVEUVIXBXCXMXNDYMUVHXDWJXMUU
+    SXPIEXMXPXNNUMUAFZJFYGXNEFUUSXMDUVJXNJDUVJRXMXEQTXMXNNAXFZNWOCXMXGQXHXMYGXN
+    XMXNUVKWMUVKXDXITXJXKWJXL $.
+
+  ${
+    efi11d.s $e |- ( ph -> S e. RR ) $.
+    efi11d.t $e |- ( ph -> T e. RR ) $.
+    efi11d.1 $e |- ( ph -> S e. ( -u _pi (,] _pi ) ) $.
+    efi11d.2 $e |- ( ph -> T e. ( -u _pi (,] _pi ) ) $.
+    efi11d.3 $e |- ( ph
+        -> ( exp ` ( _i x. S ) ) = ( exp ` ( _i x. T ) ) ) $.
+    $( Two real numbers in ` ( -u _pi (,] _pi ) ` are equal if the exponentials
+       of their products with ` _i ` are equal.  (Contributed by JAG,
+       12-Dec-2026.) $)
+    efi11d $p |- ( ph -> S = T ) $=
+      ( ci wcel a1i cmul co cfv wceq cpi cim clt wbr cle cc ax-icn cc0 wne ine0
+      recnd ce clog crn cneg w3a mulcld cxr cioc pire renegcli rexri rexr ax-mp
+      cr iocgtlb syl3anc mulcomd fveq2d immul2 syl2anc eqtrd imi oveq2d mulridd
+      c1 3eqtrd breqtrrd iocleub eqbrtrd 3jca ellogrn sylibr logef syl mulcanad
+      eqtr3d ) ABCIABDUFZACEUFZIUAJZAUBKZIUCUDAUEKAIBLMZUGNZUHNZWGICLMZAWGUHUIZ
+      JZWIWGOAWGUAJZPUJZWGQNZRSZWOPTSZUKWLAWMWPWQAIBWFWCULAWNBWORAWNUMJZPUMJZBW
+      NPUNMZJZWNBRSWRAWNPUOUPUQKZWSAPUTJWSUOPURUSKZFWNPBVAVBAWOBIQNZLMZBVKLMBAW
+      OBILMZQNZXEAWGXFQAIBWFWCVCVDABUTJWEXGXEODWFBIVEVFVGAXDVKBLXDVKOAVHKZVIABW
+      CVJVLZVMAWOBPTXIAWRWSXABPTSXBXCFWNPBVNVBVOVPWGVQVRWGVSVTAWIWJUGNZUHNZWJAW
+      HXJUHHVDAWJWKJZXKWJOAWJUAJZWNWJQNZRSZXNPTSZUKXLAXMXOXPAICWFWDULAWNCXNRAWR
+      WSCWTJZWNCRSXBXCGWNPCVAVBAXNCXDLMZCVKLMCAXNCILMZQNZXRAWJXSQAICWFWDVCVDACU
+      TJWEXTXROEWFCIVEVFVGAXDVKCLXHVIACWDVJVLZVMAXNCPTYAAWRWSXQCPTSXBXCGWNPCVNV
+      BVOVPWJVQVRWJVSVTVGWBWA $.
+  $}
+
+  ${
+    $d A x y $.  $d B x y $.
+    angexp.1 $e |- F
+        = ( x e. ( CC \ { 0 } ) , y e. ( CC \ { 0 } )
+        |-> ( Im ` ( log ` ( y / x ) ) ) ) $.
+    angexp.a $e |- ( ph -> A e. CC ) $.
+    angexp.an $e |- ( ph -> A =/= 0 ) $.
+    angexp.b $e |- ( ph -> B e. CC ) $.
+    angexp.bn $e |- ( ph -> B =/= 0 ) $.
+    $( The exponential of ` _i ` times the signed angle from ` A ` to ` B ` is
+       the unit vector in the direction of ` ( B / A ) ` . ` F ` is the signed
+       angle function.  See ~ ang2exp for the version with twice the angle.
+       (Contributed by JAG, 12-Dec-2026.) $)
+    angexp $p |- ( ph -> ( exp ` ( _i x. ( A F B ) ) )
+        = ( ( B / A ) / ( abs ` ( B / A ) ) ) ) $=
+      ( ci co cmul ce cfv cdiv clog cim cabs angvald oveq2d fveq2d divcld eqtrd
+      divne0d efiargd ) ALDEFMZNMZOPLEDQMZRPSPZNMZOPUJUJTPQMAUIULOAUHUKLNABCFDE
+      GHIJKUAUBUCAUJAEDJHIUDAEDJHKIUFUGUE $.
+  $}
+
+  ${
+    $d U x y $.  $d V x y $.  $d W x y $.
+    angexpadd.1 $e |- F
+        = ( x e. ( CC \ { 0 } ) , y e. ( CC \ { 0 } )
+        |-> ( Im ` ( log ` ( y / x ) ) ) ) $.
+    angexpadd.u $e |- ( ph -> U e. CC ) $.
+    angexpadd.un $e |- ( ph -> U =/= 0 ) $.
+    angexpadd.v $e |- ( ph -> V e. CC ) $.
+    angexpadd.vn $e |- ( ph -> V =/= 0 ) $.
+    angexpadd.w $e |- ( ph -> W e. CC ) $.
+    angexpadd.wn $e |- ( ph -> W =/= 0 ) $.
+    $( Addition of the signed angles from ` U ` to ` V ` and from ` V ` to
+       ` W ` , expressed with exponentials.  The angles themselves add only up
+       to a multiple of ` ( 2 x. _pi ) ` . ` F ` is the signed angle function,
+       as in ~ ang2exp .  (Contributed by JAG, 12-Dec-2026.) $)
+    angexpadd $p |- ( ph
+        -> ( ( exp ` ( _i x. ( U F V ) ) ) x. ( exp ` ( _i x. ( V F W ) ) ) )
+        = ( exp ` ( _i x. ( U F W ) ) ) ) $=
+      ( ci co cmul cfv cdiv cabs ce angexp oveq12d divcld recnd divne0d absne0d
+      abscld mulcomd oveq2d divcan5d 3eqtrd absmuld fveq2d eqtr3d eqtrd eqtr4d
+      divmuldivd ) AODFEPQPUARZOFGEPQPUARZQPZGDSPZVBTRZSPZODGEPQPUARAVAFDSPZVET
+      RZSPZGFSPZVHTRZSPZQPZVDAUSVGUTVJQABCDFEHIJKLUBABCFGEHKLMNUBUCAVKVEVHQPZVF
+      VIQPZSPVDAVEVFVHVIAFDKIJUDZAVFAVEVNUHUEAGFMKLUDZAVIAVHVOUHUEAVEVNAFDKILJU
+      FUGAVHVOAGFMKNLUFUGURAVLVBVMVCSAVLFGQPZDFQPZSPVPFDQPZSPVBAFDGFKIMKJLURAVQ
+      VRVPSADFIKUIUJAGDFMIKJLUKULZAVLTRVMVCAVEVHVNVOUMAVLVBTVSUNUOUCUPUPABCDGEH
+      IJMNUBUQ $.
+  $}
+
+  ${
+    $d A x y $.  $d B x y $.
+    angeqd.1 $e |- F
+        = ( x e. ( CC \ { 0 } ) , y e. ( CC \ { 0 } )
+        |-> ( Im ` ( log ` ( y / x ) ) ) ) $.
+    angeqd.a $e |- ( ph -> A e. CC ) $.
+    angeqd.an $e |- ( ph -> A =/= 0 ) $.
+    angeqd.b $e |- ( ph -> B e. CC ) $.
+    angeqd.bn $e |- ( ph -> B =/= 0 ) $.
+    angeqd.s $e |- ( ph -> S e. RR ) $.
+    angeqd.2 $e |- ( ph -> S e. ( -u _pi (,] _pi ) ) $.
+    angeqd.3 $e |- ( ph
+        -> ( exp ` ( _i x. ( A F B ) ) ) = ( exp ` ( _i x. S ) ) ) $.
+    $( The signed angle from ` A ` to ` B ` equals a number ` S ` in
+       ` ( -u _pi (,] _pi ) ` if the exponentials of their products with ` _i `
+       are equal. ` F ` is the signed angle function, as in ~ ang2exp .
+       (Contributed by JAG, 12-Dec-2026.) $)
+    angeqd $p |- ( ph -> ( A F B ) = S ) $=
+      ( co cpi cneg cioc cr wss negpitopissre a1i angcld sseldd efi11d ) ADEGPZ
+      FAQRQSPZTUGUHTUAAUBUCABCGDEHIJKLUDZUEMUINOUF $.
+  $}
+
+  $( The square of the sine of a sum.  For the angles of a triangle this is the
+     law of cosines ~ lawcos with each side replaced by the sine of the
+     opposite angle.  (Contributed by JAG, 12-Dec-2026.) $)
+  sinaddsq $p |- ( ( A e. CC /\ B e. CC ) -> ( ( sin ` ( A + B ) ) ^ 2 )
+      = ( ( ( ( sin ` A ) ^ 2 ) + ( ( sin ` B ) ^ 2 ) )
+      + ( 2 x. ( ( ( sin ` A ) x. ( sin ` B ) )
+      x. ( cos ` ( A + B ) ) ) ) ) ) $=
+    ( cc wcel caddc co csin c2 cexp cmul ccos cmin mulcld eqtrd c1 sqcld oveq2d
+    cfv 3eqtrd mulcomd wa sinadd oveq1d wceq sincl adantr adantl binom2 syl2anc
+    coscl simpr sincossq syl mvlladdd eqidd mul1subeqd mul4d oveq12d simpl 1cnd
+    sqmuld subcld add32d addsub4d eqcomd 2timesd eqtr4d addcld subadd23d cosadd
+    2cnd subdid sqvald eqtr3d ) ACDZBCDZUAZABEFZGRZHIFZAGRZHIFZBGRZHIFZEFZHWAWC
+    JFZAKRZBKRZJFZJFZJFZHWBWDJFZJFZLFZEFZWEHWFVRKRZJFZJFZEFVQVTWBWLLFZWKEFZWDWL
+    LFZEFZWOVQVTWAWHJFZHIFZHXCWGWCJFZJFZJFZEFZXEHIFZEFZXBVQVTXCXEEFZHIFZXJVQVSX
+    KHIABUBUCVQXCCDXECDXLXJUDVQWAWHVOWACDVPAUEUFZVPWHCDVOBUJUGZMVQWGWCVOWGCDVPA
+    UJUFZVPWCCDVOBUEUGZMXCXEUHUINVQXHWTXIXAEVQXDWSXGWKEVQXDWBWHHIFZJFWBOWDLFZJF
+    WSVQWAWHXMXNVAVQXQXRWBJVQWDXQOVQWCXPPZVQWHXNPVQVPWDXQEFOUDVOVPUKBULUMUNQVQW
+    BWDWLVQWAXMPZXSVQWLUOUPSVQXFWJHJVQXFXCWCWGJFZJFWFWHWGJFZJFWJVQXEYAXCJVQWGWC
+    XOXPTQVQWAWHWCWGXMXNXPXOUQVQYBWIWFJVQWHWGXNXOTQSQURVQXIWGHIFZWDJFOWBLFZWDJF
+    ZXAVQWGWCXOXPVAVQYCYDWDJVQWBYCOXTVQWGXOPVQVOWBYCEFOUDVOVPUSAULUMUNUCVQYEWDY
+    DJFXAVQYDWDVQOWBVQUTXTVBXSTVQWDWBWLXSXTVQWDWBXSXTTUPNSURNVQXBWEWMLFZWKEFZWO
+    VQXBWSXAEFZWKEFYGVQWSWKXAVQWBWLXTVQWBWDXTXSMZVBVQHWJVQVKZVQWFWIVQWAWCXMXPMZ
+    VQWGWHXOXNMZMZMZVQWDWLXSYIVBVCVQYHYFWKEVQYHWEWLWLEFZLFZYFVQYPYHVQWBWDWLWLXT
+    XSYIYIVDVEVQWMYOWELVQWLYIVFQVGUCNVQWEWMWKVQWBWDXTXSVHVQHWLYJYIMYNVINNVQWRWN
+    WEEVQWRHWJWLLFZJFWNVQWQYQHJVQWQWFWIWFLFZJFWJWFWFJFZLFYQVQWPYRWFJABVJQVQWFWI
+    WFYKYLYKVLVQYSWLWJLVQWFHIFYSWLVQWFYKVMVQWAWCXMXPVAVNQSQVQHWJWLYJYMYIVLNQVG
+    $.
+
+  ${
+    $d A x y $.  $d B x y $.  $d C x y $.
+    morlemrad.f $e |- F
+        = ( x e. ( CC \ { 0 } ) , y e. ( CC \ { 0 } )
+        |-> ( Im ` ( log ` ( y / x ) ) ) ) $.
+    morlemrad.a $e |- ( ph -> A e. CC ) $.
+    morlemrad.b $e |- ( ph -> B e. CC ) $.
+    morlemrad.c $e |- ( ph -> C e. CC ) $.
+    morlemrad.ab $e |- ( ph -> A =/= B ) $.
+    morlemrad.bc $e |- ( ph -> B =/= C ) $.
+    morlemrad.ca $e |- ( ph -> C =/= A ) $.
+    morlemrad.x $e |- X = ( ( ( B - A ) F ( C - A ) ) / 3 ) $.
+    morlemrad.y $e |- Y = ( ( ( C - B ) F ( A - B ) ) / 3 ) $.
+    morlemrad.o $e |- ( ph
+        -> ( ( B - A ) F ( C - A ) ) e. ( 0 (,) _pi ) ) $.
+    morlemrad.s $e |- ( ph -> S e. RR ) $.
+    morlemrad.1 $e |- ( ph -> ( abs ` ( B - C ) )
+        = ( 2 x. ( S x. ( sin ` ( 3 x. X ) ) ) ) ) $.
+    $( Lemma for ~ morleyTrig .  If the side from ` B ` to ` C ` of the
+       triangle with vertices ` A ` , ` B ` , ` C ` is ` ( 2 x. S ) ` times the
+       sine of the angle at ` A ` , then the side from ` C ` to ` A ` is
+       ` ( 2 x. S ) ` times the sine of the angle at ` B ` , so ` S ` is the
+       radius of the circumscribed circle. ` X ` and ` Y ` are one third of the
+       angles at ` A ` and ` B ` .  (Contributed by JAG, 12-Dec-2026.) $)
+    morlemrad $p |- ( ph -> ( abs ` ( C - A ) )
+        = ( 2 x. ( S x. ( sin ` ( 3 x. Y ) ) ) ) ) $=
+      ( cmin co cabs cfv c2 c3 cmul csin abssubd subcld abscld recnd cc 2cn a1i
+      wcel cdiv wceq oveq2d cc0 cpi cioo caddc ang180pos simp1d elioore syl 3cn
+      cr wne divcan2d eqtrd eqeltrd sincld mulcld resincl clt sinq12gt0 gt0ne0d
+      3ne0 wbr fveq2d w3a wa 3jca necomd jca lawsin eqtr4d oveq1d mul32d eqtr3d
+      eqid mulassd mulcan2ad ) ADFUCUDZUEUFZFDUCUDZUEUFUGGUHJUIUDZUJUFZUIUDZUIU
+      DZADFLNUKAWSXDUHIUIUDZUJUFZAWSAWRADFLNULUMUNAUGXCUGUOURAUPUQZAGXBAGUAUNZA
+      XAAXAAXAFEUCUDDEUCUDHUDZVKAXAUHXIUHUSUDZUIUDXIAJXJUHUIJXJUTASUQVAAXIUHAXI
+      AXIVBVCVDUDZURZXIVKURAXLWREFUCUDZHUDZXKURXIXNVEUDEDUCUDWTHUDZVEUDVCUTABCD
+      EFHKLMNOPQTVFVGXIVBVCVHVIZUNUHUOURAVJUQZUHVBVLAWBUQZVMVNZXPVOUNVPZVQZVQAX
+      FAXEVKURXFVKURAXEXOVKAXEUHXOUHUSUDZUIUDXOAIYBUHUIIYBUTARUQVAAXOUHAXOAXOXK
+      URXOVKURTXOVBVCVHVIZUNXQXRVMVNZYCVOXEVRVIUNZAXFAXEXKURVBXFVSWCAXEXOXKYDTV
+      OXEVTVIWAAXMUEUFZXBUIUDZWSXFUIUDZXDXFUIUDZAYGWSXOUJUFZUIUDZYHAYGYFXIUJUFZ
+      UIUDZYKAXBYLYFUIAXAXIUJXSWDVAADUOURZEUOURZFUOURZWEZDEVLZDFVLZEFVLZWEZWFYM
+      YKUTAYQUUAAYNYOYPLMNWGAYRYSYTOAFDQWHPWGWIBCDEFXIHXOYFWSKYFWOWSWOXOWOXIWOW
+      JVIVNAXFYJWSUIAXEXOUJYDWDVAWKAYGUGGXFUIUDZUIUDZXBUIUDZYIAYFUUCXBUIUBWLAUU
+      DUGXCXFUIUDZUIUDZYIAUUDUGUUBXBUIUDZUIUDUUFAUGUUBXBXGAGXFXHYEVQXTWPAUUGUUE
+      UGUIAGXFXBXHYEXTWMVAVNAUGXCXFXGYAYEWPWKVNWNWQWN $.
+  $}
+
+  ${
+    $d T x y $.  $d U x y $.  $d V x y $.  $d W x y $.
+    morlemang.1 $e |- F
+        = ( x e. ( CC \ { 0 } ) , y e. ( CC \ { 0 } )
+        |-> ( Im ` ( log ` ( y / x ) ) ) ) $.
+    morlemang.u $e |- ( ph -> U e. CC ) $.
+    morlemang.un $e |- ( ph -> U =/= 0 ) $.
+    morlemang.v $e |- ( ph -> V e. CC ) $.
+    morlemang.vn $e |- ( ph -> V =/= 0 ) $.
+    morlemang.w $e |- ( ph -> W e. CC ) $.
+    morlemang.wn $e |- ( ph -> W =/= 0 ) $.
+    morlemang.t $e |- ( ph -> T e. CC ) $.
+    morlemang.tn $e |- ( ph -> T =/= 0 ) $.
+    morlemang.z $e |- ( ph -> Z e. RR ) $.
+    morlemang.uv $e |- ( ph -> ( U F V ) = Z ) $.
+    morlemang.wt $e |- ( ph -> ( W F T ) = Z ) $.
+    morlemang.ut $e |- ( ph -> ( U F T ) = ( 3 x. Z ) ) $.
+    morlemang.gt $e |- ( ph -> 0 < Z ) $.
+    morlemang.lt $e |- ( ph -> ( 3 x. Z ) < _pi ) $.
+    $( Lemma for ~ morleyTrig .  If the signed angle from ` U ` to ` T ` is
+       ` ( 3 x. Z ) ` , and those from ` U ` to ` V ` and from ` W ` to ` T `
+       are ` Z ` , then the angle from ` V ` to ` W ` is also ` Z ` . ` F ` is
+       the signed angle function, as in ~ ang2exp .  Compare Theorem 13 of
+       [Coghetto] p. 76.  (Contributed by JAG, 12-Dec-2026.) $)
+    morlemang $p |- ( ph -> ( V F W ) = Z ) $=
+      ( cpi cneg cioc co wcel cr clt wbr cle w3a cc0 pire a1i renegcld pipos wb
+      0red lt0neg2 ax-mp mpbi lttrd c2 cmul 2re remulcld caddc ltaddpos syl2anc
+      mpbid recnd 2timesd breqtrrd c3 3re c1 adddirp1d wceq 2p1e3 oveq1d eqtr3d
+      breqtrd ltled 3jca cxr rexrd elioc2 mpbird ci ce cfv ax-icn negpitopissre
+      cc wss angcld sseldd mulcld efcld wne efne0 oveq2d fveq2d angexpadd eqtrd
+      syl adddid efadd mulcan2ad angeqd mulcanad ) ABCGHIFJMNOPSAIUEUFZUEUGUHZU
+      IZIUJUIZXOIUKULZIUEUMULZUNZAXRXSXTSAXOUOIAUEUEUJUIZAUPUQZURZAVAZSXOUOUKUL
+      ZAUOUEUKULZYFUSYBYGYFUTUPUEVBVCVDUQZUCVEAIUESYCAIVFIVGUHZUESAVFIVFUJUIAVH
+      UQZSVIZYCAIIIVJUHZYIUKAUOIUKULZIYLUKULZUCAXRXRYMYNUTSSIIVKVLVMAIAISVNZVOZ
+      VPZAYIVQIVGUHZUEYKAVQIVQUJUIAVRUQSVIYCAYIYIIVJUHZYRUKAYMYIYSUKULZUCAXRYIU
+      JUIZYMYTUTSYKIYIVKVLVMAVFVSVJUHZIVGUHYSYRAVFIAVFYJVNYOVTAUUBVQIVGUUBVQWAA
+      WBUQWCWDZWEUDVEZVEWFWGAXOWHUIZYBXQYAUTAXOYDWIZYCXOUEIWJVLWKAWLGHFUHZVGUHZ
+      WMWNZWLIVGUHZWMWNZUUKAUUHAWLUUGWLWQUIAWOUQZAUUGAXPUJUUGXPUJWRAWPUQZABCFGH
+      JMNOPWSWTVNXAXBAUUJAWLIUULYOXAZXBZUUOAUUJWQUIZUUKUOXCUUNUUJXDXIZAUUKUUIVG
+      UHZWLYIVGUHZWMWNZUUKUUKVGUHZAUURWLEHFUHZVGUHZWMWNZUUTAWLEGFUHZVGUHZWMWNZU
+      UIVGUHUURUVDAUVGUUKUUIVGAUVFUUJWMAUVEIWLVGTXEXFWCABCEFGHJKLMNOPXGWDAUVCUU
+      SWMAUVBYIWLVGABCEHYIFJKLOPYKAYIXPUIZUUAXOYIUKULZYIUEUMULZUNZAUUAUVIUVJYKA
+      XOUOYIYDYEYKYHAUOIYIYESYKUCYQVEVEAYIUEYKYCUUDWFWGAUUEYBUVHUVKUTUUFYCXOUEY
+      IWJVLWKAUVDUUTUUKAUVCAWLUVBUULAUVBAXPUJUVBUUMABCFEHJKLOPWSWTVNXAXBAUUSAWL
+      YIUULAYIYKVNZXAZXBUUOUUQAUVDUUKVGUHZWLYRVGUHZWMWNZUUTUUKVGUHZAUVNWLEDFUHZ
+      VGUHZWMWNZUVPAUVDWLHDFUHZVGUHZWMWNZVGUHUVNUVTAUWCUUKUVDVGAUWBUUJWMAUWAIWL
+      VGUAXEXFXEABCEFHDJKLOPQRXGWDAUVSUVOWMAUVRYRWLVGUBXEXFXHAUUSUUJVJUHZWMWNZU
+      VPUVQAUWDUVOWMAWLYSVGUHUWDUVOAWLYIIUULUVLYOXJAYSYRWLVGUUCXEWDXFAUUSWQUIUU
+      PUWEUVQWAUVMUUNUUSUUJXKVLWDXHXLXMXEXFXHAUUTUUJUUJVJUHZWMWNZUVAAUUSUWFWMAU
+      USWLYLVGUHUWFAYIYLWLVGYPXEAWLIIUULYOYOXJXHXFAUUPUUPUWGUVAWAUUNUUNUUJUUJXK
+      VLXHXHXNXM $.
+  $}
+
+  ${
+    $d A x y $.  $d B x y $.  $d C x y $.  $d P x y $.
+    morlemside.f $e |- F
+        = ( x e. ( CC \ { 0 } ) , y e. ( CC \ { 0 } )
+        |-> ( Im ` ( log ` ( y / x ) ) ) ) $.
+    morlemside.a $e |- ( ph -> A e. CC ) $.
+    morlemside.b $e |- ( ph -> B e. CC ) $.
+    morlemside.c $e |- ( ph -> C e. CC ) $.
+    morlemside.p $e |- ( ph -> P e. CC ) $.
+    morlemside.ab $e |- ( ph -> A =/= B ) $.
+    morlemside.bc $e |- ( ph -> B =/= C ) $.
+    morlemside.ca $e |- ( ph -> C =/= A ) $.
+    morlemside.pb $e |- ( ph -> P =/= B ) $.
+    morlemside.pc $e |- ( ph -> P =/= C ) $.
+    morlemside.x $e |- X = ( ( ( B - A ) F ( C - A ) ) / 3 ) $.
+    morlemside.y $e |- Y = ( ( ( C - B ) F ( A - B ) ) / 3 ) $.
+    morlemside.z $e |- Z = ( ( ( A - C ) F ( B - C ) ) / 3 ) $.
+    morlemside.o $e |- ( ph
+        -> ( ( B - A ) F ( C - A ) ) e. ( 0 (,) _pi ) ) $.
+    morlemside.1 $e |- ( ph -> ( ( C - B ) F ( P - B ) ) = Y ) $.
+    morlemside.2 $e |- ( ph -> ( ( P - C ) F ( B - C ) ) = Z ) $.
+    morlemside.s $e |- ( ph -> S e. RR ) $.
+    morlemside.3 $e |- ( ph -> ( abs ` ( B - C ) )
+        = ( 2 x. ( S x. ( sin ` ( 3 x. X ) ) ) ) ) $.
+    $( Lemma for ~ morleyTrig .  The distances from the point ` P ` , where the
+       trisectors from ` B ` and ` C ` next to the side from ` B ` to ` C `
+       meet, to the vertices ` C ` and ` B ` . ` X ` , ` Y ` , ` Z ` are one
+       third of the angles at ` A ` , ` B ` , ` C ` , and ` S ` is the radius
+       of the circumscribed circle, as in ~ morlemrad .  The proof applies the
+       law of sines ~ lawsin to the triangle with vertices ` B ` , ` C ` ,
+       ` P ` , and simplifies with ~ sin3tprod .  Compare Theorem 12 of
+       [Coghetto] p. 76.  (Contributed by JAG, 12-Dec-2026.) $)
+    morlemside $p |- ( ph -> ( ( abs ` ( P - C ) )
+        = ( 8 x. ( S x. ( ( ( sin ` X ) x. ( sin ` Y ) )
+        x. ( sin ` ( ( _pi / 3 ) + X ) ) ) ) )
+        /\ ( abs ` ( P - B ) )
+        = ( 8 x. ( S x. ( ( ( sin ` X ) x. ( sin ` Z ) )
+        x. ( sin ` ( ( _pi / 3 ) + X ) ) ) ) ) ) ) $=
+      ( cmin co cabs cfv c8 csin cmul c3 cdiv caddc wceq subcld abscld recnd cc
+      cpi wcel 8cn a1i cr cc0 cioo elioore syl 3re 3ne0 redivcld eqeltrd sincld
+      wne ang180pos simp1d mulcld pire addcld resubcld resincl clt wbr readdcld
+      w3a simp2d cxr 0xr rexrd ioogtlb syl3anc 3pos divgt0d breqtrrd addgt0d wb
+      ltaddpos syl2anc mpbid 3cn divcan3d adddid oveq2d divcan2d oveq12d simp3d
+      eqtrd 3eqtrd oveq1d eqtr3d breqtrd 1lt3 crp 1rp lttrd 3jca elioo2 addcomd
+      c1 mpbird mvrladdd eqcomd fveq2d wa jca eqid lawsin necomd eqtr4d mulassd
+      c2 c4 mul32d mulcan2ad 3rp pipos elrpd ltdiv2d picn div1d gt0ne0d addassd
+      sinq12gt0 sinpim sin3tprod 4cn mul12d 2cnd 2t4e8 abssubd ) AGFUKULZUMUNZU
+      OHJUPUNZKUPUNZUQULZVFURUSULZJUTULZUPUNZUQULZUQULZUQULZVAGEUKULZUMUNZUOHUU
+      SLUPUNZUQULZUVDUQULZUQULZUQULZVAAUURUVGUVBJUKULZUPUNZAUURAUUQAGFQPVBVCVDA
+      UOUVFUOVEVGAVHVIZAHUVEAHUIVDZAUVAUVDAUUSUUTAJAJAJEDUKULFDUKULIULZURUSULZV
+      JJUVTVAAUCVIZAUVSURAUVSVKVFVLULZVGZUVSVJVGUFUVSVKVFVMVNZURVJVGAVOVIZURVKV
+      TAVPVIZVQVRZVDZVSZAKAKAKFEUKULZDEUKULIULZURUSULZVJKUWLVAAUDVIZAUWKURAUWKU
+      WBVGZUWKVJVGAUWNDFUKULEFUKULZIULZUWBVGZUWKUWPUTULZUVSUTULZVFVAZABCDEFIMNO
+      PRSTUFWAZWBZUWKVKVFVMVNZUWEUWFVQVRZVDZVSZWCAUVCAUVBJAUVBAVFURVFVJVGAWDVIZ
+      UWEUWFVQZVDUWHWEVSZWCZWCZWCAUVPAUVOVJVGUVPVJVGAUVBJUXHUWGWFUVOWGVNVDZAUVP
+      AVKKLUTULZUPUNZUVPWHAUXMUWBVGZVKUXNWHWIAUXOUXMVJVGZVKUXMWHWIZUXMVFWHWIZWK
+      ZAUXPUXQUXRAKLUXDALUWPURUSULZVJLUXTVAAUEVIZAUWPURAUWQUWPVJVGAUWNUWQUWTUXA
+      WLZUWPVKVFVMVNZUWEUWFVQVRZWJZAKLUXDUYDAVKUWLKWHAUWKURUXCUWEAVKWMVGZVFWMVG
+      ZUWNVKUWKWHWIUYFAWNVIZAVFUXGWOZUXBVKVFUWKWPWQVKURWHWIAWRVIZWSUWMWTZAVKUXT
+      LWHAUWPURUYCUWEAUYFUYGUWQVKUWPWHWIUYHUYIUYBVKVFUWPWPWQUYJWSUYAWTZXAAUXMUV
+      BVFUYEUXHUXGAUXMUXMJUTULZUVBWHAVKJWHWIZUXMUYMWHWIZAVKUVTJWHAUVSURUWDUWEAU
+      YFUYGUWCVKUVSWHWIUYHUYIUFVKVFUVSWPWQUYJWSUWAWTAJVJVGUXPUYNUYOXBUWGUYEJUXM
+      XCXDXEAURUYMUQULZURUSULUYMUVBAUYMURAUXMJAKLUXEALUYDVDZWEZUWHWEURVEVGAXFVI
+      ZUWFXGAUYPVFURUSAUYPURUXMUQULZURJUQULZUTULUWSVFAURUXMJUYSUYRUWHXHAUYTUWRV
+      UAUVSUTAUYTURKUQULZURLUQULZUTULUWRAURKLUYSUXEUYQXHAVUBUWKVUCUWPUTAVUBURUW
+      LUQULUWKAKUWLURUQUWMXIAUWKURAUWKUXCVDUYSUWFXJXMAVUCURUXTUQULUWPALUXTURUQU
+      YAXIAUWPURAUWPUYCVDUYSUWFXJXMXKXMAVUAURUVTUQULUVSAJUVTURUQUWAXIAUVSURAUVS
+      UWDVDUYSUWFXJXMXKAUWNUWQUWTUXAXLXNXOXPZXQAUVBVFYEUSULZVFWHAYEURWHWIZUVBVU
+      EWHWIVUFAXRVIAYEURVFYEXSVGAXTVIURXSVGAUUAVIAVFUXGVKVFWHWIAUUBVIUUCUUDXEAV
+      FVFVEVGAUUEVIUUFXQYAZYBAUYFUYGUXOUXSXBUYHUYIVKVFUXMYCXDYFUXMUUIVNAUXMUVOU
+      PAUVOUXMAUVBJUXMUWHUYRAUYMUVBJUXMUTULVUDAUXMJUYRUWHYDXPYGYHYIZXQUUGZAUWOU
+      MUNZUUTUQULZUURUVPUQULZUVGUVPUQULZAVUKUUREGUKULFGUKULIULZUPUNZUQULZVULAVU
+      JUWJUVHIULZUPUNZUQULZVUKVUPAVURUUTVUJUQAVUQKUPUGYIXIAGVEVGZEVEVGZFVEVGZWK
+      ZGEVTZGFVTZEFVTZWKZYJVUSVUPVAAVVCVVGAVUTVVAVVBQOPYBAVVDVVEVVFUAUBSYBYKBCG
+      EFVUQIVUNVUJUURMVUJYLUURYLVUNYLZVUQYLYMVNXPAVUOUVPUURUQAVUOUXNUVPAVUOVFUX
+      MUKULZUPUNZUXNAVUNVVIUPAVVIVUNAVFUXMVUNUYRAVUNAVUNUWBVGZVUNVJVGAUUQUWOIUL
+      ZUWBVGZVVKVVLVUNUTULZVUQUTULZVFVAZABCEFGIMOPQSAGFUBYNZUAAVUQKUWBUGAKUWBVG
+      ZKVJVGZVKKWHWIZKVFWHWIZWKZAVVSVVTVWAUXDUYKAKUXMVFUXDUYEUXGAVKLWHWIZKUXMWH
+      WIZUYLALVJVGVVSVWCVWDXBUYDUXDLKXCXDXEVUGYAYBAUYFUYGVVRVWBXBUYHUYIVKVFKYCX
+      DYFVRWAZWLVUNVKVFVMVNVDZALVUNUTULZKUTULZVFUXMVUNUTULZAVVOVWHVFAVVNVWGVUQK
+      UTAVVLLVUNUTUHXOUGXKAVVMVVKVVPVWEXLXPAVWHKVWGUTULVWIAVWGKALVUNUYQVWFWEUXE
+      YDAKLVUNUXEUYQVWFUUHYOXPYGYHYIAUXMVEVGVVJUXNVAUYRUXMUUJVNXMVUHXMZXIXMAVUK
+      UOHUVEUVPUQULZUQULZUQULZVUMAVUKUOHUUSUVDUQULZUVPUQULZUQULZUQULZUUTUQULZVW
+      MAVUJVWQUUTUQAVUJYQHYRVWOUQULZUQULZUQULZYQYRVWPUQULZUQULZVWQAVUJYQHVUAUPU
+      NZUQULZUQULVXAUJAVXEVWTYQUQAVXDVWSHUQAJVEVGVXDVWSVAUWHJUUKVNXIXIXMAVWTVXB
+      YQUQAHYRVWOUVRYRVEVGAUULVIZAVWNUVPAUUSUVDUWIUXIWCZUXLWCZUUMXIAYQYRUQULZVW
+      PUQULVXCVWQAYQYRVWPAUUNVXFAHVWOUVRVXHWCZYPAVXIUOVWPUQVXIUOVAAUUOVIXOXPXNZ
+      XOAVWRUOVWPUUTUQULZUQULVWMAUOVWPUUTUVQVXJUXFYPAVXLVWLUOUQAVXLHVWOUUTUQULZ
+      UQULVWLAHVWOUUTUVRVXHUXFYPAVXMVWKHUQAVXMVWNUUTUQULZUVPUQULVWKAVWNUVPUUTVX
+      GUXLUXFYSAVXNUVEUVPUQAUUSUVDUUTUWIUXIUXFYSXOXMXIXMXIXMXMAVUMUOUVFUVPUQULZ
+      UQULVWMAUOUVFUVPUVQUXKUXLYPAVXOVWLUOUQAHUVEUVPUVRUXJUXLYPXIXMYOXPYTAUVIUV
+      NUVPAUVIAUVHAGEQOVBVCVDAUOUVMUVQAHUVLUVRAUVKUVDAUUSUVJUWIALUYQVSZWCUXIWCZ
+      WCZWCUXLVUIAUVIUVPUQULZVUJUVJUQULZUVNUVPUQULZAVXSUWJUMUNZUVJUQULZVXTAVXSV
+      YBVVLUPUNZUQULZVYCAUVIVUOUQULZVXSVYEAVUOUVPUVIUQVWJXIAVVBVUTVVAWKZFGVTZFE
+      VTZVVDWKZYJVYFVYEVAAVYGVYJAVVBVUTVVAPQOYBAVYHVYIVVDVVQAEFSYNUAYBYKBCFGEVU
+      NIVVLUVIVYBMUVIYLVYBYLVVLYLVVHYMVNXPAVYDUVJVYBUQAVVLLUPUHYIXIXMAVUJVYBUVJ
+      UQAEFOPUUPXOYOAVXTUOHUVLUVPUQULZUQULZUQULZVYAAVXTVWQUVJUQULZVYMAVUJVWQUVJ
+      UQVXKXOAVYNUOVWPUVJUQULZUQULVYMAUOVWPUVJUVQVXJVXPYPAVYOVYLUOUQAVYOHVWOUVJ
+      UQULZUQULVYLAHVWOUVJUVRVXHVXPYPAVYPVYKHUQAVYPVWNUVJUQULZUVPUQULVYKAVWNUVP
+      UVJVXGUXLVXPYSAVYQUVLUVPUQAUUSUVDUVJUWIUXIVXPYSXOXMXIXMXIXMXMAVYAUOUVMUVP
+      UQULZUQULVYMAUOUVMUVPUVQVXRUXLYPAVYRVYLUOUQAHUVLUVPUVRVXQUXLYPXIXMYOXMYTY
+      K $.
+  $}
+
+  ${
+    $d A x y $.  $d B x y $.  $d C x y $.  $d P x y $.  $d Q x y $.
+    morlemsym.f $e |- F
+        = ( x e. ( CC \ { 0 } ) , y e. ( CC \ { 0 } )
+        |-> ( Im ` ( log ` ( y / x ) ) ) ) $.
+    morlemsym.a $e |- ( ph -> A e. CC ) $.
+    morlemsym.b $e |- ( ph -> B e. CC ) $.
+    morlemsym.c $e |- ( ph -> C e. CC ) $.
+    morlemsym.p $e |- ( ph -> P e. CC ) $.
+    morlemsym.q $e |- ( ph -> Q e. CC ) $.
+    morlemsym.ab $e |- ( ph -> A =/= B ) $.
+    morlemsym.bc $e |- ( ph -> B =/= C ) $.
+    morlemsym.ca $e |- ( ph -> C =/= A ) $.
+    morlemsym.pb $e |- ( ph -> P =/= B ) $.
+    morlemsym.pc $e |- ( ph -> P =/= C ) $.
+    morlemsym.qc $e |- ( ph -> Q =/= C ) $.
+    morlemsym.qa $e |- ( ph -> Q =/= A ) $.
+    morlemsym.x $e |- X = ( ( ( B - A ) F ( C - A ) ) / 3 ) $.
+    morlemsym.y $e |- Y = ( ( ( C - B ) F ( A - B ) ) / 3 ) $.
+    morlemsym.z $e |- Z = ( ( ( A - C ) F ( B - C ) ) / 3 ) $.
+    morlemsym.o $e |- ( ph
+        -> ( ( B - A ) F ( C - A ) ) e. ( 0 (,) _pi ) ) $.
+    morlemsym.1 $e |- ( ph -> ( ( C - B ) F ( P - B ) ) = Y ) $.
+    morlemsym.2 $e |- ( ph -> ( ( P - C ) F ( B - C ) ) = Z ) $.
+    morlemsym.3 $e |- ( ph -> ( ( A - C ) F ( Q - C ) ) = Z ) $.
+    morlemsym.4 $e |- ( ph -> ( ( Q - A ) F ( C - A ) ) = X ) $.
+    morlemsym.s $e |- ( ph -> S e. RR ) $.
+    morlemsym.5 $e |- ( ph -> ( abs ` ( B - C ) )
+        = ( 2 x. ( S x. ( sin ` ( 3 x. X ) ) ) ) ) $.
+    $( Lemma for ~ morleyTrig .  The distance between the points ` P ` and
+       ` Q ` , where adjacent trisectors meet, is symmetric in ` X ` , ` Y ` ,
+       ` Z ` , which are one third of the angles at ` A ` , ` B ` , ` C ` .
+       ` S ` is the radius of the circumscribed circle, as in ~ morlemrad .
+       The proof applies the law of cosines ~ lawcos to the triangle with
+       vertices ` P ` , ` C ` , ` Q ` , whose sides at ` C ` are given by
+       ~ morlemside and whose angle at ` C ` is given by ~ morlemang .  Compare
+       Theorem 16 of [Coghetto] p. 77.  (Contributed by JAG, 12-Dec-2026.) $)
+    morlemsym $p |- ( ph -> ( abs ` ( P - Q ) )
+        = ( 8 x. ( S x. ( ( ( sin ` X ) x. ( sin ` Y ) )
+        x. ( sin ` Z ) ) ) ) ) $=
+      ( cmin co cabs cfv c8 csin cmul subcld abscld cr wcel 8re a1i c3 cdiv cc0
+      wceq cpi elioore syl wne redivcld eqeltrd resincl remulcld clt wbr wa cle
+      caddc oveq2d recnd cc divcan2d eqtrd jca sinq12gt0 ltled c2 subne0d mpbid
+      wb breqtrd prodgt0 mulcomd w3a cxr ioogtlb syl3anc divgt0d iooltub crp c1
+      breqtrrd ltdiv1d eqbrtrd lttrd 3jca elioo2 syl2anc mulgt0d cexp ccos eqid
+      mpbird sincld oveq1d mulcld readdcld mulassd eqtr4d sqmuld oveq12d adddid
+      morlemside sqcld 3eqtrd eqcomd fveq2d addcld addcomd eqtr3d cneg mulneg2d
+      cioo 3re 3ne0 ang180pos simp1d simp2d absge0d 0red 8pos 3cn 2re 0le2 pire
+      absgt0 0xr rexrd 3pos 3rp 1lt3 pipos elrpd ltdiv2d div1d lawcos morlemrad
+      1rp picn simprd simpld mul4d sqvald necomd morlemang coscld mul12d subdid
+      8cn 2cn add4d divcan3d add32d mvrladdd 2p1e3 adddirp1d 2timesd addsubassd
+      simp3d sinpim sinaddsq cospim negsubd sq11d ) AGHUQURZUSUTZVAIKVBUTZLVBUT
+      ZVCURZVCURZVCURZMVBUTZVCURZVAIUWQUWTVCURVCURZVCURZAUWNUXAAUWMAGHRSVDZVEAU
+      WSUWTAVAUWRVAVFVGAVHVIZAIUWQUOAUWOUWPAKVFVGZUWOVFVGAKEDUQURFDUQURJURZVJVK
+      URZVFKUXHVMAUGVIZAUXGVJAUXGVLVNUUAURZVGZUXGVFVGUJUXGVLVNVOVPZVJVFVGAUUBVI
+      ZVJVLVQAUUCVIZVRVSZKVTVPZALVFVGZUWPVFVGALFEUQURDEUQURJURZVJVKURZVFLUXSVMA
+      UHVIZAUXRVJAUXRUXJVGZUXRVFVGAUYADFUQURZEFUQURZJURZUXJVGZUXRUYDWFURUXGWFUR
+      ZVNVMZABCDEFJNOPQTUAUBUJUUDZUUEZUXRVLVNVOVPZUXMUXNVRVSZLVTVPZWAZWAZWAZAMV
+      FVGZUWTVFVGAMUYDVJVKURZVFMUYQVMAUIVIZAUYDVJAUYEUYDVFVGAUYAUYEUYGUYHUUFZUY
+      DVLVNVOVPZUXMUXNVRVSZMVTVPZWAZAUWMUXDUUGAVLUXAAUUHZVUCAUWSUWTUYOVUBAVAUWR
+      UXEUYNVLVAWBWCAUUIVIAIUWQUOUYMAVJKVCURZVBUTZVFVGZIVFVGZWDZVLVUFWEWCZVLVUF
+      IVCURZWBWCZWDZWDVLIWBWCAVUIVUMAVUGVUHAVUEVFVGVUGAVUEUXGVFAVUEVJUXHVCURUXG
+      AKUXHVJVCUXIWGAUXGVJAUXGUXLWHZVJWIVGAUUJVIZUXNWJWKZUXLVSVUEVTVPZUOWLAVUJV
+      ULAVLVUFVUDVUQAVUEUXJVGVLVUFWBWCAVUEUXGUXJVUPUJVSVUEWMVPWNAVLIVUFVCURZVUK
+      WBAWOVFVGZVURVFVGZWDZVLWOWEWCZVLWOVURVCURZWBWCZWDZWDVLVURWBWCAVVAVVEAVUSV
+      UTVUSAUUKVIAIVUFUOVUQWAWLAVVBVVDVVBAUULVIAVLUYCUSUTZVVCWBAUYCVLVQZVLVVFWB
+      WCZAEFPQUAWPZAUYCWIVGVVGVVHWRAEFPQVDZUYCUUNVPWQUPWSWLWLWOVURWTVPAIVUFAIUO
+      WHZAVUFVUQWHXAWSWLWLVUFIWTVPAUWOUWPUXPUYLAKUXJVGZVLUWOWBWCAVVLUXFVLKWBWCZ
+      KVNWBWCZXBZAUXFVVMVVNUXOAVLUXHKWBAUXGVJUXLUXMAVLXCVGZVNXCVGZUXKVLUXGWBWCV
+      VPAUUOVIZAVNVNVFVGAUUMVIZUUPZUJVLVNUXGXDXEVLVJWBWCAUUQVIZXFUXIXJAKVNVJVKU
+      RZVNUXOAVNVJVVSUXMUXNVRZVVSAKUXHVWBWBUXIAUXGVNWBWCZUXHVWBWBWCAVVPVVQUXKVW
+      DVVRVVTUJVLVNUXGXGXEAUXGVNVJUXLVVSVJXHVGAUURVIZXKWQXLAVWBVNXIVKURZVNWBAXI
+      VJWBWCZVWBVWFWBWCVWGAUUSVIAXIVJVNXIXHVGAUVFVIVWEAVNVVSVLVNWBWCAUUTVIUVAUV
+      BWQAVNVNWIVGAUVGVIZUVCWSZXMXNAVVPVVQVVLVVOWRVVRVVTVLVNKXOXPYAKWMVPALUXJVG
+      ZVLUWPWBWCAVWJUXQVLLWBWCZLVNWBWCZXBZAUXQVWKVWLUYKAVLUXSLWBAUXRVJUYJUXMAVV
+      PVVQUYAVLUXRWBWCVVRVVTUYIVLVNUXRXDXEVWAXFUXTXJALVWBVNUYKVWCVVSALUXSVWBWBU
+      XTAUXRVNWBWCZUXSVWBWBWCAVVPVVQUYAVWNVVRVVTUYIVLVNUXRXGXEAUXRVNVJUYJVVSVWE
+      XKWQXLVWIXMXNAVVPVVQVWJVWMWRVVRVVTVLVNLXOXPYALWMVPXQXQXQAMUXJVGZVLUWTWBWC
+      AVWOUYPVLMWBWCZMVNWBWCZXBZAUYPVWPVWQVUAAVLUYQMWBAUYDVJUYTUXMAVVPVVQUYEVLU
+      YDWBWCVVRVVTUYSVLVNUYDXDXEVWAXFUYRXJZAMVWBVNVUAVWCVVSAMUYQVWBWBUYRAUYDVNW
+      BWCZUYQVWBWBWCAVVPVVQUYEVWTVVRVVTUYSVLVNUYDXGXEZAUYDVNVJUYTVVSVWEXKWQXLVW
+      IXMXNAVVPVVQVWOVWRWRVVRVVTVLVNMXOXPYAMWMVPXQWNAUWNWOXRURZUWSWOXRURZUWTWOX
+      RURZVCURZUXAWOXRURAVXBHFUQURZUSUTZWOXRURZGFUQURZUSUTZWOXRURZWFURZWOVXGVXJ
+      VCURZVXFVXIJURZXSUTZVCURZVCURZUQURZVXEAGWIVGZHWIVGZFWIVGZXBZGFVQZHFVQZWDZ
+      WDVXBVXRVMAVYBVYEAVXSVXTVYARSQXNAVYCVYDUDUEWLWLBCGHFJVXNVXGVXJUWNNVXGXTVX
+      JXTUWNXTVXNXTUVDVPAVXRVXCVWBLWFURZVBUTZWOXRURZVWBKWFURZVBUTZWOXRURZWFURZV
+      CURZVXCWOVYJVYGVCURZMXSUTZVCURZVCURZVCURZUQURZVXEAVXLVYMVXQVYRUQAVXLVXCVY
+      HVCURZVXCVYKVCURZWFURVYMAVXHVYTVXKWUAWFAVXHUWSVYGVCURZWOXRURVYTAVXGWUBWOX
+      RAVXGVAIUWQVYGVCURZVCURZVCURZWUBAVXGVAIUWPUWOVCURZVYGVCURZVCURZVCURZWUEAH
+      DUQURUSUTVAIUWPUWTVCURVYGVCURVCURVCURVMVXGWUIVMABCEFDHIJLMKNPQOSUAUBTUEUF
+      UHUIUGUYIUMUNUOABCDEFIJKLNOPQTUAUBUGUHUJUOUPUVEYKUVHAWUHWUDVAVCAWUGWUCIVC
+      AWUFUWQVYGVCAUWPUWOALALUYKWHZYBZAKAKUXOWHZYBZXAYCWGWGWKAWUBVAUWRVYGVCURZV
+      CURWUEAVAUWRVYGVAWIVGAUVQVIZAIUWQVVKAUWOUWPWUMWUKYDZYDZAVYFAVYFAVWBLVWCUY
+      KYEWHZYBZYFAWUNWUDVAVCAIUWQVYGVVKWUPWUSYFWGWKYGZYCAUWSVYGAVAUWRWUOWUQYDZW
+      USYHWKAVXKUWSVYJVCURZWOXRURWUAAVXJWVBWOXRAVXJVAIUWQVYJVCURVCURZVCURZWVBAV
+      XJWVDVMGEUQURUSUTVAIUWOUWTVCURVYJVCURVCURVCURVMABCDEFGIJKLMNOPQRTUAUBUCUD
+      UGUHUIUJUKULUOUPYKUVIAWVBVAUWRVYJVCURZVCURWVDAVAUWRVYJWUOWUQAVYIAVYIAVWBK
+      VWCUXOYEWHZYBZYFAWVEWVCVAVCAIUWQVYJVVKWUPWVGYFWGWKYGZYCAUWSVYJWVAWVGYHWKY
+      IAVXCVYHVYKAUWSWVAYLZAVYGWUSYLZAVYJWVGYLZYJYGAVXQWOVXCVYPVCURZVCURVYRAVXP
+      WVLWOVCAVXPVXCVYNVCURZVYOVCURWVLAVXMWVMVXOVYOVCAVXMWUBWVBVCURZVXCVYGVYJVC
+      URZVCURZWVMAVXGWUBVXJWVBVCWUTWVHYIAWVNUWSUWSVCURZWVOVCURWVPAUWSVYGUWSVYJW
+      VAWUSWVAWVGUVJAVXCWVQWVOVCAUWSWVAUVKYCYGAWVOVYNVXCVCAVYGVYJWUSWVGXAWGYMAV
+      XNMXSABCUYCUYBJVXFVXIMNADFOQVDADFOQAFDUBUVLWPAHFSQVDAHFSQUEWPAGFRQVDAGFRQ
+      UDWPVVJVVIVUAUMULAVJMVCURZUYDAWVRVJUYQVCURUYDAMUYQVJVCUYRWGAUYDVJAUYDUYTW
+      HZVUOUXNWJWKZYNVWSAWVRUYDVNWBWVTVXAXLUVMYOYIAVXCVYNVYOWVIAVYJVYGWVGWUSYDZ
+      AMAMVUAWHZUVNZYFWKWGAWOVXCVYPWOWIVGAUVRVIZWVIAVYNVYOWWAWWCYDZUVOWKYIAVXCV
+      YLVYQUQURZVCURVYSVXEAVXCVYLVYQWVIAVYHVYKWVJWVKYPAWOVYPWWDWWEYDZUVPAWWFVXD
+      VXCVCAWWFVYKVYHWFURZVYQUQURZVXDAVYLWWHVYQUQAVYHVYKWVJWVKYQYCAVYIVYFWFURZV
+      BUTZWOXRURZVXDWWIAWWKUWTWOXRAWWKVNMUQURZVBUTZUWTAWWJWWMVBAWWJVWBVWBWFURZV
+      WBMUQURZWFURZWWMAWWJWWOKLWFURZWFURWWQAVWBKVWBLAVWBVWCWHZWULWWSWUJUVSAWWRW
+      WPWWOWFAWWPWWRAVWBMWWRWWBAKLWULWUJYPZAMWWRWFURZVWBAWWRMWFURZWXAVWBAWWRMWW
+      TWWBYQAVJWXBVCURZVJVKURWXBVWBAWXBVJAWWRMWWTWWBYPVUOUXNUVTAWXCVNVJVKAWXCVJ
+      WWRVCURZWVRWFURUXGUXRWFURZUYDWFURZVNAVJWWRMVUOWWTWWBYJAWXDWXEWVRUYDWFAWXD
+      VUEVJLVCURZWFURWXEAVJKLVUOWULWUJYJAVUEUXGWXGUXRWFVUPAWXGVJUXSVCURUXRALUXS
+      VJVCUXTWGAUXRVJAUXRUYJWHZVUOUXNWJWKYIWKWVTYIAUYFWXFVNAUYFUXRUXGWFURZUYDWF
+      URWXFAUXRUYDUXGWXHWVSVUNUWAAWXIWXEUYDWFAUXRUXGWXHVUNYQYCWKAUYAUYEUYGUYHUW
+      GYRYMYCYRYRYNUWBYNWGWKAWWMWWOVWBWFURZMUQURWWQAVNWXJMUQAVJVWBVCURZVNWXJAVN
+      VJVWHVUOUXNWJAWOXIWFURZVWBVCURZWXKWXJAWXLVJVWBVCWXLVJVMAUWCVIYCAWXMWOVWBV
+      CURZVWBWFURWXJAWOVWBWWDWWSUWDAWXNWWOVWBWFAVWBWWSUWEYCWKYRYRYCAWWOVWBMAVWB
+      VWBWWSWWSYPWWSWWBUWFWKYGZYOAMWIVGZWWNUWTVMWWBMUWHVPWKYCAWWLWWHWOVYNWWJXSU
+      TZVCURZVCURZWFURZWWHVYQYSZWFURWWIAVYIWIVGVYFWIVGWWLWXTVMWVFWURVYIVYFUWIXP
+      AWXSWYAWWHWFAWXSWOVYPYSZVCURWYAAWXRWYBWOVCAWXRVYNVYOYSZVCURWYBAWXQWYCVYNV
+      CAWXQWWMXSUTZWYCAWWJWWMXSWXOYOAWXPWYDWYCVMWWBMUWJVPWKWGAVYNVYOWWAWWCYTWKW
+      GAWOVYPWWDWWEYTWKWGAWWHVYQAVYKVYHWVKWVJYPWWGUWKYMYRYGWGYRWKWKAUWSUWTWVAAM
+      WWBYBZYHYGUWLAUXAVAUWRUWTVCURZVCURUXCAVAUWRUWTWUOWUQWYEYFAWYFUXBVAVCAIUWQ
+      UWTVVKWUPWYEYFWGWKWK $.
+  $}
+
+  ${
+    $d A x y $.  $d B x y $.  $d C x y $.  $d P x y $.  $d Q x y $.
+    $d R x y $.
+    morleyTrig.f $e |- F
+        = ( x e. ( CC \ { 0 } ) , y e. ( CC \ { 0 } )
+        |-> ( Im ` ( log ` ( y / x ) ) ) ) $.
+    morleyTrig.x $e |- X = ( ( ( B - A ) F ( C - A ) ) / 3 ) $.
+    morleyTrig.y $e |- Y = ( ( ( C - B ) F ( A - B ) ) / 3 ) $.
+    morleyTrig.z $e |- Z = ( ( ( A - C ) F ( B - C ) ) / 3 ) $.
+    morleyTrig.a $e |- ( ph -> A e. CC ) $.
+    morleyTrig.b $e |- ( ph -> B e. CC ) $.
+    morleyTrig.c $e |- ( ph -> C e. CC ) $.
+    morleyTrig.p $e |- ( ph -> P e. CC ) $.
+    morleyTrig.q $e |- ( ph -> Q e. CC ) $.
+    morleyTrig.r $e |- ( ph -> R e. CC ) $.
+    morleyTrig.ab $e |- ( ph -> A =/= B ) $.
+    morleyTrig.bc $e |- ( ph -> B =/= C ) $.
+    morleyTrig.ca $e |- ( ph -> C =/= A ) $.
+    morleyTrig.ra $e |- ( ph -> R =/= A ) $.
+    morleyTrig.rb $e |- ( ph -> R =/= B ) $.
+    morleyTrig.pb $e |- ( ph -> P =/= B ) $.
+    morleyTrig.pc $e |- ( ph -> P =/= C ) $.
+    morleyTrig.qc $e |- ( ph -> Q =/= C ) $.
+    morleyTrig.qa $e |- ( ph -> Q =/= A ) $.
+    morleyTrig.o $e |- ( ph
+      -> ( ( B - A ) F ( C - A ) ) e. ( 0 (,) _pi ) ) $.
+    morleyTrig.1 $e |- ( ph -> ( ( B - A ) F ( R - A ) ) = X ) $.
+    morleyTrig.2 $e |- ( ph -> ( ( Q - A ) F ( C - A ) ) = X ) $.
+    morleyTrig.3 $e |- ( ph -> ( ( C - B ) F ( P - B ) ) = Y ) $.
+    morleyTrig.4 $e |- ( ph -> ( ( R - B ) F ( A - B ) ) = Y ) $.
+    morleyTrig.5 $e |- ( ph -> ( ( A - C ) F ( Q - C ) ) = Z ) $.
+    morleyTrig.6 $e |- ( ph -> ( ( P - C ) F ( B - C ) ) = Z ) $.
+    $( Morley's trisector theorem in the complex plane, proved by trigonometry:
+       the three points where adjacent angle trisectors of a triangle meet form
+       an equilateral triangle.  Compare Theorem 22 of [Coghetto] p. 78.  The
+       hypotheses and the conclusion are those of ~ morleyConnes , where they
+       are explained.
+
+       The proof goes back to A. Letac (1939), according to [Coghetto] p. 75.
+       Let ` S ` be the radius of the circumscribed circle, so that each side
+       of the triangle is ` ( 2 x. S ) ` times the sine of the opposite angle
+       ( ~ morlemrad ).  The law of sines in the triangle with vertices ` B ` ,
+       ` C ` , ` P ` , together with the triple-angle formula ~ sin3tprod ,
+       gives the distances from ` P ` to ` B ` and ` C ` ( ~ morlemside ).  The
+       angle at ` C ` between ` P ` and ` Q ` is ` Z ` ( ~ morlemang ), so the
+       law of cosines gives the distance between ` P ` and ` Q ` as ` 8 x. S `
+       times the product of the sines of ` X ` , ` Y ` and ` Z `
+       ( ~ morlemsym ).  This is symmetric in the three angles, so the three
+       sides are equal.  (Contributed by JAG, 12-Dec-2026.) $)
+    morleyTrig $p |- ( ph
+        -> ( ( abs ` ( R - P ) ) = ( abs ` ( P - Q ) ) /\ ( abs ` ( Q - R ) )
+        = ( abs ` ( P - Q ) ) ) ) $=
+      ( cmin co cabs cfv wceq c8 c2 cdiv cmul csin cc0 cpi cioo caddc ang180pos
+      c3 wcel simp2d subcld abscld rehalfcld cr a1i oveq2d elioore syl recnd cc
+      3cn wne divcan2d eqtrd eqeltrd resincl clt wbr sinq12gt0 gt0ne0d redivcld
+      3ne0 simp1d divcan1d 2cn eqcomd morlemrad morlemsym sincld mulassd mulcld
+      2ne0 3re mulcomd eqtr4d jca ) AIGUTVAVBVCZGHUTVAVBVCZVDHIUTVAVBVCZXOVDAXN
+      VEEFUTVAZVBVCZVFVGVAZVOKVHVAZVIVCZVGVAZKVIVCZLVIVCZVHVAZMVIVCZVHVAZVHVAZV
+      HVAZXOAXNVEYBYFYCVHVAYDVHVAZVHVAZVHVAYIABCFDEIGYBJMKLNTRSUCUAUFUDUEUGUHUI
+      UJQOPAFEUTVADEUTVAJVAZVJVKVLVAZVPZDFUTVAXQJVAZYMVPZYLYOVMVAEDUTVAFDUTVAJV
+      AZVMVAVKVDZABCDEFJNRSTUDUEUFUMVNZVQZUNUQUPUSAXSYAAXRAXQAEFSTVRVSZVTZAXTWA
+      VPYAWAVPAXTYQWAAXTVOYQVOVGVAZVHVAYQAKUUCVOVHKUUCVDAOWBZWCAYQVOAYQAYQYMVPY
+      QWAVPUMYQVJVKWDWEZWFVOWGVPAWHWBVOVJWIAWSWBZWJWKZUUEWLXTWMWEZAYAAXTYMVPVJY
+      AWNWOAXTYQYMUUGUMWLXTWPWEWQZWRZABCEFDYBJLMNSTRUEUFUDPQAYNYPYRYSWTZUUJABCD
+      EFYBJKLNRSTUDUEUFOPUMUUJAVFYBYAVHVAZVHVAZXRAUUMVFXSVHVAXRAUULXSVFVHAXSYAA
+      XSUUBWFAYAUUHWFUUIXAWCAXRVFAXRUUAWFVFWGVPAXBWBVFVJWIAXIWBWJWKXCZXDZXDXEAY
+      KYHVEVHAYJYGYBVHAYJYFYEVHVAYGAYFYCYDAMAMAMYOVOVGVAZWAMUUPVDAQWBAYOVOAYPYO
+      WAVPYTYOVJVKWDWEVOWAVPAXJWBZUUFWRWLWFXFZAKAKAKUUCWAUUDAYQVOUUEUUQUUFWRWLW
+      FXFZALALALYLVOVGVAZWALUUTVDAPWBAYLVOAYNYLWAVPUUKYLVJVKWDWEUUQUUFWRWLWFXFZ
+      XGAYFYEUURAYCYDUUSUVAXHXKWKWCWCWKABCDEFGHYBJKLMNRSTUAUBUDUEUFUIUJUKULOPQU
+      MUPUSURUOUUJUUNXEZXLAXPYIXOAXPVEYBYDYFVHVAZYCVHVAZVHVAZVHVAYIABCEFDHIYBJL
+      MKNSTRUBUCUEUFUDUKULUGUHPQOUUKURUOUNUQUUJUUOXEAUVEYHVEVHAUVDYGYBVHAUVDYCU
+      VCVHVAYGAUVCYCAYDYFUVAUURXHUUSXKAYCYDYFUUSUVAUURXGXLWCWCWKUVBXLXM $.
+  $}
+
 $( (End of Jorge Agra's mathbox.) $)
 $( End $[ set-mbox-jag.mm $] $)
 
@@ -525337,16 +526184,9 @@ $)
   $}
 
   ${
-    efiargd.1 $e |- ( ph -> A e. CC ) $.
-    efiargd.2 $e |- ( ph -> A =/= 0 ) $.
-    $( The exponential of the "arg" function ` Im o. log ` , deduction version.
-       (Contributed by Thierry Arnoux, 5-Nov-2025.) $)
-    efiargd $p |- ( ph -> ( exp ` ( _i x. ( Im ` ( log ` A ) ) ) )
-                         = ( A / ( abs ` A ) ) ) $=
-      ( cc wcel cc0 wne ci clog cfv cim cmul co cabs cdiv wceq efiarg syl2anc
-      ce ) ABEFBGHIBJKLKMNTKBBOKPNQCDBRS $.
-
-    arginv.1 $e |- ( ph -> -. -u A e. RR+ ) $.
+    arginv.1 $e |- ( ph -> A e. CC ) $.
+    arginv.2 $e |- ( ph -> A =/= 0 ) $.
+    arginv.3 $e |- ( ph -> -. -u A e. RR+ ) $.
     $( The argument of the inverse of a complex number ` A ` .  (Contributed by
        Thierry Arnoux, 5-Nov-2025.) $)
     arginv $p |- ( ph -> ( Im ` ( log ` ( 1 / A ) ) ) = -u ( Im ` ( log ` A ) )
@@ -729599,21 +730439,6 @@ $)
       TUJ $.
   $}
 
-  $( Sine of a number subtracted from ` _pi ` .  (Contributed by SN,
-     19-Nov-2025.) $)
-  sinpim $p |- ( A e. CC -> ( sin ` ( _pi - A ) ) = ( sin ` A ) ) $=
-    ( cc wcel cpi cmin cneg csin cfv wceq picn a1i subcld sinneg syl negsubdi2d
-    co id fveq2d sincl sinmpi eqcomd negcon1ad 3eqtr3d ) ABCZADEPZFZGHZUEGHZFZD
-    AEPZGHAGHZUDUEBCUGUIIUDADUDQZDBCUDJKZLUEMNUDUFUJGUDADULUMORUDUKUHASUDUHUKFA
-    TUAUBUC $.
-
-  $( Cosine of a number subtracted from ` _pi ` .  (Contributed by SN,
-     19-Nov-2025.) $)
-  cospim $p |- ( A e. CC -> ( cos ` ( _pi - A ) ) = -u ( cos ` A ) ) $=
-    ( cc wcel cpi cmin cneg ccos cfv wceq picn a1i subcld cosneg syl negsubdi2d
-    co id fveq2d cosmpi 3eqtr3d ) ABCZADEPZFZGHZUBGHZDAEPZGHAGHFUAUBBCUDUEIUAAD
-    UAQZDBCUAJKZLUBMNUAUCUFGUAADUGUHORAST $.
-
   $( The tangent of ` _pi / 3 ` is ` sqrt 3 ` .  (Contributed by SN,
      2-Sep-2025.) $)
   tan3rdpi $p |- ( tan ` ( _pi / 3 ) ) = ( sqrt ` 3 ) $=
@@ -782014,19 +782839,6 @@ $)
     UBUCUD $.
 
   ${
-    divdiv3d.1 $e |- ( ph -> A e. CC ) $.
-    divdiv3d.2 $e |- ( ph -> B e. CC ) $.
-    divdiv3d.3 $e |- ( ph -> C e. CC ) $.
-    divdiv3d.4 $e |- ( ph -> B =/= 0 ) $.
-    divdiv3d.5 $e |- ( ph -> C =/= 0 ) $.
-    $( Division into a fraction.  (Contributed by Glauco Siliprandi,
-       24-Dec-2020.) $)
-    divdiv3d $p |- ( ph -> ( ( A / B ) / C ) = ( A / ( C x. B ) ) ) $=
-      ( cdiv co cmul divdiv1d mulcomd oveq2d eqtrd ) ABCJKDJKBCDLKZJKBDCLKZJKAB
-      CDEFGHIMAQRBJACDFGNOP $.
-  $}
-
-  ${
     abslt2sqd.a $e |- ( ph -> A e. RR ) $.
     abslt2sqd.b $e |- ( ph -> B e. RR ) $.
     abslt2sqd.l $e |- ( ph -> ( abs ` A ) < ( abs ` B ) ) $.
@@ -783965,12 +784777,6 @@ $)
     GVHVIUHUIUJVKVTPUAZCVOGHZVKWBVIVEJZVKVIVEVGVHVIUKVCVDVEVBVJULUMVKVCUTVDWBWC
     RVRVQVSCBDUNUOSVKVCVOEFWAWBRVRVKVNBDEVQVSUPCVOUQURSTT $.
 
-  $( An element of a closed interval is greater than its lower bound.
-     (Contributed by Glauco Siliprandi, 11-Dec-2019.) $)
-  ioogtlb $p |- ( ( A e. RR* /\ B e. RR* /\ C e. ( A (,) B ) ) -> A < C ) $=
-    ( cxr wcel cioo co clt wbr wa cr w3a elioo2 simp2 biimtrdi 3impia ) ADEZBDE
-    ZCABFGEZACHIZQRJSCKEZTCBHIZLTABCMUATUBNOP $.
-
   ${
     $d A w z $.  $d A x y $.  $d B w z $.  $d B x y $.  $d F w z $.
     $d F x y $.  $d ph w z $.  $d ph x y $.
@@ -784067,18 +784873,6 @@ $)
       UEABOUHUGUIUHUFAUCKABPUEAUCQRUIUFBUCKABSUEBUCQRTUAUB $.
   $}
 
-  $( An element of a left-open right-closed interval is larger than its lower
-     bound.  (Contributed by Glauco Siliprandi, 11-Dec-2019.) $)
-  iocgtlb $p |- ( ( A e. RR* /\ B e. RR* /\ C e. ( A (,] B ) ) -> A < C ) $=
-    ( cxr wcel cioc co clt wbr wa cle w3a elioc1 simp2 biimtrdi 3impia ) ADEZBD
-    EZCABFGEZACHIZQRJSCDEZTCBKIZLTABCMUATUBNOP $.
-
-  $( An element of a left-open right-closed interval is smaller than or equal
-     to its upper bound.  (Contributed by Glauco Siliprandi, 11-Dec-2019.) $)
-  iocleub $p |- ( ( A e. RR* /\ B e. RR* /\ C e. ( A (,] B ) ) -> C <_ B ) $=
-    ( cxr wcel cioc co cle wbr wa clt w3a elioc1 simp3 biimtrdi 3impia ) ADEZBD
-    EZCABFGEZCBHIZQRJSCDEZACKIZTLTABCMUAUBTNOP $.
-
   ${
     eliccd.1 $e |- ( ph -> A e. RR ) $.
     eliccd.2 $e |- ( ph -> B e. RR ) $.
@@ -784144,12 +784938,6 @@ $)
       PPZACMNZURTZUOVAVCTDEFABCMOIDEFUAUBUCZQZUDZRUNUOUEUOUQUNUOLACLKHUOUFUGUOU
       SUTUPVEUHZVFUOUSLAONVGAULUIUOVBURUOVAVCVDSZQUJRUOURUNUOVBURVHSRCBUKUM $.
   $}
-
-  $( An element of an open interval is less than its upper bound.  (Contributed
-     by Glauco Siliprandi, 11-Dec-2019.) $)
-  iooltub $p |- ( ( A e. RR* /\ B e. RR* /\ C e. ( A (,) B ) ) -> C < B ) $=
-    ( cxr wcel cioo co clt wbr wa cr w3a elioo2 simp3 biimtrdi 3impia ) ADEZBDE
-    ZCABFGEZCBHIZQRJSCKEZACHIZTLTABCMUAUBTNOP $.
 
   $( The interior of an interval in the standard topology on ` RR ` is the open
      interval itself.  (Contributed by Glauco Siliprandi, 11-Dec-2019.) $)
@@ -835567,29 +836355,6 @@ $)
       UXRYHUUJUXRYTAXCMYHUXQYTAXCUUFBCDEUUGGUUBXIUUCXKXLUUMUXTGQUMUUKUUJYHIGUUL
       UXHUXIXORYAGHJPUWGUWFUWGUWEUWHXAWSWSGHUJWIWJWKNWLWMWNUUD $.
   $}
-
-  $( Triple-angle formula for sine, in pure sine form.  (Contributed by Ender
-     Ting, 16-Mar-2026.) $)
-  sin3t $p |- ( A e. CC -> ( sin ` ( 3 x. A ) ) = ( ( 3 x. ( sin ` A ) ) - ( 4
-                x. ( ( sin ` A ) ^ 3 ) ) ) ) $=
-    ( wcel c3 cmul co csin cfv c2 c1 caddc ccos c4 cexp cmin wceq mulcld oveq2d
-    3eqtrd a1i oveq12d cc df-3 oveq1i 2cnd 1cnd id adddird eqtrid fveq2d sinadd
-    syl2anc sin2t oveq1d sincl coscl coscld mullid sqvald sqcld sincossq eqtr3d
-    mulassd mvlladdd subdid mulridd cn0 2nn0 expp1d mulcomd 3eqtrrd 3nn0 expcld
-    eqtrd cos2tsin subdird addsub4d 2p1e3 2p2e4 eqcomi 3eqtr4rd 3eqtr2d ) AUABZ
-    CADEZFGHADEZIADEZJEZFGZWDFGZWEKGZDEZWDKGZWEFGZDEZJEZCAFGZDEZLWOCMEZDEZNEZWB
-    WCWFFWBWCHIJEZADEWFCWTADUBUCWBHIAWBUDZWBUEZWBUFZUGUHUIWBWDUABWEUABWGWNOWBHA
-    XAXCPWBIAXBXCPZWDWEUJUKWBWNHWODEZHWQDEZNEZIWODEZHWOHMEZDEZWODEZNEZJEXEXHJEZ
-    XFXKJEZNEWSWBWJXGWMXLJWBWJHWOAKGZDEZDEZWIDEHXPWIDEZDEZXGWBWHXQWIDAULUMWBHXP
-    WIXAWBWOXOAUNZAUOZPWBWEXDUPVBWBXSHWOIXINEZDEZDEHWOWQNEZDEXGWBXRYCHDWBXRXPXO
-    DEWOXOXODEZDEYCWBWIXOXPDWBWEAKAUQZUIQWBWOXOXOXTYAYAVBWBYEYBWODWBXOHMEZYEYBW
-    BXOYAURWBXIYGIWBWOXTUSZWBXOYAUSAUTVCVAQRQWBYCYDHDWBYCWOIDEZWOXIDEZNEYDWBWOI
-    XIXTXBYHVDWBYIWOYJWQNWBWOXTVEWBWQWOWTMEXIWODEZYJWBCWTWOMCWTOWBUBSQWBWOHXTHV
-    FBWBVGSVHWBXIWOYHXTVIZVJZTVMQWBHWOWQXAXTWBWOCXTCVFBWBVKSVLZVDRRWBWMIXJNEZWO
-    DEXLWBWKYOWLWODAVNWBWEAFYFUITWBIXJWOXBWBHXIXAYHPZXTVOVMTWBXEXHXFXKWBHWOXAXT
-    PWBIWOXBXTPWBHWQXAYNPWBXJWOYPXTPVPWBXMWPXNWRNWBWTWODEXMWPWBHIWOXAXBXTUGWBWT
-    CWODWTCOWBVQSUMVAWBHHJEZWQDEXFXFJEWRXNWBHHWQXAXAYNUGWBLYQWQDLYQOWBYQLVRVSSU
-    MWBXKXFXFJWBXKHYKDEHYJDEXFWBHXIWOXAYHXTVBWBYKYJHDYLQWBYJWQHDYMQRQVTTWAR $.
 
   $( Triple-angle formula for cosine, in pure cosine form.  (Contributed by
      Ender Ting, 16-Mar-2026.) $)

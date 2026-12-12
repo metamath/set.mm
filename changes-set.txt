@@ -93,6 +93,15 @@ make a github issue.)
 
 DONE:
 Date      Old         New         Notes
+12-Dec-26 ioogtlb     [same]      Moved from GS's mathbox to main set.mm
+12-Dec-26 iooltub     [same]      Moved from GS's mathbox to main set.mm
+12-Dec-26 iocgtlb     [same]      Moved from GS's mathbox to main set.mm
+12-Dec-26 iocleub     [same]      Moved from GS's mathbox to main set.mm
+12-Dec-26 divdiv3d    [same]      Moved from GS's mathbox to main set.mm
+12-Dec-26 sinpim      [same]      Moved from SN's mathbox to main set.mm
+12-Dec-26 cospim      [same]      Moved from SN's mathbox to main set.mm
+12-Dec-26 efiargd     [same]      Moved from TA's mathbox to main set.mm
+12-Dec-26 sin3t       [same]      Moved from ET's mathbox to main set.mm
 29-Nov-26 hirstL-ax3  mend-3      Moved from JU's mathbox to main set.mm
 29-Nov-26 ax3h        mend-ax3    Moved from JU's mathbox to main set.mm
 23-Nov-26 ---         ---         Moved section "Polynomial quotient and
