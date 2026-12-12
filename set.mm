@@ -521113,8 +521113,8 @@ $)
     $( Lemma for ~ morleyTrig .  If the signed angle from ` U ` to ` T ` is
        ` ( 3 x. Z ) ` , and those from ` U ` to ` V ` and from ` W ` to ` T `
        are ` Z ` , then the angle from ` V ` to ` W ` is also ` Z ` . ` F ` is
-       the signed angle function, as in ~ ang2exp .  (Contributed by JAG,
-       12-Dec-2026.) $)
+       the signed angle function, as in ~ ang2exp .  Compare Theorem 13 of
+       [Coghetto] p. 76.  (Contributed by JAG, 12-Dec-2026.) $)
     morlemang $p |- ( ph -> ( V F W ) = Z ) $=
       ( cpi cneg cioc co wcel cr clt wbr cle w3a cc0 pire a1i renegcld pipos wb
       0red lt0neg2 ax-mp mpbi lttrd c2 cmul 2re remulcld caddc ltaddpos syl2anc
@@ -521174,8 +521174,8 @@ $)
        third of the angles at ` A ` , ` B ` , ` C ` , and ` S ` is the radius
        of the circumscribed circle, as in ~ morlemrad .  The proof applies the
        law of sines ~ lawsin to the triangle with vertices ` B ` , ` C ` ,
-       ` P ` , and simplifies with ~ sin3tprod .  (Contributed by JAG,
-       12-Dec-2026.) $)
+       ` P ` , and simplifies with ~ sin3tprod .  Compare Theorem 12 of
+       [Coghetto] p. 76.  (Contributed by JAG, 12-Dec-2026.) $)
     morlemside $p |- ( ph -> ( ( abs ` ( P - C ) )
         = ( 8 x. ( S x. ( ( ( sin ` X ) x. ( sin ` Y ) )
         x. ( sin ` ( ( _pi / 3 ) + X ) ) ) ) )
@@ -521283,8 +521283,8 @@ $)
        ` S ` is the radius of the circumscribed circle, as in ~ morlemrad .
        The proof applies the law of cosines ~ lawcos to the triangle with
        vertices ` P ` , ` C ` , ` Q ` , whose sides at ` C ` are given by
-       ~ morlemside and whose angle at ` C ` is given by ~ morlemang .
-       (Contributed by JAG, 12-Dec-2026.) $)
+       ~ morlemside and whose angle at ` C ` is given by ~ morlemang .  Compare
+       Theorem 16 of [Coghetto] p. 77.  (Contributed by JAG, 12-Dec-2026.) $)
     morlemsym $p |- ( ph -> ( abs ` ( P - Q ) )
         = ( 8 x. ( S x. ( ( ( sin ` X ) x. ( sin ` Y ) )
         x. ( sin ` Z ) ) ) ) ) $=
@@ -521410,11 +521410,21 @@ $)
     morleyTrig.6 $e |- ( ph -> ( ( P - C ) F ( B - C ) ) = Z ) $.
     $( Morley's trisector theorem in the complex plane, proved by trigonometry:
        the three points where adjacent angle trisectors of a triangle meet form
-       an equilateral triangle.  The hypotheses and the conclusion are those of
-       ~ morleyConnes , where they are explained.  Each side of the triangle
-       with vertices ` P ` , ` Q ` , ` R ` is given by ~ morlemsym as the same
-       expression, symmetric in the angles ` X ` , ` Y ` , ` Z ` .
-       (Contributed by JAG, 12-Dec-2026.) $)
+       an equilateral triangle.  Compare Theorem 22 of [Coghetto] p. 78.  The
+       hypotheses and the conclusion are those of ~ morleyConnes , where they
+       are explained.
+
+       The proof goes back to A. Letac (1939), according to [Coghetto] p. 75.
+       Let ` S ` be the radius of the circumscribed circle, so that each side
+       of the triangle is ` ( 2 x. S ) ` times the sine of the opposite angle
+       ( ~ morlemrad ).  The law of sines in the triangle with vertices ` B ` ,
+       ` C ` , ` P ` , together with the triple-angle formula ~ sin3tprod ,
+       gives the distances from ` P ` to ` B ` and ` C ` ( ~ morlemside ).  The
+       angle at ` C ` between ` P ` and ` Q ` is ` Z ` ( ~ morlemang ), so the
+       law of cosines gives the distance between ` P ` and ` Q ` as ` 8 x. S `
+       times the product of the sines of ` X ` , ` Y ` and ` Z `
+       ( ~ morlemsym ).  This is symmetric in the three angles, so the three
+       sides are equal.  (Contributed by JAG, 12-Dec-2026.) $)
     morleyTrig $p |- ( ph
         -> ( ( abs ` ( R - P ) ) = ( abs ` ( P - Q ) ) /\ ( abs ` ( Q - R ) )
         = ( abs ` ( P - Q ) ) ) ) $=
