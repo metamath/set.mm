@@ -93,6 +93,10 @@ make a github issue.)
 
 DONE:
 Date      Old         New         Notes
+12-Dec-26 subgsubcld  [same]      Moved from TA's mathbox to main set.mm
+12-Dec-26 lsubrotld   [same]      Moved from SN's mathbox to main set.mm
+12-Dec-26 rsubrotld   [same]      Moved from SN's mathbox to main set.mm
+12-Dec-26 3qult1      [same]      Moved from AV's mathbox to main set.mm
  7-Dec-26 nnnodesc    nninfdescd  Moved from AV's mathbox to main set.mm
  7-Dec-26 2sbcrex     [same]      Moved from SO's mathbox to main set.mm
 29-Nov-26 hirstL-ax3  mend-3      Moved from JU's mathbox to main set.mm

@@ -133135,6 +133135,27 @@ $)
   $}
 
   ${
+    lsubrotld.a $e |- ( ph -> A e. CC ) $.
+    lsubrotld.b $e |- ( ph -> B e. CC ) $.
+    lsubrotld.1 $e |- ( ph -> ( A - B ) = C ) $.
+    $( Rotate the variables left in an equation with subtraction on the left,
+       converting it into an addition.  (Contributed by SN, 21-Aug-2024.) $)
+    lsubrotld $p |- ( ph -> ( B + C ) = A ) $=
+      ( caddc co cmin cc subcld eqeltrrd addcld pncan2d eqtr4d subcan2d ) ACDHI
+      ZBCACDFABCJIZDKGABCEFLMZNEFARCJIDSACDFTOGPQ $.
+  $}
+
+  ${
+    rsubrotld.b $e |- ( ph -> B e. CC ) $.
+    rsubrotld.c $e |- ( ph -> C e. CC ) $.
+    rsubrotld.1 $e |- ( ph -> A = ( B - C ) ) $.
+    $( Rotate the variables left in an equation with subtraction on the right,
+       converting it into an addition.  (Contributed by SN, 4-Jul-2025.) $)
+    rsubrotld $p |- ( ph -> B = ( C + A ) ) $=
+      ( caddc co cmin eqcomd lsubrotld ) ADBHICACDBEFABCDJIGKLK $.
+  $}
+
+  ${
     subeqxfrd.a $e |- ( ph -> A e. CC ) $.
     subeqxfrd.b $e |- ( ph -> B e. CC ) $.
     subeqxfrd.c $e |- ( ph -> C e. CC ) $.
@@ -140238,6 +140259,13 @@ $)
   halflt1 $p |- ( 1 / 2 ) < 1 $=
     ( c1 cdiv co clt wbr 1div1e1 1lt2 eqbrtri 1re 2re 0lt1 2pos ltdiv23ii mpbi
     c2 ) AABCZODEAOBCADEPAODFGHAAOIIJKLMN $.
+
+  $( Three quarters are less than one.  (Contributed by Beckett Kaplinski,
+     22-Nov-2026.)  Extracted from proof for ~ eznormlt1 .  (Revised by AV,
+     10-Dec-2026.) $)
+  3qult1 $p |- ( 3 / 4 ) < 1 $=
+    ( c3 c4 cdiv co c1 clt wbr 3lt4 3re 4re 4pos ltdiv1ii mpbi 4cn 4ne0 breqtri
+    dividi ) ABCDZBBCDZEFABFGRSFGHABBIJJKLMBNOQP $.
 
   $( Two halves make a whole.  (Contributed by NM, 11-Apr-2005.) $)
   2halves $p |- ( A e. CC -> ( ( A / 2 ) + ( A / 2 ) ) = A ) $=
@@ -241164,6 +241192,17 @@ $)
       FGIVBQZVFQZUFUGUBVAFBSKZLGVOLVJVEPVAAVOFURUSAVOUMUTVOABVOQZUNRZURUSUTUHZT
       VAAVOGVQURUSUTUIZTVOVDBVBDFGVPVLVMHUJUKVAFCSKZLGVTLVKVIPVAFAVTVRURUSAVTPU
       TABCIULRZUOVAGAVTVSWAUOVTVHCVFEFGVTQVHQVNJUJUKUP $.
+  $}
+
+  ${
+    subgsubcld.m $e |- .- = ( -g ` G ) $.
+    subgsubcld.s $e |- ( ph -> S e. ( SubGrp ` G ) ) $.
+    subgsubcld.x $e |- ( ph -> X e. S ) $.
+    subgsubcld.y $e |- ( ph -> Y e. S ) $.
+    $( A subgroup is closed under group subtraction.  (Contributed by Thierry
+       Arnoux, 6-Jul-2025.) $)
+    subgsubcld $p |- ( ph -> ( X .- Y ) e. S ) $=
+      ( csubg cfv wcel co subgsubcl syl3anc ) ABCKLMEBMFBMEFDNBMHIJBCDEFGOP $.
   $}
 
   ${
@@ -530171,17 +530210,6 @@ $)
   $}
 
   ${
-    subgsubcld.m $e |- .- = ( -g ` G ) $.
-    subgsubcld.s $e |- ( ph -> S e. ( SubGrp ` G ) ) $.
-    subgsubcld.x $e |- ( ph -> X e. S ) $.
-    subgsubcld.y $e |- ( ph -> Y e. S ) $.
-    $( A subgroup is closed under group subtraction.  (Contributed by Thierry
-       Arnoux, 6-Jul-2025.) $)
-    subgsubcld $p |- ( ph -> ( X .- Y ) e. S ) $=
-      ( csubg cfv wcel co subgsubcl syl3anc ) ABCKLMEBMFBMEFDNBMHIJBCDEFGOP $.
-  $}
-
-  ${
     subgmulgcld.b $e |- B = ( Base ` R ) $.
     subgmulgcld.x $e |- .x. = ( .g ` R ) $.
     subgmulgcld.r $e |- ( ph -> R e. Grp ) $.
@@ -728622,35 +728650,6 @@ $)
   $}
 
   ${
-    lsubrotld.a $e |- ( ph -> A e. CC ) $.
-    lsubrotld.b $e |- ( ph -> B e. CC ) $.
-    lsubrotld.1 $e |- ( ph -> ( A - B ) = C ) $.
-    $( Rotate the variables left in an equation with subtraction on the left,
-       converting it into an addition.
-
-       EDITORIAL:  The label for this theorem is questionable.  Do not move
-       until it would have 7 uses: current additional uses:  (none).
-       (Contributed by SN, 21-Aug-2024.) $)
-    lsubrotld $p |- ( ph -> ( B + C ) = A ) $=
-      ( caddc co cmin cc subcld eqeltrrd addcld pncan2d eqtr4d subcan2d ) ACDHI
-      ZBCACDFABCJIZDKGABCEFLMZNEFARCJIDSACDFTOGPQ $.
-  $}
-
-  ${
-    rsubrotld.b $e |- ( ph -> B e. CC ) $.
-    rsubrotld.c $e |- ( ph -> C e. CC ) $.
-    rsubrotld.1 $e |- ( ph -> A = ( B - C ) ) $.
-    $( Rotate the variables left in an equation with subtraction on the right,
-       converting it into an addition.
-
-       EDITORIAL:  The label for this theorem is questionable.  Do not move
-       until it would have 7 uses: current additional uses:  (none).
-       (Contributed by SN, 4-Jul-2025.) $)
-    rsubrotld $p |- ( ph -> B = ( C + A ) ) $=
-      ( caddc co cmin eqcomd lsubrotld ) ADBHICACDBEFABCDJIGKLK $.
-  $}
-
-  ${
     lsubswap23d.a $e |- ( ph -> A e. CC ) $.
     lsubswap23d.b $e |- ( ph -> B e. CC ) $.
     lsubswap23d.1 $e |- ( ph -> ( A - B ) = C ) $.
@@ -861815,11 +861814,11 @@ $)
 
   ${
     $d A a b x $.
-    $( The squared absolute value of an Eisenstein integer is a nonnegative
-       integer.  Proof prepared with AI assistance from OpenAI Codex.
-       (Contributed by Beckett Kaplinski, 22-Nov-2026.) $)
-    eznormcl $p |- ( A e. ( Z[] ` ( bRoU ` 3 ) ) -> ( ( abs ` A ) ^ 2 ) e. NN0
-      ) $=
+    $( The squared absolute value of an Eisenstein integer, i.e., its norm, is
+       a nonnegative integer.  Proof prepared with AI assistance from OpenAI
+       Codex.  (Contributed by Beckett Kaplinski, 22-Nov-2026.) $)
+    eznormcl $p |- ( A e. ( Z[] ` ( bRoU ` 3 ) )
+                     -> ( ( abs ` A ) ^ 2 ) e. NN0 ) $=
       ( va vb c3 cfv wcel cabs c2 cexp co cz cv cmul caddc wceq wrex wa zexpcld
       cn0 cc cbru caz cc0 cle ezlbru3b biimpi cmin simpr fveq2d oveq1d ad2antlr
       wbr eznorm eqtrd simplrl 2nn0 a1i simplrr zmulcld zsubcld zaddcld eqeltrd
@@ -861836,89 +861835,167 @@ $)
     eznormlt1.b $e |- ( ph -> B e. RR ) $.
     eznormlt1.1 $e |- ( ph -> ( abs ` A ) <_ ( 1 / 2 ) ) $.
     eznormlt1.2 $e |- ( ph -> ( abs ` B ) <_ ( 1 / 2 ) ) $.
+    $( The Eisenstein norm is less than or equal to three quarters when both
+       real coordinates have absolute value at most one half.  Proof prepared
+       with AI assistance from OpenAI Codex.  (Contributed by Beckett
+       Kaplinski, 22-Nov-2026.)  Extracted from proof for ~ eznormlt1 and proof
+       revised.  (Revised by AV, 10-Dec-2026.) $)
+    eznormle3qu $p |- ( ph
+           -> ( ( abs ` ( A + ( B x. ( bRoU ` 3 ) ) ) ) ^ 2 ) <_ ( 3 / 4 ) ) $=
+      ( cfv cmul co caddc cabs c2 cexp c1 c4 cdiv cle recnd wcel cbru cmin cneg
+      c3 eznormre resqcld remulcld negsubd oveq1d renegcld readdcld cr 4re 4ne0
+      rereccli readdcli a1i wceq absresq abscld sqvald eqtr3d absge0d lemul12ad
+      syl halfre cc cc0 wne wa ax-1cn divmuldiv mp4an 1t1e1 2t2e4 oveq12i eqtri
+      2cnne0 breqtrdi eqbrtrd leabsd absnegd absmuld eqtrd lemul1ad wbr halfge0
+      lemul2ad letrd le2addd eqbrtrrd 4cn divdiri 1p1e2 oveq1i eqtr3i 2cn 2p1e3
+      ) ABCUDUAHIJKJLHMNJZOPQJZWTKJZWTKJZUDPQJZRAWSBMNJZBCIJZUBJZCMNJZKJZXBRABC
+      DEUEAXDXEUCZKJZXGKJXHXBRAXJXFXGKAXDXEAXDABDUFZSAXEABCDEUGZSZUHUIAXJXGXAWT
+      AXDXIXKAXEXLUJZUKACEUFXAULTAWTWTPUMUNUOZXOUPUQWTULTAXOUQZAXDXIWTWTXKXNXPX
+      PAXDBLHZXQIJZWTRAXQMNJZXDXRABULTXSXDURDBUSVEAXQAXQABABDSZUTZSVAVBAXROMQJZ
+      YBIJZWTRAXQYBXQYBYAYBULTAVFUQZYAYDABXTVCZYEFFVDYCOOIJZMMIJZQJZWTOVGTZYIMV
+      GTMVHVIVJZYJYCYHURVKVKVRVROOMMVLVMYFOYGPQVNVOVPVQZVSVTAXIXILHZWTXNAXIAXIX
+      NSUTXPAXIXNWAAYLXQCLHZIJZWTRAYLXELHYNAXEXMWBABCXTACESZWCWDAYNYCWTRAYNYBYM
+      IJYCAXQYMYAACYOUTZUGAYBYMYDYPUGAYBYBYDYDUGAXQYBYMYAYDYPACYOVCZFWEAYMYBYBY
+      PYDYDVHYBRWFAWGUQGWHWIYKVSVTWIWJAXGYMYMIJZWTRAYMMNJZXGYRACULTYSXGURECUSVE
+      AYMAYMYPSVAVBAYRYCWTRAYMYBYMYBYPYDYPYDYQYQGGVDYKVSVTWJWKVTXBMPQJZWTKJZXCX
+      AYTWTKOOKJZPQJXAYTOOPVKVKWLUNWMUUBMPQWNWOWPWOMOKJZPQJUUAXCMOPWQVKWLUNWMUU
+      CUDPQWRWOWPVQVS $.
+
     $( The Eisenstein norm is less than one when both real coordinates have
        absolute value at most one half.  Proof prepared with AI assistance from
-       OpenAI Codex.  (Contributed by Beckett Kaplinski, 22-Nov-2026.) $)
-    eznormlt1 $p |- ( ph -> ( ( abs ` ( A + ( B x. ( bRoU ` 3 ) ) ) ) ^ 2 ) < 1
-      ) $=
-      ( c3 co caddc c2 c4 cdiv c1 recnd wcel a1i cle remulcld wceq cbru cmul cc
-      cfv cabs cexp cn 3nn brucn ax-mp mulcld addcld abscld resqcld cc0 wne w3a
-      cr 3re 4re 4ne0 3jca redivcl syl 1re cmin eznormre cneg renegcld readdcld
-      negsubd oveq1d absresq eqcomd sqvald eqtrd halfre absge0d clt wbr halfgt0
-      lemul1ad wa wi 0re jca ltle mpd lemul2ad letrd ax-1cn 2cn 2ne0 sqdivi sq1
-      sq2 oveq12d breqtrd eqbrtrd leabsd absmuld le2addd eqbrtrrd divdiri 1p1e2
-      absneg 4cn 2p1e3 3lt4 4nn nnrpd ltdiv1d mpbid dividi lelttrd ) ABCHUAUDZU
-      BIZJIZUEUDZKUFIZHLMIZNAXSAXRABXQABDOZACXPACEOZXPUCPZAHUGPYDUHHUIUJQUKULUM
-      UNAHURPZLURPZLUOUPZUQYAURPAYEYFYGYEAUSQYFAUTQYGAVAQVBHLVCVDNURPZAVEQAXTNL
-      MIZYIJIZYIJIZYARAXTBKUFIZBCUBIZVFIZCKUFIZJIZYKRABCDEVGAYLYMVHZJIZYOJIYPYK
-      RAYRYNYOJAYLYMAYLABDUNZOAYMABCDESZOVKVLAYRYOYJYIAYLYQYSAYMYTVIZVJACEUNAYI
-      YIAYHYFYGUQZYIURPZAYHYFYGYHAVEQYFAUTQYGAVAQVBNLVCVDZUUDVJUUDAYLYQYIYIYSUU
-      AUUDUUDAYLBUEUDZUUEUBIZYIRAYLUUEKUFIZUUFAUUGYLABURPUUGYLTDBVMVDVNAUUEAUUE
-      ABYBUMZOVOVPAUUFNKMIZUUIUBIZYIRAUUFUUIUUEUBIUUJAUUEUUEUUHUUHSAUUIUUEUUIUR
-      PZAVQQZUUHSAUUIUUIUULUULSAUUEUUIUUEUUHUULUUHABYBVRFWBAUUEUUIUUIUUHUULUULA
-      UOUUIVSVTZUOUUIRVTZUUMAWAQAUOURPZUUKWCUUMUUNWDAUUOUUKUUOAWEQUULWFUOUUIWGV
-      DWHZFWIWJAUUJNKUFIZKKUFIZMIZYIAUUJUUIKUFIZUUSAUUTUUJAUUIAUUIUULOVOVNUUTUU
-      STANKWKWLWMWNQVPAUUQNUURLMUUQNTAWOQUURLTAWPQWQVPZWRWSAYQYQUEUDZYIUUAAYQAY
-      QUUAOUMAUUBUUCAYHYFYGYHAVEQYFAUTQYGAVAQVBNLVCVDAYQUUAWTAUVBUUECUEUDZUBIZY
-      IRAUVBYMUEUDZUVDAYMUCPUVBUVETAYMYTOYMXFVDABCYBYCXAVPAUVDUUJYIRAUVDUUIUVCU
-      BIZUUJAUUEUVCUUHACYCUMZSAUUIUVCUULUVGSAUUIUUIUULUULSAUUEUUIUVCUUHUULUVGAC
-      YCVRZFWBAUVCUUIUUIUVGUULUULUUPGWIWJUVAWRWSWJXBAYOUVCUVCUBIZYIRAYOUVCKUFIZ
-      UVIAUVJYOACURPUVJYOTECVMVDVNAUVCAUVCUVGOVOVPAUVIUUJYIRAUVIUVFUUJAUVCUVCUV
-      GUVGSAUUIUVCUULUVGSAUUIUUIUULUULSAUVCUUIUVCUVGUULUVGUVHGWBAUVCUUIUUIUVGUU
-      LUULUUPGWIWJUVAWRWSXBXCWSAYKKLMIZYIJIZYAAYJUVKYIJAYJNNJIZLMIZUVKAUVNYJUVN
-      YJTANNLWKWKXGVAXDQVNAUVMKLMUVMKTAXEQVLVPVLAUVLKNJIZLMIZYAAUVPUVLUVPUVLTAK
-      NLWLWKXGVAXDQVNAUVOHLMUVOHTAXHQVLVPVPWRAYALLMIZNVSAHLVSVTZYAUVQVSVTUVRAXI
-      QAHLLYEAUSQYFAUTQALLUGPAXJQXKXLXMUVQNTALXGVAXNQWRXO $.
+       OpenAI Codex.  (Contributed by Beckett Kaplinski, 22-Nov-2026.)  Proof
+       shortened using extracted ~ eznormle3qu and ~ 3qult1 .  (Proof shortened
+       by AV, 10-Dec-2026.) $)
+    eznormlt1 $p |- ( ph
+                    -> ( ( abs ` ( A + ( B x. ( bRoU ` 3 ) ) ) ) ^ 2 ) < 1 ) $=
+      ( c3 cbru cfv cmul co caddc cabs c2 c4 c1 recnd wcel a1i cexp cdiv cn 3nn
+      brucn mp1i mulcld addcld abscld resqcld 3re 4re 4ne0 redivcli eznormle3qu
+      cc cr 1red clt wbr 3qult1 lelttrd ) ABCHIJZKLZMLZNJZOUALHPUBLZQAVFAVEABVD
+      ABDRACVCACERHUCSVCUPSAUDHUEUFUGUHUIUJVGUQSAHPUKULUMUNTAURABCDEFGUOVGQUSUT
+      AVATVB $.
+  $}
+
+  ${
+    ezapproxcn.s $e |- S = ( sqrt ` 3 ) $.
+    ezapproxcn.i $e |- I = ( Im ` X ) $.
+    $( Lemma 1 for ~ ezapproxcn .  Proof prepared with AI assistance from
+       OpenAI Codex.  (Contributed by Beckett Kaplinski, 22-Nov-2026.)
+       Extracted from proof for ~ eznormapprox and proof revised.  (Revised by
+       AV, 10-Dec-2026.) $)
+    ezapproxcnlem1 $p |- ( X e. CC -> ( I / S ) e. RR ) $=
+      ( cc wcel cdiv co cim cfv c3 csqrt cr oveq12i imcl 3re 3pos sqrtpclii a1i
+      cc0 wne sqrtgt0ii gt0ne0ii redivcld eqeltrid ) CFGZBAHICJKZLMKZHINBUHAUIH
+      EDOUGUHUICPUINGUGLQRSZTUIUAUBUGUIUJLQRUCUDTUEUF $.
+
+    ezapproxcn.r $e |- R = ( Re ` X ) $.
+    ezapproxcn.a $e |- A = ( |_ ` ( ( R + ( I / S ) ) + ( 1 / 2 ) ) ) $.
+    ezapproxcn.b $e |- B = ( |_ ` ( ( 2 x. ( I / S ) ) + ( 1 / 2 ) ) ) $.
+    $( Lemma 2 for ~ ezapproxcn .  Proof prepared with AI assistance from
+       OpenAI Codex.  (Contributed by Beckett Kaplinski, 22-Nov-2026.)
+       Extracted from proof for ~ eznormapprox and proof revised.  (Revised by
+       AV, 10-Dec-2026.) $)
+    ezapproxcnlem2 $p |- ( X e. CC -> ( A e. ZZ /\ B e. ZZ ) ) $=
+      ( wcel cz co caddc c2 cfv cr eqeltrid readdcld cc cdiv cfl ezapproxcnlem1
+      c1 cre recl halfre a1i flcld cmul 2re remulcld jca ) FUALZAMLBMLUOACEDUBN
+      ZONZUEPUBNZONZUCQMJUOUSUOUQURUOCUPUOCFUFQRIFUGSDEFGHUDZTURRLUOUHUIZTUJSUO
+      BPUPUKNZURONZUCQMKUOVCUOVBURUOPUPPRLUOULUIUTUMVATUJSUN $.
+
+    $( Lemma 3 for ~ ezapproxcn .  Proof prepared with AI assistance from
+       OpenAI Codex.  (Contributed by Beckett Kaplinski, 22-Nov-2026.)
+       Extracted from proof for ~ eznormapprox and proof revised.  (Revised by
+       AV, 10-Dec-2026.) $)
+    ezapproxcnlem3 $p |- ( X e. CC -> ( abs ` ( A - ( R + ( I / S ) ) ) )
+                                      <_ ( 1 / 2 ) ) $=
+      ( wcel cdiv co caddc cr cmin cabs cfv cle cc c1 c2 wbr cre ezapproxcnlem1
+      recl eqeltrid readdcld cfl oveq1i fveq2i rddif eqbrtrid syl ) FUALZCEDMNZ
+      ONZPLZAURQNZRSZUBUCMNZTUDUPCUQUPCFUESPIFUGUHDEFGHUFUIUSVAURVBONUJSZURQNZR
+      SVBTUTVDRAVCURQJUKULURUMUNUO $.
+
+    $( Lemma 4 for ~ ezapproxcn .  Proof prepared with AI assistance from
+       OpenAI Codex.  (Contributed by Beckett Kaplinski, 22-Nov-2026.)
+       Extracted from proof for ~ eznormapprox and proof revised.  (Revised by
+       AV, 11-Dec-2026.) $)
+    ezapproxcnlem4 $p |- ( X e. CC -> ( abs ` ( B - ( 2 x. ( I / S ) ) ) )
+                                      <_ ( 1 / 2 ) ) $=
+      ( wcel c2 cdiv co cr cmin cabs cfv cle cc cmul wbr 2re a1i ezapproxcnlem1
+      c1 remulcld caddc cfl oveq1i fveq2i rddif eqbrtrid syl ) FUALZMEDNOZUBOZP
+      LZBURQOZRSZUGMNOZTUCUPMUQMPLUPUDUEDEFGHUFUHUSVAURVBUIOUJSZURQOZRSVBTUTVDR
+      BVCURQKUKULURUMUNUO $.
+
+    ezapproxcn.e $e |- E = ( A + ( B x. ( bRoU ` 3 ) ) ) $.
+    $( Lemma 5 for ~ ezapproxcn .  Proof prepared with AI assistance from
+       OpenAI Codex.  (Contributed by Beckett Kaplinski, 22-Nov-2026.)
+       Extracted from proof for ~ eznormapprox and proof revised.  (Revised by
+       AV, 11-Dec-2026.) $)
+    ezapproxcnlem5 $p |- ( X e. CC -> ( E - X ) = ( ( A - ( R + ( I / S ) ) )
+                        + ( ( B - ( 2 x. ( I / S ) ) ) x. ( bRoU ` 3 ) ) ) ) $=
+      ( cc wcel co caddc c2 cmul ci cmin cdiv cbru cfv cneg recl ezapproxcnlem1
+      c3 cre cim recnd negcld ax-icn a1i cr imcl eqeltrid mulcld addcld addassd
+      cc0 addcomd add32d oveq2i eqtrdi oveq1d negidd 3eqtrd addlidd oveq2d wceq
+      eqtrd oveq1i c1 csqrt 2cnd cn 3nn mp1i mul32d mulcomd eqid bru3val neg1cn
+      brucn 3cn sqrtcl 2ne0 divcan2d adddid 1cnd mulneg2d mulridd negeqd mul12d
+      wne 3re 3pos sqrtpclii sqrtgt0ii gt0ne0ii divcan1d eqtrid replim 3eqtr4rd
+      oveq12d cz ezapproxcnlem2 zcn adantr syl simpl2im addsub4d subdird eqcomd
+      wa ) GNOZEGUAPECFDUBPZQPZRXRSPZUHUCUDZSPZQPZUAPZAXSUAPZBYASPZYBUAPZQPZYEB
+      XTUAPYASPZQPXQGYCEUAXQGUIUDZXRQPZXRUEZTFSPZQPZQPZYJTGUJUDZSPZQPZYCGXQYOYJ
+      XRYNQPZQPYRXQYJXRYNXQYJGUFZUKXQXRDFGHIUGUKZXQYLYMXQXRUUAULZXQTFTNOXQUMUNZ
+      XQFXQFYPUOIGUPZUQUKZURZUSZUTXQYSYQYJQXQYSYNXRQPZVAYQQPZYQXQXRYNUUAUUGVBXQ
+      UUHYLXRQPZYQQPZXRYLQPZYQQPUUIXQUUHUUJYMQPUUKXQYLYMXRUUBUUFUUAVCYMYQUUJQFY
+      PTSIVDVDVEXQUUJUULYQQXQYLXRUUBUUAVBVFXQUULVAYQQXQXRUUAVGVFVHXQYQXQTYPUUCX
+      QYPUUDUKURVIVHVJVLXQXSYKYBYNQXSYKVKXQCYJXRQJVMUNXQYBXRRYASPZSPZXRVNUEZTUH
+      VOUDZSPZQPZSPZYNXQYBUUMXRSPUUNXQRXRYAXQVPZUUAUHVQOYANOXQVRUHWEVSZVTXQUUMX
+      RXQRYAUUTUVAURUUAWAVLXQUUMUURXRSXQUUMRUURRUBPZSPUURXQYAUVBRSYAUVBVKXQYAYA
+      WBWCUNVJXQUURRXQUUOUUQUUONOXQWDUNZXQTUUPUUCUHNOUUPNOXQWFUHWGVSZURZUSUUTRV
+      AWPXQWHUNWIVLVJXQUUSXRUUOSPZXRUUQSPZQPYNXQXRUUOUUQUUAUVCUVEWJXQUVFYLUVGYM
+      QXQUVFXRVNSPZUEYLXQXRVNUUAXQWKWLXQUVHXRXQXRUUAWMWNVLXQUVGTXRUUPSPZSPYMXQX
+      RTUUPUUAUUCUVDWOXQUVIFTSXQUVIFUUPUBPZUUPSPFXRUVJUUPSDUUPFUBHVDVMXQFUUPUUE
+      UVDUUPVAWPXQUUPUHWQWRWSUHWQWRWTXAUNXBXCVJVLXFVLVHXFGXDXEVJXQYDAYFQPZYCUAP
+      YHEUVKYCUAMVMXQAYFXSYBXQAXGOZBXGOZXPANOZABCDFGHIJKLXHZUVLUVNUVMAXIXJXKXQB
+      YAXQUVLUVMBNOUVOBXIXLZUVAURXQCXRXQCXQCYJUOJYTUQUKUUAUSXQXTYAXQRXRUUTUUAUR
+      ZUVAURXMXCXQYGYIYEQXQYIYGXQBXTYAUVPUVQUVAXNXOVJVH $.
+
+    $( Construction of an Eisenstein integer which is within squared distance
+       less than one of a given complex number.  Proof prepared with AI
+       assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
+       22-Nov-2026.)  Extracted from proof for ~ eznormapprox and proof
+       revised.  (Revised by AV, 11-Dec-2026.) $)
+    ezapproxcn $p |- ( X e. CC -> ( ( abs ` ( E - X ) ) ^ 2 ) < 1 ) $=
+      ( wcel cmin co cabs cfv c2 cr cc cexp cdiv caddc cmul cbru ezapproxcnlem5
+      c3 c1 clt fveq2d oveq1d cz wa ezapproxcnlem2 zre adantr syl eleq1i sylibr
+      cre recl ezapproxcnlem1 readdcld resubcld 2re a1i remulcld ezapproxcnlem3
+      adantl ezapproxcnlem4 eznormlt1 eqbrtrd ) GUANZEGOPZQRZSUBPACFDUCPZUDPZOP
+      ZBSVQUEPZOPZUHUFRUEPUDPZQRZSUBPUIUJVNVPWCSUBVNVOWBQABCDEFGHIJKLMUGUKULVNV
+      SWAVNAVRVNAUMNZBUMNZUNZATNZABCDFGHIJKLUOZWDWGWEAUPUQURVNCVQVNGVARZTNCTNGV
+      BCWITJUSUTDFGHIVCZVDVEVNBVTVNWFBTNZWHWEWKWDBUPVJURVNSVQSTNVNVFVGWJVHVEABC
+      DFGHIJKLVIABCDFGHIJKLVKVLVM $.
+
+    $( The constructed number is an Eisenstein integer .  Proof prepared with
+       AI assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
+       22-Nov-2026.)  Extracted from proof for ~ eznormapprox and proof
+       revised.  (Revised by AV, 11-Dec-2026.) $)
+    ezapproxcnez $p |- ( X e. CC -> E e. ( Z[] ` ( bRoU ` 3 ) ) ) $=
+      ( cc wcel c3 cfv cz wa ccnfld cbru caz cn 3nn brucn ezapproxcnlem2 ancomd
+      ax-mp csubrg cmul azsubrg adantr zelaz adantrl cnfldmul adantrr subrgmcld
+      co adcnelaz w3a caddc cnfldadd subrgacl eqeltrid syl3anc sylancr ) GNOZPU
+      AQZNOZBROZAROZSZEVHUBQZOZPUCOVIUDPUEUHVGVKVJABCDFGHIJKLUFUGVIVLSZVMTUIQOZ
+      AVMOZBVHUJURZVMOZVNVIVPVLVHUKULZVIVKVQVJAVHUMUNVOVMTUJBVHUOVTVIVJBVMOVKBV
+      HUMUPVIVHVMOVLVHUSULUQVPVQVSUTEAVRVAURVMMVMVATAVRVBVCVDVEVF $.
   $}
 
   ${
     $d A q $.
     $( Every complex number is within squared distance less than one of an
        Eisenstein integer.  Proof prepared with AI assistance from OpenAI
-       Codex.  (Contributed by Beckett Kaplinski, 22-Nov-2026.) $)
-    eznormapprox $p |- ( A e. CC -> E. q e. ( Z[] ` ( bRoU ` 3 ) ) ( ( abs ` (
-      q - A ) ) ^ 2 ) < 1 ) $=
-      ( cc wcel cmin co cabs cfv c2 c1 c3 caddc cmul cr a1i syl ci recnd oveq2d
-      eqtrd cv cexp clt wbr cre cim cdiv cfl cbru caz wceq oveq1d fveq2d breq1d
-      csqrt id cz wa recld cc0 wne w3a imcld 3re 3pos sqrtpclii crp 3rp gt0ne0d
-      sqrtgt0d 3jca redivcl readdcld halfre flcl 2re remulcld wi cn brucn ax-mp
-      jca 3nn ccnfld csubrg simpl azsubrg simprl zelaz simprr adcnelaz cnfldmul
-      syl2anc subrgmcl syl3anc cnfldadd subrgacl ex mpd replimd cneg 2cn mul32d
-      mulcld mulcomd eqid bru3val neg1cn ax-icn addcld divcan2d ax-1cn mulneg2d
-      mulridd negeqd mul12d oveq12d negcld addassd addcomd add32d negidd addlid
-      2ne0 adddi eqcomd zcnd addsub4d zred resubcld subdi cle eznormlt1 eqbrtrd
-      rddif rspcedvdw ) ACDZBUAZAEFZGHZIUBFZJUCUDAUEHZAUFHZKUOHZUGFZLFZJIUGFZLF
-      ZUHHZIUUEMFZUUGLFZUHHZKUIHZMFZLFZAEFZGHZIUBFZJUCUDBUUOUUMUJHZYRUUOUKZUUAU
-      URJUCUUTYTUUQIUBUUTYSUUPGUUTYRUUOAEUUTUPULUMULUNYQUUIUQDZUULUQDZURZUUOUUS
-      DZYQUVAUVBYQUUHNDUVAYQUUFUUGYQUUBUUEYQAYQUPZUSZYQUUCNDZUUDNDZUUDUTVAZVBUU
-      ENDYQUVGUVHUVIYQAUVEVCZUVHYQKVDVEVFOZYQUUDYQKKVGDYQVHOVJVIZVKUUCUUDVLPZVM
-      ZUUGNDYQVNOZVMUUHVOPZYQUUKNDUVBYQUUJUUGYQIUUEINDYQVPOUVMVQZUVOVMUUKVOPZWB
-      YQUUMCDZUVCUVDVRUVSYQKVSDUVSWCKVTWAOZKUIHZCDZAUEHAUFHKUOHUGFZLFJIUGFZLFUH
-      HZUQDZIUWCMFUWDLFUHHZUQDZURZUWEUWGUWAMFZLFUWAUJHZDZUWBUWIURZUWKWDWEHDZUWE
-      UWKDZUWJUWKDZUWLUWMUWBUWNUWBUWIWFZUWAWGPZUWMUWBUWFUWOUWQUWBUWFUWHWHUWEUWA
-      WIWMUWMUWNUWGUWKDZUWAUWKDZUWPUWRUWMUWBUWHUWSUWQUWBUWFUWHWJUWGUWAWIWMUWMUW
-      BUWTUWQUWAWKPUWKWDMUWGUWAWLWNWOUWKLWDUWEUWJWPWQWOWRPWSYQUURUUIUUFEFZUULUU
-      JEFZUUMMFZLFZGHZIUBFJUCYQUUQUXEIUBYQUUPUXDGYQUUPUUOUUFUUJUUMMFZLFZEFZUXDY
-      QAUXGUUOEYQAUUBQUUCMFZLFZUXGYQAUVEWTYQUXGUXJYQUXGUUFUUEXAZUXILFZLFZUXJYQU
-      XFUXLUUFLYQUXFUUEJXAZQUUDMFZLFZMFZUXLYQUXFUUEIUUMMFZMFZUXQYQUXFUXRUUEMFUX
-      SYQIUUEUUMICDYQXBOZYQUUEUVMRZUVTXCYQUXRUUEYQIUUMUXTUVTXDUYAXETYQUXRUXPUUE
-      MYQUXRIUXPIUGFZMFUXPYQUUMUYBIMUUMUYBUKYQUUMUUMXFXGOSYQUXPIYQUXNUXOUXNCDZY
-      QXHOZYQQUUDQCDYQXIOZYQUUDUVKRZXDZXJUXTIUTVAYQYDOXKTSTYQUXQUUEUXNMFZUUEUXO
-      MFZLFZUXLYQUUECDZUYCUXOCDZVBUXQUYJUKYQUYKUYCUYLUYAUYDUYGVKUUEUXNUXOYEPYQU
-      YHUXKUYIUXILYQUYHUUEJMFZXAUXKYQUUEJUYAJCDYQXLOXMYQUYMUUEYQUUEUYAXNXOTYQUY
-      IQUUEUUDMFZMFUXIYQUUEQUUDUYAUYEUYFXPYQUYNUUCQMYQUYNUUDUUEMFUUCYQUUEUUDUYA
-      UYFXEYQUUCUUDYQUUCUVJRZUYFUVLXKTSTXQTTSYQUXMUUBUUEUXLLFZLFUXJYQUUBUUEUXLY
-      QUUBUVFRUYAYQUXKUXIYQUUEUYAXRYQQUUCUYEUYOXDZXJXSYQUYPUXIUUBLYQUYPUXLUUELF
-      ZUXIYQUUEUXLUYAYQUXKUXIYQUUEUYAXRUYQXJXTYQUYRUTUXILFZUXIYQUYRUUEUXKLFZUXI
-      LFZUYSYQUYRUXKUUELFZUXILFVUAYQUXKUXIUUEYQUUEUYAXRUYQUYAYAYQVUBUYTUXILYQUX
-      KUUEYQUUEUYAXRUYAXTULTYQUYTUTUXILYQUUEUYAYBULTYQUXICDUYSUXIUKUYQUXIYCPTTS
-      TTYFTSYQUXHUXAUUNUXFEFZLFUXDYQUUIUUNUUFUXFYQUUIUVPYGYQUULUUMYQUULUVRYGZUV
-      TXDYQUUFUVNRYQUUJUUMYQUUJUVQRZUVTXDYHYQVUCUXCUXALYQUXCVUCYQUXCUUMUXBMFZVU
-      CYQUXBUUMYQUXBYQUULUUJYQUULUVRYIUVQYJZRUVTXEYQVUFUUMUULMFZUUMUUJMFZEFZVUC
-      YQUVSUULCDZUUJCDZVBVUFVUJUKYQUVSVUKVULUVTVUDVUEVKUUMUULUUJYKPYQVUHUUNVUIU
-      XFEYQUUMUULUVTVUDXEYQUUMUUJUVTVUEXEXQTTYFSTTUMULYQUXAUXBYQUUIUUFYQUUIUVPY
-      IUVNYJVUGYQUUFNDUXAGHUUGYLUDUVNUUFYOPYQUUJNDUXBGHUUGYLUDUVQUUJYOPYMYNYP
-      $.
+       Codex.  (Contributed by Beckett Kaplinski, 22-Nov-2026.)
+       Proof shortened by extraction of ~ ezapproxcn and ~ ezapproxcnez .
+       (Proof shortened by AV, 11-Dec-2026.) $)
+    eznormapprox $p |- ( A e. CC -> E. q e. ( Z[] ` ( bRoU ` 3 ) )
+                                    ( ( abs ` ( q - A ) ) ^ 2 ) < 1 ) $=
+      ( cc wcel cv cmin co cabs cfv c2 cexp c1 clt wbr cdiv caddc cfl cmul eqid
+      c3 cre cim csqrt cbru caz wceq fvoveq1 oveq1d breq1d ezapproxcn rspcedvdw
+      ezapproxcnez ) ACDBEZAFGHIZJKGZLMNAUAIZAUBIZTUCIZOGZPGLJOGZPGQIZJUSRGUTPG
+      QIZTUDIZRGPGZAFGHIZJKGZLMNBVDVCUEIUMVDUFZUOVFLMVGUNVEJKUMVDAHFUGUHUIVAVBU
+      PURVDUQAURSZUQSZUPSZVASZVBSZVDSZULVAVBUPURVDUQAVHVIVJVKVLVMUJUK $.
   $}
 
   ${
@@ -861929,45 +862006,57 @@ $)
     ezdivalg.n $e |- ( ph -> B =/= 0 ) $.
     $( Division with a strictly smaller remainder norm in the Eisenstein
        integers.  Proof prepared with AI assistance from OpenAI Codex.
-       (Contributed by Beckett Kaplinski, 22-Nov-2026.) $)
-    ezdivalg $p |- ( ph -> E. q e. Z
-      ( ( A - ( B x. q ) ) e. Z
-        /\ ( ( abs ` ( A - ( B x. q ) ) ) ^ 2 ) < ( ( abs ` B ) ^ 2 ) ) ) $=
-      ( cmul co cmin cfv wcel cabs c2 cexp wa cc adantr vk cv cbru caz clt wrex
-      c3 wbr cdiv c1 wss ezsscn a1i eleqtrdi sseldd divcld eznormapprox wceq id
-      syl oveq2d eleq1d fveq2d oveq1d breq1d anbi12d simpr jca wi 3nn ezbrusqcl
-      brucn ax-mp ccnfld csubrg eqid eqcomi simpl simpld eqeltrrd simprl simprr
-      cn azsubrg cnfldmul subrgmcl syl3anc ex mpd csubg subrgsubg subgsubcl w3a
-      cnfldsub 3jca subdi cc0 wne divcan2d eqtrd eqcomd absmuld cneg negsubdi2d
-      subcld absneg abscld recnd cn0 2nn0 mulexpd resqcld cr 1re absne0d sqgt0d
-      crp elrp mpbird ltmul2d mpbid eqbrtrd mulridd breqtrd rspcedvdw rexlimdva
-      wb eleq2i anbi1i rexeqbii biimpi ) ABCEUBJKLKZUGUCMUDMZNZYLOMPQKCOMPQKUEU
-      HZRZEYMUFZYLDNZYORZEDUFZAUAUBZBCUIKZLKZOMZPQKZUJUEUHZUAUGUCMZUDMZUFZBCEUB
-      ZJKZLKZUUHNZUULOMZPQKZCOMZPQKZUEUHZRZEUUHUFZAUUBSNZUUIABCAUUHSBUUHSUKZAUL
-      UMZABDYMGFUNZUOZAUUHSCUVCACDYMHFUNZUOZIUPZUUBUAUQUTAUUFUUTUAUUHAUUAUUHNZR
-      ZUUFUUTUVJUUFRZUUSBCUUAJKZLKZUUHNZUVMOMZPQKZUUQUEUHZREUUAUUHUUJUUAURZUUMU
-      VNUURUVQUVRUULUVMUUHUVRUUKUVLBLUVRUUJUUACJUVRUSVAVAZVBUVRUUOUVPUUQUEUVRUU
-      NUVOPQUVRUULUVMOUVSVCVDVEVFUVJUVIUUFAUVIVGTZUVKUVNUVQUVKBUUHNZUVLUUHNZRZU
-      VNUVKUWAUWBUVJUWAUUFAUWAUVIUVDTTUVKCUUHNZUVIRZUWBUVKUWDUVIUVJUWDUUFAUWDUV
-      IUVFTTUVTVHUVKUUGSNZUUGPQKUUHNZRZUWEUWBVIZUVKUWFUWGUWFUVKUGWCNUWFVJUGVLVM
-      UMZUWGUVKVKUMVHUWHUWIVIUVKUGUCMZSNZUWKPQKUWKUDMZNZRZCUWMNZUAUBZUWMNZRZCUW
-      QJKZUWMNZUWOUWSRZUWMVNVOMZNZUWPUWRUXAUXBUWMUWMUXCUWMUWMURZUXBUWMUWMUUHVPV
-      QUMUXBUWLUXDUXBUWLUWNUWOUWSVRVSUWKWDUTVTUWOUWPUWRWAUWOUWPUWRWBUWMVNJCUWQW
-      EWFWGWHUMWIWIVHUVKUWFUWCUVNVIZUWJUWFUXFVIUVKUWLBUWMNZUXARZBUWTLKUWMNZUWLU
-      XHRZUWMVNWJMNZUXGUXAUXIUXJUXDUXKUXJUWMUWMUXCUXEUXJUWMUWMUUHVPVQUMUXJUWLUX
-      DUWLUXHVRUWKWDUTVTUWMVNWKUTUWLUXGUXAWAUWLUXGUXAWBUWMVNLBUWTWNWLWGWHUMWIWI
-      UVKUVPUUQUJJKZUUQUEUVKUVPUUQUUEJKZUXLUEUVKUVPUUPUUDJKZPQKUXMUVKUVOUXNPQUV
-      KUVOUUPUUBUUALKZOMZJKZUXNUVKUVOCUXOJKZOMZUXQUVKUXSUVOUVKUXRUVMOUVKUXRCUUB
-      JKZUVLLKZUVMUVKCSNZUVAUUASNZWMUXRUYAURUVKUYBUVAUYCUVJUYBUUFAUYBUVIUVGTTZU
-      VJUVAUUFAUVAUVIUVHTTZUVKUUHSUUAUVJUVBUUFAUVBUVIUVCTTUVTUOZWOCUUBUUAWPUTUV
-      KUXTBUVLLUVKBCUVJBSNZUUFAUYGUVIUVETTUYDUVJCWQWRZUUFAUYHUVIITTZWSVDWTVCXAU
-      VKCUXOUYDUVKUUBUUAUYEUYFXEXBWTUVKUXPUUDUUPJUVKUXPUUCXCZOMZUUDUVKUYKUXPUVK
-      UYJUXOOUVKUUAUUBUYFUYEXDVCXAUVKUUCSNUYKUUDURUVKUUAUUBUYFUYEXEZUUCXFUTWTVA
-      WTVDUVKUUPUUDPUVKUUPUVKCUYDXGZXHUVKUUDUVKUUCUYLXGZXHPXINUVKXJUMXKWTUVKUUF
-      UXMUXLUEUHUVJUUFVGUVKUUEUJUUQUVKUUDUYNXLUJXMNUVKXNUMUVKUUQXQNZUUQXMNZWQUU
-      QUEUHZRZUVKUYPUYQUVKUUPUYMXLZUVKUUPUYMUVKCUYDUYIXOXPVHUYOUYRYGUVKUUQXRUMX
-      SXTYAYBUVKUUQUVKUUQUYSXHYCYDVHYEWHYFWIYQYTYPYSEYMDDYMFVQZYNYRYOYMDYLUYTYH
-      YIYJYKUT $.
+       (Contributed by Beckett Kaplinski, 22-Nov-2026.)  Proof restructured and
+       shortened.  (Proof shortened by AV, 9-Dec-2026.) $)
+    ezdivalg $p |- ( ph -> E. q e. Z ( ( A - ( B x. q ) ) e. Z
+                                       /\ ( ( abs ` ( A - ( B x. q ) ) ) ^ 2 )
+                                          < ( ( abs ` B ) ^ 2 ) ) ) $=
+      ( co cmin cabs cfv c2 cexp cmul wcel wa adantr cc vk cv cdiv clt wbr wrex
+      c1 wceq oveq2 oveq2d eleq1d fveq2d oveq1d breq1d anbi12d simpr c3 cbru cn
+      3nn brucn mp1i ezbrusqcl eleqtrri ccnfld cnfldmul csubrg azsubrg eqeltrid
+      caz jctir ad2antrr simprl subrgmcld syl12anc cnfldsub csubg subrgsubg syl
+      simprr subgsubcld ezsscn eqsstri sselid divcld sseli adantl subcld subdid
+      absmuld cc0 divcan2d eqtrd abssubd 3eqtr3d abscld recnd sqmuld cr resqcld
+      wne 1red crp absne0d sqgt0d elrpd eqbrtrd sqcld mulridd breqtrd rspcedvdw
+      ltmul2dd jca eznormapprox rexeqi sylibr r19.29a ) AUAUBZBCUCJZKJZLMZNOJZU
+      GUDUEZBCEUBZPJZKJZDQZYFLMZNOJZCLMZNOJZUDUEZRZEDUFUADAXRDQZRZYCRZYMBCXRPJZ
+      KJZDQZYRLMZNOJZYKUDUEZREXRDYDXRUHZYGYSYLUUBUUCYFYRDUUCYEYQBKYDXRCPUIUJZUK
+      UUCYIUUAYKUDUUCYHYTNOUUCYFYRLUUDULUMUNUOYOYNYCAYNUPZSYPYSUUBYOYSYCYOUQURM
+      ZTQZBDQZYQDQZYSUQUSQUUGYOUTUQVAVBZAUUHYNGSYOUUGUUFNOJZDQZRZCDQZYNUUIYOUUG
+      UULUUJUUKUUFVJMZDVCFVDVKAUUNYNHSUUEUUMUUNYNRZRDVEPCXRVFUUGDVEVGMZQZUULUUP
+      UUGDUUOUUQFUUFVHVIZVLUUMUUNYNVMUUMUUNYNVTVNVOUUGUUHUUIRZRZDVEKBYQVPUVAUUR
+      DVEVQMQUUGUURUUTUUSSDVEVRVSUUGUUHUUIVMUUGUUHUUIVTWAVOSYPUUAYKUGPJZYKUDYPU
+      UAYKYBPJZUVBUDYOUUAUVCUHYCYOUUAYJYAPJZNOJUVCYOYTUVDNOYOCXSXRKJZPJZLMYJUVE
+      LMZPJYTUVDYOCUVEACTQYNADTCDUUOTFWBWCZHWDZSZYOXSXRAXSTQZYNABCADTBUVHGWDZUV
+      IIWEZSZYNXRTQADTXRUVHWFWGZWHWJYOUVFYRLYOUVFCXSPJZYQKJYRYOCXSXRUVJUVNUVOWI
+      YOUVPBYQKYOBCABTQYNUVLSUVJACWKXAYNISWLUMWMULYOUVGYAYJPYOXSXRUVNUVOWNUJWOU
+      MYOYJYAAYJTQYNAYJACUVIWPZWQZSYOYAYOXTYOXRXSUVOUVNWHWPZWQWRWMSYPYBUGYKYOYB
+      WSQYCYOYAUVSWTSYPXBAYKXCQYNYCAYKAYJUVQWTAYJUVQACUVIIXDXEXFVLYOYCUPXLXGAUV
+      BYKUHYNYCAYKAYJUVRXHXIVLXJXMXKAUVKYCUADUFZUVMUVKYCUAUUOUFUVTXSUAXNYCUADUU
+      OFXOXPVSXQ $.
+
+    $d A r $.  $d B r $.  $d Z r $.   $d ph q r $.
+    $( Division algorithm for Eisenstein integers: For two Eisenstein integers
+       ` A ` and ` B  `with ` B =/= 0 `  there are Eisenstein integers ` q `
+       and `r ` so that ` A = q x. B + r ` and ` || r || < || B || ` ( where
+       ` || X || ` is the norm for the Eisenstein integers).  ` q ` can be
+       selected so that ` || q - A / B || < 1 ` ( such a ` q ` exists because
+       of ~ eznormapprox , and such a ` q ` can be constructed, see ` E ` in
+       ~ ezapproxcn and ~ ezapproxcnez ), then ` r = A - B x. q ` being an
+       Eisenstein integer with ` || r || < || B || ` by ~ ezdivalg .
+       (Contributed by AV, 9-Dec-2026.) $)
+    ezdivalgo $p |- ( ph -> E. q e. Z E. r e. Z
+                          ( A = ( ( q x. B ) + r )
+                            /\ ( ( abs ` r ) ^ 2 ) < ( ( abs ` B ) ^ 2 ) ) ) $=
+      ( co wcel cabs cfv c2 cexp clt wa wrex cc cv cmul cmin wbr caddc ezdivalg
+      wceq simprl wb oveq2 eqeq2d fveq2 oveq1d breq1d anbi12d adantl caz ezsscn
+      c3 cbru eqsstri sselid adantr sseli mulcld mulcomd oveq2d rsubrotld simpr
+      anim12i rspcedvd ex reximdva mpd ) ABCFUAZUBKZUCKZDLZVQMNZOPKZCMNOPKZQUDZ
+      RZFDSBVOCUBKZEUAZUEKZUGZWEMNZOPKZWAQUDZRZEDSZFDSABCDFGHIJUFAWCWLFDAVODLZR
+      ZWCWLWNWCRZWKBWDVQUEKZUGZWBRZEVQDWNVRWBUHWEVQUGZWKWRUIWOWSWGWQWJWBWSWFWPB
+      WEVQWDUEUJUKWSWIVTWAQWSWHVSOPWEVQMULUMUNUOUPWNWQWCWBWNVQBWDABTLWMADTBDUSU
+      TNUQNTGURVAZHVBVCWNVOCWMVOTLADTVOWTVDUPZACTLWMADTCWTIVBVCZVEWNVPWDBUCWNCV
+      OXBXAVFVGVHVRWBVIVJVKVLVMVN $.
   $}
 
   ${
