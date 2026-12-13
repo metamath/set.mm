@@ -186049,6 +186049,16 @@ $)
   $}
 
   ${
+    mpllmodd.p $e |- P = ( I mPoly R ) $.
+    mpllmodfid.i $e |- ( ph -> I e. Fin ) $.
+    mpllmodd.r $e |- ( ph -> R e. Ring ) $.
+    $( The polynomial ring is a left module.  (Contributed by SN,
+       12-Mar-2025.) $)
+    mpllmodfid $p |- ( ph -> P e. LMod ) $=
+      ( cfn wcel crg clmod mpllmodfi syl2anc ) ADHICJIBKIFGBCDELM $.
+  $}
+
+  ${
     $d k x y D $.  $d k x F $.  $d k x G $.  $d h k x y p I $.  $d k x ph $.
     $d k x .x. $.  $d k x p R $.  $d p P $.  $d f i r w $.
     mplmul.p $e |- P = ( I mPoly R ) $.
