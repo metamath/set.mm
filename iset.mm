@@ -186104,6 +186104,21 @@ $)
   $}
 
   ${
+    mplsca.p $e |- P = ( I mPoly R ) $.
+    mplsca.i $e |- ( ph -> I e. V ) $.
+    mplsca.r $e |- ( ph -> R e. W ) $.
+    $( The scalar field of a multivariate polynomial structure.  (Contributed
+       by Mario Carneiro, 9-Jan-2015.) $)
+    mplsca $p |- ( ph -> R = ( Scalar ` P ) ) $=
+      ( cmps co csca cfv cbs cvv wcel wceq wfn cmpl eqid cress cxp fnpsr fnovex
+      elexd mp3an2i basfn fnmpl eqeltrid funfvex funfni sylancr ressscag psrsca
+      syl2anc mplval2g fveq2d 3eqtr4d ) ADCJKZLMZUSBNMZUAKZLMZCBLMAUSOPZVAOPZUT
+      VCQJOOUBZRADOPZCOPZVDUCADEHUEZACFIUEZDCOOJUDUFANORBOPVEUGABDCSKZOGSVFRAVG
+      VHVKOPUHVIVJDCOOSUDUFUIVEOBNBNUJUKULVAUTUSVBOOVBTUTTUMUOACUSDEFUSTZHIUNAB
+      VBLADEPCFPBVBQHIBCUSVADEFGVLVATUPUOUQUR $.
+  $}
+
+  ${
     mplring.p $e |- P = ( I mPoly R ) $.
     $( The polynomial ring is a ring.  (Contributed by Mario Carneiro,
        9-Jan-2015.) $)
