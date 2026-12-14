@@ -314988,7 +314988,7 @@ $(
   successively the class of topologies ( ~ df-top ), then the function which
   associates with a set the set of topologies on it ( ~ df-topon ), and finally
   the class of topological spaces, as extensible structures having an
-  underlying set and a topology on it ( ~ df-topsp ).  Of course, a topology is
+  underlying set and a topology on it ( ~ df-tps ).  Of course, a topology is
   the same thing as a topology on a set (see ~ toprntopon ).
 
 $)
@@ -315367,7 +315367,7 @@ $)
 
   $( Define the class of topological spaces (as extensible structures).
      (Contributed by Stefan O'Rear, 13-Aug-2015.) $)
-  df-topsp $a |- TopSp = { f | ( TopOpen ` f ) e. ( TopOn ` ( Base ` f ) ) } $.
+  df-tps $a |- TopSp = { f | ( TopOpen ` f ) e. ( TopOn ` ( Base ` f ) ) } $.
 
   ${
     $d f A $.  $d f J $.  $d f K $.
@@ -315376,11 +315376,11 @@ $)
     $( Express the predicate "is a topological space."  (Contributed by Mario
        Carneiro, 13-Aug-2015.) $)
     istps $p |- ( K e. TopSp <-> J e. ( TopOn ` A ) ) $=
-      ( vf ctps wcel cv ctopn cfv cbs ctopon cab df-topsp ctop c0 fveq2 eqtr4di
-      cvv eleq2i topontop wn 0ntop fvprc eqtrid eleq1d mtbiri con4i wceq fveq2d
-      syl eleq12d elab3 bitri ) CGHCFIZJKZUPLKZMKZHZFNZHBAMKZHZGVACFOUAUTVCFCTV
-      CBPHZCTHZABUBVEVDVEUCZVDQPHUDVFBQPVFBCJKZQECJUEUFUGUHUIULUPCUJZUQBUSVBVHU
-      QVGBUPCJRESVHURAMVHURCLKAUPCLRDSUKUMUNUO $.
+      ( vf ctps wcel cv ctopn cfv cbs ctopon cab df-tps cvv ctop fveq2 eqtr4di
+      c0 eleq2i topontop 0ntop fvprc eqtrid eleq1d mtbiri con4i syl wceq fveq2d
+      wn eleq12d elab3 bitri ) CGHCFIZJKZUPLKZMKZHZFNZHBAMKZHZGVACFOUAUTVCFCPVC
+      BQHZCPHZABUBVEVDVEULZVDTQHUCVFBTQVFBCJKZTECJUDUEUFUGUHUIUPCUJZUQBUSVBVHUQ
+      VGBUPCJRESVHURAMVHURCLKAUPCLRDSUKUMUNUO $.
 
     $( Express the predicate "is a topological space."  (Contributed by NM,
        20-Oct-2012.) $)

@@ -100,6 +100,7 @@ Date      Old         New         Notes
 13-Dec-26 upgracycusgr [same]     Moved from BTT's mathbox to main set.mm
 13-Dec-26 pthacycspth [same]      Moved from BTT's mathbox to main set.mm
 13-Dec-26 acycgrsubgr [same]      Moved from BTT's mathbox to main set.mm
+ 9-Dec-26 is-topsp    is-tps
 29-Nov-26 hirstL-ax3  mend-3      Moved from JU's mathbox to main set.mm
 29-Nov-26 ax3h        mend-ax3    Moved from JU's mathbox to main set.mm
 23-Nov-26 ---         ---         Moved section "Polynomial quotient and
