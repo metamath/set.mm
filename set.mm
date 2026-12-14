@@ -29514,6 +29514,16 @@ $)
 
   ${
     $d ch x $.  $d ph x $.
+    rexlimddv2.1 $e |- ( ph -> E. x e. A ps ) $.
+    rexlimddv2.2 $e |- ( ( ( ph /\ x e. A ) /\ ps ) -> ch ) $.
+    $( Restricted existential elimination rule of natural deduction.
+       (Contributed by Glauco Siliprandi, 5-Feb-2022.) $)
+    rexlimddv2 $p |- ( ph -> ch ) $=
+      ( cv wcel anasss rexlimddv ) ABCDEFADHEIBCGJK $.
+  $}
+
+  ${
+    $d ch x $.  $d ph x $.
     r19.29a.1 $e |- ( ( ( ph /\ x e. A ) /\ ps ) -> ch ) $.
     r19.29a.2 $e |- ( ph -> E. x e. A ps ) $.
     $( A commonly used pattern in the spirit of ~ r19.29 .  (Contributed by
@@ -45368,6 +45378,30 @@ $)
       <-> ( A C_ C /\ B C_ C ) ) ) $=
     ( wcel wa cpw cpr wss prssg elpwg bi2anan9 bitr3d ) ADFZBEFZGACHZFZBQFZGABI
     QJACJZBCJZGABQDEKORTPSUAACDLBCELMN $.
+
+  ${
+    prssad.1 $e |- ( ph -> A e. V ) $.
+    prssad.2 $e |- ( ph -> { A , B } C_ C ) $.
+    $( If a pair is a subset of a class, the first element of the pair is an
+       element of that class.  (Contributed by Thierry Arnoux, 2-Nov-2025.) $)
+    prssad $p |- ( ph -> A e. C ) $=
+      ( cvv wcel wa cpr wss adantr simpr prssg biimpar syl21anc simpld wn csn
+      wceq prprc2 adantl eqsstrrd snssg syl2an2r pm2.61dan ) ACHIZBDIZAUHJZUICD
+      IZUJBEIZUHBCKZDLZUIUKJZAULUHFMAUHNAUNUHGMULUHJUOUNBCDEHOPQRAULUHSZBTZDLZU
+      IFAUPJUQUMDUPUMUQUAABCUBUCAUNUPGMUDULUIURBDEUEPUFUG $.
+  $}
+
+  ${
+    prssbd.1 $e |- ( ph -> B e. V ) $.
+    prssbd.2 $e |- ( ph -> { A , B } C_ C ) $.
+    $( If a pair is a subset of a class, the second element of the pair is an
+       element of that class.  (Contributed by Thierry Arnoux, 2-Nov-2025.) $)
+    prssbd $p |- ( ph -> B e. C ) $=
+      ( cvv wcel wa cpr wss simpr adantr prssg biimpar syl21anc simprd wn csn
+      wceq prprc1 adantl eqsstrrd snssg syl2an2r pm2.61dan ) ABHIZCDIZAUHJZBDIZ
+      UIUJUHCEIZBCKZDLZUKUIJZAUHMAULUHFNAUNUHGNUHULJUOUNBCDHEOPQRAULUHSZCTZDLZU
+      IFAUPJUQUMDUPUMUQUAABCUBUCAUNUPGNUDULUIURCDEUEPUFUG $.
+  $}
 
   $( A pair as subset of a pair.  (Contributed by AV, 26-Oct-2020.) $)
   ssprss $p |- ( ( A e. V /\ B e. W ) -> ( { A , B } C_ { C , D }
@@ -136510,6 +136544,18 @@ $)
       ( cc wcel cc0 wne wa cdiv co jca cmul wceq divdivdiv syl22anc ) ABMNCMNZC
       OPZQDMNZDOPZQEMNZEOPZQBCRSDERSRSBEUASCDUASRSUBFAUEUFGJTAUGUHHLTAUIUJIKTBC
       DEUCUD $.
+  $}
+
+  ${
+    dmmcand.a $e |- ( ph -> A e. CC ) $.
+    dmmcand.b $e |- ( ph -> B e. CC ) $.
+    dmmcand.c $e |- ( ph -> C e. CC ) $.
+    dmmcand.bn0 $e |- ( ph -> B =/= 0 ) $.
+    $( Cancellation law for division and multiplication.  (Contributed by
+       Glauco Siliprandi, 5-Apr-2020.) $)
+    dmmcand $p |- ( ph -> ( ( A / B ) x. ( B x. C ) ) = ( A x. C ) ) $=
+      ( cdiv co cmul mulcld div32d divcan3d oveq2d eqidd 3eqtrd ) ABCIJCDKJZKJB
+      RCIJZKJBDKJZTABCREFACDFGLHMASDBKADCGFHNOATPQ $.
   $}
 
   ${
@@ -279020,6 +279066,18 @@ $)
         crsp rspval lspssp syl3an1 ) AHIAJKZLIDBICDMCEKDMANBCDEUDBAOKUDPKGAQREA
         TKUDSKFAUARUBUC $.
     $}
+  $}
+
+  ${
+    rspssbasd.k $e |- K = ( RSpan ` R ) $.
+    rspssbasd.b $e |- B = ( Base ` R ) $.
+    rspssbasd.r $e |- ( ph -> R e. Ring ) $.
+    rspssbasd.g $e |- ( ph -> G C_ B ) $.
+    $( The span of a set of ring elements is a set of ring elements.
+       (Contributed by SN, 19-Jun-2025.) $)
+    rspssbasd $p |- ( ph -> ( K ` G ) C_ B ) $=
+      ( cfv clidl wcel wss crg eqid rspcl syl2anc lidlss syl ) ADEJZCKJZLZTBMAC
+      NLDBMUBHIBCUADEFGUAOZPQBTUACGUCRS $.
   $}
 
   ${
@@ -521809,30 +521867,6 @@ $)
   $}
 
   ${
-    prssad.1 $e |- ( ph -> A e. V ) $.
-    prssad.2 $e |- ( ph -> { A , B } C_ C ) $.
-    $( If a pair is a subset of a class, the first element of the pair is an
-       element of that class.  (Contributed by Thierry Arnoux, 2-Nov-2025.) $)
-    prssad $p |- ( ph -> A e. C ) $=
-      ( cvv wcel wa cpr wss adantr simpr prssg biimpar syl21anc simpld wn csn
-      wceq prprc2 adantl eqsstrrd snssg syl2an2r pm2.61dan ) ACHIZBDIZAUHJZUICD
-      IZUJBEIZUHBCKZDLZUIUKJZAULUHFMAUHNAUNUHGMULUHJUOUNBCDEHOPQRAULUHSZBTZDLZU
-      IFAUPJUQUMDUPUMUQUAABCUBUCAUNUPGMUDULUIURBDEUEPUFUG $.
-  $}
-
-  ${
-    prssbd.1 $e |- ( ph -> B e. V ) $.
-    prssbd.2 $e |- ( ph -> { A , B } C_ C ) $.
-    $( If a pair is a subset of a class, the second element of the pair is an
-       element of that class.  (Contributed by Thierry Arnoux, 2-Nov-2025.) $)
-    prssbd $p |- ( ph -> B e. C ) $=
-      ( cvv wcel wa cpr wss simpr adantr prssg biimpar syl21anc simprd wn csn
-      wceq prprc1 adantl eqsstrrd snssg syl2an2r pm2.61dan ) ABHIZCDIZAUHJZBDIZ
-      UIUJUHCEIZBCKZDLZUKUIJZAUHMAULUHFNAUNUHGNUHULJUOUNBCDHEOPQRAULUHSZCTZDLZU
-      IFAUPJUQUMDUPUMUQUAABCUBUCAUNUPGNUDULUIURCDEUEPUFUG $.
-  $}
-
-  ${
     $d A x $.  $d B x $.  $d C x $.
     $( Rewrite an empty intersection with a pair.  (Contributed by Thierry
        Arnoux, 20-Nov-2023.) $)
@@ -597633,18 +597667,6 @@ $)
       ABDFMZDNZIOZDPZCQZEGMZCEGMAUPFRZBQZDPUQCQZEGMZDPZUOUTAVBVDDAVBUQEGMZBQZVD
       AVAVFBKUAVDUQBQZEGMVGVHVCEGUQBCJUBSUQBEGUFTUGUCBDFUDUTVCDPZEGMVEVIUSEGUQC
       DUHSVCEDGUITUJACUSEGAURCAIHRURLDIHUKUEULUMUN $.
-  $}
-
-  ${
-    rspssbasd.k $e |- K = ( RSpan ` R ) $.
-    rspssbasd.b $e |- B = ( Base ` R ) $.
-    rspssbasd.r $e |- ( ph -> R e. Ring ) $.
-    rspssbasd.g $e |- ( ph -> G C_ B ) $.
-    $( The span of a set of ring elements is a set of ring elements.
-       (Contributed by SN, 19-Jun-2025.) $)
-    rspssbasd $p |- ( ph -> ( K ` G ) C_ B ) $=
-      ( cfv clidl wcel wss crg eqid rspcl syl2anc lidlss syl ) ADEJZCKJZLZTBMAC
-      NLDBMUBHIBCUADEFGUAOZPQBTUACGUCRS $.
   $}
 
   ${
@@ -781145,18 +781167,6 @@ $)
   $}
 
   ${
-    dmmcand.a $e |- ( ph -> A e. CC ) $.
-    dmmcand.b $e |- ( ph -> B e. CC ) $.
-    dmmcand.c $e |- ( ph -> C e. CC ) $.
-    dmmcand.bn0 $e |- ( ph -> B =/= 0 ) $.
-    $( Cancellation law for division and multiplication.  (Contributed by
-       Glauco Siliprandi, 5-Apr-2020.) $)
-    dmmcand $p |- ( ph -> ( ( A / B ) x. ( B x. C ) ) = ( A x. C ) ) $=
-      ( cdiv co cmul mulcld div32d divcan3d oveq2d eqidd 3eqtrd ) ABCIJCDKJZKJB
-      RCIJZKJBDKJZTABCREFACDFGLHMASDBKADCGFHNOATPQ $.
-  $}
-
-  ${
     bccld.n $e |- ( ph -> N e. NN0 ) $.
     bccld.k $e |- ( ph -> K e. ZZ ) $.
     $( A binomial coefficient, in its extended domain, is a nonnegative
@@ -791487,15 +791497,6 @@ $)
   xlimcl $p |- ( F ~~>* A -> A e. RR* ) $=
     ( clsxlim wbr cle cordt cfv cxr ctopon wcel clm letopon df-xlim biimpi lmcl
     breqi sylancr ) BACDZEFGZHIGJBASKGZDZAHJLRUABACTMPNABSHOQ $.
-  ${
-    $d ch x $.  $d ph x $.
-    rexlimddv2.1 $e |- ( ph -> E. x e. A ps ) $.
-    rexlimddv2.2 $e |- ( ( ( ph /\ x e. A ) /\ ps ) -> ch ) $.
-    $( Restricted existential elimination rule of natural deduction.
-       (Contributed by Glauco Siliprandi, 5-Feb-2022.) $)
-    rexlimddv2 $p |- ( ph -> ch ) $=
-      ( cv wcel anasss rexlimddv ) ABCDEFADHEIBCGJK $.
-  $}
 
   ${
     xlimclim.m $e |- ( ph -> M e. ZZ ) $.
@@ -862066,88 +862067,73 @@ $)
        product.  Proof prepared with AI assistance from OpenAI Codex.
        (Contributed by Beckett Kaplinski, 22-Nov-2026.) $)
     eztrnorm $p |- ( ph -> ( ( ( U + ( V x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) )
-      e. ( Z[] ` ( bRoU ` 3 ) ) /\ ( U - ( V x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) )
-      ) ) e. ( Z[] ` ( bRoU ` 3 ) ) ) /\ ( ( U + ( V x. ( 1 + ( 2 x. ( bRoU `
-      3 ) ) ) ) ) + ( U - ( V x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) ) ) = ( 2 x. U
-      ) /\ ( ( U + ( V x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) ) x. ( U - ( V x. ( 1
-      + ( 2 x. ( bRoU ` 3 ) ) ) ) ) ) = ( ( U ^ 2 ) + ( 3 x. ( V ^ 2 ) ) ) ) )
-      $=
-      ( c1 c2 c3 cmul co caddc wcel cmin wa cexp cc a1i jca syl eqtrd cbru wceq
-      cfv caz cz cn 3nn brucn ax-mp zelaz 1z 2z wi ccnfld csubrg azsubrg simprl
-      simpl syl2anc simprr adcnelaz cnfldmul subrgmcl syl3anc cnfldadd subrgacl
-      ex mpd ezbrusqcl eqid eqcomi simpld eqeltrrd subrgsubg cnfldsub subgsubcl
-      csubg zcnd azcn mulcld addcld addsubassd eqcomd add32d oveq1d pncand cneg
-      2timesd subsq cn0 2nn0 mulexpd ci csqrt cdiv bru3val oveq2d neg1cn ax-icn
-      cc0 3cn sqrtcld 2cn 2ne0 divcan2d ax-1cn addassd negidd addlid i2 sqsqrtd
-      wne oveq12d mulm1d sqcld mulneg2d mulcomd negeqd subnegd 3jca ) ABCFGHUAU
-      CZIJZKJZIJZKJZYAUDUCZLZBYDMJZYFLZNYEYHKJZGBIJZUBYEYHIJZBGOJZHCGOJZIJZKJZU
-      BAYGYIABYFLZYDYFLZNZYGAYQYRAYAPLZBUELZNZYQAYTUUAYTAHUFLYTUGHUHUIQZDRBYAUJ
-      SACYFLZYCYFLZNZYRAUUDUUEAYTCUELZNZUUDAYTUUGUUCERCYAUJSAFUELZGUELZNZUUEAUU
-      IUUJUUIAUKQUUJAULQRAYTUUKUUEUMUUCHUAUCZPLZFUELZGUELZNZFGUULIJZKJZUULUDUCZ
-      LZUUMUUPNZUUSUNUOUCZLZFUUSLZUUQUUSLZUUTUVAUUMUVCUUMUUPURZUULUPSZUVAUUMUUN
-      UVDUVFUUMUUNUUOUQFUULUJUSUVAUVCGUUSLZUULUUSLZUVEUVGUVAUUMUUOUVHUVFUUMUUNU
-      UOUTGUULUJUSUVAUUMUVIUVFUULVASUUSUNIGUULVBVCVDUUSKUNFUUQVEVFVDVGSVHZRAYTY
-      AGOJYFLZNZUUFYRUMZAYTUVKUUCUVKAVIQRUUMUULGOJUUSLZNZCUUSLZUUTNZCUURIJZUUSL
-      ZUVOUVQNZUVCUVPUUTUVSUVTUUSUUSUVBUUSUUSUBZUVTUUSUUSYFVJVKQUVTUUMUVCUVTUUM
-      UVNUVOUVQURVLUULUPSVMUVOUVPUUTUQUVOUVPUUTUTUUSUNICUURVBVCVDVGSVHRAYTYSYGU
-      MUUCUUMBUUSLZUVSNZBUVRKJUUSLZUUMUWCNZUVCUWBUVSUWDUWEUUSUUSUVBUWAUWEUUSUUS
-      YFVJVKQUWEUUMUVCUUMUWCURUULUPSVMUUMUWBUVSUQUUMUWBUVSUTUUSKUNBUVRVEVFVDVGS
-      VHAYSYIAYQYRAUUBYQAYTUUAUUCDRBYAUJSAUUFYRAUUDUUEAUUHUUDAYTUUGUUCERCYAUJSU
-      VJRAUVLUVMAYTUVKUUCUVKAVIQRUVOUVQUVSUVTUVCUVPUUTUVSUVTUUSUUSUVBUWAUVTUUSU
-      USYFVJVKQUVTUUMUVCUVTUUMUVNUVOUVQURVLUULUPSVMUVOUVPUUTUQUVOUVPUUTUTUUSUNI
-      CUURVBVCVDVGSVHRAYTYSYIUMUUCUUMUWCBUVRMJUUSLZUWEUUSUNVQUCLZUWBUVSUWFUWEUV
-      CUWGUWEUUSUUSUVBUWAUWEUUSUUSYFVJVKQUWEUUMUVCUUMUWCURUULUPSVMUUSUNVNSUUMUW
-      BUVSUQUUMUWBUVSUTUUSUNMBUVRVOVPVDVGSVHRAYJYEBKJZYDMJZYKAUWIYJAYEBYDABYDAB
-      DVRZACYCACEVRZAUUEYCPLZUVJAYTUUEUWLUMUUCYCYAVSSVHZVTZWAUWJUWNWBWCAUWIBBKJ
-      ZYDKJZYDMJZYKAUWHUWPYDMABYDBUWJUWNUWJWDWEAUWQUWOYKAUWOYDABBUWJUWJWAUWNWFA
-      YKUWOABUWJWHWCTTTAYLYMYDGOJZMJZYPAUWSYLABPLZYDPLZNUWSYLUBAUWTUXAUWJUWNRBY
-      DWISWCAUWSYMYOWGZMJYPAUWRUXBYMMAUWRYNYCGOJZIJZUXBACYCGUWKUWMGWJLAWKQZWLAU
-      XDYNHWGZIJZUXBAUXCUXFYNIAUXCWMHWNUCZIJZGOJZUXFAYCUXIGOAYCWTUXIKJZUXIAYCFF
-      WGZKJZUXIKJZUXKAYCFUXLUXIKJZKJZUXNAYBUXOFKAYBGUXOGWOJZIJUXOAYAUXQGIYAUXQU
-      BAYAYAVJWPQWQAUXOGAUXLUXIUXLPLAWRQZAWMUXHWMPLAWSQZAHHPLAXAQZXBZVTZWAGPLAX
-      CQGWTXLAXDQXETWQAUXNUXPAFUXLUXIFPLAXFQZUXRUYBXGWCTAUXMWTUXIKAFUYCXHWETAUX
-      IPLUXKUXIUBUYBUXIXISTWEAUXJUXLHIJZUXFAUXJWMGOJZUXHGOJZIJUYDAWMUXHGUXSUYAU
-      XEWLAUYEUXLUYFHIUYEUXLUBAXJQAHUXTXKXMTAHUXTXNTTWQAUXGYNHIJZWGUXBAYNHACUWK
-      XOUXTXPAUYGYOAYNHACUWKXOUXTXQXRTTTWQAYMYOABUWJXOAHYNUXTACUWKXOVTXSTTXT $.
+                               e. ( Z[] ` ( bRoU ` 3 ) )
+                            /\ ( U - ( V x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) )
+                               e. ( Z[] ` ( bRoU ` 3 ) ) )
+           /\ ( ( U + ( V x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) )
+                + ( U - ( V x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) ) ) = ( 2 x. U )
+           /\ ( ( U + ( V x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) )
+                x. ( U - ( V x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) ) )
+              = ( ( U ^ 2 ) + ( 3 x. ( V ^ 2 ) ) ) ) ) $=
+      ( c1 c2 c3 cfv cmul co caddc wcel cmin wa cexp cc a1i syl2anc ccnfld cbru
+      caz wceq cn 3nn brucn ax-mp cz zelaz ezbrusqcl 1zzd csubrg azsubrg adantr
+      jctir 2z simprl syldan cnfldmul simprr adcnelaz cnfldadd subrgacl syl3anc
+      subrgmcld jca ad2antrr cnfldsub csubg subrgsubg subgsubcld zcnd azcn sylc
+      mulcld add32d oveq1d addcld addsubassd pncand 2timesd eqtr4d 3eqtr3d cneg
+      syl sqmuld ci cc0 cdiv eqid bru3val oveq2d neg1cn ax-icn 3cn sqrtcld 2cnd
+      csqrt wne 2ne0 divcan2d eqtrd 1cnd addassd negidd addlidd sqsqrtd oveq12d
+      3eqtrd i2 mulm1d sqcld mulneg2d mulcomd negeqd subsq subnegd 3jca ) ABCFG
+      HUAIZJKZLKZJKZLKZXSUBIZMZBYBNKZYDMZOYCYFLKZGBJKZUCYCYFJKZBGPKZHCGPKZJKZLK
+      ZUCAYEYGAXSQMZBYDMZYBYDMZOZYEYOAHUDMYOUEHUFUGRZAYPYQAYOBUHMYPYSDBXSUISAYO
+      XSGPKYDMZOZCYDMZYAYDMZOZYQAYOYTYSUJUOAUUBUUCAYOCUHMUUBYSECXSUISAYOFUHMZGU
+      HMZOZUUCYSAUUEUUFAUKUPUOYOUUGOZYDTULIMZFYDMZXTYDMUUCYOUUIUUGXSUMZUNZYOUUG
+      UUEUUJYOUUEUUFUQFXSUIURUUHYDTJGXSUSUULYOUUGUUFGYDMYOUUEUUFUTGXSUIURYOXSYD
+      MUUGXSVAUNVEYDLTFXTVBVCVDSZVFUUAUUDOYDTJCYAUSYOUUIYTUUDUUKVGUUAUUBUUCUQUU
+      AUUBUUCUTVESVFZYOYROZUUIYPYQYEYOUUIYRUUKUNZYOYPYQUQZYOYPYQUTZYDLTBYBVBVCV
+      DSAYOYRYGYSUUNUUOYDTNBYBVHUUOUUIYDTVIIMUUPYDTVJWEUUQUURVKSVFAYCBLKZYBNKBB
+      LKZYBLKZYBNKZYHYIAUUSUVAYBNABYBBABDVLZACYAACEVLZAYOUUCYAQMYSUUMYAXSVMVNZV
+      OZUVCVPVQAYCBYBABYBUVCUVFVRUVCUVFVSAUVBUUTYIAUUTYBABBUVCUVCVRUVFVTABUVCWA
+      WBWCAYKYBGPKZNKZYKYMWDZNKYJYNAUVGUVIYKNAUVGYLYAGPKZJKYLHWDZJKZUVIACYAUVDU
+      VEWFAUVJUVKYLJAUVJWGHWRIZJKZGPKZFWDZHJKZUVKAYAUVNGPAYAFUVPLKZUVNLKZWHUVNL
+      KUVNAYAFUVPUVNLKZLKUVSAXTUVTFLAXTGUVTGWIKZJKUVTAXSUWAGJXSUWAUCAXSXSWJWKRW
+      LAUVTGAUVPUVNUVPQMAWMRZAWGUVMWGQMAWNRZAHHQMAWORZWPZVOZVRAWQGWHWSAWTRXAXBW
+      LAFUVPUVNAXCZUWBUWFXDWBAUVRWHUVNLAFUWGXEVQAUVNUWFXFXIVQAUVOWGGPKZUVMGPKZJ
+      KUVQAWGUVMUWCUWEWFAUWHUVPUWIHJUWHUVPUCAXJRAHUWDXGXHXBAHUWDXKXIWLAUVLYLHJK
+      ZWDUVIAYLHACUVDXLZUWDXMAUWJYMAYLHUWKUWDXNXOXBXIWLABQMYBQMUVHYJUCUVCUVFBYB
+      XPSAYKYMABUVCXLAHYLUWDUWKVOXQWCXR $.
   $}
 
   ${
     ezring.s $e |- S = ( Z[] ` ( bRoU ` 3 ) ) $.
     ezring.d $e |- D = ( CCfld |`s S ) $.
-
-
     ${
       $d A z $.  $d D z $.  $d S z $.
       $( An Eisenstein integer is a unit exactly when its squared absolute
          value is one.  Proof prepared with AI assistance from OpenAI Codex.
          (Contributed by Beckett Kaplinski, 22-Nov-2026.) $)
-      eznormunit $p |- ( A e. ( Unit ` D ) <-> ( A e. S /\ ( ( abs ` A ) ^ 2 )
-        = 1 ) ) $=
-        ( vz cfv wcel cabs c2 cexp co c1 wceq cc eqid syl cmul a1i eqtrd cui wa
-        wss cbs ccnfld csubrg cbru caz ezsubrg eqeltri subrgccsscc cnfldsrngbas
-        id c3 ax-mp unitcl cdvds wbr cinvr cz cn0 eleqtrdi eznormcl nn0zd cidom
-        crg subrgccidom idomringd unitinvcl syl2anc jca dvdsmul1 sseldd absmuld
-        oveq1d abscld recnd 2nn0 mulexpd eqcomd mulcomd cmulr fvex cnfldsrngmul
-        cvv subrgcccrng1 unitlinv fveq2d abs1 sq1 breqtrd dvds1 mpbid cdsr wrex
-        wb cv ccj eqeq1d simpl wi 3nn brucn bru3cj ezbrusqcl eqeltrd ezcjcl mpd
-        cn eqcomi cjcld absvalsqd simpr rspcedvdw dvdsr2 mpbird ccrg idomcringd
-        crngunit impbii ) ABUAGZHZACHZAIGZJKLZMNZUBZYBYCYFYBYBYCYBUMZCBYAACOUCZ
-        CBUDGNCUEUFGZHYICUNUGGZUHGZYJDUIUJZCUKUOZBCEULUOZYAPZUPQZYBYEMUQURZYFYB
-        YEYEABUSGZGZIGZJKLZRLZMUQYBYEUTHZUUBUTHZUBYEUUCUQURYBUUDUUEYBYEYBAYLHZY
-        EVAHZYBACYLYQDVBAVCQZVDYBUUBYBYTYLHUUBVAHYBYTCYLYBYTYAHZYTCHYBBVFHZYBUU
-        IYBBBVEHZYBBCEYMVGZSVHZYHBYAYSAYPYSPZVIVJCBYAYTYOYPUPQZDVBYTVCQVDVKYEUU
-        BVLQYBUUCAYTRLZIGZJKLZMYBUURUUCYBUURYDUUARLZJKLUUCYBUUQUUSJKYBAYTYBCOAY
-        IYBYNSYQVMZYBCOYTYIYBYNSUUOVMZVNVOYBYDUUAJYBYDYBAUUTVPVQYBUUAYBYTUVAVPV
-        QJVAHYBVRSVSTVTYBUURMJKLZMYBUUQMJKYBUUQMIGZMYBUUPMIYBUUPYTARLZMYBAYTUUT
-        UVAWAYBUUJYBUVDMNUUMYHBRYAMYSAYPUUNCWEHRBWBGNCYLWEDYKUHWCUJBCWEEWDUOZBC
-        EYMWFZWGVJTWHUVCMNYBWISTVOUVBMNYBWJSTTWKYBUUGYRYFWPUUHYEWLQWMVKYGYBAMBW
-        NGZURZYGUVHFWQZARLZMNZFCWOZYGUVKAWRGZARLZMNFUVMCUVIUVMNZUVJUVNMUVOUVIUV
-        MARUVOUMVOWSYGUVMYLCYGUUFUVMYLHZYGACYLYCYFWTZDVBYGYKOHZYKWRGZYLHUUFUVPX
-        AUVRYGUNXIHUVRXBUNXCUOSYGUVSYKJKLZYLUVSUVTNYGYKYKPXDSUVTYLHYGXESXFAUNUG
-        GZUHGZHAWRGUWBHXAUWAOHUWAWRGUWBHUBAUWBYLPXGSVJXHCYLDXJVBYGUVNAUVMRLZMYG
-        UVMAYGAYGCOAYIYGYNSUVQVMZXKUWDWAYGUWCYEMYGYEUWCYGAUWDXLVTYCYFXMTTXNYGYC
-        UVHUVLWPUVQFCUVGBRAMYOUVGPZUVEXOQXPYGBXQHYBUVHWPYGBUUKYGUULSXRUVGBYAMAY
-        PUVFUWEXSQXPXT $.
+      eznormunit $p |- ( A e. ( Unit ` D )
+                         <-> ( A e. S /\ ( ( abs ` A ) ^ 2 ) = 1 ) ) $=
+        ( vz cfv wcel cabs c2 cexp co c1 wceq cc ax-mp eqid cdvds cmul syl cbru
+        cui wa wss cbs ccnfld csubrg c3 caz ezsubrg eqeltri cnfldsrngbas unitcl
+        subrgccsscc wbr cinvr cn0 eleqtrdi eznormcl nn0zd crg cidom subrgccidom
+        a1i idomringd unitinvcl mpancom dvdsmul1 syl2anc sselid absmuld mulcomd
+        cz oveq1d cvv cmulr fvexi cnfldsrngmul subrgcccrng1 unitlinv eqtrd abs1
+        fveq2d eqtrdi sq1 abscld recnd sqmuld 3eqtr3rd breqtrd dvds1 mpbid cdsr
+        wb jca cv ccj oveq1 eqeq1d simpl ezcjcl eleqtrrdi cjcld absvalsqd simpr
+        wrex 3eqtr2d rspcedvdw dvdsr2 mpbird ccrg idomcringd crngunit impbii )
+        ABUBGZHZACHZAIGZJKLZMNZUCZXPXQXTCBXOACOUDZCBUEGNCUFUGGZHYBCUHUAGZUIGZYC
+        DUJUKZCUNPZBCEULPZXOQZUMZXPXSMRUOZXTXPXSXSABUPGZGZIGZJKLZSLZMRXPXSVMHYO
+        VMHXSYPRUOXPXSXPAYEHZXSUQHZXPACYEYJDURAUSTZUTXPYOXPYMYEHYOUQHXPYMCYEXPY
+        MXOHZYMCHBVAHZXPYTXPBBVBHZXPBCEYFVCZVDVEZBXOYLAYIYLQZVFVGCBXOYMYHYIUMTZ
+        DURYMUSTUTXSYOVHVIXPAYMSLZIGZJKLZXRYNSLZJKLMYPXPUUHUUJJKXPAYMXPCOAYGYJV
+        JZXPCOYMYGUUFVJZVKVNXPUUIMJKLMXPUUHMJKXPUUHMIGMXPUUGMIXPUUGYMASLZMXPAYM
+        UUKUULVLUUAXPUUMMNUUDBSXOMYLAYIUUECVOHSBVPGNCYDUIDVQBCVOEVRPZBCEYFVSZVT
+        VGWAWCWBWDVNWEWDXPXRYNXPXRXPAUUKWFWGXPYNXPYMUULWFWGWHWIWJXPYRYKXTWNYSXS
+        WKTWLWOYAXPAMBWMGZUOZYAUUQFWPZASLZMNZFCXFZYAUUTAWQGZASLZMNFUVBCUURUVBNU
+        USUVCMUURUVBASWRWSYAUVBYECYAYQUVBYEHYAACYEXQXTWTZDURAYEYEQXATDXBYAUVCAU
+        VBSLXSMYAUVBAYAAYACOAYGUVDVJZXCUVEVLYAAUVEXDXQXTXEXGXHYAXQUUQUVAWNUVDFC
+        UUPBSAMYHUUPQZUUNXITXJYABXKHXPUUQWNYABUUBYAUUCVDXLUUPBXOMAYIUUOUVFXMTXJ
+        XN $.
     $}
 
     ${
@@ -862155,59 +862141,55 @@ $)
       eztrnormideal.i $e |- ( ph -> I e. ( LIdeal ` D ) ) $.
       eztrnormideal.u $e |- ( ph -> U e. ZZ ) $.
       eztrnormideal.v $e |- ( ph -> V e. ZZ ) $.
-      eztrnormideal.g $e |- ( ph -> ( ( 2 x. U ) gcd ( ( U ^ 2 ) + ( 3 x. ( V ^
-      2 ) ) ) ) = 1 ) $.
-      eztrnormideal.p $e |- ( ph -> ( U + ( V x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) )
-      ) ) e. I ) $.
-      eztrnormideal.m $e |- ( ph -> ( U - ( V x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) )
-      ) ) e. I ) $.
+      eztrnormideal.g $e |- ( ph
+              -> ( ( 2 x. U ) gcd ( ( U ^ 2 ) + ( 3 x. ( V ^ 2 ) ) ) ) = 1 ) $.
+      eztrnormideal.p $e |- ( ph
+                    -> ( U + ( V x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) ) e. I ) $.
+      eztrnormideal.m $e |- ( ph
+                    -> ( U - ( V x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) ) e. I ) $.
       $( An ideal containing the two Eisenstein factors is the whole ring when
          their trace and product are coprime integers.  Proof prepared with AI
          assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
          22-Nov-2026.) $)
       eztrnormideal $p |- ( ph -> I = S ) $=
-        ( wcel cmul co caddc cz adantr va vb c1 wceq c2 cexp c3 cgcd cv wrex 2z
-        a1i zmulcld cn0 zexpcld 3z zaddcld bezout syl2anc wa eqcomd simpr eqtrd
-        2nn0 simprl zcnd mulcomd simprr oveq12d crg clidl cfv cidom cbru ccnfld
-        caz csubrg ezsubrg eqeltri subrgccidom idomringd jca cc wss subrgccsscc
-        eqid cbs ax-mp cnfldsrngbas cvv cmulr fvex cnfldsrngmul 3nn brucn zelaz
-        cn syl eqcomi eleqtrdi cmin eztrnorm simp2d cplusg cnfldsrngadd lidlacl
-        eqeltrrd simp3d simp1d simpld eqeltrd ex rexlimdvva mpd wb subrgcccrng1
-        lidlmcld lidl1el mpbid ) AUCEOZECUDZAUEDPQZDUEUFQZUGFUEUFQZPQZRQZUHQZYB
-        UAUIZPQZYFUBUIZPQZRQZUDZUBSUJUASUJZXTAYBSOZYFSOZYNAUEDUESOAUKULJUMZAYCY
-        EADUEJUEUNOAVDULZUOAUGYDUGSOAUPULAFUEKYRUOUMUQZUAUBYBYFURUSAYMXTUAUBSSA
-        YHSOZYJSOZUTZUTZYMXTUUCYMUTZUCYLEUUDUCYGYLUUDYGUCUUCYGUCUDZYMAUUEUUBLTT
-        VAUUCYMVBVCUUCYLEOYMUUCYHYBPQZYJYFPQZRQZYLEUUCUUFYIUUGYKRUUCYHYBUUCYHAY
-        TUUAVEZVFUUCYBAYOUUBYQTVFVGUUCYJYFUUCYJAYTUUAVHZVFUUCYFAYPUUBYSTVFVGVIU
-        UCBVJOZEBVKVLZOZUTZUUFEOZUUGEOZUTUUHEOUUCUUKUUMAUUKUUBABBVMOABCHCUGVNVL
-        ZVPVLZVOVQVLZGVRVSZVTULWAZTAUUMUUBITWBUUCUUOUUPUUCCBPUULEYHYBUULWFZCWCW
-        DZCBWGVLUDCUUSOUVCUUTCWEWHBCHWIWHZCWJOZPBWKVLUDCUURWJGUUQVPWLVSZBCWJHWM
-        WHZAUUKUUBUVATAUUMUUBITUUCYHUURCUUCUUQWCOZYTUTYHUUROUUCUVHYTUVHUUCUGWQO
-        UVHWNUGWOWHULZUUIWBYHUUQWPWRCUURGWSWTAYBEOUUBADFUCUEUUQPQRQPQZRQZDUVJXA
-        QZRQZYBEAUVKUUROZUVLUUROZUTZUVMYBUDZUVKUVLPQZYFUDZADFJKXBZXCAUUNUVKEOZU
-        VLEOZUTUVMEOAUUKUUMUVAIWBAUWAUWBMNWBRBUULEUVKUVLUVBUVERBXDVLUDUVFBCWJHX
-        EWHZXFUSXGTXQUUCCBPUULEYJYFUVBUVDUVGAUUKUUBUVATAUUMUUBITUUCYJUURCUUCUVH
-        UUAUTYJUUROUUCUVHUUAUVIUUJWBYJUUQWPWRCUURGWSWTAYFEOUUBAUVRYFEAUVPUVQUVS
-        UVTXHACBPUULEUVKUVLUVBUVDUVGUVAIAUVKUURCAUVNUVOAUVPUVQUVSUVTXIXJCUURGWS
-        WTNXQXGTXQWBRBUULEUUFUUGUVBUWCXFUSXGTXKXLXMXNAUUKUUMXTYAXOUVAICBUULUCEU
-        VBUVDBCHUUTXPXRUSXS $.
+        ( wcel c2 cmul co caddc cz va vb c1 wceq cexp c3 cgcd cv 2z a1i zmulcld
+        wrex cn0 2nn0 zexpcld 3z zaddcld bezout syl2anc wa adantr eqtr3d simprl
+        simpr zcnd mulcomd simprr oveq12d crg clidl cfv cidom caz ccnfld csubrg
+        cbru ezsubrg eqeltri subrgccidom idomringd cc wss cbs subrgccsscc ax-mp
+        eqid cnfldsrngbas cvv cmulr fvexi cnfldsrngmul cn brucn zelaz eleqtrrdi
+        3nn cmin eztrnorm simp2d cplusg cnfldsrngadd syl22anc eqeltrrd lidlmcld
+        lidlacl simp3d simp1d simpld eqeltrd ex rexlimdvva subrgcccrng1 lidl1el
+        mpd wb mpbid ) AUCEOZECUDZAPDQRZDPUERZUFFPUERZQRZSRZUGRZXSUAUHZQRZYCUBU
+        HZQRZSRZUDZUBTULUATULZXQAXSTOZYCTOZYKAPDPTOAUIUJJUKZAXTYBADPJPUMOAUNUJZ
+        UOAUFYAUFTOAUPUJAFPKYOUOUKUQZUAUBXSYCURUSAYJXQUAUBTTAYETOZYGTOZUTZUTZYJ
+        XQYTYJUTZUCYIEUUAYDUCYIYTYDUCUDZYJAUUBYSLVAVAYTYJVDVBYTYIEOYJYTYEXSQRZY
+        GYCQRZSRZYIEYTUUCYFUUDYHSYTYEXSYTYEAYQYRVCZVEYTXSAYLYSYNVAVEVFYTYGYCYTY
+        GAYQYRVGZVEYTYCAYMYSYPVAVEVFVHYTBVIOZEBVJVKZOZUUCEOUUDEOUUEEOAUUHYSABBV
+        LOABCHCUFVPVKZVMVKZVNVOVKZGVQVRZVSUJVTZVAZAUUJYSIVAZYTCBQUUIEYEXSUUIWFZ
+        CWAWBZCBWCVKUDCUUMOUUSUUNCWDWEBCHWGWEZCWHOZQBWIVKUDCUUKVMGWJZBCWHHWKWEZ
+        UUPUUQYTYEUULCYTUUKWAOZYQYEUULOUVDYTUFWLOUVDWPUFWMWEUJZUUFYEUUKWNUSGWOA
+        XSEOYSADFUCPUUKQRSRQRZSRZDUVFWQRZSRZXSEAUVGUULOZUVHUULOZUTZUVIXSUDZUVGU
+        VHQRZYCUDZADFJKWRZWSAUUHUUJUVGEOUVHEOUVIEOUUOIMNSBUUIEUVGUVHUURUVASBWTV
+        KUDUVBBCWHHXAWEZXEXBXCVAXDYTCBQUUIEYGYCUURUUTUVCUUPUUQYTYGUULCYTUVDYRYG
+        UULOUVEUUGYGUUKWNUSGWOAYCEOYSAUVNYCEAUVLUVMUVOUVPXFACBQUUIEUVGUVHUURUUT
+        UVCUUOIAUVGUULCAUVJUVKAUVLUVMUVOUVPXGXHGWONXDXCVAXDSBUUIEUUCUUDUURUVQXE
+        XBXCVAXIXJXKXNAUUHUUJXQXRXOUUOICBUUIUCEUURUUTBCHUUNXLXMUSXP $.
     $}
   $}
 
   $( The integral Eisenstein basis element for the quadratic form and its
      square.  Proof prepared with AI assistance from OpenAI Codex.
      (Contributed by Beckett Kaplinski, 22-Nov-2026.) $)
-  ezquadbasis $p |- ( ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) = ( _i x. ( sqrt ` 3 ) ) /\
-    ( ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ^ 2 ) = -u 3 ) $=
+  ezquadbasis $p |- ( ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) = ( _i x. ( sqrt ` 3 ) )
+                 /\ ( ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ^ 2 ) = -u 3 ) $=
     ( c1 c2 c3 cbru cfv cmul co caddc ci wceq cexp cneg wtru cc0 oveq2d cc wcel
     a1i eqtrd oveq1d csqrt wa cdiv eqid bru3val neg1cn ax-icn 3cn mulcld addcld
-    sqrtcld 2cn wne 2ne0 divcan2d ax-1cn addassd eqcomd negidd addlid sqmuld i2
-    syl sqsqrtd oveq12d mulm1d jca mptru ) ABCDEZFGZHGZICUAEZFGZJZVKBKGZCLZJZUB
-    MVNVQMVKNVMHGZVMMVKAALZHGZVMHGZVRMVKAVSVMHGZHGZWAMVJWBAHMVJBWBBUCGZFGWBMVIW
-    DBFVIWDJMVIVIUDUEROMWBBMVSVMVSPQMUFRZMIVLIPQMUGRZMCCPQMUHRZUKZUIZUJBPQMULRB
-    NUMMUNRUOSOMWAWCMAVSVMAPQMUPRZWEWIUQURSMVTNVMHMAWJUSTSMVMPQVRVMJWIVMUTVCSZM
-    VOVMBKGZVPMVKVMBKWKTMWLVSCFGZVPMWLIBKGZVLBKGZFGWMMIVLWFWHVAMWNVSWOCFWNVSJMV
-    BRMCWGVDVESMCWGVFSSVGVH $.
+    sqrtcld 2cnd 2ne0 divcan2d addassd negidd 3eqtr2d addlidd sqmuld i2 sqsqrtd
+    wne 1cnd oveq12d mulm1d jca mptru ) ABCDEZFGZHGZICUAEZFGZJZVJBKGZCLZJZUBMVM
+    VPMVJNVLHGZVLMVJAALZVLHGZHGAVRHGZVLHGVQMVIVSAHMVIBVSBUCGZFGVSMVHWABFVHWAJMV
+    HVHUDUEROMVSBMVRVLVRPQMUFRZMIVKIPQMUGRZMCCPQMUHRZUKZUIZUJMULBNVBMUMRUNSOMAV
+    RVLMVCZWBWFUOMVTNVLHMAWGUPTUQMVLWFURSZMVNVLBKGZVOMVJVLBKWHTMWIVRCFGZVOMWIIB
+    KGZVKBKGZFGWJMIVKWCWEUSMWKVRWLCFWKVRJMUTRMCWDVAVDSMCWDVESSVFVG $.
 
   ${
     ezcubeform.a $e |- ( ph -> A e. CC ) $.
@@ -862216,32 +862198,32 @@ $)
        of -3, expressed using the basic cube root of unity.  Proof prepared
        with AI assistance from OpenAI Codex.  (Contributed by Beckett
        Kaplinski, 22-Nov-2026.) $)
-    ezcubeform $p |- ( ph -> ( ( A + ( B x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) ) ^
-      3 ) = ( ( ( A ^ 3 ) - ( 9 x. ( A x. ( B ^ 2 ) ) ) ) + ( ( ( 3 x. ( ( A ^
-      2 ) x. B ) ) - ( 3 x. ( B ^ 3 ) ) ) x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) )
-      ) $=
-      ( c1 c2 c3 cmul co caddc cexp cneg cc wcel a1i mulcld eqcomd oveq2d eqtrd
-      cbru cfv c9 cmin wa wceq ci ezquadbasis simpld ax-icn 3cn sqrtcld eqeltrd
-      csqrt jca binom3 syl mulassd sqmuld simprd mulneg2d mul12d mulcomd oveq1d
-      sqcld 3t3e9 negeqd cn0 3nn0 mulexpd 2p1e3 1nn0 2nn0 exp1d mulneg1d expcld
-      expaddd oveq12d 9cn negcld add4d negsubd subdird ) ABCFGHUAUBIJKJZIJZKJHL
-      JZBHLJZHBGLJZCIJZIJZWDIJZKJZUCBCGLJZIJZIJZMZHCHLJZIJZWDIJZMZKJZKJZWGWOUDJ
-      ZWJWRUDJWDIJZKJZAWFWGHWHWEIJZIJZKJZHBWEGLJZIJZIJZWEHLJZKJZKJZXBABNOZWENOZ
-      UEWFXNUFAXOXPDACWDEAWDUGHUNUBZIJZNAWDXRUFZWDGLJZHMZUFZXSYBUEZAUHPUIAUGXQU
-      GNOAUJPAHHNOAUKPZULQUMZQUOBWEUPUQAXHWLXMXAKAXGWKWGKAXGHWIWDIJZIJZWKAXFYFH
-      IAYFXFAWHCWDABDVEZEYEURRSAWKYGAHWIWDYDAWHCYHEQZYEURRTSAXKWPXLWTKAXKHBWMHI
-      JZIJZIJZMZWPAXKHYKMZIJZYMAXKHBYJMZIJZIJYOAXJYQHIAXIYPBIAXIWMYAIJZYPAXIWMX
-      TIJYRACWDEYEUSAXTYAWMIAXSYBYCAUHPUTZSTAWMHACEVEZYDVATSSAYQYNHIABYJDAWMHYT
-      YDQVASTAHYKYDABYJDAWMHYTYDQQVATAYLWOAYLHHIJZWNIJZWOAYLHWNHIJZIJZUUBAYKUUC
-      HIAUUCYKABWMHDYTYDURRSAUUDWNUUAIJUUBAHWNHYDABWMDYTQZYDVBAWNUUAUUEAHHYDYDQ
-      VCTTAUUAUCWNIUUAUCUFAVFPVDTVGTAXLWQHWDIJZIJZMZWTAXLWQUUFMZIJZUUHAXLWQWDHL
-      JZIJUUJACWDHEYEHVHOAVIPZVJAUUKUUIWQIAUUKYAWDIJZUUIAUUKXTWDIJZUUMAUUKXTWDF
-      LJZIJZUUNAUUKWDGFKJZLJZUUPAUURUUKAUUQHWDLUUQHUFAVKPSRAWDGFYEFVHOAVLPGVHOA
-      VMPVQTAUUOWDXTIAWDYEVNSTAXTYAWDIYSVDTAHWDYDYEVOTSTAWQUUFACHEUULVPZAHWDYDY
-      EQVATAUUGWSAUUGHWQWDIJIJZWSAWQHWDUUSYDYEVBAWSUUTAHWQWDYDUUSYEURRTVGTVRVRT
-      AXBWGWPKJZWKWTKJZKJXEAWGWKWPWTABHDUULVPZAWJWDAHWIYDYIQZYEQAWOAUCWNUCNOAVS
-      PUUEQZVTAWSAWRWDAHWQYDUUSQZYEQVTWAAUVAXCUVBXDKAWGWOUVCUVEWBAUVBWKWSUDJZXD
-      AWKWSAWJWDUVDYEQAWRWDUVFYEQWBAXDUVGAWJWRWDUVDUVFYEWCRTVRTT $.
+    ezcubeform $p |- ( ph
+                -> ( ( A + ( B x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) ) ^ 3 )
+                   = ( ( ( A ^ 3 ) - ( 9 x. ( A x. ( B ^ 2 ) ) ) )
+                       + ( ( ( 3 x. ( ( A ^ 2 ) x. B ) ) - ( 3 x. ( B ^ 3 ) ) )
+                           x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) ) ) $=
+      ( c1 c2 c3 cmul co caddc cexp c9 cneg cc wcel a1i mulcld oveq2d 3eqtrd ci
+      cbru cfv cmin wceq csqrt wa ezquadbasis simpld ax-icn 3cn sqrtcld eqeltrd
+      binom3 syl2anc sqcld mulassd eqcomd eqtr4d sqmuld simprd mulneg2d mulcomd
+      eqtrd mul12d 3t3e9 oveq1d negeqd cn0 3nn0 mulexpd 2p1e3 1nn0 2nn0 expaddd
+      exp1d mulneg1d expcld oveq12d 9cn negcld add4d negsubd subdird ) ABCFGHUB
+      UCIJKJZIJZKJHLJZBHLJZHBGLJZWFIJZIJZKJZHBWFGLJZIJZIJZWFHLJZKJZKJZWHHWICIJZ
+      IJZWEIJZKJZMBCGLJZIJZIJZNZHCHLJZIJZWEIJZNZKJZKJZWHXEUDJZWTXHUDJWEIJZKJZAB
+      OPWFOPWGWRUEDACWEEAWEUAHUFUCZIJZOAWEXQUEZWEGLJZHNZUEZXRYAUGAUHQZUIAUAXPUA
+      OPAUJQAHHOPAUKQZULRUMZRBWFUNUOAWLXBWQXKKAWKXAWHKAWKHWSWEIJZIJXAAWJYEHIAYE
+      WJAWICWEABDUPZEYDUQURSAHWSWEYCAWICYFERZYDUQUSSAWOXFWPXJKAWOHBXCHIJZIJZNZI
+      JZHYIIJZNXFAWOHBYHNZIJZIJYKAWNYNHIAWMYMBIAWMXCXSIJXCXTIJYMACWEEYDUTAXSXTX
+      CIAXRYAYBVAZSAXCHACEUPZYCVBTSSAYNYJHIABYHDAXCHYPYCRZVBSVDAHYIYCABYHDYQRVB
+      AYLXEAYLHXDHIJZIJZHHIJZXDIJZXEAYIYRHIAYRYIABXCHDYPYCUQURSAYSXDYTIJUUAAHXD
+      HYCABXCDYPRZYCVEAXDYTUUBAHHYCYCRVCVDAYTMXDIYTMUEAVFQVGTVHTAWPXGHWEIJZNZIJ
+      ZXGUUCIJZNXJAWPXGWEHLJZIJUUEACWEHEYDHVIPAVJQZVKAUUGUUDXGIAUUGXSWEIJZXTWEI
+      JUUDAUUGWEGFKJZLJZXSWEFLJZIJUUIAUUKUUGAUUJHWELUUJHUEAVLQSURAWEGFYDFVIPAVM
+      QGVIPAVNQVOAUULWEXSIAWEYDVPSTAXSXTWEIYOVGAHWEYCYDVQTSVDAXGUUCACHEUUHVRZAH
+      WEYCYDRVBAUUFXIAUUFHXGWEIJIJXIAXGHWEUUMYCYDVEAHXGWEYCUUMYDUQUSVHTVSVSAXLW
+      HXFKJZXAXJKJZKJXOAWHXAXFXJABHDUUHVRZAWTWEAHWSYCYGRZYDRZAXEAMXDMOPAVTQUUBR
+      ZWAAXIAXHWEAHXGYCUUMRZYDRZWAWBAUUNXMUUOXNKAWHXEUUPUUSWCAUUOXAXIUDJXNAXAXI
+      UURUVAWCAWTXHWEUUQUUTYDWDUSVSVDT $.
   $}
 
   ${
@@ -862250,25 +862232,26 @@ $)
     ezcubecoords.u $e |- ( ph -> U e. ZZ ) $.
     ezcubecoords.v $e |- ( ph -> V e. ZZ ) $.
     ezcubecoords.e $e |- ( ph -> ( U + ( V x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) )
-    = ( ( A + ( B x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) ) ^ 3 ) ) $.
+                  = ( ( A + ( B x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) ) ^ 3 ) ) $.
     $( The integer coordinate equations obtained from a cube in the quadratic
        basis.  Proof prepared with AI assistance from OpenAI Codex.
        (Contributed by Beckett Kaplinski, 22-Nov-2026.) $)
-    ezcubecoords $p |- ( ph -> ( U = ( ( A ^ 3 ) - ( 9 x. ( A x. ( B ^ 2 ) ) )
-      ) /\ V = ( ( 3 x. ( ( A ^ 2 ) x. B ) ) - ( 3 x. ( B ^ 3 ) ) ) ) ) $=
-      ( c3 cexp co cmul ci cfv caddc a1i remulcld eqtrd c9 cmin wceq csqrt zred
-      c2 cre cr wcel 3re 3pos sqrtpclii crred eqcomd c1 cbru ezquadbasis simpld
-      cneg oveq2d recnd ax-icn mul12d zcnd ezcubeform resqcld cn0 3nn0 reexpcld
-      wa resubcld fveq2d 9re crp 3rp sqrtgt0d gt0ne0d cim crimd mulcan2ad jca
-      cc ) ADBKLMZUABCUFLMZNMZNMZUBMZUCEKBUFLMZCNMZNMZKCKLMZNMZUBMZUCADDOEKUDPZ
-      NMZNMZQMZUGPZWGAWRDADWOADHUEZAEWNAEIUEZWNUHUIAKUJUKULRZSZUMUNAWRWGOWMWNNM
-      ZNMZQMZUGPWGAWQXEUGAWQDEUOUFKUPPNMQMZNMZQMZXEAXHWQAXGWPDQAXGEOWNNMZNMWPAX
-      FXIENAXFXIUCZXFUFLMKUSUCZXJXKVJAUQRURZUTAEOWNAEWTVAOWBUIAVBRZAWNXAVAZVCTU
-      TUNAXHWGWMXFNMZQMZXEAXHBCXFNMQMKLMXPJABCABFVDACGVDVETAXOXDWGQAXOWMXINMXDA
-      XFXIWMNXLUTAWMOWNAWMAWJWLAKWIKUHUIZAUJRAWHCABABFUEZVFACGUEZSSAKWKXQAUJRAC
-      KXSKVGUIZAVHRVISVKZVAXMXNVCTUTTTZVLAWGXCAWCWFABKXRXTAVHRVIAUAWEUAUHUIAVMR
-      ABWDXRACXSVFSSVKZAWMWNYAXASZUMTTAEWMWNAEIVDAWMYAVAXNAWNAKKVNUIAVORVPVQAWO
-      WQVRPZXCAYEWOADWOWSXBVSUNAYEXEVRPXCAWQXEVRYBVLAWGXCYCYDVSTTVTWA $.
+    ezcubecoords $p |- ( ph
+           -> ( U = ( ( A ^ 3 ) - ( 9 x. ( A x. ( B ^ 2 ) ) ) )
+             /\ V = ( ( 3 x. ( ( A ^ 2 ) x. B ) ) - ( 3 x. ( B ^ 3 ) ) ) ) ) $=
+      ( c3 cexp co cmul ci cfv caddc a1i wcel remulcld c9 c2 cmin wceq csqrt c1
+      cbru zcnd ezcubeform eqtrd cneg wa ezquadbasis simpld oveq2d cc ax-icn cr
+      cre 3re 3pos sqrtpclii recnd mul12d resqcld cn0 reexpcld resubcld 3eqtr3d
+      zred 3nn0 fveq2d crred 9re crp 3rp sqrtgt0d gt0ne0d cim crimd mulcan2ad
+      jca ) ADBKLMZUABCUBLMZNMZNMZUCMZUDEKBUBLMZCNMZNMZKCKLMZNMZUCMZUDADOEKUEPZ
+      NMZNMZQMZUSPWGOWMWNNMZNMZQMZUSPDWGAWQWTUSADEUFUBKUGPNMQMZNMZQMZWGWMXANMZQ
+      MZWQWTAXCBCXANMQMKLMXEJABCABFUHACGUHUIUJAXBWPDQAXBEOWNNMZNMWPAXAXFENAXAXF
+      UDZXAUBLMKUKUDZXGXHULAUMRUNZUOAEOWNAEIUHZOUPSAUQRZAWNWNURSAKUTVAVBRZVCZVD
+      UJUOAXDWSWGQAXDWMXFNMWSAXAXFWMNXIUOAWMOWNAWMAWJWLAKWIKURSAUTRZAWHCABABFVJ
+      ZVEACGVJZTTAKWKXNACKXPKVFSAVKRZVGTVHZVCZXKXMVDUJUOVIZVLADWOADHVJZAEWNAEIV
+      JXLTZVMAWGWRAWCWFABKXOXQVGAUAWEUAURSAVNRABWDXOACXPVETTVHZAWMWNXRXLTZVMVIA
+      EWMWNXJXSXMAWNAKKVOSAVPRVQVRAWQVSPWTVSPWOWRAWQWTVSXTVLADWOYAYBVTAWGWRYCYD
+      VTVIWAWB $.
   $}
 
   ${
@@ -862277,24 +862260,22 @@ $)
     $( The linear factors of the two coordinates of the cube in the quadratic
        basis.  Proof prepared with AI assistance from OpenAI Codex.
        (Contributed by Beckett Kaplinski, 22-Nov-2026.) $)
-    flt3cubelin $p |- ( ph -> ( ( ( A ^ 3 ) - ( 9 x. ( A x. ( B ^ 2 ) ) ) ) = (
-      A x. ( ( A + ( 3 x. B ) ) x. ( A - ( 3 x. B ) ) ) ) /\ ( ( 3 x. ( ( A ^ 2
-      ) x. B ) ) - ( 3 x. ( B ^ 3 ) ) ) = ( ( 3 x. B ) x. ( ( A + B ) x. ( A -
-      B ) ) ) ) ) $=
-      ( c3 cexp co c9 c2 cmul cmin wceq cc wcel a1i c1 oveq2d eqcomd eqtrd 3jca
-      caddc w3a sqcld 3cn mulcld subdi syl 2p1e3 cn0 1nn0 expaddd exp1d mulcomd
-      2nn0 sqmuld sq3 oveq1d 9cn mul12d oveq12d wa jca subsq mulassd ) ABFGHZIB
-      CJGHZKHKHZLHZBBFCKHZUBHBVJLHKHZKHZMFBJGHZCKHZKHZFCFGHZKHZLHZVJBCUBHBCLHKH
-      ZKHZMAVIBVMVJJGHZLHZKHZVLAWCVIAWCBVMKHZBWAKHZLHZVIABNOZVMNOZWANOZUCWCWFMA
-      WGWHWIDABDUDZAVJAFCFNOAUEPZEUFZUDUABVMWAUGUHAWDVFWEVHLAVFWDAVFVMBKHZWDAVF
-      VMBQGHZKHZWMAVFBJQUBHZGHZWOAWQVFAWPFBGWPFMZAUIPRSABJQDQUJOZAUKPJUJOZAUOPU
-      LTAWNBVMKABDUMRTAVMBWJDUNTSAWEBIVGKHZKHVHAWAXABKAWAFJGHZVGKHXAAFCWKEUPAXB
-      IVGKXBIMAUQPURTRABIVGDINOAUSPACEUDZUTTVATSAWBVKBKAWGVJNOZVBWBVKMAWGXDDWLV
-      CBVJVDUHRTAVRVJVMVGLHZKHZVTAXFVRAXFVJVMKHZVJVGKHZLHZVRAXDWHVGNOZUCXFXIMAX
-      DWHXJWLWJXCUAVJVMVGUGUHAXGVOXHVQLAXGFCVMKHZKHVOAFCVMWKEWJVEAXKVNFKACVMEWJ
-      UNRTAXHFCVGKHZKHVQAFCVGWKEXCVEAXLVPFKAVPXLAVPVGCKHZXLAVPVGCQGHZKHZXMAVPCW
-      PGHZXOAXPVPAWPFCGWRAUIPRSACJQEWSAUKPWTAUOPULTAXNCVGKACEUMRTAVGCXCEUNTSRTV
-      ATSAXEVSVJKAWGCNOZVBXEVSMAWGXQDEVCBCVDUHRTVC $.
+    flt3cubelin $p |- ( ph -> ( ( ( A ^ 3 ) - ( 9 x. ( A x. ( B ^ 2 ) ) ) )
+                        = ( A x. ( ( A + ( 3 x. B ) ) x. ( A - ( 3 x. B ) ) ) )
+                     /\ ( ( 3 x. ( ( A ^ 2 ) x. B ) ) - ( 3 x. ( B ^ 3 ) ) )
+                        = ( ( 3 x. B ) x. ( ( A + B ) x. ( A - B ) ) ) ) ) $=
+      ( c3 cexp co c9 c2 cmul cmin caddc wceq cc wcel a1i oveq2d c1 eqtrd sqcld
+      3cn mulcld subdid subsq syl2anc cn0 1nn0 2nn0 expaddd 2p1e3 exp1d 3eqtr3d
+      mulcomd eqtr2d sqmuld sq3 oveq1d 9cn mul12d oveq12d 3eqtr3rd mulassd jca
+      ) ABFGHZIBCJGHZKHKHZLHZBBFCKHZMHBVILHKHZKHZNFBJGHZCKHZKHZFCFGHZKHZLHZVIBC
+      MHBCLHKHZKHZNABVLVIJGHZLHZKHBVLKHZBVTKHZLHVKVHABVLVTDABDUAZAVIAFCFOPAUBQZ
+      EUCZUAUDAWAVJBKABOPZVIOPWAVJNDWFBVIUEUFRAWBVEWCVGLAVEVLBKHZWBABJSMHZGHVLB
+      SGHZKHVEWHABJSDSUGPAUHQZJUGPAUIQZUJAWIFBGWIFNAUKQZRAWJBVLKABDULRUMAVLBWDD
+      UNUOAWCBIVFKHZKHVGAVTWNBKAVTFJGHZVFKHWNAFCWEEUPAWOIVFKWOINAUQQURTRABIVFDI
+      OPAUSQACEUAZUTTVAVBAVIVLVFLHZKHVIVLKHZVIVFKHZLHVSVQAVIVLVFWFWDWPUDAWQVRVI
+      KAWGCOPWQVRNDEBCUEUFRAWRVNWSVPLAWRFCVLKHZKHVNAFCVLWEEWDVCAWTVMFKACVLEWDUN
+      RTAWSFCVFKHZKHVPAFCVFWEEWPVCAXAVOFKAVOVFCKHZXAACWIGHVFCSGHZKHVOXBACJSEWKW
+      LUJAWIFCGWMRAXCCVFKACEULRUMAVFCWPEUNUORTVAVBVD $.
   $}
 
   ${
@@ -862303,19 +862284,16 @@ $)
     $( The linear coordinates after multiplication by the basic cube root of
        unity.  Proof prepared with AI assistance from OpenAI Codex.
        (Contributed by Beckett Kaplinski, 22-Nov-2026.) $)
-    ezmullin $p |- ( ph -> ( ( A + ( B x. ( bRoU ` 3 ) ) ) x. ( bRoU ` 3 ) ) =
-      ( -u B + ( ( A - B ) x. ( bRoU ` 3 ) ) ) ) $=
-      ( c3 cmul co caddc cneg cmin cc wcel a1i mulcld eqcomd oveq2d eqtrd wceq
-      c1 cbru cfv cn 3nn brucn ax-mp adddird cexp mulassd sqvald eqid bru3sqbru
-      c2 w3a neg1cn 3jca subdi syl ax-1cn mulneg2d mulridd negeqd oveq1d negcld
-      addsubassd addcomd subdird ) ABCFUAUBZGHZIHVHGHZBVHGHZCJZVIKHZIHZVLBCKHVH
-      GHZIHZAVJVKVIVHGHZIHVNABVIVHDACVHEVHLMZAFUCMVRUDFUEUFNZOZVSUGAVQVMVKIAVQC
-      TJZVHKHZGHZVMAVQCVHUMUHHZGHZWCAVQCVHVHGHZGHWEACVHVHEVSVSUIAWFWDCGAWDWFAVH
-      VSUJPQRAWDWBCGWDWBSAVHVHUKULNQRAWCCWAGHZVIKHZVMACLMZWALMZVRUNWCWHSAWIWJVR
-      EWJAUONVSUPCWAVHUQURAWGVLVIKAWGCTGHZJVLACTETLMAUSNUTAWKCACEVAVBRVCRRQRAVN
-      VLVKVIKHZIHZVPAVNVLVKIHZVIKHZWMAVNVKVLIHZVIKHZWOAWQVNAVKVLVIABVHDVSOZACEV
-      DZVTVEPAWPWNVIKAVKVLWRWSVFVCRAVLVKVIWSWRVTVERAWLVOVLIAVOWLABCVHDEVSVGPQRR
-      $.
+    ezmullin $p |- ( ph -> ( ( A + ( B x. ( bRoU ` 3 ) ) ) x. ( bRoU ` 3 ) )
+                           = ( -u B + ( ( A - B ) x. ( bRoU ` 3 ) ) ) ) $=
+      ( c3 cmul co caddc cneg cmin wcel cc mulcld c1 eqcomd oveq2d eqtrd 3eqtrd
+      a1i cbru cfv cn 3nn brucn mp1i c2 cexp mulassd sqvald wceq eqid bru3sqbru
+      neg1cn subdid 1cnd mulridd negeqd oveq1d joinlmuladdmuld negcld addsub12d
+      mulneg2d subdird ) ABCFUAUBZGHZIHVEGHBVEGHZCJZVFKHZIHZVHVGVFKHZIHVHBCKHVE
+      GHZIHABVEVFVJDFUCLVEMLAUDFUEUFZACVEEVMNZAVFVEGHZVIVGIAVOCVEUGUHHZGHZCOJZV
+      EKHZGHZVIAVOCVEVEGHZGHVQACVEVEEVMVMUIAWAVPCGAVPWAAVEVMUJPQRAVPVSCGVPVSUKA
+      VEVEULUMTQAVTCVRGHZVFKHVIACVRVEEVRMLAUNTVMUOAWBVHVFKAWBCOGHZJVHACOEAUPVCA
+      WCCACEUQURRUSRSQUTAVGVHVFABVEDVMNACEVAVNVBAVKVLVHIAVLVKABCVEDEVMVDPQS $.
   $}
 
   ${
@@ -862324,14 +862302,13 @@ $)
     $( Rotation by the basic cube root of unity leaves the cube of a linear
        Eisenstein expression unchanged.  Proof prepared with AI assistance from
        OpenAI Codex.  (Contributed by Beckett Kaplinski, 22-Nov-2026.) $)
-    ezrotcube $p |- ( ph -> ( ( -u B + ( ( A - B ) x. ( bRoU ` 3 ) ) ) ^ 3 ) =
-      ( ( A + ( B x. ( bRoU ` 3 ) ) ) ^ 3 ) ) $=
-      ( cneg cmin co c3 cbru cmul caddc cexp wcel 3nn ax-mp a1i 3nn0 c1 eqtrd
-      cfv ezmullin oveq1d eqcomd cc cn mulcld addcld cn0 mulexpd wceq bruvalexp
-      brucn oveq2d expcld mulridd ) ACFBCGHIJUAZKHLHZIMHZBCUQKHZLHZUQKHZIMHZVAI
-      MHZAVCUSAVBURIMABCDEUBUCUDAVCVDUQIMHZKHZVDAVAUQIABUTDACUQEUQUENZAIUFNZVGO
-      IUMPQZUGUHZVIIUINZARQUJAVFVDSKHVDAVESVDKVESUKZAVHVLOIULPQUNAVDAVAIVJVKARQ
-      UOUPTTT $.
+    ezrotcube $p |- ( ph -> ( ( -u B + ( ( A - B ) x. ( bRoU ` 3 ) ) ) ^ 3 )
+                            = ( ( A + ( B x. ( bRoU ` 3 ) ) ) ^ 3 ) ) $=
+      ( c3 cbru cfv cmul co caddc cexp cneg cmin ezmullin oveq1d wcel 3nn mp1i
+      c1 cn cc brucn mulcld addcld cn0 3nn0 a1i mulexpd bruvalexp oveq2d expcld
+      wceq mulridd 3eqtrd eqtr3d ) ABCFGHZIJZKJZUQIJZFLJZCMBCNJUQIJKJZFLJUSFLJZ
+      AUTVBFLABCDEOPAVAVCUQFLJZIJVCTIJVCAUSUQFABURDACUQEFUAQZUQUBQARFUCSZUDUEZV
+      FFUFQAUGUHZUIAVDTVCIVEVDTUMARFUJSUKAVCAUSFVGVHULUNUOUP $.
   $}
 
   ${
@@ -862342,22 +862319,19 @@ $)
     $( A linear Eisenstein expression with even second coefficient is a cube in
        the quadratic basis after cubing.  Proof prepared with AI assistance
        from OpenAI Codex.  (Contributed by Beckett Kaplinski, 22-Nov-2026.) $)
-    ezcuberoteven $p |- ( ph -> E. a e. ZZ E. b e. ZZ ( ( a + ( b x. ( 1 + ( 2
-      x. ( bRoU ` 3 ) ) ) ) ) ^ 3 ) = ( ( A + ( B x. ( bRoU ` 3 ) ) ) ^ 3 ) )
-      $=
-      ( c2 c3 cmul co caddc cexp wceq cz oveq1d wcel a1i cc cv c1 cbru cfv cdiv
-      cmin id eqeq1d oveq2d cdvds wbr cc0 wne w3a wb 2z 2ne0 dvdsval2 syl mpbid
-      3jca zsubcld zcnd ax-1cn 2cn 3nn brucn ax-mp mulcld adddi mulridd mulassd
-      cn eqcomd divcan1d eqtrd oveq12d addassd eqidd subadd2d 2rspcedvdw ) ADUA
-      ZEUAZUBIJUCUDZKLZMLZKLZMLZJNLZBCWDKLZMLZJNLZOBCIUELZUFLZWGMLZJNLZWLOWNWMW
-      FKLZMLZJNLZWLODEWNWMPPWBWNOZWIWPWLWTWHWOJNWTWBWNWGMWTUGQQUHWCWMOZWPWSWLXA
-      WOWRJNXAWGWQWNMXAWCWMWFKXAUGQUIQUHABWMFAICUJUKZWMPRZHAIPRZIULUMZCPRZUNXBX
-      CUOAXDXEXFXDAUPSXEAUQSZGVAICURUSUTZVBZXHAWRWKJNAWRWNWMMLZWJMLZWKAWRWNWMWJ
-      MLZMLZXKAWQXLWNMAWQWMUBKLZWMWEKLZMLZXLAWMTRZUBTRZWETRZUNWQXPOAXQXRXSAWMXH
-      VCZXRAVDSAIWDITRAVESZWDTRZAJVMRYBVFJVGVHSZVIVAWMUBWEVJUSAXNWMXOWJMAWMXTVK
-      AXOWMIKLZWDKLZWJAYEXOAWMIWDXTYAYCVLVNAYDCWDKACIACGVCZYAXGVOQVPVQVPUIAXKXM
-      AWNWMWJAWNXIVCXTACWDYFYCVIVRVNVPAXJBWJMAWNWNOXJBOAWNVSABWMWNABFVCXTAWNXIV
-      CVTUTQVPQWA $.
+    ezcuberoteven $p |- ( ph -> E. a e. ZZ E. b e. ZZ
+                         ( ( a + ( b x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) ) ^ 3 )
+                         = ( ( A + ( B x. ( bRoU ` 3 ) ) ) ^ 3 ) ) $=
+      ( c1 c2 c3 cmul co caddc cexp wceq cz oveq1d wcel zcnd cbru cfv cdiv cmin
+      cv oveq1 eqeq1d oveq2d cdvds wbr cc0 wb 2z 2ne0 dvdsval2 mp3an12i zsubcld
+      wne mpbid 1cnd 2cnd cn cc 3nn brucn mulcld adddid mulridd dmmcand oveq12d
+      mp1i a1i eqtrd addassd npcand 3eqtr2d 2rspcedvdw ) ADUEZEUEZIJKUAUBZLMZNM
+      ZLMZNMZKOMZBCVTLMZNMZKOMZPBCJUCMZUDMZWCNMZKOMZWHPWJWIWBLMZNMZKOMZWHPDEWJW
+      IQQVRWJPZWEWLWHWPWDWKKOVRWJWCNUFRUGVSWIPZWLWOWHWQWKWNKOWQWCWMWJNVSWIWBLUF
+      UHRUGABWIFAJCUIUJZWIQSZHJQSJUKURZACQSWRWSULUMUNGJCUOUPUSZUQZXAAWNWGKOAWNW
+      JWIWFNMZNMWJWINMZWFNMWGAWMXCWJNAWMWIILMZWIWALMZNMXCAWIIWAAWIXATZAUTAJVTAV
+      AZKVBSVTVCSAVDKVEVKZVFVGAXEWIXFWFNAWIXGVHACJVTACGTZXHXIWTAUNVLVIVJVMUHAWJ
+      WIWFAWJXBTXGACVTXJXIVFVNAXDBWFNABWIABFTXGVORVPRVQ $.
   $}
 
   ${
@@ -862368,22 +862342,21 @@ $)
        in the quadratic basis with integral coordinates.  Proof prepared with
        AI assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
        22-Nov-2026.) $)
-    ezcubelinear $p |- ( ph -> E. a e. ZZ E. b e. ZZ ( ( a + ( b x. ( 1 + ( 2
-      x. ( bRoU ` 3 ) ) ) ) ) ^ 3 ) = ( ( A + ( B x. ( bRoU ` 3 ) ) ) ^ 3 ) )
-      $=
-      ( c2 cdvds c3 cmul co caddc cexp wceq cz wrex wa adantr zcnd wbr cbru cfv
-      cv c1 wcel simpr ezcuberoteven wn cmin cneg zsubcld znegcld wb 2z a1i jca
-      dvdsnegb syl mpbid ezrotcube eqcomd negnegd subnegd eqidd subadd2d oveq1d
-      eqtrd oveq12d eqeq2d 2rexbidv simplr omoe pm2.61dan ) AHCIUAZDUDEUDUEHJUB
-      UCZKLMLKLMLJNLZBCVPKLZMLZJNLZOZEPQDPQZAVORBCDEABPUFZVOFSACPUFZVOGSAVOUGUH
-      AVOUIZRZHBIUAZWBWFWGRZVQCBUJLZBUKZVPKLMLJNLZOZEPQDPQWBWHWIWJDEWHCBWFWDWGA
-      WDWEGSSZWFWCWGAWCWEFSSZULZWHBWNUMZWHWGHWJIUAZWFWGUGWHHPUFZWCRWGWQUNWHWRWC
-      WRWHUOUPWNUQHBURUSUTUHWHWLWADEPPWHWKVTVQWHWKWJUKZWIWJUJLZVPKLZMLZJNLZVTWH
-      XCWKWHWIWJWHWIWOTWHWJWPTVAVBWHXBVSJNWHWSBXAVRMWHBWHBWNTZVCWHWTCVPKWHWTWIB
-      MLZCWHWIBWHWIWOTXDVDWHWIWIOXECOWHWIVEWHCBWIWHCWMTXDWHWIWOTVFUTVHVGVIVGVHV
-      JVKUTWFWGUIZRZVQCUKZBCUJLZVPKLMLJNLZOZEPQDPQWBXGXHXIDEXGCWFWDXFAWDWEGSSZU
-      MXGBCWFWCXFAWCWEFSSZXLULXGWCXFRZWDWERZRHXIIUAXGXNXOXGWCXFXMWFXFUGUQXGWDWE
-      XLAWEXFVLUQUQBCVMUSUHXGXKWADEPPXGXJVTVQXGBCXGBXMTXGCXLTVAVJVKUTVNVN $.
+    ezcubelinear $p |- ( ph -> E. a e. ZZ E. b e. ZZ
+                         ( ( a + ( b x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) ) ^ 3 )
+                         = ( ( A + ( B x. ( bRoU ` 3 ) ) ) ^ 3 ) ) $=
+      ( c2 cdvds wbr c3 cmul co caddc cexp cz wrex wa ad2antrr zcnd cv cbru cfv
+      c1 wceq wcel simpr ezcuberoteven wn cmin cneg zsubcld znegcld wb dvdsnegb
+      adantr sylancr mpbid ezrotcube negnegd subnegd npcand eqtrd oveq1d eqtr3d
+      2z oveq12d eqeq2d 2rexbidv simplr omoe syl22anc pm2.61dan ) AHCIJZDUAEUAU
+      DHKUBUCZLMNMLMNMKOMZBCVOLMZNMZKOMZUEZEPQDPQZAVNRBCDEABPUFZVNFUPACPUFZVNGU
+      PAVNUGUHAVNUIZRZHBIJZWAWEWFRZVPCBUJMZBUKZVOLMNMKOMZUEZEPQDPQWAWGWHWIDEWGC
+      BAWCWDWFGSZAWBWDWFFSZULZWGBWMUMZWGWFHWIIJZWEWFUGWGHPUFWBWFWPUNVFWMHBUOUQU
+      RUHWGWKVTDEPPWGWJVSVPWGWIUKZWHWIUJMZVOLMZNMZKOMWJVSWGWHWIWGWHWNTZWGWIWOTU
+      SWGWTVRKOWGWQBWSVQNWGBWGBWMTZUTWGWRCVOLWGWRWHBNMCWGWHBXAXBVAWGCBWGCWLTXBV
+      BVCVDVGVDVEVHVIURWEWFUIZRZVPCUKZBCUJMZVOLMNMKOMZUEZEPQDPQWAXDXEXFDEXDCAWC
+      WDXCGSZUMXDBCAWBWDXCFSZXIULXDWBXCWCWDHXFIJXJWEXCUGXIAWDXCVJBCVKVLUHXDXHVT
+      DEPPXDXGVSVPXDBCXDBXJTXDCXITUSVHVIURVMVM $.
   $}
 
   ${
@@ -862391,119 +862364,106 @@ $)
     $( Every Eisenstein cube is a cube in the integral quadratic basis.  Proof
        prepared with AI assistance from OpenAI Codex.  (Contributed by Beckett
        Kaplinski, 22-Nov-2026.) $)
-    ezcubebasis $p |- ( X e. ( Z[] ` ( bRoU ` 3 ) ) -> E. a e. ZZ E. b e. ZZ (
-      ( a + ( b x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) ) ^ 3 ) = ( X ^ 3 ) ) $=
-      ( vu vv c3 cbru cfv caz wcel cv cmul co caddc wceq cz wrex cexp cc wa 3nn
-      c1 c2 brucn ax-mp a1i jca ezlbru3b biimpi adantl syl simprl adantr simprr
-      cn ezcubelinear simpr oveq1d eqcomd eqeq2d 2rexbidv mpbid rexlimdvva mpd
-      id ex ) AFGHZIHJZADKZEKZVGLMNMZOZEPQDPQZBKCKUBUCVGLMNMLMNMFRMZAFRMZOZCPQB
-      PQZVHVGSJZVHTVMVHVRVHVRVHFUOJVRUAFUDUEUFVHVEUGAFGHZIHJZADKEKVSLMNMOEPQDPQ
-      ZVSSJVTWAADEUHUIUJUKVHVLVQDEPPVHVIPJZVJPJZTTZVLVQWDVLTZVNVKFRMZOZCPQBPQVQ
-      WEVIVJBCWDWBVLVHWBWCULUMWDWCVLVHWBWCUNUMUPWEWGVPBCPPWEWFVOVNWEVOWFWEAVKFR
-      WDVLUQURUSUTVAVBVFVCVD $.
+    ezcubebasis $p |- ( X e. ( Z[] ` ( bRoU ` 3 ) ) -> E. a e. ZZ E. b e. ZZ
+        ( ( a + ( b x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) ) ^ 3 ) = ( X ^ 3 ) ) $=
+      ( vu vv c3 cbru cfv caz wcel cv cmul co caddc wceq cz wrex c1 cexp wa mpd
+      ezlbru3b biimpi simplrl simplrr ezcubelinear simpr oveq1d eqcomd 2rexbidv
+      c2 eqeq2d mpbid ex rexlimdvva ) AFGHZIHJZADKZEKZUPLMNMZOZEPQDPQZBKCKRUKUP
+      LMNMLMNMFSMZAFSMZOZCPQBPQZUQVBADEUBUCUQVAVFDEPPUQURPJZUSPJZTTZVAVFVIVATZV
+      CUTFSMZOZCPQBPQVFVJURUSBCUQVGVHVAUDUQVGVHVAUEUFVJVLVEBCPPVJVKVDVCVJVDVKVJ
+      AUTFSVIVAUGUHUIULUJUMUNUOUA $.
   $}
 
   ${
     ezunitcoef.a $e |- ( ph -> A e. ZZ ) $.
     ezunitcoef.b $e |- ( ph -> B e. ZZ ) $.
-    ezunitcoef.n $e |- ( ph -> ( ( ( A ^ 2 ) - ( A x. B ) ) + ( B ^ 2 ) ) = 1 )
-    $.
+    ezunitcoef.n $e |- ( ph
+                         -> ( ( ( A ^ 2 ) - ( A x. B ) ) + ( B ^ 2 ) ) = 1 ) $.
     $( The second coordinate of a norm-one Eisenstein integer is zero, one, or
        minus one.  Proof prepared with AI assistance from OpenAI Codex.
        (Contributed by Beckett Kaplinski, 22-Nov-2026.) $)
     ezunitcoef $p |- ( ph -> ( B = 0 \/ ( B = 1 \/ B = -u 1 ) ) ) $=
-      ( wcel cc0 wceq c1 wa eqcomd adantr eqtrd wbr caddc co c2 a1i cmin cfv cn
-      cabs cneg wo simpr orcd negeqd cc zcnd negnegd orcomd zred absord cle clt
-      cr cexp resqcld 2re 4re readdcld resubcld sqcld addlidd 0red sqge0d leidd
-      c4 le2addd eqbrtrrd addcld addridd letrd jca binom2sub syl mulcld addsubd
-      cmul 2cn 2timesd oveq2d addsubassd addsub4d oveq12d 1p1e2 breqtrd lelttrd
-      2lt4 absresq sq2 3brtr4d abscld cn0 nn0abscl nn0ge0d nn0ge0 lt2sqd mpbird
-      cz 2nn0 breqtrrd wb nn0zd zleltp1 nnge1d 1re letri3d eqeq1d orbi12d mpbid
-      1z mpjaodan abs00ad elnn0 ) ACUCUAZUBGZCHIZCJIZCJUDZIZUEZUEXQHIZAXRKZYCXS
-      YEYCXSYEJCIZYCJCUDZIZYEYFKZXTYBYIJCYEYFUFLUGYEYHKZYBXTYJYBXTYJYACYJYAYGUD
-      CYJJYGYEYHUFUHYJCYECUIGZYHAYKXRACEUJZMMUKNLUGULYEXQCIZXQYGIZUEYFYHUEYECAC
-      UQGZXRACEUMZMUNYEYMYFYNYHYEXQJCYEXQJIXQJUOOZJXQUOOZKYEYQYRAYQXRAYQXQJJPQZ
-      UPOZAXQRYSUPAXQRUPOXQRURQZRRURQZUPOACRURQZVIUUAUUBUPAUUCRVIACYPUSZRUQGZAU
-      TSVIUQGAVASAUUCBRURQZUUCPQZBCTQZRURQZPQZRUOAUUCUUGUUJUUDAUUFUUCABABDUMZUS
-      ZUUDVBZAUUGUUIUUMAUUHABCUUKYPVCZUSZVBAHUUCPQUUCUUGUOAUUCACYLVDZVEAHUUCUUF
-      UUCAVFZUUDUULUUDABUUKVGAUUCUUDVHVJVKAUUGHPQUUGUUJUOAUUGAUUFUUCABABDUJZVDZ
-      UUPVLZVMAUUGHUUGUUIUUMUUQUUMUUOAUUGUUMVHAUUHUUNVGVJVKVNAUUJUUGUUGBCVTQZUV
-      APQZTQZPQZRAUUIUVCUUGPAUUIUUGRUVAVTQZTQZUVCAUUIUUFUVETQUUCPQZUVFABUIGZYKK
-      UUIUVGIAUVHYKUURYLVOBCVPVQAUVFUVGAUUFUUCUVEUUSUUPARUVARUIGAWASABCUURYLVRZ
-      VRVSLNAUVEUVBUUGTAUVAUVIWBWCNWCAUVDUUGUUGPQUVBTQZRAUVJUVDAUUGUUGUVBUUTUUT
-      AUVAUVAUVIUVIVLWDLAUVJUUGUVATQZUVKPQZRAUUGUUGUVAUVAUUTUUTUVIUVIWEAUVLUUFU
-      VATQUUCPQZUVMPQZRAUVNUVLAUVMUVKUVMUVKPAUVKUVMAUUFUUCUVAUUSUUPUVIVSLZUVOWF
-      LAUVNYSRAUVMJUVMJPFFWFYSRIZAWGSNNNNNWHRVIUPOAWJSWIAYOUUAUUCIYPCWKVQUUBVII
-      AWLSWMAXQRACYLWNZUUEAUTSAXQACXAGXQWOGZECWPVQZWQARWOGZHRUOOUVTAXBSRWRVQWSW
-      TUVPAWGSXCAXQXAGZJXAGZKYQYTXDAUWAUWBAXQUVSXEUWBAXMSVOXQJXFVQWTMYEXQAXRUFX
-      GVOYEXQJAXQUQGXRUVQMJUQGYEXHSXIWTZXJYEXQJYGUWCXJXKXLXNUGULAYDKZXSYCUWDYDX
-      SAYDUFUWDCAYKYDYLMXOXLUGAUVRXRYDUEZUVSUVRUWEXDAXQXPSXLXN $.
+      ( wcel cc0 wceq c1 wo adantr cle wbr caddc co clt c2 a1i cmin cabs cfv cn
+      cneg wa simpr eqcomd negeqd cc zcnd negnegd eqtrd cr zred cexp c4 resqcld
+      absord 2re readdcld resubcld addlidd 0red sqge0d leadd1dd eqbrtrrd addcld
+      4re sqcld addridd leadd2dd letrd binom2sub syl2anc mulcld addsubd 2timesd
+      cmul 2cnd oveq2d 3eqtr2d addsub4d addsubassd oveq12d 3eqtr3d breqtrd 2lt4
+      1p1e2 lelttrd absresq syl sq2 3brtr4d abscld cz cn0 nn0abscl nn0ge0d 2nn0
+      lt2sqd mpbird breqtrrdi 1zzd zleltp1 nnge1d 1red letri3d mpbir2and eqeq1d
+      wb nn0zd orbi12d mpbid orim12da olcd abs00d orcd elnn0 sylib mpjaodan ) A
+      CUAUBZUCGZCHIZCJIZCJUDZIZKZKYAHIZAYBUEZYGYCYIJCIZJCUDZIZYDYFYIYJUEJCYIYJU
+      FUGYIYLUEZYECYMYEYKUDCYMJYKYIYLUFUHYMCYICUIGZYLAYNYBACEUJZLLUKULUGYIYACIZ
+      YAYKIZKYJYLKYICACUMGZYBACEUNZLURYIYPYJYQYLYIYAJCYIYAJIYAJMNZJYAMNAYTYBAYT
+      YAJJOPZQNZAYARUUAQAYARQNYARUOPZRRUOPZQNACRUOPZUPUUCUUDQAUUERUPACYSUQZRUMG
+      AUSSZUPUMGAVHSAUUEBRUOPZUUEOPZBCTPZRUOPZOPZRMAUUEUUIUULUUFAUUHUUEABABDUNZ
+      UQZUUFUTZAUUIUUKUUOAUUJABCUUMYSVAZUQZUTAHUUEOPUUEUUIMAUUEACYOVIZVBAHUUHUU
+      EAVCZUUNUUFABUUMVDVEVFAUUIHOPUUIUULMAUUIAUUHUUEABABDUJZVIZUURVGZVJAHUUKUU
+      IUUSUUQUUOAUUJUUPVDVKVFVLAUULUUIUUIBCVRPZUVCOPZTPZOPZRAUUKUVEUUIOAUUKUUHR
+      UVCVRPZTPUUEOPZUUIUVGTPUVEABUIGYNUUKUVHIUUTYOBCVMVNAUUHUUEUVGUVAUURARUVCA
+      VSABCUUTYOVOZVOVPAUVGUVDUUITAUVCUVIVQVTWAVTAUUIUUIOPUVDTPUUIUVCTPZUVJOPZU
+      VFRAUUIUUIUVCUVCUVBUVBUVIUVIWBAUUIUUIUVDUVBUVBAUVCUVCUVIUVIVGWCAUVKUUHUVC
+      TPUUEOPZUVLOPZRAUVJUVLUVJUVLOAUUHUUEUVCUVAUURUVIVPZUVNWDAUVMUUARAUVLJUVLJ
+      OFFWDUUARIAWHSULULWEULWFRUPQNAWGSWIAYRUUCUUEIYSCWJWKUUDUPIAWLSWMAYARACYOW
+      NZUUGAYAACWOGYAWPGZECWQWKZWRARRWPGAWSSWRWTXAWHXBAYAWOGJWOGYTUUBXJAYAUVQXK
+      AXCYAJXDVNXALYIYAAYBUFXEYIYAJAYAUMGYBUVOLYIXFXGXHZXIYIYAJYKUVRXIXLXMXNXOA
+      YHUEZYCYGUVSCAYNYHYOLAYHUFXPXQAUVPYBYHKUVQYAXRXSXT $.
   $}
 
   ${
     eznormonelinear.a $e |- ( ph -> A e. ZZ ) $.
     eznormonelinear.b $e |- ( ph -> B e. ZZ ) $.
-    eznormonelinear.n $e |- ( ph -> ( ( ( A ^ 2 ) - ( A x. B ) ) + ( B ^ 2 ) )
-    = 1 ) $.
+    eznormonelinear.n $e |- ( ph
+                         -> ( ( ( A ^ 2 ) - ( A x. B ) ) + ( B ^ 2 ) ) = 1 ) $.
     $( The six possible norm-one elements, from their linear Eisenstein
        coordinates.  Proof prepared with AI assistance from OpenAI Codex.
        (Contributed by Beckett Kaplinski, 22-Nov-2026.) $)
-    eznormonelinear $p |- ( ph -> ( ( ( A + ( B x. ( bRoU ` 3 ) ) ) = 1 \/ ( A
-      + ( B x. ( bRoU ` 3 ) ) ) = -u 1 ) \/ ( ( ( A + ( B x. ( bRoU ` 3 ) ) ) =
-      ( bRoU ` 3 ) \/ ( A + ( B x. ( bRoU ` 3 ) ) ) = -u ( bRoU ` 3 ) ) \/ ( (
-      A + ( B x. ( bRoU ` 3 ) ) ) = ( ( bRoU ` 3 ) ^ 2 ) \/ ( A + ( B x. ( bRoU
-      ` 3 ) ) ) = -u ( ( bRoU ` 3 ) ^ 2 ) ) ) ) ) $=
-      ( cc0 wceq cmul co caddc c1 wa oveq1d a1i eqtrd adantr orcd cmin eqcomd
-      c3 cbru cfv cneg wo c2 cexp simpr cc wcel cn brucn ax-mp mul02d oveq2d cz
-      3nn zcnd addridd orcomd ax-1cn jca subsq syl mul01d subid1d mulcld subcld
-      sqcld mvrraddd sq0id sq1 subeq0bd wb addcld mul0or mpbid subeq0ad orbi12d
-      addeq0 mpjaodan wi mulridd eqidd oveq12d w3a 3jca adddi mullidd bru3sqbru
-      eqid negeqd neg1cn negsubdi syl2anc negnegd addlidd subdird sqvald subidd
-      mulcomd orbi1d ex mulm1d sqneg jaod mpd ezunitcoef ) ACGHZBCUAUBUCZIJZKJZ
-      LHZXLLUDZHZUEZXLXJHZXLXJUDZHZUEZXLXJUFUGJZHZXLYAUDZHZUEZUEZUEZCLHZCXNHZUE
-      ZAXIMZBXNHZYGBLHZYKYLMZXPYFYNXOXMYNXOXMYNXLBXNYKXLBHZYLYKXLBGKJBYKXKGBKYK
-      XKGXJIJGYKCGXJIAXIUHZNYKXJXJUIUJZYKUAUKUJZYQUQUAULUMOUNPUOYKBYKBABUPUJZXI
-      DQURZUSPZQYKYLUHPRUTRYKYMMZXPYFUUBXMXOUUBXLBLYKYOYMUUAQYKYMUHPRRYKBLKJZGH
-      ZBLSJZGHZUEZYLYMUEYKUUCUUEIJZGHZUUGYKUUHBUFUGJZLUFUGJZSJZGYKUULUUHYKBUIUJ
-      ZLUIUJZMZUULUUHHYKUUMUUNYTUUNYKVAOZVBBLVCVDTYKUUJUUKYKBYTVIYKUUJLUUKYKUUJ
-      UUJBCIJZSJZLYKUURUUJYKUURUUJGSJUUJYKUUQGUUJSYKUUQBGIJGYKCGBIYPUOYKBYTVEPU
-      OYKUUJYKBYTVIVFPTYKUURLCUFUGJZSJZLYKUUTUURYKLUURUUSYKUUJUUQYKBYTVIYKBCYTY
-      KCACUPUJZXIEQURZVGVHYKCUVBVIYKUURUUSKJZLAUVCLHZXIFQTVJTYKUUTLGSJLYKUUSGLS
-      YKCYPVKUOYKLUUPVFPPPYKUUKLUUKLHZYKVLOTPVMPYKUUCUIUJZUUEUIUJZMUUIUUGVNYKUV
-      FUVGYKBLYTUUPVOYKBLYTUUPVHVBUUCUUEVPVDVQYKUUDYLUUFYMYKUUOUUDYLVNYKUUMUUNY
-      TUUPVBBLVTVDYKBLYTUUPVRVSVQWAAYJMYJYGAYJUHAYJYGWBYJAYHYGYIAYHYGAYHMZBCHZY
-      GBGHZUVHUVIMZYFXPUVKYFXPUVKYEXTUVKYEXTUVKYDYBUVKYDYBUVKXLLXJKJZYCUVKXLLUV
-      LIJZUVLUVKXLCUVLIJZUVMUVKXLCLIJZXKKJZUVNUVKXLCXKKJZUVPUVKBCXKKUVHUVIUHNUV
-      KCUVOXKXKKUVKUVOCUVKCUVHCUIUJZUVIUVHCAUVAYHEQURZQWCTUVKXKWDWEPUVKUVNUVPUV
-      KUVRUUNYQWFZUVNUVPHZUVKUVRUUNYQUVHUVRUVIUVSQUVHUUNUVIUUNUVHVAOZQUVHYQUVIY
-      QUVHYRYQUQUAULUMOZQWGCLXJWHVDTPUVKCLUVLIUVHYHUVIAYHUHZQNPUVKUVLUVKLXJUVHU
-      UNUVIUWBQUVHYQUVIUWCQVOWIPUVKYCUVLUVKYCXNXJSJZUDZUVLUVKYAUWEYAUWEHZUVKXJX
-      JWKWJOWLUVKUWFXNUDZXJKJZUVLUVKXNUIUJZYQUWFUWIHZUWJUVKWMOUVHYQUVIUWCQXNXJW
-      NWOUVKUWHLXJKUVKLUVHUUNUVIUWBQWPNPPTPRUTRUTRUTUVHUVJMZYFXPUWLYFXPUWLXTYEU
-      WLXQXSUWLXLLXJIJZXJUWLXLXKUWMUWLXLGXKKJZXKUWLBGXKKUVHUVJUHNUWLXKUWLCXJUVH
-      UVRUVJUVSQUVHYQUVJUWCQVGWQPUWLCLXJIUVHYHUVJUWDQNPUWLXJUVHYQUVJUWCQWIPRRRU
-      TUVHBCSJZGHZUVJUEZUVIUVJUEZUVHUWOBIJZGHZUWQUVHUWSBBIJZCBIJZSJZGUVHBCBUVHB
-      AYSYHDQURZUVSUXDWRUVHUXCUURGUVHUXAUUJUXBUUQSUVHUUJUXAUVHBUXDWSTUVHCBUVSUX
-      DXAWEUVHUURUUTGUVHUUTUURUVHLUURUUSUVHUUJUUQUVHBUXDVIUVHBCUXDUVSVGVHUVHCUV
-      SVIUVHUVCLAUVDYHFQTVJTUVHUUTLLSJZGUVHUUSLLSUVHUUSUUKLUVHCLUFUGUWDNUVEUVHV
-      LOPUOUVHLUWBWTPPPPUVHUWOUIUJZUUMMZUWTUWQVNZUVHUXFUUMUVHBCUXDUVSVHUXDVBUWO
-      BVPVDVQUVHUWPUVIUVJUVHBCUXDUVSVRXBVQWAXCAYIYGAYIMZUVIYGUVJUXIUVIMZYFXPUXJ
-      YFXPUXJYEXTUXJYEXTUXJYBYDUXJXLUVLUDZYAUXJXLXNUVLIJZUXKUXJXLUVNUXLUXJXLUVP
-      UVNUXJXLUVQUVPUXJBCXKKUXIUVIUHNUXJCUVOXKXKKUXJUVOCUXJCUXIUVRUVIUXICAUVAYI
-      EQURZQWCTUXJXKWDWEPUXJUVNUVPUXJUVTUWAUXJUVRUUNYQUXIUVRUVIUXMQUXIUUNUVIUUN
-      UXIVAOZQUXIYQUVIYQUXIYRYQUQUAULUMOZQWGCLXJWHVDTPUXJCXNUVLIUXIYIUVIAYIUHZQ
-      NPUXJUVLUXJLXJUXIUUNUVIUXNQUXIYQUVIUXOQVOXDPUXJUXKYCUDYAUXJUVLYCUXJYCUVLU
-      XJYCUWFUVLUXJYAUWEUWGUXJXJXJWKWJOWLUXJUWFUWIUVLUXJUWJYQUWKUWJUXJWMOUXIYQU
-      VIUXOQZXNXJWNWOUXJUWHLXJKUXJLUXIUUNUVIUXNQWPNPPTWLUXJYAUXJXJUXQVIWPPPRRUT
-      RUTUXIUVJMZYFXPUXRYFXPUXRXTYEUXRXSXQUXRXSXQUXRXLXNXJIJZXRUXRXLXKUXSUXRXLU
-      WNXKUXRBGXKKUXIUVJUHNUXRXKUXRCXJUXIUVRUVJUXMQUXIYQUVJUXOQVGWQPUXRCXNXJIUX
-      IYIUVJUXPQNPUXRXJUXIYQUVJUXOQXDPRUTRRUTUXIUWQUWRUXIUWTUWQUXIUWSUXCGUXIBCB
-      UXIBAYSYIDQURZUXMUXTWRUXIUXCUURGUXIUXAUUJUXBUUQSUXIUUJUXAUXIBUXTWSTUXICBU
-      XMUXTXAWEUXIUURUUTGUXIUUTUURUXILUURUUSUXIUUJUUQUXIBUXTVIUXIBCUXTUXMVGVHUX
-      ICUXMVIUXIUVCLAUVDYIFQTVJTUXIUUTUXEGUXIUUSLLSUXIUUSXNUFUGJZLUXICXNUFUGUXP
-      NUXIUYAUUKLUXIUUNUYAUUKHUXNLXEVDUVEUXIVLOPPUOUXILUXNWTPPPPUXIUXGUXHUXIUXF
-      UUMUXIBCUXTUXMVHUXTVBUWOBVPVDVQUXIUWPUVIUVJUXIBCUXTUXMVRXBVQWAXCXFQXGABCD
-      EFXHWA $.
+    eznormonelinear $p |- ( ph
+      -> ( ( ( A + ( B x. ( bRoU ` 3 ) ) ) = 1
+          \/ ( A + ( B x. ( bRoU ` 3 ) ) ) = -u 1 )
+      \/ ( ( ( A + ( B x. ( bRoU ` 3 ) ) ) = ( bRoU ` 3 )
+          \/ ( A + ( B x. ( bRoU ` 3 ) ) ) = -u ( bRoU ` 3 ) )
+        \/ ( ( A + ( B x. ( bRoU ` 3 ) ) ) = ( ( bRoU ` 3 ) ^ 2 )
+          \/ ( A + ( B x. ( bRoU ` 3 ) ) ) = -u ( ( bRoU ` 3 ) ^ 2 ) ) ) ) ) $=
+      ( cc0 wceq cmul co caddc c1 wo wa simpr oveq1d eqtrd adantr cmin 3eqtrd
+      c3 cbru cfv cneg c2 cexp cn wcel cc brucn mp1i mul02d oveq2d zcnd addridd
+      3nn cz olcd orcd subsq syl2anc eqcomd sqcld mul01d mulcld subcld mvlraddd
+      1cnd sq0id subid1d 3eqtr3rd sq1 eqtr4di subeq0bd addcld mul0ord wb addeq0
+      mpbid subeq0ad orbi12d mpjaodan neg1cn negsubdid negnegd bru3sqbru negeqd
+      a1i mulridd adddid 3eqtr4d simplr mullidd 3eqtr4rd addlidd subdird sqvald
+      eqid mulcomd oveq12d eqtrdi subidd orbi1d mulm1d sqnegd jaodan ezunitcoef
+      negcon1ad ) ACGHZBCUAUBUCZIJZKJZLHZXLLUDZHZMZXLXJHZXLXJUDZHZMZXLXJUEUFJZH
+      ZXLYAUDZHZMZMZMZCLHZCXNHZMAXINZBXNHZYGBLHZYJYKNZXPYFYMXOXMYMXLBXNYJXLBHZY
+      KYJXLBGKJBYJXKGBKYJXKGXJIJGYJCGXJIAXIOZPYJXJUAUGUHZXJUIUHZYJUPUAUJZUKULQU
+      MYJBYJBABUQUHZXIDRUNZUOQZRYJYKOQURUSYJYLNZXPYFUUBXMXOUUBXLBLYJYNYLUUARYJY
+      LOQUSUSYJBLKJZGHZBLSJZGHZMZYKYLMYJUUCUUEIJZGHUUGYJUUHBUEUFJZLUEUFJZSJZGYJ
+      UUKUUHYJBUIUHZLUIUHZUUKUUHHYTYJVHZBLUTVAVBYJUUIUUJYJBYTVCZYJUUILUUJYJUUIB
+      CIJZSJZUUIGSJLUUIYJUUPGUUISYJUUPBGIJGYJCGBIYOUMYJBYTVDQUMYJUUQLCUEUFJZSJZ
+      LGSJLYJUUQUURLYJUUIUUPUUOYJBCYTYJCACUQUHZXIERUNZVEVFYJCUVAVCAUUQUURKJLHZX
+      IFRVGYJUURGLSYJCYOVIUMYJLUUNVJTYJUUIUUOVJVKVLVMVNQYJUUCUUEYJBLYTUUNVOYJBL
+      YTUUNVFVPVSYJUUDYKUUFYLYJUULUUMUUDYKVQYTUUNBLVRVAYJBLYTUUNVTWAVSWBAYHYGYI
+      AYHNZBCHZYGBGHZUVCUVDNZYFXPUVFYEXTUVFYDYBUVFXNXJSJZUDZLXJKJZYCXLUVFUVHXNU
+      DZXJKJZUVIUVFXNXJXNUIUHZUVFWCWHYPYQUVFUPYRUKZWDUVFUVJLXJKUVFLUVFVHZWEPQUV
+      FYAUVGYAUVGHZUVFXJXJWRWFZWHWGUVFXLCUVIIJZLUVIIJUVIUVFCXKKJZCLIJZXKKJZXLUV
+      QUVFCUVSXKKUVFUVSCUVFCUVCCUIUHZUVDUVCCAUUTYHERUNZRZWIVBPUVFBCXKKUVCUVDOPU
+      VFCLXJUWCUVNUVMWJWKUVFCLUVIIAYHUVDWLPUVFUVIUVFLXJUVNUVMVOWMTWNURURURUVCUV
+      ENZYFXPUWDXTYEUWDXQXSUWDXLXKLXJIJXJUWDXLGXKKJZXKUWDBGXKKUVCUVEOPUWDXKUWDC
+      XJUVCUWAUVEUWBRYPYQUWDUPYRUKZVEWOQUWDCLXJIAYHUVEWLPUWDXJUWFWMTUSUSURUVCBC
+      SJZGHZUVEMZUVDUVEMZUVCUWGBIJZGHZUWIUVCUWKBBIJZCBIJZSJZUUQGUVCBCBUVCBAYSYH
+      DRUNZUWBUWPWPUVCUWMUUIUWNUUPSUVCUUIUWMUVCBUWPWQVBUVCCBUWBUWPWSWTUVCUUQUUS
+      LLSJZGUVCUUQUURLUVCUUIUUPUVCBUWPVCUVCBCUWPUWBVEVFUVCCUWBVCAUVBYHFRVGUVCUU
+      RLLSUVCUURUUJLUVCCLUEUFAYHOPVLXAUMUVCLUVCVHXBTTUVCUWGBUVCBCUWPUWBVFUWPVPV
+      SUVCUWHUVDUVEUVCBCUWPUWBVTXCVSWBAYINZUVDYGUVEUWRUVDNZYFXPUWSYEXTUWSYBYDUW
+      SXLXNUVIIJZUVIUDYAUWSXLUVQUWTUWSUVRUVTXLUVQUWSCUVSXKKUWSUVSCUWSCUWRUWAUVD
+      UWRCAUUTYIERUNZRZWIVBPUWSBCXKKUWRUVDOPUWSCLXJUXBUWSVHZYPYQUWSUPYRUKZWJWKU
+      WSCXNUVIIAYIUVDWLPQUWSUVIUWSLXJUXCUXDVOXDUWSYAUVIUWSXJUXDVCUWSYCUVHUVKUVI
+      UWSYAUVGUVOUWSUVPWHWGUWSXNXJUVLUWSWCWHUXDWDUWSUVJLXJKUWSLUXCWEPTXHTUSURUR
+      UWRUVENZYFXPUXEXTYEUXEXSXQUXEXLXKXNXJIJXRUXEXLUWEXKUXEBGXKKUWRUVEOPUXEXKU
+      XECXJUWRUWAUVEUXARYPYQUXEUPYRUKZVEWOQUXECXNXJIAYIUVEWLPUXEXJUXFXDTURUSURU
+      WRUWIUWJUWRUWLUWIUWRUWKUWOUUQGUWRBCBUWRBAYSYIDRUNZUXAUXGWPUWRUWMUUIUWNUUP
+      SUWRUUIUWMUWRBUXGWQVBUWRCBUXAUXGWSWTUWRUUQUUSUWQGUWRUUQUURLUWRUUIUUPUWRBU
+      XGVCUWRBCUXGUXAVEVFUWRCUXAVCAUVBYIFRVGUWRUURLLSUWRUURXNUEUFJZLUWRCXNUEUFA
+      YIOPUWRUXHUUJLUWRLUWRVHZXEVLXAQUMUWRLUXIXBTTUWRUWGBUWRBCUXGUXAVFUXGVPVSUW
+      RUWHUVDUVEUWRBCUXGUXAVTXCVSWBXFABCDEFXGWB $.
   $}
 
   ${
@@ -862511,23 +862471,22 @@ $)
     $( Every norm-one Eisenstein integer is one of the six signed cube roots of
        unity.  Proof prepared with AI assistance from OpenAI Codex.
        (Contributed by Beckett Kaplinski, 22-Nov-2026.) $)
-    eznormonesix $p |- ( ( X e. ( Z[] ` ( bRoU ` 3 ) ) /\ ( ( abs ` X ) ^ 2 )
-      = 1 ) -> ( ( X = 1 \/ X = -u 1 ) \/ ( ( X = ( bRoU ` 3 ) \/ X = -u ( bRoU
-      ` 3 ) ) \/ ( X = ( ( bRoU ` 3 ) ^ 2 ) \/ X = -u ( ( bRoU ` 3 ) ^ 2 ) ) )
-      ) ) $=
-      ( va vb c3 cfv wcel cabs c2 cexp co c1 wceq wa cv cmul caddc cz wo eqeq1d
-      orbi12d cbru caz wrex cc cn 3nn brucn ax-mp a1i simpl jca ezlbru3b biimpi
-      cneg adantl simprl adantr simprr simpr fveq2d oveq1d eznorm syl2anc eqtrd
-      syl cmin eqcomd ad2antrr eznormonelinear mpbird ex rexlimdvva mpd ) ADUAE
-      ZUBEFZAGEZHIJZKLZMZABNZCNZVNOJPJZLZCQUCBQUCZAKLZAKUNZLZRZAVNLZAVNUNZLZRZA
-      VNHIJZLZAWMUNZLZRZRZRZVSVNUDFZVOMWDVSWTVOWTVSDUEFWTUFDUGUHUIVOVRUJUKADUAE
-      ZUBEFZABNZCNZXAOJPJZLZCQUCBQUCZXAUDFXBXGABCULUMUOVEVSWCWSBCQQVSVTQFZWAQFZ
-      MZMZWCWSXKWCMZWSWBKLZWBWFLZRZWBVNLZWBWJLZRZWBWMLZWBWOLZRZRZRXLVTWAXKXHWCV
-      SXHXIUPUQZXKXIWCVSXHXIURUQZXLVTHIJVTWAOJVFJWAHIJPJZVQKXLVQYEXLVQWBGEZHIJY
-      EXLVPYFHIXLAWBGXKWCUSZUTVAXBAGEHIJKLMXCQFZXDQFZMMXFMYHYIXEGEHIJXCHIJXCXDO
-      JVFJXDHIJPJLYCYDXCXDVBVCVDVGVSVRXJWCVOVRUSVHVDVIXLWHXOWRYBXLWEXMWGXNXLAWB
-      KYGSXLAWBWFYGSTXLWLXRWQYAXLWIXPWKXQXLAWBVNYGSXLAWBWJYGSTXLWNXSWPXTXLAWBWM
-      YGSXLAWBWOYGSTTTVJVKVLVM $.
+    eznormonesix $p |- ( ( X e. ( Z[] ` ( bRoU ` 3 ) )
+                           /\ ( ( abs ` X ) ^ 2 ) = 1 )
+                         -> ( ( X = 1 \/ X = -u 1 )
+                         \/ ( ( X = ( bRoU ` 3 ) \/ X = -u ( bRoU ` 3 ) )
+                           \/ ( X = ( ( bRoU ` 3 ) ^ 2 )
+                                \/ X = -u ( ( bRoU ` 3 ) ^ 2 ) ) ) ) ) $=
+      ( va vb cfv wcel cabs c2 cexp co c1 wceq wa cv cmul caddc cz cneg orbi12d
+      wo eqeq1d cbru caz wrex ezlbru3b birani simplrl simplrr cmin simpr fveq2d
+      oveq1d simpllr eznorm ad2antlr 3eqtr3rd eznormonelinear mpbird rexlimdvva
+      c3 ex mpd ) AUSUADZUBDEZAFDZGHIZJKZLZABMZCMZVBNIOIZKZCPUCBPUCZAJKZAJQZKZS
+      ZAVBKZAVBQZKZSZAVBGHIZKZAWAQZKZSZSZSZVCVLVFABCUDUEVGVKWGBCPPVGVHPEZVIPEZL
+      ZLZVKWGWKVKLZWGVJJKZVJVNKZSZVJVBKZVJVRKZSZVJWAKZVJWCKZSZSZSWLVHVIVGWHWIVK
+      UFVGWHWIVKUGWLVEVJFDZGHIZJVHGHIVHVINIUHIVIGHIOIZWLVDXCGHWLAVJFWKVKUIZUJUK
+      VCVFWJVKULWJXDXEKVGVKVHVIUMUNUOUPWLVPWOWFXBWLVMWMVOWNWLAVJJXFTWLAVJVNXFTR
+      WLVTWRWEXAWLVQWPVSWQWLAVJVBXFTWLAVJVRXFTRWLWBWSWDWTWLAVJWAXFTWLAVJWCXFTRR
+      RUQUTURVA $.
   $}
 
   ${
@@ -862536,14 +862495,13 @@ $)
     $( Change from the quadratic basis to linear Eisenstein coordinates.  Proof
        prepared with AI assistance from OpenAI Codex.  (Contributed by Beckett
        Kaplinski, 22-Nov-2026.) $)
-    ezquadlin $p |- ( ph -> ( A + ( B x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) ) = (
-      ( A + B ) + ( ( 2 x. B ) x. ( bRoU ` 3 ) ) ) ) $=
-      ( c1 c2 c3 cbru cfv cmul co caddc cc wcel w3a a1i mulcld eqcomd eqtrd 2cn
-      wceq ax-1cn 3nn brucn ax-mp 3jca adddi syl mulridd mulassd mulcomd oveq1d
-      cn oveq12d oveq2d addassd ) ABCFGHIJZKLZMLKLZMLBCGCKLZURKLZMLZMLZBCMLVBML
-      ZAUTVCBMAUTCFKLZCUSKLZMLZVCACNOZFNOZUSNOZPUTVHUBAVIVJVKEVJAUCQAGURGNOAUAQ
-      ZURNOZAHUNOVMUDHUEUFQZRUGCFUSUHUIAVFCVGVBMACEUJAVGCGKLZURKLZVBAVPVGACGURE
-      VLVNUKSAVOVAURKACGEVLULUMTUOTUPAVEVDABCVBDEAVAURAGCVLERVNRUQST $.
+    ezquadlin $p |- ( ph -> ( A + ( B x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) )
+                          = ( ( A + B ) + ( ( 2 x. B ) x. ( bRoU ` 3 ) ) ) ) $=
+      ( c1 c2 c3 cbru cfv cmul co caddc 1cnd 2cnd cn wcel cc 3nn mulcld mulridd
+      brucn adddid mulassd mulcomd oveq1d eqtr3d oveq12d oveq2d addassd eqtr4d
+      mp1i eqtrd ) ABCFGHIJZKLZMLKLZMLBCGCKLZUNKLZMLZMLBCMLURMLAUPUSBMAUPCFKLZC
+      UOKLZMLUSACFUOEANAGUNAOZHPQUNRQASHUBULZTUCAUTCVAURMACEUAACGKLZUNKLVAURACG
+      UNEVBVCUDAVDUQUNKACGEVBUEUFUGUHUMUIABCURDEAUQUNAGCVBETVCTUJUK $.
   $}
 
   ${
@@ -862551,26 +862509,25 @@ $)
     ezlineareq.b $e |- ( ph -> B e. RR ) $.
     ezlineareq.c $e |- ( ph -> C e. RR ) $.
     ezlineareq.d $e |- ( ph -> D e. RR ) $.
-    ezlineareq.e $e |- ( ph -> ( A + ( B x. ( bRoU ` 3 ) ) ) = ( C + ( D x. (
-    bRoU ` 3 ) ) ) ) $.
+    ezlineareq.e $e |- ( ph -> ( A + ( B x. ( bRoU ` 3 ) ) )
+                               = ( C + ( D x. ( bRoU ` 3 ) ) ) ) $.
     $( Uniqueness of the two real linear coordinates in the Eisenstein basis.
        Proof prepared with AI assistance from OpenAI Codex.  (Contributed by
        Beckett Kaplinski, 22-Nov-2026.) $)
     ezlineareq $p |- ( ph -> ( A = C /\ B = D ) ) $=
-      ( c3 cfv cmul co caddc cim wcel a1i c2 eqtrd wceq cbru recnd cc 3nn brucn
-      cn ax-mp imcld csqrt cdiv c1 cneg ci eqid bru3val fveq2d cr neg1cn ax-icn
-      cc0 2re 3re 3pos sqrtpclii mulcld addcld wne 2ne0 imdivd neg1rr crimd 2cn
-      oveq1d crp sqrtgt0d gt0ne0d divne0d eqnetrd imaddd reim0d immul2d oveq12d
-      3rp addlidd eqcomd mulcan2ad oveq2d addcan2d mpbid jca ) ABDUAZCEUAABCKUB
-      LZMNZONZDWNONZUAWLAWODEWMMNZONZWPJAWQWNDOAECWMMACEACEWMPLZACGUCZAEIUCZAWS
-      AWMWMUDQZAKUGQXBUEKUFUHRZUIUCZAWSKUJLZSUKNZVAAWSULUMZUNXEMNZONZSUKNZPLZXF
-      AWMXJPWMXJUAAWMWMUOUPRUQAXKXIPLZSUKNXFASXISURQAVBRAXGXHXGUDQAUSRAUNXEUNUD
-      QAUTRAXEXEURQAKVCVDVERZUCZVFVGSVAVHZAVIRVJAXLXESUKAXGXEXGURQAVKRXMVLVNTTA
-      XESXNSUDQAVMRAXEAKKVOQAWDRVPVQXOAVIRVRVSACWSMNZWOPLZEWSMNZAXQXPAXQBPLZWNP
-      LZONZXPABWNABFUCZACWMWTXCVFVTAYAVAXPONXPAXSVAXTXPOABFWAACWMGXCWBWCAXPACWS
-      WTXDVFWETTWFAXQWRPLZXRAWOWRPJUQAYCDPLZWQPLZONZXRADWQADHUCZAEWMXAXCVFVTAYF
-      VAXRONXRAYDVAYEXROADHWAAEWMIXCWBWCAXRAEWSXAXDVFWETTTTWGZWFVNWHTABDWNYBYGA
-      CWMWTXCVFWIWJYHWK $.
+      ( c3 cfv cmul co recnd wcel caddc cim c2 a1i wceq cbru cn cc brucn mulcld
+      3nn mp1i imcld csqrt cdiv c1 cneg ci eqid bru3val fveq2d cr neg1cn ax-icn
+      cc0 2re 3pos sqrtpclii addcld 2ne0 imdivd neg1rr crimd oveq1d 3eqtrd 2cnd
+      3re wne crp gt0ne0d divne0d eqnetrd imaddd reim0d immul2d oveq12d addlidd
+      3rp sqrtgt0d eqcomd mulcan2ad oveq2d eqtrd addcan2ad jca ) ABDUACEUAABDCK
+      UBLZMNZABFOZADHOZACWLACGOZKUCPWLUDPAUGKUEUHZUFZABWMQNZDEWLMNZQNZDWMQNJAWT
+      WMDQAECWLMACEACEWLRLZWPAEIOZAXBAWLWQUIOZAXBKUJLZSUKNZVAAXBULUMZUNXEMNZQNZ
+      SUKNZRLXIRLZSUKNXFAWLXJRWLXJUAAWLWLUOUPTUQASXISURPAVBTAXGXHXGUDPAUSTAUNXE
+      UNUDPAUTTAXEXEURPAKVMVCVDTZOZUFVESVAVNAVFTZVGAXKXESUKAXGXEXGURPAVHTXLVIVJ
+      VKAXESXMAVLAXEAKKVOPAWDTWEVPXNVQVRACXBMNZWSRLZXARLZEXBMNZAXPXOAXPBRLZWMRL
+      ZQNVAXOQNXOABWMWNWRVSAXSVAXTXOQABFVTACWLGWQWAWBAXOACXBWPXDUFWCVKWFAWSXARJ
+      UQAXQDRLZWTRLZQNVAXRQNXRADWTWOAEWLXCWQUFVSAYAVAYBXRQADHVTAEWLIWQWAWBAXRAE
+      XBXCXDUFWCVKVKWGZWFVJWHWIWJYCWK $.
   $}
 
   ${
@@ -862585,26 +862542,24 @@ $)
        assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
        22-Nov-2026.) $)
     ezquadrorot $p |- ( ph -> ( ( U + ( V x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) )
-      =/= ( ( A + ( B x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) ) x. ( bRoU ` 3 ) ) /\
-      ( ( U + ( V x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) ) x. ( bRoU ` 3 ) ) =/= (
-      A + ( B x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) ) ) ) $=
+         =/= ( ( A + ( B x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) ) x. ( bRoU ` 3 ) )
+      /\ ( ( U + ( V x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) ) x. ( bRoU ` 3 ) )
+         =/= ( A + ( B x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) ) ) ) $=
       ( c2 cmul co caddc wceq cz wcel adantr zred zcnd c1 c3 cbru cfv wne cdvds
-      wbr wa cneg 2z a1i jca dvdsmul1 wb zmulcld dvdsnegb mpbid zaddcld znegcld
-      syl cmin zsubcld ezquadlin eqcomd simpr oveq1d ezmullin ezlineareq simpld
-      eqtrd breqtrrd ex mtod neqned simprd dvds2addd eqidd cc subadd2d breqtrd
-      ) ADEUAKUBUCUDZLMNMZLMNMZBCWBLMNMZWALMZUEWCWALMZWDUEAWCWEAWCWEOZKDENMZUFU
-      GZJAWGWIAWGUHZKKCLMZUIZWHUFAKWLUFUGZWGAKWKUFUGZWMAKPQZCPQZUHWNAWOWPWOAUJU
-      KZGULKCUMUTZAWOWKPQZUHWNWMUNAWOWSWQAKCWQGUOZULKWKUPUTUQRWJWHWLOKELMZBCNMZ
-      WKVAMZOWJWHXAWLXCWJWHAWHPQWGADEHIURZRSWJXAAXAPQZWGAKEWQIUOZRSWJWLAWLPQWGA
-      WKWTUSRSWJXCAXCPQWGAXBWKABCFGURZWTVBRSWJWHXAWALMNMZWCWLXCWALMNMZWJWCXHAWC
-      XHOWGADEADHTAEITVCZRVDWJWCWEXIAWGVEAWEXIOWGAWEXBWKWALMNMZWALMXIAWDXKWALAB
-      CABFTACGTVCZVFAXBWKAXBXGTAWKWTTVGVJRVJVJVHVIVKVLVMVNAWFWDAWFWDOZWIJAXMWIA
-      XMUHZKWHXAVAMZXANMZWHUFXNKXOXAAWOXMWQRAXOPQZXMAWHXAXDXFVBZRAXEXMXFRXNKWKX
-      OUFAWNXMWRRXNXAUIZXBOXOWKOXNXSXOXBWKXNXSAXSPQXMAXAXFUSRSXNXOAXQXMAWHXAXDX
-      FVBRSXNXBAXBPQXMXGRSXNWKAWSXMWTRSXNXSXOWALMNMZWFXKXNWFXTAWFXTOXMAWFXHWALM
-      XTAWCXHWALXJVFAWHXAAWHXDTAXAXFTVGVJRVDXNWFWDXKAXMVEAWDXKOXMXLRVJVJVHVOVKA
-      KXAUFUGZXMAWOEPQZUHYAAWOYBWQIULKEUMUTRVPXNXOXOOXPWHOXNXOVQXNWHXAXOAWHVRQX
-      MAWHXDTRAXAVRQXMAXAXFTRAXOVRQXMAXOXRTRVSUQVTVLVMVNUL $.
+      wbr wa cneg 2z dvdsmul1 sylancr wb zmulcld dvdsnegb mpbid zaddcld znegcld
+      a1i cmin zsubcld simpr ezquadlin oveq1d ezmullin eqtrd 3eqtr3d ezlineareq
+      simpld breqtrrd mtand neqned simprd dvds2addd cc npcand breqtrd jca ) ADE
+      UAKUBUCUDZLMNMZLMNMZBCVTLMNMZVSLMZUEWAVSLMZWBUEAWAWCAWAWCOZKDENMZUFUGZJAW
+      EUHZKKCLMZUIZWFUFAKWJUFUGZWEAKWIUFUGZWKAKPQZCPQWLUJGKCUKULZAWMWIPQZWLWKUM
+      UJAKCWMAUJUSZGUNZKWIUOULUPRWHWFWJOKELMZBCNMZWIUTMZOWHWFWRWJWTWHWFAWFPQWEA
+      DEHIUQZRSWHWRAWRPQZWEAKEWPIUNZRSWHWJAWJPQWEAWIWQURRSWHWTAWTPQWEAWSWIABCFG
+      UQZWQVARSWHWAWCWFWRVSLMNMZWJWTVSLMNMZAWEVBAWAXEOWEADEADHTAEITVCZRAWCXFOWE
+      AWCWSWIVSLMNMZVSLMXFAWBXHVSLABCABFTACGTVCZVDAWSWIAWSXDTAWIWQTVEVFRVGVHVIV
+      JVKVLAWDWBAWDWBOZWGJAXJUHZKWFWRUTMZWRNMWFUFXKKXLWRWMXKUJUSAXLPQXJAWFWRXAX
+      CVARZAXBXJXCRXKKWIXLUFAWLXJWNRXKWRUIZWSOXLWIOXKXNXLWSWIXKXNAXNPQXJAWRXCUR
+      RSXKXLXMSXKWSAWSPQXJXDRSXKWIAWOXJWQRSXKWDWBXNXLVSLMNMZXHAXJVBAWDXOOXJAWDX
+      EVSLMXOAWAXEVSLXGVDAWFWRAWFXATZAWRXCTZVEVFRAWBXHOXJXIRVGVHVMVJAKWRUFUGZXJ
+      AWMEPQXRUJIKEUKULRVNXKWFWRAWFVOQXJXPRAWRVOQXJXQRVPVQVKVLVR $.
   $}
 
   ${
@@ -862613,15 +862568,14 @@ $)
     $( Negating an expression in the quadratic basis negates both coordinates.
        Proof prepared with AI assistance from OpenAI Codex.  (Contributed by
        Beckett Kaplinski, 22-Nov-2026.) $)
-    ezquadneg $p |- ( ph -> -u ( A + ( B x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) ) =
-      ( -u A + ( -u B x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) ) ) $=
-      ( c1 c2 c3 cmul co caddc cneg ci cc wceq a1i wcel mulcld mulm1d eqtrd cfv
-      cbru csqrt wa ezquadbasis simpld ax-icn 3cn sqrtcld eqeltrd addcld eqcomd
-      cexp w3a neg1cn 3jca adddi syl mulassd oveq1d oveq12d ) ABCFGHUBUAIJKJZIJ
-      ZKJZLZFLZVDIJZBLZCLZVBIJZKJZAVGVEAVDABVCDACVBEAVBMHUCUAZIJZNAVBVMOZVBGUMJ
-      HLOZVNVOUDAUEPUFAMVLMNQAUGPAHHNQAUHPUIRUJZRUKSULAVGVFBIJZVFVCIJZKJZVKAVFN
-      QZBNQZVCNQZUNVGVSOAVTWAWBVTAUOPZDACVBEVPRUPVFBVCUQURAVQVHVRVJKABDSAVRVFCI
-      JZVBIJZVJAWEVRAVFCVBWCEVPUSULAWDVIVBIACESUTTVATT $.
+    ezquadneg $p |- ( ph -> -u ( A + ( B x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) )
+                    = ( -u A + ( -u B x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) ) ) $=
+      ( c1 cneg c2 c3 cfv cmul co caddc cc wcel a1i ci wceq mulcld mulm1d csqrt
+      cbru neg1cn cexp wa ezquadbasis simpld ax-icn 3cn sqrtcld eqeltrd mulassd
+      adddid addcld oveq1d eqtr3d oveq12d 3eqtr3d ) AFGZBCFHIUBJKLMLZKLZMLZKLUS
+      BKLZUSVAKLZMLVBGBGZCGZUTKLZMLAUSBVAUSNOAUCPZDACUTEAUTQIUAJZKLZNAUTVJRZUTH
+      UDLIGRZVKVLUEAUFPUGAQVIQNOAUHPAIINOAUIPUJSUKZSZUMAVBABVADVNUNTAVCVEVDVGMA
+      BDTAUSCKLZUTKLVDVGAUSCUTVHEVMULAVOVFUTKACETUOUPUQUR $.
   $}
 
   ${
@@ -862633,49 +862587,45 @@ $)
     ezrealunit.n $e |- ( ph -> ( ( abs ` F ) ^ 2 ) = 1 ) $.
     ezrealunit.i $e |- ( ph -> F e. ( Z[] ` ( bRoU ` 3 ) ) ) $.
     ezrealunit.o $e |- ( ph -> -. 2 || ( U + V ) ) $.
-    ezrealunit.e $e |- ( ph -> ( U + ( V x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) ) =
-    ( F x. ( A + ( B x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) ) ) ) $.
+    ezrealunit.e $e |- ( ph -> ( U + ( V x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) )
+                 = ( F x. ( A + ( B x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) ) ) ) $.
     $( If a norm-one Eisenstein multiplier sends an integral quadratic-basis
        expression to one with odd coordinate sum, the multiplier is 1 or -1.
        Proof prepared with AI assistance from OpenAI Codex.  (Contributed by
        Beckett Kaplinski, 22-Nov-2026.) $)
     ezrealunit $p |- ( ph -> ( F = 1 \/ F = -u 1 ) ) $=
-      ( c1 wceq co cmul adantr eqtrd cneg wo c3 cbru c2 cexp id adantl ex caddc
-      cfv wa simpr oveq1d cc wcel cn 3nn brucn ax-mp a1i cz zcnd ci ezquadbasis
-      csqrt simpld ax-icn 3cn sqrtcld mulcld eqeltrd addcld mulcomd ezquadrorot
-      wne cdvds wbr wn neneqd pm2.21dd mulneg1d negeqd eqcomd ezquadneg znegcld
-      jaod sqcld mulassd 2p1e3 oveq2d 1nn0 2nn0 expaddd exp1d bruvalexp mulridd
-      cn0 simprd caz cabs eznormonesix syl2anc mpjaod ) AEOPEOUAPUBZXEEUCUDUKZP
-      ZEXFUAZPZUBZEXFUEUFQZPZEXKUAZPZUBZUBZAXEXEXEXEAXEUGUHUIAXJXEXOAXGXEXIAXGX
-      EAXGULZDFOUEXFRQUJQZRQUJQZBCXRRQZUJQZXFRQZPXEXQXSXFYARQZYBXQXSEYARQZYCAXS
-      YDPZXGNSXQEXFYARAXGUMUNTXQXFYAXFUOUPZXQUCUQUPZYFURUCUSUTVAXQBXTXQBABVBUPZ
-      XGGSZVCXQCXRXQCACVBUPZXGHSZVCAXRUOUPZXGAXRVDUCVFUKZRQZUOAXRYNPZXRUEUFQUCU
-      APZYOYPULAVEVAVGAVDYMVDUOUPAVHVAAUCUCUOUPAVIVAVJVKVLZSVKVMVNTXQXSYBXQXSYB
-      VPZXSXFRQZYAVPZXQBCDFYIYKADVBUPZXGISAFVBUPZXGJSAUEDFUJQVQVRVSZXGMSVOVGVTW
-      AUIAXIXEAXIULZXSBUAZCUAZXRRQZUJQZXFRQZPXEUUDXSXHYARQZUUIUUDXSYDUUJAYEXINS
-      UUDEXHYARAXIUMUNTUUDUUJYCUAZUUIUUDXFYAYFUUDYGYFURUCUSUTVAZUUDBXTUUDBAYHXI
-      GSZVCUUDCXRUUDCAYJXIHSZVCAYLXIYQSVKVMZWBUUDUUKYBUAZUUIUUDYCYBUUDXFYAUULUU
-      OVNWCUUDUUPYAUAZXFRQZUUIUUDUURUUPUUDYAXFUUOUULWBWDUUDUUQUUHXFRUUDBCABUOUP
-      ZXIABGVCSACUOUPZXIACHVCSWEUNTTTTUUDXSUUIUUDXSUUIVPZYSUUHVPZUUDUUEUUFDFUUD
-      BUUMWFUUDCUUNWFAUUAXIISAUUBXIJSAUUCXIMSVOVGVTWAUIWGAXLXEXNAXLXEAXLULZYSYA
-      PXEUVCYSYAXKRQZXFRQZYAUVCXSUVDXFRUVCXSXKYARQZUVDUVCXSYDUVFAYEXLNSUVCEXKYA
-      RAXLUMUNTUVCXKYAUVCXFYFUVCYGYFURUCUSUTVAZWHZUVCBXTUVCBAYHXLGSZVCUVCCXRUVC
-      CAYJXLHSZVCAYLXLYQSVKVMZVNTUNUVCUVEYAORQZYAUVCUVEYAXKXFRQZRQUVLUVCYAXKXFU
-      VKUVHUVGWIUVCUVMOYARUVCUVMXFUCUFQZOUVCUVNUVMUVCUVNXKXFOUFQZRQZUVMUVCUVNXF
-      UEOUJQZUFQZUVPUVCUVRUVNUVCUVQUCXFUFUVQUCPZUVCWJVAWKWDUVCXFUEOUVGOWRUPZUVC
-      WLVAUEWRUPZUVCWMVAWNTUVCUVOXFXKRUVCXFUVGWOWKTWDUVNOPZUVCYGUWBURUCWPUTVATW
-      KTUVCYAUVKWQTTUVCYSYAUVCYRYTUVCBCDFUVIUVJAUUAXLISAUUBXLJSAUUCXLMSVOWSVTWA
-      UIAXNXEAXNULZYSUUHPXEUWCYSUUHXKRQZXFRQZUUHUWCXSUWDXFRUWCXSXMYARQZUWDUWCXS
-      YDUWFAYEXNNSUWCEXMYARAXNUMUNTUWCUWFUVFUAZUWDUWCXKYAUWCXFYFUWCYGYFURUCUSUT
-      VAZWHZUWCBXTUWCBAYHXNGSZVCUWCCXRUWCCAYJXNHSZVCAYLXNYQSVKVMZWBUWCUWGUVDUAZ
-      UWDUWCUVFUVDUWCXKYAUWIUWLVNWCUWCUWMUUQXKRQZUWDUWCUWNUWMUWCYAXKUWLUWIWBWDU
-      WCUUQUUHXKRUWCBCAUUSXNABGVCSAUUTXNACHVCSWEUNTTTTUNUWCUWEUUHORQZUUHUWCUWEU
-      UHUVMRQUWOUWCUUHXKXFUWCUUEUUGUWCUUEUWCBUWJWFZVCUWCUUFXRUWCUUFUWCCUWKWFZVC
-      AYLXNYQSVKVMZUWIUWHWIUWCUVMOUUHRUWCUVMUVNOUWCUVNUVMUWCUVNUVPUVMUWCUVNUVRU
-      VPUWCUVRUVNUWCUVQUCXFUFUVSUWCWJVAWKWDUWCXFUEOUWHUVTUWCWLVAUWAUWCWMVAWNTUW
-      CUVOXFXKRUWCXFUWHWOWKTWDUWBUWCYGUWBURUCWPUTVATWKTUWCUUHUWRWQTTUWCYSUUHUWC
-      UVAUVBUWCUUEUUFDFUWPUWQAUUAXNISAUUBXNJSAUUCXNMSVOWSVTWAUIWGWGAEXFWTUKUPEX
-      AUKUEUFQOPXEXPUBLKEXBXCXD $.
+      ( c1 co cmul adantr wcel a1i wceq cneg wo c3 cbru cfv c2 cexp simpr ex wa
+      caddc oveq1d cc cn brucn ax-mp cz zcnd ci csqrt ezquadbasis simpld ax-icn
+      3nn 3cn sqrtcld mulcld eqeltrd addcld mulcomd 3eqtrd cdvds wn ezquadrorot
+      wne pm2.21ddne mulneg1d negeqd ezquadneg 3eqtr2d eqtrd znegcld jaod sqcld
+      wbr mulassd cn0 1nn0 expaddd 2p1e3 oveq2d exp1d 3eqtr3d bruvalexp eqtr3di
+      2nn0 mulridd simprd caz cabs eznormonesix syl2anc mpjaod ) AEOUAEOUBUAUCZ
+      XEEUDUEUFZUAZEXFUBZUAZUCZEXFUGUHPZUAZEXKUBZUAZUCZUCZAXEXEAXEUIUJAXJXEXOAX
+      GXEXIAXGXEAXGUKZXEDFOUGXFQPULPZQPULPZBCXRQPZULPZXFQPZXQXSEYAQPZXFYAQPZYBA
+      XSYCUAZXGNRXQEXFYAQAXGUIUMXQXFYAXFUNSZXQUDUOSZYFVEUDUPUQZTXQBXTXQBABURSZX
+      GGRZUSXQCXRXQCACURSZXGHRZUSAXRUNSZXGAXRUTUDVAUFZQPZUNAXRYOUAZXRUGUHPUDUBU
+      AZYPYQUKAVBTVCAUTYNUTUNSAVDTAUDUDUNSAVFTVGVHVIZRVHVJVKVLXQXSYBVPZXSXFQPZY
+      AVPZXQBCDFYJYLADURSZXGIRAFURSZXGJRAUGDFULPVMWFVNZXGMRVOVCVQUJAXIXEAXIUKZX
+      EXSBUBZCUBZXRQPZULPZXFQPZUUEXSYCXHYAQPZUUJAYEXINRUUEEXHYAQAXIUIUMUUEUUKYD
+      UBZUUJUUEXFYAYFUUEYHTZUUEBXTUUEBAYIXIGRZUSUUECXRUUECAYKXIHRZUSAYMXIYRRVHV
+      JZVRUUEUULYBUBYAUBZXFQPUUJUUEYDYBUUEXFYAUUMUUPVKVSUUEYAXFUUPUUMVRUUEUUQUU
+      IXFQUUEBCABUNSZXIABGUSZRACUNSZXIACHUSZRVTUMWAWBVLUUEXSUUJVPZYTUUIVPZUUEUU
+      FUUGDFUUEBUUNWCUUECUUOWCAUUBXIIRAUUCXIJRAUUDXIMRVOVCVQUJWDAXLXEXNAXLXEAXL
+      UKZXEYTYAUVDYTYAXKQPZXFQPZYAOQPZYAUVDXSUVEXFQUVDXSYCXKYAQPZUVEAYEXLNRUVDE
+      XKYAQAXLUIUMUVDXKYAUVDXFYFUVDYHTZWEZUVDBXTUVDBAYIXLGRZUSUVDCXRUVDCAYKXLHR
+      ZUSAYMXLYRRVHVJZVKVLUMUVDUVFYAXKXFQPZQPUVGUVDYAXKXFUVMUVJUVIWGUVDUVNOYAQU
+      VDXFUDUHPZUVNOUVDXFUGOULPZUHPZXKXFOUHPZQPZUVOUVNUVDXFUGOUVIOWHSZUVDWITUGW
+      HSZUVDWQTWJUVDUVPUDXFUHUVPUDUAZUVDWKTWLUVDUVRXFXKQUVDXFUVIWMWLWNYGUVOOUAV
+      EUDWOUQZWPWLWBUVDYAUVMWRVLUVDYSUUAUVDBCDFUVKUVLAUUBXLIRAUUCXLJRAUUDXLMRVO
+      WSVQUJAXNXEAXNUKZXEYTUUIUWDYTUUIXKQPZXFQPZUUIOQPZUUIUWDXSUWEXFQUWDXSYCXMY
+      AQPZUWEAYEXNNRUWDEXMYAQAXNUIUMUWDUWHUVHUBZUWEUWDXKYAUWDXFYFUWDYHTZWEZUWDB
+      XTUWDBAYIXNGRZUSUWDCXRUWDCAYKXNHRZUSAYMXNYRRZVHVJZVRUWDUWIUVEUBUUQXKQPUWE
+      UWDUVHUVEUWDXKYAUWKUWOVKVSUWDYAXKUWOUWKVRUWDUUQUUIXKQUWDBCAUURXNUUSRAUUTX
+      NUVARVTUMWAWBVLUMUWDUWFUUIUVNQPUWGUWDUUIXKXFUWDUUFUUHUWDUUFUWDBUWLWCZUSUW
+      DUUGXRUWDUUGUWDCUWMWCZUSUWNVHVJZUWKUWJWGUWDUVNOUUIQUWDUVOUVNOUWDUVQUVSUVO
+      UVNUWDXFUGOUWJUVTUWDWITUWAUWDWQTWJUWDUVPUDXFUHUWBUWDWKTWLUWDUVRXFXKQUWDXF
+      UWJWMWLWNUWCWPWLWBUWDUUIUWRWRVLUWDUVBUVCUWDUUFUUGDFUWPUWQAUUBXNIRAUUCXNJR
+      AUUDXNMRVOWSVQUJWDWDAEXFWTUFSEXAUFUGUHPOUAXEXPUCLKEXBXCXD $.
   $}
 
   ${
@@ -862688,58 +862638,52 @@ $)
     ezparambasisunit.f $e |- ( ph -> F e. ( Z[] ` ( bRoU ` 3 ) ) ) $.
     ezparambasisunit.n $e |- ( ph -> ( ( abs ` F ) ^ 2 ) = 1 ) $.
     ezparambasisunit.o $e |- ( ph -> -. 2 || ( U + V ) ) $.
-    ezparambasisunit.e $e |- ( ph -> ( U + ( V x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) )
-    ) ) = ( F x. ( ( A + ( B x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) ) ^ 3 ) ) ) $.
+    ezparambasisunit.e $e |- ( ph
+      -> ( U + ( V x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) )
+         = ( F x. ( ( A + ( B x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) ) ^ 3 ) ) ) $.
     $( Recover the two factored integer coordinates from a cube in the
        quadratic basis multiplied by a unit.  Proof prepared with AI assistance
        from OpenAI Codex.  (Contributed by Beckett Kaplinski, 22-Nov-2026.) $)
-    ezparambasisunit $p |- ( ph -> E. a e. ZZ E. b e. ZZ ( U = ( a x. ( ( a + (
-      3 x. b ) ) x. ( a - ( 3 x. b ) ) ) ) /\ V = ( ( 3 x. b ) x. ( ( a + b )
-      x. ( a - b ) ) ) ) ) $=
-      ( c3 cmul co oveq12d c1 wceq cv caddc cmin wa cz wrex cneg eqeq2d anbi12d
-      id eqidd wcel adantr cexp c9 c2 cbru cfv simpr oveq1d eqtrd cc zcnd csqrt
-      ci ezquadbasis a1i simpld ax-icn 3cn sqrtcld mulcld eqeltrd addcld expcld
-      cn0 mullidd ezcubecoords flt3cubelin simprd jca 2rspcedvdw znegcld mulm1d
-      3nn0 cn cdvds wbr wn w3a 3nn n2dvds3 oexpneg syl eqcomd ezquadneg zexpcld
-      3jca 9nn nnz ax-mp 2nn0 zmulcld zsubcld 3z ezcubeform ezrealunit mpjaodan
-      oveq2d ) AEUAUBZDGUCZXMQHUCZRSZUDSZXMXOUESZRSZRSZUBZFXOXMXNUDSZXMXNUESZRS
-      ZRSZUBZUFZHUGUHGUGUHEUAUIZUBZAXLUFZYFDBBXOUDSZBXOUESZRSZRSZUBZFXOBXNUDSZB
-      XNUESZRSZRSZUBZUFDBBQCRSZUDSZBYTUESZRSZRSZUBZFYTBCUDSZBCUESZRSZRSZUBZUFGH
-      BCUGUGXMBUBZXTYNYEYSUUKXSYMDUUKXMBXRYLRUUKULZUUKXPYJXQYKRUUKXMBXOXOUDUULU
-      UKQQXNXNRUUKQUMUUKXNUMTTUUKXMBXOXOUEUULUUKQQXNXNRUUKQUMUUKXNUMTTTTUJUUKYD
-      YRFUUKXOXOYCYQRUUKQQXNXNRUUKQUMUUKXNUMTUUKYAYOYBYPRUUKXMBXNXNUDUULUUKXNUM
-      TUUKXMBXNXNUEUULUUKXNUMTTTUJUKXNCUBZYNUUEYSUUJUUMYMUUDDUUMBBYLUUCRUUMBUMU
-      UMYJUUAYKUUBRUUMBBXOYTUDUUMBUMUUMQQXNCRUUMQUMUUMULZTTUUMBBXOYTUEUUMBUMUUM
-      QQXNCRUUMQUMUUNTTTTUJUUMYRUUIFUUMXOYTYQUUHRUUMQQXNCRUUMQUMUUNTUUMYOUUFYPU
-      UGRUUMBBXNCUDUUMBUMUUNTUUMBBXNCUEUUMBUMUUNTTTUJUKABUGUNZXLIUOZACUGUNZXLJU
-      OZYIUUEUUJYIDBQUPSZUQBCURUPSZRSZRSZUESZUUDYIDUVCUBZFQBURUPSZCRSZRSZQCQUPS
-      ZRSZUESZUBZYIBCDFUUPUURADUGUNZXLKUOAFUGUNZXLLUOYIDFUAURQUSUTRSUDSZRSUDSZU
-      ABCUVNRSZUDSZQUPSZRSZUVRYIUVOEUVRRSZUVSAUVOUVTUBZXLPUOYIEUAUVRRAXLVAVBVCY
-      IUVRYIUVQQYIBUVPABVDUNZXLABIVEUOYICUVNACVDUNZXLACJVEUOAUVNVDUNZXLAUVNVGQV
-      FUTZRSZVDAUVNUWFUBZUVNURUPSQUIUBZUWGUWHUFAVHVIVJAVGUWEVGVDUNAVKVIAQQVDUNA
-      VLVIVMVNVOZUOVNVPQVRUNZYIWGVIVQVSVCVTZVJYIUVCUUDUBZUVJUUIUBZYIBCYIBUUPVEY
-      ICUURVEWAZVJVCYIFUVJUUIYIUVDUVKUWKWBYIUWLUWMUWNWBVCWCWDAYHUFZYFDBUIZUWPXO
-      UDSZUWPXOUESZRSZRSZUBZFXOUWPXNUDSZUWPXNUESZRSZRSZUBZUFDUWPUWPQCUIZRSZUDSZ
-      UWPUXHUESZRSZRSZUBZFUXHUWPUXGUDSZUWPUXGUESZRSZRSZUBZUFGHUWPUXGUGUGXMUWPUB
-      ZXTUXAYEUXFUXSXSUWTDUXSXMUWPXRUWSRUXSULZUXSXPUWQXQUWRRUXSXMUWPXOXOUDUXTUX
-      SQQXNXNRUXSQUMUXSXNUMTTUXSXMUWPXOXOUEUXTUXSQQXNXNRUXSQUMUXSXNUMTTTTUJUXSY
-      DUXEFUXSXOXOYCUXDRUXSQQXNXNRUXSQUMUXSXNUMTUXSYAUXBYBUXCRUXSXMUWPXNXNUDUXT
-      UXSXNUMTUXSXMUWPXNXNUEUXTUXSXNUMTTTUJUKXNUXGUBZUXAUXMUXFUXRUYAUWTUXLDUYAU
-      WPUWPUWSUXKRUYAUWPUMUYAUWQUXIUWRUXJRUYAUWPUWPXOUXHUDUYAUWPUMUYAQQXNUXGRUY
-      AQUMUYAULZTTUYAUWPUWPXOUXHUEUYAUWPUMUYAQQXNUXGRUYAQUMUYBTTTTUJUYAUXEUXQFU
-      YAXOUXHUXDUXPRUYAQQXNUXGRUYAQUMUYBTUYAUXBUXNUXCUXORUYAUWPUWPXNUXGUDUYAUWP
-      UMUYBTUYAUWPUWPXNUXGUEUYAUWPUMUYBTTTUJUKUWOBAUUOYHIUOWEZUWOCAUUQYHJUOWEZU
-      WOUXMUXRUWODUWPQUPSUQUWPUXGURUPSRSRSUESZUXLUWODUYEUBZFQUWPURUPSUXGRSRSQUX
-      GQUPSRSUESZUBZUWOUWPUXGDFUYCUYDAUVLYHKUOAUVMYHLUOUWOUVOUVRUIZUWPUXGUVNRSU
-      DSZQUPSZUWOUVOYGUVRRSZUYIUWOUVOUVTUYLAUWAYHPUOUWOEYGUVRRAYHVAVBVCUWOUVRUW
-      OUVQQUWOBUVPAUWBYHABIVEUOZUWOCUVNAUWCYHACJVEUOZAUWDYHUWIUOVNVPZUWJUWOWGVI
-      VQWFVCUWOUYIUVQUIZQUPSZUYKUWOUYQUYIUWOUVQVDUNZQWHUNZURQWIWJWKZWLUYQUYIUBU
-      WOUYRUYSUYTUYOUYSUWOWMVIUYTUWOWNVIWTUVQQWOWPWQUWOUYPUYJQUPUWOBCUYMUYNWRVB
-      VCVCVTZVJUWOUYEUXLUBZUYGUXQUBZUWOUWPUXGUWOUWPUYCVEUWOUXGUYDVEWAZVJVCUWOFU
-      YGUXQUWOUYFUYHVUAWBUWOVUBVUCVUDWBVCWCWDAUVCUVJDEFAUUSUVBABQIUWJAWGVIZWSAU
-      QUVAUQUGUNZAUQWHUNVUFXAUQXBXCVIABUUTIACURJURVRUNAXDVIZWSXEXEXFAUVGUVIAQUV
-      FQUGUNAXGVIZAUVECABURIVUGWSJXEXEAQUVHVUHACQJVUEWSXEXFKLNMOAUVOUVTEUVCUVJU
-      VNRSUDSZRSPAUVRVUIERABCABIVEACJVEXHXKVCXIXJ $.
+    ezparambasisunit $p |- ( ph -> E. a e. ZZ E. b e. ZZ
+                    ( U = ( a x. ( ( a + ( 3 x. b ) ) x. ( a - ( 3 x. b ) ) ) )
+                   /\ V = ( ( 3 x. b ) x. ( ( a + b ) x. ( a - b ) ) ) ) ) $=
+      ( wceq c3 cmul co c1 cv caddc cmin wa cz wrex cneg id oveq1 eqeq2d oveq2d
+      oveq12d anbi12d oveq2 wcel adantr cexp c9 c2 cbru simpr oveq1d cc zcnd ci
+      cfv csqrt ezquadbasis a1i simpld ax-icn 3cn sqrtcld mulcld eqeltrd addcld
+      cn0 3nn0 expcld mullidd 3eqtrd ezcubecoords flt3cubelin simprd 2rspcedvdw
+      eqtrd jca znegcld mulm1d cn cdvds wbr 3nn n2dvds3 oexpneg syl3anc 3eqtr2d
+      wn ezquadneg zexpcld 9nn nnzi 2nn0 zmulcld zsubcld 3z ezcubeform mpjaodan
+      ezrealunit ) AEUAQZDGUBZXLRHUBZSTZUCTZXLXNUDTZSTZSTZQZFXNXLXMUCTZXLXMUDTZ
+      STZSTZQZUEZHUFUGGUFUGEUAUHZQZAXKUEZYEDBBXNUCTZBXNUDTZSTZSTZQZFXNBXMUCTZBX
+      MUDTZSTZSTZQZUEDBBRCSTZUCTZBYSUDTZSTZSTZQZFYSBCUCTZBCUDTZSTZSTZQZUEGHBCUF
+      UFXLBQZXSYMYDYRUUJXRYLDUUJXLBXQYKSUUJUIUUJXOYIXPYJSXLBXNUCUJXLBXNUDUJUMUM
+      UKUUJYCYQFUUJYBYPXNSUUJXTYNYAYOSXLBXMUCUJXLBXMUDUJUMULUKUNXMCQZYMUUDYRUUI
+      UUKYLUUCDUUKYKUUBBSUUKYIYTYJUUASUUKXNYSBUCXMCRSUOZULUUKXNYSBUDUULULUMULUK
+      UUKYQUUHFUUKXNYSYPUUGSUULUUKYNUUEYOUUFSXMCBUCUOXMCBUDUOUMUMUKUNABUFUPZXKI
+      UQZACUFUPZXKJUQZYHUUDUUIYHDBRURTZUSBCUTURTZSTZSTZUDTZUUCYHDUVAQZFRBUTURTZ
+      CSTZSTZRCRURTZSTZUDTZQZYHBCDFUUNUUPADUFUPZXKKUQAFUFUPZXKLUQYHDFUAUTRVAVGS
+      TUCTZSTUCTZEBCUVLSTZUCTZRURTZSTZUAUVPSTUVPAUVMUVQQZXKPUQYHEUAUVPSAXKVBVCY
+      HUVPYHUVORYHBUVNABVDUPZXKABIVEZUQYHCUVLACVDUPZXKACJVEZUQAUVLVDUPZXKAUVLVF
+      RVHVGZSTZVDAUVLUWEQZUVLUTURTRUHQZUWFUWGUEAVIVJVKAVFUWDVFVDUPAVLVJARRVDUPA
+      VMVJVNVOVPZUQVOVQRVRUPZYHVSVJVTWAWBWCZVKYHUVAUUCQZUVHUUHQZYHBCYHBUUNVEYHC
+      UUPVEWDZVKWGYHFUVHUUHYHUVBUVIUWJWEYHUWKUWLUWMWEWGWHWFAYGUEZYEDBUHZUWOXNUC
+      TZUWOXNUDTZSTZSTZQZFXNUWOXMUCTZUWOXMUDTZSTZSTZQZUEDUWOUWORCUHZSTZUCTZUWOU
+      XGUDTZSTZSTZQZFUXGUWOUXFUCTZUWOUXFUDTZSTZSTZQZUEGHUWOUXFUFUFXLUWOQZXSUWTY
+      DUXEUXRXRUWSDUXRXLUWOXQUWRSUXRUIUXRXOUWPXPUWQSXLUWOXNUCUJXLUWOXNUDUJUMUMU
+      KUXRYCUXDFUXRYBUXCXNSUXRXTUXAYAUXBSXLUWOXMUCUJXLUWOXMUDUJUMULUKUNXMUXFQZU
+      WTUXLUXEUXQUXSUWSUXKDUXSUWRUXJUWOSUXSUWPUXHUWQUXISUXSXNUXGUWOUCXMUXFRSUOZ
+      ULUXSXNUXGUWOUDUXTULUMULUKUXSUXDUXPFUXSXNUXGUXCUXOSUXTUXSUXAUXMUXBUXNSXMU
+      XFUWOUCUOXMUXFUWOUDUOUMUMUKUNUWNBAUUMYGIUQWIZUWNCAUUOYGJUQWIZUWNUXLUXQUWN
+      DUWORURTUSUWOUXFUTURTSTSTUDTZUXKUWNDUYCQZFRUWOUTURTUXFSTSTRUXFRURTSTUDTZQ
+      ZUWNUWOUXFDFUYAUYBAUVJYGKUQAUVKYGLUQUWNUVMUVPUHZUVOUHZRURTZUWOUXFUVLSTUCT
+      ZRURTUWNUVMUVQYFUVPSTUYGAUVRYGPUQUWNEYFUVPSAYGVBVCUWNUVPUWNUVORUWNBUVNAUV
+      SYGUVTUQZUWNCUVLAUWAYGUWBUQZAUWCYGUWHUQVOVQZUWIUWNVSVJVTWJWBUWNUVOVDUPRWK
+      UPZUTRWLWMWSZUYIUYGQUYMUYNUWNWNVJUYOUWNWOVJUVORWPWQUWNUYHUYJRURUWNBCUYKUY
+      LWTVCWRWCZVKUWNUYCUXKQZUYEUXPQZUWNUWOUXFUWNUWOUYAVEUWNUXFUYBVEWDZVKWGUWNF
+      UYEUXPUWNUYDUYFUYPWEUWNUYQUYRUYSWEWGWHWFAUVAUVHDEFAUUQUUTABRIUWIAVSVJZXAA
+      USUUSUSUFUPAUSXBXCVJABUURIACUTJUTVRUPAXDVJZXAXEXEXFAUVEUVGARUVDRUFUPAXGVJ
+      ZAUVCCABUTIVUAXAJXEXEARUVFVUBACRJUYTXAXEXFKLNMOAUVMUVQEUVAUVHUVLSTUCTZSTP
+      AUVPVUCESABCUVTUWBXHULWGXJXI $.
   $}
 
   ${
@@ -862751,23 +862695,24 @@ $)
     ezparamupunit.f $e |- ( ph -> F e. ( Z[] ` ( bRoU ` 3 ) ) ) $.
     ezparamupunit.n $e |- ( ph -> ( ( abs ` F ) ^ 2 ) = 1 ) $.
     ezparamupunit.o $e |- ( ph -> -. 2 || ( U + V ) ) $.
-    ezparamupunit.e $e |- ( ph -> ( U + ( V x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) )
-    ) = ( F x. ( X ^ 3 ) ) ) $.
+    ezparamupunit.e $e |- ( ph
+                              -> ( U + ( V x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) )
+                                 = ( F x. ( X ^ 3 ) ) ) $.
     $( A cube up to a norm-one multiplier has the integer coordinate
        factorizations needed for infinite descent when the input coordinate sum
        is odd.  Proof prepared with AI assistance from OpenAI Codex.
        (Contributed by Beckett Kaplinski, 22-Nov-2026.) $)
-    ezparamupunit $p |- ( ph -> E. a e. ZZ E. b e. ZZ ( U = ( a x. ( ( a + ( 3
-      x. b ) ) x. ( a - ( 3 x. b ) ) ) ) /\ V = ( ( 3 x. b ) x. ( ( a + b ) x.
-      ( a - b ) ) ) ) ) $=
+    ezparamupunit $p |- ( ph -> E. a e. ZZ E. b e. ZZ
+                    ( U = ( a x. ( ( a + ( 3 x. b ) ) x. ( a - ( 3 x. b ) ) ) )
+                   /\ V = ( ( 3 x. b ) x. ( ( a + b ) x. ( a - b ) ) ) ) ) $=
       ( cmul co caddc cz wcel ad2antrr vc vd cv c1 cbru cfv cexp wceq wrex cmin
-      c2 c3 wa caz ezcubebasis syl simprl adantr simprr cabs cdvds wbr wn simpr
-      eqcomd oveq2d eqtrd ezparambasisunit ex rexlimdvva mpd ) AUAUCZUBUCZUDUKU
-      LUEUFZOPQPZOPQPULUGPZEULUGPZUHZUBRUIUARUIZBFUCZVTULGUCZOPZQPVTWBUJPOPOPUH
-      DWBVTWAQPVTWAUJPOPOPUHUMGRUIFRUIZAEVNUNUFZSVSJEUAUBUOUPAVRWCUAUBRRAVLRSZV
-      MRSZUMZUMZVRWCWHVRUMZVLVMBCDFGWHWEVRAWEWFUQURWHWFVRAWEWFUSURABRSWGVRHTADR
-      SWGVRITACWDSWGVRKTACUTUFUKUGPUDUHWGVRLTAUKBDQPVAVBVCWGVRMTWIBDVOOPQPZCVQO
-      PZCVPOPAWJWKUHWGVRNTWIVQVPCOWIVPVQWHVRVDVEVFVGVHVIVJVK $.
+      c2 c3 wa caz ezcubebasis syl simplrl simplrr cabs cdvds wbr eqcomd oveq2d
+      wn simpr eqtrd ezparambasisunit ex rexlimdvva mpd ) AUAUCZUBUCZUDUKULUEUF
+      ZOPQPZOPQPULUGPZEULUGPZUHZUBRUIUARUIZBFUCZVSULGUCZOPZQPVSWAUJPOPOPUHDWAVS
+      VTQPVSVTUJPOPOPUHUMGRUIFRUIZAEVMUNUFZSVRJEUAUBUOUPAVQWBUAUBRRAVKRSZVLRSZU
+      MZUMZVQWBWGVQUMZVKVLBCDFGAWDWEVQUQAWDWEVQURABRSWFVQHTADRSWFVQITACWCSWFVQK
+      TACUSUFUKUGPUDUHWFVQLTAUKBDQPUTVAVDWFVQMTWHBDVNOPQPZCVPOPZCVOOPAWIWJUHWFV
+      QNTWHVPVOCOWHVOVPWGVQVEVBVCVFVGVHVIVJ $.
   $}
 
   ${
@@ -862778,31 +862723,25 @@ $)
     $( A set of Eisenstein integers with a nonzero element has a nonzero
        element of least norm.  Proof prepared with AI assistance from OpenAI
        Codex.  (Contributed by Beckett Kaplinski, 22-Nov-2026.) $)
-    ezleastnorm $p |- ( ph -> E. g e. ( I \ { 0 } ) A. h e. ( I \ { 0 } ) ( (
-      abs ` g ) ^ 2 ) <_ ( ( abs ` h ) ^ 2 ) ) $=
-      ( vu cabs c2 cexp wceq cc0 wrex cn a1i id wcel wa adantr vm vj vn cle wbr
-      cv cfv co csn cdif crab wral wss c0 wne ssrab2 eqeq1d rexbidv cz clt cbru
-      c3 caz cn0 wb eldifsn mpbid simpld sseldd eznormcl nn0zd cc ezsscn abscld
-      syl simprd absne0d sqgt0d jca elnnz mpbird fveq2d oveq1d eqeq2d rspcedvdw
-      eqidd elrabd ne0d nnwo syl2anc simpr eqid elrab2 cbvrexvw breq2d eqbrtrrd
-      rspcdva ralrimiva ex reximdva mpd rexlimdva ) AUAUFZUBUFZUDUEZUBUCUFZHUFZ
-      IUGZJKUHZLZHEMUIUJZNZUCOUKZULZUAXMNZCUFZIUGZJKUHZDUFZIUGZJKUHZUDUEZDXKULZ
-      CXKNZAXMOUMZXMUNUOXOYEAXLUCOUPPAXMBIUGZJKUHZAXLYGXILZHXKNUCYGOXFYGLZXJYHH
-      XKYIXFYGXIYIQUQURAYGORZYGUSRZMYGUTUEZSZAYKYLAYGABVBVAUGVCUGZRYGVDRAEYNBFA
-      BERZBMUOZABXKRZYOYPSZGYQYRVEABEMVFPVGZVHVIZBVJVOVKAYFABAYNVLBYNVLUMZAVMPY
-      TVIZVNABUUBAYOYPYSVPVQVRVSYJYMVEAYGVTPWAAYHYGYGLHBXKXGBLZXIYGYGUUCXHYFJKU
-      UCXGBIUUCQWBWCWDGAYGWFWEWGWHUAUBXMWIWJAXNYDUAXMAXCXMRZSZXNYDUUEXNSZXCXRLZ
-      CXKNZYDUUFXCXILZHXKNZUUHUUEUUJXNUUEXCORZUUJUUEUUDUUKUUJSZAUUDWKUUDUULVEUU
-      EXLUUJUCXCOXMXFXCLZXJUUIHXKUUMXFXCXIUUMQUQURXMWLWMPVGVPTUUJUUHVEUUFUUIUUG
-      HCXKXGXPLZXIXRXCUUNXHXQJKUUNXGXPIUUNQWBWCWDWNPVGUUFUUGYCCXKUUFXPXKRZSZUUG
-      YCUUPUUGSZYBDXKUUQXSXKRZSZXCXRYAUDUUQUUGUURUUPUUGWKTUUSXEXCYAUDUEUBXMYAXD
-      YALZXDYAXCUDUUTQWOUUQXNUURUUPXNUUGUUFXNUUOUUEXNWKTTTUUSXLYAXILZHXKNUCYAOX
-      FYALZXJUVAHXKUVBXFYAXIUVBQUQURUUSYAORZYAUSRZMYAUTUEZSZUUSUVDUVEUUSYAUUSXS
-      YNRYAVDRUUSEYNXSUUQEYNUMZUURUUPUVGUUGUUFUVGUUOUUEUVGXNAUVGUUDFTTTTTUUSXSE
-      RZXSMUOZUUSUURUVHUVISZUUQUURWKZUURUVJVEUUSXSEMVFPVGZVHVIZXSVJVOVKUUSXTUUS
-      XSUUSYNVLXSUUAUUSVMPUVMVIZVNUUSXSUVNUUSUVHUVIUVLVPVQVRVSUVCUVFVEUUSYAVTPW
-      AUUSUVAYAYALHXSXKXGXSLZXIYAYAUVOXHXTJKUVOXGXSIUVOQWBWCWDUVKUUSYAWFWEWGWQW
-      PWRWSWTXAWSXBXA $.
+    ezleastnorm $p |- ( ph -> E. g e. ( I \ { 0 } ) A. h e. ( I \ { 0 } )
+                              ( ( abs ` g ) ^ 2 ) <_ ( ( abs ` h ) ^ 2 ) ) $=
+      ( vn vu cv cle wbr cabs cfv c2 cexp wceq wrex cn wcel vm vj cc0 cdif crab
+      co csn wral wa simpr adantr breq2 simp-4r eqeq1 rexbidv cz clt c3 caz cn0
+      cbru wss ad5antr eldifad sseldd eznormcl nn0zd cc ezsscn sselid eldifsnbd
+      syl abscld absne0d sqgt0d elnnz sylanbrc fveq2 oveq1d eqeq2d eqidd elrabd
+      rspcedvdw rspcdva eqbrtrrd ralrimiva elrabrd cbvrexvw sylib reximddv3 wne
+      c0 ssrab2 ne0d nnwo sylancr r19.29a ) AUAJZUBJZKLZUBHJZIJZMNZOPUFZQZIEUCU
+      GZUDZRZHSUEZUHZCJZMNZOPUFZDJZMNZOPUFZKLZDXGUHZCXGRUAXIAWRXITZUIZXJUIZWRXM
+      QZXRCXGYAXKXGTZUIZYBUIZXQDXGYEXNXGTZUIZWRXMXPKYEYBYFYDYBUJUKYGWTWRXPKLUBX
+      IXPWSXPWRKULXTXJYCYBYFUMYGXHXPXDQZIXGRHXPSXAXPQXEYHIXGXAXPXDUNUOYGXPUPTUC
+      XPUQLXPSTYGXPYGXNURVANUSNZTXPUTTYGEYIXNAEYIVBXSXJYCYBYFFVCYGXNEXFYEYFUJZV
+      DVEZXNVFVLVGYGXOYGXNYGYIVHXNVIYKVJZVMYGXNYLYGXNEUCYJVKVNVOXPVPVQYGYHXPXPQ
+      IXNXGXBXNQZXDXPXPYMXCXOOPXBXNMVRVSVTYJYGXPWAWCWBWDWEWFYAWRXDQZIXGRZYBCXGR
+      XTYOXJXTXHYOHWRSXAWRQXEYNIXGXAWRXDUNUOAXSUJWGUKYNYBICXGXBXKQZXDXMWRYPXCXL
+      OPXBXKMVRVSVTWHWIWJAXISVBXIWLWKXJUAXIRXHHSWMAXIBMNZOPUFZAXHYRXDQZIXGRHYRS
+      XAYRQXEYSIXGXAYRXDUNUOAYRUPTUCYRUQLYRSTAYRABYITYRUTTAEYIBFABEXFGVDVEZBVFV
+      LVGAYQABAYIVHBVIYTVJZVMABUUAABEUCGVKVNVOYRVPVQAYSYRYRQIBXGXBBQZXDYRYRUUBX
+      CYQOPXBBMVRVSVTGAYRWAWCWBWNUAUBXIWOWPWQ $.
   $}
 
   ${
@@ -862816,54 +862755,45 @@ $)
        The existence of this element follows from ~ ezleastnorm .  Proof
        prepared with AI assistance from OpenAI Codex.  (Contributed by Beckett
        Kaplinski, 22-Nov-2026.) $)
-    ezidealgen $p |- ( ph -> E. g e. ( I \ { 0 } ) I = ( ( RSpan ` R ) ` { g }
-      ) ) $=
-      ( cfv co wceq wcel cc syl wa a1i adantr sseldd vh vx vq vw cv cabs c2 cle
-      cexp wbr cc0 csn cdif wral wrex crsp wss cbru caz clidl cbs ccnfld csubrg
-      c3 ezsubrg eqeltri subrgccsscc ax-mp cnfldsrngbas eqid lidlss ezleastnorm
-      sseq2i biimpi cdsr wne simpr wb eldifsn mpbid simpld cmul cmin clt simprd
-      eleqtrdi ezdivalg id oveq1d eqeq1d eqcomi ezsscn mulcld wn caddc mulneg1d
-      cneg mulcomd negeqd eqtrd negsubd crg cidom subrgccidom idomringd jca cvv
-      oveq2d cmulr fvex cnfldsrngmul wi cn brucn cminusg simpl azsubrg eqeltrrd
-      3nn cnfldbas subrgss cnfldneg subrgsubg subginvcl syl2anc ex mpd lidlmcld
-      cplusg lidlacl abscld resqcld ltnled fveq2d breq2d neqned mpbird rspcdva
-      csubg cnfldsrngadd subeq0d eqcomd rspcedvdw rexlimdva ralrimiva lidldvgen
-      mtod notnotrd dvdsr2 syl3anc reximdva ) AEUEZUFKZUGUILZUAUEZUFKZUGUILZUHU
-      JZUAFUKULUMZUNZEUUSUOFUULULCUPKZKMZEUUSUOABEUAFAFDUQZFVDURKZUSKZUQZAFCUTK
-      ZNZUVCIDFUVGCDOUQZDCVAKMDVBVCKZNUVIDUVEUVJGVEVFZDVGVHCDHVIVHZUVGVJZVKPZUV
-      CUVFDUVEFGVMVNPJVLAUUTUVBEUUSAUULUUSNZQZUUTUVBUVPUUTQZUVBUULFNZUULUBUEZCV
-      OKZUJZUBFUNZQZUVQUVRUWBUVPUVRUUTUVPUVRUULUKVPZUVPUVOUVRUWDQZAUVOVQUVOUWEV
-      RUVPUULFUKVSRVTZWAZSUVQUWAUBFUVQUVSFNZQZUVSUULUCUEZWBLZWCLZUVENZUWLUFKZUG
-      UILZUUNWDUJZQZUCUVEUOUWAUWIUVSUULVDURKUSKZUCUWRVJUWIUVSDUVEUWIFDUVSUVQUVC
-      UWHUVPUVCUUTAUVCUVOUVNSSSUVQUWHVQZTGWFZUWIUULDUVEUWIFDUULUVQUVCUWHUVPUVCU
-      UTAUVCUVOUVNSSSUVQUVRUWHUVPUVRUUTUWGSSZTZGWFZUVQUWDUWHUVPUWDUUTUVPUVRUWDU
-      WFWESSWGUWIUWQUWAUCUVEUWIUWJUVENZQZUWQUWAUXEUWQQZUWAUDUEZUULWBLZUVSMZUDDU
-      OZUXFUXIUWJUULWBLZUVSMUDUWJDUXGUWJMZUXHUXKUVSUXLUXGUWJUULWBUXLWHWIWJUXFUW
-      JUVEDUXEUXDUWQUWIUXDVQSZDUVEGWKWFUXFUVSUXKUXFUVSUWKUXKUXFUVSUWKUXFUVEOUVS
-      UVEOUQZUXFWLRUXEUVSUVENZUWQUWIUXOUXDUWTSSTZUXFUULUWJUXFUVEOUULUXNUXFWLRUX
-      EUULUVENZUWQUWIUXQUXDUXCSSTZUXFUVEOUWJUXNUXFWLRUXMTZWMZUXFUWLUKMZUXFUYAWN
-      ZUUNUWOUHUJZUXFUWPUYCWNUXFUWMUWPUXEUWQVQWEUXFUWOUUNUXFUWNUXFUWLUXFUVEOUWL
-      UXNUXFWLRUXFUWLDUVEUXFFDUWLUXEUVCUWQUWIUVCUXDUVQUVCUWHUVPUVCUUTAUVCUVOUVN
-      SSSSSUXFUVSUWJWQZUULWBLZWOLZUWLFUXFUYFUVSUWKWQZWOLUWLUXFUYEUYGUVSWOUXFUYE
-      UXKWQUYGUXFUWJUULUXSUXRWPUXFUXKUWKUXFUWJUULUXSUXRWRWSWTXHUXFUVSUWKUXPUXTX
-      AWTUXFCXBNZUVHQUWHUYEFNZQUYFFNUXFUYHUVHUXEUYHUWQUWIUYHUXDUVQUYHUWHUVPUYHU
-      UTAUYHUVOACCXCNACDHUVKXDRXEZSSSSSUXEUVHUWQUWIUVHUXDUVQUVHUWHUVPUVHUUTAUVH
-      UVOISSSSSXFUXFUWHUYIUXEUWHUWQUWIUWHUXDUWSSSUXFDCWBUVGFUYDUULUVMUVLDXGNZWB
-      CXIKMDUVEXGGUVDUSXJVFZCDXGHXKVHZUXEUYHUWQUWIUYHUXDUVQUYHUWHUVPUYHUUTAUYHU
-      VOUYJSSSSSUXEUVHUWQUWIUVHUXDUVQUVHUWHUVPUVHUUTAUVHUVOISSSSSUXFUYDUVEDUXFU
-      XDUYDUVENZUXMUXFUVDONZUXDUYNXLUYOUXFVDXMNUYOXSVDXNVHRVDURKZONZUCUEZUYPUSK
-      ZNZUYRWQZUYSNUYQUYTQZUYRVBXOKZKZVUAUYSVUBUYRONVUDVUAMVUBUYSOUYRVUBUYSVBVC
-      KZNZUYSOUQVUBUYSUYSVUEUYSUYSMVUBUYSUYSUVEVJWKRVUBUYQVUFUYQUYTXPUYPXQPXRZU
-      YSOVBXTYAPUYQUYTVQZTUYRYBPVUBUYSVBYSKNZUYTVUDUYSNVUBVUFVUIVUGUYSVBYCPVUHU
-      YSVBVUCUYRVUCVJYDYEXRYFPYGDUVEGWKWFUXEUVRUWQUWIUVRUXDUXASSYHXFWOCUVGFUVSU
-      YEUVMUYKWOCYIKMUYLCDXGHYTVHYJYEXRZTGWFTYKYLUXFUUMUXFUULUXRYKYLYMVTUXFUYBU
-      YCUXFUYBQZUURUYCUAUUSUWLUUOUWLMZUUQUWOUUNUHVULUUPUWNUGUIVULUUOUWLUFVULWHY
-      NWIYOUXFUUTUYBUXEUUTUWQUWIUUTUXDUVQUUTUWHUVPUUTVQSSSSVUKUWLUUSNZUWLFNZUWL
-      UKVPZQZVUKVUNVUOUXFVUNUYBVUJSVUKUWLUKUXFUYBVQYPXFVUMVUPVRVUKUWLFUKVSRYQYR
-      YFUUGUUHUUAUXFUULUWJUXRUXSWRWTUUBUUCUXFUULDNZUWAUXJVRUXEVUQUWQUWIVUQUXDUX
-      BSSUDDUVTCWBUULUVSUVLUVTVJZUYMUUIPYQYFUUDYGUUEXFUVQUYHUVHVUQUVBUWCVRUVPUY
-      HUUTAUYHUVOUYJSSUVPUVHUUTAUVHUVOISSUVPVUQUUTUVPFDUULAUVCUVOUVNSUWGTSUBDUV
-      TCUVGUULFUVAUVLUVMUVAVJVURUUFUUJYQYFUUKYG $.
+    ezidealgen $p |- ( ph -> E. g e. ( I \ { 0 } )
+                             I = ( ( RSpan ` R ) ` { g } ) ) $=
+      ( cfv co cc0 wceq wcel wa adantr cmul cc ad2antrr vh vx vq vw cv cabs cle
+      c2 cexp wbr csn cdif wral crsp cdsr wne eldifsn bilani simpld cmin c3 caz
+      cbru clt wss clidl ccnfld csubrg ezsubrg eqeltri subrgccsscc cnfldsrngbas
+      eqid cbs mp2b lidlss syl simpr sseldd eleqtrdi simprd ezdivalg wrex oveq1
+      eqeq1d eqcomi ezsscn sselid mulcomd mulcld wn simprr subcld abscld ltnled
+      resqcld mpbid fveq2 oveq1d breq2d cneg caddc mulneg1d negeqd eqtrd oveq2d
+      simp-5r negsubd crg cidom subrgccidom a1i idomringd ad5antr simpllr cmulr
+      cvv fvexi cnfldsrngmul ax-mp 3nn brucn cminusg azsubrg cnfldneg subrgsubg
+      cn csubg subginvcl sylancom eqeltrrd sylancr lidlmcld cplusg cnfldsrngadd
+      lidlacl syl22anc neqned eldifsnd wb rspcdva mtand notnotrd subeq0d eqtr4d
+      rspcedvdw dvdsr2 mpbird rexlimddv2 ralrimiva lidldvgen mpbir2and sseqtrdi
+      syl3anc ezleastnorm reximddv3 ) AEUEZUFKZUHUILZUAUEZUFKZUHUILZUGUJZUAFMUK
+      ULZUMZFUUQUKCUNKZKNZEUVDAUUQUVDOZPZUVEPZUVGUUQFOZUUQUBUEZCUOKZUJZUBFUMZUV
+      IUVKUVEUVIUVKUUQMUPZUVHUVKUVPPAUUQFMUQURZUSZQUVJUVNUBFUVJUVLFOZPZUVLUUQUC
+      UEZRLZUTLZVAVCKZVBKZOZUWCUFKZUHUILZUUSVDUJZPZUVNUCUWEUVTUVLUUQUWEUCUWEVMU
+      VTUVLDUWEUVTFDUVLUVIFDVEZUVEUVSAUWKUVHAFCVFKZOZUWKIDFUWLCDVGVHKZODSVEDCVN
+      KNDUWEUWNGVIVJZDVKCDHVLVOZUWLVMZVPVQZQZTZUVJUVSVRVSGVTZUVTUUQDUWEUVTFDUUQ
+      UWTUVIUVKUVEUVSUVRTZVSZGVTZUVIUVPUVEUVSUVIUVKUVPUVQWATWBUVTUWAUWEOZPZUWJP
+      ZUVNUDUEZUUQRLZUVLNZUDDWCZUXGUXJUWAUUQRLZUVLNUDUWADUXHUWANUXIUXLUVLUXHUWA
+      UUQRWDWEUXGUWAUWEDUXFUXEUWJUVTUXEVRQZDUWEGWFZVTUXGUXLUWBUVLUXGUWAUUQUXGUW
+      ESUWAWGUXMWHZUXGUWESUUQWGUVTUUQUWEOUXEUWJUXDTWHZWIZUXGUVLUWBUXGUWESUVLWGU
+      VTUVLUWEOUXEUWJUXATWHZUXGUUQUWAUXPUXOWJZUXGUWCMNZUXGUXTWKZUUSUWHUGUJZUXGU
+      WIUYBWKUXFUWFUWIWLUXGUWHUUSUXGUWGUXGUWCUXGUVLUWBUXRUXSWMWNWPUXGUURUXGUUQU
+      XPWNWPWOWQUXGUYAPZUVCUYBUAUVDUWCUUTUWCNZUVBUWHUUSUGUYDUVAUWGUHUIUUTUWCUFW
+      RWSWTUVIUVEUVSUXEUWJUYAXGUYCUWCFMUXGUWCFOUYAUXGUVLUWAXAZUUQRLZXBLZUWCFUXG
+      UYGUVLUWBXAZXBLUWCUXGUYFUYHUVLXBUXGUYFUXLXAUYHUXGUWAUUQUXOUXPXCUXGUXLUWBU
+      XQXDXEXFUXGUVLUWBUXRUXSXHXEUXGCXIOZUWMUVSUYFFOUYGFOAUYIUVHUVEUVSUXEUWJACC
+      XJOACDHUWOXKXLXMZXNZAUWMUVHUVEUVSUXEUWJIXNZUVJUVSUXEUWJXOUXGDCRUWLFUYEUUQ
+      UWQUWPDXQOZRCXPKNDUWDVBGXRZCDXQHXSXTZUYKUYLUXGUYEUWEDUXGUWDSOZUXEUYEUWEOV
+      AYGOUYPYAVAYBXTUXMUYPUXEPZUWAVGYCKZKZUYEUWEUYQUWASOUYSUYENUYQUWESUWAUYQUW
+      EUWNOZUWESVEUYPUYTUXEUWDYDQZUWEVKVQUYPUXEVRVSUWAYEVQUYPUXEUWEVGYHKOZUYSUW
+      EOUYQUYTVUBVUAUWEVGYFVQUWEVGUYRUWAUYRVMYIYJYKYLUXNVTUVTUVKUXEUWJUXBTYMXBC
+      UWLFUVLUYFUWQUYMXBCYNKNUYNCDXQHYOXTYPYQYKQUYCUWCMUXGUYAVRYRYSUUAUUBUUCUUD
+      UUEUUFUXGUUQDOZUVNUXKYTUVTVUCUXEUWJUXCTUDDUVMCRUUQUVLUWPUVMVMZUYOUUGVQUUH
+      UUIUUJUVJUYIUWMVUCUVGUVKUVOPYTAUYIUVHUVEUYJTAUWMUVHUVEITUVIVUCUVEUVIFDUUQ
+      UWSUVRVSQUBDUVMCUWLUUQFUVFUWPUWQUVFVMVUDUUKUUNUULABEUAFAFDUWEUWRGUUMJUUOU
+      UP $.
   $}
 
   ${
@@ -862874,21 +862804,19 @@ $)
        ring operations.  Proof prepared with AI assistance from OpenAI Codex.
        (Contributed by Beckett Kaplinski, 22-Nov-2026.) $)
     ezpid $p |- R e. PID $=
-      ( va vg wcel cfv wss wtru a1i cv cc0 wceq wa simpr eqid syl wne wrex cpid
-      vi cidom clpir c3 caz ccnfld csubrg ezsubrg eqeltri subrgccidom crg clidl
-      cbru clpidl idomringd mptru wi csn subrgcccrng0 lpi0 eqeltrd cdif lidl0cl
-      c0 simpl syl2anc snssd necomd pssdifn0 n0rex crsp adantr ezidealgen wb cc
-      subrgccsscc ax-mp cnfldsrngbas lidlss ssdifss rexss reximi islpidl mpbird
-      cbs mpbid a1d rexlimdva pm2.61dane ssrdv islpir2 mpbir2an df-pid elin2
-      mpd ) AUAGAUCGZAUDGZABDBUEUNHUFHUGUHHZCUIUJZUKZWRAULGZAUMHZAUOHZIZXBJAWQJ
-      XAKUPUQZXEJUBXCXDUBLZXCGZXGXDGZURJXHXIXGMUSZXHXGXJNZOZXGXJXDXHXKPXLXBXJXD
-      GXBXLXFKXDAMXDQZABDWTUTZVARVBXHXGXJSZOZELZXGXJVCZGZEXRTZXIXPXRVESZXTXPXJX
-      GIXJXGSYAXPMXGXPXBXHMXGGXBXPXFKXHXOVFZAXCXGMXCQZXNVDVGVHXPXGXJXHXOPVIXJXG
-      VJVGEXRVKRXPXSXIEXRXPXSOZXIXSYDXIXGFLZUSAVLHZHNZFBTZYDYEXRGZYGOZFBTZYHYDY
-      GFXRTZYKYDXQABFXGCDXPXHXSYBVMXPXSPVNYDXRBIZYLYKVOYDXGBIZYMXPYNXSXPXHYNYBB
-      XGXCABVPIZBAWFHNBWSGYOWTBVQVRABDVSVRZYCVTRVMXGBXJWARYGFXRBWBRWGYJYGFBYIYG
-      PWCRYDXBXIYHVOXBYDXFKBXDAFXGYFXMYFQYPWDRWEWHWIWPWJKWKUQXDAXCXMYCWLWMAUCUD
-      UAWNWOWM $.
+      ( vi va vg cpid wcel cfv wss cv cc0 wceq wa simpr eqid wne wrex adantr c3
+      cidom clpir cbru caz ccnfld csubrg ezsubrg eqeltri subrgccidom crg clpidl
+      clidl wtru a1i idomringd mptru csn subrgcccrng0 lpi0 mp1i eqeltrd cdif c0
+      simpl lidl0cl syl2anc snssd necomd pssdifn0 ezidealgen wb cbs subrgccsscc
+      crsp cc cnfldsrngbas mp2b lidlss ssdifssd rexss syl reximi islpidl mpbird
+      mpbid n0limd pm2.61dane ssriv islpir2 mpbir2an df-pid elin2 ) AHIAUBIZAUC
+      IZABDBUAUDJUEJUFUGJZCUHUIZUJZWOAUKIZAUMJZAULJZKWSUNAWNUNWRUOUPUQZEWTXAELZ
+      WTIZXCXAIZXCMURZXDXCXFNZOZXCXFXAXDXGPWSXFXAIXHXBXAAMXAQZABDWQUSZUTVAVBXDX
+      CXFRZOZXEFXCXFVCZXLXFXCKXFXCRXMVDRXLMXCXLWSXDMXCIWSXLXBUOXDXKVEZAWTXCMWTQ
+      ZXJVFVGVHXLXCXFXDXKPVIXFXCVJVGXLFLZXMIZOZXEXCGLZURAVOJZJNZGBSZXRXSXMIZYAO
+      ZGBSZYBXRYAGXMSZYEXRXPABGXCCDXLXDXQXNTXLXQPVKXRXMBKYFYEVLXRXCBXFXLXCBKZXQ
+      XDYGXKBXCWTABWPIBVPKBAVMJNWQBVNABDVQVRZXOVSTTVTYAGXMBWAWBWFYDYAGBYCYAPWCW
+      BWSXEYBVLXRXBBXAAGXCXTXIXTQYHWDVAWEWGWHWIXAAWTXIXOWJWKAUBUCHWLWMWK $.
   $}
 
   ${
@@ -862901,16 +862829,16 @@ $)
     $( The ideal generated by two Eisenstein integers consists of their
        Eisenstein linear combinations.  Proof prepared with AI assistance from
        OpenAI Codex.  (Contributed by Beckett Kaplinski, 22-Nov-2026.) $)
-    ezspanpair $p |- ( ph -> ( C e. ( ( RSpan ` R ) ` { A , B } ) <-> E. k e. S
-      E. l e. S C = ( ( k x. A ) + ( l x. B ) ) ) ) $=
-      ( caddc cmul cfv wceq ccnfld wcel ax-mp cvv crsp crglmod cbs cc csubrg c3
-      wss cbru caz ezsubrg eqeltri subrgccsscc cnfldsrngbas rlmbas eqtri cplusg
-      fvex cnfldsrngadd rlmplusg csca cress co ovex rlmsca cnfldsrngmul rlmvsca
-      cmulr cvsca crg clmod cidom subrgccidom a1i idomringd rlmlmod syl lspprel
-      rspval ) AMNGEFEUAOFEUBOZBCDHFEUCOZVSUCOFUDUGZFVTPFQUEOZRWAFUFUHOZUIOZWBI
-      UJUKZFULSEFJUMSZEUNUOMEUPOZVSUPOFTRZMWGPFWDTIWCUIUQUKZEFTJURSEUSUOETREVSU
-      TOPEQFVAVBTJQFVAVCUKETVDSWFNEVGOZVSVHOWHNWJPWIEFTJVESEVFUOEVRAEVIRVSVJRAE
-      EVKRAEFJWEVLVMVNEVOVPKLVQ $.
+    ezspanpair $p |- ( ph -> ( C e. ( ( RSpan ` R ) ` { A , B } )
+                 <-> E. k e. S E. l e. S C = ( ( k x. A ) + ( l x. B ) ) ) ) $=
+      ( caddc cmul cfv wceq wcel ax-mp eqtri cvv crsp crglmod cbs cc wss ccnfld
+      csubrg c3 cbru caz ezsubrg eqeltri subrgccsscc cnfldsrngbas rlmbas cplusg
+      fvexi cnfldsrngadd rlmplusg cress ovexi rlmsca cmulr cnfldsrngmul rlmvsca
+      csca cvsca rspval crg clmod subrgccidom a1i idomringd rlmlmod syl lspprel
+      cidom ) AMNGEFEUAOFEUBOZBCDHFEUCOZVRUCOFUDUEZFVSPFUFUGOZQVTFUHUIOZUJOWAIU
+      KULZFUMREFJUNRZEUOSMEUPOZVRUPOFTQZMWEPFWBUJIUQZEFTJURREUSSETQEVRVFOPEUFFU
+      TJVAETVBRWDNEVCOZVRVGOWFNWHPWGEFTJVDREVESEVHAEVIQVRVJQAEEVQQAEFJWCVKVLVME
+      VNVOKLVP $.
   $}
 
   ${
@@ -862923,19 +862851,17 @@ $)
     $( The ideal generated by a pair of Eisenstein integers, one of them
        nonzero, has a nonzero generator.  Proof prepared with AI assistance
        from OpenAI Codex.  (Contributed by Beckett Kaplinski, 22-Nov-2026.) $)
-    ezpairgen $p |- ( ph -> E. g e. S ( g =/= 0 /\ ( ( RSpan ` R ) ` { A , B }
-      ) = ( ( RSpan ` R ) ` { g } ) ) ) $=
-      ( cfv cc0 wcel wa wrex wss a1i syl wb cv cpr crsp csn cdif wceq wne clidl
-      crg cidom c3 cbru caz ccnfld csubrg ezsubrg eqeltri subrgccidom idomringd
-      prssd eqid cbs subrgccsscc ax-mp cnfldsrngbas rspcl syl2anc rspssid elexd
-      cc cvv prid1g sseldd eldifsn mpbird ezidealgen lidlss ssdifss rexss mpbid
-      jca wi simprl simprd simprr ex reximia mpd ) AFUAZBCUBZDUCLZLZMUDZUEZNZWL
-      WIUDWKLUFZOZFEPZWIMUGZWPOZFEPZAWPFWNPZWRABDEFWLGHADUINZWJEQZWLDUHLZNZADDU
-      JNADEHEUKULLUMLUNUOLZGUPUQZURRUSZABCEIJUTZEDXEWJWKWKVAZEVJQZEDVBLUFEXGNXL
-      XHEVCVDDEHVEVDZXEVAZVFVGZABWNNZBWLNZBMUGZOZAXQXRAWJWLBAXCXDWJWLQXIXJEDWJW
-      KXKXMVHVGABVKNBWJNABEIVIBCVKVLSVMKWAXPXSTABWLMVNRVOVPAWNEQZXBWRTAWLEQZXTA
-      XFYAXOEWLXEDXMXNVQSWLEWMVRSWPFWNEVSSVTWRXAWBAWQWTFEWIENZWQWTYBWQOZWSWPYCW
-      IWLNZWSYCWOYDWSOZYBWOWPWCWOYETYCWIWLMVNRVTWDYBWOWPWEWAWFWGRWH $.
+    ezpairgen $p |- ( ph -> E. g e. S ( g =/= 0
+            /\ ( ( RSpan ` R ) ` { A , B } ) = ( ( RSpan ` R ) ` { g } ) ) ) $=
+      ( cfv cc0 csn wcel wceq wa wrex wss eqid cv cpr crsp cdif wne clidl cidom
+      crg c3 cbru caz ccnfld csubrg ezsubrg eqeltri subrgccidom idomringd prssd
+      a1i cc cbs subrgccsscc cnfldsrngbas rspcl syl2anc rspssid prssad eldifsnd
+      mp2b ezidealgen wb rspssbasd ssdifssd rexss mpbid simprl eldifsnbd simprr
+      syl jca ex reximia ) AFUAZBCUBZDUCLZLZMNZUDZOZWFWCNWELPZQZFERZWCMUEZWJQZF
+      ERAWJFWHRZWLABDEFWFGHADUHOZWDESZWFDUFLZOADDUGOADEHEUIUJLUKLULUMLZGUNUOZUP
+      USUQZABCEIJURZEDWRWDWEWETZEWSOEUTSEDVALPWTEVBDEHVCVIZWRTVDVEABWFMABCWFEIA
+      WPWQWDWFSXAXBEDWDWEXCXDVFVEVGKVHVJAWHESWOWLVKAWFEWGAEDWDWEXCXDXAXBVLVMWJF
+      WHEVNVSVOWKWNFEWCEOZWKWNXEWKQZWMWJXFWCWFMXEWIWJVPVQXEWIWJVRVTWAWBVS $.
   $}
 
   ${
@@ -862953,38 +862879,31 @@ $)
        they generate is the whole ring.  Proof prepared with AI assistance from
        OpenAI Codex.  (Contributed by Beckett Kaplinski, 22-Nov-2026.) $)
     ezbezcancel $p |- ( ph -> A ( ||r ` R ) C ) $=
-      ( vw c1 cmul co cfv wcel adantr vk vl cv caddc wceq wrex cdsr wbr crsp c3
-      cpr cbru caz cc cz cn 3nn brucn ax-mp zelaz mp2an eleqtrri a1i ezspanpair
-      1z eleqtrrd mpbid csn wss ssid sseq2i biimpi ezsscn sseldd mullidd eqcomd
-      wa sstri simpr oveq1d simprl mulcld simprr adddird mulassd mulcomd oveq2d
-      eqtrd oveq12d crg clidl cidom ccnfld csubrg ezsubrg subrgccidom idomringd
-      eqeltri snssi syl eqid cbs subrgccsscc cnfldsrngbas rspcl syl2anc jca cvv
-      cmulr fvex cnfldsrngmul ringcld rspsnid lidlmcld wb dvdsr2 rexbii elrspsn
-      eqcom bitrd bitr4d cplusg cnfldsrngadd lidlacl eqeltrrd mpbird rexlimdvva
-      ex mpd ) AOUAUCZBPQZUBUCZCPQZUDQZUEZUBFUFUAFUFZBDEUGRZUHZAOBCUKEUIRZRZSYP
-      AOFYTOFSAOUJULRZUMRZFUUAUNSZOUOSOUUBSUJUPSUUCUQUJURUSVEOUUAUTVAGVBVCLVFAB
-      COEFUAUBGHIJVDVGAYOYRUAUBFFAYJFSZYLFSZVQZVQZYOYRUUGYOVQZYRDBVHZYSRZSZUUHY
-      JDPQZBPQZYLCDPQZPQZUDQZDUUJUUHDUUPUUHDYKDPQZYMDPQZUDQZUUPUUHDYNDPQZUUSUUH
-      DODPQZUUTUUHUVADUUHDUUHFUNDFUNVIZUUHFUUBUNFFVIZFUUBVIZFVJUVCUVDFUUBFGVKVL
-      USVMVRZVCUUGDFSZYOAUVFUUFKTTVNZVOVPUUHOYNDPUUGYOVSVTWHUUHYKYMDUUHYJBUUHFU
-      NYJUVBUUHUVEVCUUGUUDYOAUUDUUEWATZVNZUUHFUNBUVBUUHUVEVCUUGBFSZYOAUVJUUFITT
-      VNZWBUUHYLCUUHFUNYLUVBUUHUVEVCUUGUUEYOAUUDUUEWCTZVNZUUHFUNCUVBUUHUVEVCUUG
-      CFSZYOAUVNUUFJTTVNZWBUVGWDWHUUHUUQUUMUURUUOUDUUHUUQYJDBPQZPQZUUMUUHUUQYJB
-      DPQZPQUVQUUHYJBDUVIUVKUVGWEUUHUVRUVPYJPUUHBDUVKUVGWFWGWHUUHUUMUVQUUHYJDBU
-      VIUVGUVKWEVPWHUUHYLCDUVMUVOUVGWEWIWHVPUUHEWJSZUUJEWKRZSZVQUUMUUJSZUUOUUJS
-      ZVQUUPUUJSUUHUVSUWAUUGUVSYOAUVSUUFAEEWLSAEFHFUUBWMWNRZGWOWRZWPVCWQZTTUUGU
-      WAYOAUWAUUFAUVSUUIFVIZUWAUWFAUVJUWGIBFWSWTFEUVTUUIYSYSXAUVBFEXBRUEFUWDSUV
-      BUWEFXCUSEFHXDUSZUVTXAXEXFZTTXGUUHUWBUWCUUHFEPUVTUUJUULBUVTXAUWHFXHSZPEXI
-      RUEFUUBXHGUUAUMXJWRZEFXHHXKUSZUUGUVSYOAUVSUUFUWFTTUUGUWAYOAUWAUUFUWITTUUH
-      FEPYJDUWHUWLUUGUVSYOAUVSUUFUWFTTUVHUUGUVFYOAUVFUUFKTTXLUUGBUUJSZYOAUWMUUF
-      AUVSUVJUWMUWFIFEBYSUWHYSXAXMXFTTXNUUHFEPUVTUUJYLUUNUVTXAUWHUWLUUGUVSYOAUV
-      SUUFUWFTTUUGUWAYOAUWAUUFUWITTUVLUUGUUNUUJSZYOAUWNUUFABUUNYQUHZUWNMAUWOUUN
-      NUCBPQZUEZNFUFZUWNAUWOUWPUUNUEZNFUFZUWRAUVJUWOUWTXOINFYQEPBUUNUWHYQXAUWLX
-      PWTUWTUWRXOAUWSUWQNFUWPUUNXSXQVCXTAUVSUVJUWNUWRXOUWFINFEPUUNYSBUWHUWLYSXA
-      XRXFYAVGTTXNXGUDEUVTUUJUUMUUOUVTXAUWJUDEYBRUEUWKEFXHHYCUSYDXFYEUUGYRUUKXO
-      ZYOAUXAUUFAYRDUWPUEZNFUFZUUKAYRUWPDUEZNFUFZUXCAUVJYRUXEXOINFYQEPBDUWHYQXA
-      UWLXPWTUXEUXCXOAUXDUXBNFUWPDXSXQVCXTAUVSUVJUUKUXCXOUWFINFEPDYSBUWHUWLYSXA
-      XRXFYATTYFYHYGYI $.
+      ( vw c1 cmul co wceq cfv wcel vk vl caddc wrex cdsr wbr cpr crsp cbru caz
+      cv c3 cc cz cn 3nn brucn ax-mp 1z zelaz mp2an eleqtrri eleqtrrid mpbid wa
+      ezspanpair csn simpr oveq1d ezsscn eqsstri ad2antrr sselid mullidd mulcld
+      simplrl simplrr adddird 3eqtr3d mul32d mulassd oveq12d eqtrd clidl ccnfld
+      crg cidom csubrg ezsubrg eqeltri subrgccidom a1i idomringd wss snssd eqid
+      cbs subrgccsscc cnfldsrngbas rspcl syl2anc cvv cmulr cnfldsrngmul ringcld
+      fvexi rspsnid lidlmcld wb eqcom rexbii dvdsr2 elrspsn cplusg cnfldsrngadd
+      syl 3bitr4d lidlacl syl22anc eqeltrd mpbird ex rexlimdvva mpd ) AOUAUKZBP
+      QZUBUKZCPQZUCQZRZUBFUDUAFUDZBDEUESZUFZAOBCUGEUHSZSZTYKAOFYOOULUISZUJSZFYP
+      UMTZOUNTOYQTULUOTYRUPULUQURUSOYPUTVAGVBLVCABCOEFUAUBGHIJVFVDAYJYMUAUBFFAY
+      EFTZYGFTZVEZVEZYJYMUUBYJVEZYMDBVGZYNSZTZUUCDYEDPQZBPQZYGCDPQZPQZUCQZUUEUU
+      CDYFDPQZYHDPQZUCQZUUKUUCODPQYIDPQDUUNUUCOYIDPUUBYJVHVIUUCDUUCFUMDFYQUMGVJ
+      VKZADFTUUAYJKVLZVMZVNUUCYFYHDUUCYEBUUCFUMYEUUOAYSYTYJVPZVMZUUCFUMBUUOABFT
+      ZUUAYJIVLVMZVOUUCYGCUUCFUMYGUUOAYSYTYJVQZVMZUUCFUMCUUOACFTUUAYJJVLVMZVOUU
+      QVRVSUUCUULUUHUUMUUJUCUUCYEBDUUSUVAUUQVTUUCYGCDUVCUVDUUQWAWBWCUUCEWFTZUUE
+      EWDSZTZUUHUUETUUJUUETUUKUUETAUVEUUAYJAEEWGTAEFHFYQWEWHSZGWIWJZWKWLWMZVLZA
+      UVGUUAYJAUVEUUDFWNUVGUVJABFIWOFEUVFUUDYNYNWPZFUMWNZFEWQSRFUVHTUVMUVIFWRUR
+      EFHWSURZUVFWPZWTXAVLZUUCFEPUVFUUEUUGBUVOUVNFXBTZPEXCSRFYPUJGXFZEFXBHXDURZ
+      UVKUVPUUCFEPYEDUVNUVSUVKUURUUPXEABUUETZUUAYJAUVEUUTUVTUVJIFEBYNUVNUVLXGXA
+      VLXHUUCFEPUVFUUEYGUUIUVOUVNUVSUVKUVPUVBAUUIUUETZUUAYJABUUIYLUFZUWAMANUKBP
+      QZUUIRZNFUDZUUIUWCRZNFUDZUWBUWAUWEUWGXIAUWDUWFNFUWCUUIXJXKWLAUUTUWBUWEXII
+      NFYLEPBUUIUVNYLWPZUVSXLXPAUVEUUTUWAUWGXIUVJINFEPUUIYNBUVNUVSUVLXMXAXQVDVL
+      XHUCEUVFUUEUUHUUJUVOUVQUCEXNSRUVREFXBHXOURXRXSXTAYMUUFXIUUAYJAUWCDRZNFUDZ
+      DUWCRZNFUDZYMUUFUWJUWLXIAUWIUWKNFUWCDXJXKWLAUUTYMUWJXIINFYLEPBDUVNUWHUVSX
+      LXPAUVEUUTUUFUWLXIUVJINFEPDYNBUVNUVSUVLXMXAXQVLYAYBYCYD $.
   $}
 
   ${
@@ -863001,19 +862920,17 @@ $)
        relation.  Proof prepared with AI assistance from OpenAI Codex.
        (Contributed by Beckett Kaplinski, 22-Nov-2026.) $)
     ezbezcancelcube $p |- ( ph -> A ( ||r ` R ) C ) $=
-      ( cmul co cc cfv wcel ax-mp a1i wss cbs wceq ccnfld csubrg c3 caz ezsubrg
-      cbru eqeltri subrgccsscc cnfldsrngbas cmulr fvex cnfldsrngmul subrgccidom
-      cvv cidom idomringd ringcld cexp cdsr wbr c2 c1 caddc 2p1e3 oveq2d eqcomd
-      ssid sseq2i biimpi ezsscn sstri sseldd cn0 1nn0 2nn0 expaddd eqtrd sqvald
-      exp1d oveq12d mulassd oveq1d mulcld breq2d mpbid ezbezcancel ) ABCDEFGHIJ
-      KLABCCDNOZEFGHIJAFENCDFPUAZFEUBQUCFUDUEQZRWKFUFUIQZUGQZWLGUHUJZFUKSEFHULS
-      ZFUQRNEUMQUCFWNUQGWMUGUNUJEFUQHUOSZAEEURRAEFHWOUPTUSZJKUTZLABCCWJNOZEFGHI
-      JAFENCWJWPWQWRJWSUTLABCUFVAOZDNOZEVBQZVCBCWTNOZXCVCMAXBXDBXCAXBCCCNOZDNOZ
-      NOZXDAXBCXENOZDNOXGAXAXHDNAXAXECNOZXHAXACVDVAOZCVEVAOZNOZXIAXACVDVEVFOZVA
-      OZXLAXNXAAXMUFCVAXMUFUCAVGTVHVIACVDVEAFPCWKAFWNPFFUAZFWNUAZFVJXOXPFWNFGVK
-      VLSVMVNTJVOZVEVPRAVQTVDVPRAVRTVSVTAXJXEXKCNACXQWAACXQWBWCVTAXHXIAXIXHACCC
-      XQXQXQWDVIVIVTWEACXEDXQACCXQXQWFAFPDWKAFWNPXOXPFVJXOXPFWNFGVKVLSVMVNTKVOZ
-      WDVTAXFWTCNACCDXQXQXRWDVHVTWGWHWIWIWI $.
+      ( cmul co cc cfv wcel c3 cexp wss cbs wceq ccnfld csubrg cbru caz ezsubrg
+      eqeltri subrgccsscc ax-mp cnfldsrngbas cvv cmulr fvexi cnfldsrngmul cidom
+      subrgccidom a1i idomringd ringcld c2 c1 caddc 2p1e3 oveq2d ezsscn eqsstri
+      cdsr sselid 1nn0 2nn0 expaddd eqtr3d sqvald oveq12d mulassd 3eqtrd oveq1d
+      cn0 exp1d mulcld breq2dd ezbezcancel ) ABCDEFGHIJKLABCCDNOZEFGHIJAFENCDFP
+      UAZFEUBQUCFUDUEQZRWFFSUFQZUGQZWGGUHUIZFUJUKEFHULUKZFUMRNEUNQUCFWHUGGUOEFU
+      MHUPUKZAEEUQRAEFHWJURUSUTZJKVAZLABCCWENOZEFGHIJAFENCWEWKWLWMJWNVALACSTOZD
+      NOZCWONOZBEVIQAWQCCCNOZNOZDNOCWSDNOZNOWRAWPWTDNAWPCVBTOZCVCTOZNOZWSCNOWTA
+      CVBVCVDOZTOWPXDAXESCTXESUCAVEUSVFACVBVCAFPCFWIPGVGVHZJVJZVCVTRAVKUSVBVTRA
+      VLUSVMVNAXBWSXCCNACXGVOACXGWAVPACCCXGXGXGVQVRVSACWSDXGACCXGXGWBAFPDXFKVJZ
+      VQAXAWOCNACCDXGXGXHVQVFVRMWCWDWDWD $.
   $}
 
   ${
@@ -863028,18 +862945,15 @@ $)
        preserves comaximality.  Proof prepared with AI assistance from OpenAI
        Codex.  (Contributed by Beckett Kaplinski, 22-Nov-2026.) $)
     ezcomaxdiv $p |- ( ph -> ( ( RSpan ` R ) ` { G , B } ) = S ) $=
-      ( cfv wcel wss eqid syl cvv cpr crsp clidl crg cidom c3 caz ccnfld csubrg
-      cbru ezsubrg eqeltri subrgccidom a1i idomringd prssd cbs wceq subrgccsscc
-      ax-mp cnfldsrngbas rspcl syl2anc lidlss eqcomd crglmod clmod rlmlmod cmul
-      cc co cmulr fvex cnfldsrngmul rspssid elexd prid1g sseldd lidlmcld prid2g
-      eqeltrrd rlmbas eqtri rspval lspss syl3anc lidlval eleqtrdi lspid sseqtrd
-      clss eqsstrd eqssd ) AGCUAZEUBOZOZFAWPEUCOZPZWPFQZAEUDPZWNFQZWRAEEUEPAEFI
-      FUFUJOZUGOZUHUIOZHUKULZUMUNUOZAGCFKJUPZFEWQWNWOWORFVJQZFEUQOZURFXDPXHXEFU
-      SUTEFIVAUTZWQRVBVCZFWPWQEXJWQRVDSZAFBCUAZWOOZWPAXNFNVEAXNWPWOOZWPAEVFOZVG
-      PZWSXMWPQXNXOQAWTXQXFEVHSZXLABCWPADGVIVKZBWPABXSMVEAFEVIWQWPDGWQRXJFTPVIE
-      VLOURFXCTHXBUGVMULEFTIVNUTXFXKLAWNWPGAWTXAWNWPQXFXGFEWNWOWORXJVOVCZAGTPGW
-      NPAGFKVPGCTVQSVRVSWAAWNWPCXTACTPCWNPACFJVPGCTVTSVRUPXMWPWOFXPFXIXPUQOXJEW
-      BWCEWDWEWFAXQWPXPWKOZPXOWPURXRAWPWQYAXKEWGWHYAWPWOXPYAREWDWIVCWJWLWM $.
+      ( cpr cfv wss wcel ax-mp cmul crsp eqid cc cbs wceq ccnfld csubrg c3 cbru
+      caz ezsubrg eqeltri subrgccsscc cidom subrgccidom a1i idomringd rspssbasd
+      cnfldsrngbas prssd clidl crglmod lidlval rspval crg clmod rlmlmod syl2anc
+      syl rspcl co cvv cmulr fvexi cnfldsrngmul rspssid prssad lidlmcld eqeltrd
+      prssbd lspprss eqsstrrd eqssd ) AGCOZEUAPZPZFAFEWDWEWEUBZFUCQZFEUDPUEFUFU
+      GPZRWHFUHUIPZUJPWIHUKULZFUMSEFIUSSZAEEUNRAEFIWKUOUPUQZAGCFKJUTZURAFBCOWEP
+      WFNAEVAPZWFWEEVBPZBCEVCEVDAEVERZWPVFRWMEVGVIAWQWDFQZWFWORWMWNFEWOWDWEWGWL
+      WOUBZVJVHZABDGTVKWFMAFETWOWFDGWSWLFVLRTEVMPUEFWJUJHVNEFVLIVOSWMWTLAGCWFFK
+      AWQWRWDWFQWMWNFEWDWEWGWLVPVHZVQVRVSAGCWFFJXAVTWAWBWC $.
   $}
 
   ${
@@ -863054,8 +862968,8 @@ $)
     ezcomaxquot.f $e |- ( ph -> F e. S ) $.
     ezcomaxquot.g $e |- ( ph -> G e. S ) $.
     ezcomaxquot.n $e |- ( ph -> G =/= 0 ) $.
-    ezcomaxquot.p $e |- ( ph -> ( ( RSpan ` R ) ` { A , B } ) = ( ( RSpan ` R )
-      ` { G } ) ) $.
+    ezcomaxquot.p $e |- ( ph -> ( ( RSpan ` R ) ` { A , B } )
+                              = ( ( RSpan ` R ) ` { G } ) ) $.
     ezcomaxquot.ag $e |- ( ph -> A = ( D x. G ) ) $.
     ezcomaxquot.bg $e |- ( ph -> B = ( F x. G ) ) $.
     $( After dividing a pair of Eisenstein integers by a nonzero generator of
@@ -863063,32 +862977,28 @@ $)
        assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
        22-Nov-2026.) $)
     ezcomaxquot $p |- ( ph -> ( ( RSpan ` R ) ` { D , F } ) = S ) $=
-      ( adantr vk vl vm vn cv cmul co caddc wceq wrex cpr crsp cfv wcel csn crg
-      cidom c3 cbru caz ccnfld csubrg ezsubrg eqeltri subrgccidom a1i idomringd
-      cc wss cbs subrgccsscc ax-mp cnfldsrngbas eqid rspsnid syl2anc ezspanpair
-      eleqtrrd mpbid wa c1 id oveq1d oveq12d eqeq2d oveq2d simprl simprr sseq2i
-      eqidd ssid biimpi ezsscn sstri sseldd mullidd simpr mulassd eqcomd mulcld
-      eqtrd adddird wtru 1cnd mptru addcld cc0 mulcan2d 2rspcedvdw mpbird clidl
-      wne wb prssd rspcl subrgcccrng1 lidl1el ex rexlimdvva mpd ) AHUAUEZBUFUGZ
-      UBUEZCUFUGZUHUGZUIZUBFUJUAFUJZDGUKZEULUMZUMZFUIZAHBCUKYIUMZUNYGAHHUOYIUMZ
-      YLAEUPUNZHFUNZHYMUNAEEUQUNAEFJFURUSUMUTUMZVAVBUMZIVCVDZVEVFVGZOFEHYIFVHVI
-      ZFEVJUMUIFYQUNYTYRFVKVLEFJVMVLZYIVNVOVPQVRABCHEFUAUBIJKLVQVSAYFYKUAUBFFAY
-      AFUNZYCFUNZVTZVTZYFYKUUEYFVTZWAYJUNZYKUUFUUGWAUCUEZDUFUGZUDUEZGUFUGZUHUGZ
-      UIZUDFUJUCFUJUUFUUMWAYADUFUGZUUKUHUGZUIWAUUNYCGUFUGZUHUGZUIZUCUDYAYCFFUUH
-      YAUIZUULUUOWAUUSUUIUUNUUKUUKUHUUSUUHYADUFUUSWBWCUUSUUKWJWDWEUUJYCUIZUUOUU
-      QWAUUTUUKUUPUUNUHUUTUUJYCGUFUUTWBWCWFWEUUEUUBYFAUUBUUCWGTZUUEUUCYFAUUBUUC
-      WHTZUUFWAHUFUGZUUQHUFUGZUIUURUUFUVCUUNHUFUGZUUPHUFUGZUHUGZUVDUUFUVCYADHUF
-      UGZUFUGZYCGHUFUGZUFUGZUHUGZUVGUUFUVCYEUVLUUFUVCHYEUUFHUUFFVHHYTUUFFYPVHFF
-      VIZFYPVIZFWKUVMUVNFYPFIWIWLVLWMWNZVFUUEYOYFAYOUUDOTTWOZWPUUEYFWQXAUUFYBUV
-      IYDUVKUHUUFBUVHYAUFUUEBUVHUIZYFAUVQUUDRTTWFUUFCUVJYCUFUUECUVJUIZYFAUVRUUD
-      STTWFWDXAUUFUVIUVEUVKUVFUHUUFUVEUVIUUFYADHUUFFVHYAYTUUFUVOVFUVAWOZUUFFVHD
-      YTUUFUVOVFUUEDFUNZYFAUVTUUDMTTWOZUVPWRWSUUFUVFUVKUUFYCGHUUFFVHYCYTUUFUVOV
-      FUVBWOZUUFFVHGYTUUFUVOVFUUEGFUNZYFAUWCUUDNTTWOZUVPWRWSWDXAUUFUVDUVGUUFUUN
-      UUPHUUFYADUVSUWAWTZUUFYCGUWBUWDWTZUVPXBWSXAUUFWAUUQHWAVHUNZUUFUWGXCXDXEVF
-      UUFUUNUUPUWEUWFXFUVPUUEHXGXLZYFAUWHUUDPTTXHVSXIUUFDGWAEFUCUDIJUUEUVTYFAUV
-      TUUDMTTUUEUWCYFAUWCUUDNTTVQXJUUFYNYJEXKUMZUNZUUGYKXMUUEYNYFAYNUUDYSTTUUEU
-      WJYFAUWJUUDAYNYHFVIUWJYSADGFMNXNFEUWIYHYIYIVNUUAUWIVNXOVPTTFEUWIWAYJUWIVN
-      UUAEFJYRXPXQVPVSXRXSXT $.
+      ( co vk vl vm vn cv cmul caddc wceq wrex cpr crsp cfv wcel csn cidom cbru
+      crg c3 caz ccnfld csubrg ezsubrg eqeltri subrgccidom a1i idomringd cc wss
+      subrgccsscc cnfldsrngbas mp2b eqid rspsnid syl2anc eleqtrrd ezspanpair wa
+      mpbid c1 oveq1 oveq1d eqeq2d oveq2d simplrl simplrr ezsscn eqsstri sselid
+      cbs 1cnd ad2antrr mulcld addcld cc0 mulassd eqcomd oveq12d mullidd 3eqtrd
+      wne simpr adddird mulcan2ad 2rspcedvdw mpbird clidl wb prssd subrgcccrng1
+      3eqtr4d rspcl lidl1el ex rexlimdvva mpd ) AHUAUEZBUFTZUBUEZCUFTZUGTZUHZUB
+      FUIUAFUIZDGUJZEUKULZULZFUHZAHBCUJYDULZUMYBAHHUNYDULZYGAEUQUMZHFUMZHYHUMAE
+      EUOUMAEFJFURUPULUSULZUTVAULZIVBVCZVDVEVFZOFEHYDFYLUMFVGVHFEWIULUHYMFVIEFJ
+      VJVKZYDVLZVMVNQVOABCHEFUAUBIJKLVPVRAYAYFUAUBFFAXPFUMZXRFUMZVQZVQZYAYFYTYA
+      VQZVSYEUMZYFUUAUUBVSUCUEZDUFTZUDUEZGUFTZUGTZUHZUDFUIUCFUIUUAUUHVSXPDUFTZU
+      UFUGTZUHVSUUIXRGUFTZUGTZUHUCUDXPXRFFUUCXPUHZUUGUUJVSUUMUUDUUIUUFUGUUCXPDU
+      FVTWAWBUUEXRUHZUUJUULVSUUNUUFUUKUUIUGUUEXRGUFVTWCWBAYQYRYAWDZAYQYRYAWEZUU
+      AVSUULHUUAWJUUAUUIUUKUUAXPDUUAFVGXPFYKVGIWFWGZUUOWHZUUAFVGDUUQADFUMYSYAMW
+      KZWHZWLZUUAXRGUUAFVGXRUUQUUPWHZUUAFVGGUUQAGFUMYSYANWKZWHZWLZWMUUAFVGHUUQA
+      YJYSYAOWKWHZAHWNWTYSYAPWKUUAXPDHUFTZUFTZXRGHUFTZUFTZUGTZUUIHUFTZUUKHUFTZU
+      GTVSHUFTZUULHUFTUUAUVHUVLUVJUVMUGUUAUVLUVHUUAXPDHUURUUTUVFWOWPUUAUVMUVJUU
+      AXRGHUVBUVDUVFWOWPWQUUAUVNHXTUVKUUAHUVFWRYTYAXAUUAXQUVHXSUVJUGUUABUVGXPUF
+      ABUVGUHYSYARWKWCUUACUVIXRUFACUVIUHYSYASWKWCWQWSUUAUUIUUKHUVAUVEUVFXBXJXCX
+      DUUADGVSEFUCUDIJUUSUVCVPXEUUAYIYEEXFULZUMZUUBYFXGAYIYSYAYNWKAUVPYSYAAYIYC
+      FVHUVPYNADGFMNXHFEUVOYCYDYPYOUVOVLZXKVNWKFEUVOVSYEUVQYOEFJYMXIXLVNVRXMXNX
+      O $.
   $}
 
   ${
@@ -863102,37 +863012,30 @@ $)
        comaximality.  Proof prepared with AI assistance from OpenAI Codex.
        (Contributed by Beckett Kaplinski, 22-Nov-2026.) $)
     ezcomaxsq $p |- ( ph -> ( ( RSpan ` R ) ` { ( A ^ 2 ) , B } ) = S ) $=
-      ( c1 cmul co c2 cfv wcel cc a1i adantr eqid vk vl cv caddc wceq wrex cexp
-      cpr crsp c3 cbru caz cz cn brucn ax-mp 1z zelaz mp2an eleqtrri ezspanpair
-      3nn eleqtrrd mpbid wa 2z 1exp eqcomd simpr oveq1d eqtrd wss sseq2i biimpi
-      ssid ezsscn sstri cbs ccnfld ezsubrg eqeltri subrgccsscc cnfldsrngbas cvv
-      csubrg cmulr fvex cnfldsrngmul cidom subrgccidom idomringd simprl ringcld
-      crg sseldd simprr binom2d clidl eqeltrrd prssd rspcl syl2anc jca cn0 2nn0
-      sqvald mulexpd rspssid prid1g lidlmcld prid2g cplusg cnfldsrngadd lidlacl
-      elexd syl wb subrgcccrng1 lidl1el ex rexlimdvva mpd ) AKUAUCZBLMZUBUCZCLM
-      ZUDMZUEZUBEUFUAEUFZBNUGMZCUHZDUIOZOZEUEZAKBCUHYLOZPYIAKEYOKEPAKUJUKOZULOZ
-      EYPQPZKUMPKYQPUJUNPZYRVBUJUOUPUQKYPURUSFUTRJVCABCKDEUAUBFGHIVAVDAYHYNUAUB
-      EEAYCEPZYEEPZVEZVEZYHYNUUCYHVEZKYMPZYNUUDYDNUGMZNYDYFLMZLMZUDMZYFNUGMZUDM
-      ZKYMUUDKUUKUUDKYGNUGMZUUKUUDKKNUGMZUULUUDUUMKUUMKUEZUUDNUMPZUUNVFNVGUPRVH
-      UUDKYGNUGUUCYHVIVJVKUUDYDYFUUDEQYDEQVLZUUDEYQQEEVLZEYQVLZEVOUUQUUREYQEFVM
-      VNUPVPVQZRUUDEDLYCBUUPEDVROUEEVSWEOZPUUPEYQUUTFVTWAZEWBUPDEGWCUPZEWDPZLDW
-      FOUEEYQWDFYPULWGWAZDEWDGWHUPZUUCDWNPZYHAUVFUUBADDWIPADEGUVAWJRWKZSSZUUCYT
-      YHAYTUUAWLSZUUCBEPZYHAUVJUUBHSSWMZWOUUDEQYFUUPUUDUUSRUUDEDLYECUVBUVEUVHUU
-      CUUAYHAYTUUAWPSZUUCCEPZYHAUVMUUBISSWMZWOWQVKVHUUDUVFYMDWROZPZVEZUUIYMPZUU
-      JYMPZVEUUKYMPUUDUVFUVPUVHUUCUVPYHAUVPUUBAUVFYKEVLZUVPUVGAYJCEABBLMZYJEAYJ
-      UWAABAEQBUUPAUUSRHWOXFVHAEDLBBUVBUVEUVGHHWMWSZIWTZEDUVOYKYLYLTUVBUVOTXAXB
-      SSZXCUUDUVRUVSUUDUVQUUFYMPZUUHYMPZVEUVRUUDUVFUVPUVHUWDXCUUDUWEUWFUUDYCNUG
-      MZYJLMZUUFYMUUDUUFUWHUUDYCBNUUDEQYCUUPUUDUUSRUVIWOZUUDEQBUUPUUDUUSRUUCUVJ
-      YHAUVJUUBHSSWONXDPUUDXERXGVHUUDEDLUVOYMUWGYJUVOTUVBUVEUVHUWDUUDYCYCLMZUWG
-      EUUDUWGUWJUUDYCUWIXFVHUUDEDLYCYCUVBUVEUVHUVIUVIWMWSUUCYJYMPZYHAUWKUUBAYKY
-      MYJAUVFUVTYKYMVLZUVGUWCEDYKYLYLTUVBXHXBAYJWDPYJYKPAYJEUWBXOYJCWDXIXPWOSSX
-      JWSUUDEDLUVOYMNUUGUVOTUVBUVEUVHUWDNEPUUDNYQEYRUUONYQPYSYRVBUJUOUPVFNYPURU
-      SFUTRUUDEDLUVOYMYDYFUVOTUVBUVEUVHUWDUVKUUDEDLUVOYMYECUVOTUVBUVEUVHUWDUVLU
-      UCCYMPZYHAUWMUUBAYKYMCAUVFUVTUWLUVGUWCEDYKYLYLTUVBXHXBACWDPCYKPACEIXOYJCW
-      DXKXPWOSSXJZXJXJXCUDDUVOYMUUFUUHUVOTUVCUDDXLOUEUVDDEWDGXMUPZXNXBUUDYFYFLM
-      ZUUJYMUUDUUJUWPUUDYFUUDEQYFUUPUUDUUSRUVNWOXFVHUUDEDLUVOYMYFYFUVOTUVBUVEUV
-      HUWDUVNUWNXJWSXCUDDUVOYMUUIUUJUVOTUWOXNXBWSUUDUVFUVPUUEYNXQUVHUWDEDUVOKYM
-      UVOTUVBDEGUVAXRXSXBVDXTYAYB $.
+      ( c1 cmul co caddc c2 cexp cfv wcel cc ad2antrr vk vl cv wceq wrex cpr c3
+      crsp cbru caz cz cn brucn ax-mp zelaz mp2an eleqtrri eleqtrrid ezspanpair
+      3nn 1z mpbid wa sq1 simpr oveq1d eqtr3id ezsscn eqsstri ccnfld csubrg wss
+      cbs ezsubrg eqeltri subrgccsscc cnfldsrngbas cvv cmulr fvexi cnfldsrngmul
+      mp2b crg subrgccidom a1i idomringd simplrl ringcld sselid simplrr binom2d
+      cidom eqtrd clidl sqvald eqeltrd prssd eqid syl2anc sqmuld rspssid prssad
+      rspcl lidlmcld 2z prssbd cplusg cnfldsrngadd lidlacl subrgcccrng1 lidl1el
+      syl22anc wb ex rexlimdvva mpd ) AKUAUCZBLMZUBUCZCLMZNMZUDZUBEUEUAEUEZBOPM
+      ZCUFZDUHQZQZEUDZAKBCUFYFQZRYCAKEYIKUGUIQZUJQZEYJSRZKUKRKYKRUGULRYLUTUGUMU
+      NZVAKYJUOUPFUQJURABCKDEUAUBFGHIUSVBAYBYHUAUBEEAXQERZXSERZVCZVCZYBYHYQYBVC
+      ZKYGRZYHYRKXROPMZOXRXTLMZLMZNMZXTOPMZNMZYGYRKYAOPMZUUEYRKKOPMUUFVDYRKYAOP
+      YQYBVEVFVGYRXRXTYRESXREYKSFVHVIZYREDLXQBEVJVKQZRESVLEDVMQUDEYKUUHFVNVOZEV
+      PDEGVQWBZEVRRZLDVSQUDEYJUJFVTZDEVRGWAUNZADWCRZYPYBADDWLRADEGUUIWDWEWFZTZA
+      YNYOYBWGZABERYPYBHTZWHZWIYRESXTUUGYREDLXSCUUJUUMUUPAYNYOYBWJZACERYPYBITWH
+      ZWIZWKWMYRUUNYGDWNQZRZUUCYGRZUUDYGRUUEYGRUUPAUVDYPYBAUUNYEEVLZUVDUUOAYDCE
+      AYDBBLMEABAESBUUGHWIWOAEDLBBUUJUUMUUOHHWHWPZIWQZEDUVCYEYFYFWRZUUJUVCWRZXC
+      WSTZYRUUNUVDYTYGRUUBYGRUVEUUPUVKYRYTXQOPMZYDLMYGYRXQBYRESXQUUGUUQWIZYRESB
+      UUGUURWIWTYREDLUVCYGUVLYDUVJUUJUUMUUPUVKYRUVLXQXQLMEYRXQUVMWOYREDLXQXQUUJ
+      UUMUUPUUQUUQWHWPAYDYGRYPYBAYDCYGEUVGAUUNUVFYEYGVLUUOUVHEDYEYFUVIUUJXAWSZX
+      BTXDWPYREDLUVCYGOUUAUVJUUJUUMUUPUVKOERYROYKEYLOUKROYKRYMXEOYJUOUPFUQWEYRE
+      DLUVCYGXRXTUVJUUJUUMUUPUVKUUSYREDLUVCYGXSCUVJUUJUUMUUPUVKUUTACYGRYPYBAYDC
+      YGEIUVNXFTXDZXDXDNDUVCYGYTUUBUVJUUKNDXGQUDUULDEVRGXHUNZXIXLYRUUDXTXTLMYGY
+      RXTUVBWOYREDLUVCYGXTXTUVJUUJUUMUUPUVKUVAUVOXDWPNDUVCYGUUCUUDUVJUVPXIXLWPY
+      RUUNUVDYSYHXMUUPUVKEDUVCKYGUVJUUJDEGUUIXJXKWSVBXNXOXP $.
   $}
 
   ${
@@ -863156,62 +863059,54 @@ $)
        first factor as a cube times a norm-one unit.  Proof prepared with AI
        assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
        22-Nov-2026.) $)
-    ezcubefactorlem $p |- ( ph -> E. y e. S ( ( ( abs ` y ) ^ 2 ) = 1 /\ A = (
-      y x. ( G ^ 3 ) ) ) ) $=
-      ( vu vq vv vj cv c2 cexp co cmul wceq cui cfv wrex cabs c1 c3 wa cdsr wbr
-      cc wss cbru caz sseq2i biimpi ax-mp ezsscn sstri a1i sseldd sqvald eqcomd
-      ssid cbs ccnfld csubrg ezsubrg eqeltri subrgccsscc cnfldsrngbas cvv cmulr
-      wcel cnfldsrngmul subrgccidom idomringd ringcld eqeltrrd ezcomaxsq oveq1d
-      fvex cidom id eqeq1d caddc 2p1e3 oveq2d cn0 1nn0 2nn0 expaddd eqtrd exp1d
-      mulassd mulcomd 3nn0 mulexpd mulcld mulcan2d rspcedvdw wb eqid dvdsr2 syl
-      mpbid mpbird ezbezcancel ezbezcancelcube adantr jca simprr simprl mullidd
-      simpr 1cnd cc0 wne cz 2z expne0d ccrg idomcringd subrgcccrng1 crngunit ex
-      rexlimdva mpd fveq2d eqeq2d anbi12d eznormunit simpld simprd ) AUCUGZJUHU
-      IUJZUKUJZFULZUCGUMUNZUOZBUGZUPUNZUHUIUJZUQULZCUULJURUIUJZUKUJZULZUSZBHUOZ
-      AUDUGZUUGUKUJZFULZUDHUOZUUKAUUGFGUTUNZVAZUVDAUUGDFGHKLAJJUKUJZUUGHAUUGUVG
-      AJAHVBJHVBVCZAHURVDUNZVEUNZVBHHVCZHUVJVCZHVOUVKUVLHUVJHKVFVGVHVIVJZVKPVLZ
-      VMVNAHGUKJJUVHHGVPUNULHVQVRUNZWEUVHHUVJUVOKVSVTZHWAVHGHLWBVHZHWCWEUKGWDUN
-      ULHUVJWCKUVIVEWMVTGHWCLWFVHZAGGWNWEZAGHLUVPWGZVKWHZPPWIWJZMNAJDGHKLPMUAWK
-      AUUGDFUKUJZUVEVAZUEUGZUUGUKUJZUWCULZUEHUOZAUWGIURUIUJZUUGUKUJZUWCULUEUWIH
-      UWEUWIULZUWFUWJUWCUWKUWEUWIUUGUKUWKWOWLWPAIUHUIUJZIUKUJZUWIHAUWIUWMAUWIUW
-      LIUQUIUJZUKUJZUWMAUWIIUHUQWQUJZUIUJZUWOAUWQUWIAUWPURIUIUWPURULZAWRVKWSVNA
-      IUHUQAHVBIUVHAUVMVKOVLZUQWTWEZAXAVKUHWTWEZAXBVKXCXDAUWNIUWLUKAIUWSXEWSXDV
-      NAHGUKUWLIUVQUVRUWAAIIUKUJZUWLHAUWLUXBAIUWSVMVNAHGUKIIUVQUVRUWAOOWIWJOWIW
-      JZAUWJFDUKUJZUWCAUXDUWJAUXDJUKUJZUWJJUKUJZULUXDUWJULAUXEEURUIUJZUXFAUXECD
-      UKUJZUXGAUXHUXEAUXHFDJUKUJZUKUJZUXEAUXHFJDUKUJZUKUJZUXJAUXHFJUKUJZDUKUJUX
-      LACUXMDUKSWLAFJDAHVBFUVHAUVMVKNVLZUVNAHVBDUVHAUVMVKMVLZXFXDAUXKUXIFUKAJDU
-      VNUXOXGWSXDAUXEUXJAFDJUXNUXOUVNXFVNXDVNRXDAUXGUWIUUGJUKUJZUKUJZUXFAUXGUWI
-      UUPUKUJZUXQAUXGIJUKUJZURUIUJUXRAEUXSURUITWLAIJURUWSUVNURWTWEAXHVKXIXDAUUP
-      UXPUWIUKAUUPUUGJUQUIUJZUKUJZUXPAUUPJUWPUIUJZUYAAUYBUUPAUWPURJUIUWRAWRVKWS
-      VNAJUHUQUVNUWTAXAVKUXAAXBVKXCXDAUXTJUUGUKAJUVNXEWSXDZWSXDAUXFUXQAUWIUUGJA
-      HVBUWIUVHAUVMVKUXCVLZAHVBUUGUVHAUVMVKUWBVLZUVNXFVNXDXDAUXDUWJJAFDUXNUXOXJ
-      AUWIUUGUYDUYEXJUVNQXKXQZVNAFDUXNUXOXGXDXLAUUGHWEZUWDUWHXMUWBUEHUVEGUKUUGU
-      WCUVQUVEXNUVRXOXPXRXSAUYGUVFUVDXMUWBUDHUVEGUKUUGFUVQUVEXNUVRXOXPXQAUVCUUK
-      UDHAUVAHWEZUSZUVCUUKUYIUVCUSZUFUGZFUKUJZUUGULZUFHUOZUUKUYIUYNUVCAUYNUYHAF
-      UUGUVEVAZUYNAFIUUGGHKLNOUWBUBAFUWJUVEVAZUWEFUKUJZUWJULZUEHUOZAUYRUWCUWJUL
-      UEDHUWEDULZUYQUWCUWJUYTUWEDFUKUYTWOWLWPMAUWCUXDUWJADFUXOUXNXGUYFXDXLAFHWE
-      ZUYPUYSXMNUEHUVEGUKFUWJUVQUVEXNUVRXOXPXRXTAVUAUYOUYNXMNUFHUVEGUKFUUGUVQUV
-      EXNUVRXOXPXQYAYAUYJUYMUUKUFHUYJUYKHWEZUSZUYMUUKVUCUYMUSZAUYHVUBUSZUSZUVCU
-      YMUSZUSZUUKVUDVUFVUGVUDAVUEVUCAUYMUYJAVUBUYIAUVCAAUYHAWOYAYAYAYAVUDUYHVUB
-      VUCUYHUYMUYJUYHVUBUYIUYHUVCAUYHYFYAYAYAVUCVUBUYMUYJVUBYFYAYBYBVUDUVCUYMVU
-      CUVCUYMUYJUVCVUBUYIUVCYFYAYAVUCUYMYFYBYBVUHUUIUVCUCUVAUUJUUFUVAULZUUHUVBF
-      VUIUUFUVAUUGUKVUIWOWLWPVUHUVAUUJWEZUVAUQUVEVAZVUHVUKUWEUVAUKUJZUQULZUEHUO
-      ZVUHVUMUYKUVAUKUJZUQULZUEUYKHUWEUYKULZVULVUOUQVUQUWEUYKUVAUKVUQWOWLWPVUFV
-      UBVUGAUYHVUBYCYAZVUHVUOUUGUKUJZUQUUGUKUJZULVUPVUHVUSUUGVUTVUHVUSUYLUUGVUH
-      VUSUYKUVBUKUJUYLVUHUYKUVAUUGVUHHVBUYKUVHVUHUVMVKVURVLZVUHHVBUVAUVHVUHUVMV
-      KVUFUYHVUGAUYHVUBYDYAZVLZVUFUUGVBWEZVUGAVVDVUEUYEYAYAZXFVUHUVBFUYKUKVUFUV
-      CUYMYDZWSXDVUFUVCUYMYCXDVUHVUTUUGVUHUUGVVEYEVNXDVUHVUOUQUUGVUHUYKUVAVVAVV
-      CXJVUHYGVVEVUFUUGYHYIZVUGAVVGVUEAJUHUVNQUHYJWEAYKVKYLYAYAXKXQXLVUHUYHVUKV
-      UNXMVVBUEHUVEGUKUVAUQUVQUVEXNUVRXOXPXRVUHGYMWEZVUJVUKXMVUFVVHVUGAVVHVUEAG
-      UVSAUVTVKYNYAYAUVEGUUJUQUVAUUJXNGHLUVPYOUVEXNYPXPXRVVFXLXPYQYRYSYQYRYSAUU
-      IUUTUCUUJAUUFUUJWEZUSZUUIUUTVVJUUIUSZUUSUUFUPUNZUHUIUJZUQULZCUUFUUPUKUJZU
-      LZUSBUUFHUULUUFULZUUOVVNUURVVPVVQUUNVVMUQVVQUUMVVLUHUIVVQUULUUFUPVVQWOZYT
-      WLWPVVQUUQVVOCVVQUULUUFUUPUKVVRWLUUAUUBVVKUUFHWEZVVNVVKVVIVVSVVNUSZVVJVVI
-      UUIAVVIYFYAVVIVVTXMVVKUUFGHKLUUCVKXQZUUDZVVKVVNVVPVVKVVSVVNVWAUUEVVKCUUFU
-      XPUKUJZVVOVVKCUUHJUKUJZVWCVVKCUXMVWDVVJCUXMULZUUIAVWEVVISYAYAVVKFUUHJUKVV
-      KUUHFVVJUUIYFVNWLXDVVKUUFUUGJVVKHVBUUFUVHVVKUVMVKVWBVLVVJVVDUUIAVVDVVIUYE
-      YAYAVVJJVBWEZUUIAVWFVVIUVNYAYAXFXDVVKUXPUUPUUFUKVVKUUPUXPVVJUUPUXPULZUUIA
-      VWGVVIUYCYAYAVNWSXDYBXLYQYRYS $.
+    ezcubefactorlem $p |- ( ph -> E. y e. S ( ( ( abs ` y ) ^ 2 ) = 1
+                                              /\ A = ( y x. ( G ^ 3 ) ) ) ) $=
+      ( vu vq vv vj cv c2 cexp co cmul wceq cabs cfv c1 c3 wa wrex cui cdsr wbr
+      cc caz ezsscn eqsstri sselid sqvald ccnfld csubrg wss cbs ezsubrg eqeltri
+      cbru wcel subrgccsscc cnfldsrngbas mp2b cvv cmulr fvexi ax-mp subrgccidom
+      cnfldsrngmul cidom idomringd ringcld eqeltrd ezcomaxsq oveq1 eqeq1d caddc
+      a1i 1nn0 2nn0 expaddd 2p1e3 oveq2d exp1d 3eqtr3d mulcld sqcld oveq1d 3nn0
+      mulexpd 3eqtrd mulcomd mulassd eqtrd 3eqtr4rd 3eqtr4d mulcan2ad rspcedvdw
+      cn0 eqtr3d wb eqid dvdsr2 syl mpbird ezbezcancel ezbezcancelcube ad2antrr
+      mpbid simp-4l simp-4r simplr jca simpllr simpr simprr adantr 1cnd cc0 wne
+      simprl cz 2z rexlimddv2 eqcomd expne0d mullidd ccrg subrgcccrng1 crngunit
+      idomcringd syl22anc fveq2 eqeq2d anbi12d eznormunit sylib simpld simprd )
+      AUCUGZJUHUIUJZUKUJZFULZBUGZUMUNZUHUIUJZUOULZCUUSJUPUIUJZUKUJZULZUQZBHURUC
+      GUSUNZAUDUGZUUPUKUJZFULZUURUCUVGURZUDHAUUPFGUTUNZVAZUVJUDHURZAUUPDFGHKLAU
+      UPJJUKUJHAJAHVBJHUPVNUNZVCUNZVBKVDVEZPVFZVGAHGUKJJHVHVIUNZVOHVBVJHGVKUNUL
+      HUVPUVSKVLVMZHVPGHLVQVRZHVSVOUKGVTUNULHUVOVCKWAGHVSLWDWBZAGGWEVOAGHLUVTWC
+      WMZWFZPPWGWHZMNAJDGHKLPMUAWIAUUPDFUKUJZUVLVAZUEUGZUUPUKUJZUWFULZUEHURZAUW
+      JIUPUIUJZUUPUKUJZUWFULUEUWLHUWHUWLULUWIUWMUWFUWHUWLUUPUKWJWKAUWLIUHUIUJZI
+      UKUJZHAIUHUOWLUJZUIUJUWNIUOUIUJZUKUJUWLUWOAIUHUOAHVBIUVQOVFZUOXNVOAWNWMZU
+      HXNVOAWOWMZWPAUWPUPIUIUWPUPULAWQWMZWRAUWQIUWNUKAIUWRWSWRWTAHGUKUWNIUWAUWB
+      UWDAUWNIIUKUJHAIUWRVGAHGUKIIUWAUWBUWDOOWGWHOWGWHZAFDUKUJZUWMUWFAUXCUWMJAF
+      DAHVBFUVQNVFZAHVBDUVQMVFZXAAUWLUUPAHVBUWLUVQUXBVFZAJUVRXBZXAUVRQAEUPUIUJZ
+      UWLUUPJUKUJZUKUJZUXCJUKUJZUWMJUKUJAUXHIJUKUJZUPUIUJUWLUVCUKUJUXJAEUXLUPUI
+      TXCAIJUPUWRUVRUPXNVOAXDWMXEAUVCUXIUWLUKAJUWPUIUJUUPJUOUIUJZUKUJUVCUXIAJUH
+      UOUVRUWSUWTWPAUWPUPJUIUXAWRAUXMJUUPUKAJUVRWSWRWTZWRXFAUXKCDUKUJZUXHAFJDUK
+      UJZUKUJZFDJUKUJZUKUJUXOUXKAUXPUXRFUKAJDUVRUXEXGWRAUXOFJUKUJZDUKUJUXQACUXS
+      DUKSXCAFJDUXDUVRUXEXHXIAFDJUXDUXEUVRXHXJRXIAUWLUUPJUXFUXGUVRXHXKXLZAFDUXD
+      UXEXGXOXMAUUPHVOZUWGUWKXPUWEUEHUVLGUKUUPUWFUWAUVLXQZUWBXRXSXTYAAUYAUVMUVN
+      XPUWEUDHUVLGUKUUPFUWAUYBUWBXRXSYDAUVHHVOZUQZUVJUQZUFUGZFUKUJZUUPULZUVKUFH
+      AUYHUFHURZUYCUVJAFUUPUVLVAZUYIAFIUUPGHKLNOUWEUBAFUWMUVLVAZUWHFUKUJZUWMULZ
+      UEHURZAUYMUWFUWMULUEDHUWHDULUYLUWFUWMUWHDFUKWJWKMAUWFUXCUWMADFUXEUXDXGUXT
+      XIXMAFHVOZUYKUYNXPNUEHUVLGUKFUWMUWAUYBUWBXRXSXTYBAUYOUYJUYIXPNUFHUVLGUKFU
+      UPUWAUYBUWBXRXSYDYCUYEUYFHVOZUQZUYHUQZAUYCUYPUQZUVJUYHUVKAUYCUVJUYPUYHYEU
+      YRUYCUYPAUYCUVJUYPUYHYFUYEUYPUYHYGYHUYDUVJUYPUYHYIUYQUYHYJAUYSUQZUVJUYHUQ
+      ZUQZUURUVJUCUVHUVGUUOUVHULUUQUVIFUUOUVHUUPUKWJWKVUBUVHUVGVOZUVHUOUVLVAZVU
+      BVUDUWHUVHUKUJZUOULZUEHURZVUBVUFUYFUVHUKUJZUOULUEUYFHUWHUYFULVUEVUHUOUWHU
+      YFUVHUKWJWKUYTUYPVUAAUYCUYPYKYLZVUBVUHUOUUPVUBUYFUVHVUBHVBUYFUVQVUIVFZVUB
+      HVBUVHUVQUYTUYCVUAAUYCUYPYPYLZVFZXAVUBYMAUUPVBVOZUYSVUAUXGYCZAUUPYNYOUYSV
+      UAAJUHUVRQUHYQVOAYRWMUUAYCVUBUYGUUPVUHUUPUKUJZUOUUPUKUJUYTUVJUYHYKVUBVUOU
+      YFUVIUKUJUYGVUBUYFUVHUUPVUJVULVUNXHVUBUVIFUYFUKUYTUVJUYHYPZWRXIVUBUUPVUNU
+      UBXKXLXMVUBUYCVUDVUGXPVUKUEHUVLGUKUVHUOUWAUYBUWBXRXSXTVUBGUUCVOZVUCVUDXPA
+      VUQUYSVUAAGUWCUUFYCUVLGUVGUOUVHUVGXQGHLUVTUUDUYBUUEXSXTVUPXMUUGYSYSAUUOUV
+      GVOZUQZUURUQZUVFUUOUMUNZUHUIUJZUOULZCUUOUVCUKUJZULZUQBUUOHUUSUUOULZUVBVVC
+      UVEVVEVVFUVAVVBUOVVFUUTVVAUHUIUUSUUOUMUUHXCWKVVFUVDVVDCUUSUUOUVCUKWJUUIUU
+      JVUTUUOHVOZVVCVUTVURVVGVVCUQAVURUURYGUUOGHKLUUKUULZUUMZVUTVVCVVEVUTVVGVVC
+      VVHUUNVUTCUUQJUKUJZUUOUXIUKUJVVDVUTCUXSVVJACUXSULVURUURSYCVUTFUUQJUKVUTUU
+      QFVUSUURYJYTXCXIVUTUUOUUPJVUTHVBUUOUVQVVIVFAVUMVURUURUXGYCAJVBVOVURUURUVR
+      YCXHVUTUXIUVCUUOUKVUTUVCUXIAUVCUXIULVURUURUXNYCYTWRXFYHXMYS $.
   $}
 
   ${
@@ -863235,35 +863130,27 @@ $)
        with AI assistance from OpenAI Codex.  (Contributed by Beckett
        Kaplinski, 22-Nov-2026.) $)
     ezcubefactornz $p |- ( ph -> E. x e. S E. y e. S ( ( ( abs ` y ) ^ 2 ) = 1
-      /\ A = ( y x. ( x ^ 3 ) ) ) ) $=
-      ( cfv wceq wcel adantr vg vd vf cv cc0 wne cpr crsp csn wa wrex cabs cexp
-      c2 co c1 c3 cmul ezpairgen crg wss cbru caz ccnfld csubrg ezsubrg eqeltri
-      cidom subrgccidom a1i idomringd prssd eqid subrgccsscc ax-mp cnfldsrngbas
-      cc cbs rspssid syl2anc cvv elexd prid1g sseldd simprr eleqtrd simpr cmulr
-      syl wb fvex cnfldsrngmul elrspsn mpbid prid2g oveq1d oveq2d eqeq2d anbi2d
-      rexbidv simprl ezcomaxdiv ezcomaxquot ezcubefactorlem rspcedvdw rexlimdva
-      id ex mpd ) AUAUDZUEUFZDFUGZGUHQZQZXJUIXMQZRZUJZUAHUKCUDZULQUNUMUOUPRZDXR
-      BUDZUQUMUOZURUOZRZUJZCHUKZBHUKZADFGHUAIJKMNUSAXQYFUAHAXJHSZUJZXQYFYHXQUJZ
-      DUBUDZXJURUORZUBHUKZYFYIDXOSZYLYIDXNXOYHDXNSZXQAYNYGAXLXNDAGUTSZXLHVAXLXN
-      VAAGGVHSAGHJHUQVBQZVCQZVDVEQZIVFVGZVIVJVKZADFHKMVLHGXLXMXMVMHVQVAZHGVRQRH
-      YRSUUAYSHVNVOGHJVPVOZVSVTZADWASDXLSADHKWBDFWAWCWIWDTTYHXKXPWEZWFYIYOYGYMY
-      LWJYHYOXQAYOYGYTTTYHYGXQAYGWGTZUBHGURDXMXJUUBHWASURGWHQRHYQWAIYPVCWKVGGHW
-      AJWLVOZXMVMWMVTWNYIYKYFUBHYIYJHSZUJZYKYFUUHYKUJZFUCUDZXJURUORZUCHUKZYFUUH
-      UULYKYIUULUUGYIFXOSZUULYIFXNXOYHFXNSZXQAUUNYGAXLXNFUUCAFWASFXLSAFHMWBDFWA
-      WOWIWDTTUUDWFYIYOYGUUMUULWJYHYOXQAYOYGYTTTUUEUCHGURFXMXJUUBUUFXMVMWMVTWNT
-      TUUIUUKYFUCHUUIUUJHSZUJZUUKYFUUPUUKUJZYEXSDXRXJUQUMUOZURUOZRZUJZCHUKBXJHX
-      TXJRZYDUVACHUVBYCUUTXSUVBYBUUSDUVBYAUURXRURUVBXTXJUQUMUVBXGWPWQWRWSWTUUPY
-      GUUKUUIYGUUOUUHYGYKYIYGUUGUUETTTTUUQCDEFYJGHUUJXJIJUUPEHSZUUKUUIUVCUUOUUH
-      UVCYKYIUVCUUGYHUVCXQAUVCYGLTTTTTTUUPUUGUUKUUIUUGUUOUUHUUGYKYIUUGWGTTTZUUP
-      UUOUUKUUIUUOWGTZUUPYGUUKUUIYGUUOUUHYGYKYIYGUUGUUETTTTUUPXKUUKUUIXKUUOUUHX
-      KYKYIXKUUGYHXKXPXAZTTTTUUPDEURUOFUQUMUORZUUKUUIUVGUUOUUHUVGYKYIUVGUUGYHUV
-      GXQAUVGYGOTTTTTTUUPYKUUKUUIYKUUOUUHYKWGTTZUUPUUKWGZUUQDEYJGHXJIJUUPUVCUUK
-      UUIUVCUUOUUHUVCYKYIUVCUUGYHUVCXQAUVCYGLTTTTTTUUPYGUUKUUIYGUUOUUHYGYKYIYGU
-      UGUUETTTTUVDUVHUUPDEUGXMQHRZUUKUUIUVJUUOUUHUVJYKYIUVJUUGYHUVJXQAUVJYGPTTT
-      TTTXBUUQDFYJGHUUJXJIJUUPDHSZUUKUUIUVKUUOUUHUVKYKYIUVKUUGYHUVKXQAUVKYGKTTT
-      TTTUUPFHSZUUKUUIUVLUUOUUHUVLYKYIUVLUUGYHUVLXQAUVLYGMTTTTTTUVDUVEUUPYGUUKU
-      UIYGUUOUUHYGYKYIYGUUGUUETTTTUUPXKUUKUUIXKUUOUUHXKYKYIXKUUGUVFTTTTUUPXPUUK
-      UUIXPUUOUUHXPYKYIXPUUGUUDTTTTUVHUVIXCXDXEXHXFXIXHXFXIXHXFXI $.
+                                 /\ A = ( y x. ( x ^ 3 ) ) ) ) $=
+      ( cfv wceq wa wcel vg vd vf cv cc0 wne cpr crsp csn cabs c2 cexp co c1 c3
+      oveq1 oveq2d eqeq2d anbi2d rexbidv simplr ad4antr ad6antr ad2antrr simprl
+      cmul wrex ezcomaxdiv simprr ezcomaxquot ezcubefactorlem rspcedvdw crg wss
+      simpr cidom caz ccnfld csubrg ezsubrg eqeltri subrgccidom idomringd prssd
+      cbru a1i eqid cc cbs subrgccsscc cnfldsrngbas mp2b rspssid syl2anc prssbd
+      eleqtrd wb cmulr fvexi cnfldsrngmul ax-mp elrspsn mpbid r19.29a ezpairgen
+      cvv prssad ) AUAUDZUEUFZDFUGZGUHQZQZXHUIXKQZRZSZCUDZUJQUKULUMUNRZDXPBUDZU
+      OULUMZVFUMZRZSZCHVGZBHVGZUAHAXHHTZSZXOSZDUBUDZXHVFUMRZYDUBHYGYHHTZSZYISZF
+      UCUDZXHVFUMRZYDUCHYLYMHTZSZYNSZYCXQDXPXHUOULUMZVFUMZRZSZCHVGBXHHXRXHRZYBU
+      UACHUUBYAYTXQUUBXTYSDUUBXSYRXPVFXRXHUOULUPUQURUSUTYGYEYJYIYOYNAYEXOVAZVBZ
+      YQCDEFYHGHYMXHIJAEHTYEXOYJYIYOYNLVCZYLYJYOYNYGYJYIVAVDZYLYOYNVAZUUDYGXIYJ
+      YIYOYNYFXIXNVEVBZADEVFUMFUOULUMRYEXOYJYIYOYNOVCYLYIYOYNYKYIVOVDZYPYNVOZYQ
+      DEYHGHXHIJUUEUUDUUFUUIADEUGXKQHRYEXOYJYIYOYNPVCVHYQDFYHGHYMXHIJADHTYEXOYJ
+      YIYOYNKVCAFHTYEXOYJYIYOYNMVCUUFUUGUUDUUHYGXNYJYIYOYNYFXIXNVIZVBUUIUUJVJVK
+      VLYGYNUCHVGZYJYIYGFXMTZUULYGFXLXMAFXLTYEXOADFXLHMAGVMTZXJHVNXJXLVNAGGVPTA
+      GHJHUOWEQZVQQVRVSQZIVTWAZWBWFWCZADFHKMWDHGXJXKXKWGZHUUPTHWHVNHGWIQRUUQHWJ
+      GHJWKWLZWMWNZWOVDUUKWPYGUUNYEUUMUULWQAUUNYEXOUURVDZUUCUCHGVFFXKXHUUTHXFTV
+      FGWRQRHUUOVQIWSGHXFJWTXAZUUSXBWNXCVDXDYGDXMTZYIUBHVGZYGDXLXMADXLTYEXOADFX
+      LHKUVAXGVDUUKWPYGUUNYEUVDUVEWQUVBUUCUBHGVFDXKXHUUTUVCUUSXBWNXCXDADFGHUAIJ
+      KMNXEXD $.
   $}
 
   ${
@@ -863285,21 +863172,20 @@ $)
        factor is a cube times a norm-one unit.  Proof prepared with AI
        assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
        22-Nov-2026.) $)
-    ezcubefactor $p |- ( ph -> E. x e. S E. y e. S ( ( ( abs ` y ) ^ 2 ) = 1 /\
-      A = ( y x. ( x ^ 3 ) ) ) ) $=
-      ( cc0 wceq c1 c3 wcel cv cabs cfv c2 cexp co cmul wa oveq1d oveq2d eqeq2d
-      wrex id anbi2d fveq2d eqeq1d anbi12d cbru caz cc cz cn 3nn brucn ax-mp 0z
-      zelaz mp2an eleqtrri a1i 1z abs1 oveq1i 2z eqtri simpr 0expd eqcomd eqtrd
-      1exp 0cn cn0 3nn0 expcld mullidd jca 2rspcedvdw ex adantr neqned cpr crsp
-      wn ezcubefactornz pm2.61d ) ADPQZCUAZUBUCZUDUEUFZRQZDWQBUAZSUEUFZUGUFZQZU
-      HZCHULBHULZAWPXFAWPUHZXEWTDWQPSUEUFZUGUFZQZUHRUBUCZUDUEUFZRQZDRXHUGUFZQZU
-      HBCPRHHXAPQZXDXJWTXPXCXIDXPXBXHWQUGXPXAPSUEXPUMUIUJUKUNWQRQZWTXMXJXOXQWSX
-      LRXQWRXKUDUEXQWQRUBXQUMUOUIUPXQXIXNDXQWQRXHUGXQUMUIUKUQPHTXGPSURUCZUSUCZH
-      XRUTTZPVATPXSTSVBTZXTVCSVDVEVFPXRVGVHIVIVJRHTXGRXSHXTRVATRXSTYAXTVCSVDVEV
-      KRXRVGVHIVIVJXGXMXOXMXGXLRUDUEUFZRXKRUDUEVLVMUDVATYBRQVNUDVTVEVOVJXGDXHXN
-      XGDPXHAWPVPXGXHPXGSYAXGVCVJVQVRVSXGXNXHXGXHXGPSPUTTXGWAVJSWBTXGWCVJWDWEVR
-      VSWFWGWHAWPWMZXFAYCUHZBCDEFGHIJADHTYCKWIAEHTYCLWIAFHTYCMWIYDDPAYCVPWJADEU
-      GUFFSUEUFQYCNWIADEWKGWLUCUCHQYCOWIWNWHWO $.
+    ezcubefactor $p |- ( ph -> E. x e. S E. y e. S ( ( ( abs ` y ) ^ 2 ) = 1
+                                               /\ A = ( y x. ( x ^ 3 ) ) ) ) $=
+      ( cc0 wceq co c1 wcel cv cabs c2 cexp c3 cmul wa wrex oveq1 oveq2d eqeq2d
+      cfv anbi2d fveq2 oveq1d eqeq1d anbi12d caz cc cz cn 3nn brucn ax-mp zelaz
+      cbru 0z mp2an eleqtrri a1i 1z 0expd 0cnd cn0 3nn0 expcld mullidd 3eqtr4rd
+      simpr abs1 oveq1i sq1 eqtri jctil 2rspcedvdw adantr neqned ezcubefactornz
+      wn cpr crsp pm2.61dan ) ADPQZCUAZUBULZUCUDRZSQZDWNBUAZUEUDRZUFRZQZUGZCHUH
+      BHUHAWMUGZXBWQDWNPUEUDRZUFRZQZUGSUBULZUCUDRZSQZDSXDUFRZQZUGBCPSHHWRPQZXAX
+      FWQXLWTXEDXLWSXDWNUFWRPUEUDUIUJUKUMWNSQZWQXIXFXKXMWPXHSXMWOXGUCUDWNSUBUNU
+      OUPXMXEXJDWNSXDUFUIUKUQPHTXCPUEVFULZURULZHXNUSTZPUTTPXOTUEVATZXPVBUEVCVDZ
+      VGPXNVEVHIVIVJSHTXCSXOHXPSUTTSXOTXRVKSXNVEVHIVIVJXCXKXIXCXDPXJDXCUEXQXCVB
+      VJVLXCXDXCPUEXCVMUEVNTXCVOVJVPVQAWMVSVRXHSUCUDRSXGSUCUDVTWAWBWCWDWEAWMWIZ
+      UGZBCDEFGHIJADHTXSKWFAEHTXSLWFAFHTXSMWFXTDPAXSVSWGADEUFRFUEUDRQXSNWFADEWJ
+      GWKULULHQXSOWFWHWL $.
   $}
 
 
@@ -865007,7 +864893,6 @@ $)
       WGWFBONCAWDBWFOABCDEFGHIJKLMUSVAACBACGUMABFUTABFUKVBVCVCVCZGVDUHVHEVETWHV
       F $.
   $}
-
 
   ${
     flt3lincoprime.a $e |- ( ph -> A e. ZZ ) $.

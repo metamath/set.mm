@@ -93,6 +93,11 @@ make a github issue.)
 
 DONE:
 Date      Old         New         Notes
+14-Dec-26 rspssbasd   [same]      Moved from MC's mathbox to main set.mm
+14-Dec-26 prssbd      [same]      Moved from TA's mathbox to main set.mm
+14-Dec-26 prssad      [same]      Moved from TA's mathbox to main set.mm
+14-Dec-26 dmmcand     [same]      Moved from GS's mathbox to main set.mm
+14-Dec-26 rexlimddv2  [same]      Moved from GS's mathbox to main set.mm
 12-Dec-26 subgsubcld  [same]      Moved from TA's mathbox to main set.mm
 12-Dec-26 lsubrotld   [same]      Moved from SN's mathbox to main set.mm
 12-Dec-26 rsubrotld   [same]      Moved from SN's mathbox to main set.mm
