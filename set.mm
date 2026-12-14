@@ -598729,7 +598729,7 @@ $)
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
-  Set theory
+  Basic set theory
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
 $)
 
@@ -598850,6 +598850,53 @@ $)
       ABCDFDABGCHBHZIJKCTLMBNZAOUAAFPEUAAQRS $.
     $( $j usage 'mirimanofff' avoids 'ax-10' 'ax-rep' 'ax-nul' 'ax-un' 'ax-reg'
        'ax-inf2' ; $)
+  $}
+
+  ${
+    $d a u v w $.  $d a f n x $.  $d a f m n w $.  $d b f n v w $.
+    groundfoundeq.1 $e |- M = { x | -. E. f ( f Fn _om /\ ( f ` (/) ) = x /\ A.
+                       n e. _om ( f ` suc n ) e. ( f ` n ) ) } $.
+    groundfoundeq.2 $e |- N = { u | A. v ( u e. v -> E. w e. v ( w i^i v ) =
+                       (/) ) } $.
+    $( The class ` M ` of grounded sets is equal to the class ` N ` of founded
+       sets.  See ~ mirimanoff and ~ mirimanofff for more on the notions of
+       groundedness and foundedness, respectively.  Here, the direction
+       ` N C_ M ` is shown by appeal to the Axiom of Dependent Choice in the
+       form of ~ axdc3 .  (Contributed by Adrian Ducourtial, 14-Dec-2026.) $)
+    groundfoundeq $p |- M = N $=
+      ( va vb cv com c0 cfv wceq wcel wex wa wfn csuc wral w3a cab wel cin wrex
+      vm wn wi wal wne simp2 peano1 fnfvelrn mpan2 3ad2ant1 eqeltrrd wb fvelrnb
+      crn weq suceq fveq2d fveq2 eleq12d rspccva 3adant3 eqcoms 3ad2ant3 mpbird
+      eleq2 3expib imp peano2 expcom syl adantr com12 elind rexlimdvaa ralrimiv
+      ne0d sylbid rnex eleq2w2 ineq2 neeq1d raleqbi1dv anbi12d ceqsexv sylanbrc
+      exsimpr df-ne ralbii ralnex bitri anbi2i exbii exanali sylib exlimiv cmpt
+      vex cpw csn cdif ineq1 cvv inss2 elpwi2 jctil eldifsn sylibr fmpttd axdc3
+      wf sylan2 ffn ffvelcdm eqid inex2 fvmpt elinel1 biimtrdi ralimdva 3adant2
+      eleq2d 3jca eximi sylbir impbii notbii notnotb bitr4i abbii eqeq2 3anbi2d
+      cbvabv exbidv notbid elequ1 imbi1d albidv 3eqtr3i 3eqtr4i ) EMZNUAZOUUHPZ
+      AMZQZFMZUBZUUHPZUUMUUHPZRZFNUCZUDZESZUJZAUEZDCUFZBMZCMZUGZOQZBUVEUHZUKZCU
+      LZDUEZGHUUIUUJKMZQZUURUDZESZUJZKUEKCUFZUVHUKZCULZKUEUVBUVKUVPUVSKUVPUVSUJ
+      ZUJUVSUVOUVTUVOUVTUVNUVTEUVNUVQUVFOUMZBUVEUCZTZCSZUVTUVNUVEUUHVBZQZUWCTCS
+      ZUWDUVNUVLUWERZUVDUWEUGZOUMZBUWEUCZUWGUVNUUJUVLUWEUUIUVMUURUNUUIUVMUUJUWE
+      RZUURUUIONRUWLUONOUUHUPUQURUSUVNUWJBUWEUVNUVDUWERZUIMZUUHPZUVDQZUINUHZUWJ
+      UUIUVMUWMUWQUTUURUINUVDUUHVAURUVNUWPUWJUINUVNUWNNRZUWPTZTZUWIUWNUBZUUHPZU
+      WTUVDUWEUXBUVNUWSUXBUVDRZUURUUIUWSUXCUKUVMUURUWRUWPUXCUURUWRUWPUDUXCUXBUW
+      ORZUURUWRUXDUWPUUQUXDFUWNNFUIVCZUUOUXBUUPUWOUXEUUNUXAUUHUUMUWNVDVEUUMUWNU
+      UHVFVGVHVIUWPUURUXCUXDUTZUWRUXFUVDUWOUVDUWOUXBVMVJVKVLVNVKVOUVNUWSUXBUWER
+      ZUUIUVMUWSUXGUKUURUWSUUIUXGUWRUUIUXGUKZUWPUWRUXANRZUXHUWNVPUUIUXIUXGNUXAU
+      UHUPVQVRVSVTURVOWAWDWBWEWCUWCUWHUWKTCUWEUUHEXEWFUWFUVQUWHUWBUWKKUVEUWEWGU
+      WAUWJBUVEUWEUWFUVFUWIOUVEUWEUVDWHWIWJWKWLWMUWFUWCCWNVRUWDUVQUVHUJZTZCSUVT
+      UWCUXKCUWBUXJUVQUWBUVGUJZBUVEUCUXJUWAUXLBUVEUVFOWOWPUVGBUVEWQWRWSWTUVQUVH
+      CXAWRZXBXCUVTUWDUVOUXMUWCUVOCUWCNUVEUUHXRZUVMUUOUUPLUVELMZUVEUGZXDZPZRZFN
+      UCZUDZESZUVOUWBUVQUVEUVEXFZOXGXHZUXQXRUYBUWBLUVEUXPUYDUWBLCUFTZUXPUYCRZUX
+      POUMZTUXPUYDRUYEUYGUYFUWAUYGBUXOUVEBLVCUVFUXPOUVDUXOUVEXIWIVHUXPUVEXJCXEZ
+      UXOUVEXKXLXMUXPUYCOXNXOXPUVEUVLEFUXQUYHXQXSUYAUVNEUYAUUIUVMUURUXNUVMUUIUX
+      TNUVEUUHXTURUXNUVMUXTUNUXNUXTUURUVMUXNUXTUURUXNUXSUUQFNUXNUUMNRTZUXSUUOUU
+      PUVEUGZRUUQUYIUXRUYJUUOUYIUUPUVERUXRUYJQNUVEUUMUUHYALUUPUXPUYJUVEUXQUXOUU
+      PUVEXIUXQYBUVEUUPUYHYCYDVRYIUUOUUPUVEYEYFYGVOYHYJYKVRXCYLYMYNUVSYOYPYQUVP
+      UVAKAKAVCZUVOUUTUYKUVNUUSEUYKUVMUULUUIUURUVLUUKUUJYRYSUUAUUBYTUVSUVJKDKDV
+      CZUVRUVICUYLUVQUVCUVHKDCUUCUUDUUEYTUUFIJUUG $.
+    $( $j usage 'groundfoundeq' avoids 'ax-reg'; $)
   $}
 
   ${
