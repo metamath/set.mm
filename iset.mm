@@ -72350,6 +72350,22 @@ $)
       ( wfun cv cfn wcel cdm wss cdif cima csn w3a wex cfsupp wbr wa cvv simprd
       wb relfsupp brrelex12i isfsuppfi 3syl mpbid ) ACFZBGZHIUICJZKCUJUILMDNKOB
       PZACDQRZUHUKSZEAULCTIDTISULUMUBECDQUCUDBCTTDUEUFUGUA $.
+
+    ${
+      $d F j k w $.  $d Z j k w $.  $d j ph w $.
+      $( A finitely supported function has a finite subset of its domain such
+         that function values outside that subset equal zero.  (Contributed by
+         Jim Kingdon, 8-Dec-2026.) $)
+      fsuppssal $p |- ( ph -> E. w ( w e. Fin /\ w C_ dom F
+          /\ A. k e. ( dom F \ w ) ( F ` k ) = Z ) ) $=
+        ( vj cv cfn wcel cdm wss cdif cima w3a wex cfv wceq wral wa csn simplr3
+        fsuppfiss simpr1 simpr2 fsuppfund funfnd ad2antrr simpr fnfvima syl3anc
+        wfn difssd sseldd elsni syl ralrimiva fveqeq2 cbvralv sylib 3jca eximdv
+        ex mpd ) ABHZIJZVEDKZLZDVGVEMZNZEUAZLZOZBPVFVHCHZDQERZCVISZOZBPABDEFUCA
+        VMVQBAVMVQAVMTZVFVHVPAVFVHVLUDAVFVHVLUEVRGHZDQZERZGVISVPVRWAGVIVRVSVIJZ
+        TZVTVKJWAWCVJVKVTVFVHVLAWBUBWCDVGULZVIVGLWBVTVJJAWDVMWBADADEFUFUGUHWCVG
+        VEUMVRWBUIVGVIDVSUJUKUNVTEUOUPUQWAVOGCVIVSVNEDURUSUTVAVCVBVD $.
+    $}
   $}
 
   ${
@@ -159239,9 +159255,9 @@ $)
        sum of the elements, evaluated left-to-right, i.e.,
        ` ( ( F `` 1 ) + ( F `` 2 ) ) + ( F `` 3 ) ` , etc.
 
-       3.  This definition does not handle other cases.  But see ~ df-gsumfi
-       for the case where ` A ` is a finite set (which need not specify an
-       order) and ` G ` is a commutative monoid.
+       3.  This definition does not handle other cases.  But see ~ df-gsumfsupp
+       for the case where ` F ` is finitely supported (which need not specify
+       an order) and ` G ` is a commutative monoid.
 
        (Contributed by FL, 5-Sep-2010.)  (Revised by Mario Carneiro,
        7-Dec-2014.)  (Revised by Jim Kingdon, 27-Jun-2025.) $)
@@ -168372,14 +168388,14 @@ $)
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
-  Finite group sum over unordered finite set
+  Iterated sum over an unordered finite set
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
 $)
 
-  $c gsum $.
+  $c gfsum $.
 
   $( Extend class notation to include group sums over finite sets. $)
-  cgsu $a class gsum $.
+  cgfsu $a class gfsum $.
 
   ${
     $d w f x g $.
@@ -168392,9 +168408,13 @@ $)
        depend on the order).
 
        For a sum indexed by consecutive integers (and thus defining an order
-       for the sum), see ~ df-gzsum .  (Contributed by Jim Kingdon,
-       23-Mar-2026.) $)
-    df-gsumfi $a |- gsum = ( w e. CMnd , f e. _V |-> ( iota x
+       for the sum), see ~ df-gzsum .
+
+       We will later, in ~ df-gsumfsupp , define a similar sum, but over a
+       finitely supported function.  It will cover a finite domain as a special
+       case but doing the finite sum case first will make it easier to prove
+       the needed theorems.  (Contributed by Jim Kingdon, 23-Mar-2026.) $)
+    df-gfsum $a |- gfsum = ( w e. CMnd , f e. _V |-> ( iota x
         ( dom f e. Fin /\ E. g ( g : ( 1 ... ( # ` dom f ) )
         -1-1-onto-> dom f /\ x = ( w gzsum ( f o. g ) ) ) ) ) ) $.
   $}
@@ -168402,6 +168422,545 @@ $)
   ${
     $d B p q r s $.  $d F f g w x $.  $d F g h p q r s x y $.  $d G g x $.
     $d W f g w x $.  $d W g h p q r s x y $.  $d g h p ph q r s x y $.
+    gfsumval.b $e |- B = ( Base ` W ) $.
+    gfsumval.w $e |- ( ph -> W e. CMnd ) $.
+    gfsumval.f $e |- ( ph -> F : A --> B ) $.
+    gfsumval.fi $e |- ( ph -> A e. Fin ) $.
+    gfsumval.g $e |- ( ph -> G : ( 1 ... ( # ` A ) ) -1-1-onto-> A ) $.
+    $( Value of the finite group sum over an unordered finite set.
+       (Contributed by Jim Kingdon, 24-Mar-2026.) $)
+    gfsumval $p |- ( ph -> ( W gfsum F ) = ( W gzsum ( F o. G ) ) ) $=
+      ( vg vx co wcel cfv wceq wa cvv c0 vy vh vp vq vr vs vw vf cgfsu c1 chash
+      cdm cfn cfz cv wf1o ccom cgzsu wex cio ccmn fexd weu wi wal cxp wfn elexd
+      fngzsum wf f1of syl 1zzd hashcl nn0zd fzfigd coexg syl2anc fnovex mp3an2i
+      cn0 fdmd eqeltrd eqidd fveq2d oveq2d f1oeq123d mpbird f1oeq1 coeq2 eqeq2d
+      jca anbi12d elabd eqeq1 anbi2d exbidv anandi cbvexv cn cc0 cseq ccnv cmnd
+      cplusg ad2antrr cmnmndd simprl simprr eqid mndcl syl3anc cmncom ad3antrrr
+      sylancom f1oeq3d mpbid adantr f1ocnv simplrl feq3d fcod simpr fvco3 eqtrd
+      ffvelcdmd 3eqtr4rd vex sylancl gzsumval2 simplrr f00 simpld coeq2d eqtrdi
+      wb sylib ex exlimdv iotabidv w3a mndass cuz elnnuz bilani ssidd plusgslid
+      slotex f1oco ad4antr f1ocnvfv2 feq2d seqf1og 3eqtr4d c0g fihasheq0 gzsum0
+      3syl co02 3eqtrd elnn0 mpjaodan com23 imp biimtrid impr sylan2br alrimivv
+      wo anasss sylanbrc euiotaex oveq1 dmeq eleq1d coeq1 df-gfsum ovmpog iota2
+      eu4 ) AFDUINZDULZUMOZUJUWBUKPZUNNZUWBLUOZUPZMUOZFDUWFUQZURNZQZRZLUSZRZMUT
+      ZFDEUQZURNZAFVAOZDSOZUWOSOZUWAUWOQHABCUMDIJVBZAUWNMVCZUWTAUWNMUSUWNUWCUWG
+      UAUOZUWJQZRZLUSZRZRZUWHUXCQZVDZUAVEMVEUXBAUWNUWCUWGUWQUWJQZRZLUSZRZMUWQUR
+      SSVFVGAFSOUWPSOZUWQSOZVIAFVAHVHAUWSESOUXOUXAAUJBUKPZUNNZBUMEAUXRBEUPZUXRB
+      EVJKUXRBEVKVLAUJUXQAVMAUXQABUMOUXQWAOJBVNVLZVOVPVBZDESSVQVRFUWPSSURVSVTZA
+      UWCUXMAUWBBUMABCDIWBZJWCZAUXLUWEUWBEUPZUWQUWQQZRLEUYAAUYEUYFAUYEUXSKAUWEU
+      XRUWBBEEAEWDAUWDUXQUJUNAUWBBUKUYCWEZWFUYCWGWHAUWQWDWLUWFEQZUWGUYEUXKUYFUW
+      EUWBUWFEWIUYHUWJUWQUWQUYHUWIUWPFURUWFEDWJWFWKWMWNWLZUWHUWQQZUWMUXMUWCUYJU
+      WLUXLLUYJUWKUXKUWGUWHUWQUWJWOWPWQWPZWNAUXJMUAAUXHUXIUXHAUWCUWMUXFRZRUXIUW
+      CUWMUXFWRAUWCUYLUXIAUWCRZUWMUXFUXIUXFUWEUWBUBUOZUPZUXCFDUYNUQZURNZQZRZUBU
+      SUYMUWMRZUXIUXEUYSLUBUWFUYNQZUWGUYOUXDUYRUWEUWBUWFUYNWIVUAUWJUYQUXCVUAUWI
+      UYPFURUWFUYNDWJWFWKWMWSUYTUYSUXIUBUYMUWMUYSUXIVDZAUWMVUBVDUWCAUYSUWMUXIAU
+      YSUWMUXIVDAUYSRZUWLUXILVUCUWLUXIVUCUWLRZUWDWTOZUXIUWDXAQZVUDVUERZUYQUWJUX
+      CUWHVUGUWDFXEPZUYPUJXBPUWDVUHUWIUJXBPUYQUWJVUGUCUDUECVUHCUFUWFXCZUYNUQZUW
+      IUYPUJUWDSSSVUGUCUOZCOZUDUOZCOZRZRZFXDOZVULVUNVUKVUMVUHNZCOVUDVUQVUEVUOVU
+      DFAUWRUYSUWLHXFZXGZXFVUGVULVUNXHZVUGVULVUNXIZCVUHFVUKVUMGVUHXJZXKXLVUPUWR
+      VULVUNVURVUMVUKVUHNQVUDUWRVUEVUOVUSXFVVAVVBCVUHFVUKVUMGVVCXMXLVUGVULVUNUE
+      UOZCOUUAZVUQVURVVDVUHNVUKVUMVVDVUHNVUHNQVUDVUQVUEVVEVUTXFCVUHFVUKVUMVVDGV
+      VCUUBXOVUEUWDUJUUCPOVUDUWDUUDUUEZVUGCUUFVUGUWRVUHSOAUWRUYSUWLVUEHXNZFXEVA
+      UUGUUHVLVUGBUWEVUIUPZUWEBUYNUPZUWEUWEVUJUPVUGUWEBUWFUPZVVHVUDVVJVUEVUDUWG
+      VVJVUCUWGUWKXHZVUDUWBBUWEUWFAUWBBQUYSUWLUYCXFZXPXQXRZUWEBUWFXSVLVUDVVIVUE
+      VUDUYOVVIAUYOUYRUWLXTZVUDUWBBUWEUYNVVLXPXQXRUWEBUWEVUIUYNUUIVRVUGVUKUWEOZ
+      RZUWECVUKUWIVVPUWEBCDUWFABCDVJZUYSUWLVUEVVOIUUJVUDUWEBUWFVJZVUEVVOVUDUWEU
+      WBUWFVJZVVRVUDUWGVVSVVKUWEUWBUWFVKZVLVUDUWBBUWFUWEVVLYAXQZXFYBVUGVVOYCYFV
+      UGUFUOZUWEOZRZVWBVUJPZUWFPZDPZVWBUYNPZDPZVWEUWIPZVWBUYPPZVWDVWFVWHDVWDVWF
+      VWHVUIPZUWFPZVWHVWDVWEVWLUWFVUGVWCUWEBUYNVJZVWEVWLQVUDVWNVUEVWCVUDUWEUWBU
+      YNVJZVWNVUDUYOVWOVVNUWEUWBUYNVKZVLVUDUWBBUYNUWEVVLYAXQZXFZUWEBVWBVUIUYNYD
+      XOZWEVWDVVJVWHBOVWMVWHQVUGVVJVWCVVMXRVWDUWEBVWBUYNVWRVUGVWCYCYFZUWEBVWHUW
+      FUUKVRYEWEVWDVVRVWEUWEOVWJVWGQVUDVVRVUEVWCVWAXFVWDVWEVWLUWEVWSVWDBUWEVWHV
+      UIVUDBUWEVUIVJZVUEVWCVUDUWBUWEVUIVJZVXAVUDUWGUWBUWEVUIUPVXBVVKUWEUWBUWFXS
+      UWBUWEVUIVKUURVUDUWBBUWEVUIVVLUULXQXFVWTYFWCUWEBVWEDUWFYDVRVUGVWCVWNVWKVW
+      IQVWRUWEBVWBDUYNYDXOYGVUDUWISOZVUEVUDUWSUWFSOVXCAUWSUYSUWLUXAXFZLYHDUWFSS
+      VQYIXRVUDUYPSOZVUEVUDUWSUYNSOVXEVXDUBYHDUYNSSVQYIXRUUMVUGCVUHUYPFUJUWDVAG
+      VVCVVGVVFVUGUWEBCDUYNAVVQUYSUWLVUEIXNZVUDVWNVUEVWQXRYBYJVUGCVUHUWIFUJUWDV
+      AGVVCVVGVVFVUGUWEBCDUWFVXFVUGVVSVVRVUGUWGVVSVUCUWGUWKVUEXTVVTVLVUGUWBBUWF
+      UWEVUGBCDVXFWBYAXQYBYJUUNVUCUYRUWLVUEAUYOUYRXIZXFVUCUWGUWKVUEYKYGVUDVUFRZ
+      UYQFUUOPZUXCUWHVXHUYQFTURNZVXIVXHUYPTFURVXHUYPDTUQZTVXHUYNTDVXHUYNTQZUWET
+      QZVXHUWETUYNVJZVXLVXMRVXHVWOVXNVXHUYOVWOVUCUYOUWLVUFAUYOUYRXHXFVWPVLVXHUW
+      BTUYNUWEVXHVUFUWBTQZVUDVUFYCAVUFVXOYPZUYSUWLVUFAUWCVXPUYDUWBUUPVLXNXQZYAX
+      QUWEUYNYLYQYMYNDUUSZYOWFAVXJVXIQZUYSUWLVUFAUWRVXSHFVAVXIVXIXJUUQVLXNZYEVU
+      CUYRUWLVUFVXGXFVXHUWHUWJVXJVXIVUCUWGUWKVUFYKVXHUWITFURVXHUWIVXKTVXHUWFTDV
+      XHUWFTQZVXMVXHUWETUWFVJZVYAVXMRVXHVVSVYBVXHUWGVVSVUCUWGUWKVUFXTVVTVLVXHUW
+      BTUWFUWEVXQYAXQUWEUWFYLYQYMYNVXRYOWFVXTUUTYGAVUEVUFUVIZUYSUWLAUWDWAOVYCAU
+      WDUXQWAUYGUXTWCUWDUVAYQXFUVBYRYSYRUVCXRUVDYSUVEUVFUVJUVGYRUVHUWNUXGMUAUXI
+      UWMUXFUWCUXIUWLUXELUXIUWKUXDUWGUWHUXCUWJWOWPWQWPUVTUVKZUWNMUVLVLUGUHFDVAS
+      UHUOZULZUMOZUJVYFUKPZUNNZVYFUWFUPZUWHUGUOZVYEUWFUQZURNZQZRZLUSZRZMUTUWOUI
+      VYGVYJUWHFVYLURNZQZRZLUSZRZMUTSVYKFQZVYQWUBMWUCVYPWUAVYGWUCVYOVYTLWUCVYNV
+      YSVYJWUCVYMVYRUWHVYKFVYLURUVMWKWPWQWPYTVYEDQZWUBUWNMWUDVYGUWCWUAUWMWUDVYF
+      UWBUMVYEDUVNZUVOWUDVYTUWLLWUDVYJUWGVYSUWKWUDVYIUWEVYFUWBUWFUWFWUDUWFWDWUD
+      VYHUWDUJUNWUDVYFUWBUKWUEWEWFWUEWGWUDVYRUWJUWHWUDVYLUWIFURVYEDUWFUVPWFWKWM
+      WQWMYTMUGUHLUVQUVRXLAUXNUWOUWQQZUYIAUXPUXBUXNWUFYPUYBVYDUWNUXNMUWQSUYKUVS
+      VRXQYE $.
+  $}
+
+  ${
+    gzsumgfsum1.b $e |- B = ( Base ` G ) $.
+    gzsumgfsum1.g $e |- ( ph -> G e. CMnd ) $.
+    gzsumgfsum1.n $e |- ( ph -> N e. NN0 ) $.
+    gzsumgfsum1.f $e |- ( ph -> F : ( 1 ... N ) --> B ) $.
+    $( On an integer range starting at one, ` gzsum ` and ` gfsum ` agree.
+       (Contributed by Jim Kingdon, 25-Mar-2026.) $)
+    gzsumgfsum1 $p |- ( ph -> ( G gzsum F ) = ( G gfsum F ) ) $=
+      ( cgfsu co cid c1 cfz cres cgzsu wf1o wceq syl oveq2d ccom 1zzd nn0zd cfv
+      fzfigd chash f1oi cn0 wcel hashfz1 f1oeq2d mpbiri gfsumval fcoi1 eqtr2d
+      wf ) ADCJKDCLMENKZOZUAZPKDCPKAUQBCURDFGIAMEAUBAEHUCUEAMUQUFUDZNKZUQURQUQU
+      QURQUQUGAVAUQUQURAUTEMNAEUHUIUTERHEUJSTUKULUMAUSCDPAUQBCUPUSCRIUQBCUNSTUO
+      $.
+  $}
+
+  $( An empty finite group sum is the identity.  (Contributed by Jim Kingdon,
+     26-Mar-2026.) $)
+  gfsum0 $p |- ( G e. CMnd -> ( G gfsum (/) ) = ( 0g ` G ) ) $=
+    ( ccmn wcel c0 cgzsu co cgfsu c0g cfv cbs cc0 eqid id cn0 0nn0 a1i c1 wf f0
+    cfz fz10 feq2i mpbir gzsumgfsum1 gzsum0 eqtr3d ) ABCZADEFADGFAHIZUGAJIZDAKU
+    ILUGMKNCUGOPQKTFZUIDRZUGUKDUIDRUISUJDUIDUAUBUCPUDABUHUHLUEUF $.
+
+  ${
+    $d .+ h $.  $d F h $.  $d G h $.  $d Y h $.  $d Z h $.  $d h ph $.
+    gfsump1.b $e |- B = ( Base ` G ) $.
+    gfsump1.p $e |- .+ = ( +g ` G ) $.
+    gfsump1.g $e |- ( ph -> G e. CMnd ) $.
+    gfsump1.f $e |- ( ph -> F : ( Y u. { Z } ) --> B ) $.
+    gfsump1.fi $e |- ( ph -> Y e. Fin ) $.
+    gfsump1.zv $e |- ( ph -> Z e. V ) $.
+    gfsump1.z $e |- ( ph -> -. Z e. Y ) $.
+    $( Splitting off one element from a finite group sum.  This would typically
+       used in a proof by induction.  (Contributed by Jim Kingdon,
+       3-Apr-2026.) $)
+    gfsump1 $p |- ( ph -> ( G gfsum F )
+        = ( ( G gfsum ( F |` Y ) ) .+ ( F ` Z ) ) ) $=
+      ( c1 co wceq wcel adantr vh chash cfv cfz cv wf1o cgfsu cfn wex fzf1o syl
+      cres wa caddc cop csn cun ccom cgzsu ccmn wf wn unsnfi syl3anc cin c0 cn0
+      simpr hashcl peano2nn0 f1osng syl2anc fzp1disj a1i disjsn sylibr syl22anc
+      f1oun jca hashunsng sylc oveq2d cz cmin cuz cc0 nn0uz 1m1e0 fveq2i eqtr4i
+      1z eleqtrdi fzsuc2 sylancr f1oeq2d mpbird gfsumval cmnd cmnmndd 1zzd f1of
+      eqtrd fcod gzsumsplit0 resco resundir ineqcomi wfn fnsng fnresdisj uneq2d
+      wb mpbii un0 eqtrdi eqtrid coeq2d f1ofn fnresdm adantl crn wss frnd cores
+      eqtr4d ssun1 fssresd nn0p1nn nnuz eluzfz2 fvco3 snidg fvun2d fvsng fveq2d
+      cn oveq12d exlimddv ) APGUBUCZUDQZGUAUEZUFZEDUGQZEDGULZUGQZHDUCZCQZRUAAGU
+      HSZUUBUAUIMGUAUJUKAUUBUMZUUCEDUUAYSPUNQZHUOUPZUQZURZYTULZUSQZUUJUUMUCZCQZ
+      UUGUUIUUCEUUMUSQUUQUUIGHUPZUQZBDUULEIAEUTSUUBKTZAUUSBDVAUUBLTZAUUSUHSZUUB
+      AUUHHFSZHGSVBZUVBMNOGHFVCVDTUUIPUUSUBUCZUDQZUUSUULUFYTUUJUPZUQZUUSUULUFZU
+      UIUUBUVGUURUUKUFZYTUVGVEVFRZGUURVEVFRZUVIAUUBVHZAUVJUUBAUUJVGSZUVCUVJAYSV
+      GSZUVNAUUHUVOMGVIUKZYSVJUKZNUUJHVGFVKVLTUVKUUIPYSVMZVNZAUVLUUBAUVDUVLOGHV
+      OVPTYTGUVGUURUUAUUKVRVQZUUIUVFUVHUUSUULAUVFUVHRUUBAUVFPUUJUDQZUVHAUVEUUJP
+      UDAUVCUUHUVDUMUVEUUJRNAUUHUVDMOVSGHFVTWAWBAPWCSYSPPWDQZWEUCZSZUWAUVHRZWKA
+      YSVGUWCUVPVGWFWEUCUWCWGUWBWFWEWHWIWJWLZPYSWMWNZXBTWOWPWQUUIBCUUMEPYSIJAEW
+      RSUUBAEKWSTUUIWTAUWDUUBUWFTUUIUWAUUSBDUULUVAUUIUWAUUSUULUFZUWAUUSUULVAZUU
+      IUWHUVIUVTUUIUWAUVHUUSUULAUWEUUBUWGTWOWPUWAUUSUULXAUKZXCXDXBUUIUUOUUEUUPU
+      UFCUUIUUOEUUDUUAURZUSQUUEUUIUUNUWKEUSUUIUUNDUUAURZUWKUUIUUNDUUAYTULZURZUW
+      LAUUNUWNRUUBAUUNDUULYTULZURUWNDUULYTXEAUWOUWMDAUWOUWMUUKYTULZUQZUWMUUAUUK
+      YTXFAUWQUWMVFUQUWMAUWPVFUWMAUVGYTVEVFRZUWPVFRZYTUVGVFUVRXGAUUKUVGXHZUWRUW
+      SXLAUVNUVCUWTUVQNUUJHVGFXIVLZUVGYTUUKXJUKXMXKUWMXNXOXPXQXPTUUIUWMUUADUUBU
+      WMUUARZAUUBUUAYTXHZUXBYTGUUAXRZYTUUAXSUKXTXQXBUUIUUAYAGYBUWKUWLRUUIYTGUUA
+      UUBYTGUUAVAAYTGUUAXAXTYCDUUAGYDUKYEWBUUIGBUUDUUAEIUUTAGBUUDVAUUBAUUSBGDLG
+      UUSYBAGUURYFVNYGTAUUHUUBMTUVMWQYEUUIUUPUUJUULUCZDUCZUUFUUIUWIUUJUWASZUUPU
+      XFRUWJAUXGUUBAUUJPWEUCZSUXGAUUJYPUXHAUVOUUJYPSUVPYSYHUKYIWLPUUJYJUKTUWAUU
+      SUUJDUULYKVLUUIUXEHDUUIUXEUUJUUKUCZHUUIYTUVGUUAUUKUUJUUBUXCAUXDXTAUWTUUBU
+      XATUVSUUIUVNUUJUVGSAUVNUUBUVQTZUUJVGYLUKYMUUIUVNUVCUXIHRUXJAUVCUUBNTUUJHV
+      GFYNVLXBYOXBYQXBYR $.
+  $}
+
+  ${
+    $d A w y z $.  $d B w y z $.  $d F w y z $.  $d G w y z $.  $d ph w y z $.
+    gfsumcl.b $e |- B = ( Base ` G ) $.
+    gfsumcl.z $e |- .0. = ( 0g ` G ) $.
+    gfsumcl.g $e |- ( ph -> G e. CMnd ) $.
+    gfsumcl.a $e |- ( ph -> A e. Fin ) $.
+    gfsumcl.f $e |- ( ph -> F : A --> B ) $.
+    $( Closure of a finite group sum.  (Contributed by Jim Kingdon,
+       8-Apr-2026.) $)
+    gfsumcl $p |- ( ph -> ( G gfsum F ) e. B ) $=
+      ( cres cgfsu co wceq oveq2d wcel c0 reseq2 eleq1d vw wfn ffnd fnresdm syl
+      vy vz csn cun res0 oveq2i ccmn c0g cfv gfsum0 eqtr4di eqtrid cmnd cmnmndd
+      cv mndidcl eqeltrd cfn wa wss cdif cplusg eqid ad2antrr wf simprl eldifad
+      simprr snssd unssd fssresd simplr eldifbd gfsump1 ad3antrrr ssun1 resabs1
+      adantr ax-mp simpr eqeltrid ssun2 vsnid sselii ffvelcdmd mndcl syl3anc ex
+      a1i findcard2sd eqeltrrd ) AEDBLZMNZEDMNCAWQDEMADBUBWQDOABCDKUCBDUDUEPAED
+      UAUTZLZMNZCQEDRLZMNZCQEDUFUTZLZMNZCQZEDXDUGUTZUHZUIZLZMNZCQZWRCQUAUFUGBWS
+      ROZXAXCCXNWTXBEMWSRDSPTWSXDOZXAXFCXOWTXEEMWSXDDSPTWSXJOZXAXLCXPWTXKEMWSXJ
+      DSPTWSBOZXAWRCXQWTWQEMWSBDSPTAXCFCAXCERMNZFXBREMDUJUKAEULQZXRFOIXSXREUMUN
+      FEUOHUPUEUQAEURQZFCQAEIUSZCEFGHVAUEVBAXDVCQZVDZXDBVEZXHBXDVFZQZVDZVDZXGXM
+      YHXGVDZXLEXKXDLZMNZXHXKUNZEVGUNZNZCYHXLYNOXGYHCYMXKEYEXDXHGYMVHZAXSYBYGIV
+      IYHBCXJDABCDVJYBYGKVIYHXDXIBYCYDYFVKYHXHBYHXHBXDYCYDYFVMZVLVNVOVPZAYBYGVQ
+      YPYHXHBXDYPVRVSWCYIXTYKCQYLCQZYNCQAXTYBYGXGYAVTYIYKXFCYJXEEMXDXJVEYJXEOXD
+      XIWADXDXJWBWDUKYHXGWEWFYHYRXGYHXJCXHXKYQXHXJQYHXIXJXHXIXDWGUGWHWIWNWJWCCY
+      MEYKYLGYOWKWLVBWMJWOWP $.
+  $}
+
+  ${
+    $d .+ w y z $.  $d A k q w y z $.  $d B k $.  $d C k q w y z $.
+    $d D k q w y z $.  $d G w y z $.  $d Y w y z $.  $d k ph q w y z $.
+    gfsummptfidmsplit.b $e |- B = ( Base ` G ) $.
+    gfsummptfidmsplit.p $e |- .+ = ( +g ` G ) $.
+    gfsummptfidmsplit.g $e |- ( ph -> G e. CMnd ) $.
+    gfsummptfidmsplit.a $e |- ( ph -> A e. Fin ) $.
+    gfsummptfidmsplit.y $e |- ( ( ph /\ k e. A ) -> Y e. B ) $.
+    gfsummptfidmsplit.i $e |- ( ph -> ( C i^i D ) = (/) ) $.
+    gfsummptfidmsplit.u $e |- ( ph -> A = ( C u. D ) ) $.
+    $( Split a group sum expressed as mapping with a finite domain into two
+       parts.  (Contributed by AV, 23-Jul-2019.) $)
+    gfsummptfidmsplit $p |- ( ph -> ( G gfsum ( k e. A |-> Y ) )
+                                    = ( ( G gfsum ( k e. C |-> Y ) )
+                                        .+ ( G gfsum ( k e. D |-> Y ) ) ) ) $=
+      ( cgfsu co wceq wcel vw vy vz vq cmpt cin cv c0 csn mpteq1 oveq2d mpteq1d
+      cun oveq12d eqeq12d c0g cfv cmnd cmnmndd eqid mndidcl mndlid syl2anc2 in0
+      ineq2 mpteq1i oveq2i syl eqtrid cfn wa wss wi cres ad2antrr simplll simpr
+      sseldd wb eleq1d adantl wo elun mpjaodan syl2anc fmpttd gfsump1 ssun1 a1i
+      resmptd wral ralrimiva sylc fvmpts eqtrd adantr wdc inss2 ad3antrrr sylib
+      sstrid eleq2d wn orc df-dc sylibr disjel olcd ex jaod syl3anc dcand dcbii
+      elin ssfidc gfsumcl syl13anc adantlr wf simp-4l sseqtrrid ad4antr elinel1
+      sselda indi snssi dfss1 uneq2d feq2d mpbid con3i sylnibr sylanblrc disjsn
+      sseqtrri biimpri un0 eqtrdi eqtr4d df-ss mpt0 ccmn gfsum0 3eqtr4rd simprl
+      csb simprr eldifad elsni mpbird bilani simplr eldifbd vsnid elun2 nfcsb1v
+      cdif ax-mp nfel1 csbeq1a rspc sylancr oveq1d biimpa fissfi r19.21bi cmn32
+      ineqcom 3eqtrd sylan ssun2 cmncom mndass findcard2sd ) AHGBIUEZQRZHGDBUFZ
+      IUEZQRZHGEBUFZIUEZQRZFRZHGDIUEZQRZHGEIUEZQRZFRAHGUAUGZIUEZQRZHGDUWHUFZIUE
+      ZQRZHGEUWHUFZIUEZQRZFRZSHGUHIUEZQRZHGDUHUFZIUEZQRZHGEUHUFZIUEZQRZFRZSHGUB
+      UGZIUEZQRZHGDUXGUFZIUEZQRZHGEUXGUFZIUEZQRZFRZSZHGUXGUCUGZUIZUMZIUEZQRZHGD
+      UXTUFZIUEZQRZHGEUXTUFZIUEZQRZFRZSZUVPUWCSUAUBUCBUWHUHSZUWJUWSUWQUXFUYKUWI
+      UWRHQGUWHUHIUJUKUYKUWMUXBUWPUXEFUYKUWLUXAHQUYKGUWKUWTIUWHUHDVEULUKUYKUWOU
+      XDHQUYKGUWNUXCIUWHUHEVEULUKUNUOUWHUXGSZUWJUXIUWQUXPUYLUWIUXHHQGUWHUXGIUJU
+      KUYLUWMUXLUWPUXOFUYLUWLUXKHQUYLGUWKUXJIUWHUXGDVEULUKUYLUWOUXNHQUYLGUWNUXM
+      IUWHUXGEVEULUKUNUOUWHUXTSZUWJUYBUWQUYIUYMUWIUYAHQGUWHUXTIUJUKUYMUWMUYEUWP
+      UYHFUYMUWLUYDHQUYMGUWKUYCIUWHUXTDVEULUKUYMUWOUYGHQUYMGUWNUYFIUWHUXTEVEULU
+      KUNUOUWHBSZUWJUVPUWQUWCUYNUWIUVOHQGUWHBIUJUKUYNUWMUVSUWPUWBFUYNUWLUVRHQUY
+      NGUWKUVQIUWHBDVEULUKUYNUWOUWAHQUYNGUWNUVTIUWHBEVEULUKUNUOAHUPUQZUYOFRZUYO
+      UXFUWSAHURTZUYOCTUYPUYOSAHLUSZCHUYOJUYOUTZVACFHUYOUYOJKUYSVBVCAUXBUYOUXEU
+      YOFAUXBUWSUYOUXAUWRHQGUWTUHIDVDVFVGAUWSHUHQRZUYOUWRUHHQGIUUAVGAHUUBTZUYTU
+      YOSLHUUCVHVIZVIAUXEUWSUYOUXDUWRHQGUXCUHIEVDVFVGVUBVIUNVUBUUDAUXGVJTZVKZUX
+      GBVLZUXRBUXGUUQTZVKZVKZUXRDTZUXQUYJVMUXRETZVUHVUIVKZUXQUYJVUKUXQVKUYBUXLG
+      UXRIUUFZFRZUXOFRZUYIVUHUXQUYBVUNSZVUIVUHUXQVKZUYBUXIVULFRZUXPVULFRZVUNVUH
+      UYBVUQSUXQVUHUYBHUYAUXGVNZQRZUXRUYAUQZFRVUQVUHCFUYAHBUXGUXRJKAVUAVUCVUGLV
+      OZVUHGUXTICVUHGUGZUXTTZVKZAVVCBTZICTZAVUCVUGVVDVPVVEVVCUXGTZVVFVVCUXSTZVV
+      EVVHVKUXGBVVCVUHVUEVVDVVHVUDVUEVUFUUEZVOVVEVVHVQVRVVEVVIVKVVFUXRBTZVUHVVK
+      VVDVVIVUHUXRBUXGVUDVUEVUFUUGZUUHZVOVVIVVFVVKVSVVEVVIVVCUXRBVVCUXRUUIVTWAU
+      UJVVDVVHVVIWBVUHVVCUXGUXSWCUUKWDNWEWFAVUCVUGUULZVVMVUHUXRBUXGVVLUUMZWGVUH
+      VUTUXIVVAVULFVUHVUSUXHHQVUHGUXTUXGIUXGUXTVLVUHUXGUXSWHWIWJUKVUHUXRUXTTZVU
+      LCTZVVAVULSUXRUXSTVVPUCUUNUXRUXSUXGUUOUURZVUHVVKVVGGBWKZVVQVVMAVVSVUCVUGA
+      VVGGBNWLVOVVGVVQGUXRBGVULCGUXRIUUPUUSVVCUXRSIVULCGUXRIUUTVTUVAWMZGUXRIUXT
+      UYACUYAUTWNUVBUNWOWPVUPUXIUXPVULFVUHUXQVQUVCVUPVUAUXLCTZUXOCTZVVQVURVUNSV
+      UHVUAUXQVVBWPVUHVWAUXQVUHUXJCUXKHUYOJUYSVVBVUHBVJTZUXJBVLUDUGZUXJTZWQZUDB
+      WKUXJVJTZAVWCVUCVUGMVOZVUHUXJUXGBDUXGWRVVJXAZVUHVWFUDBVUHVWDBTZVKZVWDDTZV
+      WDUXGTZVKZWQVWFVWKVWLVWMVWKEDUFUHSZVWLVWDETZWBZVWLWQZVWKDEUFUHSZVWOAVWSVU
+      CVUGVWJOWSZDEUHUVHZWTVWKVWDDEUMZTZVWQVUHVWJVXCAVWJVXCVSVUCVUGABVXBVWDPXBV
+      OUVDVWDDEWCWTZVWOVWLVWRVWPVWLVWRVMVWOVWLVWLVWLXCZWBZVWRVWLVXEXDVWLXEZXFWI
+      VWOVWPVWRVWOVWPVKZVXFVWRVXHVXEVWLEDVWDXGXHVXGXFXIXJWMVUHVWMWQZUDBVUHVUEVW
+      CVUCVXIUDBWKVVJVWHVVNUDBUXGUVEXKUVFZXLVWEVWNVWDDUXGXNXMXFWLUDBUXJXOXKZVUH
+      GUXJICVUHVVCUXJTZVKAVVFVVGAVUCVUGVXLVPVUHUXJBVVCVWIYDNWEWFXPZWPVUHVWBUXQV
+      UHUXMCUXNHUYOJUYSVVBVUHVWCUXMBVLVWDUXMTZWQZUDBWKUXMVJTZVWHVUHUXMUXGBEUXGW
+      RVVJXAZVUHVXOUDBVWKVWPVWMVKZWQVXOVWKVWPVWMVWKVWSVWQVWPWQZVWTVXDVWSVWLVXSV
+      WPVWSVWLVXSVWSVWLVKZVWPVWPXCZWBZVXSVXTVYAVWPDEVWDXGXHVWPXEZXFXIVWPVXSVMVW
+      SVWPVYBVXSVWPVYAXDVYCXFWIXJWMVXJXLVXNVXRVWDEUXGXNXMXFWLUDBUXMXOXKZVUHGUXM
+      ICVUHVVCUXMTZVKAVVFVVGAVUCVUGVYEVPVUHUXMBVVCVXQYDNWEWFXPZWPVUHVVQUXQVVTWP
+      CFHUXLUXOVULJKUVGXQUVIZXRVUKUYIVUNSZUXQVUKUYEVUMUYHUXOFVUKUYEHUYDUXJVNZQR
+      ZUXRUYDUQZFRVUMVUKCFUYDHDUXJUXRJKVUHVUAVUIVVBWPVUKUYCCUYDXSZUXJUXSUMZCUYD
+      XSZVUKGUYCICVUKVVCUYCTZVKZAVVFVVGAVUCVUGVUIVYOXTVYPDBVVCADBVLZVUCVUGVUIVY
+      OAVXBDBDEWHPYAZYBVYOVVCDTVUKVVCDUXTYCWAVRNWEWFVUIVYLVYNVSVUHVUIUYCVYMCUYD
+      VUIUYCUXJDUXSUFZUMZVYMDUXGUXSYEZVUIVYSUXSUXJVUIUXSDVLVYSUXSSUXRDYFUXSDYGW
+      TYHVIYIWAYJVUHVWGVUIVXKWPVUHVUIVQZVUHUXRUXJTZXCZVUIVUHUXRUXGTZXCZWUDVVOWU
+      FVUIWUEVKZWUCWUGWUEVUIWUEVQYKUXRDUXGXNYLVHWPWGVUKVYJUXLVYKVULFVUHVYJUXLSV
+      UIVUHVYIUXKHQVUHGUYCUXJIUXJUYCVLVUHUXJVYTUYCUXJVYSWHWUAYOWIWJUKWPVUKUXRUY
+      CTZVVQVYKVULSVUKVUIVVPWUHWUBVVRUXRDUXTXNYMVUHVVQVUIVVTWPGUXRIUYCUYDCUYDUT
+      WNWEUNWOVUKUYGUXNHQVUKGUYFUXMIVUKVUJXCZUYFUXMSVUKVWSVUIWUIAVWSVUCVUGVUIOW
+      SWUBDEUXRXGWEWUIUYFUXMEUXSUFZUMZUXMEUXGUXSYEZWUIWUKUXMUHUMUXMWUIWUJUHUXMW
+      UJUHSWUIEUXRYNYPYHUXMYQYRVIVHULUKUNWPYSXIVUHVUJVKZUXQUYJWUMUXQVKUYBVUNUYI
+      VUHUXQVUOVUJVYGXRWUMVYHUXQWUMUYIUXLUXOVULFRZFRZVUNWUMUYEUXLUYHWUNFWUMUYDU
+      XKHQWUMGUYCUXJIWUMVUIXCZUYCUXJSVUHVWOVUJWUPAVWOVUCVUGAVWSVWOOVXAWTVOEDUXR
+      XGUVJWUPUYCVYTUXJWUAWUPVYTUXJUHUMUXJWUPVYSUHUXJVYSUHSWUPDUXRYNYPYHUXJYQYR
+      VIVHULUKWUMUYHHUYGUXMVNZQRZUXRUYGUQZFRWUNWUMCFUYGHEUXMUXRJKVUHVUAVUJVVBWP
+      WUMUYFCUYGXSZUXMUXSUMZCUYGXSZWUMGUYFICWUMVVCUYFTZVKZAVVFVVGAVUCVUGVUJWVCX
+      TWVDEBVVCAEBVLZVUCVUGVUJWVCAVXBEBEDUVKPYAZYBWVCVVCETWUMVVCEUXTYCWAVRNWEWF
+      VUJWUTWVBVSVUHVUJUYFWVACUYGVUJUYFWUKWVAWULVUJWUJUXSUXMVUJUXSEVLWUJUXSSUXR
+      EYFUXSEYGWTYHVIYIWAYJVUHVXPVUJVYDWPVUHVUJVQZVUHUXRUXMTZXCZVUJVUHWUFWVIVVO
+      WUFVUJWUEVKZWVHWVJWUEVUJWUEVQYKUXREUXGXNYLVHWPWGWUMWURUXOWUSVULFVUHWURUXO
+      SVUJVUHWUQUXNHQVUHGUYFUXMIUXMUYFVLVUHUXMWUKUYFUXMWUJWHWULYOWIWJUKWPWUMUXR
+      UYFTZVVQWUSVULSWUMVUJVVPWVKWVGVVRUXREUXTXNYMVUHVVQVUJVVTWPGUXRIUYFUYGCUYG
+      UTWNWEUNWOUNVUHWUOVUNSVUJVUHWUOUXLVULUXOFRZFRZVUNVUHWUNWVLUXLFVUHVUAVWBVV
+      QWUNWVLSVVBVYFVVTCFHUXOVULJKUVLXKUKVUHUYQVWAVVQVWBVUNWVMSAUYQVUCVUGUYRVOV
+      XMVVTVYFCFHUXLVULUXOJKUVMXQYSWPWOWPYSXIVUHUXRVXBTZVUIVUJWBVUHVVKWVNVVMAVV
+      KWVNVSVUCVUGABVXBUXRPXBVOYJUXRDEWCWTWDMUVNAUVSUWEUWBUWGFAUVRUWDHQAGUVQDIA
+      VYQUVQDSVYRDBYTWTULUKAUWAUWFHQAGUVTEIAWVEUVTESWVFEBYTWTULUKUNWO $.
+  $}
+
+  ${
+    $d k M $.
+    gfsumsnd.b $e |- B = ( Base ` G ) $.
+    gfsumsnd.g $e |- ( ph -> G e. CMnd ) $.
+    gfsumsnd.m $e |- ( ph -> M e. V ) $.
+    gfsumsnd.c $e |- ( ph -> C e. B ) $.
+    gfsumsnd.s $e |- ( ( ph /\ k = M ) -> A = C ) $.
+    ${
+      $d A q $.  $d B q $.  $d C q $.  $d M k q $.  $d ph q $.
+      gfsumsnfd.p $e |- F/ k ph $.
+      gfsumsnfd.c $e |- F/_ k C $.
+      $( Group sum of a singleton, deduction form, using bound-variable
+         hypotheses instead of distinct variable conditions.  (Contributed by
+         Mario Carneiro, 19-Dec-2014.)  (Revised by Thierry Arnoux,
+         28-Mar-2018.)  (Revised by AV, 11-Dec-2019.) $)
+      gfsumsnfd $p |- ( ph -> ( G gfsum ( k e. { M } |-> A ) ) = C ) $=
+        ( vq co c0 wcel wceq csn cmpt cgfsu cres cfv cplusg c0g eqid wf cun csb
+        cv wa wral elsni ex syl5 ralrimi nfcsb1v nfeq csbeq1a eqeq1d rspc mpan9
+        adantr eqeltrd cbvmpt fmptd uncom un0 eqtri feq2i sylibr cfn 0fi a1i wn
+        nfcv noel gfsump1 res0 oveq2i ccmn gfsum0 syl eqtrid cvv nfv vex simpll
+        nfan wnfc simpr simplr eqtrd syl2anc csbiedf snidg fvmptd2 oveq12d cmnd
+        cmnmndd mndlid 3eqtrd ) AFEGUAZBUBZUCQFXFRUDZUCQZGXFUEZFUFUEZQFUGUEZDXJ
+        QZDACXJXFFHRGIXJUHZJAXECXFUIRXEUJZCXFUIAPXEEPULZBUKZCXFAXOXESZUMXPDCABD
+        TZEXEUNXQXPDTZAXREXENEULZXESXTGTZAXRXTGUOAYAXRMUPUQURXRXSEXOXEEXPDEXOBU
+        SZOUTXTXOTZBXPDEXOBVAZVBVCVDADCSZXQLVEVFEPXEBXPPBVRYBYDVGZVHXNXECXFXNXE
+        RUJXERXEVIXEVJVKVLVMRVNSAVOVPKGRSVQAGVSVPVTAXHXKXIDXJAXHFRUCQZXKXGRFUCX
+        FWAWBAFWCSYGXKTJFWDWEWFAPGXPDXEXFCYFAXOGTZUMZEXOBDWGAYHENYHEWHWKEDWLYIO
+        VPXOWGSYIPWIVPYIYCUMZAYAXRAYHYCWJYJXTXOGYIYCWMAYHYCWNWOMWPWQAGHSGXESKGH
+        WRWELWSWTAFXASYEXLDTAFJXBLCXJFDXKIXMXKUHXCWPXD $.
+    $}
+  $}
+
+  ${
+    $d k A $.  $d k B $.  $d k G $.  $d k M $.  $d k ph $.
+    gfsumunsnd.b $e |- B = ( Base ` G ) $.
+    gfsumunsnd.p $e |- .+ = ( +g ` G ) $.
+    gfsumunsnd.g $e |- ( ph -> G e. CMnd ) $.
+    gfsumunsnd.a $e |- ( ph -> A e. Fin ) $.
+    gfsumunsnd.f $e |- ( ( ph /\ k e. A ) -> X e. B ) $.
+    gfsumunsnd.m $e |- ( ph -> M e. V ) $.
+    gfsumunsnd.d $e |- ( ph -> -. M e. A ) $.
+    gfsumunsnd.y $e |- ( ph -> Y e. B ) $.
+    gfsumunsnd.s $e |- ( ( ph /\ k = M ) -> X = Y ) $.
+    ${
+      gfsumunsnfd.0 $e |- F/_ k Y $.
+      $( Append an element to a finite group sum, using bound-variable
+         hypotheses instead of distinct variable conditions.  (Contributed by
+         Mario Carneiro, 19-Dec-2014.)  (Revised by AV, 11-Dec-2019.) $)
+      gfsumunsnfd $p |- ( ph -> ( G gfsum ( k e. ( A u. { M } ) |-> X ) ) =
+        ( ( G gfsum ( k e. A |-> X ) ) .+ Y ) ) $=
+        ( csn cun cmpt cgfsu co wcel wn unsnfi syl3anc cv wo elun wa wceq elsni
+        sylan2 adantr eqeltrd jaodan sylan2b c0 disjsn sylibr gfsummptfidmsplit
+        cfn cin eqidd nfv gfsumsnfd oveq2d eqtrd ) AFEBGUAZUBZIUCUDUEFEBIUCUDUE
+        ZFEVLIUCUDUEZDUEVNJDUEAVMCBVLDEFIKLMABVEUFGHUFGBUFUGZVMVEUFNPQBGHUHUIEU
+        JZVMUFAVQBUFZVQVLUFZUKICUFZVQBVLULAVRVTVSOAVSUMIJCVSAVQGUNIJUNVQGUOSUPA
+        JCUFVSRUQURUSUTAVPBVLVFVAUNQBGVBVCAVMVGVDAVOJVNDAICJEFGHKMPRSAEVHTVIVJV
+        K $.
+    $}
+
+    $d k Y $.
+    $( Append an element to a finite group sum.  (Contributed by Mario
+       Carneiro, 19-Dec-2014.)  (Revised by AV, 2-Jan-2019.)  (Proof shortened
+       by AV, 11-Dec-2019.) $)
+    gfsumunsnd $p |- ( ph -> ( G gfsum ( k e. ( A u. { M } ) |-> X ) ) =
+      ( ( G gfsum ( k e. A |-> X ) ) .+ Y ) ) $=
+      ( nfcv gfsumunsnfd ) ABCDEFGHIJKLMNOPQRSEJTUA $.
+  $}
+
+  ${
+    $d A w y z $.  $d B w y z $.  $d F w y z $.  $d G w y z $.  $d ph w y z $.
+    gfsumres.b $e |- B = ( Base ` G ) $.
+    gfsumres.z $e |- .0. = ( 0g ` G ) $.
+    gfsumres.g $e |- ( ph -> G e. CMnd ) $.
+    gfsumres.a $e |- ( ph -> A e. Fin ) $.
+    gfsumres.f $e |- ( ph -> F : A --> B ) $.
+
+    ${
+      $d .0. w x $.  $d A k $.  $d A q z $.  $d A r y z $.  $d A s y $.
+      $d A w x z $.  $d B r y z $.  $d B w y z $.  $d F k $.  $d F r y z $.
+      $d F w x z $.  $d G r y z $.  $d G w y z $.  $d W q z $.  $d W r y z $.
+      $d W s y $.  $d W w x z $.  $d ph r y z $.  $d ph w y z $.
+      gfsumres.s $e |- ( ph -> A. x e. ( A \ W ) ( F ` x ) = .0. ) $.
+      gfsumres.w $e |- ( ph -> W e. Fin ) $.
+      gfsumres.ss $e |- ( ph -> W C_ A ) $.
+      $( Extend a finite group sum by padding outside with zeroes.
+         (Contributed by Mario Carneiro, 15-Dec-2014.)  (Revised by Mario
+         Carneiro, 24-Apr-2016.)  (Revised by AV, 3-Jun-2019.)  (Revised by Jim
+         Kingdon, 24-Sep-2026.) $)
+      gfsumres $p |- ( ph -> ( G gfsum ( F |` W ) ) = ( G gfsum F ) ) $=
+        ( cgfsu co wceq oveq2d vw vy vz vr vs vq cres cin cdm wf wrel frel 3syl
+        resdm fdmd reseq2d eqtr3d cv c0 csn cun ineq2 reseq2 eqeq12d in0 oveq2i
+        reseq2i a1i cfn wcel wa wss cdif cfv cplusg simpr ad2antrr inss2 simprl
+        wn cmpt sstrid feqresmpt adantr oveq1d eqid simplr wel sselda ffvelcdmd
+        ccmn simprr eldifad eldifbd fveq2 adantl gfsumunsnd snssd unssd 3eqtr4d
+        indi snssi dfss1 sylib uneq2d eqtrid eqtrd wdc wral fissfi syl3anc sylc
+        ssralv infidc syl2anc elinel2 sylan2 nsyl 3eqtr4rd cmnd cmnmndd fssresd
+        gfsumcl mndrid fveqeq2 ad4antr eldifd rspcdva disjsn biimpri un0 eqtrdi
+        sylan9eqr wo eleq1w dcbid exmiddc syl mpjaodan ex findcard2sd 3eqtr2rd
+        df-ss ) AFEQRFECUGZQRZFEGCUHZUGZQRZFEGUGZQRAEUUDFQAEEUIZUGZEUUDACDEUJZE
+        UKUUKESMCDEULEUNUMAUUJCEACDEMUOUPUQTAFEGUAURZUHZUGZQRZFEUUMUGZQRZSFEGUS
+        UHZUGZQRZFEUSUGZQRZSZFEGUBURZUHZUGZQRZFEUVEUGZQRZSZFEGUVEUCURZUTZVAZUHZ
+        UGZQRZFEUVNUGZQRZSZUUHUUESUAUBUCCUUMUSSZUUPUVAUURUVCUWAUUOUUTFQUWAUUNUU
+        SEUUMUSGVBUPTUWAUUQUVBFQUUMUSEVCTVDUUMUVESZUUPUVHUURUVJUWBUUOUVGFQUWBUU
+        NUVFEUUMUVEGVBUPTUWBUUQUVIFQUUMUVEEVCTVDUUMUVNSZUUPUVQUURUVSUWCUUOUVPFQ
+        UWCUUNUVOEUUMUVNGVBUPTUWCUUQUVRFQUUMUVNEVCTVDUUMCSZUUPUUHUURUUEUWDUUOUU
+        GFQUWDUUNUUFEUUMCGVBUPTUWDUUQUUDFQUUMCEVCTVDUVDAUUTUVBFQUUSUSEGVEVGVFVH
+        AUVEVIVJZVKZUVECVLZUVLCUVEVMVJZVKZVKZUVKUVTUWJUVKVKZUVLGVJZUVTUWLVTZUWK
+        UWLVKZUVJUVLEVNZFVOVNZRZFUDUVFUDURZEVNZWAZQRZUWOUWPRZUVSUVQUWKUWQUXBSUW
+        LUWKUVJUXAUWOUWPUWKUVHUVJUXAUWJUVKVPZUWJUVHUXASUVKUWJUVGUWTFQUWJUDCDUVF
+        EAUULUWEUWIMVQZUWJUVFUVECGUVEVRUWFUWGUWHVSZWBZWCTWDUQWEWDUWJUVSUWQSZUVK
+        UWLUWJFUDUVNUWSWAZQRFUDUVEUWSWAZQRZUWOUWPRUVSUWQUWJUVEDUWPUDFUVLCUWSUWO
+        IUWPWFZAFWKVJUWEUWIKVQZAUWEUWIWGZUWJUDUBWHZVKCDUWREUWJUULUXNUXDWDUWJUVE
+        CUWRUXEWIZWJUWJUVLCUVEUWFUWGUWHWLZWMZUWJUVLCUVEUXPWNZUWJCDUVLEUXDUXQWJZ
+        UWRUVLSUWSUWOSUWJUWRUVLEWOWPZWQUWJUVRUXHFQUWJUDCDUVNEUXDUWJUVEUVMCUXEUW
+        JUVLCUXQWRZWSWCTUWJUVJUXJUWOUWPUWJUVIUXIFQUWJUDCDUVEEUXDUXEWCTWEWTZVQUW
+        NUVQFUDUVFUVMVAZUWSWAZQRZUXBUWNUVPUYDFQUWNUVPEUYCUGZUYDUWNUVOUYCEUWLUVO
+        UYCSUWKUWLUVOUVFGUVMUHZVAZUYCGUVEUVMXAZUWLUYGUVMUVFUWLUVMGVLUYGUVMSUVLG
+        XBUVMGXCXDXEXFWPUPUWJUYFUYDSUVKUWLUWJUDCDUYCEUXDUWJUVFUVMCUXFUYAWSWCVQX
+        GTUWJUYEUXBSUVKUWLUWJUVFDUWPUDFUVLCUWSUWOIUXKUXLUWJGVIVJZUEUBWHXHZUEGXI
+        ZUVFVIVJAUYJUWEUWIOVQUWJGCVLZUYKUECXIZUYLAUYMUWEUWIPVQUWJUWGCVIVJZUWEUY
+        NUXEAUYOUWEUWILVQUXMUECUVEXJXKUYKUEGCXMXLUEGUVEXNXOUWJUWRUVFVJZVKCDUWRE
+        UWJUULUYPUXDWDUYPUWJUXNUWRCVJUWRGUVEXPUXOXQWJUXQUWJUCUBWHUVLUVFVJUXRUVL
+        GUVEXPXRUXSUXTWQVQXGXSUWKUWMVKZUVJHUWPRZUVJUVSUVQUWJUYRUVJSZUVKUWMUWJFX
+        TVJUVJDVJUYSUWJFUXLYAUWJUVEDUVIFHIJUXLUXMUWJCDUVEEUXDUXEYBYCDUWPFUVJHIU
+        XKJYDXOVQUYQUVSUWQUYRUWJUXGUVKUWMUYBVQUYQUWOHUVJUWPUYQBURZEVNHSZUWOHSBC
+        GVMZUVLUYTUVLHEYEAVUABVUBXIUWEUWIUVKUWMNYFUYQUVLCGUWJUVLCVJUVKUWMUXQVQU
+        WKUWMVPYGYHTXGUWMUWKUVQUVHUVJUWMUVPUVGFQUWMUVOUVFEUWMUVOUYHUVFUYIUWMUYH
+        UVFUSVAUVFUWMUYGUSUVFUYGUSSUWMGUVLYIYJXEUVFYKYLXFUPTUXCYMXSUWKUWLXHZUWL
+        UWMYNUWJVUCUVKUWJUFURZGVJZXHZVUCUFCUVLVUDUVLSVUEUWLUFUCGYOYPAVUFUFCXIZU
+        WEUWIAUYMUYOUYJVUGPLOUFCGXJXKVQUXQYHWDUWLYQYRYSYTLUUAAUUGUUIFQAUUFGEAUY
+        MUUFGSPGCUUCXDUPTUUB $.
+    $}
+  $}
+
+
+$(
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+  Iterated sum over a finitely supported function
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+$)
+
+  $c gsum $.
+
+  $( Extend class notation to include iterated sums over finitely supported
+     functions. $)
+  cgsu $a class gsum $.
+
+  ${
+    $d f k s w x $.
+    $( Define the finite group sum (iterated sum) over an unordered finitely
+       supported function.
+
+       Given ` G gsum F ` where ` F : A --> ( Base `` G ) ` , the set of
+       indices is ` A ` and the values are given by ` F ` at each index.  For
+       this notation, ` F ` is finitely supported and ` G ` is a commutative
+       monoid, and the sum adds up these elements in some order (the sum does
+       not depend on the order).
+
+       Because of ~ fdmfifsupp , ` A ` being finite is sufficient to satisfy
+       the finitely supported condition, and many of our theorems, such as
+       ~ gsumvalfi , are for ` A ` being finite.
+
+       For a sum indexed by consecutive integers (and thus defining an order
+       for the sum), see ~ df-gzsum .  (Contributed by Jim Kingdon,
+       23-Mar-2026.) $)
+    df-gsumfsupp $a |- gsum = ( w e. CMnd , f e. _V |-> ( iota x
+        E. s e. Fin ( s C_ dom f /\
+        A. k e. ( dom f \ s ) ( f ` k ) = ( 0g ` w ) /\
+        x = ( w gfsum ( f |` s ) ) ) ) ) $.
+  $}
+
+  ${
+    $d A u v $.  $d S x $.  $d T x $.  $d ph x $.  $d u v x $.
+    gsumfsuppmolemfi.dc $e |- ( ph -> A. u e. A A. v e. A DECID u = v ) $.
+    gsumfsuppmolemfi.s $e |- ( ph -> S C_ A ) $.
+    gsumfsuppmolemfi.t $e |- ( ph -> T C_ A ) $.
+    gsumfsuppmolemfi.sfi $e |- ( ph -> S e. Fin ) $.
+    gsumfsuppmolemfi.tfi $e |- ( ph -> T e. Fin ) $.
+    $( Lemma for ~ gsumfsuppmo .  There are only finitely many indexes at which
+       the value we are summing could be nonzero.  (Contributed by Jim Kingdon,
+       4-Dec-2026.) $)
+    gsumfsuppmolemfi $p |- ( ph -> ( S u. T ) e. Fin ) $=
+      ( vx cfn wcel cin cun cv wdc wral adantr wa weq sselda wss elssdc syl2anc
+      ralrimiva infidc unfiin syl3anc ) AEMNZFMNZEFOMNZEFPMNJKAUKLQZFNRZLESUMJA
+      UOLEAUNENZUACBFDUNACBUBRBDSCDSUPGTAEDUNHUCAFDUDUPITAULUPKTUEUGLEFUHUFEFUI
+      UJ $.
+  $}
+
+  ${
+    gsumfsuppmo.b $e |- B = ( Base ` W ) $.
+    gsumfsuppmo.z $e |- .0. = ( 0g ` W ) $.
+    gsumfsuppmo.w $e |- ( ph -> W e. CMnd ) $.
+    gsumfsuppmo.f $e |- ( ph -> F : A --> B ) $.
+    gsumfsuppmo.s $e |- ( ph -> F finSupp .0. ) $.
+    gsumfsuppmo.dc $e |- ( ph -> A. u e. A A. v e. A DECID u = v ) $.
+
+    ${
+      $d .0. k $.  $d A u v $.  $d F k $.  $d S k $.  $d T k $.  $d k ph $.
+      gsumfsuppmolem.sfi $e |- ( ph -> S e. Fin ) $.
+      gsumfsuppmolem.s $e |- ( ph -> S C_ A ) $.
+      gsumfsuppmolem.s0 $e |- ( ph -> A. k e. ( A \ S ) ( F ` k ) = .0. ) $.
+      gsumfsuppmolem.tfi $e |- ( ph -> T e. Fin ) $.
+      gsumfsuppmolem.t $e |- ( ph -> T C_ A ) $.
+      gsumfsuppmolem.t0 $e |- ( ph -> A. k e. ( A \ T ) ( F ` k ) = .0. ) $.
+      ${
+        $( Lemma for ~ gsumfsuppmo .  Showing that any two possible values of
+           the group sum are equal.  (Contributed by Jim Kingdon,
+           8-Dec-2026.) $)
+        gsumfsuppmolem $p |- ( ph
+            -> ( W gfsum ( F |` S ) ) = ( W gfsum ( F |` T ) ) ) $=
+          ( cun cres cgfsu co gsumfsuppmolemfi unssd fssresd cfv wceq cdif wcel
+          cv wa simpr eldifad fvresd wi elun sseld jaod biimtrid adantr eldifbd
+          wo mpd eldifd r19.21bi syldan eqtrd ralrimiva ssun1 gfsumres resabs1d
+          wss a1i oveq2d ssun2 eqtr3d 3eqtr3d ) AJIFGUDZUEZFUEZUFUGJWDUFUGZJIFU
+          EZUFUGJIGUEZUFUGZAHWCEWDJFKLMNABCDFGQSUBRUAUHZADEWCIOAFGDSUBUIUJZAHUO
+          ZWDUKZKULZHWCFUMZAWLWOUNZUPZWMWLIUKZKWQWLWCIWQWLWCFAWPUQZURZUSAWPWLDF
+          UMZUNWRKULZWQWLDFWQWLWCUNZWLDUNZWTAXCXDUTZWPXCWLFUNZWLGUNZVGAXDWLFGVA
+          AXFXDXGAFDWLSVBAGDWLUBVBVCVDZVEVHWQWLWCFWSVFVIAXBHXATVJVKVLVMRFWCVQAF
+          GVNVRZVOAWEWGJUFAIFWCXIVPVSAJWDGUEZUFUGWFWIAHWCEWDJGKLMNWJWKAWNHWCGUM
+          ZAWLXKUNZUPZWMWRKXMWLWCIXMWLWCGAXLUQZURZUSAXLWLDGUMZUNXBXMWLDGXMXCXDX
+          OAXEXLXHVEVHXMWLWCGXNVFVIAXBHXPUCVJVKVLVMUAGWCVQAGFVTVRZVOAXJWHJUFAIG
+          WCXQVPVSWAWB $.
+      $}
+    $}
+
+    ${
+      $d .0. j k s t x y $.  $d A j k s t x y $.  $d A u v $.
+      $d F j k s t x y $.  $d W j k s t x y $.  $d ph j s t x y $.
+      $( There is at most one possible value for the group sum over a finitely
+         supported function.  (Contributed by Jim Kingdon, 8-Dec-2026.) $)
+      gsumfsuppmo $p |- ( ph -> E* x E. s e. Fin ( s C_ A /\
+          A. k e. ( A \ s ) ( F ` k ) = .0. /\
+          x = ( W gfsum ( F |` s ) ) ) ) $=
+        ( cv wceq cfn vy vt vj wss cfv cdif wral cres cgfsu co w3a wrex wal wmo
+        wa wi difeq2 raleqdv reseq2 oveq2d eqeq2d 3anbi123d cbvrexv anbi2i wcel
+        sseq1 ccmn ad4antr wf cfsupp wbr simp-4r simpr1 ad2antrr simpr2 fveqeq2
+        wdc cbvralv sylib simplr gsumfsuppmolem simpr3 rexlimdva2 impd biimtrid
+        3eqtr4d alrimivv eqeq1 3anbi3d rexbidv mo4 sylibr ) AKRZEUDZGRZHUEJSZGE
+        WMUFZUGZBRZIHWMUHZUIUJZSZUKZKTULZWNWRUARZXASZUKZKTULZUOZWSXESZUPZUAUMBU
+        MXDBUNAXKBUAXIXDUBRZEUDZWPGEXLUFZUGZXEIHXLUHZUIUJZSZUKZUBTULZUOAXJXHXTX
+        DXGXSKUBTWMXLSZWNXMWRXOXFXRWMXLEVFYAWPGWQXNWMXLEUQURYAXAXQXEYAWTXPIUIWM
+        XLHUSUTVAVBVCVDAXDXTXJAXCXTXJUPKTAWMTVEZUOZXCUOZXSXJUBTYDXLTVEZUOZXSUOZ
+        XAXQWSXEYGCDEFWMXLUCHIJLMAIVGVEYBXCYEXSNVHAEFHVIYBXCYEXSOVHAHJVJVKYBXCY
+        EXSPVHADRCRSVQCEUGDEUGYBXCYEXSQVHAYBXCYEXSVLYDWNYEXSYCWNWRXBVMVNYDUCRZH
+        UEJSZUCWQUGZYEXSYDWRYJYCWNWRXBVOWPYIGUCWQWOYHJHVPZVRVSVNYDYEXSVTYFXMXOX
+        RVMYGXOYIUCXNUGYFXMXOXRVOWPYIGUCXNYKVRVSWAYDXBYEXSYCWNWRXBWBVNYFXMXOXRW
+        BWFWCWCWDWEWGXDXHBUAXJXCXGKTXJXBXFWNWRWSXEXAWHWIWJWKWL $.
+    $}
+
+    ${
+      $d .0. k s t x $.  $d A k s t x $.  $d A u v $.  $d F k s t x $.
+      $d W k s t x $.  $d ph s t x $.
+      $( There is exactly one possible value for the group sum over a finitely
+         supported function.  (Contributed by Jim Kingdon, 8-Dec-2026.) $)
+      gsumfsuppeu $p |- ( ph -> E! x E. s e. Fin ( s C_ A /\
+          A. k e. ( A \ s ) ( F ` k ) = .0. /\
+          x = ( W gfsum ( F |` s ) ) ) ) $=
+        ( cv wceq cfn vt wss cfv cdif wral cres cgfsu w3a wrex wex wmo weu wcel
+        co cdm fsuppssal ccmn adantr simpr1 simpr2 fdmd sseqtrd fssresd gfsumcl
+        wa wf sseq1 difeq2 raleqdv reseq2 oveq2d eqeq2d 3anbi123d difeq1d mpbid
+        simpr3 wb eqidd 3jca rspcedvdw eqeq1 3anbi3d rexbidv spcegv gsumfsuppmo
+        sylc exlimddv eu5 sylanbrc ) AKRZEUBZGRHUCJSZGEWJUDZUEZBRZIHWJUFZUGUNZS
+        ZUHZKTUIZBUJZWTBUKWTBULAUARZTUMZXBHUOZUBZWLGXDXBUDZUEZUHZXAUAAUAGHJPUPA
+        XHVEZIHXBUFZUGUNZFUMWKWNXKWQSZUHZKTUIZXAXIXBFXJIJLMAIUQUMXHNURAXCXEXGUS
+        ZXIEFXBHAEFHVFXHOURXIXBXDEAXCXEXGUTAXDESXHAEFHOVAZURVBZVCVDXIXMXBEUBZWL
+        GEXBUDZUEZXKXKSZUHKXBTWJXBSZWKXRWNXTXLYAWJXBEVGYBWLGWMXSWJXBEVHVIYBWQXK
+        XKYBWPXJIUGWJXBHVJVKVLVMXOXIXRXTYAXQXIXGXTAXCXEXGVPAXGXTVQXHAWLGXFXSAXD
+        EXBXPVNVIURVOXIXKVRVSVTWTXNBXKFWOXKSZWSXMKTYCWRXLWKWNWOXKWQWAWBWCWDWFWG
+        ABCDEFGHIJKLMNOPQWEWTBWHWI $.
+    $}
+  $}
+
+  ${
+    $d A k s x $.  $d A u v $.  $d F f k s w x $.  $d G s x $.
+    $d W f k s w x $.  $d ph s x $.  $d ph u v $.
     gsumvalfi.b $e |- B = ( Base ` W ) $.
     gsumvalfi.w $e |- ( ph -> W e. CMnd ) $.
     gsumvalfi.f $e |- ( ph -> F : A --> B ) $.
@@ -168410,70 +168969,34 @@ $)
     $( Value of the finite group sum over an unordered finite set.
        (Contributed by Jim Kingdon, 24-Mar-2026.) $)
     gsumvalfi $p |- ( ph -> ( W gsum F ) = ( W gzsum ( F o. G ) ) ) $=
-      ( vg vx co wcel cfv wceq wa cvv c0 vy vh vp vq vr vs vw vf cgsu cdm chash
-      cfn c1 cfz cv wf1o ccom cgzsu wex cio ccmn fexd weu wal cxp fngzsum elexd
-      wi wfn f1of syl 1zzd cn0 hashcl nn0zd fzfigd coexg syl2anc fnovex mp3an2i
-      fdmd eqeltrd eqidd fveq2d oveq2d f1oeq123d mpbird jca f1oeq1 coeq2 eqeq2d
-      anbi12d elabd eqeq1 anbi2d exbidv anandi cbvexv cc0 cplusg cseq ccnv cmnd
-      wf cn ad2antrr cmnmndd simprl simprr eqid mndcl cmncom sylancom ad3antrrr
-      syl3anc f1oeq3d mpbid adantr f1ocnv simplrl feq3d fcod ffvelcdmd 3eqtr4rd
-      simpr fvco3 eqtrd sylancl gzsumval2 simplrr wb sylib simpld coeq2d eqtrdi
-      vex f00 ex exlimdv iotabidv w3a mndass cuz elnnuz biimpi adantl plusgslid
-      ssidd slotex f1oco ad4antr f1ocnvfv2 3syl feq2d seqf1og 3eqtr4d fihasheq0
-      c0g co02 gzsum0 3eqtrd wo elnn0 mpjaodan com23 imp biimtrid impr sylan2br
-      anasss alrimivv eu4 sylanbrc euiotaex oveq1 eleq1d coeq1 df-gsumfi ovmpog
-      dmeq iota2 ) AFDUINZDUJZULOZUMUWCUKPZUNNZUWCLUOZUPZMUOZFDUWGUQZURNZQZRZLU
-      SZRZMUTZFDEUQZURNZAFVAOZDSOZUWPSOZUWBUWPQHABCULDIJVBZAUWOMVCZUXAAUWOMUSUW
-      OUWDUWHUAUOZUWKQZRZLUSZRZRZUWIUXDQZVHZUAVDMVDUXCAUWOUWDUWHUWRUWKQZRZLUSZR
-      ZMUWRURSSVEVIAFSOUWQSOZUWRSOZVFAFVAHVGAUWTESOUXPUXBAUMBUKPZUNNZBULEAUXSBE
-      UPZUXSBEXDKUXSBEVJVKAUMUXRAVLAUXRABULOUXRVMOJBVNVKZVOVPVBZDESSVQVRFUWQSSU
-      RVSVTZAUWDUXNAUWCBULABCDIWAZJWBZAUXMUWFUWCEUPZUWRUWRQZRLEUYBAUYFUYGAUYFUX
-      TKAUWFUXSUWCBEEAEWCAUWEUXRUMUNAUWCBUKUYDWDZWEUYDWFWGAUWRWCWHUWGEQZUWHUYFU
-      XLUYGUWFUWCUWGEWIUYIUWKUWRUWRUYIUWJUWQFURUWGEDWJWEWKWLWMWHZUWIUWRQZUWNUXN
-      UWDUYKUWMUXMLUYKUWLUXLUWHUWIUWRUWKWNWOWPWOZWMAUXKMUAAUXIUXJUXIAUWDUWNUXGR
-      ZRUXJUWDUWNUXGWQAUWDUYMUXJAUWDRZUWNUXGUXJUXGUWFUWCUBUOZUPZUXDFDUYOUQZURNZ
-      QZRZUBUSUYNUWNRZUXJUXFUYTLUBUWGUYOQZUWHUYPUXEUYSUWFUWCUWGUYOWIVUBUWKUYRUX
-      DVUBUWJUYQFURUWGUYODWJWEWKWLWRVUAUYTUXJUBUYNUWNUYTUXJVHZAUWNVUCVHUWDAUYTU
-      WNUXJAUYTUWNUXJVHAUYTRZUWMUXJLVUDUWMUXJVUDUWMRZUWEXEOZUXJUWEWSQZVUEVUFRZU
-      YRUWKUXDUWIVUHUWEFWTPZUYQUMXAPUWEVUIUWJUMXAPUYRUWKVUHUCUDUECVUICUFUWGXBZU
-      YOUQZUWJUYQUMUWESSSVUHUCUOZCOZUDUOZCOZRZRZFXCOZVUMVUOVULVUNVUINZCOVUEVURV
-      UFVUPVUEFAUWSUYTUWMHXFZXGZXFVUHVUMVUOXHZVUHVUMVUOXIZCVUIFVULVUNGVUIXJZXKX
-      OVUQUWSVUMVUOVUSVUNVULVUINQVUEUWSVUFVUPVUTXFVVBVVCCVUIFVULVUNGVVDXLXOVUHV
-      UMVUOUEUOZCOUUAZVURVUSVVEVUINVULVUNVVEVUINVUINQVUEVURVUFVVFVVAXFCVUIFVULV
-      UNVVEGVVDUUBXMVUFUWEUMUUCPOZVUEVUFVVGUWEUUDUUEUUFZVUHCUUHVUHUWSVUISOAUWSU
-      YTUWMVUFHXNZFWTVAUUGUUIVKVUHBUWFVUJUPZUWFBUYOUPZUWFUWFVUKUPVUHUWFBUWGUPZV
-      VJVUEVVLVUFVUEUWHVVLVUDUWHUWLXHZVUEUWCBUWFUWGAUWCBQUYTUWMUYDXFZXPXQXRZUWF
-      BUWGXSVKVUEVVKVUFVUEUYPVVKAUYPUYSUWMXTZVUEUWCBUWFUYOVVNXPXQXRUWFBUWFVUJUY
-      OUUJVRVUHVULUWFOZRZUWFCVULUWJVVRUWFBCDUWGABCDXDZUYTUWMVUFVVQIUUKVUEUWFBUW
-      GXDZVUFVVQVUEUWFUWCUWGXDZVVTVUEUWHVWAVVMUWFUWCUWGVJZVKVUEUWCBUWGUWFVVNYAX
-      QZXFYBVUHVVQYEYCVUHUFUOZUWFOZRZVWDVUKPZUWGPZDPZVWDUYOPZDPZVWGUWJPZVWDUYQP
-      ZVWFVWHVWJDVWFVWHVWJVUJPZUWGPZVWJVWFVWGVWNUWGVUHVWEUWFBUYOXDZVWGVWNQVUEVW
-      PVUFVWEVUEUWFUWCUYOXDZVWPVUEUYPVWQVVPUWFUWCUYOVJZVKVUEUWCBUYOUWFVVNYAXQZX
-      FZUWFBVWDVUJUYOYFXMZWDVWFVVLVWJBOVWOVWJQVUHVVLVWEVVOXRVWFUWFBVWDUYOVWTVUH
-      VWEYEYCZUWFBVWJUWGUULVRYGWDVWFVVTVWGUWFOVWLVWIQVUEVVTVUFVWEVWCXFVWFVWGVWN
-      UWFVXAVWFBUWFVWJVUJVUEBUWFVUJXDZVUFVWEVUEUWCUWFVUJXDZVXCVUEUWHUWCUWFVUJUP
-      VXDVVMUWFUWCUWGXSUWCUWFVUJVJUUMVUEUWCBUWFVUJVVNUUNXQXFVXBYCWBUWFBVWGDUWGY
-      FVRVUHVWEVWPVWMVWKQVWTUWFBVWDDUYOYFXMYDVUEUWJSOZVUFVUEUWTUWGSOVXEAUWTUYTU
-      WMUXBXFZLYPDUWGSSVQYHXRVUEUYQSOZVUFVUEUWTUYOSOVXGVXFUBYPDUYOSSVQYHXRUUOVU
-      HCVUIUYQFUMUWEVAGVVDVVIVVHVUHUWFBCDUYOAVVSUYTUWMVUFIXNZVUEVWPVUFVWSXRYBYI
-      VUHCVUIUWJFUMUWEVAGVVDVVIVVHVUHUWFBCDUWGVXHVUHVWAVVTVUHUWHVWAVUDUWHUWLVUF
-      XTVWBVKVUHUWCBUWGUWFVUHBCDVXHWAYAXQYBYIUUPVUDUYSUWMVUFAUYPUYSXIZXFVUDUWHU
-      WLVUFYJYDVUEVUGRZUYRFUURPZUXDUWIVXJUYRFTURNZVXKVXJUYQTFURVXJUYQDTUQZTVXJU
-      YOTDVXJUYOTQZUWFTQZVXJUWFTUYOXDZVXNVXORVXJVWQVXPVXJUYPVWQVUDUYPUWMVUGAUYP
-      UYSXHXFVWRVKVXJUWCTUYOUWFVXJVUGUWCTQZVUEVUGYEAVUGVXQYKZUYTUWMVUGAUWDVXRUY
-      EUWCUUQVKXNXQZYAXQUWFUYOYQYLYMYNDUUSZYOWEAVXLVXKQZUYTUWMVUGAUWSVYAHFVAVXK
-      VXKXJUUTVKXNZYGVUDUYSUWMVUGVXIXFVXJUWIUWKVXLVXKVUDUWHUWLVUGYJVXJUWJTFURVX
-      JUWJVXMTVXJUWGTDVXJUWGTQZVXOVXJUWFTUWGXDZVYCVXORVXJVWAVYDVXJUWHVWAVUDUWHU
-      WLVUGXTVWBVKVXJUWCTUWGUWFVXSYAXQUWFUWGYQYLYMYNVXTYOWEVYBUVAYDAVUFVUGUVBZU
-      YTUWMAUWEVMOVYEAUWEUXRVMUYHUYAWBUWEUVCYLXFUVDYRYSYRUVEXRUVFYSUVGUVHUVJUVI
-      YRUVKUWOUXHMUAUXJUWNUXGUWDUXJUWMUXFLUXJUWLUXEUWHUWIUXDUWKWNWOWPWOUVLUVMZU
-      WOMUVNVKUGUHFDVASUHUOZUJZULOZUMVYHUKPZUNNZVYHUWGUPZUWIUGUOZVYGUWGUQZURNZQ
-      ZRZLUSZRZMUTUWPUIVYIVYLUWIFVYNURNZQZRZLUSZRZMUTSVYMFQZVYSWUDMWUEVYRWUCVYI
-      WUEVYQWUBLWUEVYPWUAVYLWUEVYOVYTUWIVYMFVYNURUVOWKWOWPWOYTVYGDQZWUDUWOMWUFV
-      YIUWDWUCUWNWUFVYHUWCULVYGDUVTZUVPWUFWUBUWMLWUFVYLUWHWUAUWLWUFVYKUWFVYHUWC
-      UWGUWGWUFUWGWCWUFVYJUWEUMUNWUFVYHUWCUKWUGWDWEWUGWFWUFVYTUWKUWIWUFVYNUWJFU
-      RVYGDUWGUVQWEWKWLWPWLYTMUGUHLUVRUVSXOAUXOUWPUWRQZUYJAUXQUXCUXOWUHYKUYCVYF
-      UWOUXOMUWRSUYLUWAVRXQYG $.
+      ( vs vk vx co wceq cgfsu cfn wcel cvv vv vu vw vf cgsu cv cdm wss cfv c0g
+      cdif wral cres w3a wrex cio ccom cgzsu ccmn fexd weu eqid cmnmndd mndidcl
+      cmnd syl fdmfifsupp wdc wa fidceq 3expb sylan ralrimivva gsumfsuppeu fdmd
+      sseq2d difeq1d raleqdv 3anbi12d eubidv mpbird euiotaex fveq2 eqeq2d oveq1
+      rexbidv ralbidv 3anbi23d iotabidv fveq1 eqeq1d raleqbidv reseq1 3anbi123d
+      dmeq oveq2d df-gsumfsupp ovmpog syl3anc sseq1 difeq2 reseq2 eqimsscd ral0
+      c0 difid eqtrdi mpbiri wfn ffnd fnresdm gfsumval eqtr2d 3jca rspcedvdw wb
+      cxp fngzsum elexd c1 chash cfz wf1o wf f1of cn0 hashcl nn0zd fzfigd coexg
+      1zzd syl2anc fnovex mp3an2i eqeq1 3anbi3d iota2 mpbid eqtrd ) AFDUEOZLUFZ
+      DUGZUHZMUFZDUIZFUJUIZPZMUUBUUAUKZULZNUFZFDUUAUMZQOZPZUNZLRUOZNUPZFDEUQZUR
+      OZAFUSSDTSZUUPTSZYTUUPPHABCRDIJUTZAUUONVAZUUTAUVBUUABUHZUUGMBUUAUKZULZUUM
+      UNZLRUOZNVAANUAUBBCMDFUUFLGUUFVBZHIABCDCUUFIJAFVESUUFCSAFHVCCFUUFGUVHVDVF
+      VGAUBUFZUAUFZPVHZUBUABBABRSZUVIBSZUVJBSZVIUVKJUVLUVMUVNUVKBUVIUVJVJVKVLVM
+      VNAUUOUVGNAUUNUVFLRAUUCUVCUUIUVEUUMAUUBBUUAABCDIVOZVPAUUGMUUHUVDAUUBBUUAU
+      VOVQVRVSWFVTWAZUUONWBVFUCUDFDUSTUUAUDUFZUGZUHZUUDUVQUIZUCUFZUJUIZPZMUVRUU
+      AUKZULZUUJUWAUVQUUAUMZQOZPZUNZLRUOZNUPUUPUEUVSUVTUUFPZMUWDULZUUJFUWFQOZPZ
+      UNZLRUOZNUPTUWAFPZUWJUWPNUWQUWIUWOLRUWQUWEUWLUWHUWNUVSUWQUWCUWKMUWDUWQUWB
+      UUFUVTUWAFUJWCWDWGUWQUWGUWMUUJUWAFUWFQWEWDWHWFWIUVQDPZUWPUUONUWRUWOUUNLRU
+      WRUVSUUCUWLUUIUWNUUMUWRUVRUUBUUAUVQDWOZVPUWRUWKUUGMUWDUUHUWRUVRUUBUUAUWSV
+      QUWRUVTUUEUUFUUDUVQDWJWKWLUWRUWMUULUUJUWRUWFUUKFQUVQDUUAWMWPWDWNWFWINUCUD
+      MLWQWRWSAUUCUUIUURUULPZUNZLRUOZUUPUURPZAUXABUUBUHZUUGMUUBBUKZULZUURFDBUMZ
+      QOZPZUNLBRUUABPZUUCUXDUUIUXFUWTUXIUUABUUBWTUXJUUGMUUHUXEUUABUUBXAVRUXJUUL
+      UXHUURUXJUUKUXGFQUUABDXBWPWDWNJAUXDUXFUXIAUUBBUVOXCAUXFUUGMXEULUUGMXDAUUG
+      MUXEXEAUXEBBUKXEAUUBBBUVOVQBXFXGVRXHAUXHFDQOUURAUXGDFQADBXIUXGDPABCDIXJBD
+      XKVFWPABCDEFGHIJKXLXMXNXOAUURTSZUVBUXBUXCXPURTTXQXIAFTSUUQTSZUXKXRAFUSHXS
+      AUUSETSUXLUVAAXTBYAUIZYBOZBREAUXNBEYCUXNBEYDKUXNBEYEVFAXTUXMAYKAUXMAUVLUX
+      MYFSJBYGVFYHYIUTDETTYJYLFUUQTTURYMYNUVPUUOUXBNUURTUUJUURPZUUNUXALRUXOUUMU
+      WTUUCUUIUUJUURUULYOYPWFYQYLYRYS $.
   $}
 
   ${
@@ -168672,6 +169195,74 @@ $)
         IAYNXDKVEAYQXDMVEAXJXDLVEUVCWRVEYEDCXFXNFIYOYEDBCEGYRADBGVLZXDXOAYBUVEN
         DBGVMSTVOUUIUUGWRWSWTWT $.
     $}
+  $}
+
+  ${
+    $d A w y z $.  $d F w y z $.  $d G w y z $.  $d ph w y z $.
+    gsumgfsum.b $e |- B = ( Base ` G ) $.
+    gsumgfsum.g $e |- ( ph -> G e. CMnd ) $.
+    gsumgfsum.a $e |- ( ph -> A e. Fin ) $.
+    gsumgfsum.f $e |- ( ph -> F : A --> B ) $.
+    $( On a finite set, ` gsum ` and ` gfsum ` give the same results.
+       (Contributed by Jim Kingdon, 11-Dec-2026.) $)
+    gsumgfsum $p |- ( ph -> ( G gsum F ) = ( G gfsum F ) ) $=
+      ( cres cgsu co cgfsu cv wceq c0 reseq2 oveq2d eqeq12d wa vw vy vz csn cun
+      c0g cfv ccmn wcel gsum0cmn syl gfsum0 eqtr4d res0 oveq2i 3eqtr4g cfn cdif
+      wss cplusg simpr ssun1 a1i resabs1d 3eqtr4d oveq1d eqid ad3antrrr simplrl
+      wf simplrr eldifad snssd unssd fssresd simpllr eldifbd gsump1 findcard2sd
+      gfsump1 ex wfn ffnd fnresdm 3eqtr3d ) AEDBJZKLZEWFMLZEDKLEDMLAEDUANZJZKLZ
+      EWJMLZOEDPJZKLZEWMMLZOEDUBNZJZKLZEWQMLZOZEDWPUCNZUDZUEZJZKLZEXDMLZOZWGWHO
+      UAUBUCBWIPOZWKWNWLWOXHWJWMEKWIPDQZRXHWJWMEMXIRSWIWPOZWKWRWLWSXJWJWQEKWIWP
+      DQZRXJWJWQEMXKRSWIXCOZWKXEWLXFXLWJXDEKWIXCDQZRXLWJXDEMXMRSWIBOZWKWGWLWHXN
+      WJWFEKWIBDQZRXNWJWFEMXORSAEPKLZEPMLZWNWOAXPEUFUGZXQAEUHUIZXPXROGEUJUKAXSX
+      QXROGEULUKUMWMPEKDUNZUOWMPEMXTUOUPAWPUQUIZTZWPBUSZXABWPURUIZTZTZWTXGYFWTT
+      ZEXDWPJZKLZXAXDUGZEUTUGZLEYHMLZYJYKLXEXFYGYIYLYJYKYGWRWSYIYLYFWTVAYGYHWQE
+      KYGDWPXCWPXCUSYGWPXBVBVCVDZRYGYHWQEMYMRVEVFYGCYKXDEBWPXAFYKVGZAXSYAYEWTGV
+      HZYGBCXCDABCDVJYAYEWTIVHYGWPXBBYBYCYDWTVIYGXABYGXABWPYBYCYDWTVKZVLZVMVNVO
+      ZAYAYEWTVPZYQYGXABWPYPVQZVRYGCYKXDEBWPXAFYNYOYRYSYQYTVTVEWAHVSAWFDEKADBWB
+      WFDOABCDIWCBDWDUKZRAWFDEMUUARWE $.
+  $}
+
+  ${
+    $d .0. f g k s x $.  $d A k s x $.  $d A u v $.  $d F f g k s x $.
+    $d G f g k s x $.  $d W f g k s x $.  $d k ph s x $.
+    gsumresfsupp.b $e |- B = ( Base ` G ) $.
+    gsumresfsupp.z $e |- .0. = ( 0g ` G ) $.
+    gsumresfsupp.g $e |- ( ph -> G e. CMnd ) $.
+    gsumresfsupp.a $e |- ( ph -> A e. V ) $.
+    gsumresfsupp.f $e |- ( ph -> F : A --> B ) $.
+    gsumresfsupp.dc $e |- ( ph -> A. u e. A A. v e. A DECID u = v ) $.
+    gsumresfsupp.w $e |- ( ph -> W e. Fin ) $.
+    gsumresfsupp.wss $e |- ( ph -> W C_ A ) $.
+    gsumresfsupp.w0 $e |- ( ph -> A. k e. ( A \ W ) ( F ` k ) = .0. ) $.
+    $( Extend a finite group sum by padding outside with zeroes.  (Contributed
+       by Mario Carneiro, 15-Dec-2014.)  (Revised by Mario Carneiro,
+       24-Apr-2016.)  (Revised by AV, 3-Jun-2019.)  (Revised by Jim Kingdon,
+       10-Dec-2026.) $)
+    gsumresfsupp $p |- ( ph -> ( G gsum ( F |` W ) ) = ( G gsum F ) ) $=
+      ( vs vx vg vf cgsu co cv cdm wss cfv c0g wceq cdif wral cres w3a cfn wrex
+      cgfsu cio ccmn wcel cvv fexd weu cmnmndd mndidcl syl r19.21bi gsumfsuppeu
+      cmnd isfsuppf sseq2d difeq1d eqcomi a1i eqeq2d raleqbidv 3anbi12d rexbidv
+      eubidv mpbird euiotaex fveq2 ralbidv oveq1 3anbi23d iotabidv fveq1 eqeq1d
+      fdmd dmeq reseq1 oveq2d 3anbi123d df-gsumfsupp ovmpog sseq1 difeq2 reseq2
+      syl3anc raleqdv sseqtrrd wb eqeq2i bicomi fssresd gsumgfsum 3jca gsumclfi
+      rspcedvdw eqeq1 3anbi3d iota2 syl2anc mpbid eqtr2d ) AHGUEUFZUAUGZGUHZUIZ
+      FUGZGUJZHUKUJZULZFXTXSUMZUNZUBUGZHGXSUOZUSUFZULZUPZUAUQURZUBUTZHGJUOZUEUF
+      ZAHVAVBGVCVBYNVCVBZXRYNULNADEIGPOVDZAYMUBVEZYQAYSXSDUIZYCKULZFDXSUMZUNZYK
+      UPZUAUQURZUBVEAUBBCDEFGHKUALMNPADEFGVCJKPYRAHVKVBKEVBAHNVFEHKLMVGVHRSAUUA
+      FDJUMZTVIVLQVJAYMUUEUBAYLUUDUAUQAYAYTYGUUCYKAXTDXSADEGPWKZVMAYEUUAFYFUUBA
+      XTDXSUUGVNAYDKYCYDKULAKYDMVOVPVQVRVSVTWAWBZYMUBWCVHUCUDHGVAVCXSUDUGZUHZUI
+      ZYBUUIUJZUCUGZUKUJZULZFUUJXSUMZUNZYHUUMUUIXSUOZUSUFZULZUPZUAUQURZUBUTYNUE
+      UUKUULYDULZFUUPUNZYHHUURUSUFZULZUPZUAUQURZUBUTVCUUMHULZUVBUVHUBUVIUVAUVGU
+      AUQUVIUUQUVDUUTUVFUUKUVIUUOUVCFUUPUVIUUNYDUULUUMHUKWDVQWEUVIUUSUVEYHUUMHU
+      URUSWFVQWGVTWHUUIGULZUVHYMUBUVJUVGYLUAUQUVJUUKYAUVDYGUVFYKUVJUUJXTXSUUIGW
+      LZVMUVJUVCYEFUUPYFUVJUUJXTXSUVKVNUVJUULYCYDYBUUIGWIWJVRUVJUVEYJYHUVJUURYI
+      HUSUUIGXSWMWNVQWOVTWHUBUCUDFUAWPWQXAAYAYGYPYJULZUPZUAUQURZYNYPULZAUVMJXTU
+      IZYEFXTJUMZUNZYPHYOUSUFZULZUPUAJUQXSJULZYAUVPYGUVRUVLUVTXSJXTWRUWAYEFYFUV
+      QXSJXTWSXBUWAYJUVSYPUWAYIYOHUSXSJGWTWNVQWORAUVPUVRUVTAJDXTSUUGXCAUVRUUAFU
+      UFUNTAYEUUAFUVQUUFAXTDJUUGVNYEUUAXDAUUAYEKYDYCMXEXFVPVRWBAJEYOHLNRADEJGPS
+      XGZXHXIXKAYPEVBYSUVNUVOXDAJEYOHKLMNRUWBXJUUHYMUVNUBYPEYHYPULZYLUVMUAUQUWC
+      YKUVLYAYGYHYPYJXLXMVTXNXOXPXQ $.
   $}
 
   ${
@@ -217918,6 +218509,10 @@ htmldef "gzsum" as " <IMG SRC='csigma.gif' WIDTH=11 HEIGHT=19 " +
     "ALT=' gzsum' TITLE='gzsum'><sub><i>gz</i></sub> ";
   althtmldef "gzsum" as " &Sigma;<sub><i>gz</i></sub> ";
   latexdef "gzsum" as "\sum_{gz}";
+htmldef "gfsum" as " <IMG SRC='csigma.gif' WIDTH=11 HEIGHT=19 " +
+    "ALT=' gfsum' TITLE='gfsum'><sub><i>gf</i></sub> ";
+  althtmldef "gfsum" as " &Sigma;<sub><i>gf</i></sub> ";
+  latexdef "gfsum" as "\sum_{gf}";
 htmldef '"s' as " <IMG SRC='backquote.gif' WIDTH=7 HEIGHT=19 ALT=' " + '"' +
     "' TITLE='" + '"' + "'><sub><i>s</i></sub> ";
   althtmldef '"s' as ' &ldquo;<sub><i>s</i></sub> ';
