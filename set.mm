@@ -475735,6 +475735,101 @@ $)
   $}
 
   ${
+    $d f G p $.  $d f V p $.
+    acycgr1v.1 $e |- V = ( Vtx ` G ) $.
+    $( A multigraph with one vertex is an acyclic graph.  (Contributed by
+       BTernaryTau, 12-Oct-2023.) $)
+    acycgr1v $p |- ( ( G e. UMGraph /\ ( # ` V ) = 1 ) ->
+              G e. AcyclicGraph ) $=
+      ( vf vp cumgr wcel chash cfv c1 wceq wa cv wbr wal cle wne syl adantr wb
+      cacycgr ccycls c0 wi w3a cc0 clt cpths cyclispth pthhashvtx breq2 3adant1
+      adantl mpbid umgrn1cycl 3adant3 necomd cwlks cycliswlk nn0red 1red ltlend
+      wlkcl 3ad2ant2 mpbir2and cn0 nn0lt10b cvv hasheq0 elv sylib 3com23 3expia
+      3syl alrimivv isacycgr1 mpbird ) AFGZBHIZJKZLZAUAGZDMZEMZAUBINZWCUCKZUDZE
+      ODOZWAWGDEVRVTWEWFVRWEVTWFVRWEVTUEZWCHIZUFKZWFWIWJJUGNZWKWIWLWJJPNZJWJQZW
+      EVTWMVRWEVTLWJVSPNZWMWEWOVTWEWCWDAUHINWOWDWCAUIWDWCABCUJRSVTWOWMTWEVSJWJP
+      UKUMUNULWIWJJVRWEWJJQVTWDWCAUOUPUQWEVRWLWMWNLTZVTWEWCWDAURINZWPWDWCAUSZWQ
+      WJJWQWJWDWCAVCZUTWQVAVBRVDVEWEVRWLWKTZVTWEWQWJVFGWTWRWSWJVGVNVDUNWKWFTDWC
+      VHVIVJVKVLVMVOVRWBWHTVTDAFEVPSVQ $.
+  $}
+
+  ${
+    $d x V $.  $d x G a $.  $d f G p a $.
+    acycgrislfgr.1 $e |- V = ( Vtx ` G ) $.
+    acycgrislfgr.2 $e |- I = ( iEdg ` G ) $.
+    $( An acyclic hypergraph is a loop-free hypergraph.  (Contributed by
+       BTernaryTau, 15-Oct-2023.) $)
+    acycgrislfgr $p |- ( ( G e. AcyclicGraph /\ G e. UHGraph ) ->
+              I : dom I --> { x e. ~P V | 2 <_ ( # ` x ) } ) $=
+      ( va vf vp wcel cuhgr wa cv chash cfv wbr wex wn wceq 2eximi cacycgr crab
+      cdm c2 cle cpw wf csn cedg ccycls c0 wne isacycgr biimpac wi c1 loop1cycl
+      cc0 w3a 3simpa biimtrrdi exlimdv cvv vex hash1n0 mpan anim2i con3d adantl
+      syl6 mpd wb lfuhgr3 mpbird ) BUAJZBKJZLZCUCUDAMNOUEPADUFUBCUGZGMZUHBUIOJZ
+      GQZRZVQHMZIMZBUJOPZWCUKULZLZIQHQZRZWBVPVOWIHBKIUMUNVPWIWBUOVOVPWAWHVPWAWE
+      WCNOUPSZLZIQHQZWHVPVTWLGVPVTWEWJURWDOVSSZUSZIQHQWLVSHBIUQWNWKHIWEWJWMUTTV
+      AVBWKWGHIWJWFWEWCVCJWJWFHVDWCVCVEVFVGTVJVHVIVKVPVRWBVLVOABCDGEFVMVIVN $.
+  $}
+
+  ${
+    $d x G $.
+    $( An acyclic pseudograph is a multigraph.  (Contributed by BTernaryTau,
+       15-Oct-2023.) $)
+    upgracycumgr $p |- ( ( G e. UPGraph /\ G e. AcyclicGraph ) ->
+              G e. UMGraph ) $=
+      ( vx cupgr wcel cacycgr ciedg cfv cdm c2 cv chash cle wbr cvtx crab cumgr
+      cpw wf wa eqid cuhgr anim1ci acycgrislfgr syl umgrislfupgr biimpri syldan
+      upgruhgr ) ACDZAEDZAFGZHIBJKGLMBANGZQOUKRZAPDZUIUJSUJAUADZSUMUIUOUJAUHUBB
+      AUKULULTZUKTZUCUDUNUIUMSBAUKULUPUQUEUFUG $.
+  $}
+
+  ${
+    $d x G $.  $d f j k G p $.
+    $( An acyclic multigraph is a simple graph.  (Contributed by BTernaryTau,
+       17-Oct-2023.) $)
+    umgracycusgr $p |- ( ( G e. UMGraph /\ G e. AcyclicGraph ) ->
+              G e. USGraph ) $=
+      ( vx vj vk vf vp cumgr wcel wa cfv cv chash c2 wceq wne wrex wn wex cc0
+      c0 cacycgr ciedg cdm cvtx cpw crab wf1 cusgr wf umgrf ccycls wbr isacycgr
+      eqid biimpa wi umgr2cycl 2ne0 neeq1 mpbiri wb cvv hasheq0 necon3bii sylib
+      elv anim2i 2eximi syl con3d adantr dff15 biimpri syl2an2r isusgrs biimprd
+      ex mpd ) AGHZAUAHZIZAUBJZUCZBKLJMNBAUDJZUEUFZWBUGZAUHHZVSWCWEWBUIZVTCKZWB
+      JDKZWBJNWIWJOIDWCPCWCPZQZWFBWBAWDWDUNZWBUNZUJWAEKZFKAUKJULZWOTOZIZFRERZQZ
+      WLVSVTWTEAGFUMUOVSWTWLUPVTVSWKWSVSWKWSVSWKIWPWOLJZMNZIZFRERWSECDAWBFWNUQX
+      CWREFXBWQWPXBXASOZWQXBXDMSOURXAMSUSUTXASWOTXASNWOTNVAEWOVBVCVFVDVEVGVHVIV
+      QVJVKVRWFWHWLICDWCWEWBVLVMVNVSWFWGUPVTVSWGWFBGWBAWDWMWNVOVPVKVR $.
+  $}
+
+  $( An acyclic pseudograph is a simple graph.  (Contributed by BTernaryTau,
+     17-Oct-2023.) $)
+  upgracycusgr $p |- ( ( G e. UPGraph /\ G e. AcyclicGraph ) ->
+            G e. USGraph ) $=
+    ( cupgr wcel cacycgr cumgr cusgr upgracycumgr umgracycusgr sylancom ) ABCAD
+    CAECAFCAGAHI $.
+
+  $( A path in an acyclic graph is a simple path.  (Contributed by BTernaryTau,
+     21-Oct-2023.) $)
+  pthacycspth $p |- ( ( G e. AcyclicGraph /\ F ( Paths ` G ) P ) ->
+            F ( SPaths ` G ) P ) $=
+    ( cacycgr wcel cpths cfv wbr wa cspths wo ccycls wi c0 cyclispth acycgrcycl
+    wceq a1i ex adantr jcad spthcycl simplbi pthisspthorcycl adantl orim2 pm1.2
+    syl6 sylc syl ) CDEZBACFGHZIZBACJGHZUNKZUNUMBACLGHZUNMUNUPKZUOUMUPULBNQZIZU
+    NUMUPULURUPULMUMABCORUKUPURMULUKUPURABCPSTUAUSUNUPABCUBUCUHULUQUKABCUDUEUNU
+    PUNUFUIUNUGUJ $.
+
+  ${
+    $d S f p $.  $d f G p $.
+    $( The subgraph of an acyclic graph is also acyclic.  (Contributed by
+       BTernaryTau, 23-Oct-2023.) $)
+    acycgrsubgr $p |- ( ( G e. AcyclicGraph /\ S SubGraph G ) ->
+              S e. AcyclicGraph ) $=
+      ( vf vp csubgr wbr cacycgr wcel cv ccycls cfv c0 wne wa wex subgrcycl cvv
+      wn wb isacycgr anim1d 2eximdv con3d subgrv simpl2im simpld 3imtr4d impcom
+      syl ) ABEFZBGHZAGHZUJCIZDIZBJKFZUMLMZNZDOCOZRZUMUNAJKFZUPNZDOCOZRZUKULUJV
+      BURUJVAUQCDUJUTUOUPUNAUMBPUAUBUCUJAQHZBQHZUKUSSABUDZCBQDTUEUJVDULVCSUJVDV
+      EVFUFCAQDTUIUGUH $.
+  $}
+
+  ${
     $d A e f i p $.  $d B e f i p $.  $d G e f i p $.  $d V e i $.
     1pthon2v.v $e |- V = ( Vtx ` G ) $.
     1pthon2v.e $e |- E = ( Edg ` G ) $.
@@ -587370,21 +587465,6 @@ $)
   ${
     $d f G p $.  $d f V p $.
     acycgrv.1 $e |- V = ( Vtx ` G ) $.
-    $( A multigraph with one vertex is an acyclic graph.  (Contributed by
-       BTernaryTau, 12-Oct-2023.) $)
-    acycgr1v $p |- ( ( G e. UMGraph /\ ( # ` V ) = 1 ) ->
-              G e. AcyclicGraph ) $=
-      ( vf vp cumgr wcel chash cfv c1 wceq wa cv wbr wal cle wne syl adantr wb
-      cacycgr ccycls c0 wi w3a cc0 clt cpths cyclispth pthhashvtx breq2 3adant1
-      adantl mpbid umgrn1cycl 3adant3 necomd cwlks cycliswlk nn0red 1red ltlend
-      wlkcl 3ad2ant2 mpbir2and cn0 nn0lt10b cvv hasheq0 elv sylib 3com23 3expia
-      3syl alrimivv isacycgr1 mpbird ) AFGZBHIZJKZLZAUAGZDMZEMZAUBINZWCUCKZUDZE
-      ODOZWAWGDEVRVTWEWFVRWEVTWFVRWEVTUEZWCHIZUFKZWFWIWJJUGNZWKWIWLWJJPNZJWJQZW
-      EVTWMVRWEVTLWJVSPNZWMWEWOVTWEWCWDAUHINWOWDWCAUIWDWCABCUJRSVTWOWMTWEVSJWJP
-      UKUMUNULWIWJJVRWEWJJQVTWDWCAUOUPUQWEVRWLWMWNLTZVTWEWCWDAURINZWPWDWCAUSZWQ
-      WJJWQWJWDWCAVCZUTWQVAVBRVDVEWEVRWLWKTZVTWEWQWJVFGWTWRWSWJVGVNVDUNWKWFTDWC
-      VHVIVJVKVLVMVOVRWBWHTVTDAFEVPSVQ $.
-
     $( A simple graph with two vertices is an acyclic graph.  (Contributed by
        BTernaryTau, 12-Oct-2023.) $)
     acycgr2v $p |- ( ( G e. USGraph /\ ( # ` V ) = 2 ) ->
@@ -587415,59 +587495,6 @@ $)
   $}
 
   ${
-    $d x V $.  $d x G a $.  $d f G p a $.
-    acycgrislfgr.1 $e |- V = ( Vtx ` G ) $.
-    acycgrislfgr.2 $e |- I = ( iEdg ` G ) $.
-    $( An acyclic hypergraph is a loop-free hypergraph.  (Contributed by
-       BTernaryTau, 15-Oct-2023.) $)
-    acycgrislfgr $p |- ( ( G e. AcyclicGraph /\ G e. UHGraph ) ->
-              I : dom I --> { x e. ~P V | 2 <_ ( # ` x ) } ) $=
-      ( va vf vp wcel cuhgr wa cv chash cfv wbr wex wn wceq 2eximi cacycgr crab
-      cdm c2 cle cpw wf csn cedg ccycls c0 wne isacycgr biimpac wi c1 loop1cycl
-      cc0 w3a 3simpa biimtrrdi exlimdv cvv vex hash1n0 mpan anim2i con3d adantl
-      syl6 mpd wb lfuhgr3 mpbird ) BUAJZBKJZLZCUCUDAMNOUEPADUFUBCUGZGMZUHBUIOJZ
-      GQZRZVQHMZIMZBUJOPZWCUKULZLZIQHQZRZWBVPVOWIHBKIUMUNVPWIWBUOVOVPWAWHVPWAWE
-      WCNOUPSZLZIQHQZWHVPVTWLGVPVTWEWJURWDOVSSZUSZIQHQWLVSHBIUQWNWKHIWEWJWMUTTV
-      AVBWKWGHIWJWFWEWCVCJWJWFHVDWCVCVEVFVGTVJVHVIVKVPVRWBVLVOABCDGEFVMVIVN $.
-  $}
-
-  ${
-    $d x G $.
-    $( An acyclic pseudograph is a multigraph.  (Contributed by BTernaryTau,
-       15-Oct-2023.) $)
-    upgracycumgr $p |- ( ( G e. UPGraph /\ G e. AcyclicGraph ) ->
-              G e. UMGraph ) $=
-      ( vx cupgr wcel cacycgr ciedg cfv cdm c2 cv chash cle wbr cvtx crab cumgr
-      cpw wf wa eqid cuhgr anim1ci acycgrislfgr syl umgrislfupgr biimpri syldan
-      upgruhgr ) ACDZAEDZAFGZHIBJKGLMBANGZQOUKRZAPDZUIUJSUJAUADZSUMUIUOUJAUHUBB
-      AUKULULTZUKTZUCUDUNUIUMSBAUKULUPUQUEUFUG $.
-  $}
-
-  ${
-    $d x G $.  $d f j k G p $.
-    $( An acyclic multigraph is a simple graph.  (Contributed by BTernaryTau,
-       17-Oct-2023.) $)
-    umgracycusgr $p |- ( ( G e. UMGraph /\ G e. AcyclicGraph ) ->
-              G e. USGraph ) $=
-      ( vx vj vk vf vp cumgr wcel wa cfv cv chash c2 wceq wne wrex wn wex cc0
-      c0 cacycgr ciedg cdm cvtx cpw crab wf1 cusgr wf umgrf ccycls wbr isacycgr
-      eqid biimpa wi umgr2cycl 2ne0 neeq1 mpbiri wb cvv hasheq0 necon3bii sylib
-      elv anim2i 2eximi syl con3d adantr dff15 biimpri syl2an2r isusgrs biimprd
-      ex mpd ) AGHZAUAHZIZAUBJZUCZBKLJMNBAUDJZUEUFZWBUGZAUHHZVSWCWEWBUIZVTCKZWB
-      JDKZWBJNWIWJOIDWCPCWCPZQZWFBWBAWDWDUNZWBUNZUJWAEKZFKAUKJULZWOTOZIZFRERZQZ
-      WLVSVTWTEAGFUMUOVSWTWLUPVTVSWKWSVSWKWSVSWKIWPWOLJZMNZIZFRERWSECDAWBFWNUQX
-      CWREFXBWQWPXBXASOZWQXBXDMSOURXAMSUSUTXASWOTXASNWOTNVAEWOVBVCVFVDVEVGVHVIV
-      QVJVKVRWFWHWLICDWCWEWBVLVMVNVSWFWGUPVTVSWGWFBGWBAWDWMWNVOVPVKVR $.
-  $}
-
-  $( An acyclic pseudograph is a simple graph.  (Contributed by BTernaryTau,
-     17-Oct-2023.) $)
-  upgracycusgr $p |- ( ( G e. UPGraph /\ G e. AcyclicGraph ) ->
-            G e. USGraph ) $=
-    ( cupgr wcel cacycgr cumgr cusgr upgracycumgr umgracycusgr sylancom ) ABCAD
-    CAECAFCAGAHI $.
-
-  ${
     $d f G p $.  $d f V p $.
     cusgracyclt3v.1 $e |- V = ( Vtx ` G ) $.
     $( A complete simple graph is acyclic if and only if it has fewer than
@@ -587486,29 +587513,6 @@ $)
       NTNZWTXOXQJTNVIXNJTVJVKXNTWQMXNTSWQMSQDWQRVLWGVMVNVOVPWHVQVRVSVTWMWPXCWNW
       MXBWPWMXAXEDEWMXAXFXEWMAWAGZXAXFWBAWCXRWSWTXFWRWQABCWDWEWHXMWFWIWJXDWKWL
       $.
-  $}
-
-  $( A path in an acyclic graph is a simple path.  (Contributed by BTernaryTau,
-     21-Oct-2023.) $)
-  pthacycspth $p |- ( ( G e. AcyclicGraph /\ F ( Paths ` G ) P ) ->
-            F ( SPaths ` G ) P ) $=
-    ( cacycgr wcel cpths cfv wbr wa cspths wo ccycls wi c0 cyclispth acycgrcycl
-    wceq a1i ex adantr jcad spthcycl simplbi pthisspthorcycl adantl orim2 pm1.2
-    syl6 sylc syl ) CDEZBACFGHZIZBACJGHZUNKZUNUMBACLGHZUNMUNUPKZUOUMUPULBNQZIZU
-    NUMUPULURUPULMUMABCORUKUPURMULUKUPURABCPSTUAUSUNUPABCUBUCUHULUQUKABCUDUEUNU
-    PUNUFUIUNUGUJ $.
-
-  ${
-    $d S f p $.  $d f G p $.
-    $( The subgraph of an acyclic graph is also acyclic.  (Contributed by
-       BTernaryTau, 23-Oct-2023.) $)
-    acycgrsubgr $p |- ( ( G e. AcyclicGraph /\ S SubGraph G ) ->
-              S e. AcyclicGraph ) $=
-      ( vf vp csubgr wbr cacycgr wcel cv ccycls cfv c0 wne wa wex subgrcycl cvv
-      wn wb isacycgr anim1d 2eximdv con3d subgrv simpl2im simpld 3imtr4d impcom
-      syl ) ABEFZBGHZAGHZUJCIZDIZBJKFZUMLMZNZDOCOZRZUMUNAJKFZUPNZDOCOZRZUKULUJV
-      BURUJVAUQCDUJUTUOUPUNAUMBPUAUBUCUJAQHZBQHZUKUSSABUDZCBQDTUEUJVDULVCSUJVDV
-      EVFUFCAQDTUIUGUH $.
   $}
 
 
