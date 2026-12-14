@@ -149458,7 +149458,7 @@ $)
     ( cioo co wcel cr clt wbr w3a wa cxr wb eliooxr elioo2 syl ibi 3simpc ) ABC
     DEFZAGFZBAHIZACHIZJZUAUBKSUCSBLFCLFKSUCMABCNBCAOPQTUAUBRP $.
 
-  $( An element of a closed interval is greater than its lower bound.
+  $( An element of an open interval is greater than its lower bound.
      (Contributed by Glauco Siliprandi, 11-Dec-2019.) $)
   ioogtlb $p |- ( ( A e. RR* /\ B e. RR* /\ C e. ( A (,) B ) ) -> A < C ) $=
     ( cxr wcel cioo co clt wbr wa cr w3a elioo2 simp2 biimtrdi 3impia ) ADEZBDE
@@ -520692,38 +520692,20 @@ $)
 
   ${
     $d A x y $.  $d B x y $.
-    sinang.1 $e |- F
+    sinangdiv.1 $e |- F
         = ( x e. ( CC \ { 0 } ) , y e. ( CC \ { 0 } )
         |-> ( Im ` ( log ` ( y / x ) ) ) ) $.
     $( The sine of the signed angle from ` A ` to ` B ` is the imaginary part
-       of the unit vector in the direction of ` ( B / A ) ` . ` F ` is the
-       signed angle function, as in ~ ang2exp .  (Contributed by JAG,
-       12-Dec-2026.) $)
-    sinang $p |- ( ( ( A e. CC /\ A =/= 0 ) /\ ( B e. CC /\ B =/= 0 ) )
-        -> ( sin ` ( A F B ) )
-        = ( Im ` ( ( B / A ) / ( abs ` ( B / A ) ) ) ) ) $=
-      ( cc wcel cc0 wne wa co csin cfv cdiv clog cim simpll simplr simprl eqtrd
-      cabs simprr angvald fveq2d wceq divcld divne0d sinarg syl2anc ) CGHCIJKDG
-      HDIJKKCDELMNDCOLPNQNMNDCOLDCOLUBNOLQNCGHCIJKDGHDIJKKCDELDCOLPNQNMCGHCIJKD
-      GHDIJKKABECDFCGHCIJDGHDIJKRCGHCIJDGHDIJKSCGHCIJKDGHDIJTCGHCIJKDGHDIJUCUDU
-      ECGHCIJKDGHDIJKKDCOLGHDCOLIJDCOLPNQNMNDCOLDCOLUBNOLQNUFCGHCIJKDGHDIJKKDCC
-      GHCIJKDGHDIJTCGHCIJDGHDIJKRCGHCIJDGHDIJKSUGCGHCIJKDGHDIJKKDCCGHCIJKDGHDIJ
-      TCGHCIJDGHDIJKRCGHCIJKDGHDIJUCCGHCIJDGHDIJKSUHDCOLUIUJUA $.
-
-    $( The sine of the signed angle from ` A ` to ` B ` is the imaginary part
-       of ` ( B / A ) ` divided by its absolute value.  (Contributed by JAG,
-       12-Dec-2026.) $)
+       of ` ( B / A ) ` divided by its absolute value. ` F ` is the signed
+       angle function, as in ~ ang2exp .  (Contributed by JAG, 12-Dec-2026.) $)
     sinangdiv $p |- ( ( ( A e. CC /\ A =/= 0 ) /\ ( B e. CC /\ B =/= 0 ) )
         -> ( sin ` ( A F B ) )
         = ( ( Im ` ( B / A ) ) / ( abs ` ( B / A ) ) ) ) $=
-      ( cc wcel cc0 wne wa co cfv cdiv cabs cim simprl simpll simplr divcld
-      csin sinang abscld simprr divne0d absne0d imdivd eqtrd ) CGHCIJKDGHDIJKKC
-      DELUAMDCNLDCNLOMNLPMDCNLPMDCNLOMNLABCDEFUBCGHCIJKDGHDIJKKDCNLOMDCNLCGHCIJ
-      KDGHDIJKKDCNLCGHCIJKDGHDIJKKDCCGHCIJKDGHDIJQCGHCIJDGHDIJKRCGHCIJDGHDIJKST
-      UCCGHCIJKDGHDIJKKDCCGHCIJKDGHDIJQCGHCIJDGHDIJKRCGHCIJDGHDIJKSTCGHCIJKDGHD
-      IJKKDCNLCGHCIJKDGHDIJKKDCCGHCIJKDGHDIJQCGHCIJDGHDIJKRCGHCIJDGHDIJKSTCGHCI
-      JKDGHDIJKKDCCGHCIJKDGHDIJQCGHCIJDGHDIJKRCGHCIJKDGHDIJUDCGHCIJDGHDIJKSUEUF
-      UGUH $.
+      ( cc wcel cc0 wne wa co csin cfv cdiv clog cim cabs simpll simplr angvald
+      simprl simprr fveq2d divcld divne0d sinarg syl2anc abscld absne0d imdivd
+      wceq 3eqtrd ) CGHZCIJZKZDGHZDIJZKZKZCDELZMNDCOLZPNQNZMNZVBVBRNZOLQNZVBQNV
+      EOLUTVAVCMUTABECDFUNUOUSSZUNUOUSTZUPUQURUBZUPUQURUCZUAUDUTVBGHVBIJVDVFULU
+      TDCVIVGVHUEZUTDCVIVGVJVHUFZVBUGUHUTVEVBUTVBVKUIVKUTVBVKVLUJUKUM $.
 
     $( The sine of the signed angle from ` A ` to ` B ` in terms of the
        imaginary part of ` ( B / A ) ` and the absolute values of ` A ` and
@@ -520827,9 +520809,9 @@ $)
     ADEBDECDEFABGACGBCGFKMADEBDECDEFABGACGBCGFHADEBDECDEADEBDECDEFABGACGBCGFKLA
     DEBDECDEFABGACGBCGFHABGACGBCGADEBDECDEFABGACGBCGFOMQSSS $.
 
-  $( Cancellation of a factor of the denominator.  (Contributed by JAG,
-     12-Dec-2026.) $)
-  lawsinalg $p |- ( ( A e. CC /\ ( B e. CC /\ B =/= 0 )
+  $( Multiplication by a factor of the denominator cancels that factor.
+     (Contributed by JAG, 12-Dec-2026.) $)
+  muldivmul $p |- ( ( A e. CC /\ ( B e. CC /\ B =/= 0 )
       /\ ( C e. CC /\ C =/= 0 ) )
       -> ( B x. ( A / ( B x. C ) ) ) = ( A / C ) ) $=
     ( cc wcel cc0 wne wa w3a cmul cdiv simp1 simp2 simpld simp3 simprd divdiv1d
@@ -520858,7 +520840,7 @@ $)
         -> ( X x. ( sin ` P ) ) = ( Y x. ( sin ` O ) ) ) $=
       ( cc wcel cfv cmul co w3a wne csin cmin ccj cim cabs cdiv wceq a1i simp2d
       wa simpl simp3d abssubd eqtrd fveq2i cc0 lawsinside simprd sinangarea syl
-      eqtrid oveq12d simpld cjcld mulcld imcld recnd absne0d jca 3jca lawsinalg
+      eqtrid oveq12d simpld cjcld mulcld imcld recnd absne0d jca 3jca muldivmul
       abscld lawsinarea eqcomd simp1d mulcomd oveq2d 3eqtrd ) CPQZDPQZEPQZUAZCD
       UBCEUBDEUBUAZULZIFUCRZSTZEDUDTZUERZCDUDTZSTZUFRZWKUGRZUHTZDCUDTZUERZECUDT
       ZSTZUFRZWPUGRZUHTZJHUCRZSTZWFWHWIUGRZWMXEWNSTUHTZSTZWOWFIXEWGXFSWFIDEUDTU
