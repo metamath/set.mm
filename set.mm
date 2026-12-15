@@ -894315,10 +894315,11 @@ $(
 -.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
   Trees and spanning trees
 -.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
-$)
 
-  $( The standard graph-theoretic background for this section can be found in
-     section 1.5 of [Diestel]. $)
+  The standard graph-theoretic background for this section can be found in
+  section 1.5 of [Diestel].
+
+$)
 
   $c Tree SpanningTree $.
 
