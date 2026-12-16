@@ -435154,6 +435154,14 @@ $)
       FUUOUNUUQYTUURUVRAUVFUUSUUTUVAAUVBUXDUVCUVGYTUVDAUVEWBUVH $.
   $}
 
+  ${
+    $d A x $.
+    onsapprox.1 $e |- ( ph -> A e. No ) $.
+    $( The approximation of a surreal consisting of its initial positive
+       signs is an ordinal.  (Contributed by Scott Fenton, 16-Dec-2026.) $)
+    onsapprox $p |- ( ph -> ( A |` |^| { x e. On | ( A ` x ) =/= 2o } ) e. On_s ) $= ? $.
+   $}
+
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
   Surreal recursive sequences
@@ -607612,7 +607620,23 @@ $)
        29-Nov-2026.) $)
     elreno3lem1 $p |- ( ph ->
     A. a e. _om ( E. d e. _om ( a e. d /\ ( ( -us ` A ) ` d ) = 1o ) /\
-                  E. e e. _om ( a e. e /\ ( ( -us ` A ) ` e ) = 2o ) ) ) $= ? $.
+                  E. e e. _om ( a e. e /\ ( ( -us ` A ) ` e ) = 2o ) ) ) $=
+      ( wel cv cfv c1o wceq wa com wrex c2o wcel c0 wral cnegs weq elequ2 fveq2
+      eqeq1d anbi12d simprl wi cop ccom csur pm3.41 ax-mp negsval3d fveq1d wfun
+      cpr cdm nofun syl wn ndmfv wne 2on0 necomi a1i eqnetrd neneqd adantl fvco
+      con4i syl2anc 1one2o 2oex 1oex eqtrdi 3eqtrd anim2d adantr impr rspcedvdw
+      fvpr2 ex rexlimdvaa 1n0 fvpr1 anim12d ancomsd ralimdv mpd ) ADEJZEKZBLZMN
+      ZOZEPQZDFJZFKZBLZRNZOZFPQZOZDPUADGJZGKZBUBLZLZMNZOZGPQZDCJZCKZXGLZRNZOZCP
+      QZOZDPUAIAXDXRDPAXCWQXRAXCXKWQXQAXBXKFPAWSPSZXBOOXJWRWSXGLZMNZOZGWSPGFUCZ
+      XEWRXIYAGFDUDYCXHXTMXFWSXGUEUFUGAXSXBUHAXSXBYBAXBYBUIXSAXAYAWRAXAYAAXAOZX
+      TWSMRUJRMUJURZBUKZLZWTYELZMYDWSXGYFYDBABULSZUIYDYIUIHAXAYIUMUNZUOUPYDBUQZ
+      WSBUSZSZYGYHNYDYIYKYJBUTZVAXAYMAYMXAYMVBZWTRYOWTTRWSBVCTRVDYORTVEVFVGVHVI
+      VLVJWSYEBVKVMYDYHRYELZMXAYHYPNAWTRYEUEVJMRVDZYPMNVNMRRMVOVPWCUNVQVRWDVSVT
+      WAWBWEAWPXQEPAWMPSZWPOOXPWLWMXGLZRNZOZCWMPCEUCZXLWLXOYTCEDUDUUBXNYSRXMWMX
+      GUEUFUGAYRWPUHAYRWPUUAAWPUUAUIYRAWOYTWLAWOYTAWOOZYSWMYFLZWNYELZRUUCWMXGYF
+      UUCBAYIWOHVTZUOUPUUCYKWMYLSZUUDUUENUUCYIYKUUFYNVAWOUUGAUUGWOUUGVBZWNMUUHW
+      NTMWMBVCTMVDUUHMTWFVFVGVHVIVLVJWMYEBVKVMUUCUUEMYELZRWOUUEUUINAWNMYEUEVJYQ
+      UUIRNVNMRRMVPVOWGUNVQVRWDVSVTWAWBWEWHWIWJWK $.
   $}
 
   ${
