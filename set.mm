@@ -607592,6 +607592,140 @@ $)
       ZDCJIZHIPDJIBDJIZCDJIZHIADBCGEFKAPDABCEFLGMASQTRHABDEGMACDFGMNO $.
   $}
 
+
+$(
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+  Surreal reals
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+$)
+
+  ${
+    $d A a b c d e $.  $d ph a b c $.
+    elreno3lem1.1 $e |- ( ph -> A e. No ) $.
+    elreno3lem1.2 $e |- ( ph ->
+    A. a e. _om ( E. b e. _om ( a e. b /\ ( A ` b ) = 1o ) /\
+                  E. c e. _om ( a e. c /\ ( A ` c ) = 2o ) ) ) $.
+    $( Lemma for elreno3 (future) .  The negative of any surreal
+       ` _om ` that does not eventually settle down into a constant sign in
+       ` _om `
+       satisfies the same condition.  (Contributed by Scott Fenton,
+       29-Nov-2026.) $)
+    elreno3lem1 $p |- ( ph ->
+    A. a e. _om ( E. d e. _om ( a e. d /\ ( ( -us ` A ) ` d ) = 1o ) /\
+                  E. e e. _om ( a e. e /\ ( ( -us ` A ) ` e ) = 2o ) ) ) $= ? $.
+  $}
+
+  ${
+    $d A a b c d e m n x y $.  $d ph a b c m n x y $.
+    elreno3lem2.1 $e |- ( ph -> A e. No ) $.
+    elreno3lem2.2 $e |- ( ph -> ( bday ` A ) = _om ) $.
+    elreno3lem2.3 $e |- ( ph ->
+    A. a e. _om ( E. b e. _om ( a e. b /\ ( A ` b ) = 1o ) /\
+                  E. c e. _om ( a e. c /\ ( A ` c ) = 2o ) ) ) $.
+    elreno3lem2.4 $e |- ( ph -> 0s <_s A ) $.
+    $( Lemma for elreno3 (future).  A non-negative surreal satisfying Gonshor's
+       condition is bounded above by a natural.  (Contributed by Scott Fenton,
+       29-Nov-2026.) $)
+    elreno3lem2 $p |- ( ph -> E. n e. NN_s ( abs_s ` A ) <s n ) $=
+      ( vx cfv c2o con0 wcel com wceq c0 c1o wa vy cabss clts wbr wne crab cint
+      cv cres c1s cadds co cnns breq2 cn0s cons cbday onsapprox csur wrex fveq2
+      cdm neeq1d bdayon a1i fvnobday syl 2on0 eqnetrd rspcedvdw onintrab2 sylib
+      necomi noreson syl2anc bdayvald cin dmres wss elrabd intss1 sseqtrd dfss2
+      eqtrid eqtrd wel anbi1d rexbidv anbi12d peano1 rspcdva simpld simprl nnon
+      eleq1 weq simprrr 1one2o wi adantr omelon ontr2 sylancl rexlimddv eqeltrd
+      mp2and eln0s2 sylanbrc n0p1nns c0s cles abssid peano2no cop raleq breq12d
+      wral ctp w3o eqid pm3.2i 3mix1i 1oex 0ex brtp mpbir cpr wo simplbi eqtr3d
+      wf elno3 eleqtrd ffvelcdmd fvex elpr nfcv nfrab1 nfint wn nffv nfne olcnd
+      onminsb neneqd word eloni ordirr resdmss sseli ndmfv 3brtr4d fvres eqcomd
+      3syl nsyl rgen jctil wb ltsval mpbird eqbrtrd ltsp1d ltstrd ) ABUBLZCUHZU
+      CUDUVEBKUHZBLZMUEZKNUFZUGZUIZUJUKULZUCUDCUVMUMUVFUVMUVEUCUNAUVLUOOZUVMUMO
+      AUVLUPOUVLUQLZPOUVNAKBGURAUVOUVKPAUVOUVLVBZUVKAUVLABUSOZUVKNOZUVLUSOZGAUV
+      IKNUTZUVRAUVIBUQLZBLZMUEZKUWANUVGUWAQUVHUWBMUVGUWABVAVCZUWANOABVDVEZAUWBR
+      MAUVQUWBRQGBVFVGRMUEAMRVHVMVEVIZVJZUVIKVKVLZBUVKVNVOZVPAUVPUVKBVBZVQZUVKB
+      UVKVRAUVKUWJVSUWKUVKQAUVKUWAUWJAUWAUVJOUVKUWAVSAUVIUWCKUWANUWDUWEUWFVTUWA
+      UVJWAVGABGVPZWBUVKUWJWCVLWDWEAREUHZOZUWMBLZSQZTZUVKPOZEPAUWQEPUTZRFUHZOZU
+      WTBLMQZTZFPUTZADEWFZUWPTZEPUTZDFWFZUXBTZFPUTZTUWSUXDTDPRDUHZRQZUXGUWSUXJU
+      XDUXLUXFUWQEPUXLUXEUWNUWPUXKRUWMWOWGWHUXLUXIUXCFPUXLUXHUXAUXBUXKRUWTWOWGW
+      HWIIRPOAWJVEWKWLAUWMPOZUWQTZTZUVKUWMVSZUXMUWRUXOUWMUVJOUXPUXOUVIUWOMUEKUW
+      MNKEWPUVHUWOMUVGUWMBVAVCUXOUXMUWMNOAUXMUWQWMZUWMWNVGUXOUWOSMAUXMUWNUWPWQS
+      MUEUXOWRVEVIVTUWMUVJWAVGUXQUXOUVRPNOUXPUXMTUWRWSAUVRUXNUWHWTXAUVKUWMPXBXC
+      XFXDZXEUVLXGXHUVLXIVGAUVEUVLUVMAUVEBUSAUVQXJBXKUDUVEBQGJBXLVOZGXEUWIAUVSU
+      VMUSOUWIUVLXMVGAUVEBUVLUCUXSABUVLUCUDZUAUHZBLZUYAUVLLZQZUAUWMXQZUWOUWMUVL
+      LZSRXNSMXNRMXNXRZUDZTZENUTZAUYIUYDUAUVKXQZUVKBLZUVKUVLLZUYGUDZTEUVKNUWMUV
+      KQZUYEUYKUYHUYNUYDUAUWMUVKXOUYOUWOUYLUYFUYMUYGUWMUVKBVAUWMUVKUVLVAXPWIUWH
+      AUYNUYKASRUYLUYMUYGSRUYGUDZAUYPSSQZRRQZTZUYQRMQZTZSRQUYTTZXSUYSVUAVUBUYQU
+      YRSXTRXTYAYBSRSMRMSRYCYDYEYFVEAUYLSQZUYLMQZAUYLSMYGZOVUCVUDYHAUWJVUEUVKBA
+      UVQUWJVUEBYKZGUVQVUFUWJNOBYLYIVGAUVKPUWJUXRAUWAPUWJHUWLYJYMYNUYLSMUVKBYOY
+      PVLAUYLMAUVTUYLMUEZUWGUVIVUGKKUYLMKUVKBKBYQKUVJUVIKNYRYSUUAKMYQUUBUVGUVKQ
+      UVHUYLMUVGUVKBVAVCUUDVGUUEUUCAUVKUVPOZYTUYMRQAUVKUVKOZVUHAUVRUVKUUFVUIYTU
+      WHUVKUUGUVKUUHUUOUVPUVKUVKBUVKUUIUUJUUPUVKUVLUUKVGUULUYDUAUVKUYAUVKOUYCUY
+      BUYAUVKBUUMUUNUUQUURVJAUVQUVSUXTUYJUUSGUWIEUABUVLUUTVOUVAUVBAUVLUWIUVCUVD
+      VJ $.
+  $}
+
+  ${
+    $d A a b c d e n $.  $d ph a b c d e n $.
+    elreno3lem3.1 $e |- ( ph -> A e. No ) $.
+    elreno3lem3.2 $e |- ( ph -> ( bday ` A ) = _om ) $.
+    elreno3lem3.3 $e |- ( ph ->
+    A. a e. _om ( E. b e. _om ( a e. b /\ ( A ` b ) = 1o ) /\
+                  E. c e. _om ( a e. c /\ ( A ` c ) = 2o ) ) ) $.
+    $( Lemma for elreno3 (future).  Remove the non-negative condition from
+       ~ elreno3lem2 .  (Contributed by Scott Fenton, 30-Nov-2026.) $)
+    elreno3lem3 $p |- ( ph -> E. n e. NN_s ( abs_s ` A ) <s n ) $= ? $.
+  $}
+
+  ${
+    elreno3lem4.1 $e |- ( ph -> A e. No ) $.
+    elreno3lem4.2 $e |- ( ph -> ( bday ` A ) = _om ) $.
+    elreno3lem4.3 $e |- ( ph ->
+    A. a e. _om ( E. b e. _om ( a e. b /\ ( A ` b ) = 1o ) /\
+                  E. c e. _om ( a e. c /\ ( A ` c ) = 2o ) ) ) $.
+
+    ${
+      $d A a b c x y $.  $d B a b c x y $.  $d ph a b c y $.
+      elreno3lem4.4 $e |- ( ph -> B e. ( _Left ` A ) ) $.
+      $( Lemma for elreno3 (future) .  There is no maximum to the left set of a
+         surreal satisfying Gonshor's condition.  (Contributed by Scott Fenton,
+         1-Dec-2026.) $)
+      elreno3lem4 $p |- ( ph -> E. x e. ( _Left ` A ) B <s x ) $= ? $.
+    $}
+
+    ${
+      $d A a b c d e x y z $.  $d B a d e x y z $.  $d ph a b c d e x y z $.
+      elreno3lem5.4 $e |- ( ph -> B e. ( _Right ` A ) ) $.
+      $( Lemma for elreno3 (future) .  There is no minimum to the right set of
+         a surreal satisfying Gonshor's condition.  (Contributed by Scott
+         Fenton, 1-Dec-2026.) $)
+      elreno3lem5 $p |- ( ph -> E. x e. ( _Right ` A ) x <s B ) $=
+        ( vz vd ve cfv wrex cnegs com csur wcel cv clts wbr cright cima negscld
+        cleft cbday wceq negbday syl wel c1o wa c2o wral elreno3lem1 simprd wfn
+        eqtrd wss negsfn rightssno fnfvima mp3an12 negleft eleqtrrd elreno3lem4
+        rexeqdv mpbid wb breq2 rexima mp2an sylib rightno adantl adantr ltnegsd
+        rightnod rexbidva mpbird ) ABUAZDUBUCZBCUDOZPDQOZWCQOZUBUCZBWEPZAWFLUAZ
+        UBUCZLQWEUEZPZWIAWKLCQOZUGOZPWMALWNWFEMNACHUFAWNUHOZCUHOZRACSTZWPWQUIHC
+        UJUKIUTAWPRUIEMULMUAWNOUMUIUNMRPENULNUAWNOUOUIUNNRPUNERUPACNEFGMHIJUQUR
+        AWFWLWOADWETZWFWLTZKQSUSZWESVAZWSWTVBCVCZSWEQDVDVEUKAWRWOWLUIHCVFUKZVGV
+        HAWKLWOWLXDVIVJXAXBWMWIVKVBXCWKWHLBSWEQWJWGWFUBVLVMVNVOAWDWHBWEAWCWETZU
+        NWCDXEWCSTAWCCVPVQADSTXEADCKVTVRVSWAWB $.
+    $}
+  $}
+
+
+  ${
+    $d A a b c n m k xO z $.  $d ph a b c n m k xO z $.
+    elreno3lem6.1 $e |- ( ph -> A e. No ) $.
+    elreno3lem6.2 $e |- ( ph -> ( bday ` A ) = _om ) $.
+    elreno3lem6.3 $e |- ( ph ->
+    A. a e. _om ( E. b e. _om ( a e. b /\ ( A ` b ) = 1o ) /\
+                  E. c e. _om ( a e. c /\ ( A ` c ) = 2o ) ) ) $.
+    $( Lemma for elreno3 (future) .  Any surreal satisfying Gonshor's condition
+       is a surreal real.  (Contributed by Scott Fenton, 30-Nov-2026.) $)
+    elreno3lem6 $p |- ( ph -> A e. RR_s ) $= ? $.
+  $}
+
+
+
 $( (End of Scott Fenton's mathbox.) $)
 $( End $[ set-mbox-sf.mm $] $)
 
