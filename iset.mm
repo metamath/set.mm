@@ -186145,6 +186145,24 @@ $)
   $}
 
   ${
+    $d h I $.
+    mplvsca.p $e |- P = ( I mPoly R ) $.
+    mplvsca.n $e |- .xb = ( .s ` P ) $.
+    mplvsca.k $e |- K = ( Base ` R ) $.
+    mplvsca.b $e |- B = ( Base ` P ) $.
+    mplvsca.m $e |- .x. = ( .r ` R ) $.
+    mplvsca.d $e |- D = { h e. ( NN0 ^m I ) | ( `' h " NN ) e. Fin } $.
+    mplvsca.x $e |- ( ph -> X e. K ) $.
+    mplvsca.f $e |- ( ph -> F e. B ) $.
+    $( The scalar multiplication operation on multivariate polynomials.
+       (Contributed by Mario Carneiro, 9-Jan-2015.)  (Revised by Mario
+       Carneiro, 2-Oct-2015.) $)
+    mplvsca $p |- ( ph -> ( X .xb F ) = ( ( D X. { X } ) oF .x. F ) ) $=
+      ( cmps co cbs cfv eqid mplvsca2 mplbasss sselid psrvsca ) AJEUAUBZUCUDZCE
+      UJFGHIJKLUJUEZDEUJFJMULNUFOUKUEZQRSABUKIUKDEUJBJMULPUMUGTUHUI $.
+  $}
+
+  ${
     mplring.p $e |- P = ( I mPoly R ) $.
     $( The polynomial ring is a ring.  (Contributed by Mario Carneiro,
        9-Jan-2015.) $)
