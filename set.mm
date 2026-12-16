@@ -894355,39 +894355,91 @@ $)
 
   ${
     $d g G $.
-    $( The property of being a tree.  (Contributed by Mingli Yuan,
-       11-Aug-2026.) $)
-    istree $p |- ( G e. W -> ( G e. Tree <->
+    $( Characterization of a tree.  Both sides imply that ` G ` is a set.
+       (Contributed by Mingli Yuan, 11-Aug-2026.)  (Revised by Mingli Yuan,
+       16-Dec-2026.) $)
+    istree $p |- ( G e. Tree <->
         ( ( G e. UPGraph /\ G e. ConnGraph /\ G e. AcyclicGraph ) /\
-          ( Vtx ` G ) =/= (/) ) ) ) $=
-      ( vg cv cupgr wcel cconngr cacycgr w3a cvtx cfv c0 wne wa ctree 3anbi123d
-      wceq eleq1 fveq2 neeq1d anbi12d df-tree elab2g ) CDEFCDGFCDHFICDJKLMNAEFA
-      GFAHFIAJKLMNCAOBCDAQCDEFCDGFCDHFIAEFAGFAHFICDJKLMAJKLMCDAQCDEFAEFCDGFAGFC
-      DHFAHFCDAERCDAGRCDAHRPCDAQCDJKAJKLCDAJSTUACUBUC $.
+          ( Vtx ` G ) =/= (/) ) ) $=
+      ( vg ctree wcel cvv cupgr cconngr cacycgr w3a cvtx cfv c0 wne elex simpl1
+      wa elexd cv wceq eleq1 3anbi123d neeq1d anbi12d df-tree elab2g pm5.21nii
+      fveq2 ) ACDAEDAFDZAGDZAHDZIZAJKZLMZPZACNUNAFUHUIUJUMOQBRZFDZUOGDZUOHDZIZU
+      OJKZLMZPUNBACEUOASZUSUKVAUMVBUPUHUQUIURUJUOAFTUOAGTUOAHTUAVBUTULLUOAJUGUB
+      UCBUDUEUF $.
   $}
 
   ${
-    $d g t $.  $d g G $.  $d g T $.  $d t G $.  $d t T $.
-    $( The property of being a spanning tree.  (Contributed by Mingli Yuan,
-       11-Aug-2026.) $)
-    issptr $p |- ( ( T e. W /\ G e. U ) -> ( T SpanningTree G <->
-        ( ( T e. Tree /\ T SubGraph G ) /\
-          ( Vtx ` T ) = ( Vtx ` G ) ) ) ) $=
-      ( vt vg cv ctree wcel csubgr wbr cvtx cfv wceq csptr simpl anbi12d fveq2d
-      wa simpr eleq1d breq12d eqeq12d df-sptr brabga ) EGHIEGFGJKSEGLMFGLMNSAHI
-      ACJKSALMCLMNSEFACODBEGANFGCNSEGHIEGFGJKSAHIACJKSEGLMFGLMNALMCLMNEGANFGCNS
-      EGHIAHIEGFGJKACJKEGANFGCNSEGAHEGANFGCNPUAEGANFGCNSEGAFGCJEGANFGCNPEGANFGC
-      NTUBQEGANFGCNSEGLMALMFGLMCLMEGANFGCNSEGALEGANFGCNPREGANFGCNSFGCLEGANFGCNT
-      RUCQEFUDUE $.
+    istreed.g $e |- ( ph -> G e. UPGraph ) $.
+    istreed.c $e |- ( ph -> G e. ConnGraph ) $.
+    istreed.a $e |- ( ph -> G e. AcyclicGraph ) $.
+    istreed.v $e |- ( ph -> ( Vtx ` G ) =/= (/) ) $.
+    $( Deduce that a graph is a tree from its defining properties.
+       (Contributed by Mingli Yuan, 16-Dec-2026.) $)
+    istreed $p |- ( ph -> G e. Tree ) $=
+      ( cupgr wcel cconngr cacycgr w3a cvtx cfv c0 wne wa ctree 3jca jca istree
+      sylibr ) ABGHZBIHZBJHZKZBLMNOZPBQHAUEUFAUBUCUDCDERFSBTUA $.
   $}
 
-  $( The defining properties of a tree.  (Contributed by Mingli Yuan,
-     11-Aug-2026.) $)
-  treeprop $p |- ( G e. Tree ->
-      ( ( G e. UPGraph /\ G e. ConnGraph /\ G e. AcyclicGraph ) /\
-        ( Vtx ` G ) =/= (/) ) ) $=
-    ( ctree wcel cupgr cconngr cacycgr w3a cvtx cfv c0 wne wa id wb elex istree
-    cvv syl mpbid ) ABCZTADCAECAFCGAHIJKLZTMTAQCTUANABOAQPRS $.
+  ${
+    treed.1 $e |- ( ph -> G e. Tree ) $.
+    $( A tree is an undirected pseudograph.  (Contributed by Mingli Yuan,
+       11-Aug-2026.)  (Revised by Mingli Yuan, 16-Dec-2026.) $)
+    treeupgrd $p |- ( ph -> G e. UPGraph ) $=
+      ( cupgr wcel cconngr cacycgr w3a cvtx cfv c0 ctree wa istree sylib simpld
+      wne simp1d ) ABDEZBFEZBGEZASTUAHZBIJKQZABLEUBUCMCBNOPR $.
+
+    $( A tree is connected.  (Contributed by Mingli Yuan, 11-Aug-2026.)
+       (Revised by Mingli Yuan, 16-Dec-2026.) $)
+    treeconngrd $p |- ( ph -> G e. ConnGraph ) $=
+      ( cupgr wcel cconngr cacycgr w3a cvtx cfv c0 ctree wa istree sylib simpld
+      wne simp2d ) ABDEZBFEZBGEZASTUAHZBIJKQZABLEUBUCMCBNOPR $.
+
+    $( A tree is acyclic.  (Contributed by Mingli Yuan, 11-Aug-2026.)  (Revised
+       by Mingli Yuan, 16-Dec-2026.) $)
+    treeacycgrd $p |- ( ph -> G e. AcyclicGraph ) $=
+      ( cupgr wcel cconngr cacycgr w3a cvtx cfv c0 ctree wa istree sylib simpld
+      wne simp3d ) ABDEZBFEZBGEZASTUAHZBIJKQZABLEUBUCMCBNOPR $.
+
+    $( A tree has a nonempty vertex set.  (Contributed by Mingli Yuan,
+       11-Aug-2026.)  (Revised by Mingli Yuan, 16-Dec-2026.) $)
+    treevtxne0d $p |- ( ph -> ( Vtx ` G ) =/= (/) ) $=
+      ( cupgr wcel cconngr cacycgr w3a cvtx cfv c0 ctree wa istree sylib simprd
+      wne ) ABDEBFEBGEHZBIJKQZABLERSMCBNOP $.
+
+    $( A tree is a simple graph.  (Contributed by Mingli Yuan, 11-Aug-2026.)
+       (Revised by Mingli Yuan, 16-Dec-2026.) $)
+    treeusgrd $p |- ( ph -> G e. USGraph ) $=
+      ( cupgr wcel cacycgr cusgr treeupgrd treeacycgrd upgracycusgr syl2anc ) A
+      BDEBFEBGEABCHABCIBJK $.
+  $}
+
+  ${
+    sngrtreed.u $e |- ( ph -> U e. V ) $.
+    $( The edgeless graph on one vertex is a tree.  (Contributed by Mingli
+       Yuan, 13-Aug-2026.)  (Revised by Mingli Yuan, 16-Dec-2026.) $)
+    sngrtreed $p |- ( ph -> <. { U } , (/) >. e. Tree ) $=
+      ( csn cop cvv wcel cupgr snex a1i upgr0eop syl cvtx cfv wceq cconngr opex
+      c0 syl2anc opvtxfvi 1conngr cumgr chash c1 cacycgr usgr0eop usgrumgr 3syl
+      0ex cusgr hashsng eqcomi acycgr1v wne snnzg eqnetrrd istreed ) ABEZSFZAUS
+      GHZUTIHVAABJZKZUSGLMAUTGHZUTNOZUSPZUTQHVDAUSSRKVFASUSVBUJUAZKUTBGUBTAUTUC
+      HZUSUDOUEPZUTUFHAVAUTUKHVHVCUSGUGUTUHUIABCHZVIDBCULMUTUSVEUSVGUMZUNTAUSVE
+      SUSVEPAVKKAVJUSSUODBCUPMUQUR $.
+  $}
+
+  ${
+    sngrsubgrd.g $e |- ( ph -> G e. V ) $.
+    sngrsubgrd.u $e |- ( ph -> U e. ( Vtx ` G ) ) $.
+    $( The edgeless graph on a vertex of a graph is a subgraph of that graph.
+       (Contributed by Mingli Yuan, 13-Aug-2026.)  (Revised by Mingli Yuan,
+       16-Dec-2026.) $)
+    sngrsubgrd $p |- ( ph -> <. { U } , (/) >. SubGraph G ) $=
+      ( wcel csn c0 cop cvv wa cvtx cfv wfun wceq a1i jca 0ex crn wss ciedg wbr
+      cedg csubgr opex snex opvtxfvi snssd eqsstrd fun0 opiedgfvi funeqd mpbird
+      edgval rneqi rn0 3eqtri egrsubgr syl3anc ) ACDGZBHZIJZKGZLVCMNZCMNZUAVCUB
+      NZOZVCUDNZIPZLVCCUEUCAVAVDEVDAVBIUFQRAVEVBVFVEVBPAIVBBUGZSUHQABVFFUIUJAVH
+      VJAVHIOZVLAUKQAVGIVGIPAIVBVKSULZQUMUNVJAVIVGTITIVCUOVGIVMUPUQURQRVCKCDUSU
+      T $.
+  $}
 
   ${
     $d g t $.
@@ -894398,80 +894450,55 @@ $)
       ) ACZDEOBCZFGHOIJPIJKHABLABMN $.
   $}
 
-  $( The defining properties of a spanning tree.  (Contributed by Mingli Yuan,
-     11-Aug-2026.) $)
-  sptrprop $p |- ( T SpanningTree G ->
-      ( ( T e. Tree /\ T SubGraph G ) /\
-        ( Vtx ` T ) = ( Vtx ` G ) ) ) $=
-    ( csptr wbr ctree wcel csubgr wa cvtx cfv wceq id cvv wb relsptr brrelex12i
-    issptr syl mpbid ) ABCDZTAEFABGDHAIJBIJKHZTLTAMFBMFHTUANABCOPAMBMQRS $.
+  ${
+    $d g t $.  $d g G $.  $d g T $.  $d t G $.  $d t T $.
+    $( Characterization of a spanning tree.  On the left, ~ relsptr and
+       ~ brrelex12i imply that both graphs are sets.  On the right this follows
+       from ~ subgrv .  (Contributed by Mingli Yuan, 11-Aug-2026.)  (Revised by
+       Mingli Yuan, 16-Dec-2026.) $)
+    issptr $p |- ( T SpanningTree G <->
+        ( ( T e. Tree /\ T SubGraph G ) /\
+          ( Vtx ` T ) = ( Vtx ` G ) ) ) $=
+      ( vt vg csptr wbr cvv wcel wa ctree csubgr cvtx relsptr brrelex12i simplr
+      cfv wceq cv anbi12d fveq2d subgrv syl simpl simpr breq12d eqeq12d df-sptr
+      eleq1d brabga pm5.21nii ) ABEFAGHBGHIZAJHZABKFZIZALPZBLPZQZIZABEMNURUMUKU
+      LUMUQOABUAUBCRZJHZUSDRZKFZIZUSLPZVALPZQZIURCDABEGGUSAQZVABQZIZVCUNVFUQVIU
+      TULVBUMVIUSAJVGVHUCZUHVIUSAVABKVJVGVHUDZUESVIVDUOVEUPVIUSALVJTVIVABLVKTUF
+      SCDUGUIUJ $.
+  $}
 
-  $( A tree is an undirected pseudograph.  (Contributed by Mingli Yuan,
-     11-Aug-2026.) $)
-  treeupgr $p |- ( G e. Tree -> G e. UPGraph ) $=
-    ( ctree wcel cupgr cconngr cacycgr w3a cvtx cfv c0 wne treeprop simpl1 syl
-    wa ) ABCADCZAECZAFCZGAHIJKZOPALPQRSMN $.
+  ${
+    issptrd.t $e |- ( ph -> T e. Tree ) $.
+    issptrd.s $e |- ( ph -> T SubGraph G ) $.
+    issptrd.v $e |- ( ph -> ( Vtx ` T ) = ( Vtx ` G ) ) $.
+    $( Deduce that a tree spans a graph from the subgraph relation and equality
+       of the vertex sets.  (Contributed by Mingli Yuan, 16-Dec-2026.) $)
+    issptrd $p |- ( ph -> T SpanningTree G ) $=
+      ( ctree wcel csubgr wbr wa cvtx cfv wceq csptr jca issptr sylibr ) ABGHZB
+      CIJZKZBLMCLMNZKBCOJAUAUBASTDEPFPBCQR $.
+  $}
 
-  $( A tree is connected.  (Contributed by Mingli Yuan, 11-Aug-2026.) $)
-  treeconngr $p |- ( G e. Tree -> G e. ConnGraph ) $=
-    ( ctree wcel cupgr cconngr cacycgr w3a cvtx cfv c0 wne treeprop simpl2 syl
-    wa ) ABCADCZAECZAFCZGAHIJKZOQALPQRSMN $.
+  ${
+    sptrd.1 $e |- ( ph -> T SpanningTree G ) $.
+    $( A spanning tree is a tree.  (Contributed by Mingli Yuan, 11-Aug-2026.)
+       (Revised by Mingli Yuan, 16-Dec-2026.) $)
+    sptrtreed $p |- ( ph -> T e. Tree ) $=
+      ( ctree wcel csubgr wbr cvtx cfv wceq csptr wa issptr sylib simplld ) ABE
+      FZBCGHZBIJCIJKZABCLHQRMSMDBCNOP $.
 
-  $( A tree is acyclic.  (Contributed by Mingli Yuan, 11-Aug-2026.) $)
-  treeacycgr $p |- ( G e. Tree -> G e. AcyclicGraph ) $=
-    ( ctree wcel cupgr cconngr cacycgr w3a cvtx cfv c0 wne treeprop simpl3 syl
-    wa ) ABCADCZAECZAFCZGAHIJKZORALPQRSMN $.
+    $( A spanning tree is a subgraph of the graph it spans.  (Contributed by
+       Mingli Yuan, 11-Aug-2026.)  (Revised by Mingli Yuan, 16-Dec-2026.) $)
+    sptrsubgrd $p |- ( ph -> T SubGraph G ) $=
+      ( ctree wcel csubgr wbr cvtx cfv wceq csptr wa issptr sylib simplrd ) ABE
+      FZBCGHZBIJCIJKZABCLHQRMSMDBCNOP $.
 
-  $( A tree has a nonempty vertex set.  (Contributed by Mingli Yuan,
-     11-Aug-2026.) $)
-  treevtxne0 $p |- ( G e. Tree -> ( Vtx ` G ) =/= (/) ) $=
-    ( ctree wcel cupgr cconngr cacycgr w3a cvtx cfv c0 wne treeprop simpr syl
-    wa ) ABCADCAECAFCGZAHIJKZOQALPQMN $.
-
-  $( A tree is a simple graph.  (Contributed by Mingli Yuan, 11-Aug-2026.) $)
-  treeusgr $p |- ( G e. Tree -> G e. USGraph ) $=
-    ( ctree wcel cupgr cacycgr cusgr treeupgr treeacycgr jca upgracycusgr syl
-    wa ) ABCZADCZAECZLAFCMNOAGAHIAJK $.
-
-  $( The edgeless graph on one vertex is a tree.  (Contributed by Mingli Yuan,
-     13-Aug-2026.) $)
-  sngrtree $p |- ( U e. _V -> <. { U } , (/) >. e. Tree ) $=
-    ( cvv wcel csn c0 cop ctree cupgr cconngr cacycgr w3a cvtx cfv wne wa snexg
-    syl wceq a1i jca upgr0eop opex 0ex opvtxfvi 1conngr cumgr chash c1 usgr0eop
-    snex cusgr usgrumgr hashsng eqcomi acycgr1v snnzg eqnetrrd wb istree mpbird
-    3jca ) ABCZADZEFZGCZVDHCZVDICZVDJCZKZVDLMZENZOZVBVIVKVBVFVGVHVBVCBCZVFABPZV
-    CBUAQVBVDBCZVJVCRZOVGVBVOVPVOVBVCEUBSZVPVBEVCAUJUCUDZSTVDABUEQVBVDUFCZVCUGM
-    UHRZOVHVBVSVTVBVDUKCZVSVBVMWAVNVCBUIQVDULQABUMTVDVCVJVCVRUNZUOQVAVBVCVJEVCV
-    JRVBWBSABUPUQTVBVOVEVLURVQVDBUSQUT $.
-
-  $( The edgeless graph on a vertex of a graph is a subgraph of that graph.
-     (Contributed by Mingli Yuan, 13-Aug-2026.) $)
-  sngrsubgr $p |- ( ( G e. _V /\ U e. ( Vtx ` G ) ) ->
-                       <. { U } , (/) >. SubGraph G ) $=
-    ( cvv wcel cvtx cfv wa csn cop wss ciedg wfun cedg wceq w3a a1i jca 0ex crn
-    c0 csubgr wbr simpl opex snex opvtxfvi simpr snssd eqsstrd opiedgfvi funeqd
-    fun0 mpbird edgval rneqi rn0 3eqtri 3jca egrsubgr syl ) BCDZABEFZDZGZVAAHZT
-    IZCDZGZVFEFZVBJZVFKFZLZVFMFZTNZGZOVFBUAUBVDVHVJVOVDVAVGVAVCUCVGVDVETUDPQVDV
-    IVEVBVIVENVDTVEAUEZRUFPVDAVBVAVCUGUHUIVDVLVNVDVLTLZVQVDULPVDVKTVKTNVDTVEVPR
-    UJZPUKUMVNVDVMVKSTSTVFUNVKTVRUOUPUQPQURVFCBCUSUT $.
-
-  $( A spanning tree is a tree.  (Contributed by Mingli Yuan, 11-Aug-2026.) $)
-  sptrtree $p |- ( T SpanningTree G -> T e. Tree ) $=
-    ( csptr wbr ctree wcel csubgr wa cvtx cfv wceq sptrprop simpll syl ) ABCDAE
-    FZABGDZHAIJBIJKZHOABLOPQMN $.
-
-  $( A spanning tree is a subgraph of the graph it spans.  (Contributed by
-     Mingli Yuan, 11-Aug-2026.) $)
-  sptrsubgr $p |- ( T SpanningTree G -> T SubGraph G ) $=
-    ( csptr wbr ctree wcel csubgr wa cvtx cfv wceq sptrprop simplr syl ) ABCDAE
-    FZABGDZHAIJBIJKZHPABLOPQMN $.
-
-  $( A spanning tree has the same vertices as the graph it spans.  (Contributed
-     by Mingli Yuan, 11-Aug-2026.) $)
-  sptrvtx $p |- ( T SpanningTree G ->
-                    ( Vtx ` T ) = ( Vtx ` G ) ) $=
-    ( csptr wbr ctree wcel csubgr wa cvtx cfv wceq sptrprop simpr syl ) ABCDAEF
-    ABGDHZAIJBIJKZHPABLOPMN $.
+    $( A spanning tree has the same vertices as the graph it spans.
+       (Contributed by Mingli Yuan, 11-Aug-2026.)  (Revised by Mingli Yuan,
+       16-Dec-2026.) $)
+    sptrvtxd $p |- ( ph -> ( Vtx ` T ) = ( Vtx ` G ) ) $=
+      ( ctree wcel csubgr wbr wa cvtx cfv wceq csptr issptr sylib simprd ) ABEF
+      BCGHIZBJKCJKLZABCMHQRIDBCNOP $.
+  $}
 
 $( (End of Mingli Yuan's mathbox.) $)
 $( End $[ set-mbox-my.mm $] $)
