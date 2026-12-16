@@ -427007,7 +427007,7 @@ $)
     $}
 
     ${
-      $d A a $.  $d X a $.
+      $d A a $.  $d X a $.  $d ph a $.
       $( Biconditional version of ~ nogtapprox .  (Contributed by Scott Fenton,
          16-Dec-2026.) $)
       nogtapproxb $p |- ( ph -> ( ( A |` X ) <s A <-> ( A ` X ) = 2o ) ) $=
@@ -427029,7 +427029,7 @@ $)
     $}
 
     ${
-      $d A a $.  $d X a $.
+      $d A a $.  $d X a $.  $d ph a $.
       $( Biconditional version of ~ noltapprox .  (Contributed by Scott Fenton,
          16-Dec-2026.) $)
       noltapproxb $p |- ( ph -> ( A <s ( A |` X ) <-> ( A ` X ) = 1o ) ) $=
@@ -429975,6 +429975,18 @@ $)
     WSWRHAMIOZNZSZAMFOZNZSZHWTWDWQWSXCWRXFWSWQXCWSWPXBAWSWOXAWMIMPQRUPWRWQXFWRW
     PXEAWRWOXDWMFMPQRUPUQWRWSURWAXCWCXFGXBAUSVDWBXEAUTVDVAVBVCTVETVFVCVGTVHWAVT
     WCWAVSGDEZFAGDVIVJVKWCVSWBDEZFAWBDVIXHXGFGBCXHXGSVLGVMVNVJVPVKVOVQ $.
+
+  $( The value of the made function at one.  (Contributed by Scott Fenton,
+     16-Dec-2026.) $)
+  made1 $p |- ( _Made ` 1o ) = { 0s , 1s , ( -us ` 1s ) } $=
+    ( vx c1o cmade cfv c0s c1s cnegs ctp cv wcel csur madeno wss 0no elexi wceq
+    1no c0 wo df1o2 w3a negscl ax-mp 3pm3.2i fvex tpss mpbi sseli cbday con0 wb
+    1on madebday bday0b bday1b orbi12d csn sseq2i eqeq2i orbi2i 3bitr4i w3o vex
+    mpan sssn eltp 3orass bitri 3bitr4g bitrd pm5.21nii eqriv ) ABCDZEFFGDZHZAI
+    ZVMJZVPKJZVPVOJZVPBLVOKVPEKJZFKJZVNKJZUAVOKMVTWAWBNQWAWBQFUBUCUDEFVNKEKNOFK
+    QOFGUEUFUGUHVRVQVPUIDZBMZVSBUJJVRVQWDUKULBVPUMVDVRWCRPZWCBPZSZVPEPZVPFPZVPV
+    NPZSZSZWDVSVRWEWHWFWKVPUNVPUOUPWCRUQZMWEWCWMPZSWDWGWCRVEBWMWCTURWFWNWEBWMWC
+    TUSUTVAVSWHWIWJVBWLVPEFVNAVCVFWHWIWJVGVHVIVJVKVL $.
 
   ${
     $d A x y $.  $d B x y $.
