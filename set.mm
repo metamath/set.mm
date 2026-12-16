@@ -425718,6 +425718,15 @@ $)
       N $.
   $}
 
+  $( Zero is the empty sequence.  Definition in [Gonshor] p. XXX.  We do not
+     use this as the definition of zero in order to provide some abstraction
+     from the sign sequence implementation.  (Contributed by Scott Fenton,
+     16-Dec-2026.) $)
+  df0s2 $p |- 0s = (/) $=
+    ( c0s wceq cdm cbday cfv csur wcel 0no bdayval ax-mp bday0 eqtr3i wrel wfun
+    c0 wb nofun funrel mp2b reldm0 mpbir ) AOBZACZOBZADEZUCOAFGZUEUCBHAIJKLAMZU
+    BUDPUFANUGHAQARSATJUA $.
+
   ${
     $d X x $.
     $( The only surreal with birthday ` (/) ` is ` 0s ` .  (Contributed by
