@@ -186154,12 +186154,34 @@ $)
     mplvsca.d $e |- D = { h e. ( NN0 ^m I ) | ( `' h " NN ) e. Fin } $.
     mplvsca.x $e |- ( ph -> X e. K ) $.
     mplvsca.f $e |- ( ph -> F e. B ) $.
-    $( The scalar multiplication operation on multivariate polynomials.
+    $( The scalar multiplication operation on multivariate polynomials.  If the
+       index set ` I ` is finite, ~ mplvscafi may be more convenient.
        (Contributed by Mario Carneiro, 9-Jan-2015.)  (Revised by Mario
        Carneiro, 2-Oct-2015.) $)
     mplvsca $p |- ( ph -> ( X .xb F ) = ( ( D X. { X } ) oF .x. F ) ) $=
       ( cmps co cbs cfv eqid mplvsca2 mplbasss sselid psrvsca ) AJEUAUBZUCUDZCE
       UJFGHIJKLUJUEZDEUJFJMULNUFOUKUEZQRSABUKIUKDEUJBJMULPUMUGTUHUI $.
+  $}
+
+  ${
+    $d I h $.  $d I x $.  $d X x $.
+    mplvscafi.p $e |- P = ( I mPoly R ) $.
+    mplvscafi.n $e |- .xb = ( .s ` P ) $.
+    mplvscafi.k $e |- K = ( Base ` R ) $.
+    mplvscafi.b $e |- B = ( Base ` P ) $.
+    mplvscafi.m $e |- .x. = ( .r ` R ) $.
+    mplvscafi.x $e |- ( ph -> X e. K ) $.
+    mplvscafi.f $e |- ( ph -> F e. B ) $.
+    mplvscafi.i $e |- ( ph -> I e. Fin ) $.
+    $( The scalar multiplication operation on multivariate polynomials.
+       (Contributed by Jim Kingdon, 15-Dec-2026.) $)
+    mplvscafi $p |- ( ph -> ( X .xb F )
+        = ( ( x e. ( NN0 ^m I ) |-> X ) oF .x. F ) ) $=
+      ( co vh cn0 cmap csn cxp cof cmpt cv ccnv cima cfn wcel crab eqid mplvsca
+      cn wceq psrbagfi syl xpeq1d oveq1d eqtrd fconstmpt oveq1i eqtrdi ) AKHFTZ
+      UBIUCTZKUDZUEZHGUFZTZBVGKUGZHVJTAVFUAUHUIUPUJUKULUAVGUMZVHUEZHVJTVKACVMDE
+      FGUAHIJKLMNOPVMUNZQRUOAVNVIHVJAVMVGVHAIUKULVMVGUQSVMUAIVOURUSUTVAVBVIVLHV
+      JBVGKVCVDVE $.
   $}
 
   ${
