@@ -186119,6 +186119,32 @@ $)
   $}
 
   ${
+    $d .x. x $.  $d I y $.  $d I z $.  $d P y $.  $d R y $.  $d R z $.
+    $d S x $.  $d S z $.  $d b d f g h i k r x y $.  $d f i r w $.
+    mplvsca2.p $e |- P = ( I mPoly R ) $.
+    mplvsca2.s $e |- S = ( I mPwSer R ) $.
+    mplvsca2.n $e |- .x. = ( .s ` P ) $.
+    $( The scalar multiplication operation on multivariate polynomials.
+       (Contributed by Mario Carneiro, 9-Jan-2015.) $)
+    mplvsca2 $p |- .x. = ( .s ` S ) $=
+      ( vx vy vf cvsca cfv cv wcel cvv co cbs cnx cop vi vr vw vz vd vh vb cmpl
+      vg vk wa wex vscaslid slotm cmps c0g cfsupp wbr crab cress df-mpl elmpocl
+      csb eleq2s exlimiv syl ccnv cn cima cfn cn0 cmap cplusg cof cxp cmulr cle
+      cres cofr cmin cmpt cgsu cmpo ctp csca csn cts ctopn df-psr eqid mplval2g
+      cpt cun fveq2d eqtrid wceq wfn fnpsr fnovex mp3an1 eqeltrid basfn funfvex
+      fnmpl funfni sylancr ressvscag syl2anc eqtr4d eleq2d pm5.21nii eqriv ) ID
+      CLMZINZDOEPOZBPOZUKZXNXMOZXQXNALMZDXNXSOJNZAOZJULXQXNJLAUMUNYAXQJXQXTEBUH
+      QZAUAUBPPUCUANZUBNZUOQUCNZKNZYDUPMUQURKYERMUSUTQVCEBUHXTUCKUAUBVAVBFVDVEV
+      FHVDXRUDNZCOZUDULXQXNUDLCUMUNYHXQUDXQYGEBUOQZCUAUBPPUEUFNVGVHVIVJOUFVKYCV
+      LQUSUGYDRMZUENZVLQSRMUGNZTSVMMYDVMMVNYLYLVOVRTSVPMKUIYLYLUJYKYDIXTUJNZVQV
+      SURJYKUSXNYFMYMXNVTVNQUINMYDVPMZQWAWBQWAWCTWDSWEMYDTSLMIKYJYLYKXNWFVOYFYN
+      VNQWCTSWGMYKYDWHMWFVOWLMTWDWMVCVCEBUOYGIJKUIUFUAUJUBUGUEWIVBGVDVEVFXQDXMX
+      NXQDCARMZUTQZLMZXMXQDXSYQHXQAYPLABCYOEPPFGYOWJWKWNWOXQCPOYOPOZXMYQWPXQCYI
+      PGUOPPVOZWQXOXPYIPOWREBPPUOWSWTXAXQRPWQAPOYRXBXQAYBPFUHYSWQXOXPYBPOXDEBPP
+      UHWSWTXAYRPARARXCXEXFYOXMCYPPPYPWJXMWJXGXHXIXJXKXL $.
+  $}
+
+  ${
     mplring.p $e |- P = ( I mPoly R ) $.
     $( The polynomial ring is a ring.  (Contributed by Mario Carneiro,
        9-Jan-2015.) $)
