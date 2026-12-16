@@ -425718,7 +425718,7 @@ $)
       N $.
   $}
 
-  $( Zero is the empty sequence.  Definition in [Gonshor] p. XXX.  We do not
+  $( Zero is the empty sequence.  Definition in [Gonshor] p.  XXX. We do not
      use this as the definition of zero in order to provide some abstraction
      from the sign sequence implementation.  (Contributed by Scott Fenton,
      16-Dec-2026.) $)
@@ -425727,19 +425727,12 @@ $)
     c0 wb nofun funrel mp2b reldm0 mpbir ) AOBZACZOBZADEZUCOAFGZUEUCBHAIJKLAMZU
     BUDPUFANUGHAQARSATJUA $.
 
-  ${
-    $d X x $.
-    $( The only surreal with birthday ` (/) ` is ` 0s ` .  (Contributed by
-       Scott Fenton, 8-Aug-2024.) $)
-    bday0b $p |- ( X e. No -> ( ( bday ` X ) = (/) <-> X = 0s ) ) $=
-      ( vx csur wcel cbday cfv c0 c0s wa ccuts co df-0s csn cslts wbr cv adantr
-      wceq syl nulsgts wss wi cpw snelpwi nulslts id 0ss eqsstrdi a1d ralrimivw
-      wral adantl w3a wb 0elpw ax-mp eqcuts2 mpan mpbir3and eqtr2id fveq2 bday0
-      ex eqtrdi impbid1 ) ACDZAEFZGRZAHRZVFVHVIVFVHIZHGGJKZALVJVKARZGAMZNOZVMGN
-      OZGBPZMZNOVQGNOIZVGVPEFZUAZUBZBCUKZVFVNVHVFVMCUCZDZVNACUDZVMUESQVFVOVHVFW
-      DVOWEVMTSQVJWABCVHWAVFVHVTVRVHVGGVSVHUFVSUGUHUIULUJVFVLVNVOWBUMUNZVHGGNOZ
-      VFWFGWCDWGCUOGTUPBGGAUQURQUSUTVCVIVGHEFGAHEVAVBVDVE $.
-  $}
+  $( The only surreal with birthday ` (/) ` is ` 0s ` .  (Contributed by Scott
+     Fenton, 8-Aug-2024.) $)
+  bday0b $p |- ( X e. No -> ( ( bday ` X ) = (/) <-> X = 0s ) ) $=
+    ( csur wcel c0 wceq cdm c0s cbday cfv wrel wb nofun funrel syl reldm0 df0s2
+    wfun eqeq2i a1i bdayval eqeq1d 3bitr4rd ) ABCZADEZAFZDEZAGEZAHIZDEUCAJZUDUF
+    KUCAQUIALAMNAONUGUDKUCGDAPRSUCUHUEDATUAUB $.
 
   ${
     $d x y z $.
