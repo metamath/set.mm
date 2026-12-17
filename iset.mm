@@ -216772,6 +216772,12 @@ $)
        intentional exceptions to this rule but on the whole it serves us
        well).</p>
 
+       <p>Generally hypothesis names should follow a similar convention: if
+       the hypothesis is the same as the corresponding set.mm hypothesis,
+       use the name from set.mm but if it is different, use a different
+       name (most often named after the iset.mm theorem being proved). This
+       is to faciliate comparisons between set.mm and iset.mm.<p>
+
        <p>As for how to choose names so they are different between iset.mm
        and set.mm, when possible choose a name which reflect the difference
        in the theorems. For example, if a theorem in set.mm is an equality
