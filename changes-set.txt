@@ -93,6 +93,7 @@ make a github issue.)
 
 DONE:
 Date      Old         New         Notes
+16-Dec-26 csbcnv      [same]      Commute to match similar theorems
 13-Dec-26 acycgr1v    [same]      Moved from BTT's mathbox to main set.mm
 13-Dec-26 acycgrislfgr [same]     Moved from BTT's mathbox to main set.mm
 13-Dec-26 upgracycumgr [same]     Moved from BTT's mathbox to main set.mm
