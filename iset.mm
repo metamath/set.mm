@@ -183521,8 +183521,10 @@ $)
 
     ${
       $d N f y $.  $d X f y $.  $d I y $.  $d V y $.
-      $( A bag containing one element is a finite bag.  (Contributed by Mario
-         Carneiro, 7-Jan-2015.)  (Revised by AV, 8-Jul-2019.) $)
+      $( A bag containing one element is a finite bag.  If you'd like to write
+         the set of finite bags as ` ( NN0 ^m I ) ` see ~ snifpsrbagfifi .
+         (Contributed by Mario Carneiro, 7-Jan-2015.)  (Revised by AV,
+         8-Jul-2019.) $)
       snifpsrbagfi $p |- ( ( I e. Fin /\ N e. NN0 /\ X e. I )
                          -> ( y e. I |-> if ( y = X , N , 0 ) ) e. D ) $=
         ( cfn wcel cn0 w3a cv wceq cc0 cif cmpt cmap co a1i cvv simpl2 0nn0 wdc
@@ -183714,6 +183716,17 @@ $)
         UIYMWDWMYSWNWDWMMZGPWGYTWGCKGPWGQYTDCWGYEWKUTCEWGGHRUQTWBJGWHWGVSWAVRWC
         $.
     $}
+  $}
+
+  ${
+    $d I h y $.  $d N h y $.  $d X h y $.
+    $( A bag containing one element is a finite bag.  (Contributed by Mario
+       Carneiro, 7-Jan-2015.)  (Revised by AV, 8-Jul-2019.) $)
+    snifpsrbagfifi $p |- ( ( I e. Fin /\ N e. NN0 /\ X e. I )
+        -> ( y e. I |-> if ( y = X , N , 0 ) ) e. ( NN0 ^m I ) ) $=
+      ( vh cfn wcel cn0 w3a cv wceq cc0 cif cmpt ccnv cn cima cmap co crab eqid
+      snifpsrbagfi elrabi syl ) BFGCHGDBGIABAJDKCLMNZEJOPQFGZEHBRSZTZGUEUGGAUHE
+      BCDUHUAUBUFEUEUGUCUD $.
   $}
 
   ${
