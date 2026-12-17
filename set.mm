@@ -36895,7 +36895,7 @@ $)
     $( Change bound variables of triple restricted universal quantification,
        using implicit substitution within a single hypothesis.  (Contributed by
        AV, 6-Dec-2026.) $)
-    cbvrex2va $p |- ( E. x e. A E. y e. B ph <-> E. u e. A E. v e. B  ps ) $=
+    cbvrex2va $p |- ( E. x e. A E. y e. B ph <-> E. u e. A E. v e. B ps ) $=
       ( wrex cv wsbc nfv nfsbc1v sbceq1a cbvrexw rexbii sbcrex vex sbc2ie bitri
       3bitri ) ADHJZCGJADEKZLZEHJZCGJUFCFKZLZFGJBEHJZFGJUCUFCGAUEDEHAEMADUDNADU
       DOPQUFUHCFGUFFMUFCUGNUFCUGOPUHUIFGUHUECUGLZEHJUIUECEUGHRUJBEHABCDUGUDFSES
@@ -36910,7 +36910,7 @@ $)
        using implicit substitution within a single hypothesis.  (Contributed by
        AV, 6-Dec-2026.) $)
     cbvrex3va $p |- ( E. x e. A E. y e. B E. z e. C ph
-                       <-> E. u e. A E. v e. B  E. w e. C ps ) $=
+                       <-> E. u e. A E. v e. B E. w e. C ps ) $=
       ( wrex cv wsbc nfv nfsbc1v sbceq1a cbvrexw rexbii bitri sbcrex vex sbc3ie
       2rexbii 2sbcrex 3bitri ) AEKMZDJMCIMAEFNZOZFKMZDJMZCIMZUKDGNZOZGJMZCHNZOZ
       HIMZBFKMGJMZHIMUHUKCDIJAUJEFKAFPAEUIQAEUIRSUEUMUPCIMUSULUPCIUKUODGJUKGPUK
@@ -196077,7 +196077,7 @@ $)
 
     $( The greatest common divisor of a nonnegative integer ` M ` and a
        multiple of it is ` M ` itself.  (Contributed by Rohan Ridenour,
-       3-Aug-2023.) (Proof modification is discouraged.)
+       3-Aug-2023.)  (Proof modification is discouraged.)
        (New usage is discouraged.) $)
     gcdmultipledOLD $p |- ( ph -> ( M gcd ( N x. M ) ) = M ) $=
       ( cc0 cgcd co cmul caddc cz wcel wceq nn0zd 0zd gcdaddm syl3anc nn0gcdid0
@@ -421104,7 +421104,7 @@ $)
     $d ph y z $.  $d ps y z $.  $d ch x $.  $d th x $.  $d x y z $.
     nninfdescd.x $e |- ( x = z -> ( ps <-> th ) ) $.
     nninfdescd.y $e |- ( x = y -> ( ps <-> ch ) ) $.
-    nninfdescd.s  $e |- ( ph -> ( ( z e. NN /\ th )
+    nninfdescd.s $e |- ( ph -> ( ( z e. NN /\ th )
                                  -> E. y e. NN ( ch /\ y < z ) ) ) $.
     $( Infinite descent for positive integers.  If every positive integer
        satisfying a predicate has a smaller positive integer satisfying it, the
@@ -421638,9 +421638,8 @@ $)
     nna4b4nsq.b $e |- ( ph -> B e. NN ) $.
     nna4b4nsq.c $e |- ( ph -> C e. NN ) $.
     $( Strengthening of Fermat's last theorem for exponent 4, where the sum is
-       only assumed to be a square.  (Contributed by SN, 23-Aug-2024.)
-       Proof shortened using ~ nninfdescd .  (Proof shortened by AV,
-       6-Dec-2026.) $)
+       only assumed to be a square.  (Contributed by SN, 23-Aug-2024.)  Proof
+       shortened using ~ nninfdescd .  (Proof shortened by AV, 6-Dec-2026.) $)
     nna4b4nsq $p |- ( ph -> ( ( A ^ 4 ) + ( B ^ 4 ) ) =/= ( C ^ 2 ) ) $=
       ( c4 cexp co caddc c2 wceq cgcd c1 wa cn wrex oveq1 eqeq1d va vb vc vd ve
       vg vf vh vi cv cdvds wbr wn eqeq2d anbi2d 2rexbidv wcel clt notbid oveq1d
@@ -862035,9 +862034,9 @@ $)
     $d A q $.
     $( Every complex number is within squared distance less than one of an
        Eisenstein integer.  Proof prepared with AI assistance from OpenAI
-       Codex.  (Contributed by Beckett Kaplinski, 22-Nov-2026.)
-       Proof shortened by extraction of ~ ezapproxcn and ~ ezapproxcnez .
-       (Proof shortened by AV, 11-Dec-2026.) $)
+       Codex.  (Contributed by Beckett Kaplinski, 22-Nov-2026.)  Proof
+       shortened by extraction of ~ ezapproxcn and ~ ezapproxcnez .  (Proof
+       shortened by AV, 11-Dec-2026.) $)
     eznormapprox $p |- ( A e. CC -> E. q e. ( Z[] ` ( bRoU ` 3 ) )
                                     ( ( abs ` ( q - A ) ) ^ 2 ) < 1 ) $=
       ( cc wcel cv cmin co cabs cfv c2 cexp c1 clt wbr cdiv caddc cfl cmul eqid
@@ -862084,11 +862083,11 @@ $)
       BYKUHYNYCAYKAYJUVRXHXIVLXJXMXKAUVKYCUADUFZUVMUVKYCUAUUOUFUVTXSUAXNYCUADUU
       OFXOXPVSXQ $.
 
-    $d A r $.  $d B r $.  $d Z r $.   $d ph q r $.
-    $( Division algorithm for Eisenstein integers: For two Eisenstein integers
-       ` A ` and ` B  `with ` B =/= 0 `  there are Eisenstein integers ` q `
-       and `r ` so that ` A = q x. B + r ` and ` || r || < || B || ` ( where
-       ` || X || ` is the norm for the Eisenstein integers).  ` q ` can be
+    $d A r $.  $d B r $.  $d Z r $.  $d ph q r $.
+    $( Division algorithm for Eisenstein integers:  For two Eisenstein integers
+       ` A ` and ` B ` with ` B =/= 0 ` there are Eisenstein integers ` q ` and
+       ` r ` so that ` A = q x. B + r ` and ` || r || < || B || ` ( where
+       ` || X || ` is the norm for the Eisenstein integers). ` q ` can be
        selected so that ` || q - A / B || < 1 ` ( such a ` q ` exists because
        of ~ eznormapprox , and such a ` q ` can be constructed, see ` E ` in
        ~ ezapproxcn and ~ ezapproxcnez ), then ` r = A - B x. q ` being an
@@ -866403,19 +866402,19 @@ $)
 
   ${
     $d X a b c d e f $.
-    $( Lemma 1 for ~ flt3wodesc : Change the bound variables of the restricted
+    $( Lemma 1 for ~ flt3wodesc :  Change the bound variables of the restricted
        existential quantifiers.  (Contributed by AV, 6-Dec-2026.) $)
     flt3wodesclem1 $p |- ( E. a e. ( ZZ \ { 0 } )
                            E. b e. ( ZZ \ { 0 } )
                            E. c e. ( ZZ \ { 0 } )
             ( ( ( ( ( a ^ 3 ) + ( b ^ 3 ) ) + ( c ^ 3 ) ) = 0 /\ 2 || c
-                /\ (  ( c gcd a ) = 1 /\ ( c gcd b ) = 1 /\ ( a gcd b ) = 1 ) )
+                /\ ( ( c gcd a ) = 1 /\ ( c gcd b ) = 1 /\ ( a gcd b ) = 1 ) )
               /\ X = ( abs ` c ) )
                        <-> E. d e. ( ZZ \ { 0 } )
                            E. e e. ( ZZ \ { 0 } )
                            E. f e. ( ZZ \ { 0 } )
             ( ( ( ( ( d ^ 3 ) + ( e ^ 3 ) ) + ( f ^ 3 ) ) = 0 /\ 2 || f
-                /\ (  ( f gcd d ) = 1 /\ ( f gcd e ) = 1 /\ ( d gcd e ) = 1 ) )
+                /\ ( ( f gcd d ) = 1 /\ ( f gcd e ) = 1 /\ ( d gcd e ) = 1 ) )
               /\ X = ( abs ` f ) ) ) $=
       ( cv c3 cexp co caddc cc0 wceq cgcd c1 w3a wa eqeq1d wb c2 cdvds wbr cabs
       cfv cz csn cdif weq oveq1 3ad2ant1 3ad2ant2 oveq12d 3ad2ant3 breq2 oveq12
@@ -866441,7 +866440,7 @@ $)
                ( ( ( ( ( s ^ 3 ) + ( t ^ 3 ) ) + ( r ^ 3 ) ) = 0 /\ 2 || r
                  /\ ( ( r gcd s ) = 1 /\ ( r gcd t ) = 1 /\ ( s gcd t ) = 1 ) )
                  /\ ( abs ` r ) < ( abs ` c ) ) ) $.
-    $( Lemma 2  for ~ flt3wodesc .  (Contributed by Beckett Kaplinski,
+    $( Lemma 2 for ~ flt3wodesc .  (Contributed by Beckett Kaplinski,
        22-Nov-2026.)  Extract from proof of ~ flt3wodesc and usage of
        ~ nninfdescd .  (Revised by AV, 6-Dec-2026.) $)
     flt3wodesclem2 $p |- -. E. x e. NN E. s e. ( ZZ \ { 0 } )
