@@ -100,6 +100,13 @@ Date      Old         New         Notes
 14-Dec-26 prssad      [same]      Moved from TA's mathbox to main set.mm
 14-Dec-26 dmmcand     [same]      Moved from GS's mathbox to main set.mm
 14-Dec-26 rexlimddv2  [same]      Moved from GS's mathbox to main set.mm
+13-Dec-26 acycgr1v    [same]      Moved from BTT's mathbox to main set.mm
+13-Dec-26 acycgrislfgr [same]     Moved from BTT's mathbox to main set.mm
+13-Dec-26 upgracycumgr [same]     Moved from BTT's mathbox to main set.mm
+13-Dec-26 umgracycusgr [same]     Moved from BTT's mathbox to main set.mm
+13-Dec-26 upgracycusgr [same]     Moved from BTT's mathbox to main set.mm
+13-Dec-26 pthacycspth [same]      Moved from BTT's mathbox to main set.mm
+13-Dec-26 acycgrsubgr [same]      Moved from BTT's mathbox to main set.mm
 12-Dec-26 subgsubcld  [same]      Moved from TA's mathbox to main set.mm
 12-Dec-26 lsubrotld   [same]      Moved from SN's mathbox to main set.mm
 12-Dec-26 rsubrotld   [same]      Moved from SN's mathbox to main set.mm
