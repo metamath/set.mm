@@ -133182,10 +133182,11 @@ $)
     lsubrotld.b $e |- ( ph -> B e. CC ) $.
     lsubrotld.1 $e |- ( ph -> ( A - B ) = C ) $.
     $( Rotate the variables left in an equation with subtraction on the left,
-       converting it into an addition.  (Contributed by SN, 21-Aug-2024.) $)
+       converting it into an addition.  (Contributed by SN, 21-Aug-2024.)
+       Proof shortened by TA, 18-Dec-2026) $)
     lsubrotld $p |- ( ph -> ( B + C ) = A ) $=
-      ( caddc co cmin cc subcld eqeltrrd addcld pncan2d eqtr4d subcan2d ) ACDHI
-      ZBCACDFABCJIZDKGABCEFLMZNEFARCJIDSACDFTOGPQ $.
+      ( cmin co wceq caddc cc subcld eqeltrrd subaddd mpbid ) ABCHIZDJCDKIBJGAB
+      CDEFAQDLGABCEFMNOP $.
   $}
 
   ${
@@ -862600,15 +862601,14 @@ $)
     ezdivalgo $p |- ( ph -> E. q e. Z E. r e. Z
                           ( A = ( ( q x. B ) + r )
                             /\ ( ( abs ` r ) ^ 2 ) < ( ( abs ` B ) ^ 2 ) ) ) $=
-      ( co wcel cabs cfv c2 cexp clt wa wrex cc cv cmul cmin wbr caddc ezdivalg
-      wceq simprl wb oveq2 eqeq2d fveq2 oveq1d breq1d anbi12d adantl caz ezsscn
-      c3 cbru eqsstri sselid adantr sseli mulcld mulcomd oveq2d rsubrotld simpr
-      anim12i rspcedvd ex reximdva mpd ) ABCFUAZUBKZUCKZDLZVQMNZOPKZCMNOPKZQUDZ
-      RZFDSBVOCUBKZEUAZUEKZUGZWEMNZOPKZWAQUDZRZEDSZFDSABCDFGHIJUFAWCWLFDAVODLZR
-      ZWCWLWNWCRZWKBWDVQUEKZUGZWBRZEVQDWNVRWBUHWEVQUGZWKWRUIWOWSWGWQWJWBWSWFWPB
-      WEVQWDUEUJUKWSWIVTWAQWSWHVSOPWEVQMULUMUNUOUPWNWQWCWBWNVQBWDABTLWMADTBDUSU
-      TNUQNTGURVAZHVBVCWNVOCWMVOTLADTVOWTVDUPZACTLWMADTCWTIVBVCZVEWNVPWDBUCWNCV
-      OXBXAVFVGVHVRWBVIVJVKVLVMVN $.
+      ( co wcel cabs cfv c2 cexp clt wa caddc cc cmul cmin wbr wceq wrex eqeq2d
+      cv oveq2 fveq2 oveq1d breq1d anbi12d simprl c3 cbru ezsscn eqsstri sselid
+      caz adantr sseli adantl mulcld mulcomd oveq2d lsubrotld anim12i rspcedvdw
+      eqcomd simpr ezdivalg reximddv3 ) ABCFUGZUAKZUBKZDLZVOMNZOPKZCMNOPKZQUCZR
+      ZBVMCUAKZEUGZSKZUDZWCMNZOPKZVSQUCZRZEDUEFDAVMDLZRZWARWIBWBVOSKZUDZVTREVOD
+      WCVOUDZWEWMWHVTWNWDWLBWCVOWBSUHUFWNWGVRVSQWNWFVQOPWCVOMUIUJUKULWKVPVTUMWK
+      WMWAVTWKWLBWKBWBVOABTLWJADTBDUNUONUSNTGUPUQZHURUTWKVMCWJVMTLADTVMWOVAVBZA
+      CTLWJADTCWOIURUTZVCWKWBVNBUBWKVMCWPWQVDVEVFVIVPVTVJVGVHABCDFGHIJVKVL $.
   $}
 
   ${
