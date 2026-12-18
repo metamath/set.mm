@@ -6522,6 +6522,8 @@
 "funop" is used by "funsndifnop".
 "funopsn" is used by "funop".
 "funopsn" is used by "funop1".
+"gcdmultipleOLD" is used by "rpmulgcdOLD".
+"gcdmultiplezOLD" is used by "gcdmultipleOLD".
 "gen11" is used by "ax6e2eqVD".
 "gen11" is used by "ax6e2ndeqVD".
 "gen11" is used by "csbfv12gALTVD".
@@ -16849,6 +16851,9 @@ New usage of "funopsnOLD" is discouraged (0 uses).
 New usage of "fununfunOLD" is discouraged (0 uses).
 New usage of "fvimacnvALT" is discouraged (0 uses).
 New usage of "fvprcALT" is discouraged (0 uses).
+New usage of "gcdmultipleOLD" is discouraged (1 uses).
+New usage of "gcdmultipledOLD" is discouraged (0 uses).
+New usage of "gcdmultiplezOLD" is discouraged (1 uses).
 New usage of "gen11" is discouraged (19 uses).
 New usage of "gen11nv" is discouraged (5 uses).
 New usage of "gen12" is discouraged (7 uses).
@@ -18267,6 +18272,7 @@ New usage of "nnadjuALT" is discouraged (0 uses).
 New usage of "nnexALT" is discouraged (3 uses).
 New usage of "nnindALT" is discouraged (0 uses).
 New usage of "nnne0ALT" is discouraged (0 uses).
+New usage of "nnnodescOLD" is discouraged (0 uses).
 New usage of "noelOLD" is discouraged (0 uses).
 New usage of "nonbooli" is discouraged (0 uses).
 New usage of "norm-i" is discouraged (13 uses).
@@ -18922,6 +18928,7 @@ New usage of "retbwax4" is discouraged (0 uses).
 New usage of "reutruALT" is discouraged (0 uses).
 New usage of "rexbidvALT" is discouraged (0 uses).
 New usage of "rexbidvaALT" is discouraged (0 uses).
+New usage of "rexlimddv2OLD" is discouraged (0 uses).
 New usage of "rexlimddvcbv" is discouraged (0 uses).
 New usage of "rexor" is discouraged (0 uses).
 New usage of "rexrnmpt" is discouraged (0 uses).
@@ -20739,6 +20746,9 @@ Proof modification of "fununfunOLD" is discouraged (114 steps).
 Proof modification of "fvilbdRP" is discouraged (27 steps).
 Proof modification of "fvimacnvALT" is discouraged (102 steps).
 Proof modification of "fvprcALT" is discouraged (26 steps).
+Proof modification of "gcdmultipleOLD" is discouraged (24 steps).
+Proof modification of "gcdmultipledOLD" is discouraged (75 steps).
+Proof modification of "gcdmultiplezOLD" is discouraged (64 steps).
 Proof modification of "gen11" is discouraged (27 steps).
 Proof modification of "gen11nv" is discouraged (14 steps).
 Proof modification of "gen12" is discouraged (16 steps).
@@ -21079,6 +21089,7 @@ Proof modification of "nnadjuALT" is discouraged (62 steps).
 Proof modification of "nnexALT" is discouraged (34 steps).
 Proof modification of "nnindALT" is discouraged (15 steps).
 Proof modification of "nnne0ALT" is discouraged (19 steps).
+Proof modification of "nnnodescOLD" is discouraged (213 steps).
 Proof modification of "noelOLD" is discouraged (59 steps).
 Proof modification of "normlem7tALT" is discouraged (177 steps).
 Proof modification of "notnotrALT" is discouraged (12 steps).
@@ -21242,6 +21253,7 @@ Proof modification of "retbwax4" is discouraged (13 steps).
 Proof modification of "reutruALT" is discouraged (45 steps).
 Proof modification of "rexbidvALT" is discouraged (10 steps).
 Proof modification of "rexbidvaALT" is discouraged (10 steps).
+Proof modification of "rexlimddv2OLD" is discouraged (16 steps).
 Proof modification of "rexxfr3dALT" is discouraged (133 steps).
 Proof modification of "rgen2a" is discouraged (81 steps).
 Proof modification of "risc" is discouraged (27 steps).
