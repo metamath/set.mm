@@ -894371,23 +894371,12 @@ $(
 
 $)
 
-  $( The length of a walk represented by a word is a nonnegative integer.  See
-     ~ wwlknbp1 .  (Contributed by Mingli Yuan, 11-Aug-2026.) $)
-  wwlknn0 $p |- ( W e. ( N WWalksN G ) -> N e. NN0 ) $=
-    ( cwwlksn co wcel cn0 cvtx cfv cword chash c1 caddc wceq wwlknbp1 simp1d )
-    CBADEFBGFCAHIJFCKIBLMENABCOP $.
-
-  $( The word representing a walk of length ` N ` has ` ( N + 1 ) ` symbols.
-     See ~ wwlknbp1 .  (Contributed by Mingli Yuan, 11-Aug-2026.) $)
-  wwlknlen $p |- ( W e. ( N WWalksN G ) -> ( # ` W ) = ( N + 1 ) ) $=
-    ( cwwlksn co wcel cn0 cvtx cfv cword chash c1 caddc wceq wwlknbp1 simp3d )
-    CBADEFBGFCAHIJFCKIBLMENABCOP $.
-
   $( The length of a simple path represented by a word is a nonnegative
      integer.  (Contributed by Mingli Yuan, 11-Aug-2026.) $)
   wspthnn0 $p |- ( W e. ( N WSPathsN G ) -> N e. NN0 ) $=
-    ( cwwspthsn co wcel cwwlksn cn0 wspthsswwlkn sseli wwlknn0 syl ) CBADEZFCBA
-    GEZFBHFMNCABIJABCKL $.
+    ( cwwspthsn co wcel cwwlksn cn0 wspthsswwlkn sseli cfv cword chash c1 caddc
+    cvtx wceq wwlknbp1 simp1d syl ) CBADEZFCBAGEZFZBHFZUAUBCABIJUCUDCAPKLFCMKBN
+    OEQABCRST $.
 
   $( If ` W ` represents a walk of length ` N ` and is the vertex sequence of a
      simple path, the edge sequence ` F ` has length ` N ` .  (Contributed by
@@ -894395,10 +894384,10 @@ $)
   wspthnlen $p |- ( ( W e. ( N WWalksN G ) /\
                       F ( SPaths ` G ) W ) -> ( # ` F ) = N ) $=
     ( cwwlksn co wcel cspths cfv wbr wa chash c1 cmin caddc cwlks wceq 3syl syl
-    simpr spthiswlk wlklenvm1 simpl wwlknlen oveq1d cc cn0 wwlknn0 nn0cn pncan1
-    3eqtrd ) DCBEFGZADBHIJZKZALIZDLIZMNFZCMOFZMNFZCUNUMADBPIJUOUQQULUMTDABUADAB
-    UBRUNUPURMNUNULUPURQULUMUCZBCDUDSUEUNCUFGZUSCQUNULCUGGVAUTBCDUHCUIRCUJSUK
-    $.
+    simpr spthiswlk wlklenvm1 simpl cvtx cword wwlknbp1 simp3d oveq1d cc simp1d
+    cn0 nn0cn pncan1 3eqtrd ) DCBEFGZADBHIJZKZALIZDLIZMNFZCMOFZMNFZCUQUPADBPIJU
+    RUTQUOUPTDABUADABUBRUQUSVAMNUQUOUSVAQZUOUPUCZUOCUKGZDBUDIUEGZVCBCDUFZUGSUHU
+    QCUIGZVBCQUQUOVEVHVDUOVEVFVCVGUJCULRCUMSUN $.
 
   ${
     wspthnle.v $e |- V = ( Vtx ` G ) $.
@@ -894507,7 +894496,7 @@ $)
     $}
 
     ${
-      $d k L $.  $d k M $.  $d k N $.  $d M n $.
+      $d L k $.  $d M k $.  $d M n $.  $d N k $.
       $( An upper bound for ` L ` bounds the length of any given simple path.
          (Contributed by Mingli Yuan, 11-Aug-2026.) $)
       wspthlenle $p |- ( ( V e. Fin /\ A. k e. L k <_ N /\
@@ -894518,8 +894507,8 @@ $)
     $}
 
     ${
-      $d k L m $.  $d k L w $.  $d k N m $.  $d k N w $.  $d m n $.  $d m V $.
-      $d w V $.
+      $d L k m $.  $d L k w $.  $d N k m $.  $d N k w $.  $d V m $.  $d V w $.
+      $d m n $.
       $( An upper bound for ` L ` bounds the lengths of all simple paths.
          (Contributed by Mingli Yuan, 11-Aug-2026.) $)
       wspthlenallle $p |- ( ( V e. Fin /\ A. k e. L k <_ N ) ->
@@ -894530,7 +894519,7 @@ $)
     $}
 
     ${
-      $d k L m n $.  $d k L n w $.  $d m V $.  $d w V $.
+      $d L k m n $.  $d L k n w $.  $d V m $.  $d V w $.
       $( There is an attainable length that bounds the lengths of all simple
          paths.  (Contributed by Mingli Yuan, 11-Aug-2026.)  (Revised by Mingli
          Yuan, 17-Dec-2026.) $)
@@ -894540,21 +894529,25 @@ $)
         wspthlenallle ad2ant2rl reximddv ) FJKZFLMZNIOCOZPQIERZAOBOZDSUAKUKUIPQ
         UBATBTZCEUGUJULUHUIEKAIBCDEUIFGHUDUEICDEFGHUCUF $.
     $}
+  $}
 
-    ${
-      $d G p $.  $d L m n p $.  $d L n p w $.  $d m V p $.  $d w V p $.
-      $( A graph with a finite nonempty vertex set has a longest simple path.
-         The word ` p ` represents a path whose length ` n ` is at least the
-         length of every simple path in the graph.  (Contributed by Mingli
-         Yuan, 11-Aug-2026.)  (Revised by Mingli Yuan, 17-Dec-2026.) $)
-      wspthmaxw $p |- ( ( V e. Fin /\ V =/= (/) ) ->
-             E. n e. L E. p ( p e. ( n WSPathsN G ) /\
-               A. m A. w ( w e. ( m WSPathsN G ) -> m <_ n ) ) ) $=
-        ( cfn wcel c0 wne wa cv cwwspthsn co cle wal wex wbr wspthlenwex simprr
-        wi ad2antrl alrimiv 19.29r syl2anc wspthmax reximddv ) FJKFLMNZAOBOZDPQ
-        KULCOZRUAUDASBSZGOUMDPQKZUNNGTZCEUKUMEKZUNNNZUOGTZUNGSUPUQUSUKUNCDEFGHU
-        BUEURUNGUKUQUNUCUFUOUNGUGUHABCDEFHIUIUJ $.
-    $}
+  ${
+    $d G k m n p $.  $d G k n p w $.  $d V k m n p $.  $d V k n p w $.
+    wspthmaxw.v $e |- V = ( Vtx ` G ) $.
+    $( A graph with a finite nonempty vertex set has a longest simple path.
+       Choose a word ` p ` attaining the maximum length from ~ wspthmax and use
+       ~ ssrexv to quantify the length over ` NN0 ` .  (Contributed by Mingli
+       Yuan, 11-Aug-2026.)  (Revised by Mingli Yuan, 18-Dec-2026.) $)
+    wspthmaxw $p |- ( ( V e. Fin /\ V =/= (/) ) ->
+           E. n e. NN0 E. p ( p e. ( n WSPathsN G ) /\
+             A. m A. w ( w e. ( m WSPathsN G ) -> m <_ n ) ) ) $=
+      ( vk cv cwwspthsn co c0 wne cc0 cn0 wcel wa wal wex wrex cfv cfz crab wss
+      chash cfn cle wbr wi ssrab2 fz0ssnn0 sstri weq neeq1d cbvrabv wspthlenwex
+      oveq1 ad2antrl simprr alrimiv 19.29r syl2anc wspthmax reximddv ssrexv
+      mpsyl ) HIZDJKZLMZHNEUEUAZUBKZUCZOUDEUFPELMQZFICIZDJKZPZAIBIZDJKPVQVNUGUH
+      UIARBRZQFSZCVLTVSCOTVLVKOVIHVKUJVJUKULVMVRVSCVLVMVNVLPZVRQQZVPFSZVRFRVSVT
+      WBVMVRCDVLEFVIVOLMHCVKHCUMVHVOLVGVNDJUQUNUOZUPURWAVRFVMVTVRUSUTVPVRFVAVBA
+      BCDVLEWCGVCVDVSCVLOVEVF $.
   $}
 
 $(
