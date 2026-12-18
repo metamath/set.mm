@@ -196085,9 +196085,8 @@ $)
       wceq zcnd oveq2d nn0red nn0ge0d absidd 3eqtr3d ) ABBCFGZHGZBIJZBCBFGZHGBA
       BKLCKLUFUGRABDMEBCNOAUEUHBHABCABDPACESQTABABDUAABDUBUCUD $.
 
-    $( The greatest common divisor of a nonnegative integer ` M ` and a
-       multiple of it is ` M ` itself.  (Contributed by Rohan Ridenour,
-       3-Aug-2023.)  (Proof modification is discouraged.)
+    $( Obsolete version of ~ gcdmultipled as of 14-Dec-2026.  (Contributed by
+       Rohan Ridenour, 3-Aug-2023.)  (Proof modification is discouraged.)
        (New usage is discouraged.) $)
     gcdmultipledOLD $p |- ( ph -> ( M gcd ( N x. M ) ) = M ) $=
       ( cc0 cgcd co cmul caddc cz wcel wceq nn0zd 0zd gcdaddm syl3anc nn0gcdid0
@@ -196556,8 +196555,8 @@ $)
      12-Apr-2014.)  (Revised by Mario Carneiro, 19-Apr-2014.)  Antecedents
      generalized.  (Revised by AV, 14-Dec-2026.) $)
   rpmulgcd $p |- ( ( ( K e. NN0 /\ M e. ZZ /\ N e. NN0 )
-                        /\ ( K gcd M ) = 1 )
-                      -> ( K gcd ( M x. N ) ) = ( K gcd N ) ) $=
+                     /\ ( K gcd M ) = 1 )
+                   -> ( K gcd ( M x. N ) ) = ( K gcd N ) ) $=
     ( cn0 wcel cz w3a cgcd co c1 wceq wa cmul cabs nn0z adantr 3ad2ant3 zmulcld
     cfv eqtrd gcdmultiplez syl2an nn0absid 3adant2 oveq1d 3ad2ant1 simp2 gcdass
     syl3anc eqtr3d mulgcdr syl3an1 oveq1 sylan9eq cc nn0cn mullidd oveq2d ) ADE
@@ -719136,9 +719135,9 @@ $)
     $( The GCD of a multiple of a positive integer is the positive integer
        itself.  (Contributed by metakunt, 25-Apr-2024.) $)
     gcdmultiplei $p |- ( M gcd ( M x. N ) ) = M $=
-      ( cmul co cgcd cabs cfv cz wcel wceq nnzi gcdmultiplez mp2an cn cc0 nnnn0
-      cle wbr nn0ge0d nnrei absidi mp2b eqtri ) AABEFGFZAHIZAAJKBJKUFUGLACMBDMA
-      BNOAPKZQASTUGALCUHAARUAAACUBUCUDUE $.
+      ( cmul co cgcd mulcomnni oveq2i cn wcel wceq nnnn0 a1i gcdmultipled ax-mp
+      cz nnzi eqtri ) AABEFZGFABAEFZGFZATUAAGABCDHIAJKZUBALCUCABAMBQKUCBDRNOPS
+      $.
   $}
 
   ${
@@ -862522,8 +862521,8 @@ $)
       BCWITJUSUTDFGHIVCZVDVEVNBVTVNWFBTNZWHWEWKWDBUPVJURVNSVQSTNVNVFVGWJVHVEABC
       DFGHIJKLVIABCDFGHIJKLVKVLVM $.
 
-    $( The constructed number is an Eisenstein integer .  Proof prepared with
-       AI assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
+    $( The constructed number is an Eisenstein integer.  Proof prepared with AI
+       assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
        22-Nov-2026.)  Extracted from proof for ~ eznormapprox and proof
        revised.  (Revised by AV, 11-Dec-2026.) $)
     ezapproxcnez $p |- ( X e. CC -> E e. ( Z[] ` ( bRoU ` 3 ) ) ) $=
