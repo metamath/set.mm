@@ -866943,7 +866943,7 @@ $)
                  /\ ( ( r gcd s ) = 1 /\ ( r gcd t ) = 1 /\ ( s gcd t ) = 1 ) )
                  /\ ( abs ` r ) < ( abs ` c ) ) ) $.
     $( Lemma 2 for ~ flt3wodesc .  (Contributed by Beckett Kaplinski,
-       22-Nov-2026.)  Extract from proof of ~ flt3wodesc and usage of
+       22-Nov-2026.)  Extraction from proof of ~ flt3wodesc and usage of
        ~ nninfdescd .  (Revised by AV, 6-Dec-2026.) $)
     flt3wodesclem2 $p |- -. E. x e. NN E. s e. ( ZZ \ { 0 } )
                             E. t e. ( ZZ \ { 0 } ) E. r e. ( ZZ \ { 0 } )
@@ -866984,8 +866984,8 @@ $)
     $d a b c q r s t x y $.
     $( Close the primitive Fermat descent by well-ordering the absolute value
        of the even term.  Proof prepared with AI assistance from OpenAI Codex.
-       (Contributed by Beckett Kaplinski, 22-Nov-2026.)  Proof shortened by
-       extraction of ~ flt3wodesclem2 .  (Revised by AV, 6-Dec-2026.) $)
+       (Contributed by Beckett Kaplinski, 22-Nov-2026.)  Extraction of
+       ~ flt3wodesclem2 .  (Proof shortened by AV, 6-Dec-2026.) $)
     flt3wodesc $p |- -. E. a e. ( ZZ \ { 0 } ) E. b e. ( ZZ \ { 0 } )
                         E. c e. ( ZZ \ { 0 } )
             ( ( ( ( a ^ 3 ) + ( b ^ 3 ) ) + ( c ^ 3 ) ) = 0 /\ 2 || c
