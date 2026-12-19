@@ -5095,6 +5095,7 @@
 "df-rq" is used by "recmulnq".
 "df-sb" is used by "bj-ssbeqALT".
 "df-sb" is used by "dfsb".
+"df-sb" is used by "dfsbal".
 "df-sb" is used by "dfsbt".
 "df-sca" is used by "scaid".
 "df-sca" is used by "scandx".
@@ -16122,7 +16123,7 @@ New usage of "df-rngo" is discouraged (2 uses).
 New usage of "df-rngohom" is discouraged (1 uses).
 New usage of "df-rngoiso" is discouraged (1 uses).
 New usage of "df-rq" is discouraged (2 uses).
-New usage of "df-sb" is discouraged (3 uses).
+New usage of "df-sb" is discouraged (4 uses).
 New usage of "df-sca" is discouraged (2 uses).
 New usage of "df-setrecs" is discouraged (5 uses).
 New usage of "df-sgrOLD" is discouraged (2 uses).

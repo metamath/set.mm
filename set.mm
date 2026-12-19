@@ -17793,10 +17793,10 @@ $)
        ~ ax-8 (see ~ in-ax8 ).
 
        Use ~ dfsb unless the hypothesis can be proved from fewer axioms in
-       special cases; see ~ dfsbt .  (Contributed by NM, 10-May-1993.)  Revised
-       from the original definition ~ dfsb1 .  (Revised by BJ, 22-Dec-2020.)
-       Add the justification hypothesis.  (Revised by Wolf Lammen, 4-Feb-2026.)
-       (New usage is discouraged.) $)
+       special cases; see ~ dfsbt and ~ dfsbal .  (Contributed by NM,
+       10-May-1993.)  Revised from the original definition ~ dfsb1 .  (Revised
+       by BJ, 22-Dec-2020.)  Add the justification hypothesis.  (Revised by
+       Wolf Lammen, 4-Feb-2026.)  (New usage is discouraged.) $)
     df-sb $a |- ( [ t / x ] ph <-> A. y ( y = t -> A. x ( x = y -> ph ) ) ) $.
   $}
 
@@ -17843,6 +17843,50 @@ $)
      (Contributed by BJ, 2-Sep-2023.) $)
   sbtru $p |- [ y / x ] T. $=
     ( wtru tru sbt ) CABDE $.
+
+  ${
+    $d x y $.  $d y ph $.
+    dfsballem.1 $e |- A. x ph $.
+    $( The hypothesis ~ sbjust in ~ df-sb is derivable without ~ ax-6 and
+       ~ ax-7 when the substituted variable is universally quantified in the
+       hypothesis.  The essential proof step is presented in this lemma.
+       (Contributed by Wolf Lammen, 18-Dec-2026.) $)
+    dfsballem $p |- A. y ( y = t -> A. x ( x = y -> ph ) ) $=
+      ( wal weq wi ax-5 ala1 imim2i alimi 3syl ax-mp ) ABFZCDGZBCGZAHBFZHZCFZEO
+      OCFPOHZCFTOCIOPCJUASCORPAQBJKLMN $.
+  $}
+
+  ${
+    $d x y z $.  $d t y z $.  $d ph y z $.
+    dfsbal.1 $e |- A. x ph $.
+    $( The justification theorem ~ sbjust can be proved using fewer axioms when
+       ` ph ` holds for all values of the substituted variable.  The condition
+       is different from the hypothesis in ~ dfsbt .  For example, if ` ph `
+       also depends on a variable ` y ` , it need not hold for all values of
+       ` y ` , but only for those satisfying an additional condition, say
+       ` y = x ` .  In an application of this theorem, such an additional
+       condition might be assumed.
+
+       The reduction in axiom usage is reflected in this variant of ~ dfsb and
+       can also be carried over to other substitution-based theorems, such as
+       ~ stdpc4 or ~ sbequ, provided that substitution is applied only to wffs
+       for which the substituted variable is universally quantified.
+       (Contributed by Wolf Lammen, 18-Dec-2026.) $)
+    dfsbal $p |- ( [ t / x ] ph <-> A. y ( y = t -> A. x ( x = y -> ph ) ) ) $=
+      ( vz weq wi wal dfsballem 2th df-sb ) ABCFDCDGBCGAHBIHCIFDGBFGAHBIHFIABCD
+      EJABFDEJKL $.
+    $( $j usage 'dfsbal' avoids 'ax-6' 'ax-7'; $)
+  $}
+
+  ${
+    $d x y $.  $d t y $.  $d ph y $.
+    stdpc4i.1 $e |- A. x ph $.
+    $( The immediate version of ~ stdpc4 is provable without ~ ax-6 and
+       ~ ax-7 .  (Contributed by Wolf Lammen, 17-Dec-2026.) $)
+    stdpc4i $p |- [ t / x ] ph $=
+      ( vy wsb weq wi wal dfsballem dfsbal mpbir ) ABCFECGBEGAHBIHEIABECDJABECD
+      KL $.
+  $}
 
   ${
     $d y z x $.  $d y z t $.  $d y z ph $.
