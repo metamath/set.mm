@@ -17813,11 +17813,19 @@ $)
   ${
     $d x y z $.  $d t y z $.  $d ph y z $.
     dfsbt.1 $e |- ph $.
-    $( If ` ph ` is a theorem, fewer axioms are needed to justify substitution
-       than in ~ dfsb .  This variant of ~ dfsb allows this property to be
+    $( Sometimes fewer axioms are needed to justify substitution than ~ dfsb
+       uses.  This can occur when the substituted wff does not depend on the
+       substituted variable at all.  Three variants of ~ dfsb , given in
+       ~ dfsbal , dfsbv , and this theorem, express this, and they carry no
+       resemblance to the core idea of value substitution any more.
+       Consequently, they often just denote corner cases of more general
+       substitution expressions.
+
+       If ` ph ` is a theorem, no variable is free in it.  This variant of
+       ~ dfsb just uses ax-gen of all set-based axioms, and allows this to be
        propagated to other substitution-based theorems, such as ~ stdpc4 or
        ~ sbequ, provided that substitution is applied only to theorems.
-       (Contributed by Wolf Lammen, 17-Dec-2026.) $)
+       (Contributed by Wolf Lammen, 19-Dec-2026.) $)
     dfsbt $p |- ( [ t / x ] ph <-> A. y ( y = t -> A. x ( x = y -> ph ) ) ) $=
       ( vz weq wi wal dfsbtlem 2th df-sb ) ABCFDCDGBCGAHBIHCIFDGBFGAHBIHFIABCDE
       JABFDEJKL $.
@@ -17839,8 +17847,8 @@ $)
       $.
   $}
 
-  $( The result of substituting in the truth constant "true" is true.
-     (Contributed by BJ, 2-Sep-2023.) $)
+  $( The result of substituting in the truth constant "true" is true.  See also
+     ~ sbfal .  (Contributed by BJ, 2-Sep-2023.) $)
   sbtru $p |- [ y / x ] T. $=
     ( wtru tru sbt ) CABDE $.
 
@@ -17850,7 +17858,7 @@ $)
     $( The hypothesis ~ sbjust in ~ df-sb is derivable without ~ ax-6 and
        ~ ax-7 when the substituted variable is universally quantified in the
        hypothesis.  The essential proof step is presented in this lemma.
-       (Contributed by Wolf Lammen, 18-Dec-2026.) $)
+       (Contributed by Wolf Lammen, 19-Dec-2026.) $)
     dfsballem $p |- A. y ( y = t -> A. x ( x = y -> ph ) ) $=
       ( wal weq wi ax-5 ala1 imim2i alimi 3syl ax-mp ) ABFZCDGZBCGZAHBFZHZCFZEO
       OCFPOHZCFTOCIOPCJUASCORPAQBJKLMN $.
@@ -17871,7 +17879,7 @@ $)
        can also be carried over to other substitution-based theorems, such as
        ~ stdpc4 or ~ sbequ, provided that substitution is applied only to wffs
        for which the substituted variable is universally quantified.
-       (Contributed by Wolf Lammen, 18-Dec-2026.) $)
+       (Contributed by Wolf Lammen, 19-Dec-2026.) $)
     dfsbal $p |- ( [ t / x ] ph <-> A. y ( y = t -> A. x ( x = y -> ph ) ) ) $=
       ( vz weq wi wal dfsballem 2th df-sb ) ABCFDCDGBCGAHBIHCIFDGBFGAHBIHFIABCD
       EJABFDEJKL $.
@@ -17882,7 +17890,7 @@ $)
     $d x y $.  $d t y $.  $d ph y $.
     stdpc4i.1 $e |- A. x ph $.
     $( The immediate version of ~ stdpc4 is provable without ~ ax-6 and
-       ~ ax-7 .  (Contributed by Wolf Lammen, 17-Dec-2026.) $)
+       ~ ax-7 .  (Contributed by Wolf Lammen, 19-Dec-2026.) $)
     stdpc4i $p |- [ t / x ] ph $=
       ( vy wsb weq wi wal dfsballem dfsbal mpbir ) ABCFECGBEGAHBIHEIABECDJABECD
       KL $.
@@ -17892,7 +17900,7 @@ $)
     $d u x ph $.  $d u t $.
     $( The hypothesis in ~ df-sb is derivable without ~ ax-7 if ` ph ` and
        ` x ` are disjoint.  The essential proof step is presented in this
-       lemma.  (Contributed by Wolf Lammen, 2-Nov-2026.) $)
+       lemma.  (Contributed by Wolf Lammen, 19-Dec-2026.) $)
     dfsbvlem $p |- ( A. u ( u = t -> A. x ( x = u -> ph ) ) <-> ph ) $=
       ( weq wi wal equsv imbi2i albii bitri ) CDEZBCEAFBGZFZCGLAFZCGANOCMALABCH
       IJACDHK $.
@@ -17902,7 +17910,7 @@ $)
     $d y z x ph $.  $d y z t $.
     $( The definition of substitution for a variable not occurring in a wff can
        be proved without ~ ax-7 .  (Contributed by Wolf Lammen,
-       17-Dec-2026.) $)
+       19-Dec-2026.) $)
     dfsbv $p |- ( [ t / x ] ph <-> A. y ( y = t -> A. x ( x = y -> ph ) ) ) $=
       ( vz weq wi wal dfsbvlem bitr4i df-sb ) ABCEDCDFBCFAGBHGCHAEDFBEFAGBHGEHA
       BCDIABEDIJK $.
@@ -17912,19 +17920,21 @@ $)
   ${
     $d x y ph $.  $d y t $.
     $( Substitution for a variable not occurring in a wff leaves the wff
-       unchanged.  Other substitution-related theorems, such as ~ sbn ,may
-       inherit the reduced axiom dependency list.  See ~ sbf for a version
-       without disjoint variable condition on ` x , ph ` .  If one adds a
-       disjoint variable condition on ` x , t ` , then this theorem can be
-       proved directly by chaining ~ equsv with ~ sb6 .  (Contributed by BJ,
-       22-Dec-2020.)  Avoid ~ ax-7 .  (Revised by Wolf Lammen, 17-Dec-2026.) $)
+       unchanged.  Other specializations of substitution-related theorems, in
+       particular ~ sbn , may inherit the reduced axiom dependency list.  See
+       ~ sbf for a version without disjoint variable condition on ` x , ph ` .
+       If one adds a disjoint variable condition on ` x , t ` , then this
+       theorem can be proved directly by chaining ~ equsv with ~ sb6 .
+       (Contributed by BJ, 22-Dec-2020.)  Avoid ~ ax-7 .  (Revised by Wolf
+       Lammen, 19-Dec-2026.) $)
     sbv $p |- ( [ t / x ] ph <-> ph ) $=
       ( vy wsb weq wi wal dfsbv dfsbvlem bitri ) ABCEDCFBDFAGBHGDHAABDCIABDCJK
       $.
+    $( $j usage 'sbv' avoids 'ax-7'; $)
   $}
 
-  $( The result of substituting in the truth constant "false" is false.
-     (Contributed by Wolf Lammen, 18-Dec-2026.) $)
+  $( The result of substituting in the truth constant "false" is false.  See
+     also ~ sbtru .  (Contributed by Wolf Lammen, 19-Dec-2026.) $)
   sbfal $p |- -. [ y / x ] F. $=
     ( wfal wsb fal sbv mtbir ) CABDCECABFG $.
 
@@ -17943,7 +17953,8 @@ $)
        specific case of ` t ` (properly) substituted for ` x ` .  Translated to
        traditional notation, it can be read:  " ` A. x ph ( x ) -> ph ( t ) ` ,
        provided that ` t ` is free for ` x ` in ` ph ( x ) ` ".  Axiom 4 of
-       [Mendelson] p. 69.  See also ~ spsbc and ~ rspsbc .  (Contributed by NM,
+       [Mendelson] p. 69.  The immediate version ~ stdpc4i is provable from
+       fewer axioms.  See also ~ spsbc and ~ rspsbc .  (Contributed by NM,
        14-May-1993.)  Revise ~ df-sb .  (Revised by BJ, 22-Dec-2020.) $)
     stdpc4 $p |- ( A. x ph -> [ t / x ] ph ) $=
       ( vy wal weq wi wsb ala1 a1d alrimiv dfsb sylibr ) ABEZDCFZBDFZAGBEZGZDEA
