@@ -17877,7 +17877,7 @@ $)
 
        The reduction in axiom usage is reflected in this variant of ~ dfsb and
        can also be carried over to other substitution-based theorems, such as
-       ~ stdpc4 or ~ sbequ, provided that substitution is applied only to wffs
+       ~ stdpc4 or ~ sbequ , provided that substitution is applied only to wffs
        for which the substituted variable is universally quantified.
        (Contributed by Wolf Lammen, 19-Dec-2026.) $)
     dfsbal $p |- ( [ t / x ] ph <-> A. y ( y = t -> A. x ( x = y -> ph ) ) ) $=
