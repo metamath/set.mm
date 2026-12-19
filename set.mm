@@ -17814,7 +17814,7 @@ $)
     $d x y z $.  $d t y z $.  $d ph y z $.
     dfsbt.1 $e |- ph $.
     $( Sometimes fewer axioms are needed to justify substitution than are used
-       by ~ dfsb.  This can occur when the wff being substituted does not
+       by ~ dfsb .  This can occur when the wff being substituted does not
        depend on the substituted variable at all.  Three variants of ~ dfsb ,
        given in ~ dfsbal , dfsbv , and this theorem, express this situation.
        They no longer resemble the core idea of substitution, namely replacing
