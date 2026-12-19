@@ -17923,6 +17923,11 @@ $)
       $.
   $}
 
+  $( The result of substituting in the truth constant "false" is false.
+     (Contributed by Wolf Lammen, 18-Dec-2026.) $)
+  sbfal $p |- -. [ y / x ] F. $=
+    ( wfal wsb fal sbv mtbir ) CABDCECABFG $.
+
   ${
     $d y z x $.  $d y z t $.  $d y z ph $.
     $( Simplify definition ~ df-sb by removing its provable hypothesis in the
