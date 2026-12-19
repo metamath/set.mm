@@ -17793,7 +17793,7 @@ $)
        ~ ax-8 (see ~ in-ax8 ).
 
        Use ~ dfsb unless the hypothesis can be proved from fewer axioms in
-       special cases; see ~ dfsbt and ~ dfsbal .  (Contributed by NM,
+       special cases; see ~ dfsbt , ~ dfsbal and ~ dfsbv .  (Contributed by NM,
        10-May-1993.)  Revised from the original definition ~ dfsb1 .  (Revised
        by BJ, 22-Dec-2020.)  Add the justification hypothesis.  (Revised by
        Wolf Lammen, 4-Feb-2026.)  (New usage is discouraged.) $)
