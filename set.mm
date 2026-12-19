@@ -17738,87 +17738,102 @@ $)
     $( Define proper substitution.  For our notation, we use ` [ t / x ] ph `
        to mean "the wff that results from the proper substitution of ` t ` for
        ` x ` in the wff ` ph ` ".  That is, ` t ` properly replaces ` x ` .
-       For example, ` [ t / x ] z e. x ` is the same as ` z e. t ` (when ` x `
-       and ` z ` are distinct), as shown in ~ elsb2 .
+       For example, ` [ t / x ] z e. x ` is equivalent to ` z e. t ` (when
+       ` x ` and ` z ` are distinct), as shown in ~ elsb2 .
 
        Our notation was introduced in Haskell B. Curry's _Foundations of
-       Mathematical Logic_ (1977), p. 316 and is frequently used in textbooks
-       of lambda calculus and combinatory logic.  This notation improves the
-       common but ambiguous notation, " ` ph ( t ) ` is the wff that results
-       when ` t ` is properly substituted for ` x ` in ` ph ( x ) ` ".  For
-       example, if the original ` ph ( x ) ` is ` x = t ` , then ` ph ( t ) `
-       is ` t = t ` , from which we obtain that ` ph ( x ) ` is ` x = x ` .  So
-       what exactly does ` ph ( x ) ` mean?  Curry's notation solves this
-       problem.
+       Mathematical Logic_ (1977), p. 316, and is frequently used in textbooks
+       of lambda calculus and combinatory logic.  It avoids an ambiguity in the
+       common but potentially ambiguous notation " ` ph ( t ) ` is the wff that
+       results when ` t ` is properly substituted for ` x ` in ` ph ( x ) ` ".
+       For example, if the original ` ph ( x ) ` is ` x = t ` , then
+       ` ph ( t ) ` denotes ` t = t ` , from which we obtain that ` ph ( x ) `
+       is ` x = x ` .  So what exactly does ` ph ( x ) ` mean?  Curry's
+       notation avoids this ambiguity.
 
        A very similar notation, namely ` ( y | x ) ph ` , was introduced in
-       Bourbaki's Set Theory (Chapter 1, Description of Formal Mathematic,
+       Bourbaki's Set Theory (Chapter 1, Description of Formal Mathematics,
        1953).
 
-       In most books, proper substitution has a somewhat complicated recursive
-       definition with multiple cases based on the occurrences of free and
-       bound variables in the wff.  Instead, we use a single formula that is
-       exactly equivalent and gives us a direct definition.  We later prove
-       that our definition has the properties we expect of proper substitution
-       (see Theorems ~ sbequ , ~ sbcom2 and ~ sbid2v ).
+       In most books, proper substitution is defined recursively, using
+       multiple cases depending on the occurrences of free and bound variables
+       in the wff.  Instead, we use a single formula that is exactly equivalent
+       to the usual recursive definition, but expresses it directly.  We later
+       prove that our definition has the expected properties of proper
+       substitution (see Theorems ~ sbequ , ~ sbcom2 and ~ sbid2v ).
 
-       Note that our definition is valid even when ` x ` and ` t ` are replaced
-       with the same variable, as ~ sbid shows.  We achieve this by applying
-       twice Tarski's definition ~ sb6 which is valid for disjoint variables,
-       and introducing a dummy variable ` y ` which isolates ` x ` from ` t ` ,
-       as in ~ dfsb7 with respect to ~ sb5 .  We can also achieve this by
-       having ` x ` free in the first conjunct and bound in the second, as the
-       alternate definition ~ dfsb1 shows.  Another version that mixes free and
-       bound variables is ~ dfsb3 .  When ` x ` and ` t ` are distinct, we can
-       express proper substitution with the simpler expressions of ~ sb5 and
+       Note that our definition remains valid when ` x ` and ` t ` are the same
+       variable, as shown by ~ sbid .  We achieve this by applying Tarski's
+       definition ~ sb6 twice, which requires disjoint variables, and
+       introducing a dummy variable ` y ` to separate ` x ` from ` t ` , as in
+       ~ dfsb7 with respect to ~ sb5 .  Alternatively, we can have ` x ` occur
+       free in the first conjunct and bound in the second, as shown by the
+       alternate definition ~ dfsb1 .  Another variant mixing free and bound
+       variables is ~ dfsb3 .  When ` x ` and ` t ` are distinct, proper
+       substitution can be expressed using the simpler formulas ~ sb5 and
        ~ sb6 .
 
-       Note that the occurrences of a given variable in the definiens are
-       either all bound ( ` x , y ` ) or all free ( ` t ` ).  Also note that
-       the definiens uses only primitive symbols.
+       Note that all occurrences of each variable in the definiens are either
+       bound ( ` x , y ` ) or free ( ` t ` ).  Also note that the definiens
+       uses only primitive symbols.
 
-       This double level definition will make several proofs using it appear as
-       doubled.  Alternately, one could often first prove as a lemma the same
-       theorem with a disjoint variable condition on the substitute and the
-       substituted variables, and then prove the original theorem by applying
-       this lemma twice in a row.
+       This two-level definition will make several proofs involving it appear
+       doubled.  Alternatively, one can often first prove a lemma expressing
+       the same theorem under a disjoint variable condition between the
+       substitute and the variable substituted for, and then prove the original
+       theorem by applying this lemma twice.
 
-       The hypothesis asserts that the definition is independent of the
+       The hypothesis asserts that the definiens is independent of the
        particular choice of the dummy variable ` y ` .  Without this
-       hypothesis, ~ sbjust would be derivable from propositional axioms alone:
-       one could apply the definiens for ` [ t / x ] ph ` twice, using
-       different dummy variables ` y ` and ` z ` , and then invoke ~ bitr3i to
-       establish their equivalence.  This would jeopardize the independence of
-       axioms, as demonstrated in an analoguous situation involving ~ df-ss to
-       prove ~ ax-8 (see ~ in-ax8 ).
+       hypothesis, ~ sbjust would follow from propositional axioms alone: one
+       could apply the definiens for ` [ t / x ] ph ` twice, using different
+       dummy variables ` y ` and ` z ` , and then invoke ~ bitr3i to establish
+       their equivalence.  This would jeopardize the independence of axioms, as
+       demonstrated in an analoguous situation involving ~ df-ss to prove
+       ~ ax-8 (see ~ in-ax8 ).
 
-       Prefer ~ dfsb unless you can prove the hypothesis from fewer axioms in
-       special cases, see ~ sbt .  (Contributed by NM, 10-May-1993.)  Revised
-       from the original definition ~ dfsb1 .  (Revised by BJ, 22-Dec-2020.)
-       Add the justification hypothesis.  (Revised by Wolf Lammen,
-       4-Feb-2026.) $)
+       Use ~ dfsb unless, in special cases, the hypothesis can be proved using
+       fewer axioms; see ~ dfsbt , ~ dfsbal and ~ dfsbv .  (Contributed by NM,
+       10-May-1993.)  Revised from the original definition ~ dfsb1 .  (Revised
+       by BJ, 22-Dec-2020.)  Add the justification hypothesis.  (Revised by
+       Wolf Lammen, 4-Feb-2026.)  (New usage is discouraged.) $)
     df-sb $a |- ( [ t / x ] ph <-> A. y ( y = t -> A. x ( x = y -> ph ) ) ) $.
   $}
 
   ${
-    $d y z x $.  $d y z t $.  $d y z ph $.
-    $( Simplify definition ~ df-sb by removing its provable hypothesis.
-       (Contributed by Wolf Lammen, 5-Feb-2026.) $)
-    dfsb $p |- ( [ t / x ] ph <-> A. y ( y = t -> A. x ( x = y -> ph ) ) ) $=
-      ( vz sbjust df-sb ) ABCEDABCEDFG $.
-  $}
-
-  ${
-    sbtlem.1 $e |- ph $.
-    $( In the case of ~ sbt , the hypothesis in ~ df-sb is derivable from
-       propositional axioms and ~ ax-gen alone.  The essential proof step is
-       presented in this lemma.  (Contributed by Wolf Lammen, 4-Feb-2026.) $)
-    sbtlem $p |- A. y ( y = t -> A. x ( x = y -> ph ) ) $=
+    dfsbtlem.1 $e |- ph $.
+    $( The hypothesis ~ sbjust in ~ df-sb is derivable from propositional
+       axioms and ~ ax-gen alone when the substituted wff is a theorem.  The
+       essential proof step is presented in this lemma.  (Contributed by Wolf
+       Lammen, 4-Feb-2026.) $)
+    dfsbtlem $p |- A. y ( y = t -> A. x ( x = y -> ph ) ) $=
       ( weq wi wal a1i ax-gen ) CDFZBCFZAGZBHZGCNKMBALEIJIJ $.
   $}
 
   ${
     $d x y z $.  $d t y z $.  $d ph y z $.
+    dfsbt.1 $e |- ph $.
+    $( Sometimes fewer axioms are needed to justify substitution than are used
+       by ~ dfsb .  This can occur when the wff being substituted does not
+       depend on the substituted variable at all.  Three variants of ~ dfsb ,
+       given in ~ dfsbal , dfsbv , and this theorem, express this situation.
+       They no longer resemble the core idea of substitution, namely replacing
+       a variable.  Consequently, they often just denote corner cases of more
+       general substitution expressions.
+
+       If ` ph ` is a theorem, no variable is free in it.  This variant of
+       ~ dfsb just uses ax-gen among set-based axioms, allowing this property
+       to be propagated to other substitution-based theorems, such as ~ stdpc4
+       or ~ sbequ , provided that substitution is applied only to theorems.
+       (Contributed by Wolf Lammen, 19-Dec-2026.) $)
+    dfsbt $p |- ( [ t / x ] ph <-> A. y ( y = t -> A. x ( x = y -> ph ) ) ) $=
+      ( vz weq wi wal dfsbtlem 2th df-sb ) ABCFDCDGBCGAHBIHCIFDGBFGAHBIHFIABCDE
+      JABFDEJKL $.
+    $( $j usage 'dfsbt' avoids 'ax-4' 'ax-5' 'ax-6' 'ax-7'; $)
+  $}
+
+  ${
+    $d x y $.  $d t y $.  $d ph y $.
     sbt.1 $e |- ph $.
     $( A substitution into a theorem yields a theorem.  See ~ sbtALT for a
        shorter proof requiring more axioms.  See ~ chvar and ~ chvarv for
@@ -17828,14 +17843,108 @@ $)
        6-Jul-2023.)  Revise ~ df-sb again.  (Revised by Wolf Lammen,
        4-Feb-2026.) $)
     sbt $p |- [ t / x ] ph $=
-      ( vy vz wsb weq wi wal sbtlem 2th df-sb mpbir ) ABCGECHBEHAIBJIEJZABECDKZ
-      ABEFCOFCHBFHAIBJIFJPABFCDKLMN $.
+      ( vy wsb weq wi wal dfsbtlem dfsbt mpbir ) ABCFECGBEGAHBIHEIABECDJABECDKL
+      $.
   $}
 
-  $( The result of substituting in the truth constant "true" is true.
-     (Contributed by BJ, 2-Sep-2023.) $)
+  $( The result of substituting in the truth constant "true" is true.  See also
+     ~ sbfal .  (Contributed by BJ, 2-Sep-2023.) $)
   sbtru $p |- [ y / x ] T. $=
     ( wtru tru sbt ) CABDE $.
+
+  ${
+    $d x y $.  $d y ph $.
+    dfsballem.1 $e |- A. x ph $.
+    $( The hypothesis ~ sbjust in ~ df-sb is derivable without ~ ax-6 and
+       ~ ax-7 when the substituted variable is universally quantified in the
+       hypothesis.  The essential proof step is presented in this lemma.
+       (Contributed by Wolf Lammen, 19-Dec-2026.) $)
+    dfsballem $p |- A. y ( y = t -> A. x ( x = y -> ph ) ) $=
+      ( wal weq wi ax-5 ala1 imim2i alimi 3syl ax-mp ) ABFZCDGZBCGZAHBFZHZCFZEO
+      OCFPOHZCFTOCIOPCJUASCORPAQBJKLMN $.
+  $}
+
+  ${
+    $d x y z $.  $d t y z $.  $d ph y z $.
+    dfsbal.1 $e |- A. x ph $.
+    $( The justification theorem ~ sbjust can be proved using fewer axioms when
+       ` ph ` holds for all values of the substituted variable.  The condition
+       is different from the hypothesis in ~ dfsbt .  For example, if ` ph `
+       also depends on a variable ` y ` , it need not hold for all values of
+       ` y ` , but only for those satisfying an additional condition, say
+       ` y = x ` .  In an application of this theorem, such an additional
+       condition might be assumed.
+
+       The reduction in axiom usage is reflected in this variant of ~ dfsb and
+       can also be carried over to other substitution-based theorems, such as
+       ~ stdpc4 or ~ sbequ , provided that substitution is applied only to wffs
+       for which the substituted variable is universally quantified.
+       (Contributed by Wolf Lammen, 19-Dec-2026.) $)
+    dfsbal $p |- ( [ t / x ] ph <-> A. y ( y = t -> A. x ( x = y -> ph ) ) ) $=
+      ( vz weq wi wal dfsballem 2th df-sb ) ABCFDCDGBCGAHBIHCIFDGBFGAHBIHFIABCD
+      EJABFDEJKL $.
+    $( $j usage 'dfsbal' avoids 'ax-6' 'ax-7'; $)
+  $}
+
+  ${
+    $d x y $.  $d t y $.  $d ph y $.
+    stdpc4i.1 $e |- A. x ph $.
+    $( The immediate version of ~ stdpc4 is provable without ~ ax-6 and
+       ~ ax-7 .  (Contributed by Wolf Lammen, 19-Dec-2026.) $)
+    stdpc4i $p |- [ t / x ] ph $=
+      ( vy wsb weq wi wal dfsballem dfsbal mpbir ) ABCFECGBEGAHBIHEIABECDJABECD
+      KL $.
+  $}
+
+  ${
+    $d u x ph $.  $d u t $.
+    $( The hypothesis in ~ df-sb is derivable without ~ ax-7 if ` ph ` and
+       ` x ` are disjoint.  The essential proof step is presented in this
+       lemma.  (Contributed by Wolf Lammen, 19-Dec-2026.) $)
+    dfsbvlem $p |- ( A. u ( u = t -> A. x ( x = u -> ph ) ) <-> ph ) $=
+      ( weq wi wal equsv imbi2i albii bitri ) CDEZBCEAFBGZFZCGLAFZCGANOCMALABCH
+      IJACDHK $.
+  $}
+
+  ${
+    $d y z x ph $.  $d y z t $.
+    $( The definition of substitution for a variable not occurring in a wff can
+       be proved without ~ ax-7 .  (Contributed by Wolf Lammen,
+       19-Dec-2026.) $)
+    dfsbv $p |- ( [ t / x ] ph <-> A. y ( y = t -> A. x ( x = y -> ph ) ) ) $=
+      ( vz weq wi wal dfsbvlem bitr4i df-sb ) ABCEDCDFBCFAGBHGCHAEDFBEFAGBHGEHA
+      BCDIABEDIJK $.
+    $( $j usage 'dfsbv' avoids 'ax-7'; $)
+  $}
+
+  ${
+    $d x y ph $.  $d y t $.
+    $( Substitution for a variable not occurring in a wff leaves the wff
+       unchanged.  Other specializations of substitution-related theorems, in
+       particular ~ sbn , may inherit the reduced axiom dependency list.  See
+       ~ sbf for a version without disjoint variable condition on ` x , ph ` .
+       If one adds a disjoint variable condition on ` x , t ` , then this
+       theorem can be proved directly by chaining ~ equsv with ~ sb6 .
+       (Contributed by BJ, 22-Dec-2020.)  Avoid ~ ax-7 .  (Revised by Wolf
+       Lammen, 19-Dec-2026.) $)
+    sbv $p |- ( [ t / x ] ph <-> ph ) $=
+      ( vy wsb weq wi wal dfsbv dfsbvlem bitri ) ABCEDCFBDFAGBHGDHAABDCIABDCJK
+      $.
+    $( $j usage 'sbv' avoids 'ax-7'; $)
+  $}
+
+  $( The result of substituting in the truth constant "false" is false.  See
+     also ~ sbtru .  (Contributed by Wolf Lammen, 19-Dec-2026.) $)
+  sbfal $p |- -. [ y / x ] F. $=
+    ( wfal wsb fal sbv mtbir ) CABDCECABFG $.
+
+  ${
+    $d y z x $.  $d y z t $.  $d y z ph $.
+    $( Simplify definition ~ df-sb by removing its provable hypothesis in the
+       general case.  (Contributed by Wolf Lammen, 5-Feb-2026.) $)
+    dfsb $p |- ( [ t / x ] ph <-> A. y ( y = t -> A. x ( x = y -> ph ) ) ) $=
+      ( vz sbjust df-sb ) ABCEDABCEDFG $.
+  $}
 
   ${
     $d y x $.  $d y t $.  $d y ph $.
@@ -17844,7 +17953,8 @@ $)
        specific case of ` t ` (properly) substituted for ` x ` .  Translated to
        traditional notation, it can be read:  " ` A. x ph ( x ) -> ph ( t ) ` ,
        provided that ` t ` is free for ` x ` in ` ph ( x ) ` ".  Axiom 4 of
-       [Mendelson] p. 69.  See also ~ spsbc and ~ rspsbc .  (Contributed by NM,
+       [Mendelson] p. 69.  The immediate version ~ stdpc4i is provable from
+       fewer axioms.  See also ~ spsbc and ~ rspsbc .  (Contributed by NM,
        14-May-1993.)  Revise ~ df-sb .  (Revised by BJ, 22-Dec-2020.) $)
     stdpc4 $p |- ( A. x ph -> [ t / x ] ph ) $=
       ( vy wal weq wi wsb ala1 a1d alrimiv dfsb sylibr ) ABEZDCFZBDFZAGBEZGZDEA
@@ -18030,18 +18140,6 @@ $)
        NM, 13-May-1993.)  (Revised by Wolf Lammen, 20-Jan-2024.) $)
     sb1v $p |- ( [ y / x ] ph -> E. x ( x = y /\ ph ) ) $=
       ( wsb weq wi wal wa wex sb6 equs4v sylbi ) ABCDBCEZAFBGMAHBIABCJABCKL $.
-  $}
-
-  ${
-    $d x ph $.
-    $( Substitution for a variable not occurring in a proposition.  See ~ sbf
-       for a version without disjoint variable condition on ` x , ph ` .  If
-       one adds a disjoint variable condition on ` x , t ` , then ~ sbv can be
-       proved directly by chaining ~ equsv with ~ sb6 .  (Contributed by BJ,
-       22-Dec-2020.) $)
-    sbv $p |- ( [ t / x ] ph <-> ph ) $=
-      ( wsb wex spsbe ax5e syl wal ax-5 stdpc4 impbii ) ABCDZAMABEAABCFABGHAABI
-      MABJABCKHL $.
   $}
 
   ${
@@ -647373,10 +647471,10 @@ $)
   $}
 
   ${
-    sbfal.1 $e |- A e. _V $.
+    sbcfalw.1 $e |- A e. _V $.
     $( Substitution does not change falsity.  (Contributed by Giovanni
        Mascellani, 24-May-2019.) $)
-    sbfal $p |- ( [. A / x ]. F. <-> F. ) $=
+    sbcfalw $p |- ( [. A / x ]. F. <-> F. ) $=
       ( cvv wcel wfal wsbc wb sbcg ax-mp ) BDEFABGFHCFABDIJ $.
   $}
 
