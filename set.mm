@@ -17793,7 +17793,7 @@ $)
        ~ ax-8 (see ~ in-ax8 ).
 
        Use ~ dfsb unless the hypothesis can be proved from fewer axioms in
-       special cases; see ~ sbt .  (Contributed by NM, 10-May-1993.)  Revised
+       special cases; see ~ dfsbt .  (Contributed by NM, 10-May-1993.)  Revised
        from the original definition ~ dfsb1 .  (Revised by BJ, 22-Dec-2020.)
        Add the justification hypothesis.  (Revised by Wolf Lammen, 4-Feb-2026.)
        (New usage is discouraged.) $)
@@ -17801,24 +17801,31 @@ $)
   $}
 
   ${
-    $d y z x $.  $d y z t $.  $d y z ph $.
-    $( Simplify definition ~ df-sb by removing its provable hypothesis in the
-       general case.  (Contributed by Wolf Lammen, 5-Feb-2026.) $)
-    dfsb $p |- ( [ t / x ] ph <-> A. y ( y = t -> A. x ( x = y -> ph ) ) ) $=
-      ( vz sbjust df-sb ) ABCEDABCEDFG $.
-  $}
-
-  ${
-    sbtlem.1 $e |- ph $.
-    $( In the case of ~ sbt , the hypothesis in ~ df-sb is derivable from
-       propositional axioms and ~ ax-gen alone.  The essential proof step is
-       presented in this lemma.  (Contributed by Wolf Lammen, 4-Feb-2026.) $)
-    sbtlem $p |- A. y ( y = t -> A. x ( x = y -> ph ) ) $=
+    dfsbtlem.1 $e |- ph $.
+    $( The hypothesis ~ sbjust in ~ df-sb is derivable from propositional
+       axioms and ~ ax-gen alone when the substituted wff is a theorem.  The
+       essential proof step is presented in this lemma.  (Contributed by Wolf
+       Lammen, 4-Feb-2026.) $)
+    dfsbtlem $p |- A. y ( y = t -> A. x ( x = y -> ph ) ) $=
       ( weq wi wal a1i ax-gen ) CDFZBCFZAGZBHZGCNKMBALEIJIJ $.
   $}
 
   ${
     $d x y z $.  $d t y z $.  $d ph y z $.
+    dfsbt.1 $e |- ph $.
+    $( If ` ph ` is a theorem, fewer axioms are needed to justify substitution
+       than in ~ dfsb .  This variant of ~ dfsb allows this property to be
+       propagated to other substitution-based theorems, such as ~ stdpc4 or
+       ~ sbequ, provided that substitution is applied only to theorems.
+       (Contributed by Wolf Lammen, 17-Dec-2026.) $)
+    dfsbt $p |- ( [ t / x ] ph <-> A. y ( y = t -> A. x ( x = y -> ph ) ) ) $=
+      ( vz weq wi wal dfsbtlem 2th df-sb ) ABCFDCDGBCGAHBIHCIFDGBFGAHBIHFIABCDE
+      JABFDEJKL $.
+    $( $j usage 'dfsbt' avoids 'ax-4' 'ax-5' 'ax-6' 'ax-7'; $)
+  $}
+
+  ${
+    $d x y $.  $d t y $.  $d ph y $.
     sbt.1 $e |- ph $.
     $( A substitution into a theorem yields a theorem.  See ~ sbtALT for a
        shorter proof requiring more axioms.  See ~ chvar and ~ chvarv for
@@ -17828,14 +17835,22 @@ $)
        6-Jul-2023.)  Revise ~ df-sb again.  (Revised by Wolf Lammen,
        4-Feb-2026.) $)
     sbt $p |- [ t / x ] ph $=
-      ( vy vz wsb weq wi wal sbtlem 2th df-sb mpbir ) ABCGECHBEHAIBJIEJZABECDKZ
-      ABEFCOFCHBFHAIBJIFJPABFCDKLMN $.
+      ( vy wsb weq wi wal dfsbtlem dfsbt mpbir ) ABCFECGBEGAHBIHEIABECDJABECDKL
+      $.
   $}
 
   $( The result of substituting in the truth constant "true" is true.
      (Contributed by BJ, 2-Sep-2023.) $)
   sbtru $p |- [ y / x ] T. $=
     ( wtru tru sbt ) CABDE $.
+
+  ${
+    $d y z x $.  $d y z t $.  $d y z ph $.
+    $( Simplify definition ~ df-sb by removing its provable hypothesis in the
+       general case.  (Contributed by Wolf Lammen, 5-Feb-2026.) $)
+    dfsb $p |- ( [ t / x ] ph <-> A. y ( y = t -> A. x ( x = y -> ph ) ) ) $=
+      ( vz sbjust df-sb ) ABCEDABCEDFG $.
+  $}
 
   ${
     $d y x $.  $d y t $.  $d y ph $.

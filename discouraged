@@ -5095,7 +5095,7 @@
 "df-rq" is used by "recmulnq".
 "df-sb" is used by "bj-ssbeqALT".
 "df-sb" is used by "dfsb".
-"df-sb" is used by "sbt".
+"df-sb" is used by "dfsbt".
 "df-sca" is used by "scaid".
 "df-sca" is used by "scandx".
 "df-setrecs" is used by "nfsetrecs".
