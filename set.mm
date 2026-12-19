@@ -17889,6 +17889,41 @@ $)
   $}
 
   ${
+    $d u x ph $.  $d u t $.
+    $( The hypothesis in ~ df-sb is derivable without ~ ax-7 if ` ph ` and
+       ` x ` are disjoint.  The essential proof step is presented in this
+       lemma.  (Contributed by Wolf Lammen, 2-Nov-2026.) $)
+    dfsbvlem $p |- ( A. u ( u = t -> A. x ( x = u -> ph ) ) <-> ph ) $=
+      ( weq wi wal equsv imbi2i albii bitri ) CDEZBCEAFBGZFZCGLAFZCGANOCMALABCH
+      IJACDHK $.
+  $}
+
+  ${
+    $d y z x ph $.  $d y z t $.
+    $( The definition of substitution for a variable not occurring in a wff can
+       be proved without ~ ax-7 .  (Contributed by Wolf Lammen,
+       17-Dec-2026.) $)
+    dfsbv $p |- ( [ t / x ] ph <-> A. y ( y = t -> A. x ( x = y -> ph ) ) ) $=
+      ( vz weq wi wal dfsbvlem bitr4i df-sb ) ABCEDCDFBCFAGBHGCHAEDFBEFAGBHGEHA
+      BCDIABEDIJK $.
+    $( $j usage 'dfsbv' avoids 'ax-7'; $)
+  $}
+
+  ${
+    $d x y ph $.  $d y t $.
+    $( Substitution for a variable not occurring in a wff leaves the wff
+       unchanged.  Other substitution-related theorems, such as ~ sbn ,may
+       inherit the reduced axiom dependency list.  See ~ sbf for a version
+       without disjoint variable condition on ` x , ph ` .  If one adds a
+       disjoint variable condition on ` x , t ` , then this theorem can be
+       proved directly by chaining ~ equsv with ~ sb6 .  (Contributed by BJ,
+       22-Dec-2020.)  Avoid ~ ax-7 .  (Revised by Wolf Lammen, 17-Dec-2026.) $)
+    sbv $p |- ( [ t / x ] ph <-> ph ) $=
+      ( vy wsb weq wi wal dfsbv dfsbvlem bitri ) ABCEDCFBDFAGBHGDHAABDCIABDCJK
+      $.
+  $}
+
+  ${
     $d y z x $.  $d y z t $.  $d y z ph $.
     $( Simplify definition ~ df-sb by removing its provable hypothesis in the
        general case.  (Contributed by Wolf Lammen, 5-Feb-2026.) $)
@@ -18089,18 +18124,6 @@ $)
        NM, 13-May-1993.)  (Revised by Wolf Lammen, 20-Jan-2024.) $)
     sb1v $p |- ( [ y / x ] ph -> E. x ( x = y /\ ph ) ) $=
       ( wsb weq wi wal wa wex sb6 equs4v sylbi ) ABCDBCEZAFBGMAHBIABCJABCKL $.
-  $}
-
-  ${
-    $d x ph $.
-    $( Substitution for a variable not occurring in a proposition.  See ~ sbf
-       for a version without disjoint variable condition on ` x , ph ` .  If
-       one adds a disjoint variable condition on ` x , t ` , then ~ sbv can be
-       proved directly by chaining ~ equsv with ~ sb6 .  (Contributed by BJ,
-       22-Dec-2020.) $)
-    sbv $p |- ( [ t / x ] ph <-> ph ) $=
-      ( wsb wex spsbe ax5e syl wal ax-5 stdpc4 impbii ) ABCDZAMABEAABCFABGHAABI
-      MABJABCKHL $.
   $}
 
   ${
