@@ -647455,10 +647455,10 @@ $)
   $}
 
   ${
-    sbfal.1 $e |- A e. _V $.
+    sbcfalw.1 $e |- A e. _V $.
     $( Substitution does not change falsity.  (Contributed by Giovanni
        Mascellani, 24-May-2019.) $)
-    sbfal $p |- ( [. A / x ]. F. <-> F. ) $=
+    sbcfalw $p |- ( [. A / x ]. F. <-> F. ) $=
       ( cvv wcel wfal wsbc wb sbcg ax-mp ) BDEFABGFHCFABDIJ $.
   $}
 
