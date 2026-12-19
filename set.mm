@@ -17758,9 +17758,9 @@ $)
        In most books, proper substitution is defined recursively, using
        multiple cases depending on the occurrences of free and bound variables
        in the wff.  Instead, we use a single formula that is exactly equivalent
-       to the usual recursive definition and provides a direct one.  We later
-       prove that our definition has the expected properties of proper
-       substitution (see Theorems ~ sbequ , ~ sbcom2 and ~ sbid2v ).
+       to the usual recursive definition, but is a direct one.  We later prove
+       that our definition has the expected properties of proper substitution
+       (see Theorems ~ sbequ , ~ sbcom2 and ~ sbid2v ).
 
        Note that our definition remains valid when ` x ` and ` t ` are the same
        variable, as shown by ~ sbid .  We achieve this by applying Tarski's
