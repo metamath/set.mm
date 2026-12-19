@@ -17824,7 +17824,7 @@ $)
        If ` ph ` is a theorem, no variable is free in it.  This variant of
        ~ dfsb just uses ax-gen of all set-based axioms, and allows this to be
        propagated to other substitution-based theorems, such as ~ stdpc4 or
-       ~ sbequ, provided that substitution is applied only to theorems.
+       ~ sbequ , provided that substitution is applied only to theorems.
        (Contributed by Wolf Lammen, 19-Dec-2026.) $)
     dfsbt $p |- ( [ t / x ] ph <-> A. y ( y = t -> A. x ( x = y -> ph ) ) ) $=
       ( vz weq wi wal dfsbtlem 2th df-sb ) ABCFDCDGBCGAHBIHCIFDGBFGAHBIHFIABCDE
