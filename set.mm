@@ -17738,72 +17738,72 @@ $)
     $( Define proper substitution.  For our notation, we use ` [ t / x ] ph `
        to mean "the wff that results from the proper substitution of ` t ` for
        ` x ` in the wff ` ph ` ".  That is, ` t ` properly replaces ` x ` .
-       For example, ` [ t / x ] z e. x ` is the same as ` z e. t ` (when ` x `
+       For example, ` [ t / x ] z e. x ` is equvalent to ` z e. t ` (when ` x `
        and ` z ` are distinct), as shown in ~ elsb2 .
 
        Our notation was introduced in Haskell B. Curry's _Foundations of
-       Mathematical Logic_ (1977), p. 316 and is frequently used in textbooks
-       of lambda calculus and combinatory logic.  This notation improves the
-       common but ambiguous notation, " ` ph ( t ) ` is the wff that results
-       when ` t ` is properly substituted for ` x ` in ` ph ( x ) ` ".  For
-       example, if the original ` ph ( x ) ` is ` x = t ` , then ` ph ( t ) `
-       is ` t = t ` , from which we obtain that ` ph ( x ) ` is ` x = x ` .  So
-       what exactly does ` ph ( x ) ` mean?  Curry's notation solves this
-       problem.
+       Mathematical Logic_ (1977), p. 316, and is frequently used in textbooks
+       of lambda calculus and combinatory logic.  It improves upon the common
+       but potentially ambiguous notation " ` ph ( t ) ` is the wff that
+       results when ` t ` is properly substituted for ` x ` in ` ph ( x ) ` ".
+       For example, if the original ` ph ( x ) ` is ` x = t ` , then
+       ` ph ( t ) ` denotes ` t = t ` , from which we obtain that ` ph ( x ) `
+       is ` x = x ` .  So what exactly does ` ph ( x ) ` mean?  Curry's
+       notation avoids this ambiguity.
 
        A very similar notation, namely ` ( y | x ) ph ` , was introduced in
        Bourbaki's Set Theory (Chapter 1, Description of Formal Mathematic,
        1953).
 
-       In most books, proper substitution has a somewhat complicated recursive
-       definition with multiple cases based on the occurrences of free and
-       bound variables in the wff.  Instead, we use a single formula that is
-       exactly equivalent and gives us a direct definition.  We later prove
-       that our definition has the properties we expect of proper substitution
-       (see Theorems ~ sbequ , ~ sbcom2 and ~ sbid2v ).
+       In most books, proper substitution is defined recursively, using
+       multiple cases depending on the occurrences of free and bound variables
+       in the wff.  Instead, we use a single formula that is exactly equivalent
+       to the usual recursive definition and provides a direct one.  We later
+       prove that our definition has the expected properties of proper
+       substitution (see Theorems ~ sbequ , ~ sbcom2 and ~ sbid2v ).
 
-       Note that our definition is valid even when ` x ` and ` t ` are replaced
-       with the same variable, as ~ sbid shows.  We achieve this by applying
-       twice Tarski's definition ~ sb6 which is valid for disjoint variables,
-       and introducing a dummy variable ` y ` which isolates ` x ` from ` t ` ,
-       as in ~ dfsb7 with respect to ~ sb5 .  We can also achieve this by
-       having ` x ` free in the first conjunct and bound in the second, as the
-       alternate definition ~ dfsb1 shows.  Another version that mixes free and
-       bound variables is ~ dfsb3 .  When ` x ` and ` t ` are distinct, we can
-       express proper substitution with the simpler expressions of ~ sb5 and
+       Note that our definition remains valid when ` x ` and ` t ` are the same
+       variable, as shown by ~ sbid .  We achieve this by applying Tarski's
+       definition ~ sb6 twice, which requires disjoint variables, and
+       introducing a dummy variable ` y ` to separate ` x ` from ` t ` , as in
+       ~ dfsb7 with respect to ~ sb5 .  Alternatively, we can have ` x ` occur
+       free in the first conjunct and bound in the second, as shown by the
+       alternate definition ~ dfsb1 .  Another variant mixing free and bound
+       variables is ~ dfsb3 .  When ` x ` and ` t ` are distinct, proper
+       substitution can be expressed using the simpler formulas ~ sb5 and
        ~ sb6 .
 
-       Note that the occurrences of a given variable in the definiens are
-       either all bound ( ` x , y ` ) or all free ( ` t ` ).  Also note that
-       the definiens uses only primitive symbols.
+       Note that all occurrences of each variable in the definiens are either
+       bound ( ` x , y ` ) or free ( ` t ` ).  Also note that the definiens
+       uses only primitive symbols.
 
-       This double level definition will make several proofs using it appear as
-       doubled.  Alternately, one could often first prove as a lemma the same
-       theorem with a disjoint variable condition on the substitute and the
-       substituted variables, and then prove the original theorem by applying
-       this lemma twice in a row.
+       This two-level definition will make several proofs involving it appear
+       doubled.  Alternately, one can often first prove a lemma expressing the
+       same theorem under a disjoint variable condition on the substitute and
+       the variable substituted for, and then prove the original theorem by
+       applying this lemma twice.
 
        The hypothesis asserts that the definition is independent of the
        particular choice of the dummy variable ` y ` .  Without this
-       hypothesis, ~ sbjust would be derivable from propositional axioms alone:
-       one could apply the definiens for ` [ t / x ] ph ` twice, using
-       different dummy variables ` y ` and ` z ` , and then invoke ~ bitr3i to
-       establish their equivalence.  This would jeopardize the independence of
-       axioms, as demonstrated in an analoguous situation involving ~ df-ss to
-       prove ~ ax-8 (see ~ in-ax8 ).
+       hypothesis, ~ sbjust would follow from propositional axioms alone: one
+       could apply the definiens for ` [ t / x ] ph ` twice, using different
+       dummy variables ` y ` and ` z ` , and then invoke ~ bitr3i to establish
+       their equivalence.  This would jeopardize the independence of axioms, as
+       demonstrated in an analoguous situation involving ~ df-ss to prove
+       ~ ax-8 (see ~ in-ax8 ).
 
-       Prefer ~ dfsb unless you can prove the hypothesis from fewer axioms in
-       special cases, see ~ sbt .  (Contributed by NM, 10-May-1993.)  Revised
+       Use ~ dfsb unless the hypothesis can be proved from fewer axioms in
+       special cases; see ~ sbt .  (Contributed by NM, 10-May-1993.)  Revised
        from the original definition ~ dfsb1 .  (Revised by BJ, 22-Dec-2020.)
-       Add the justification hypothesis.  (Revised by Wolf Lammen,
-       4-Feb-2026.) $)
+       Add the justification hypothesis.  (Revised by Wolf Lammen, 4-Feb-2026.)
+       (New usage is discouraged.) $)
     df-sb $a |- ( [ t / x ] ph <-> A. y ( y = t -> A. x ( x = y -> ph ) ) ) $.
   $}
 
   ${
     $d y z x $.  $d y z t $.  $d y z ph $.
-    $( Simplify definition ~ df-sb by removing its provable hypothesis.
-       (Contributed by Wolf Lammen, 5-Feb-2026.) $)
+    $( Simplify definition ~ df-sb by removing its provable hypothesis in the
+       general case.  (Contributed by Wolf Lammen, 5-Feb-2026.) $)
     dfsb $p |- ( [ t / x ] ph <-> A. y ( y = t -> A. x ( x = y -> ph ) ) ) $=
       ( vz sbjust df-sb ) ABCEDABCEDFG $.
   $}
