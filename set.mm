@@ -17738,13 +17738,13 @@ $)
     $( Define proper substitution.  For our notation, we use ` [ t / x ] ph `
        to mean "the wff that results from the proper substitution of ` t ` for
        ` x ` in the wff ` ph ` ".  That is, ` t ` properly replaces ` x ` .
-       For example, ` [ t / x ] z e. x ` is equvalent to ` z e. t ` (when ` x `
-       and ` z ` are distinct), as shown in ~ elsb2 .
+       For example, ` [ t / x ] z e. x ` is equivalent to ` z e. t ` (when
+       ` x ` and ` z ` are distinct), as shown in ~ elsb2 .
 
        Our notation was introduced in Haskell B. Curry's _Foundations of
        Mathematical Logic_ (1977), p. 316, and is frequently used in textbooks
-       of lambda calculus and combinatory logic.  It improves upon the common
-       but potentially ambiguous notation " ` ph ( t ) ` is the wff that
+       of lambda calculus and combinatory logic.  It avoids an ambiguity in the
+       common but potentially ambiguous notation " ` ph ( t ) ` is the wff that
        results when ` t ` is properly substituted for ` x ` in ` ph ( x ) ` ".
        For example, if the original ` ph ( x ) ` is ` x = t ` , then
        ` ph ( t ) ` denotes ` t = t ` , from which we obtain that ` ph ( x ) `
@@ -17752,15 +17752,15 @@ $)
        notation avoids this ambiguity.
 
        A very similar notation, namely ` ( y | x ) ph ` , was introduced in
-       Bourbaki's Set Theory (Chapter 1, Description of Formal Mathematic,
+       Bourbaki's Set Theory (Chapter 1, Description of Formal Mathematics,
        1953).
 
        In most books, proper substitution is defined recursively, using
        multiple cases depending on the occurrences of free and bound variables
        in the wff.  Instead, we use a single formula that is exactly equivalent
-       to the usual recursive definition, but is a direct one.  We later prove
-       that our definition has the expected properties of proper substitution
-       (see Theorems ~ sbequ , ~ sbcom2 and ~ sbid2v ).
+       to the usual recursive definition, but expresses it directly.  We later
+       prove that our definition has the expected properties of proper
+       substitution (see Theorems ~ sbequ , ~ sbcom2 and ~ sbid2v ).
 
        Note that our definition remains valid when ` x ` and ` t ` are the same
        variable, as shown by ~ sbid .  We achieve this by applying Tarski's
@@ -17778,12 +17778,12 @@ $)
        uses only primitive symbols.
 
        This two-level definition will make several proofs involving it appear
-       doubled.  Alternately, one can often first prove a lemma expressing the
-       same theorem under a disjoint variable condition on the substitute and
-       the variable substituted for, and then prove the original theorem by
-       applying this lemma twice.
+       doubled.  Alternatively, one can often first prove a lemma expressing
+       the same theorem under a disjoint variable condition between the
+       substitute and the variable substituted for, and then prove the original
+       theorem by applying this lemma twice.
 
-       The hypothesis asserts that the definition is independent of the
+       The hypothesis asserts that the definiens is independent of the
        particular choice of the dummy variable ` y ` .  Without this
        hypothesis, ~ sbjust would follow from propositional axioms alone: one
        could apply the definiens for ` [ t / x ] ph ` twice, using different
@@ -17792,8 +17792,8 @@ $)
        demonstrated in an analoguous situation involving ~ df-ss to prove
        ~ ax-8 (see ~ in-ax8 ).
 
-       Use ~ dfsb unless the hypothesis can be proved from fewer axioms in
-       special cases; see ~ dfsbt , ~ dfsbal and ~ dfsbv .  (Contributed by NM,
+       Use ~ dfsb unless, in special cases, the hypothesis can be proved using
+       fewer axioms; see ~ dfsbt , ~ dfsbal and ~ dfsbv .  (Contributed by NM,
        10-May-1993.)  Revised from the original definition ~ dfsb1 .  (Revised
        by BJ, 22-Dec-2020.)  Add the justification hypothesis.  (Revised by
        Wolf Lammen, 4-Feb-2026.)  (New usage is discouraged.) $)
@@ -17813,18 +17813,18 @@ $)
   ${
     $d x y z $.  $d t y z $.  $d ph y z $.
     dfsbt.1 $e |- ph $.
-    $( Sometimes fewer axioms are needed to justify substitution than ~ dfsb
-       uses.  This can occur when the substituted wff does not depend on the
-       substituted variable at all.  Three variants of ~ dfsb , given in
-       ~ dfsbal , dfsbv , and this theorem, express this, and they carry no
-       resemblance to the core idea of value substitution any more.
-       Consequently, they often just denote corner cases of more general
-       substitution expressions.
+    $( Sometimes fewer axioms are needed to justify substitution than are used
+       by ~ dfsb.  This can occur when the wff being substituted does not
+       depend on the substituted variable at all.  Three variants of ~ dfsb ,
+       given in ~ dfsbal , dfsbv , and this theorem, express this situation.
+       They no longer resemble the core idea of substitution, namely replacing
+       a variable.  Consequently, they often just denote corner cases of more
+       general substitution expressions.
 
        If ` ph ` is a theorem, no variable is free in it.  This variant of
-       ~ dfsb just uses ax-gen of all set-based axioms, and allows this to be
-       propagated to other substitution-based theorems, such as ~ stdpc4 or
-       ~ sbequ , provided that substitution is applied only to theorems.
+       ~ dfsb just uses ax-gen among set-based axioms, allowing this property
+       to be propagated to other substitution-based theorems, such as ~ stdpc4
+       or ~ sbequ , provided that substitution is applied only to theorems.
        (Contributed by Wolf Lammen, 19-Dec-2026.) $)
     dfsbt $p |- ( [ t / x ] ph <-> A. y ( y = t -> A. x ( x = y -> ph ) ) ) $=
       ( vz weq wi wal dfsbtlem 2th df-sb ) ABCFDCDGBCGAHBIHCIFDGBFGAHBIHFIABCDE
