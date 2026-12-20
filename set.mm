@@ -17802,10 +17802,10 @@ $)
 
   ${
     dfsbtlem.1 $e |- ph $.
-    $( The hypothesis ~ sbjust in ~ df-sb is derivable from propositional
-       axioms and ~ ax-gen alone when the substituted wff is a theorem.  The
-       essential proof step is presented in this lemma.  (Contributed by Wolf
-       Lammen, 4-Feb-2026.) $)
+    $( The hypothesis in ~ df-sb is derivable from propositional axioms and
+       ~ ax-gen alone when the substituted wff is a theorem.  The essential
+       proof step is presented in this lemma.  (Contributed by Wolf Lammen,
+       4-Feb-2026.) $)
     dfsbtlem $p |- A. y ( y = t -> A. x ( x = y -> ph ) ) $=
       ( weq wi wal a1i ax-gen ) CDFZBCFZAGZBHZGCNKMBALEIJIJ $.
   $}
@@ -17855,10 +17855,10 @@ $)
   ${
     $d x y $.  $d y ph $.
     dfsballem.1 $e |- A. x ph $.
-    $( The hypothesis ~ sbjust in ~ df-sb is derivable without ~ ax-6 and
-       ~ ax-7 when the substituted variable is universally quantified in the
-       hypothesis.  The essential proof step is presented in this lemma.
-       (Contributed by Wolf Lammen, 19-Dec-2026.) $)
+    $( The hypothesis in ~ df-sb is derivable without ~ ax-6 and ~ ax-7 when
+       the substituted variable is universally quantified in the hypothesis.
+       The essential proof step is presented in this lemma.  (Contributed by
+       Wolf Lammen, 19-Dec-2026.) $)
     dfsballem $p |- A. y ( y = t -> A. x ( x = y -> ph ) ) $=
       ( wal weq wi ax-5 ala1 imim2i alimi 3syl ax-mp ) ABFZCDGZBCGZAHBFZHZCFZEO
       OCFPOHZCFTOCIOPCJUASCORPAQBJKLMN $.
