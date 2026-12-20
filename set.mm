@@ -599006,8 +599006,8 @@ $)
   $}
 
   ${
-    $d A u y $. $d V u x $. $d A v x y $.
-    $( Weaker version of ~ elpssmo with sethood antecedent. (Contributed by
+    $d A u y $.  $d V u x $.  $d A v x y $.
+    $( Weaker version of ~ elpssmo with sethood antecedent.  (Contributed by
        Adrian Ducourtial, 20-Dec-2026.) $)
     elpssmow $p |- ( A e. V -> ( E* x x e. A <-> E* y y C. A ) ) $=
       ( vu vv wcel cv wpss wa weq wi wal w3a c0 wceq wn ex com23 psseq1 wmo csn
@@ -599030,7 +599030,7 @@ $)
 
   ${
     $d V x $.  $d A x y $.
-    $( Weaker version of ~ elpsseu with sethood antecedent. (Contributed by
+    $( Weaker version of ~ elpsseu with sethood antecedent.  (Contributed by
        Adrian Ducourtial, 20-Dec-2026.) $)
     elpsseuw $p |- ( A e. V -> ( E! x x e. A <-> E! y y C. A ) ) $=
       ( wcel cv wex wmo wa wpss weu elpssex a1i elpssmow anbi12d df-eu 3bitr4g
