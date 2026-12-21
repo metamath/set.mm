@@ -186286,6 +186286,16 @@ $)
   $}
 
   ${
+    mplcrngd.p $e |- P = ( I mPoly R ) $.
+    mplcrngfid.i $e |- ( ph -> I e. Fin ) $.
+    mplcrngd.r $e |- ( ph -> R e. CRing ) $.
+    $( The polynomial ring is a commutative ring.  (Contributed by SN,
+       7-Feb-2025.) $)
+    mplcrngfid $p |- ( ph -> P e. CRing ) $=
+      ( cfn wcel ccrg mplcrngfi syl2anc ) ADHICJIBJIFGBCDEKL $.
+  $}
+
+  ${
     $d f C $.  $d f H $.  $d f I $.  $d f ph $.  $d f R $.
     ressmpl.s $e |- S = ( I mPoly R ) $.
     ressmpl.h $e |- H = ( R |`s T ) $.
