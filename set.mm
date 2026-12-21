@@ -17822,10 +17822,10 @@ $)
        a variable.  Consequently, they often just denote corner cases of more
        general substitution expressions.
 
-       If ` ph ` is a theorem, no variable is free in it.  This variant of
-       ~ dfsb just uses ax-gen among set-based axioms, allowing this property
-       to be propagated to other substitution-based theorems, such as ~ stdpc4
-       or ~ sbequ , provided that substitution is applied only to theorems.
+       If ` ph ` is a theorem, it can be universally generalized.  This variant
+       of ~ dfsb just uses ax-gen among FOL axioms, allowing this property to
+       be propagated to other substitution-based theorems, such as ~ stdpc4 or
+       ~ sbequ , provided that substitution is applied only to theorems.
        (Contributed by Wolf Lammen, 19-Dec-2026.) $)
     dfsbt $p |- ( [ t / x ] ph <-> A. y ( y = t -> A. x ( x = y -> ph ) ) ) $=
       ( vz weq wi wal dfsbtlem 2th df-sb ) ABCFDCDGBCGAHBIHCIFDGBFGAHBIHFIABCDE
@@ -17869,12 +17869,12 @@ $)
     $d x y z $.  $d t y z $.  $d ph y z $.
     dfsbal.1 $e |- A. x ph $.
     $( The justification theorem ~ sbjust can be proved using fewer axioms when
-       ` ph ` holds for all values of the substituted variable.  The condition
-       is different from the hypothesis in ~ dfsbt .  For example, if ` ph `
-       also depends on a variable ` y ` , it need not hold for all values of
-       ` y ` , but only for those satisfying an additional condition, say
-       ` y = x ` .  In an application of this theorem, such an additional
-       condition might be assumed.
+       ` ph ` holds for all values of the substituted variable.  This condition
+       differs from the hypothesis in ~ dfsbt .  For example, if ` ph ` also
+       depends on a variable ` y ` , it need not hold for all values of ` y ` ,
+       but only for those satisfying an additional condition, say ` y = x ` .
+       In an application of this theorem, such an additional condition might be
+       assumed.
 
        The reduction in axiom usage is reflected in this variant of ~ dfsb and
        can also be carried over to other substitution-based theorems, such as
