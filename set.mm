@@ -56992,19 +56992,31 @@ $)
     $( Move class substitution in and out of the converse of a relation.
        (Contributed by Thierry Arnoux, 8-Feb-2017.)  (Revised by NM,
        23-Aug-2018.)  Remove dependency on ~ ax-sep and ~ ax-pr .  (Revised by
-       Eric Schmidt, 4-Jun-2026.) $)
-    csbcnv $p |- `' [_ A / x ]_ F = [_ A / x ]_ `' F $=
+       Eric Schmidt, 4-Jun-2026.)  Commute to match similar theorems.  (Revised
+       by Eric Schmidt, 16-Dec-2026.) $)
+    csbcnv $p |- [_ A / x ]_ `' F = `' [_ A / x ]_ F $=
+      ( vz vy cvv wcel ccnv csb wceq cv wbr copab csbopabw df-cnv csbeq2i sbcbr
+      wsbc c0 csbprc opabbii eqtr4i 3eqtr4g cnv0 eqcomi cnveqd 3eqtr4a pm2.61i
+      wn ) BFGZABCHZIZABCIZHZJUJABDKZEKZCLZEDMZIUQABRZEDMZULUNUQAEDBFNABUKUREDC
+      OPUNUOUPUMLZEDMUTEDUMOUSVAEDABUOUPCQUAUBUCUJUIZSSHZULUNVCSUDUEABUKTVBUMSA
+      BCTUFUGUH $.
+    $( $j usage 'csbcnv' avoids 'ax-rep' 'ax-sep' 'ax-nul' 'ax-pr'; $)
+
+    $( Obsolete version of ~ csbcnv as of 16-Dec-2026.  (Contributed by Thierry
+       Arnoux, 8-Feb-2017.)  (Revised by NM, 23-Aug-2018.)  (Revised by Eric
+       Schmidt, 4-Jun-2026.)  (Proof modification is discouraged.)
+       (New usage is discouraged.) $)
+    csbcnvOLD $p |- `' [_ A / x ]_ F = [_ A / x ]_ `' F $=
       ( vz vy cvv wcel csb ccnv wceq wbr copab wsbc df-cnv sbcbr opabbii eqtr4i
       cv c0 csbprc csbopabw eqtr4id csbeq2i eqtr4di cnv0 cnveqd 3eqtr4a pm2.61i
       wn ) BFGZABCHZIZABCIZHZJUJULABDRZERZCKZEDLZHZUNUJULUQABMZEDLZUSULUOUPUKKZ
       EDLVAEDUKNUTVBEDABUOUPCOPQUQAEDBFUAUBABUMUREDCNUCUDUJUIZSISULUNUEVCUKSABC
       TUFABUMTUGUH $.
-    $( $j usage 'csbcnv' avoids 'ax-rep' 'ax-sep' 'ax-nul' 'ax-pr'; $)
 
     $( Obsolete version of ~ csbcnv as of 4-Jun-2026.  (Contributed by Thierry
        Arnoux, 8-Feb-2017.)  (Revised by NM, 23-Aug-2018.)
        (Proof modification is discouraged.)  (New usage is discouraged.) $)
-    csbcnvOLD $p |- `' [_ A / x ]_ F = [_ A / x ]_ `' F $=
+    csbcnvOLDOLD $p |- `' [_ A / x ]_ F = [_ A / x ]_ `' F $=
       ( vz vy csb ccnv cv wbr copab wsbc sbcbr opabbii csbopab 3eqtr4ri csbeq2i
       df-cnv eqtr4i ) ABCFZGZABDHZEHZCIZEDJZFZABCGZFUCABKZEDJUAUBSIZEDJUETUGUHE
       DABUAUBCLMUCAEDBNEDSQOABUFUDEDCQPR $.
@@ -60070,8 +60082,8 @@ $)
      by Alan Sare, 10-Nov-2012.)  Shorten and remove dependency on ~ ax-sep and
      ~ ax-pr .  (Revised by Eric Schmidt, 1-Dec-2026.) $)
   csbrn $p |- [_ A / x ]_ ran B = ran [_ A / x ]_ B $=
-    ( ccnv cdm csb crn csbdm csbcnv dmeqi eqtr4i df-rn csbeq2i 3eqtr4i ) ABCDZE
-    ZFZABCFZDZEZABCGZFRGQABOFZETABOHSUBABCIJKABUAPCLMRLN $.
+    ( ccnv cdm csb crn csbdm csbcnv dmeqi eqtri df-rn csbeq2i 3eqtr4i ) ABCDZEZ
+    FZABCFZDZEZABCGZFRGQABOFZETABOHUBSABCIJKABUAPCLMRLN $.
   $( $j usage 'csbrn' avoids 'ax-rep' 'ax-sep' 'ax-nul' 'ax-pr'; $)
 
   $( Obsolete version of ~ csbrn as of 1-Dec-2026.  (Contributed by Alan Sare,
@@ -61189,10 +61201,9 @@ $)
   csbpredg $p |- ( A e. V -> [_ A / x ]_ Pred ( R , D , X ) =
                    Pred ( [_ A / x ]_ R , [_ A / x ]_ D , [_ A / x ]_ X ) ) $=
     ( wcel ccnv csn cima cin cpred csbin csbima12 csbcnv imaeq1i csbsng df-pred
-    csb eqtrid imaeq2d eqtr3id ineq2d csbeq2i 3eqtr4g ) BEGZABCDHZFIZJZKZSZABCS
-    ZABDSZHZABFSZIZJZKZABCDFLZSULUMUOLUFUKULABUISZKURABCUIMUFUTUQULUFUTABUGSZAB
-    UHSZJZUQABUHUGNUFVCUNVBJUQUNVAVBABDOPUFVBUPUNABFEQUAUBTUCTABUSUJCDFRUDULUMU
-    ORUE $.
+    csb eqtrid imaeq2d ineq2d csbeq2i 3eqtr4g ) BEGZABCDHZFIZJZKZSZABCSZABDSZHZ
+    ABFSZIZJZKZABCDFLZSUKULUNLUEUJUKABUHSZKUQABCUHMUEUSUPUKUEUSABUFSZABUGSZJZUP
+    ABUGUFNUEVBUMVAJUPUTUMVAABDOPUEVAUOUMABFEQUATTUBTABURUICDFRUCUKULUNRUD $.
 
   $( If ` A ` is a subset of ` B ` , then their predecessor classes are also
      subsets.  (Contributed by Scott Fenton, 2-Feb-2011.) $)
@@ -63505,10 +63516,10 @@ $)
      12-Sep-2026.) $)
   sbcfung $p |- ( A e. V -> ( [. A / x ]. Fun F <-> Fun [_ A / x ]_ F ) ) $=
     ( wcel wrel ccnv ccom cid wss wa wsbc csb sbcan sbcrel sbcssg csbcog csbcnv
-    wfun df-fun coeq2i eqtr4di csbconstg sseq12d anbi12d bitrid sbcbii 3bitr4g
+    wfun df-fun coeq2i eqtrdi csbconstg sseq12d anbi12d bitrid sbcbii 3bitr4g
     bitrd ) BDEZCFZCCGZHZIJZKZABLZABCMZFZUQUQGZHZIJZKZCSZABLUQSUPUKABLZUNABLZKU
     JVBUKUNABNUJVDURVEVAABCDOUJVEABUMMZABIMZJVAABUMIDPUJVFUTVGIUJVFUQABULMZHUTA
-    BCULDQUSVHUQABCRUAUBABIDUCUDUIUEUFVCUOABCTUGUQTUH $.
+    BCULDQVHUSUQABCRUAUBABIDUCUDUIUEUFVCUOABCTUGUQTUH $.
   $( $j usage 'sbcfung' avoids 'ax-rep' 'ax-sep' 'ax-nul' 'ax-pr'; $)
 
   ${
@@ -560855,66 +560866,66 @@ $)
         c0 iuneq1 esumeq1d eqeq12d cc0 esumnul 0iun ax-mp 3eqtr4ri a1i wss cdif
         cxad co simpr nfcsb1v nfesum2 csbeq1a esumeq12d adantl simprr cpnf cicc
         csb wral eldifad adantlr ralrimiva rspcsbela syl2anc simpll adantr wsbc
-        sbcimdv sbcan sbcel1v sbcel2 anbi12i bitri vex sbcel1g 3imtr3g syl12anc
+        sbcimdv sbcan sbcel1v sbcel2 anbi12i bitri sbcel1g elv 3imtr3g syl12anc
         ex wb imp nfcv esumcl esumsnf cop wrex cab wi nfeq2 nfim eqeq2d imbi12d
-        opeq1 chvarfv cmpt ccnv wfun vsnid opelxpd c2nd cfv wreu c1st fvex elsn
-        xp2nd xp1st sylib mpbirand eqcom bitrdi ad2antlr eqtrd syldan vsnex cin
-        eqop sselda esumsplit xpexg sylancr syl syl2an2 f1mptrn csbcnv csbmpt12
-        sbcfung csbopg csbvarg csbconstg opeq12d mpteq2dv cnveqd eqtr3id funeqd
-        reu6i bitrd esumc nfab1 rexbidv rexsn abid 3bitr4ri eqri eqtrdi oveq12d
-        elxp2 wn eldifbd disjsn sylibr simprl anassrs snssd iunxun nfxp xpeq12d
-        sneq iunxsngf uneq2i iunexg wne nelne2 disjsn2 xpdisj1 iuneq2dv iunin1f
-        eqtri 3syl iun0 3eqtr3g iunss1 nfiu1 nfcri nfan simp-5l simp-4r eqeltrd
-        nfel simplr elsnxp biimpa adantll eliun bilani r19.29af ssiun2sf eqtrid
-        r19.29af2 3eqtr4d findcard2d ) AUAUFZDEGUGZFUGZFUXJFUFZUHZDUIZUJZHBUGZQ
-        UNUXKFUGZFUNUXOUJZHBUGZQZUBUFZUXKFUGZFUYBUXOUJZHBUGZQZUYBUCUFZUHZUKZUXK
-        FUGZFUYIUXOUJZHBUGZQZCUXKFUGZFCUXOUJZHBUGZQUAUBUCCUXJUNQZUXLUXRUXQUXTUX
-        JUNUXKFULUYQUXPUXSHBUYQBUMFUXJUNUXOUOUPUQUXJUYBQZUXLUYCUXQUYEUXJUYBUXKF
-        ULUYRUXPUYDHBUYRBUMFUXJUYBUXOUOUPUQUXJUYIQZUXLUYJUXQUYLUXJUYIUXKFULUYSU
-        XPUYKHBUYSBUMFUXJUYIUXOUOUPUQUXJCQZUXLUYNUXQUYPUXJCUXKFULUYTUXPUYOHBUYT
-        BUMFUXJCUXOUOUPUQUYAAUNHBUGZURUXTUXRBHUSUXSUNQUXTVUAQFUXOUTUXSUNHBULVAF
-        UXKUSVBVCAUYBCVDZUYGCUYBVEZRZSZSZUYFUYMVUFUYFSZUYCUYHUXKFUGZVFVGZUYEUYH
-        FUYGDVQZUIZHBUGZVFVGZUYJUYLVUGUYCUYEVUHVULVFVUFUYFVHVUFVUHVULQUYFVUFVUH
-        VUJFUYGEVQZGUGZVULVUFUXKVUOFUYGVUCFVUJVUNGFUYGDVIZFUYGEVIZVJUXMUYGQZUXK
-        VUOQVUFVURDVUJEVUNGFUYGDVKZFUYGEVKZVLVMAVUBVUDVNZVUFVUJJRZVUNURVOVPVGZR
-        ZGVUJVRVUOVVCRVUFUYGCRZDJRZFCVRVVBVUFUYGCUYBVVAVSZVUFVVFFCAUXMCRZVVFVUE
-        NVTZWAFUYGCDJWBWCZVUFVVDGVUJVUFGUFZVUJRZSZAVVEVVLVVDAVUEVVLWDVUFVVEVVLV
-        VGWEVUFVVLVHZAVVEVVLSZVVDAVVHVVKDRZSZFUYGWFZEVVCRZFUYGWFZVVOVVDAVVQVVSF
-        UYGAVVQVVSOWQWGVVRVVHFUYGWFZVVPFUYGWFZSVVOVVHVVPFUYGWHVWAVVEVWBVVLFUYGC
-        WIZFUYGVVKDWJWKWLUYGTRZVVTVVDWRUCWMZFUYGEVVCTWNVAWOWSWPZWAVUJVUNGJGVUJW
-        TZXAWCXBVUFVUOUDUFZUYGVVKXCZQZGVUJXDZUDXEZHBUGZVULVUFBUDVUJVUNVWIHGJVUK
-        KVUFGUMVWGBUFZUXMVVKXCZQZHEQZXFVWNVWIQZHVUNQZXFFUCVWRVWSFVWRFUMFHVUNVUQ
-        XGXHVURVWPVWRVWQVWSVURVWOVWIVWNUXMUYGVVKXKXIVUREVUNHVUTXIXJLXLVVJAVUEVV
-        EGVUJVWIXMZXNZXOZVVGAVVEVXBAVWAGDVWOXMZXNZXOZFUYGWFZVVEVXBAVVHVXEFUYGAV
-        VHVXEAVVHSZGBDVWOUXOVXGVVPSZUXMVVKUXNDUXMUXNRVXHFXPVCVXGVVPVHXQVWNUXORZ
-        VWNXRXSZDRVXGVWPVVKVXJQZWRZGDVRVWPGDXTVWNUXNDYDVXGVXISVXLGDVXIVXLVXGVVP
-        VXIVWPVXJVVKQZVXKVXIVWPVWNYAXSZUXMQZVXMVXIVXNUXNRVXOVWNUXNDYEVXNUXMVWNY
-        AYBYCYFVWNUXMVVKUXNDYOYGVXJVVKYHYIYJWAVWPGDVXJUUNUUAUUBWQWGVWCVWDVXFVXB
-        WRVWEVWDVXFFUYGVXDVQZXOVXBFUYGVXDTUUEVWDVXPVXAVWDVXPFUYGVXCVQZXNVXAFUYG
-        VXCUUCVWDVXQVWTVWDVXQGVUJFUYGVWOVQZXMVWTFGUYGTDVWOUUDVWDGVUJVXRVWIVWDVX
-        RFUYGUXMVQZFUYGVVKVQZXCVWIFUYGUXMVVKTUUFVWDVXSUYGVXTVVKFUYGTUUGFUYGVVKT
-        UUHUUIYKUUJYKUUKUULUUMUUOVAWOWSYLVWFVVMUYGVVKUYHVUJUYGUYHRVVMUCXPVCVVNX
-        QUUPVWLVUKQVWMVULQUDVWLVUKVWKUDUUQUDVUKWTVWHUEUFZVVKXCZQZGVUJXDZUEUYHXD
-        VWKVWHVUKRVWHVWLRVYDVWKUEUYGVWEVYAUYGQZVYCVWJGVUJVYEVYBVWIVWHVYAUYGVVKX
-        KXIUURUUSUEGVWHUYHVUJUVEVWKUDUUTUVAUVBVWLVUKHBULVAUVCYKWEUVDVUFUYJVUIQU
-        YFVUFUYBUYHUXKFVUFFUMFUYBWTFUYHWTZUYBTRZVUFUBWMZVCUYHTRZVUFUCYMZVCVUFUY
-        GUYBRUVFZUYBUYHYNUNQVUFUYGCUYBVVAUVGZUYBUYGUVHUVIVUFUXMUYBRZSZAVVHUXKVV
-        CRZAVUEVYMWDVUFUYBCUXMAVUBVUDUVJZYPZVXGVVFVVSGDVRVYONVXGVVSGDAVVHVVPVVS
-        OUVKWADEGJGDWTXAWCZWCVUFUXMUYHRZSAVVHVYOAVUEVYSWDVUFUYHCUXMVUFUYGCVVGUV
-        LYPVYRWCYQWEVUFUYLVUMQUYFVUFUYLUYDVUKUKZHBUGZVUMUYKVYTQUYLWUAQUYKUYDFUY
-        HUXOUJZUKVYTFUYBUYHUXOUVMWUBVUKUYDVWDWUBVUKQVWEFUYGUXOVUKTFUYHVUJVYFVUP
-        UVNZVURUXNUYHDVUJUXMUYGUVPVUSUVOZUVQVAUVRUWFUYKVYTHBULVAVUFUYDVUKHBVUFB
-        UMBUYDWTBVUKWTVUFVYGUXOTRZFUYBVRUYDTRVYHVUFWUEFUYBVYNUXNTRVVFWUEFYMVUFV
-        YMVVHVVFVYQVVIYLUXNDTJYRYSWAFUYBUXOTTUVSYSVUFVYIVVBVUKTRVYJVVJUYHVUJTJY
-        RYSVUFFUYBUXOVUKYNZUJFUYBUNUJUYDVUKYNUNVUFFUYBWUFUNVYNUXMUYGUVTZUXNUYHY
-        NUNQWUFUNQVYNVYMVYKWUGVUFVYMVHVUFVYKVYMVYLWEUXMUYGUYBUWAWCUXMUYGUWBUXNU
-        YHDVUJUWCUWGUWDFUYBUXOVUKWUCUWEFUYBUWHUWIVUFVWNUYDRZSAVWNUYORZHVVCRZAVU
-        EWUHWDVUFUYDUYOVWNVUFVUBUYDUYOVDVYPFUYBCUXOUWJYTYPAWUISZVXIWUJFCAWUIFAF
-        UMFBUYOFCUXOUWKUWLUWMWUKVVHSVXISZVWPWUJGDWULGUMGHVVCKGVVCWTUWQWULVVPSZV
-        WPSZHEVVCVWPVWQWUMLVMWUNAVVHVVPVVSAWUIVVHVXIVVPVWPUWNWUKVVHVXIVVPVWPUWO
-        WULVVPVWPUWROWPUWPVVHVXIVWPGDXDZWUKVVHVXIWUOGDCUXMVWNUWSUWTUXAUXGWUIVXI
-        FCXDAFVWNCUXOUXBUXCUXDZWCVUFVWNVUKRZSAWUIWUJAVUEWUQWDVUFVUKUYOVWNVUFVVE
-        VUKUYOVDVVGFCUXOUYGVUKFCWTFUYGWTWUCWUDUXEYTYPWUPWCYQUXFWEUXHWQPUXI $.
+        opeq1 chvarfv cmpt ccnv wfun vsnid c2nd cfv wreu xp2nd c1st xp1st elsnd
+        opelxpd eqop mpbirand eqcom bitrdi ad2antlr eqtrd eqtrid syldan vex cin
+        vsnex sselda esumsplit xpexg sylancr syl syl2an2 f1mptrn sbcfung csbcnv
+        reu6i csbmpt12 csbopg csbvarg opeq12d mpteq2dv cnveqd bitrd esumc nfab1
+        csbconstg funeqd rexbidv rexsn elxp2 abid 3bitr4ri eqri oveq12d eldifbd
+        eqtrdi wn disjsn sylibr simprl anassrs snssd nfxp sneq xpeq12d iunxsngf
+        iunxun uneq2i eqtri iunexg nelne2 disjsn2 xpdisj1 3syl iuneq2dv iunin1f
+        wne iun0 3eqtr3g iunss1 nfiu1 nfcri nfan simp-5l simp-4r simplr eqeltrd
+        nfel1 elsnxp biimpa r19.29af2 eliun bilani r19.29af ssiun2sf findcard2d
+        adantll 3eqtr4d ) AUAUFZDEGUGZFUGZFUXHFUFZUHZDUIZUJZHBUGZQUNUXIFUGZFUNU
+        XMUJZHBUGZQZUBUFZUXIFUGZFUXTUXMUJZHBUGZQZUXTUCUFZUHZUKZUXIFUGZFUYGUXMUJ
+        ZHBUGZQZCUXIFUGZFCUXMUJZHBUGZQUAUBUCCUXHUNQZUXJUXPUXOUXRUXHUNUXIFULUYOU
+        XNUXQHBUYOBUMFUXHUNUXMUOUPUQUXHUXTQZUXJUYAUXOUYCUXHUXTUXIFULUYPUXNUYBHB
+        UYPBUMFUXHUXTUXMUOUPUQUXHUYGQZUXJUYHUXOUYJUXHUYGUXIFULUYQUXNUYIHBUYQBUM
+        FUXHUYGUXMUOUPUQUXHCQZUXJUYLUXOUYNUXHCUXIFULUYRUXNUYMHBUYRBUMFUXHCUXMUO
+        UPUQUXSAUNHBUGZURUXRUXPBHUSUXQUNQUXRUYSQFUXMUTUXQUNHBULVAFUXIUSVBVCAUXT
+        CVDZUYECUXTVEZRZSZSZUYDUYKVUDUYDSZUYAUYFUXIFUGZVFVGZUYCUYFFUYEDVQZUIZHB
+        UGZVFVGZUYHUYJVUEUYAUYCVUFVUJVFVUDUYDVHVUDVUFVUJQUYDVUDVUFVUHFUYEEVQZGU
+        GZVUJVUDUXIVUMFUYEVUAFVUHVULGFUYEDVIZFUYEEVIZVJUXKUYEQZUXIVUMQVUDVUPDVU
+        HEVULGFUYEDVKZFUYEEVKZVLVMAUYTVUBVNZVUDVUHJRZVULURVOVPVGZRZGVUHVRVUMVVA
+        RVUDUYECRZDJRZFCVRVUTVUDUYECUXTVUSVSZVUDVVDFCAUXKCRZVVDVUCNVTZWAFUYECDJ
+        WBWCZVUDVVBGVUHVUDGUFZVUHRZSZAVVCVVJVVBAVUCVVJWDVUDVVCVVJVVEWEVUDVVJVHZ
+        AVVCVVJSZVVBAVVFVVIDRZSZFUYEWFZEVVARZFUYEWFZVVMVVBAVVOVVQFUYEAVVOVVQOWQ
+        WGVVPVVFFUYEWFZVVNFUYEWFZSVVMVVFVVNFUYEWHVVSVVCVVTVVJFUYECWIZFUYEVVIDWJ
+        WKWLVVRVVBWRUCFUYEEVVATWMWNWOWSWPZWAVUHVULGJGVUHWTZXAWCXBVUDVUMUDUFZUYE
+        VVIXCZQZGVUHXDZUDXEZHBUGZVUJVUDBUDVUHVULVWEHGJVUIKVUDGUMVWCBUFZUXKVVIXC
+        ZQZHEQZXFVWJVWEQZHVULQZXFFUCVWNVWOFVWNFUMFHVULVUOXGXHVUPVWLVWNVWMVWOVUP
+        VWKVWEVWJUXKUYEVVIXKXIVUPEVULHVURXIXJLXLVVHAVUCVVCGVUHVWEXMZXNZXOZVVEAV
+        VCVWRAVVSGDVWKXMZXNZXOZFUYEWFZVVCVWRAVVFVXAFUYEAVVFVXAAVVFSZGBDVWKUXMVX
+        CVVNSZUXKVVIUXLDUXKUXLRVXDFXPVCVXCVVNVHYDVWJUXMRZVWJXQXRZDRVXCVWLVVIVXF
+        QZWRZGDVRVWLGDXSVWJUXLDXTVXCVXESVXHGDVXEVXHVXCVVNVXEVWLVXFVVIQZVXGVXEVW
+        LVWJYAXRZUXKQVXIVXEVXJUXKVWJUXLDYBYCVWJUXKVVIUXLDYEYFVXFVVIYGYHYIWAVWLG
+        DVXFUUEUUAUUBWQWGVWAVXBVWRWRUCUYETRZVXBFUYEVWTVQZXOVWRFUYEVWTTUUCVXKVXL
+        VWQVXKVXLFUYEVWSVQZXNVWQFUYEVWSUUDVXKVXMVWPVXKVXMGVUHFUYEVWKVQZXMVWPFGU
+        YETDVWKUUFVXKGVUHVXNVWEVXKVXNFUYEUXKVQZFUYEVVIVQZXCVWEFUYEUXKVVITUUGVXK
+        VXOUYEVXPVVIFUYETUUHFUYEVVITUUOUUIYJUUJYJUUKYKUUPUULWNWOWSYLVWBVVKUYEVV
+        IUYFVUHUYEUYFRVVKUCXPVCVVLYDUUMVWHVUIQVWIVUJQUDVWHVUIVWGUDUUNUDVUIWTVWD
+        UEUFZVVIXCZQZGVUHXDZUEUYFXDVWGVWDVUIRVWDVWHRVXTVWGUEUYEUCYMVXQUYEQZVXSV
+        WFGVUHVYAVXRVWEVWDVXQUYEVVIXKXIUUQUURUEGVWDUYFVUHUUSVWGUDUUTUVAUVBVWHVU
+        IHBULVAUVEYJWEUVCVUDUYHVUGQUYDVUDUXTUYFUXIFVUDFUMFUXTWTFUYFWTZUXTTRZVUD
+        UBYMZVCUYFTRZVUDUCYOZVCVUDUYEUXTRUVFZUXTUYFYNUNQVUDUYECUXTVUSUVDZUXTUYE
+        UVGUVHVUDUXKUXTRZSZAVVFUXIVVARZAVUCVYIWDVUDUXTCUXKAUYTVUBUVIZYPZVXCVVDV
+        VQGDVRVYKNVXCVVQGDAVVFVVNVVQOUVJWADEGJGDWTXAWCZWCVUDUXKUYFRZSAVVFVYKAVU
+        CVYOWDVUDUYFCUXKVUDUYECVVEUVKYPVYNWCYQWEVUDUYJVUKQUYDVUDUYJUYBVUIUKZHBU
+        GZVUKUYIVYPQUYJVYQQUYIUYBFUYFUXMUJZUKVYPFUXTUYFUXMUVPVYRVUIUYBVYRVUIQUC
+        FUYEUXMVUITFUYFVUHVYBVUNUVLZVUPUXLUYFDVUHUXKUYEUVMVUQUVNZUVOWNUVQUVRUYI
+        VYPHBULVAVUDUYBVUIHBVUDBUMBUYBWTBVUIWTVUDVYCUXMTRZFUXTVRUYBTRVYDVUDWUAF
+        UXTVYJUXLTRVVDWUAFYOVUDVYIVVFVVDVYMVVGYLUXLDTJYRYSWAFUXTUXMTTUVSYSVUDVY
+        EVUTVUITRVYFVVHUYFVUHTJYRYSVUDFUXTUXMVUIYNZUJFUXTUNUJUYBVUIYNUNVUDFUXTW
+        UBUNVYJUXKUYEUWFZUXLUYFYNUNQWUBUNQVYJVYIVYGWUCVUDVYIVHVUDVYGVYIVYHWEUXK
+        UYEUXTUVTWCUXKUYEUWAUXLUYFDVUHUWBUWCUWDFUXTUXMVUIVYSUWEFUXTUWGUWHVUDVWJ
+        UYBRZSAVWJUYMRZHVVARZAVUCWUDWDVUDUYBUYMVWJVUDUYTUYBUYMVDVYLFUXTCUXMUWIY
+        TYPAWUESZVXEWUFFCAWUEFAFUMFBUYMFCUXMUWJUWKUWLWUGVVFSVXESZVWLWUFGDWUHGUM
+        GHVVAKUWQWUHVVNSZVWLSZHEVVAVWLVWMWUILVMWUJAVVFVVNVVQAWUEVVFVXEVVNVWLUWM
+        WUGVVFVXEVVNVWLUWNWUHVVNVWLUWOOWPUWPVVFVXEVWLGDXDZWUGVVFVXEWUKGDCUXKVWJ
+        UWRUWSUXFUWTWUEVXEFCXDAFVWJCUXMUXAUXBUXCZWCVUDVWJVUIRZSAWUEWUFAVUCWUMWD
+        VUDVUIUYMVWJVUDVVCVUIUYMVDVVEFCUXMUYEVUIFCWTFUYEWTVYSVYTUXDYTYPWULWCYQY
+        KWEUXGWQPUXE $.
     $}
 
     $( Write a double extended sum as a sum over a two-dimensional region.
@@ -894622,6 +894633,198 @@ $)
       ( cdm wf1 wf ccnv wfun cc0 chash cfv cfzo co cword wcel wceq wrddm syl wa
       eqcomd wrdf feq2dd wb df-f1 a1i mpbir2and ) ACFZBCGZUIBCHZCIJZAKCLMNOZUIB
       CAUIUMACBPQZUIUMRDBCSTUBAUNUMBCHDBCUCTUDEUJUKULUAUEAUIBCUFUGUH $.
+  $}
+
+$(
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+  Longest simple paths
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+
+  We use the representation of simple paths by words from ~ df-wspthsn .
+  By ~ wspthnle , the number of vertices bounds the length of a simple path.
+  For a finite nonempty vertex set, the set of attainable lengths is therefore
+  finite and contains zero.  We apply ~ fimaxre to this set and choose a path
+  of maximum length in ~ wspthmaxw .
+
+$)
+
+  $( The length of a simple path represented by a word is a nonnegative
+     integer.  (Contributed by Mingli Yuan, 11-Aug-2026.) $)
+  wspthnn0 $p |- ( W e. ( N WSPathsN G ) -> N e. NN0 ) $=
+    ( cwwspthsn co wcel cwwlksn cn0 wspthsswwlkn sseli cfv cword chash c1 caddc
+    cvtx wceq wwlknbp1 simp1d syl ) CBADEZFCBAGEZFZBHFZUAUBCABIJUCUDCAPKLFCMKBN
+    OEQABCRST $.
+
+  $( If ` W ` represents a walk of length ` N ` and is the vertex sequence of a
+     simple path, the edge sequence ` F ` has length ` N ` .  (Contributed by
+     Mingli Yuan, 11-Aug-2026.) $)
+  wspthnlen $p |- ( ( W e. ( N WWalksN G ) /\
+                      F ( SPaths ` G ) W ) -> ( # ` F ) = N ) $=
+    ( cwwlksn co wcel cspths cfv wbr wa chash c1 cmin caddc cwlks wceq 3syl syl
+    simpr spthiswlk wlklenvm1 simpl cvtx cword wwlknbp1 simp3d oveq1d cc simp1d
+    cn0 nn0cn pncan1 3eqtrd ) DCBEFGZADBHIJZKZALIZDLIZMNFZCMOFZMNFZCUQUPADBPIJU
+    RUTQUOUPTDABUADABUBRUQUSVAMNUQUOUSVAQZUOUPUCZUOCUKGZDBUDIUEGZVCBCDUFZUGSUHU
+    QCUIGZVBCQUQUOVEVHVDUOVEVFVCVGUJCULRCUMSUN $.
+
+  ${
+    wspthnle.v $e |- V = ( Vtx ` G ) $.
+    $( Bound the length of a simple path by the number of vertices using the
+       edge sequence and ~ pthhashvtx .  (Contributed by Mingli Yuan,
+       11-Aug-2026.) $)
+    wspthnleb $p |- ( ( W e. ( N WWalksN G ) /\
+                        F ( SPaths ` G ) W ) -> N <_ ( # ` V ) ) $=
+      ( cwwlksn co wcel cspths cfv wbr wa chash wspthnlen cpths simpr spthispth
+      cle pthhashvtx 3syl eqbrtrrd ) ECBGHIZAEBJKLZMZANKZCDNKZSABCEOUEUDAEBPKLU
+      FUGSLUCUDQEABREABDFTUAUB $.
+
+    $d G f $.  $d N f $.  $d V f $.  $d W f $.
+    $( The length of a simple path represented by a word is at most the number
+       of vertices.  (Contributed by Mingli Yuan, 11-Aug-2026.) $)
+    wspthnle $p |- ( W e. ( N WSPathsN G ) -> N <_ ( # ` V ) ) $=
+      ( vf cwwspthsn co wcel cwwlksn cv cspths cfv wbr chash iswspthn wspthnleb
+      wex wa cle ex exlimdv imp sylbi ) DBAGHIDBAJHIZFKZDALMNZFRZSBCOMTNZFABDPU
+      EUHUIUEUGUIFUEUGUIUFABCDEQUAUBUCUD $.
+  $}
+
+  ${
+    $d A f $.  $d A w $.  $d G f $.  $d G w $.
+    wspth0.v $e |- V = ( Vtx ` G ) $.
+    $( The singleton word for any vertex represents a simple path of length
+       zero.  (Contributed by Mingli Yuan, 11-Aug-2026.)  (Revised by Mingli
+       Yuan, 17-Dec-2026.) $)
+    vtx0wspth $p |- ( A e. V -> <" A "> e. ( 0 WSPathsN G ) ) $=
+      ( vf vw wcel cc0 co cv cfv wbr chash c1 wceq cword a1i c0 cfzo syl cspths
+      cs1 cwwlksn wex cwwspthsn cvtx crab fveqeq2 eleqtrdi s1cld s1len wwlksn0s
+      id elrabd eleqtrrdi wf s1cl wrdf fzo01 oveq2i fz0sn 3eqtr4ri feq2d mpbird
+      cfz csn cvv wb 1vgrex 0spth 0ex breq1 spcev iswspthn sylanbrc ) ACGZAUBZH
+      BUCIZGEJZVQBUAKZLZEUDZVQHBUEIGVPVQFJZMKNOZFBUFKZPZUGVRVPWDVQMKZNOZFVQWFWC
+      VQNMUHVPAWEVPACWEVPUMDUIUJWHVPAUKZQUNFBULUOVPRVQVTLZWBVPWJHHVEIZCVQUPZVPW
+      LHWGSIZCVQUPZVPVQCPGWNACUQCVQURTVPWKWMCVQWKWMOVPHNSIHVFWMWKUSWGNHSWIUTVAV
+      BQVCVDVPBVGGWJWLVHBACDVIVQBCVGDVJTVDWAWJERVKVSRVQVTVLVMTEBHVQVNVO $.
+
+    $d G a $.  $d V a $.
+    $( A graph with a nonempty vertex set has a simple path of length zero.
+       (Contributed by Mingli Yuan, 11-Aug-2026.)  (Revised by Mingli Yuan,
+       17-Dec-2026.) $)
+    wspth0ne0 $p |- ( V =/= (/) -> ( 0 WSPathsN G ) =/= (/) ) $=
+      ( va c0 wne cv wcel wex cc0 cwwspthsn co cs1 vtx0wspth ne0d exlimiv sylbi
+      n0 ) BEFDGZBHZDIJAKLZEFZDBRTUBDTUASMSABCNOPQ $.
+  $}
+
+  ${
+    $d V n $.
+    wspthlen.l $e |- L = { n e. ( 0 ... ( # ` V ) ) |
+                           ( n WSPathsN G ) =/= (/) } $.
+    $( The set of simple path lengths up to a given bound is finite.
+       (Contributed by Mingli Yuan, 11-Aug-2026.) $)
+    wspthlenfi $p |- L e. Fin $=
+      ( cv cwwspthsn co c0 wne cc0 chash cfv cfz crab cfn wcel fzfi rabfi ax-mp
+      eqeltri ) CAFBGHIJZAKDLMZNHZOZPEUDPQUEPQKUCRUBAUDSTUA $.
+
+    $( The lengths in ` L ` are real numbers.  (Contributed by Mingli Yuan,
+       11-Aug-2026.) $)
+    wspthlenssre $p |- L C_ RR $=
+      ( cn0 cr cc0 chash cfv cfz co cv cwwspthsn c0 wne ssrab3 fz0ssnn0 nn0ssre
+      sstri ) CFGCHDIJZKLZFAMBNLOPAUBCEQUARTST $.
+
+    ${
+      $d G p $.  $d n p $.
+      $( Each length in ` L ` is attained by a simple path.  (Contributed by
+         Mingli Yuan, 11-Aug-2026.)  (Revised by Mingli Yuan, 17-Dec-2026.) $)
+      wspthlenwex $p |- ( n e. L -> E. p p e. ( n WSPathsN G ) ) $=
+        ( cv wcel cwwspthsn co c0 wne wex cc0 chash cfv cfz reqabi simprbi n0
+        sylib ) AGZCHZUBBIJZKLZEGUDHEMUCUBNDOPQJZHUEUEACUFFRSEUDTUA $.
+    $}
+
+    $d G n $.
+    wspthlen.v $e |- V = ( Vtx ` G ) $.
+    $( If the vertex set is finite and nonempty, then ` L ` contains zero and
+       hence is nonempty.  (Contributed by Mingli Yuan, 11-Aug-2026.)  (Revised
+       by Mingli Yuan, 17-Dec-2026.) $)
+    wspthlenne0 $p |- ( ( V e. Fin /\ V =/= (/) ) -> L =/= (/) ) $=
+      ( cfn wcel c0 wne wa cc0 cv cwwspthsn co chash cfv cfz crab wceq cn0 3syl
+      oveq1 neeq1d simpl hashcl 0elfz wspth0ne0 adantl elrabd eleqtrrdi ne0d )
+      DGHZDIJZKZCLUOLAMZBNOZIJZALDPQZROZSCUOURLBNOZIJZALUTUPLTUQVAIUPLBNUCUDUOU
+      MUSUAHLUTHUMUNUEDUFUSUGUBUNVBUMBDFUHUIUJEUKUL $.
+
+    ${
+      $d L m n $.
+      $( A nonempty finite vertex set ensures that ` L ` has a greatest
+         element.  (Contributed by Mingli Yuan, 11-Aug-2026.)  (Revised by
+         Mingli Yuan, 17-Dec-2026.) $)
+      wspthlenmax $p |- ( ( V e. Fin /\ V =/= (/) ) ->
+                    E. n e. L A. m e. L m <_ n ) $=
+        ( cr wss cfn wcel c0 wne wa cv cle wbr wral wrex wspthlenssre mp3an12i
+        wspthlenfi wspthlenne0 fimaxre ) DHIDJKEJKELMNDLMAOBOPQADRBDSBCDEFTBCDE
+        FUBBCDEFGUCBADUDUA $.
+    $}
+
+    ${
+      $d N n $.
+      $( If the vertex set is finite, then ` L ` contains the length of every
+         simple path, by ~ wspthnle .  (Contributed by Mingli Yuan,
+         11-Aug-2026.) $)
+      wspthlenel $p |- ( ( V e. Fin /\ W e. ( N WSPathsN G ) ) -> N e. L ) $=
+        ( cfn wcel cwwspthsn co wa cv c0 wne cc0 chash cn0 adantl cfv crab wceq
+        cfz oveq1 neeq1d cle wspthnn0 hashcl adantr wspthnle elfz2nn0 syl3anbrc
+        wbr simpr ne0d elrabd eleqtrrdi ) EIJZFDBKLZJZMZDANZBKLZOPZAQERUAZUDLZU
+        BCVBVEUTOPADVGVCDUCVDUTOVCDBKUEUFVBDSJZVFSJZDVFUGUNZDVGJVAVHUSBDFUHTUSV
+        IVAEUIUJVAVJUSBDEFHUKTDVFULUMVBUTFUSVAUOUPUQGUR $.
+    $}
+
+    ${
+      $d L k $.  $d M k $.  $d M n $.  $d N k $.
+      $( An upper bound for ` L ` bounds the length of any given simple path.
+         (Contributed by Mingli Yuan, 11-Aug-2026.) $)
+      wspthlenle $p |- ( ( V e. Fin /\ A. k e. L k <_ N /\
+                            W e. ( M WSPathsN G ) ) -> M <_ N ) $=
+        ( cfn wcel cv cle wbr wral cwwspthsn co w3a breq1 simp2 3adant2 rspcdva
+        wspthlenel ) GKLZAMZFNOZADPZHECQRLZSUGEFNOADEUFEFNTUEUHUIUAUEUIEDLUHBCD
+        EGHIJUDUBUC $.
+    $}
+
+    ${
+      $d L k m $.  $d L k w $.  $d N k m $.  $d N k w $.  $d V m $.  $d V w $.
+      $d m n $.
+      $( An upper bound for ` L ` bounds the lengths of all simple paths.
+         (Contributed by Mingli Yuan, 11-Aug-2026.) $)
+      wspthlenallle $p |- ( ( V e. Fin /\ A. k e. L k <_ N ) ->
+             A. m A. w ( w e. ( m WSPathsN G ) -> m <_ N ) ) $=
+        ( cfn wcel cv cle wbr wral wa cwwspthsn co wi wspthlenle alrimivv
+        3expia ) HKLZBMGNOBFPZQAMZCMZERSLZUGGNOZTCAUDUEUHUIBDEFUGGHUFIJUAUCUB
+        $.
+    $}
+
+    ${
+      $d L k m n $.  $d L k n w $.  $d V m $.  $d V w $.
+      $( There is an attainable length that bounds the lengths of all simple
+         paths.  (Contributed by Mingli Yuan, 11-Aug-2026.)  (Revised by Mingli
+         Yuan, 17-Dec-2026.) $)
+      wspthmax $p |- ( ( V e. Fin /\ V =/= (/) ) ->
+             E. n e. L A. m A. w ( w e. ( m WSPathsN G ) -> m <_ n ) ) $=
+        ( vk cfn wcel c0 wne wa cv cle wbr wral cwwspthsn wal co wi wspthlenmax
+        wspthlenallle ad2ant2rl reximddv ) FJKZFLMZNIOCOZPQIERZAOBOZDSUAKUKUIPQ
+        UBATBTZCEUGUJULUHUIEKAIBCDEUIFGHUDUEICDEFGHUCUF $.
+    $}
+  $}
+
+  ${
+    $d G k m n p $.  $d G k n p w $.  $d V k m n p $.  $d V k n p w $.
+    wspthmaxw.v $e |- V = ( Vtx ` G ) $.
+    $( A graph with a finite nonempty vertex set has a longest simple path.
+       Choose a word ` p ` attaining the maximum length from ~ wspthmax and use
+       ~ ssrexv to quantify the length over ` NN0 ` .  (Contributed by Mingli
+       Yuan, 11-Aug-2026.)  (Revised by Mingli Yuan, 18-Dec-2026.) $)
+    wspthmaxw $p |- ( ( V e. Fin /\ V =/= (/) ) ->
+           E. n e. NN0 E. p ( p e. ( n WSPathsN G ) /\
+             A. m A. w ( w e. ( m WSPathsN G ) -> m <_ n ) ) ) $=
+      ( vk cv cwwspthsn co c0 wne cc0 cn0 wcel wa wal wex wrex cfv cfz crab wss
+      chash cfn cle wbr wi ssrab2 fz0ssnn0 sstri weq neeq1d cbvrabv wspthlenwex
+      oveq1 ad2antrl simprr alrimiv 19.29r syl2anc wspthmax reximddv ssrexv
+      mpsyl ) HIZDJKZLMZHNEUEUAZUBKZUCZOUDEUFPELMQZFICIZDJKZPZAIBIZDJKPVQVNUGUH
+      UIARBRZQFSZCVLTVSCOTVLVKOVIHVKUJVJUKULVMVRVSCVLVMVNVLPZVRQQZVPFSZVRFRVSVT
+      WBVMVRCDVLEFVIVOLMHCVKHCUMVHVOLVGVNDJUQUNUOZUPURWAVRFVMVTVRUSUTVPVRFVAVBA
+      BCDVLEWCGVCVDVSCVLOVEVF $.
   $}
 
 $(
