@@ -94,10 +94,17 @@ make a github issue.)
 DONE:
 Date      Old         New         Notes
 19-Dec-26 sbfal       sbcfalw     align naming with sbcfal
-16-Dec-26 cosni       [same]      Moved from ZW's mathbox to main set.mm
-16-Dec-26 cosn        [same]      Moved from ZW's mathbox to main set.mm
-16-Dec-26 coxp        [same]      Moved from ZW's mathbox to main set.mm
+18-Dec-26 eqeltr      [same]      Moved from PM's mathbox to main set.mm
+16-Dec-26 cosni	      [same]      Moved from ZW's mathbox to main set.mm
+16-Dec-26 cosn	      [same]      Moved from ZW's mathbox to main set.mm
+16-Dec-26 coxp	      [same]      Moved from ZW's mathbox to main set.mm
 16-Dec-26 csbcnv      [same]      Commute to match similar theorems
+14-Dec-26 zrpmulgcd   [same]      Moved from AV's mathbox to main set.mm
+14-Dec-26 2neggcd     [same]      Moved from AV's mathbox to main set.mm
+14-Dec-26 rspssbasd   [same]      Moved from MC's mathbox to main set.mm
+14-Dec-26 prssbd      [same]      Moved from TA's mathbox to main set.mm
+14-Dec-26 prssad      [same]      Moved from TA's mathbox to main set.mm
+14-Dec-26 dmmcand     [same]      Moved from GS's mathbox to main set.mm
 13-Dec-26 acycgr1v    [same]      Moved from BTT's mathbox to main set.mm
 13-Dec-26 acycgrislfgr [same]     Moved from BTT's mathbox to main set.mm
 13-Dec-26 upgracycumgr [same]     Moved from BTT's mathbox to main set.mm
@@ -105,6 +112,12 @@ Date      Old         New         Notes
 13-Dec-26 upgracycusgr [same]     Moved from BTT's mathbox to main set.mm
 13-Dec-26 pthacycspth [same]      Moved from BTT's mathbox to main set.mm
 13-Dec-26 acycgrsubgr [same]      Moved from BTT's mathbox to main set.mm
+12-Dec-26 subgsubcld  [same]      Moved from TA's mathbox to main set.mm
+12-Dec-26 lsubrotld   [same]      Moved from SN's mathbox to main set.mm
+12-Dec-26 rsubrotld   [same]      Moved from SN's mathbox to main set.mm
+12-Dec-26 3qult1      [same]      Moved from AV's mathbox to main set.mm
+ 7-Dec-26 nnnodesc    nninfdescd  Moved from AV's mathbox to main set.mm
+ 7-Dec-26 2sbcrex     [same]      Moved from SO's mathbox to main set.mm
 29-Nov-26 hirstL-ax3  mend-3      Moved from JU's mathbox to main set.mm
 29-Nov-26 ax3h        mend-ax3    Moved from JU's mathbox to main set.mm
 23-Nov-26 ---         ---         Moved section "Polynomial quotient and
