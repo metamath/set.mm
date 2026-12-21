@@ -17790,8 +17790,8 @@ $)
        could apply the definiens for ` [ t / x ] ph ` twice, using different
        dummy variables ` y ` and ` z ` , and then invoke ~ bitr3i to establish
        their equivalence.  This would jeopardize the independence of axioms, as
-       demonstrated in an analoguous situation involving ~ df-ss to prove
-       ~ ax-8 (see ~ in-ax8 ).
+       demonstrated in an analogous situation involving ~ df-ss to prove ~ ax-8
+       (see ~ in-ax8 ).
 
        Use ~ dfsb unless, in special cases, the hypothesis can be proved using
        fewer axioms; see ~ dfsbt , ~ dfsbal and ~ dfsbv .  (Contributed by NM,
