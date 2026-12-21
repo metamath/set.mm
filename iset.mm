@@ -186266,6 +186266,14 @@ $)
       ( cfn wcel crg wa cmps co cbs cress eqid mplval2g csubrg simpl mplsubrgfi
       cfv simpr subrgring syl eqeltrd ) CEFZBGFZHZACBIJZAKRZLJZGABUFUGCEGDUFMZU
       GMZNUEUGUFORFUHGFUEABUFUGCUIDUJUCUDPUCUDSQUGUFUHUHMTUAUB $.
+
+    $( The polynomial ring is a commutative ring.  (Contributed by Mario
+       Carneiro, 9-Jan-2015.) $)
+    mplcrngfi $p |- ( ( I e. Fin /\ R e. CRing ) -> P e. CRing ) $=
+      ( cfn wcel ccrg wa cmps co cbs cfv cress eqid mplval2g csubrg simpl simpr
+      psrcrngfi crg crngring adantl mplsubrgfi subrgcrng syl2anc eqeltrd ) CEFZ
+      BGFZHZACBIJZAKLZMJZGABUJUKCEGDUJNZUKNZOUIUJGFUKUJPLFULGFUIBUJCUMUGUHQZUGU
+      HRSUIABUJUKCUMDUNUOUHBTFUGBUAUBUCUKUJULULNUDUEUF $.
   $}
 
   ${
