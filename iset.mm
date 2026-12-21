@@ -185264,6 +185264,22 @@ $)
   $}
 
   ${
+    $d I h x y $.  $d S h x y $.  $d ph h x y $.
+    psrcnrg.s $e |- S = ( I mPwSer R ) $.
+    psrcnrgfi.i $e |- ( ph -> I e. Fin ) $.
+    psrcnrg.r $e |- ( ph -> R e. CRing ) $.
+    $( The ring of power series is a commutative ring.  (Contributed by Mario
+       Carneiro, 10-Jan-2015.) $)
+    psrcrngfi $p |- ( ph -> S e. CRing ) $=
+      ( vx vy vh wcel cfv ccrg cbs wceq eqid a1i cv cfn 3ad2ant1 cmgp crngringd
+      crg ccmn psrringfi cmulr mgpbas cplusg mgpplusg cmnd ringmgp syl w3a ccnv
+      cn cima cn0 cmap co crab simp2 simp3 psrcomfi iscmnd iscrng sylanbrc ) AC
+      UCKZCUALZUDKCMKABCDEFABGUBUEZAHICNLZCUFLZVHVJVHNLOAVJCVHVHPZVJPZUGQVKVHUH
+      LOACVKVHVLVKPZUIQAVGVHUJKVICVHVLUKULAHRZVJKZIRZVJKZUMVJJRUNUOUPSKJUQDURUS
+      UTZBCVKJDVOVQEAVPDSKVRFTAVPBMKVRGTVSPVNVMAVPVRVAAVPVRVBVCVDCVHVLVEVF $.
+  $}
+
+  ${
     $d k x B $.  $d k x H $.  $d k x ph $.  $d k x R $.  $d k x S $.  $d x T $.
     $d f k x y I $.  $d k x X $.  $d k x Y $.
     resspsr.s $e |- S = ( I mPwSer R ) $.
