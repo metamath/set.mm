@@ -15020,28 +15020,9 @@ intuitionistic and it is lightly used in set.mm</TD>
 </tr>
 
 <tr>
-  <td>mplsca</td>
-  <td><i>none</i></td>
-  <td>since we have ~ ressscag it would appear we just
-  need psrsca</td>
-</tr>
-
-<tr>
-  <td>mplvsca2</td>
-  <td><i>none</i></td>
-  <td>the set.mm theorem would seem to only need small changes</td>
-</tr>
-
-<tr>
-  <td>mplvsca</td>
-  <td><i>none</i></td>
-  <td>the set.mm proof uses mplvsca2 and psrvsca</td>
-</tr>
-
-<tr>
   <td>mplvscaval</td>
   <td><i>none</i></td>
-  <td>the set.mm proof uses mplvsca</td>
+  <td>presumably provable, perhaps with small changes</td>
 </tr>
 
 <tr>
@@ -15051,9 +15032,15 @@ intuitionistic and it is lightly used in set.mm</TD>
 </tr>
 
 <tr>
-  <td>mpllmod , mpllmodd</td>
-  <td><i>none</i></td>
-  <td>may be possible now that we have ~ psrlmod and ~ mpllssfi</td>
+  <td>mpllmod</td>
+  <td>~ mpllmodfi</td>
+  <td>requires a finite index set</td>
+</tr>
+
+<tr>
+  <td>mpllmodd</td>
+  <td>~ mpllmodfid</td>
+  <td>requires a finite index set</td>
 </tr>
 
 <tr>
@@ -15067,7 +15054,7 @@ intuitionistic and it is lightly used in set.mm</TD>
   <td>mpllvec</td>
   <td><i>none</i></td>
   <td>would appear to be feasible given development of
-  vector spaces, mplsca , and mpllmod</td>
+  vector spaces (we do have ~ mpllmodfi )</td>
 </tr>
 
 <tr>
@@ -15152,6 +15139,12 @@ intuitionistic and it is lightly used in set.mm</TD>
 </tr>
 
 <tr>
+  <td>mplcoe1</td>
+  <td>~ mplcoe1fi</td>
+  <td>for a finite index set</td>
+</tr>
+
+<tr>
   <td>evlslem4</td>
   <td><i>none</i></td>
   <td>this would appear to be doable only if the ring has
@@ -15198,7 +15191,7 @@ intuitionistic and it is lightly used in set.mm</TD>
 <tr>
   <td>evlslem1</td>
   <td><i>none</i></td>
-  <td>the set.mm proof uses mplascl , evlslem3 , mplassa , mplsca ,
+  <td>the set.mm proof uses mplascl , evlslem3 , mplassa ,
   evlslem6 , evlslem2 , and gsumpt</td>
 </tr>
 
