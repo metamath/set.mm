@@ -186720,13 +186720,13 @@ $)
       $d I i w x y z $.  $d P k $.  $d R y $.  $d V k w x z $.  $d V w x y z $.
       $d Y i w x y z $.  $d Y k w x z $.  $d i ph u v x z $.  $d k ph w x z $.
       $d ph w x y z $.
-      mplcoe5fi.r $e |- ( ph -> R e. CRing ) $.
-      mplcoe5fi.y $e |- ( ph -> Y e. ( NN0 ^m I ) ) $.
+      mplcoe2.r $e |- ( ph -> R e. CRing ) $.
+      mplcoe2fi.y $e |- ( ph -> Y e. ( NN0 ^m I ) ) $.
       $( Decompose a monomial into a finite product of powers of variables.  We
          assume that ` R ` is a commutative ring.  At least currently
          commutativity is required because ` gsum ` only operates on a
          commutative monoid.  (Contributed by AV, 7-Oct-2019.) $)
-      mplcoe5fi $p |- ( ph
+      mplcoe2fi $p |- ( ph
           -> ( y e. ( NN0 ^m I ) |-> if ( y = Y , .1. , .0. ) )
           = ( G gsum ( k e. I |-> ( ( Y ` k ) .^ ( V ` k ) ) ) ) ) $=
         ( vi vw vx vz vu vv cn0 cmap co cv wceq cif cmpt wcel cfv cc0 wf elmapi
