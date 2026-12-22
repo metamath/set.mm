@@ -30535,8 +30535,8 @@ $)
     rexlimddv2f2.2 $e |- ( ph -> E. x e. A ps ) $.
     $( Restricted existential elimination rule of natural deduction.  See
        ~ rexlimddv2 for a variant when ` x ` is disjoint from ` ph ` and
-       ` ch `.  (Contributed by Thierry Arnoux, 17-Dec-2017.)  (Proof shortened
-       by OpenAI, 25-Mar-2020.) $)
+       ` ch ` .  (Contributed by Thierry Arnoux, 17-Dec-2017.)  (Proof
+       shortened by OpenAI, 25-Mar-2020.) $)
     rexlimddv2f2 $p |- ( ph -> ch ) $=
       ( wrex cv wcel exp31 rexlimd mpd ) ABDEJCIABCDEFGADKELBCHMNO $.
   $}
