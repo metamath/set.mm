@@ -133189,28 +133189,6 @@ $)
   $}
 
   ${
-    lsubrotld.a $e |- ( ph -> A e. CC ) $.
-    lsubrotld.b $e |- ( ph -> B e. CC ) $.
-    lsubrotld.1 $e |- ( ph -> ( A - B ) = C ) $.
-    $( Rotate the variables left in an equation with subtraction on the left,
-       converting it into an addition.  (Contributed by SN, 21-Aug-2024.)
-       Proof shortened by TA, 18-Dec-2026) $)
-    lsubrotld $p |- ( ph -> ( B + C ) = A ) $=
-      ( cmin co wceq caddc cc subcld eqeltrrd subaddd mpbid ) ABCHIZDJCDKIBJGAB
-      CDEFAQDLGABCEFMNOP $.
-  $}
-
-  ${
-    rsubrotld.b $e |- ( ph -> B e. CC ) $.
-    rsubrotld.c $e |- ( ph -> C e. CC ) $.
-    rsubrotld.1 $e |- ( ph -> A = ( B - C ) ) $.
-    $( Rotate the variables left in an equation with subtraction on the right,
-       converting it into an addition.  (Contributed by SN, 4-Jul-2025.) $)
-    rsubrotld $p |- ( ph -> B = ( C + A ) ) $=
-      ( caddc co cmin eqcomd lsubrotld ) ADBHICACDBEFABCDJIGKLK $.
-  $}
-
-  ${
     subeqxfrd.a $e |- ( ph -> A e. CC ) $.
     subeqxfrd.b $e |- ( ph -> B e. CC ) $.
     subeqxfrd.c $e |- ( ph -> C e. CC ) $.
@@ -133242,7 +133220,7 @@ $)
        converting it into a subtraction.  Version of ~ mvlladdd with a commuted
        consequent, and of ~ mvrladdd with a commuted hypothesis.  (Contributed
        by SN, 21-Aug-2024.) $)
-    mvlladdcd $p |- ( ph -> ( C - A ) = B ) $=
+    raddrotrd $p |- ( ph -> ( C - A ) = B ) $=
       ( cmin co mvlladdd eqcomd ) ACDBHIABCDEFGJK $.
   $}
 
@@ -133262,6 +133240,18 @@ $)
   $}
 
   ${
+    lsubrotld.a $e |- ( ph -> A e. CC ) $.
+    lsubrotld.b $e |- ( ph -> B e. CC ) $.
+    lsubrotld.1 $e |- ( ph -> ( A - B ) = C ) $.
+    $( Rotate the variables left in an equation with subtraction on the left,
+       converting it into an addition.  (Contributed by SN, 21-Aug-2024.)
+       Proof shortened by TA, 18-Dec-2026) $)
+    lsubrotld $p |- ( ph -> ( B + C ) = A ) $=
+      ( cmin co wceq caddc cc subcld eqeltrrd subaddd mpbid ) ABCHIZDJCDKIBJGAB
+      CDEFAQDLGABCEFMNOP $.
+  $}
+
+  ${
     mvrrsubd.a $e |- ( ph -> B e. CC ) $.
     mvrrsubd.b $e |- ( ph -> C e. CC ) $.
     mvrrsubd.1 $e |- ( ph -> A = ( B - C ) ) $.
@@ -133270,6 +133260,11 @@ $)
     mvrrsubd $p |- ( ph -> ( A + C ) = B ) $=
       ( caddc co cmin cc subcld eqeltrd addcld pncand eqtrd subcan2d ) ABDHIZCD
       ABDABCDJIZKGACDEFLMZFNEFARDJIBSABDTFOGPQ $.
+
+    $( Rotate the variables left in an equation with subtraction on the right,
+       converting it into an addition.  (Contributed by SN, 4-Jul-2025.) $)
+    rsubrotld $p |- ( ph -> B = ( C + A ) ) $=
+      ( caddc co cmin eqcomd lsubrotld ) ADBHICACDBEFABCDJIGKLK $.
   $}
 
   ${
@@ -410340,7 +410335,7 @@ $)
       lesub nnz peano2rem 3bitr4d anbi2d 2nn nnmulcl 2timesd ltm1d ltdiv1 ltled
       mvrladdd div32d peano2re flltp1 elfzle1 ltletrd ltdivmul zlem1lt ledivmul
       eqbrtrrid lemuldiv div23d letrd flge subled letr pm4.71rd bitr4d pm5.32da
-      breqtrdi lemuldiv2 posdifd sylanbrc oveq12i mvlladdcd mpbir2and biantrurd
+      breqtrdi lemuldiv2 posdifd sylanbrc oveq12i raddrotrd mpbir2and biantrurd
       bitrid elnnz ltsub23d bitr3d anbi12d op1std eqeq1d biancomi opelxp bianbi
       vex velsn 3bitr4g eqrelrdv cen xpsnen2g hasheni ltmul2 ltdivmul2 eqbrtrrd
       zltlem1d breqtrrd eluz2 syl3anbrc uznn0sub hashfz1 fsumsub eqtr3d pncan3d
@@ -421233,7 +421228,7 @@ $)
     fltaccoprm $p |- ( ph -> ( A gcd C ) = 1 ) $=
       ( vi cdvds wbr wa cn co wcel cz nnzd cv c1 wceq wi wral cgcd wb coprmgcdb
       syl2anc mpbird simprl cexp simpr adantr dvdsexpim syl3anc anim12d ancomsd
-      cmin cn0 imp nnexpcld ad2antrr dvds2sub mpd nncnd expcld mvlladdcd simplr
+      cmin cn0 imp nnexpcld ad2antrr dvds2sub mpd nncnd expcld raddrotrd simplr
       breqtrd flt0 dvdsexpnn jca ex imim1d ralimdva mpbid ) ALUAZBMNZVRDMNZOZVR
       UBUCZUDZLPUEZBDUFQUBUCZAVSVRCMNZOZWBUDZLPUEZWDAWIBCUFQUBUCZKABPRZCPRZWIWJ
       UGFGBCLUHUIUJAWHWCLPAVRPRZOZWAWGWBWNWAWGWNWAOZVSWFWNVSVTUKWOWFVREULQZCEUL
@@ -553812,7 +553807,7 @@ $)
       c8 wne clt wa simpr oveq1d cn 3nn 0expd eqtrd oveq2d 2nn cc nn0cnd negcld
       cn0 3nn0 mul01d 3eqtrd oveq12d 0cnd 1cnd addlidd ax-1ne0 eqnetrd ad4ant14
       addcld cz 3z 1exp sq1 mulridd addcomd negsubd 1p1e2 addsubassd negsubdi2d
-      mp1i 2cnd 2p1e3 mvlladdcd negeqd eqtr3d 3eqtr3d neg1ne0 cdc adantl eqtrdi
+      mp1i 2cnd 2p1e3 raddrotrd negeqd eqtr3d 3eqtr3d neg1ne0 cdc adantl eqtrdi
       oveq1 cu2 c4 zred resqcld recnd mulneg1d sq2 4cn mulcomd 4t3e12 1nn0 2nn0
       deccl eqid decsuc eqtr2di mvrladdd 3eqtr2d 8nn0 8p3e11 0red neg0 eqbrtrdi
       nn0red 3pos ltnegcon1d lt0ne0d ctp w3o ad2antrr cfzo 0zd df-neg eqbrtrrid
@@ -553884,7 +553879,7 @@ $)
       cneg 0p1e1 eqtr3di oveq12d 3eqtrd ax-1ne0 eqnetrd cabs simplr zcnd adantr
       3cn nncnd nnne0d divcld eqeltrd ad3antrrr reccld 3nn0 expcld sqcld mulcld
       cfv 1cnd addcld adddird 3z exprecd expne0d recid2d 2z divrec2d 2cnd 2p1e3
-      mvlladdcd expsubd 3eqtr3d 3eqtr2d negeqd mulassd mulneg1d 3eqtr4d mullidd
+      raddrotrd expsubd 3eqtr3d 3eqtr2d negeqd mulassd mulneg1d 3eqtr4d mullidd
       cn0 joinlmuladdmuld addcomd addassd csgn simpllr simp-6r simp-5r eqnetrrd
       exp1d divne0bd mpbird recdivd divrecd zred receqid biimpar eqtr4d sgnval2
       div1d cr syl2anc nnzd ctp neg1z 0zd tpssd cxr rexrd syl zmulcld cdvds wbr
@@ -781446,7 +781441,7 @@ $)
       hash0 addlidd wbr ltm1d peano2zm syl fzn syl2anc mpbid eqtrd adantr eqcom
       zred bilani 3eqtrd fveq2d wn cneg cuz cle pncan3d eqcomd 1red cn hashnncl
       wne neqne mpbird nnred nnge1d leadd1dd breqtrrdi eqbrtrd hashcl nn0z 3syl
-      zaddcld eqeltrid hashfz oveq1i nn0cnd addsubassd negcld negsubd mvlladdcd
+      zaddcld eqeltrid hashfz oveq1i nn0cnd addsubassd negcld negsubd raddrotrd
       cn0 eluz mvrrsubd pm2.61dan isoeq4 biimpd eximdv exdistrv sylanbrc isocnv
       mpi ad2antrl simprr isotr ex 2eximdv mpd wi vex cnvex coex spcev exlimdvv
       isoeq1 a1i wwe ltwefz wemoiso mp1i df-eu ) ADELMZCNNBUGZUAZBOZUUMBUBZUUMB
@@ -871040,7 +871035,7 @@ $)
     2rp nnz zred 1red readdcld cneg cif nnnn0 nnexpcld anim2i 3adant2 m1modmmod
     2nn syl wne wi zcn xp1d2m1eqxm1d2 eqcomd adantr eleq1d peano2z 1cnd halfcld
     cc addcld npcand imbitrid sylbid wn wb mod0 syl2an cmul nnzd nnm1nn0 adantl
-    zexpcld zmulcld zcnd negcld negsubd mvlladdcd oveq2d 2cnd 2ne0 1zzd zsubcld
+    zexpcld zmulcld zcnd negcld negsubd raddrotrd oveq2d 2cnd 2ne0 1zzd zsubcld
     simpr ex jca expsub syl21anc expn1 3eqtr3d rpcnne0d syl3anc divrecd 3eqtr4d
     expcld div12 sylibd zeo2 necon2ad 3syld com23 neneqd iffalsed eqtrd neg1lt0
     3imp 2re 1lt2 expgt1 mp3an13 posdifd mpbid renegcld 0red mpan2d mpi eqbrtrd
@@ -872559,7 +872554,7 @@ $)
                     -> ( 1 - ( 1 / ( 1 - A ) ) ) = ( A / ( A - 1 ) ) ) $=
     ( cc wcel c1 wne wa cmin cdiv cmul 1cnd simpl subcld simpr subne0d divcan4d
     co necomd oveq1d cneg eqtrd eqcomd mulcld divsubdird mullidd adantr negsubd
-    negcl mvlladdcd divneg2d divnegd negsubdi2d oveq2d 3eqtr3d 3eqtr2d ) ABCZAD
+    negcl raddrotrd divneg2d divnegd negsubdi2d oveq2d 3eqtr3d 3eqtr2d ) ABCZAD
     EZFZDDDAGPZHPZGPDURIPZURHPZUSGPUTDGPZURHPZAADGPZHPZUQDVAUSGUQVADUQDURUQJZUQ
     DAVFUOUPKZLZUQDAVFVGUQADUOUPMQNZOUARUQUTDURUQDURVFVHUBVFVHVIUCUQVCASZURHPZV
     EUQVBVJURHUQVBURDGPVJUQUTURDGUQURVHUDRUQDVJURVFUOVJBCUPAUGUEUQDAVFVGUFUHTRU

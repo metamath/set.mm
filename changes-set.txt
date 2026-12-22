@@ -93,6 +93,7 @@ make a github issue.)
 
 DONE:
 Date      Old         New         Notes
+22-Dec-26 mvlladdcd   raddrotrd
 18-Dec-26 eqeltr      [same]      Moved from PM's mathbox to main set.mm
 16-Dec-26 cosni	      [same]      Moved from ZW's mathbox to main set.mm
 16-Dec-26 cosn	      [same]      Moved from ZW's mathbox to main set.mm
