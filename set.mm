@@ -894857,7 +894857,7 @@ $)
 
        Here ` N ` counts the edges of the path represented by ` W ` .  If
        ` N = 0 ` , the path consists of a single vertex.  The conclusion then
-       says that ` S ` is that vertex, so the edge in the hypothesis is a loop
+       says that ` S ` is that vertex, so the edge in the antecedent is a loop
        in ` G ` .  (Contributed by Mingli Yuan, 11-Aug-2026.)  (Revised by
        Mingli Yuan, 20-Dec-2026.)  (Revised by Mingli Yuan, 22-Dec-2026.) $)
     wspthmaxend $p |- ( ( ( G e. UPGraph /\
