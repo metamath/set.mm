@@ -20,3 +20,4 @@ metamath.exe
 *.mmp
 *.mmt
 *.mms
+__pycache__/

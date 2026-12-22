@@ -3,7 +3,10 @@ name: Release set.mm
 on:
   push:
     branches:
-      - jag/develop
+      - mmxed/release
+    # Contrib files are not part of the release.
+    paths-ignore:
+      - databases/setmm/contrib/**
 
 permissions:
   contents: write
@@ -28,23 +31,21 @@ jobs:
       - name: Compile Metamath
         run: gcc -O2 verifier/src/*.c -o "$RUNNER_TEMP/metamath" -lm
 
-      - name: Expand fragments and verify the standalone database
-        working-directory: databases
+      # join_set.py refuses anything but core fragments and mathboxes.
+      - name: Join fragments and verify the standalone database
         shell: bash
         run: |
+          python3 databases/scripts/join_set.py --check
           mkdir "$RUNNER_TEMP/release"
-          "$RUNNER_TEMP/metamath" 'read set-full.mm' \
-            "write source \"$RUNNER_TEMP/release/set.mm\" / keep_includes" exit \
-            | tee "$RUNNER_TEMP/build.log"
+          python3 databases/scripts/join_set.py "$RUNNER_TEMP/release/set.mm"
           cd "$RUNNER_TEMP/release"
-          test -s set.mm
-          "$RUNNER_TEMP/metamath" 'read set.mm' 'verify proof *' exit | tee verify.log
+          "$RUNNER_TEMP/metamath" 'read set.mm' 'verify proof *' exit | tee "$RUNNER_TEMP/verify.log"
 
           # Metamath can return zero even when it reports errors.
-          if grep -E '\?(Error|Warning)' "$RUNNER_TEMP/build.log" verify.log; then
+          if grep -E '\?(Error|Warning)' "$RUNNER_TEMP/verify.log"; then
             exit 1
           fi
-          grep -F 'All proofs in the database were verified' verify.log
+          grep -F 'All proofs in the database were verified' "$RUNNER_TEMP/verify.log"
 
       - name: Publish set.mm
         env:
@@ -53,4 +54,4 @@ jobs:
           version="$(git log -1 --format=%cs "$GITHUB_SHA").$GITHUB_RUN_NUMBER"
           gh release create "v$version" "$RUNNER_TEMP/release/set.mm" \
             --target "$GITHUB_SHA" --title "set.mm $version" \
-            --notes "Standalone set.mm assembled from databases/set-full.mm and verified with Metamath."
+            --notes "Standalone set.mm assembled from databases/setmm/set-full.mm and verified with Metamath."

@@ -971,26 +971,26 @@ $)
   $}
 
 
-$[ set-mbox-av-2reu.mm $]
+$[ mbox/set-mbox-av-2reu.mm $]
 
 
-$[ set-mbox-av-afv_aov.mm $]
+$[ mbox/set-mbox-av-afv_aov.mm $]
 
 
-$[ set-mbox-av-aux.mm $]
+$[ mbox/set-mbox-av-aux.mm $]
 
 
-$[ set-mbox-av-nt.mm $]
+$[ mbox/set-mbox-av-nt.mm $]
 
 
-$[ set-mbox-av-even-odd.mm $]
+$[ mbox/set-mbox-av-even-odd.mm $]
 
 
-$[ set-mbox-av-graph.mm $]
+$[ mbox/set-mbox-av-graph.mm $]
 
 
-$[ set-mbox-av-matrix.mm $]
+$[ mbox/set-mbox-av-matrix.mm $]
 
-$[ set-mbox-av-geo.mm $]
+$[ mbox/set-mbox-av-geo.mm $]
 
 $( (End of Alexander van der Vekens's mathbox.) $)

@@ -1,0 +1,53 @@
+name: Verify contrib
+
+# Contrib files are verified here, apart from the release, so that a broken
+# contrib file cannot block it.
+on:
+  push:
+    paths:
+      - databases/**
+      - .github/workflows/verify-contrib.yml
+  pull_request:
+    paths:
+      - databases/**
+      - .github/workflows/verify-contrib.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  METAMATH_EXE_REF: 580b4bd5ae6f2a0d746398b0033cddccba1b418b
+  METAMATH_KNIFE_REF: 3d7d754f8cf46e1a503bcc1e8ef7e5012788d264
+
+jobs:
+  contrib:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+
+      - name: Cache verifiers
+        id: cache
+        uses: actions/cache@v4
+        with:
+          path: ~/verifiers
+          key: ${{ runner.os }}-verifiers-${{ env.METAMATH_EXE_REF }}-${{ env.METAMATH_KNIFE_REF }}
+
+      - name: Build metamath and metamath-knife
+        if: steps.cache.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p ~/verifiers
+          git clone https://github.com/metamath/metamath-exe.git "$RUNNER_TEMP/exe"
+          git -C "$RUNNER_TEMP/exe" checkout "$METAMATH_EXE_REF"
+          gcc -O2 "$RUNNER_TEMP"/exe/src/*.c -o ~/verifiers/metamath -lm
+          git clone https://github.com/metamath/metamath-knife.git "$RUNNER_TEMP/knife"
+          git -C "$RUNNER_TEMP/knife" checkout "$METAMATH_KNIFE_REF"
+          cargo build --release --manifest-path "$RUNNER_TEMP/knife/Cargo.toml"
+          cp "$RUNNER_TEMP/knife/target/release/metamath-knife" ~/verifiers/
+
+      - run: echo "$HOME/verifiers" >> "$GITHUB_PATH"
+      - run: python3 databases/scripts/join_set.py --check
+      - run: python3 databases/scripts/verify_contrib.py
