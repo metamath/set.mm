@@ -894850,41 +894850,32 @@ $)
 
   ${
     $d G m w $.  $d N m w $.  $d S m w $.  $d W m w $.  $d m w $.
-    $( Specialize the upper bound ` N ` on simple path lengths to a path of
-       length ` ( N + 1 ) ` obtained by appending ` S ` to ` W ` .
-       (Contributed by Mingli Yuan, 11-Aug-2026.) $)
-    wspthmaxspc $p |- ( A. m A. w
-        ( w e. ( m WSPathsN G ) -> m <_ N ) ->
-      ( ( W ++ <" S "> ) e. ( ( N + 1 ) WSPathsN G ) ->
-        ( N + 1 ) <_ N ) ) $=
-      ( c1 caddc co cvv wcel cconcat cv cwwspthsn cle wbr wi wal ovex wceq cs1
-      wa simpr simpl oveq1d eleq12d breq1d imbi12d spc2gv mp2an ) EGHIZJKFBUAZL
-      IZJKAMZCMZDNIZKZUOEOPZQZARCRUMUKDNIZKZUKEOPZQZQEGHSFULLSUSVCCAUKUMJJUOUKT
-      ZUNUMTZUBZUQVAURVBVFUNUMUPUTVDVEUCVFUOUKDNVDVEUDZUEUFVFUOUKEOVGUGUHUIUJ
-      $.
-  $}
-
-  ${
-    $d G m w $.  $d N m w $.  $d S m w $.  $d W m w $.  $d m w $.
     $( In an undirected pseudograph, every vertex joined by an edge to the last
-       vertex of a longest simple path occurs on the path.  Otherwise
-       ~ wspthnext would extend the path beyond the bound in ~ wspthmaxspc .
-       This also holds for length zero.  (Contributed by Mingli Yuan,
-       11-Aug-2026.)  (Revised by Mingli Yuan, 20-Dec-2026.) $)
+       vertex of a longest simple path occurs on the path.  If ` S ` did not
+       occur in ` W ` , ~ wspthnext would give a simple path of length
+       ` ( N + 1 ) ` , contradicting the upper bound ` N ` .
+
+       Here ` N ` counts the edges of the path represented by ` W ` .  If
+       ` N = 0 ` , the path consists of a single vertex.  The conclusion then
+       says that ` S ` is that vertex, so the edge in the hypothesis is a loop
+       in ` G ` .  (Contributed by Mingli Yuan, 11-Aug-2026.)  (Revised by
+       Mingli Yuan, 20-Dec-2026.)  (Revised by Mingli Yuan, 22-Dec-2026.) $)
     wspthmaxend $p |- ( ( ( G e. UPGraph /\
           W e. ( N WSPathsN G ) /\
           A. m A. w ( w e. ( m WSPathsN G ) -> m <_ N ) ) /\
         ( S e. ( Vtx ` G ) /\
           { ( lastS ` W ) , S } e. ( Edg ` G ) ) ) ->
         S e. ran W ) $=
-      ( cupgr wcel cwwspthsn co cv cle wbr wi wal w3a cfv wa wn cr cvtx cpr crn
-      clsw cedg c1 caddc clt cn0 simpl2 wspthnn0 nn0re 3syl peano2re syl ltnled
-      ltp1d mpbid cs1 cconcat simpll3 simpll1 simpll2 simplrl simplrr simpr jca
-      wspthnext syl13anc wspthmaxspc sylc ex mt3d ) DGHZFEDIJHZAKCKZDIJHVPELMNA
-      OCOZPZBDUAQHZFUDQBUBDUEQHZRZRZBFUCHZEUFUGJZELMZWBEWDUHMWESWBEWBVOEUIHETHZ
-      VNVOVQWAUJDEFUKEULUMZUQWBEWDWGWBWFWDTHWGEUNUOUPURWBWCSZWEWBWHRZVQFBUSUTJW
-      DDIJHZWEVNVOVQWAWHVAWIVNVOVSVTWHRWJVNVOVQWAWHVBVNVOVQWAWHVCVRVSVTWHVDWIVT
-      WHVRVSVTWHVEWBWHVFVGBDEFVHVIABCDEFVJVKVLVM $.
+      ( wcel cwwspthsn co cv cle wbr wi wal cfv wa c1 caddc wn cvv w3a cvtx cpr
+      cupgr clsw cedg crn clt cn0 simpl2 wspthnn0 nn0re 3syl ltp1d peano2re syl
+      cr ltnled mpbid cs1 cconcat simpll3 simpll1 simpll2 simplrl simplrr simpr
+      jca wspthnext syl13anc ovex wceq simpl oveq1d eleq12d breq1d spc2gv mp2an
+      imbi12d sylc ex mt3d ) DUDGZFEDHIGZAJZCJZDHIZGZWFEKLZMZANCNZUAZBDUBOGZFUE
+      OBUCDUFOGZPZPZBFUGGZEQRIZEKLZWPEWRUHLWSSWPEWPWDEUIGEUQGZWCWDWKWOUJDEFUKEU
+      LUMZUNWPEWRXAWPWTWRUQGXAEUOUPURUSWPWQSZWSWPXBPZWKFBUTZVAIZWRDHIZGZWSWCWDW
+      KWOXBVBXCWCWDWMWNXBPXGWCWDWKWOXBVCWCWDWKWOXBVDWLWMWNXBVEXCWNXBWLWMWNXBVFW
+      PXBVGVHBDEFVIVJWRTGXETGWKXGWSMZMEQRVKFXDVAVKWJXHCAWRXETTWFWRVLZWEXEVLZPZW
+      HXGWIWSXKWEXEWGXFXIXJVGXKWFWRDHXIXJVMZVNVOXKWFWREKXLVPVSVQVRVTWAWB $.
   $}
 
 $(
