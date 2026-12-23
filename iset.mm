@@ -169805,6 +169805,34 @@ $)
   $}
 
   ${
+    $d .0. j k w $.  $d A j k $.  $d A x y $.  $d F j k w $.  $d G j w $.
+    $d S w $.  $d j ph w $.
+    gsumsubmcl.z $e |- .0. = ( 0g ` G ) $.
+    gsumsubmcl.g $e |- ( ph -> G e. CMnd ) $.
+    gsumsubmcl.a $e |- ( ph -> A e. V ) $.
+    gsumsubmcldc.d $e |- ( ph -> A. x e. A A. y e. A DECID x = y ) $.
+    gsumsubmcl.s $e |- ( ph -> S e. ( SubMnd ` G ) ) $.
+    gsumsubmcl.f $e |- ( ph -> F : A --> S ) $.
+    gsumsubmcl.w $e |- ( ph -> F finSupp .0. ) $.
+    $( Closure of a group sum in a submonoid.  (Contributed by Mario Carneiro,
+       10-Jan-2015.)  (Revised by Mario Carneiro, 24-Apr-2016.)  (Revised by
+       AV, 3-Jun-2019.) $)
+    gsumsubmcldc $p |- ( ph -> ( G gsum F ) e. S ) $=
+      ( vk wcel cfv adantr vw vj cv cfn cdm wss wceq cdif wral w3a co fsuppssal
+      cgsu wa cress cres cbs eqid csubmnd ccmn cmnsubm simpr1 wf simpr2 sseqtrd
+      c0g fdmd fssresd wb submbas syl feq3d gsumclfi submss fssd weq wdc simpr3
+      mpbid difeq1d raleqtrdv fveqeq2 cbvralv sylib gsumresfsupp eqtr3d 3eltr4d
+      gsumsubmfi exlimddv ) AUAUCZUDRZWJFUEZUFZQUCZFSIUGZQWLWJUHZUIZUJZGFUMUKZE
+      RUAAUAQFIPULAWRUNZGEUOUKZFWJUPZUMUKZXAUQSZWSEWTWJXDXBXAXAVFSZXDURXEURWTEG
+      XAAEGUSSRZWRNTZAGUTRWRKTZXAURZVAAWKWMWQVBZWTWJEXBVCZWJXDXBVCZWTDEWJFADEFV
+      CWROTZWTWJWLDAWKWMWQVDAWLDUGWRADEFOVGTZVEZVHZAXKXLVIWRAEXDXBWJAXFEXDUGZNE
+      XAGXIVJVKZVLTVSVMWTGXBUMUKWSXCWTCBDGUQSZUBFGHWJIXSURZJXHADHRWRLTWTDEXSFXM
+      AEXSUFZWRAXFYANXSEGXTVNVKTVOABCVPVQCDUIBDUIWRMTXJXOWTWOQDWJUHZUIUBUCZFSIU
+      GZUBYBUIWTWOQWPYBAWKWMWQVRWTWLDWJXNVTWAWOYDQUBYBWNYCIFWBWCWDWEWTWJEXBGXAX
+      JXGXHXPXIWHWFAXQWRXRTWGWI $.
+  $}
+
+  ${
     $d A j $.  $d j ph $.
     idjufi.a $e |- ( ph -> A e. Fin ) $.
     idjufi.c $e |- ( ( ph /\ j e. A ) -> C e. Fin ) $.
