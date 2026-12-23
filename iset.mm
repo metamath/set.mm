@@ -185350,6 +185350,20 @@ $)
       UCKZCUALZUDKCMKABCDEFABGUBUEZAHICNLZCUFLZVHVJVHNLOAVJCVHVHPZVJPZUGQVKVHUH
       LOACVKVHVLVKPZUIQAVGVHUJKVICVHVLUKULAHRZVJKZIRZVJKZUMVJJRUNUOUPSKJUQDURUS
       UTZBCVKJDVOVQEAVPDSKVRFTAVPBMKVRGTVSPVNVMAVPVRVAAVPVRVBVCVDCVHVLVEVF $.
+
+    ${
+      $d I f y $.  $d R f x y z $.  $d S z $.  $d ph x y z $.
+      $( The ring of power series is an associative algebra.  (Contributed by
+         Mario Carneiro, 29-Dec-2014.) $)
+      psrassafi $p |- ( ph -> S e. AssAlg ) $=
+        ( vy vz vx vf cbs cfv eqidd cfn ccrg cv wcel co eqid cvsca cmulr psrsca
+        crngringd psrlmod psrringfi w3a wa wceq ccnv cn cima cmap adantr simpr2
+        cn0 crab simpr3 simpr1 psrass23fi simpld simprd isassad ) AHIBLMZCUAMZC
+        UBMZBCLMZCJAVGNABCDOPEFGUCAVDNAVENAVFNABCDOEFABGUDZUEABCDEFVHUFAJQZVDRZ
+        HQZVGRZIQZVGRZUGZUHZVIVKVESVMVFSVIVKVMVFSVESZUIZVKVIVMVESVFSVQUIZVPVIVG
+        KQUJUKULORKUPDUMSUQZBCVEVFKDVDVKVMEADORVOFUNABPRVOGUNVTTVFTVGTAVJVLVNUO
+        AVJVLVNURVDTVETAVJVLVNUSUTZVAVPVRVSWAVBVC $.
+    $}
   $}
 
   ${
