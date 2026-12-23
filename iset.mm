@@ -186361,6 +186361,17 @@ $)
       psrcrngfi crg crngring adantl mplsubrgfi subrgcrng syl2anc eqeltrd ) CEFZ
       BGFZHZACBIJZAKLZMJZGABUJUKCEGDUJNZUKNZOUIUJGFUKUJPLFULGFUIBUJCUMUGUHQZUGU
       HRSUIABUJUKCUMDUNUOUHBTFUGBUAUBUCUKUJULULNUDUEUF $.
+
+    $( The polynomial ring is an associative algebra.  (Contributed by Mario
+       Carneiro, 9-Jan-2015.) $)
+    mplassafi $p |- ( ( I e. Fin /\ R e. CRing ) -> P e. AssAlg ) $=
+      ( cfn wcel ccrg wa casa cbs cfv cmps co csubrg clss eqid crg crngring syl
+      simpl adantl mplsubrgfi mpllssfi cress mplval2g eleq1d wb simpr psrassafi
+      cur wss subrg1cl subrgss issubassa syl3anc bitrd mpbir2and ) CEFZBGFZHZAI
+      FZAJKZCBLMZNKFZVBVCOKZFZUTABVCVBCVCPZDVBPZURUSTZUSBQFURBRUAZUBZUTABVCVBCV
+      GDVHVIVJUCUTVAVCVBUDMZIFZVDVFHZUTAVLIABVCVBCEGDVGVHUEUFUTVCIFVCUJKZVBFZVB
+      VCJKZUKZVMVNUGUTBVCCVGVIURUSUHUIUTVDVPVKVBVCVOVOPZULSUTVDVRVKVBVQVCVQPZUM
+      SVBVLVOVEVQVCVLPVEPVTVSUNUOUPUQ $.
   $}
 
   ${
