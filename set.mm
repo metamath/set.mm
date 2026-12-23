@@ -599007,7 +599007,8 @@ $)
 
   ${
     $d A u y $.  $d V u x $.  $d A v x y $.
-    $( Weaker version of ~ elpssmo with sethood antecedent.  (Contributed by
+    $( Weaker version of ~ elpssmo with sethood antecedent.  Unlike the latter,
+       this theorem does not depend on ~ ax-pr for its proof.  (Contributed by
        Adrian Ducourtial, 20-Dec-2026.) $)
     elpssmow $p |- ( A e. V -> ( E* x x e. A <-> E* y y C. A ) ) $=
       ( vu vv wcel cv wpss wa weq wi wal w3a c0 wceq wn ex com23 psseq1 wmo csn
