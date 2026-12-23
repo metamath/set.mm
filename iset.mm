@@ -185182,6 +185182,40 @@ $)
           TUUAUUDUUEVJUVBUVBUVIAUDUECEHUCIJLPONUVDUVRXSAUDUECEHUCIKLPONUVFUVRXS
           AUDUEBCEFGYIHUCJLIMRUVTQPSUAXPAUDUEBCEFGYIHUCKLIMRUVTQPTUAXPXKWQXT $.
       $}
+
+      ${
+        $d K x $.
+        psrass23l.k $e |- K = ( Base ` R ) $.
+        psrass23l.n $e |- .x. = ( .s ` S ) $.
+        psrass23l.a $e |- ( ph -> A e. K ) $.
+        $( Associative identity for the ring of power series.  Part of
+           ~ psrass23fi which does not require the scalar ring to be
+           commutative.  (Contributed by Mario Carneiro, 7-Jan-2015.)  (Revised
+           by AV, 14-Aug-2019.) $)
+        psrass23lfi $p |- ( ph -> ( ( A .x. X ) .X. Y )
+                                = ( A .x. ( X .X. Y ) ) ) $=
+          ( vk vx vy cv cle cofr wbr crab cfv cmin cof cmulr cmpt cgsu wcel cbs
+          co adantr eleqtrdi ad2antrr ssrab2 simpr sselid psrvscaval oveq1d crg
+          eqid psrelbas ffvelcdmd psrbagconcl adantll ringassd mpteq2dva oveq2d
+          c0g cfn psrbaglefifi syl2anc ringcld gsummulc2fi psrvscacl psrmulfval
+          wa eqtrd csn cxp psrmulclfi psrvsca cvv ccnv cn cima cmap fnmap nn0ex
+          cn0 wfn elexd fnovex mp3an12i rabexd ringcmnd eleqtrrdi gsumclfi wceq
+          fmpttd fconstmpt a1i offval2 3eqtr4d ) AUEDEUFUGUHUEUHZUIUJUKZUGDULZU
+          FUHZBLGVAZUMZXOXRUNUOVAZMUMZEUPUMZVAZUQZURVAZUQUEDBEUFXQXRLUMZYBYCVAZ
+          UQZURVAZYCVAZUQZXSMHVABLMHVAZGVAZAUEDYFYKAXODUSZWGZYFEUFXQBYHYCVAZUQZ
+          URVAYKYPYEYREURYPUFXQYDYQYPXRXQUSZWGZYDBYGYCVAZYBYCVAYQYTXTUUAYBYCYTC
+          DEFGYCILJEUTUMZBXRNUCUUBVKZSYCVKZQYPBUUBUSYSYPBKUUBABKUSYOUDVBZUBVCZV
+          BZALCUSYOYSTVDZYTXQDXRXPUGDVEZYPYSVFVGZVHVIYTUUBEYCBYGYBUUCUUDAEVJUSZ
+          YOYSPVDZUUGYTDUUBXRLYTCDEFIJUUBLNUUCQSUUHVLUUJVMZYTDUUBYAMYTCDEFIJUUB
+          MNUUCQSAMCUSYOYSUAVDVLYTXQDYAUUIYOYSYAXQUSAUGDXQIXOJXRQXQVKVNVOVGVMZV
+          PWHVQVRYPXQUUBEYCUFYHBEVSUMZUUCUUOVKZUUDAUUKYOPVBZYPYOJVTUSZXQVTUSAYO
+          VFAUURYOOVBUGDIXOJQWAWBZUUFYTUUBEYCYGYBUUCUUDUULUUMUUNWCZWDWHVQAUFUGC
+          DEFHYCIUEXSMJNSUUDRQACEFGLJKBNUCUBSPUDTWEUAWFAYNDBWIWJZYMYCUOVAYLACDE
+          FGYCIYMJKBNUCUBSUUDQUDACEFHJLMNSRPOTUAWKWLAUEDBYJYCUVAYMWMKKAIUHWNWOW
+          PVTUSIWTJWQVAZDWMQWQWMWMWJXAWTWMUSAJWMUSUVBWMUSWRWSAJVTOXBWTJWMWMWQXC
+          XDXEUUEYPXQKYIEUUOUBUUPYPEUUQXFUUSYPUFXQYHKYTYHUUBKUUTUBXGXJXHUVAUEDB
+          UQXIAUEDBXKXLAUFUGCDEFHYCIUELMJNSUUDRQTUAWFXMWHXN $.
+      $}
     $}
 
     $( The ring of power series is a ring.  (Contributed by Mario Carneiro,
