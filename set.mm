@@ -894761,6 +894761,166 @@ $)
 
 $(
 -.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+  Extending simple paths
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+
+  In an undirected pseudograph, a simple path can be extended by one edge to
+  any vertex adjacent to its last vertex that has not yet occurred on the path.
+  Thus every neighbor of the last vertex of a longest simple path is already on
+  the path.
+
+$)
+
+  $( The vertices of a simple path are distinct, so the converse of the vertex
+     word ` P ` is a function.  As in ~ upgrwlkdvspth , dv stands for distinct
+     vertices.  (Contributed by Mingli Yuan, 11-Aug-2026.) $)
+  spthdv $p |- ( F ( SPaths ` G ) P -> Fun `' P ) $=
+    ( cspths cfv wbr ctrls ccnv wfun isspth simprbi ) BACDEFBACGEFAHIABCJK $.
+
+  ${
+    $d G f $.  $d P f $.
+    $( In an undirected pseudograph, a walk given by a word of distinct
+       vertices admits a sequence of edge indices making it a simple path.
+       This is the word version of ~ upgrwlkdvspth .  (Contributed by Mingli
+       Yuan, 11-Aug-2026.)  (Revised by Mingli Yuan, 20-Dec-2026.) $)
+    upgrwwlkdvspth $p |- ( ( G e. UPGraph /\ P e. ( WWalks ` G ) /\
+                              Fun `' P ) ->
+                            E. f f ( SPaths ` G ) P ) $=
+      ( cupgr wcel cwwlks cfv ccnv wfun w3a cv cwlks wbr cspths wlkiswwlksupgr2
+      wex imp 3adant3 wa adantr simp1 simpr upgrwlkdvspth syl3anc ex eximdv mpd
+      simp3 ) CDEZACFGEZAHIZJZBKZACLGMZBPZUMACNGMZBPUIUJUOUKUIUJUOABCOQRULUNUPB
+      ULUNUPULUNSUIUNUKUPULUIUNUIUJUKUATULUNUBULUKUNUIUJUKUHTAUMCUCUDUEUFUG $.
+  $}
+
+  ${
+    $d G f $.  $d N f $.  $d W f $.
+    $( The vertices of a simple path of length ` N ` are distinct.  Apply
+       ~ spthdv to an edge sequence supplied by ~ wspthnp .  (Contributed by
+       Mingli Yuan, 11-Aug-2026.)  (Revised by Mingli Yuan, 20-Dec-2026.) $)
+    wspthndv $p |- ( W e. ( N WSPathsN G ) -> Fun `' W ) $=
+      ( vf cwwspthsn co wcel cv cspths cfv wbr wex ccnv wfun cn0 cvv wa cwwlksn
+      wspthnp simp3d spthdv exlimiv syl ) CBAEFGZDHZCAIJKZDLZCMNZUDBOGAPGQCBARF
+      GUGDABCSTUFUHDCUEAUAUBUC $.
+  $}
+
+  $( The vertex word of a simple path of length ` N ` is a word over the vertex
+     set of the graph.  (Contributed by Mingli Yuan, 11-Aug-2026.) $)
+  wspthnwrd $p |- ( W e. ( N WSPathsN G ) ->
+                         W e. Word ( Vtx ` G ) ) $=
+    ( cwwspthsn co wcel cwwlksn cfv cword wspthsswwlkn sseli cn0 chash c1 caddc
+    cvtx wceq wwlknbp1 simp2d syl ) CBADEZFCBAGEZFZCAPHIFZUAUBCABJKUCBLFUDCMHBN
+    OEQABCRST $.
+
+  $( The vertex word of a simple path of length ` N ` maps its domain
+     one-to-one into the vertex set.  Combine ~ wspthnwrd and ~ wspthndv using
+     ~ df-f1 .  (Contributed by Mingli Yuan, 11-Aug-2026.) $)
+  wspthnf1vtx $p |- ( W e. ( N WSPathsN G ) ->
+      W : dom W -1-1-> ( Vtx ` G ) ) $=
+    ( cwwspthsn co wcel cdm cvtx cfv wf1 wf ccnv wfun cc0 chash cfzo cword wceq
+    wspthnwrd syl wrddm eqcomd wrdf feq2dd wspthndv wa wb df-f1 a1i mpbir2and )
+    CBADEFZCGZAHIZCJZULUMCKZCLMZUKNCOIPEZULUMCUKCUMQFZUQULRABCSZURULUQUMCUAUBTU
+    KURUQUMCKUSUMCUCTUDABCUEUNUOUPUFUGUKULUMCUHUIUJ $.
+
+  $( Appending a vertex ` S ` outside the range of ` W ` preserves injectivity
+     of the vertex word.  No adjacency assumption is needed.  (Contributed by
+     Mingli Yuan, 11-Aug-2026.)  (Revised by Mingli Yuan, 20-Dec-2026.) $)
+  wspthnextf1 $p |- ( ( W e. ( N WSPathsN G ) /\
+                         S e. ( Vtx ` G ) /\ -. S e. ran W ) ->
+      ( W ++ <" S "> ) : dom ( W ++ <" S "> ) -1-1-> ( Vtx ` G ) ) $=
+    ( cwwspthsn co wcel cvtx cfv crn w3a cs1 3ad2ant1 3ad2ant2 cdm wf1 cin wceq
+    wn c0 cvv fvexd cword wspthnwrd s1cl wspthnf1vtx s1f1 csn s1rn ineq2d simp3
+    id disjsn sylibr eqtrd ccatf1 ) DCBEFGZABHIZGZADJZGSZKZDALZURUAVBBHUBUQUSDU
+    RUCZGVABCDUDMUSUQVCVDGVAAURUENUQUSDOURDPVABCDUFMUSUQVCOURVCPVAUSURAUSULUGNV
+    BUTVCJZQUTAUHZQZTVBVEVFUTUSUQVEVFRVAAURUINUJVBVAVGTRUQUSVAUKUTAUMUNUOUP $.
+
+  $( After appending a vertex outside the range of ` W ` , the converse of the
+     extended word is a function.  This expresses the distinctness of its
+     vertices.  (Contributed by Mingli Yuan, 11-Aug-2026.) $)
+  wspthnextdv $p |- ( ( W e. ( N WSPathsN G ) /\
+                          S e. ( Vtx ` G ) /\ -. S e. ran W ) ->
+                         Fun `' ( W ++ <" S "> ) ) $=
+    ( cwwspthsn wcel cvtx cfv crn w3a cs1 cconcat cdm wf1 ccnv wfun wspthnextf1
+    co wn wf df-f1 simprbi syl ) DCBERFABGHZFADIFSJDAKLRZMZUDUENZUEOPZABCDQUGUF
+    UDUETUHUFUDUEUAUBUC $.
+
+  $( Appending a vertex adjacent to the last vertex of a simple path of length
+     ` N ` gives a walk of length ` N + 1 ` .  The appended vertex may already
+     occur on the path.  (Contributed by Mingli Yuan, 11-Aug-2026.)  (Revised
+     by Mingli Yuan, 20-Dec-2026.) $)
+  wspthnextwwlk $p |- ( ( W e. ( N WSPathsN G ) /\
+                           S e. ( Vtx ` G ) /\
+                           { ( lastS ` W ) , S } e. ( Edg ` G ) ) ->
+      ( W ++ <" S "> ) e. ( ( N + 1 ) WWalksN G ) ) $=
+    ( cwwspthsn co wcel cwwlksn cvtx cfv clsw cpr cedg cs1 cconcat wspthsswwlkn
+    c1 caddc sseli eqid wwlksnext syl3an1 ) DCBEFZGDCBHFZGABIJZGDKJALBMJZGDANOF
+    CQRFBHFGUCUDDBCPSADUFBCUEUETUFTUAUB $.
+
+  $( Lemma for ~ wspthnext .  Adjacency gives a walk one edge longer by
+     ~ wspthnextwwlk .  The condition that ` S ` is new gives distinct vertices
+     by ~ wspthnextdv .  (Contributed by Mingli Yuan, 11-Aug-2026.)  (Revised
+     by Mingli Yuan, 20-Dec-2026.) $)
+  wspthnextlem $p |- ( ( W e. ( N WSPathsN G ) /\
+                         S e. ( Vtx ` G ) /\
+                         ( { ( lastS ` W ) , S } e. ( Edg ` G ) /\
+                           -. S e. ran W ) ) ->
+      ( ( W ++ <" S "> ) e. ( ( N + 1 ) WWalksN G ) /\
+        Fun `' ( W ++ <" S "> ) ) ) $=
+    ( cwwspthsn co wcel cvtx cfv clsw cpr crn wn wa w3a cs1 cconcat c1 syld3an3
+    cedg caddc cwwlksn ccnv wfun simp3 simpld wspthnextwwlk simprd wspthnextdv
+    jca ) DCBEFGZABHIGZDJIAKBTIGZADLGMZNZOZDAPQFZCRUAFBUBFGZUQUCUDZUKULUOUMURUP
+    UMUNUKULUOUEZUFABCDUGSUKULUOUNUSUPUMUNUTUHABCDUISUJ $.
+
+  ${
+    $d G f $.  $d S f $.  $d W f $.
+    $( In an undirected pseudograph, appending a vertex adjacent to the last
+       vertex of a simple path extends the path by one edge if the vertex does
+       not already occur on the path.  Use ~ upgrwwlkdvspth to obtain the edge
+       indices of the extended path.  (Contributed by Mingli Yuan,
+       11-Aug-2026.) $)
+    wspthnext $p |- ( ( G e. UPGraph /\
+        ( W e. ( N WSPathsN G ) /\ S e. ( Vtx ` G ) /\
+          ( { ( lastS ` W ) , S } e. ( Edg ` G ) /\ -. S e. ran W ) ) ) ->
+        ( W ++ <" S "> ) e. ( ( N + 1 ) WSPathsN G ) ) $=
+      ( vf cupgr wcel cwwspthsn co cvtx cfv clsw cpr cedg crn wn wa w3a cs1 syl
+      cconcat c1 caddc cwwlksn cv cspths wbr wex ccnv simpr wspthnextlem simpld
+      wfun cwwlks simpl wwlkswwlksn simprd 3jca upgrwwlkdvspth iswspthn sylibr
+      jca ) BFGZDCBHIGABJKGDLKAMBNKGADOGPQRZQZDASUAIZCUBUCIZBUDIGZEUEVFBUFKUGEU
+      HZQVFVGBHIGVEVHVIVEVHVFUIUMZVEVDVHVJQVCVDUJABCDUKTZULZVEVCVFBUNKGZVJRVIVE
+      VCVMVJVCVDUOVEVHVMVLBVGVFUPTVEVHVJVKUQURVFEBUSTVBEBVGVFUTVA $.
+  $}
+
+  ${
+    $d G m w $.  $d N m w $.  $d S m w $.  $d W m w $.  $d m w $.
+    $( In an undirected pseudograph, every vertex joined by an edge to the last
+       vertex of a longest simple path occurs on the path.  If ` S ` did not
+       occur in ` W ` , ~ wspthnext would give a simple path of length
+       ` ( N + 1 ) ` , contradicting the upper bound ` N ` .
+
+       Here ` N ` counts the edges of the path represented by ` W ` .  If
+       ` N = 0 ` , the path consists of a single vertex.  The conclusion then
+       says that ` S ` is that vertex, so the edge in the antecedent is a loop
+       in ` G ` .  (Contributed by Mingli Yuan, 11-Aug-2026.)  (Revised by
+       Mingli Yuan, 20-Dec-2026.)  (Revised by Mingli Yuan, 22-Dec-2026.) $)
+    wspthmaxend $p |- ( ( ( G e. UPGraph /\
+          W e. ( N WSPathsN G ) /\
+          A. m A. w ( w e. ( m WSPathsN G ) -> m <_ N ) ) /\
+        ( S e. ( Vtx ` G ) /\
+          { ( lastS ` W ) , S } e. ( Edg ` G ) ) ) ->
+        S e. ran W ) $=
+      ( wcel cwwspthsn co cv cle wbr wi wal cfv wa c1 caddc wn cvv w3a cvtx cpr
+      cupgr clsw cedg crn clt cn0 simpl2 wspthnn0 nn0re 3syl ltp1d peano2re syl
+      cr ltnled mpbid cs1 cconcat simpll3 simpll1 simpll2 simplrl simplrr simpr
+      jca wspthnext syl13anc ovex wceq simpl oveq1d eleq12d breq1d spc2gv mp2an
+      imbi12d sylc ex mt3d ) DUDGZFEDHIGZAJZCJZDHIZGZWFEKLZMZANCNZUAZBDUBOGZFUE
+      OBUCDUFOGZPZPZBFUGGZEQRIZEKLZWPEWRUHLWSSWPEWPWDEUIGEUQGZWCWDWKWOUJDEFUKEU
+      LUMZUNWPEWRXAWPWTWRUQGXAEUOUPURUSWPWQSZWSWPXBPZWKFBUTZVAIZWRDHIZGZWSWCWDW
+      KWOXBVBXCWCWDWMWNXBPXGWCWDWKWOXBVCWCWDWKWOXBVDWLWMWNXBVEXCWNXBWLWMWNXBVFW
+      PXBVGVHBDEFVIVJWRTGXETGWKXGWSMZMEQRVKFXDVAVKWJXHCAWRXETTWFWRVLZWEXEVLZPZW
+      HXGWIWSXKWEXEWGXFXIXJVGXKWFWRDHXIXJVMZVNVOXKWFWREKXLVPVSVQVRVTWAWB $.
+  $}
+
+$(
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
   Trees and spanning trees
 -.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
 
