@@ -66075,8 +66075,17 @@ $)
     ( wss ccnv wfun wi cnvss funss syl impcom ) BACZADZEZBDZEZKNLCMOFBAGNLHIJ
     $.
 
-  $( Obsolete version of ~ funcnvss as of 23-Dec-2026.  (Contributed by AV,
-     20-Nov-2020.)  (Proof modification is discouraged.)
+  $( A subset of an injective function is injective.  (Contributed by AV,
+     20-Nov-2020.)  (Revised by AV, 24-Dec-2026.) $)
+  f1ssf1 $p |- ( ( F : A -1-1-> B /\ G C_ F ) -> G : dom G -1-1-> B ) $=
+    ( wf1 wss wa cdm wf ccnv wfun f1fun funss mpan9 crn fdmrn rnss df-f1 adantr
+    frn sylbi sylan9ssr anim1ci ffrnb sylibr ex biimtrid simprbi funcnvss sylan
+    mpd sylanbrc ) ABCEZDCFZGZDHZBDIZDJKZUPBDEUODKZUQUMCKUNUSABCLDCMNUSUPDOZDIZ
+    UOUQDPUOVAUQUOVAGVAUTBFZGUQUOVBVAUNUMUTCOZBDCQUMABCIZCJKZGVCBFZABCRZVDVFVEA
+    BCTSUAUBUCUPBDUDUEUFUGUKUMVEUNURUMVDVEVGUHCDUIUJUPBDRUL $.
+
+  $( Obsolete version of ~ funcnvss and ~ f1ssf1 as of 24-Dec-2026.
+     (Contributed by AV, 20-Nov-2020.)  (Proof modification is discouraged.)
      (New usage is discouraged.) $)
   f1ssf1OLD $p |- ( ( Fun F /\ Fun `' F /\ G C_ F ) -> Fun `' G ) $=
     ( wfun ccnv wss wi cdm cres funssres funres11 cnveq funeqd imbitrrid eqcoms
