@@ -93,10 +93,11 @@ make a github issue.)
 
 DONE:
 Date      Old         New         Notes
+23-Dec-26 f1ssf1      funcnvss    Functionality antecedent removed
 18-Dec-26 eqeltr      [same]      Moved from PM's mathbox to main set.mm
-16-Dec-26 cosni	      [same]      Moved from ZW's mathbox to main set.mm
-16-Dec-26 cosn	      [same]      Moved from ZW's mathbox to main set.mm
-16-Dec-26 coxp	      [same]      Moved from ZW's mathbox to main set.mm
+16-Dec-26 cosni       [same]      Moved from ZW's mathbox to main set.mm
+16-Dec-26 cosn        [same]      Moved from ZW's mathbox to main set.mm
+16-Dec-26 coxp        [same]      Moved from ZW's mathbox to main set.mm
 16-Dec-26 csbcnv      [same]      Commute to match similar theorems
 14-Dec-26 zrpmulgcd   [same]      Moved from AV's mathbox to main set.mm
 14-Dec-26 2neggcd     [same]      Moved from AV's mathbox to main set.mm
