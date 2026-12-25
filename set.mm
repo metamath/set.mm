@@ -66068,9 +66068,26 @@ $)
     ccnv coeq1 sylan9req ) BDZABEZCFABGZHZTBPZEZCUCESABUCEZEZAIUAHZEUDUBSUEUGAB
     JKUDUFABUCLMAUANOTCUCQR $.
 
+  $( A subset of a single-rooted class is single-rooted.  (Contributed by AV,
+     20-Nov-2020.)  Remove requirement that ` A ` be a function.  (Revised by
+     Eric Schmidt, 23-Dec-2026.) $)
+  funcnvss $p |- ( ( Fun `' A /\ B C_ A ) -> Fun `' B ) $=
+    ( wss ccnv wfun wi cnvss funss syl impcom ) BACZADZEZBDZEZKNLCMOFBAGNLHIJ
+    $.
+
   $( A subset of an injective function is injective.  (Contributed by AV,
-     20-Nov-2020.) $)
-  f1ssf1 $p |- ( ( Fun F /\ Fun `' F /\ G C_ F ) -> Fun `' G ) $=
+     20-Nov-2020.)  (Revised by AV, 24-Dec-2026.) $)
+  f1ssf1 $p |- ( ( F : A -1-1-> B /\ G C_ F ) -> G : dom G -1-1-> B ) $=
+    ( wf1 wss wa cdm wf ccnv wfun f1fun funss mpan9 crn fdmrn rnss df-f1 adantr
+    frn sylbi sylan9ssr anim1ci ffrnb sylibr ex biimtrid simprbi funcnvss sylan
+    mpd sylanbrc ) ABCEZDCFZGZDHZBDIZDJKZUPBDEUODKZUQUMCKUNUSABCLDCMNUSUPDOZDIZ
+    UOUQDPUOVAUQUOVAGVAUTBFZGUQUOVBVAUNUMUTCOZBDCQUMABCIZCJKZGVCBFZABCRZVDVFVEA
+    BCTSUAUBUCUPBDUDUEUFUGUKUMVEUNURUMVDVEVGUHCDUIUJUPBDRUL $.
+
+  $( Obsolete version of ~ funcnvss and ~ f1ssf1 as of 24-Dec-2026.
+     (Contributed by AV, 20-Nov-2020.)  (Proof modification is discouraged.)
+     (New usage is discouraged.) $)
+  f1ssf1OLD $p |- ( ( Fun F /\ Fun `' F /\ G C_ F ) -> Fun `' G ) $=
     ( wfun ccnv wss wi cdm cres funssres funres11 cnveq funeqd imbitrrid eqcoms
     wa wceq syl ex com23 3imp ) ACZADCZBAEZBDZCZUAUCUBUEUAUCUBUEFZUAUCOABGZHZBP
     UFABIUFBUHUBUEBUHPZUHDZCUGAJUIUDUJBUHKLMNQRST $.
@@ -461440,17 +461457,16 @@ $)
       ( ve vx vy cusgr wcel cvtx cfv wss ciedg cpw wa eqid cv adantl adantr syl
       wfun cvv csubgr wbr cedg w3a wi subgrprop2 cdm chash c2 wceq crab wf ccnv
       wf1 wfn crn cuhgr usgruhgr subgruhgrfun sylan ancoms funfnd cumgr simplrl
-      wral usgrumgr simpr subumgredg2 syl3anc ralrimiva fnfvrnss sylanbrc simp2
-      syl2anc df-f usgrfs df-f1 ffun anim1i sylbi anim12ci df-3an sylibr f1ssf1
-      wb subgrv isusgrs mpbird ex anabsi8 ) BFGZABUAUBZAFGZWLAHIZBHIZJZAKIZBKIZ
-      JZAUCIZWNLZJZUDZWLWKMZWMUEWOWRAWTBWQWNWNNZWONZWQNZWRNZWTNUFXCXDWMXCXDMZWM
-      WQUGZCOUHIUIUJCXAUKZWQUNZXIXJXKWQULZWQUMSZXLXIWQXJUOZWQUPXKJZXMXDXOXCXDWQ
-      WKWLWQSZWKBUQGWLXQBURABUSUTVAVBPZXIXODOZWQIXKGZDXJVEXPXRXIXTDXJXIXSXJGZMW
-      LBVCGZYAXTXCWLWKYAVDXIYBYAXDYBXCWKYBWLBVFPPQXIYAVGACBWQWNXSXEXGVHVIVJDXJX
-      KWQVKVNXJXKWQVOVLXIWRSZWRUMSZWSUDZXNXIYCYDMZWSMYEXCWSXDYFWPWSXBVMWKYFWLWK
-      WRUGZEOUHIUIUJEWOLUKZWRUNZYFEWRBWOXFXHVPYIYGYHWRULZYDMYFYGYHWRVQYJYCYDYGY
-      HWRVRVSVTRPWAYCYDWSWBWCWRWQWDRXJXKWQVQVLXDWMXLWEZXCWLYKWKWLATGZBTGZMYKABW
-      FYLYKYMCTWQAWNXEXGWGQRQPWHWIRWJ $.
+      wral usgrumgr simpr subumgredg2 syl3anc ralrimiva fnfvrnss syl2anc usgrfs
+      sylanbrc df-f1 simprbi simp2 funcnvss syl2anr wb subgrv isusgrs mpbird ex
+      df-f anabsi8 ) BFGZABUAUBZAFGZWHAHIZBHIZJZAKIZBKIZJZAUCIZWJLZJZUDZWHWGMZW
+      IUEWKWNAWPBWMWJWJNZWKNZWMNZWNNZWPNUFWSWTWIWSWTMZWIWMUGZCOUHIUIUJCWQUKZWMU
+      NZXEXFXGWMULZWMUMSZXHXEWMXFUOZWMUPXGJZXIWTXKWSWTWMWGWHWMSZWGBUQGWHXMBURAB
+      USUTVAVBPZXEXKDOZWMIXGGZDXFVEXLXNXEXPDXFXEXOXFGZMWHBVCGZXQXPWSWHWGXQVDXEX
+      RXQWTXRWSWGXRWHBVFPPQXEXQVGACBWMWJXOXAXCVHVIVJDXFXGWMVKVLXFXGWMWEVNWTWNUM
+      SZWOXJWSWGXSWHWGWNUGZEOUHIUIUJEWKLUKZWNUNZXSEWNBWKXBXDVMYBXTYAWNULXSXTYAW
+      NVOVPRPWLWOWRVQWNWMVRVSXFXGWMVOVNWTWIXHVTZWSWHYCWGWHATGZBTGZMYCABWAYDYCYE
+      CTWMAWJXAXCWBQRQPWCWDRWF $.
   $}
 
   ${
