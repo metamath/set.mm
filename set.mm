@@ -599133,6 +599133,114 @@ $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
 $)
 
+
+$(
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+  Elements and proper subsets
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+$)
+
+  ${
+    $d A v w x y $.  $d A u v w y $.
+    $( Lemma for ~ elpssmo and ~ elpssmow .  (Contributed by Adrian Ducourtial,
+       20-Dec-2026.) $)
+    elpssmolem $p |- ( E* x x e. A -> E* y y C. A ) $=
+      ( vu vv vw cv wcel wmo weq wi wal wex c0 wceq cvv wa wn alrimiv eleq1w wb
+      wpss 0ex a1i pssss sseld cbvmovw equequ1 imbi12d equcomiv syl6com equequ2
+      dfmo spvv imbi2d albidv syl6 ibd com12 exlimiv sylbi elequ1 notbid imim2d
+      biimprcd alimdv syl9 impcomd exlimdv pssnel impel syl2an2 pm2.01 sylg eq0
+      alsyl sylibr ex eqeq2 spcedv ) AGCHZAIZBGZCUBZBDJZKZBLZDMWDBIWBWGWDWCNOZK
+      ZBLDPNNPHWBUCUDWBWIBWBWDWHWBWDQZEGZWCHZRZELWHWJWLWMKZWMEWDWLWKCHZKZELWBWO
+      WMKZELZWNELWDWPEWDWCCWKWCCUEUFSWBFGZCHZWSWCHZRZQZFMWRWDWBXCWRFWBXBWTWRWBW
+      TWOEFJZKZELZXBWRWBWOEIZWTXFKZWAWOAEAECTUGXGWOEDJZKZELZDMXHWOEDUMXKXHDWTXK
+      XFWTXKXFWTXKDFJZXKXFUAXKWTFDJZXLXJWTXMKEFXDWOWTXIXMEFCTEFDUHUIUNFDUJUKXLX
+      JXEEXLXIXDWODFEULUOUPUQURUSUTVAVAXBXEWQEXBXDWMWOXDWMXBXDWLXAEFBVBVCVEVDVF
+      VGVHVIFWCCVJVKWLWOWMEVPVLWLVMVNEWCVOVQVRSDGZNOZWFWIBXOWEWHWDXNNWCVSUOUPVT
+      WDBDUMVQ $.
+  $}
+
+  ${
+    $d A x y $.
+    $( A class has an element just in case it has a proper subset.
+       (Contributed by Adrian Ducourtial, 26-Oct-2026.) $)
+    elpssex $p |- ( E. x x e. A <-> E. y y C. A ) $=
+      ( cv wcel wex wpss wss wne 0ss a1i ne0i necomd df-pss sylanbrc 0ex psseq1
+      c0 syl exlimiv spcev wn wa pssnel exsimpl impbii ) ADZCEZAFZBDZCGZBFZUHUL
+      AUHRCGZULUHRCHZRCIUMUNUHCJKUHCRCUGLMRCNOUKUMBRPUJRCQUASTUKUIBUKUHUGUJEUBZ
+      UCAFUIAUJCUDUHUOAUESTUF $.
+  $}
+
+  ${
+    $d A v x y $.  $d A u x y $.
+    $( Uniqueness of elements is equivalent to uniqueness of proper subsets.
+       (Contributed by Adrian Ducourtial, 26-Oct-2026.) $)
+    elpssmo $p |- ( E* x x e. A <-> E* y y C. A ) $=
+      ( vu vv cv wcel wmo wpss wa weq wi wal w3a c0 wceq wn wss ssnelpss psseq1
+      elpssmolem csn vsnid simp1 velsn notbii snssi syl11 sylan2br com23 3imp21
+      n0ii ex noel 0ss ax-mp mpan2 vsnex anbi1d eqeq1 imbi12d albidv spcv sylbi
+      mo4 0ex anbi2d eqeq2 ancomsd com12 sylan syl2anc 3expia 3impia mt3i 3comr
+      syl equcomd 3expib alrimivv eleq1w sylibr impbii ) AFZCGZAHZBFZCIZBHZABCU
+      AWIWEDFZCGZJZADKZLZDMAMWFWIWNADWIWEWKWMWIWEWKNDAWEWKWIDAKZWEWKWINWOWDUBZO
+      PZWDWPAUCULWEWKWIWOQZWQLWLWRWIWQWEWKWRWIWQLZWEWKWRNWEWPCIZWSWEWKWRUDWKWEW
+      RWTWKWRWEWTWKWRWEWTLZWRWKWJWPGZQZXAXBWODWDUEUFWPCRWKXCJWTWEWPCWJSWDCUGUHU
+      IUMUJUKWEOCIZWTWSWEWDOGQZXDWDUNOCRWEXEJXDLCUOOCWDSUPUQWIXDWTJWQWIWTXDWQWI
+      WTEFZCIZJZWPXFPZLZEMZWTXDJZWQLZWIWHXGJZBEKZLZEMZBMXKWHXGBEWGXFCTVEXQXKBWP
+      AURWGWPPZXPXJEXRXNXHXOXIXRWHWTXGWGWPCTUSWGWPXFUTVAVBVCVDXJXMEOVFXFOPZXHXL
+      XIWQXSXGXDWTXFOCTVGXFOWPVHVAVCVQVIVJVKVLVMUJVNVOVPVRVSVTWEWKADADCWAVEWBWC
+      $.
+  $}
+
+  ${
+    $d A x y $.
+    $( A class has a unique element just in case it has a unique proper subset.
+       (Contributed by Adrian Ducourtial, 26-Oct-2026.) $)
+    elpsseu $p |- ( E! x x e. A <-> E! y y C. A ) $=
+      ( cv wcel wex wmo wa wpss weu elpssex elpssmo anbi12i df-eu 3bitr4i ) ADC
+      EZAFZPAGZHBDCIZBFZSBGZHPAJSBJQTRUAABCKABCLMPANSBNO $.
+  $}
+
+  ${
+    $d A u y $.  $d V u x $.  $d A v x y $.
+    $( Weaker version of ~ elpssmo with sethood antecedent.  Unlike the latter,
+       this theorem does not depend on ~ ax-pr for its proof.  (Contributed by
+       Adrian Ducourtial, 20-Dec-2026.) $)
+    elpssmow $p |- ( A e. V -> ( E* x x e. A <-> E* y y C. A ) ) $=
+      ( vu vv wcel cv wpss wa weq wi wal w3a c0 wceq wn ex com23 psseq1 wmo csn
+      elpssmolem vsnid n0ii simp1 velsn notbii wss ssnelpss snssi sylan2br noel
+      syl11 3imp21 0ss ax-mp mpan2 ancli mo4 ssexg ancoms sylan2 anbi1d imbi12d
+      cvv eqeq1 albidv spcgv syl biimtrid 0ex anbi2d eqeq2 spcv syl6 an4s an31s
+      imp syl2anc impd 3expia 3impia mt3i equcomd 3expib alrimivv eleq1w sylibr
+      3comr impbid2 ) CDGZAHZCGZAUAZBHZCIZBUAZABCUCWLWRWOWLWRJZWNEHZCGZJZAEKZLZ
+      EMAMWOWSXDAEWSWNXAXCWSWNXANEAWNXAWSEAKZWNXAWSNXEWMUBZOPZWMXFAUDUEWNXAWSXE
+      QZXGLXBXHWSXGWNXAXHWSXGLWNXAXHNZWLWRXGXIWNXFCIZWLWRXGLZLWNXAXHUFXAWNXHXJX
+      AXHWNXJXAXHWNXJLZXHXAWTXFGZQZXLXMXEEWMUGUHXFCUIZXAXNJXJWNXFCWTUJWMCUKZUNU
+      LRSUOWNXJJWLXKWLXJWNXKWNWLXJJWNOCIZJXKWNXQWNWMOGQZXQWMUMOCUIWNXRJXQLCUPOC
+      WMUJUQURUSWLWNXJXQXKWLWNJZXJXQJZXKXSWRXTXGXSWRXJFHZCIZJZXFYAPZLZFMZXTXGLZ
+      WRWQYBJZBFKZLZFMZBMZXSYFWQYBBFWPYACTUTXSXFVFGZYLYFLWNWLXOYMXPXOWLYMXFCDVA
+      VBVCYKYFBXFVFWPXFPZYJYEFYNYHYCYIYDYNWQXJYBWPXFCTVDWPXFYAVGVEVHVIVJVKYEYGF
+      OVLYAOPZYCXTYDXGYOYBXQXJYAOCTVMYAOXFVNVEVOVPSVSVQVCVRRVTWAWBSWCWDWJWEWFWG
+      WNXAAEAECWHUTWIRWK $.
+    $( $j usage 'elpssmow' avoids 'ax-pr'; $)
+  $}
+
+  ${
+    $d V x $.  $d A x y $.
+    $( Weaker version of ~ elpsseu with sethood antecedent.  (Contributed by
+       Adrian Ducourtial, 20-Dec-2026.) $)
+    elpsseuw $p |- ( A e. V -> ( E! x x e. A <-> E! y y C. A ) ) $=
+      ( wcel cv wex wmo wa wpss weu elpssex a1i elpssmow anbi12d df-eu 3bitr4g
+      wb ) CDEZAFCEZAGZTAHZIBFCJZBGZUCBHZITAKUCBKSUAUDUBUEUAUDRSABCLMABCDNOTAPU
+      CBPQ $.
+    $( $j usage 'elpsseuw' avoids 'ax-pr'; $)
+  $}
+
+
+$(
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+  Grounded and founded sets
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+$)
+
   ${
     $d M m $.  $d V m $.  $d f g m n $.  $d f g n x $.  $d M f n x $.
     $d V f n x $.
@@ -599297,57 +599405,6 @@ $)
       UVAKAKAVCZUVOUUTUYKUVNUUSEUYKUVMUULUUIUURUVLUUKUUJYRYSUUAUUBYTUVSUVJKDKDV
       CZUVRUVICUYLUVQUVCUVHKDCUUCUUDUUEYTUUFIJUUG $.
     $( $j usage 'groundfoundeq' avoids 'ax-reg'; $)
-  $}
-
-  ${
-    $d A x y $.
-    $( A class has an element just in case it has a proper subset.
-       (Contributed by Adrian Ducourtial, 26-Oct-2026.) $)
-    elpssex $p |- ( E. x x e. A <-> E. y y C. A ) $=
-      ( cv wcel wex wpss wss wne 0ss a1i ne0i necomd df-pss sylanbrc 0ex psseq1
-      c0 syl exlimiv spcev wn wa pssnel exsimpl impbii ) ADZCEZAFZBDZCGZBFZUHUL
-      AUHRCGZULUHRCHZRCIUMUNUHCJKUHCRCUGLMRCNOUKUMBRPUJRCQUASTUKUIBUKUHUGUJEUBZ
-      UCAFUIAUJCUDUHUOAUESTUF $.
-  $}
-
-  ${
-    $d A u y $.  $d A v w z $.  $d A v w x y $.
-    $( Uniqueness of elements is equivalent to uniqueness of proper subsets.
-       (Contributed by Adrian Ducourtial, 26-Oct-2026.) $)
-    elpssmo $p |- ( E* x x e. A <-> E* y y C. A ) $=
-      ( vu vv vw vz cv wcel wmo wpss weq wi wal wex c0 wceq wa wn imbi12d pssss
-      cvv 0ex a1i sseld alrimiv eleq1w cbvmovw dfmo equequ1 spvv com12 equcomiv
-      wb syl6 equequ2 imbi2d albidv exlimiv sylbi elequ1 notbid biimprcd imim2d
-      alimdv syl9 impcomd exlimdv pssnel impel alsyl syl2an2 pm2.01 sylg sylibr
-      ibd eq0 eqeq2 spcedv w3a csn vsnid n0ii simp1 velsn notbii ssnelpss snssi
-      ex wss syl11 sylan2br com23 3imp21 noel 0ss ax-mp mpan2 psseq1 mo4 anbi1d
-      vsnex eqeq1 spcv anbi2d ancomsd sylan syl2anc 3expia 3impia 3comr equcomd
-      syl mt3i 3expib alrimivv impbii ) AHZCIZAJZBHZCKZBJZXTYBBDLZMZBNZDOYCXTYF
-      YBYAPQZMZBNDUBPPUBIXTUCUDXTYHBXTYBYGXTYBRZEHZYAIZSZENYGYIYKYLMZYLEYBYKYJC
-      IZMZENXTYNYLMZENZYMENYBYOEYBYACYJYACUAUEUFXTFHZCIZYRYAIZSZRZFOYQYBXTUUBYQ
-      FXTUUAYSYQXTYSYNEFLZMZENZUUAYQXTYNEJZYSUUEMZXSYNAEAECUGZUHUUFYNEGLZMZENZG
-      OUUGYNEGUIUUKUUGGYSUUKUUEYSUUKUUEYSUUKGFLZUUKUUEUNYSUUKFGLZUULUUKYSUUMUUJ
-      YSUUMMEFUUCYNYSUUIUUMEFCUGEFGUJTUKULFGUMUOUULUUJUUDEUULUUIUUCYNGFEUPUQURU
-      OVPULUSUTUTUUAUUDYPEUUAUUCYLYNUUCYLUUAUUCYKYTEFBVAVBVCVDVEVFVGVHFYACVIVJY
-      KYNYLEVKVLYKVMVNEYAVQVOWIUFDHZPQZYEYHBUUOYDYGYBUUNPYAVRUQURVSYBBDUIVOYCXS
-      YNRZAELZMZENANXTYCUURAEYCXSYNUUQYCXSYNVTEAXSYNYCEALZXSYNYCVTUUSXRWAZPQZXR
-      UUTAWBWCXSYNYCUUSSZUVAMUUPUVBYCUVAXSYNUVBYCUVAMZXSYNUVBVTXSUUTCKZUVCXSYNU
-      VBWDYNXSUVBUVDYNUVBXSUVDYNUVBXSUVDMZUVBYNYJUUTIZSZUVEUVFUUSEXRWEWFUUTCWJY
-      NUVGRUVDXSUUTCYJWGXRCWHWKWLWIWMWNXSPCKZUVDUVCXSXRPISZUVHXRWOPCWJXSUVIRUVH
-      MCWPPCXRWGWQWRYCUVHUVDRUVAYCUVDUVHUVAYCUVDYRCKZRZUUTYRQZMZFNZUVDUVHRZUVAM
-      ZYCYBUVJRZBFLZMZFNZBNUVNYBUVJBFYAYRCWSWTUVTUVNBUUTAXBYAUUTQZUVSUVMFUWAUVQ
-      UVKUVRUVLUWAYBUVDUVJYAUUTCWSXAYAUUTYRXCTURXDUTUVMUVPFPUCYRPQZUVKUVOUVLUVA
-      UWBUVJUVHUVDYRPCWSXEYRPUUTVRTXDXMXFULXGXHXIWMXJXNXKXLXOXPXSYNAEUUHWTVOXQ
-      $.
-  $}
-
-  ${
-    $d A x y $.
-    $( A class has a unique element just in case it has a unique proper subset.
-       (Contributed by Adrian Ducourtial, 26-Oct-2026.) $)
-    elpsseu $p |- ( E! x x e. A <-> E! y y C. A ) $=
-      ( cv wcel wex wmo wa wpss weu elpssex elpssmo anbi12i df-eu 3bitr4i ) ADC
-      EZAFZPAGZHBDCIZBFZSBGZHPAJSBJQTRUAABCKABCLMPANSBNO $.
   $}
 
 
