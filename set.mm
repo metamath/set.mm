@@ -293282,7 +293282,7 @@ $)
       ${
         $d S k l y x $.
         mplcoe5.s $e |- ( ph -> S C_ I ) $.
-        $( Lemma for ~ mplcoe4 .  (Contributed by AV, 7-Oct-2019.) $)
+        $( Lemma for ~ mplcoe5 .  (Contributed by AV, 7-Oct-2019.) $)
         mplcoe5lem $p |- ( ph -> ran ( k e. S |-> ( ( Y ` k ) .^ ( V ` k ) ) )
               C_ ( ( Cntz ` G ) ` ran ( k e. S
                                         |-> ( ( Y ` k ) .^ ( V ` k ) ) ) ) ) $=
