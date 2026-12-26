@@ -1,5 +1,3 @@
-$[ set-full.mm $]
-
 $( Lie algebras: definition and defining laws.
 
    Milestone "bracket-interface" of the MMXed mission "Lie algebras".

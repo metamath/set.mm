@@ -1,13 +1,16 @@
-"""Verify the files in databases/setmm/contrib, each on its own.
+"""Verify the contributions in databases/setmm/contrib, each on its own.
 
     python3 databases/scripts/verify_contrib.py [FILE.mm ...]     default: all of contrib
 
 Needs metamath and metamath-knife on the PATH.
 
-Each file is checked as a temporary single database: the joined set.mm followed
-by the contrib file, with the file's $t definitions merged into the $t comment
-of set.mm (metamath allows only one). Any error or warning fails the file,
-except that contrib files may use theorems from mathboxes.
+A contribution is one file, or a collector: a file that includes other contrib
+files, its parts. Parts are verified through their collector, not on their own.
+
+Each contribution is checked as a temporary single database: the joined set.mm
+followed by the contribution, with its $t definitions merged into the $t comment
+of set.mm (metamath allows only one). Any error or warning fails it, except that
+contributions may use theorems from mathboxes.
 """
 
 from concurrent.futures import ThreadPoolExecutor
@@ -26,7 +29,8 @@ from split_set import ROOT, SETMM
 
 COMMENT = re.compile(rb"(?<!\S)\$\((?=\s).*?(?<=\s)\$\)(?!\S)", re.S)
 TYPESET = re.compile(rb"(?<!\S)\$\(\s+\$t(?=\s)")
-INCLUDE = re.compile(rb"\$\[\s*(.*?)\s*\$\]", re.S)
+# Comments may mention $[ ... $], so they are matched first and skipped.
+TOKEN = re.compile(COMMENT.pattern + rb"|\$\[\s*(?P<include>.*?)\s*\$\]", re.S)
 ANSI = re.compile(r"\x1b\[[0-9;]*m")
 KNIFE_HEADER = re.compile(r"^(?:error|warning|note|info|help|bug)(?:\[.*?\])?: (.*)$")
 CROSS_MATHBOX = "Mathbox uses a theorem from another mathbox"
@@ -38,14 +42,33 @@ def blank(text):
     return b"\n" * text.count(b"\n")
 
 
-def prepare(source):
-    """Return (contrib file without its include and $t comments, $t definitions)."""
-    code = COMMENT.sub(lambda m: blank(m[0]), source)
-    includes = [name.decode("utf-8", "replace") for name in INCLUDE.findall(code)]
-    if includes != [ROOT] or not re.match(rb"\s*\$\[", code):
-        raise ValueError(f"must start with $[ {ROOT} $] and include nothing else, found {includes}")
+def includes(source):
+    """Return the names a file includes, in order."""
+    return [match["include"].decode("utf-8", "replace")
+            for match in TOKEN.finditer(source) if match["include"] is not None]
 
-    definitions = []
+
+def part_path(name):
+    """Return the contrib file that an include names, relative to databases/setmm."""
+    path = (SETMM / name).resolve()
+    if not path.is_relative_to((SETMM / "contrib").resolve()) or path.suffix != ".mm":
+        raise ValueError(f"may only include {ROOT} and contrib/... files, found {name}")
+    return path
+
+
+def prepare(path):
+    """Return (contribution without includes and $t comments, $t definitions, origins).
+
+    origins gives the file name and line number that each line comes from.
+    """
+    body, origins, definitions, seen = bytearray(), [], [], set()
+
+    def add(text, name, line):
+        """Append text that starts at the given line, ending it with a line break."""
+        if not text.endswith(b"\n"):
+            text += b"\n"
+        body.extend(text)
+        origins.extend((name, line + i) for i in range(text.count(b"\n")))
 
     def take_typesetting(match):
         start = TYPESET.match(match[0])
@@ -54,18 +77,41 @@ def prepare(source):
         definitions.append(match[0][start.end():-2].strip() + b"\n")
         return blank(match[0])
 
-    # Comments may mention $[ ... $], so replace the include only outside them.
-    body, position, included = bytearray(), 0, False
-    for match in [*COMMENT.finditer(source), None]:
-        outside = source[position:match.start() if match else len(source)]
-        if not included:
-            outside, count = INCLUDE.subn(lambda m: blank(m[0]), outside)
-            included = bool(count)
-        body += outside
-        if match:
-            body += take_typesetting(match)
+    def add_file(file, is_part):
+        source = file.read_bytes()
+        names = includes(source)
+        if is_part and names:
+            raise ValueError(f"{file.name} is included by {path.name}, so it must include nothing")
+        code = COMMENT.sub(lambda m: blank(m[0]), source)
+        if not is_part and (names[:1] != [ROOT] or not re.match(rb"\s*\$\[", code)):
+            raise ValueError(f"must start with $[ {ROOT} $]; a part of a collector is "
+                             "verified through the collector")
+        position = 0
+        for match in TOKEN.finditer(source):
+            if match["include"] is None:
+                continue
+            line = source.count(b"\n", 0, position) + 1
+            add(COMMENT.sub(take_typesetting, source[position:match.start()]), file.name, line)
             position = match.end()
-    return bytes(body), b"".join(definitions)
+            name = match["include"].decode("utf-8", "replace")
+            if name in seen:
+                raise ValueError(f"includes {name} twice")
+            seen.add(name)
+            if name != ROOT:
+                add_file(part_path(name), True)
+        line = source.count(b"\n", 0, position) + 1
+        add(COMMENT.sub(take_typesetting, source[position:]), file.name, line)
+
+    add_file(path, False)
+    return bytes(body), b"".join(definitions), origins
+
+
+def contributions():
+    """Return the files to verify by default: all but the parts of collectors."""
+    files = sorted((SETMM / "contrib").rglob("*.mm"))
+    parts = {(SETMM / name).resolve() for file in files
+             for name in includes(file.read_bytes()) if name != ROOT}
+    return [file for file in files if file.resolve() not in parts]
 
 
 def merge(core, body, definitions):
@@ -123,15 +169,18 @@ def run_knife(directory):
     return "\n".join("\n".join(block) for block in kept) or output or f"exit code {code}"
 
 
-def original_lines(report, path, offset):
-    """Point line numbers of the check database back at the contrib file."""
+def original_lines(report, origins, offset):
+    """Point line numbers of the check database back at the contrib files."""
+    def origin(line):
+        return origins[line - offset - 1] if offset < line <= offset + len(origins) else None
+
     def metamath(match):
-        line = int(match[2])
-        return f"{match[1]}{line - offset} of {path.name}" if line > offset else match[0]
+        found = origin(int(match[2]))
+        return f"{match[1]}{found[1]} of {found[0]}" if found else match[0]
 
     def knife(match):
-        line = int(match[1])
-        return f"{path.name}:{line - offset}" if line > offset else match[0]
+        found = origin(int(match[1]))
+        return f"{found[0]}:{found[1]}" if found else match[0]
 
     report = re.sub(r"check\.mm:(\d+)(?=:\d)", knife, report)
     return re.sub(r'([Ll]ine (?:number )?)(\d+)(?: (?:of|in) file "check\.mm")?', metamath, report)
@@ -140,7 +189,8 @@ def original_lines(report, path, offset):
 def verify(path, core):
     """Return a list of problems, empty if the file is fine."""
     try:
-        database, offset = merge(core, *prepare(path.read_bytes()))
+        body, definitions, origins = prepare(path)
+        database, offset = merge(core, body, definitions)
     except (OSError, ValueError) as error:
         return [str(error)]
     with tempfile.TemporaryDirectory(prefix="verify-contrib-") as directory:
@@ -155,19 +205,19 @@ def verify(path, core):
                 except subprocess.TimeoutExpired:
                     report = f"timed out after {TIMEOUT} s"
                 if report:
-                    problems.append(f"[{name}]\n{original_lines(report, path, offset).strip()}")
+                    problems.append(f"[{name}]\n{original_lines(report, origins, offset).strip()}")
     return problems
 
 
 def main():
-    parser = argparse.ArgumentParser(description="Verify contrib files, each on its own.")
+    parser = argparse.ArgumentParser(description="Verify contributions, each on its own.")
     parser.add_argument("files", nargs="*", type=Path)
     args = parser.parse_args()
     for tool in ("metamath", "metamath-knife"):
         if not shutil.which(tool):
             sys.exit(f"{tool} is not on the PATH")
 
-    files = args.files or sorted((SETMM / "contrib").rglob("*.mm"))
+    files = args.files or contributions()
     core = join()
     failed = 0
     with ThreadPoolExecutor(max(1, min(4, (os.cpu_count() or 2) // 2))) as pool:
@@ -176,7 +226,7 @@ def main():
             print(f"{'FAIL' if problems else 'ok  '} {path.name}", flush=True)
             for problem in problems:
                 print(problem, flush=True)
-    print(f"{len(files) - failed} of {len(files)} contrib files passed")
+    print(f"{len(files) - failed} of {len(files)} contributions passed")
     sys.exit(1 if failed else 0)
 
 

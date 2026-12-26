@@ -6,12 +6,30 @@ are never included in the released `set.mm`.
 ## Rules
 
 - Copy `template.mm` to start a file.
-- The first statement must be `$[ set-full.mm $]`, and it must be the only include.
+- The first statement must be `$[ set-full.mm $]`. A file may be split into parts:
+  see [Collectors](#collectors). Otherwise it must be the only include.
 - Theorems from the main part and from any mathbox may be used.
 - A contrib file is not a mathbox: do not add a "Mathbox for" header.
 - Put the typesetting of new symbols in a `$( $t ... $)` comment in the file itself.
-- Each file is verified on its own. Label clashes between contrib files are not
-  checked; resolve them when moving work to the main part or to a mathbox.
+- Each contribution, a file or a collector with its parts, is verified on its own.
+  Label clashes between contributions are not checked; resolve them when moving
+  work to the main part or to a mathbox.
+
+## Collectors
+
+A larger contribution has its own folder, with a collector that includes
+`set-full.mm` and then the parts in order, as in
+[`lie-algebras/lie-algebras.mm`](lie-algebras/lie-algebras.mm):
+
+```
+$[ set-full.mm $]
+$[ contrib/lie-algebras/bracket-interface.mm $]
+$[ contrib/lie-algebras/alternating-consequences.mm $]
+```
+
+- Give the parts by their path from `databases/setmm`.
+- Parts include nothing. They may use the parts before them, and are opened and
+  verified through the collector.
 
 ## Licence
 
@@ -29,7 +47,7 @@ From the repository root, with `metamath` and `metamath-knife` on the `PATH`:
 python3 databases/scripts/verify_contrib.py databases/setmm/contrib/template.mm
 ```
 
-Without arguments it verifies every file in this folder.
+Without arguments it verifies every contribution in this folder.
 
 To open a file directly in a tool, run the tool from `databases/setmm`, because
 includes are resolved from the current directory:
@@ -48,4 +66,4 @@ an error for markup checks and HTML, because it accepts only one `$t` comment.
 2. Resolve label clashes.
 3. Add the content to `set.mm`, in the main part or a mathbox, and its `$t`
    definitions to the `$t` comment there.
-4. Run `python3 databases/scripts/split_set.py` and delete the contrib file.
+4. Run `python3 databases/scripts/split_set.py` and delete the contrib files.
