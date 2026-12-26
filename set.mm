@@ -66128,19 +66128,21 @@ $)
 
   $( A restriction of the identity relation is a one-to-one onto function.
      (Contributed by NM, 30-Apr-1998.)  (Proof shortened by Andrew Salmon,
-     22-Oct-2011.)  Avoid ~ ax-12 .  (Revised by TM, 10-Feb-2026.) $)
+     22-Oct-2011.)  Avoid ~ ax-12 .  (Revised by TM, 10-Feb-2026.)  Restore
+     previous version that no longer needs ~ ax-12 .  (Revised by Eric Schmidt,
+     26-Dec-2026.) $)
   f1oi $p |- ( _I |` A ) : A -1-1-onto-> A $=
-    ( cid cres wf1o ccnv wfun wceq fnresi funi cnvi funeqi mpbir funres11 ax-mp
-    wfn crn rnresi dff1o2 mpbir3an ) AABACZDTAOTEFZTPAGAHBEZFZUAUCBFIUBBJKLABMN
-    AQAATRS $.
+    ( cid cres wf1o wfn ccnv fnresi cnvresid fneq1i mpbir dff1o4 mpbir2an ) AAB
+    ACZDMAEZMFZAEZAGZPNQAOMAHIJAAMKL $.
   $( $j usage 'f1oi' avoids 'ax-12'; $)
 
-  $( Obsolete version of ~ f1oi as of 10-Feb-2026.  (Contributed by NM,
+  $( Obsolete version of ~ f1oi as of 26-Dec-2026.  (Contributed by NM,
      30-Apr-1998.)  (Proof modification is discouraged.)
      (New usage is discouraged.) $)
   f1oiOLD $p |- ( _I |` A ) : A -1-1-onto-> A $=
-    ( cid cres wf1o wfn ccnv fnresi cnvresid fneq1i mpbir dff1o4 mpbir2an ) AAB
-    ACZDMAEZMFZAEZAGZPNQAOMAHIJAAMKL $.
+    ( cid cres wf1o ccnv wfun wceq fnresi funi cnvi funeqi mpbir funres11 ax-mp
+    wfn crn rnresi dff1o2 mpbir3an ) AABACZDTAOTEFZTPAGAHBEZFZUAUCBFIUBBJKLABMN
+    AQAATRS $.
 
   $( The identity relation is a one-to-one onto function on the universe.
      (Contributed by NM, 16-May-2004.) $)
