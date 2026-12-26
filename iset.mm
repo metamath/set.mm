@@ -187101,6 +187101,19 @@ $)
       $.
   $}
 
+  ${
+    $d I x $.  $d K x $.
+    $( A singleton bag is a bag.  (Contributed by Stefan O'Rear,
+       9-Mar-2015.) $)
+    psrbagsnfi $p |- ( ( I e. Fin /\ K e. I )
+        -> ( x e. I |-> if ( x = K , 1 , 0 ) ) e. ( NN0 ^m I ) ) $=
+      ( cfn wcel wa cv wceq c1 cc0 cif cmpt cn0 cmap co wf 1nn0 a1i 0nn0 cvv wb
+      wdc simpll simpr simplr fidceq syl3anc ifcldcd fmpttd nn0ex elmapg adantr
+      mpan mpbird ) BDEZCBEZFZABAGZCHZIJKZLZMBNOEZBMVAPZUQABUTMUQURBEZFZUSIJMIM
+      EVEQRJMEVESRVEUOVDUPUSUBUOUPVDUCUQVDUDUOUPVDUEBURCUFUGUHUIUOVBVCUAZUPMTEU
+      OVFUJMBVATDUKUMULUN $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
