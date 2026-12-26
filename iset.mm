@@ -187089,6 +187089,18 @@ $)
       URZWMWHAXMXCQVEAXCWDAXNXCSVEWLIHWEWIWFWGWJ $.
   $}
 
+  ${
+    $d I f x $.  $d K f x $.
+    psrbag0.d $e |- D = { f e. ( NN0 ^m I ) | ( `' f " NN ) e. Fin } $.
+    $( The empty bag is a bag.  (Contributed by Stefan O'Rear, 9-Mar-2015.) $)
+    psrbag0 $p |- ( I e. V -> ( I X. { 0 } ) e. D ) $=
+      ( wcel cc0 csn cxp cn0 wf ccnv cn cima cfn wa 0nn0 c0 cin wceq c0ex incom
+      fconst6 fconst wn disjsn mpbir eqtri fimacnvdisj mp2an 0fi eqeltri pm3.2i
+      0nnn psrbag mpbiri ) CDFCGHZIZAFCJURKZURLMNZOFZPUSVACGJQUCUTROCUQURKUQMSZ
+      RTUTRTCGUAUDVBMUQSZRUQMUBVCRTGMFUEUNMGUFUGUHCUQMURUIUJUKULUMABURCDEUOUP
+      $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
