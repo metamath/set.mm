@@ -187058,6 +187058,37 @@ $)
       WVEQVVLUXKYBYRWEWURWVJUYSWVKYPYTYSUXLUXMUXNUXOYIUXP $.
   $}
 
+  ${
+    $d ph y $.  $d B y $.  $d D y $.  $d I f y $.  $d K f y $.  $d .1. y $.
+    $d R y $.  $d X y $.  $d .0. y $.
+    mplmon2.p $e |- P = ( I mPoly R ) $.
+    mplmon2.v $e |- .x. = ( .s ` P ) $.
+    mplmon2.o $e |- .1. = ( 1r ` R ) $.
+    mplmon2.z $e |- .0. = ( 0g ` R ) $.
+    mplmon2.b $e |- B = ( Base ` R ) $.
+    mplmon2fi.i $e |- ( ph -> I e. Fin ) $.
+    mplmon2.r $e |- ( ph -> R e. Ring ) $.
+    mplmon2fi.k $e |- ( ph -> K e. ( NN0 ^m I ) ) $.
+    mplmon2.x $e |- ( ph -> X e. B ) $.
+    $( Express a scaled monomial.  (Contributed by Stefan O'Rear,
+       8-Mar-2015.) $)
+    mplmon2fi $p |- ( ph
+        -> ( X .x. ( y e. ( NN0 ^m I ) |-> if ( y = K , .1. , .0. ) ) )
+        = ( y e. ( NN0 ^m I ) |-> if ( y = K , X , .0. ) ) ) $=
+      ( cn0 cmap co wceq cif cmpt cmulr cfv cof cbs eqid mplmonfi mplvscafi cvv
+      cv cxp wfn wcel fnmap nn0ex cfn elexd fnovex mp3an12i adantr crg ringidcl
+      wa syl ring0cl ifexd eqidd offval2 oveq2 eqeq1d ringridmd iftrue sylan9eq
+      eqcomd adantlr wn ringrzd iffalse simpr psrbagfidceq ifbothdadc mpteq2dva
+      wdc syl3anc 3eqtrd ) AJBUAHUBUCZBUOZIUDZGKUEZUFZFUCBWKJUFZWOEUGUHZUIUCBWK
+      JWNWQUCZUFBWKWMJKUEZUFABDUJUHZDEFWQWOHCJLMPWTUKZWQUKZTABWTDEGHIKLXAONQRSU
+      LQUMABWKJWNWQWPWOUNCUNUBUNUNUPUQUAUNURAHUNURWKUNURUSUTAHVAQVBUAHUNUNUBVCV
+      DAJCURWLWKURZTVEAXCVHZWMGKCCAGCURZXCAEVFURZXERCEGPNVGVIVEAKCURZXCAXFXGRCE
+      KPOVJVIVEVKAWPVLAWOVLVMABWKWRWSWMJGWQUCZWSUDZJKWQUCZWSUDZWRWSUDXDGKGWNUDX
+      HWRWSGWNJWQVNVOKWNUDXJWRWSKWNJWQVNVOAWMXIXCAWMXHJWSACEWQGJPXBNRTVPWMWSJWM
+      JKVQVSVRVTAWMWAZXKXCAXLXJKWSACEWQJKPXBORTWBXLWSKWMJKWCVSVRVTXDHVAURZXCIWK
+      URZWMWHAXMXCQVEAXCWDAXNXCSVEWLIHWEWIWFWGWJ $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
