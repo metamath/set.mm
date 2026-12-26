@@ -187137,6 +187137,21 @@ $)
       GSVRVEGUESVFVGASGVRVHULSVHVDAVIVJNVKVLPVMVN $.
   $}
 
+  ${
+    mplasclf.p $e |- P = ( I mPoly R ) $.
+    mplasclf.b $e |- B = ( Base ` P ) $.
+    mplasclf.k $e |- K = ( Base ` R ) $.
+    mplasclf.a $e |- A = ( algSc ` P ) $.
+    mplasclffi.i $e |- ( ph -> I e. Fin ) $.
+    mplasclf.r $e |- ( ph -> R e. Ring ) $.
+    $( The scalar injection is a function into the polynomial algebra.
+       (Contributed by Stefan O'Rear, 9-Mar-2015.) $)
+    mplasclffi $p |- ( ph -> A : K --> B ) $=
+      ( wf cfv cbs cfn wcel crg eqid csca wa mplringfi mpllmodfi syl2anc mplsca
+      asclf fveq2d eqtrid feq2d mpbird ) AGCBNDUAOZPOZCBNZAFQRZESRZUNLMUOUPUBBC
+      ULUMDKULTDEFHUCDEFHUDUMTIUGUEAGUMCBAGEPOUMJAEULPADEFQSHLMUFUHUIUJUK $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
