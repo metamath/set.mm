@@ -13130,7 +13130,7 @@ intuitionistic and it is lightly used in set.mm</TD>
 </tr>
 
 <tr>
-  <td rowspan="2">gsumsubmcl</td>
+  <td rowspan="3">gsumsubmcl</td>
   <td>~ gzsumsubmcl</td>
   <td>for ` gzsum `</td>
 </tr>
@@ -13138,6 +13138,12 @@ intuitionistic and it is lightly used in set.mm</TD>
 <tr>
   <td>~ gsumsubmclfi</td>
   <td>changes finitely supported to finite</td>
+</tr>
+
+<tr>
+  <td>~ gsumsubmcldc</td>
+  <td>when summing over a function whose domain has decidable
+  equality</td>
 </tr>
 
 <tr>
@@ -14848,8 +14854,8 @@ intuitionistic and it is lightly used in set.mm</TD>
 
 <tr>
   <td>psrass23l</td>
-  <td><i>none</i></td>
-  <td>the set.mm proof uses gsummulc2</td>
+  <td>~ psrass23lfi</td>
+  <td>for a finite number of variables</td>
 </tr>
 
 <tr>
@@ -14860,8 +14866,8 @@ intuitionistic and it is lightly used in set.mm</TD>
 
 <tr>
   <td>psrass23</td>
-  <td><i>none</i></td>
-  <td>the set.mm proof uses gsummulc2 and psrass23l</td>
+  <td>~ psrass23fi</td>
+  <td>for a finite number of variables</td>
 </tr>
 
 <tr>
@@ -14872,7 +14878,7 @@ intuitionistic and it is lightly used in set.mm</TD>
 
 <tr>
   <td>psr1</td>
-  <td>psr1fi</td>
+  <td>~ psr1fi</td>
   <td>requires a finite index set and changes ` D ` to
   ` NN0 ^m I `</td>
 </tr>
@@ -14885,8 +14891,8 @@ intuitionistic and it is lightly used in set.mm</TD>
 
 <tr>
   <td>psrassa</td>
-  <td><i>none</i></td>
-  <td>the set.mm proof uses psrass23</td>
+  <td>~ psrassafi</td>
+  <td>for a finite number of variables</td>
 </tr>
 
 <tr>
@@ -15072,8 +15078,9 @@ intuitionistic and it is lightly used in set.mm</TD>
 
 <tr>
   <td>mplassa</td>
-  <td><i>none</i></td>
-  <td>would appear to be feasible if we have psrassa</td>
+  <td>~ mplassafi</td>
+  <td>requires polynomials to have a finite number of
+  variables</td>
 </tr>
 
 <tr>
@@ -15160,14 +15167,26 @@ intuitionistic and it is lightly used in set.mm</TD>
 <tr>
   <td>mplcoe5lem</td>
   <td><i>none</i></td>
-  <td>not needed because ~ mplcoe5fi requires a commutative
-  ring</td>
+  <td>not needed because we go directly to ~ mplcoe2fi which
+  requires a commutative ring</td>
 </tr>
 
 <tr>
   <td>mplcoe5</td>
-  <td>~ mplcoe5fi</td>
+  <td>~ mplcoe2fi</td>
   <td>for a finite index set and commutative ring</td>
+</tr>
+
+<tr>
+  <td>mplcoe2</td>
+  <td>~ mplcoe2fi</td>
+  <td>for a finite index set</td>
+</tr>
+
+<tr>
+  <td>mplbas2</td>
+  <td>~ mplbas2fi</td>
+  <td>for a finite number of variables</td>
 </tr>
 
 <tr>

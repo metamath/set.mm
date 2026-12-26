@@ -169805,6 +169805,34 @@ $)
   $}
 
   ${
+    $d .0. j k w $.  $d A j k $.  $d A x y $.  $d F j k w $.  $d G j w $.
+    $d S w $.  $d j ph w $.
+    gsumsubmcl.z $e |- .0. = ( 0g ` G ) $.
+    gsumsubmcl.g $e |- ( ph -> G e. CMnd ) $.
+    gsumsubmcl.a $e |- ( ph -> A e. V ) $.
+    gsumsubmcldc.d $e |- ( ph -> A. x e. A A. y e. A DECID x = y ) $.
+    gsumsubmcl.s $e |- ( ph -> S e. ( SubMnd ` G ) ) $.
+    gsumsubmcl.f $e |- ( ph -> F : A --> S ) $.
+    gsumsubmcl.w $e |- ( ph -> F finSupp .0. ) $.
+    $( Closure of a group sum in a submonoid.  (Contributed by Mario Carneiro,
+       10-Jan-2015.)  (Revised by Mario Carneiro, 24-Apr-2016.)  (Revised by
+       AV, 3-Jun-2019.) $)
+    gsumsubmcldc $p |- ( ph -> ( G gsum F ) e. S ) $=
+      ( vk wcel cfv adantr vw vj cv cfn cdm wss wceq cdif wral w3a co fsuppssal
+      cgsu wa cress cres cbs eqid csubmnd ccmn cmnsubm simpr1 wf simpr2 sseqtrd
+      c0g fdmd fssresd wb submbas syl feq3d gsumclfi submss fssd weq wdc simpr3
+      mpbid difeq1d raleqtrdv fveqeq2 cbvralv sylib gsumresfsupp eqtr3d 3eltr4d
+      gsumsubmfi exlimddv ) AUAUCZUDRZWJFUEZUFZQUCZFSIUGZQWLWJUHZUIZUJZGFUMUKZE
+      RUAAUAQFIPULAWRUNZGEUOUKZFWJUPZUMUKZXAUQSZWSEWTWJXDXBXAXAVFSZXDURXEURWTEG
+      XAAEGUSSRZWRNTZAGUTRWRKTZXAURZVAAWKWMWQVBZWTWJEXBVCZWJXDXBVCZWTDEWJFADEFV
+      CWROTZWTWJWLDAWKWMWQVDAWLDUGWRADEFOVGTZVEZVHZAXKXLVIWRAEXDXBWJAXFEXDUGZNE
+      XAGXIVJVKZVLTVSVMWTGXBUMUKWSXCWTCBDGUQSZUBFGHWJIXSURZJXHADHRWRLTWTDEXSFXM
+      AEXSUFZWRAXFYANXSEGXTVNVKTVOABCVPVQCDUIBDUIWRMTXJXOWTWOQDWJUHZUIUBUCZFSIU
+      GZUBYBUIWTWOQWPYBAWKWMWQVRWTWLDWJXNVTWAWOYDQUBYBWNYCIFWBWCWDWEWTWJEXBGXAX
+      JXGXHXPXIWHWFAXQWRXRTWGWI $.
+  $}
+
+  ${
     $d A j $.  $d j ph $.
     idjufi.a $e |- ( ph -> A e. Fin ) $.
     idjufi.c $e |- ( ( ph /\ j e. A ) -> C e. Fin ) $.
@@ -185182,6 +185210,40 @@ $)
           TUUAUUDUUEVJUVBUVBUVIAUDUECEHUCIJLPONUVDUVRXSAUDUECEHUCIKLPONUVFUVRXS
           AUDUEBCEFGYIHUCJLIMRUVTQPSUAXPAUDUEBCEFGYIHUCKLIMRUVTQPTUAXPXKWQXT $.
       $}
+
+      ${
+        $d K x $.
+        psrass23l.k $e |- K = ( Base ` R ) $.
+        psrass23l.n $e |- .x. = ( .s ` S ) $.
+        psrass23l.a $e |- ( ph -> A e. K ) $.
+        $( Associative identity for the ring of power series.  Part of
+           ~ psrass23fi which does not require the scalar ring to be
+           commutative.  (Contributed by Mario Carneiro, 7-Jan-2015.)  (Revised
+           by AV, 14-Aug-2019.) $)
+        psrass23lfi $p |- ( ph -> ( ( A .x. X ) .X. Y )
+                                = ( A .x. ( X .X. Y ) ) ) $=
+          ( vk vx vy cv cle cofr wbr crab cfv cmin cof cmulr cmpt cgsu wcel cbs
+          co adantr eleqtrdi ad2antrr ssrab2 simpr sselid psrvscaval oveq1d crg
+          eqid psrelbas ffvelcdmd psrbagconcl adantll ringassd mpteq2dva oveq2d
+          c0g cfn psrbaglefifi syl2anc ringcld gsummulc2fi psrvscacl psrmulfval
+          wa eqtrd csn cxp psrmulclfi psrvsca cvv ccnv cn cima cmap fnmap nn0ex
+          cn0 wfn elexd fnovex mp3an12i rabexd ringcmnd eleqtrrdi gsumclfi wceq
+          fmpttd fconstmpt a1i offval2 3eqtr4d ) AUEDEUFUGUHUEUHZUIUJUKZUGDULZU
+          FUHZBLGVAZUMZXOXRUNUOVAZMUMZEUPUMZVAZUQZURVAZUQUEDBEUFXQXRLUMZYBYCVAZ
+          UQZURVAZYCVAZUQZXSMHVABLMHVAZGVAZAUEDYFYKAXODUSZWGZYFEUFXQBYHYCVAZUQZ
+          URVAYKYPYEYREURYPUFXQYDYQYPXRXQUSZWGZYDBYGYCVAZYBYCVAYQYTXTUUAYBYCYTC
+          DEFGYCILJEUTUMZBXRNUCUUBVKZSYCVKZQYPBUUBUSYSYPBKUUBABKUSYOUDVBZUBVCZV
+          BZALCUSYOYSTVDZYTXQDXRXPUGDVEZYPYSVFVGZVHVIYTUUBEYCBYGYBUUCUUDAEVJUSZ
+          YOYSPVDZUUGYTDUUBXRLYTCDEFIJUUBLNUUCQSUUHVLUUJVMZYTDUUBYAMYTCDEFIJUUB
+          MNUUCQSAMCUSYOYSUAVDVLYTXQDYAUUIYOYSYAXQUSAUGDXQIXOJXRQXQVKVNVOVGVMZV
+          PWHVQVRYPXQUUBEYCUFYHBEVSUMZUUCUUOVKZUUDAUUKYOPVBZYPYOJVTUSZXQVTUSAYO
+          VFAUURYOOVBUGDIXOJQWAWBZUUFYTUUBEYCYGYBUUCUUDUULUUMUUNWCZWDWHVQAUFUGC
+          DEFHYCIUEXSMJNSUUDRQACEFGLJKBNUCUBSPUDTWEUAWFAYNDBWIWJZYMYCUOVAYLACDE
+          FGYCIYMJKBNUCUBSUUDQUDACEFHJLMNSRPOTUAWKWLAUEDBYJYCUVAYMWMKKAIUHWNWOW
+          PVTUSIWTJWQVAZDWMQWQWMWMWJXAWTWMUSAJWMUSUVBWMUSWRWSAJVTOXBWTJWMWMWQXC
+          XDXEUUEYPXQKYIEUUOUBUUPYPEUUQXFUUSYPUFXQYHKYTYHUUBKUUTUBXGXJXHUVAUEDB
+          UQXIAUEDBXKXLAUFUGCDEFHYCIUELMJNSUUDRQTUAWFXMWHXN $.
+      $}
     $}
 
     $( The ring of power series is a ring.  (Contributed by Mario Carneiro,
@@ -185261,6 +185323,45 @@ $)
       ZUVHYSUWBUWCUWKUWLUPAYSUVFVRUWFUVHUWAUWCUWDWBCGXSYLHNWCWDVPVQUVHCUUCYLJAU
       UQYSUVFUURVJUWEVQXOXPXFXPXMXPXFAUBUCBCDEFYHGUAIJHKPUUJONQRXQAUDUCBCDEFYHG
       UAJIHKPUUJONRQXQXL $.
+
+    ${
+      $d A k u v x w $.  $d D u v y w $.  $d I y $.  $d K x $.  $d R f u v w $.
+      $d X f u v w $.  $d Y f u v w $.  $d .x. k x $.  $d ph u v w $.
+      $d f y $.  $d k u v x y w $.
+      psrass.k $e |- K = ( Base ` R ) $.
+      psrass.n $e |- .x. = ( .s ` S ) $.
+      psrass.a $e |- ( ph -> A e. K ) $.
+      $( Associative identities for the ring of power series.  (Contributed by
+         Mario Carneiro, 7-Jan-2015.)  (Proof shortened by AV, 25-Nov-2019.) $)
+      psrass23fi $p |- ( ph -> ( ( ( A .x. X ) .X. Y ) = ( A .x. ( X .X. Y ) )
+          /\ ( X .X. ( A .x. Y ) ) = ( A .x. ( X .X. Y ) ) ) ) $=
+        ( vk vx vy vu vv vw co wceq crngringd psrass23lfi cle cofr wbr crab cfv
+        cv cmin cof cmulr cmpt cgsu wcel wa cbs adantr eleqtrdi ad2antrr ssrab2
+        eqid psrbagconcl sselid psrvscaval oveq2d psrelbas simpr ffvelcdmd ccrg
+        adantll crngcom 3expb sylan crg w3a ringass caov12d eqtrd mpteq2dva c0g
+        cfn syl2anc ringcld gsummulc2fi psrvscacl psrmulfval csn cxp psrmulclfi
+        psrbaglefifi psrvsca cvv ccnv cn cima cn0 cmap fnmap nn0ex elexd fnovex
+        wfn mp3an12i rabexd ringcmnd eleqtrrdi fmpttd fconstmpt offval2 3eqtr4d
+        gsumclfi a1i jca ) ABLGUKMHUKBLMHUKZGUKZULLBMGUKZHUKZYGULABCDEFGHIJKLMN
+        OAEPUMZQRSTUAUBUCUDUNAUEDEUFUGUTUEUTZUOUPUQZUGDURZUFUTZLUSZYKYNVAVBUKZY
+        HUSZEVCUSZUKZVDZVEUKZVDUEDBEUFYMYOYPMUSZYRUKZVDZVEUKZYRUKZVDZYIYGAUEDUU
+        AUUFAYKDVFZVGZUUAEUFYMBUUCYRUKZVDZVEUKUUFUUIYTUUKEVEUUIUFYMYSUUJUUIYNYM
+        VFZVGZYSYOBUUBYRUKZYRUKUUJUUMYQUUNYOYRUUMCDEFGYRIMJEVHUSZBYPNUCUUOVMZSY
+        RVMZQUUIBUUOVFUULUUIBKUUOABKVFUUHUDVIZUBVJZVIZAMCVFUUHUULUAVKZUUMYMDYPY
+        LUGDVLZUUHUULYPYMVFAUGDYMIYKJYNQYMVMVNWBVOZVPVQUUMUHUIUJYOBUUBUUOYRUUMD
+        UUOYNLUUMCDEFIJUUOLNUUPQSALCVFUUHUULTVKVRUUMYMDYNUVBUUIUULVSVOVTZUUTUUM
+        DUUOYPMUUMCDEFIJUUOMNUUPQSUVAVRUVCVTZUUMEWAVFZUHUTZUUOVFZUIUTZUUOVFZVGU
+        VGUVIYRUKZUVIUVGYRUKULZAUVFUUHUULPVKUVFUVHUVJUVLUUOEYRUVGUVIUUPUUQWCWDW
+        EUUMEWFVFZUVHUVJUJUTZUUOVFWGUVKUVNYRUKUVGUVIUVNYRUKYRUKULAUVMUUHUULYJVK
+        ZUUOEYRUVGUVIUVNUUPUUQWHWEWIWJWKVQUUIYMUUOEYRUFUUCBEWLUSZUUPUVPVMZUUQAU
+        VMUUHYJVIZUUIUUHJWMVFZYMWMVFAUUHVSAUVSUUHOVIUGDIYKJQXBWNZUUSUUMUUOEYRYO
+        UUBUUPUUQUVOUVDUVEWOZWPWJWKAUFUGCDEFHYRIUELYHJNSUUQRQTACEFGMJKBNUCUBSYJ
+        UDUAWQWRAYGDBWSWTZYFYRVBUKUUGACDEFGYRIYFJKBNUCUBSUUQQUDACEFHJLMNSRYJOTU
+        AXAXCAUEDBUUEYRUWBYFXDKKAIUTXEXFXGWMVFIXHJXIUKZDXDQXIXDXDWTXNXHXDVFAJXD
+        VFUWCXDVFXJXKAJWMOXLXHJXDXDXIXMXOXPUURUUIYMKUUDEUVPUBUVQUUIEUVRXQUVTUUI
+        UFYMUUCKUUMUUCUUOKUWAUBXRXSYCUWBUEDBVDULAUEDBXTYDAUFUGCDEFHYRIUELMJNSUU
+        QRQTUAWRYAWJYBYE $.
+    $}
   $}
 
   ${
@@ -185277,6 +185378,20 @@ $)
       UCKZCUALZUDKCMKABCDEFABGUBUEZAHICNLZCUFLZVHVJVHNLOAVJCVHVHPZVJPZUGQVKVHUH
       LOACVKVHVLVKPZUIQAVGVHUJKVICVHVLUKULAHRZVJKZIRZVJKZUMVJJRUNUOUPSKJUQDURUS
       UTZBCVKJDVOVQEAVPDSKVRFTAVPBMKVRGTVSPVNVMAVPVRVAAVPVRVBVCVDCVHVLVEVF $.
+
+    ${
+      $d I f y $.  $d R f x y z $.  $d S z $.  $d ph x y z $.
+      $( The ring of power series is an associative algebra.  (Contributed by
+         Mario Carneiro, 29-Dec-2014.) $)
+      psrassafi $p |- ( ph -> S e. AssAlg ) $=
+        ( vy vz vx vf cbs cfv eqidd cfn ccrg cv wcel co eqid cvsca cmulr psrsca
+        crngringd psrlmod psrringfi w3a wa wceq ccnv cn cima cmap adantr simpr2
+        cn0 crab simpr3 simpr1 psrass23fi simpld simprd isassad ) AHIBLMZCUAMZC
+        UBMZBCLMZCJAVGNABCDOPEFGUCAVDNAVENAVFNABCDOEFABGUDZUEABCDEFVHUFAJQZVDRZ
+        HQZVGRZIQZVGRZUGZUHZVIVKVESVMVFSVIVKVMVFSVESZUIZVKVIVMVESVFSVQUIZVPVIVG
+        KQUJUKULORKUPDUMSUQZBCVEVFKDVDVKVMEADORVOFUNABPRVOGUNVTTVFTVGTAVJVLVNUO
+        AVJVLVNURVDTVETAVJVLVNUSUTZVAVPVRVSWAVBVC $.
+    $}
   $}
 
   ${
@@ -186274,6 +186389,17 @@ $)
       psrcrngfi crg crngring adantl mplsubrgfi subrgcrng syl2anc eqeltrd ) CEFZ
       BGFZHZACBIJZAKLZMJZGABUJUKCEGDUJNZUKNZOUIUJGFUKUJPLFULGFUIBUJCUMUGUHQZUGU
       HRSUIABUJUKCUMDUNUOUHBTFUGBUAUBUCUKUJULULNUDUEUF $.
+
+    $( The polynomial ring is an associative algebra.  (Contributed by Mario
+       Carneiro, 9-Jan-2015.) $)
+    mplassafi $p |- ( ( I e. Fin /\ R e. CRing ) -> P e. AssAlg ) $=
+      ( cfn wcel ccrg wa casa cbs cfv cmps co csubrg clss eqid crg crngring syl
+      simpl adantl mplsubrgfi mpllssfi cress mplval2g eleq1d wb simpr psrassafi
+      cur wss subrg1cl subrgss issubassa syl3anc bitrd mpbir2and ) CEFZBGFZHZAI
+      FZAJKZCBLMZNKFZVBVCOKZFZUTABVCVBCVCPZDVBPZURUSTZUSBQFURBRUAZUBZUTABVCVBCV
+      GDVHVIVJUCUTVAVCVBUDMZIFZVDVFHZUTAVLIABVCVBCEGDVGVHUEUFUTVCIFVCUJKZVBFZVB
+      VCJKZUKZVMVNUGUTBVCCVGVIURUSUHUIUTVDVPVKVBVCVOVOPZULSUTVDVRVKVBVQVCVQPZUM
+      SVBVLVOVEVQVCVLPVEPVTVSUNUOUPUQ $.
   $}
 
   ${
@@ -186720,13 +186846,13 @@ $)
       $d I i w x y z $.  $d P k $.  $d R y $.  $d V k w x z $.  $d V w x y z $.
       $d Y i w x y z $.  $d Y k w x z $.  $d i ph u v x z $.  $d k ph w x z $.
       $d ph w x y z $.
-      mplcoe5fi.r $e |- ( ph -> R e. CRing ) $.
-      mplcoe5fi.y $e |- ( ph -> Y e. ( NN0 ^m I ) ) $.
+      mplcoe2.r $e |- ( ph -> R e. CRing ) $.
+      mplcoe2fi.y $e |- ( ph -> Y e. ( NN0 ^m I ) ) $.
       $( Decompose a monomial into a finite product of powers of variables.  We
          assume that ` R ` is a commutative ring.  At least currently
          commutativity is required because ` gsum ` only operates on a
          commutative monoid.  (Contributed by AV, 7-Oct-2019.) $)
-      mplcoe5fi $p |- ( ph
+      mplcoe2fi $p |- ( ph
           -> ( y e. ( NN0 ^m I ) |-> if ( y = Y , .1. , .0. ) )
           = ( G gsum ( k e. I |-> ( ( Y ` k ) .^ ( V ` k ) ) ) ) ) $=
         ( vi vw vx vz vu vv cn0 cmap co cv wceq cif cmpt wcel cfv cc0 wf elmapi
@@ -186788,6 +186914,90 @@ $)
         XNVXCVVCVVQCDIJUYKMSVVRVVTVWBVXBYQYSFUEVRUWQVVDUWRVVEGUWPUYKKYTUWPUYKJY
         TYMUWAVQUWBPUWCYP $.
     $}
+  $}
+
+  ${
+    $d A k u v x z $.  $d I f k q r y $.  $d I f k u v z $.  $d I k q r x y $.
+    $d P k q r x y $.  $d P k u v x z $.  $d R j q r $.  $d R k q r y $.
+    $d V k u v x z $.  $d V k x y $.  $d j q r x $.  $d k ph q r x y $.
+    $d ph u v x z $.
+    mplbas2.p $e |- P = ( I mPoly R ) $.
+    mplbas2.s $e |- S = ( I mPwSer R ) $.
+    mplbas2.v $e |- V = ( I mVar R ) $.
+    mplbas2.a $e |- A = ( AlgSpan ` S ) $.
+    mplbas2fi.i $e |- ( ph -> I e. Fin ) $.
+    mplbas2.r $e |- ( ph -> R e. CRing ) $.
+    $( An alternative expression for the set of polynomials, as the smallest
+       subalgebra of the set of power series that contains all the variable
+       generators.  (Contributed by Mario Carneiro, 10-Jan-2015.) $)
+    mplbas2fi $p |- ( ph -> ( A ` ran V ) = ( Base ` P ) ) $=
+      ( vk cfv wcel eqid wceq cvv ad2antrr vx vf vy vu vv vz vq vj crn cbs casa
+      vr wss psrassafi mplbasss a1i crngringd mvrf2fi frnd aspss syl3anc csubrg
+      clss mplsubrgfi mpllssfi aspid sseqtrd cv wa ccnv cn cima cfn cn0 cmap co
+      crab weq cur c0g cif cmpt cvsca cgsu adantr crg mplcoe1fi wb psrbagfi syl
+      simpr mpteq1d oveq2d mpteq12dv eqeq2d mpbird cabl mplringfid ringabld cxp
+      ablcmnd fnmap nn0ex elexd fnovex mp3an12i rabexd simprl simprr psrbagdceq
+      wfn wdc ralrimivva csubg csubmnd mvrffi aspsubrg cress ccrg fveq2d eleq2d
+      syl2anc mpbir2and clmod eleqtrrd ffvelcdmda ccmn fmpttd eqeltrd cdif wral
+      eqtrd wf cfsupp wbr adantl fdmd ralrimiva adantlr rspcdva bitrd subrgsubg
+      mplval2g subsubrg subgsubm mpllmodfid asplss psrlmod lsslss mplelf mplsca
+      csca eleqtrd cmgp cmg mpbid mplcoe2fi ringidval crngmgp subrgsubm simplll
+      mplcrngfid psrbag simprbda aspssid ad3antrrr fnfvelrn sylan sseldd mgpbas
+      ffnd mgpplusg subrgmcl syl3an1 subrg1cl mulgnn0subcl gsumsubmclfi lssvscl
+      cmulr syl22anc cdm mplelbas simprbi fsuppssal mptexd subm0cl simpr1 fveq2
+      w3a simpr2 equequ2 ifbid mpteq2dv oveq12d eldifi lmodvscld eleq1d cbvralv
+      mplmonfi sylib sylan2 fvmptd3 fveqeq2 simplr3 sseli difeq1d oveq1d eqeq1d
+      r19.21bi psrelbas lmod0vs 3eqtrd isfsuppf exlimddv gsumsubmcldc eqelssd )
+      AUAGUIZBOZCUJOZAUXRUXSBOZUXSAEUKPZUXSEUJOZUMZUXQUXSUMUXRUXTUMADEFILMUNZUY
+      CAUYBCDEUXSFHIUXSQZUYBQZUOZUPAFUXSGAUXSCDFGHJUYELADMUQZURUSBUXSUXQUYBEKUY
+      FUTVAAUYAUXSEVBOZPZUXSEVCOZPZUXTUXSRUYDACDEUXSFIHUYELUYHVDZACDEUXSFIHUYEL
+      UYHVEZBUXSUYKUYBEKUYFUYKQZVFVAVGZAUAVHZUXSPZVIZUYQCNUBVHVJVKVLVMPZUBVNFVO
+      VPZVQZNVHZUYQOZUCVUBUCNVRZDVSOZDVTOZWAZWBZCWCOZVPZWBZWDVPZUXRUYSUYQVUMRZU
+      YQCNVUAVUDUCVUAVUHWBZVUJVPZWBZWDVPZRZUYSUCUXSCDVUJVUFNFUYQVUGHVUGQZVUFQZA
+      FVMPZUYRLWEZUYEVUJQZADWFPZUYRUYHWEZAUYRWKZWGAVUNVUSWHUYRAVUMVURUYQAVULVUQ
+      CWDANVUBVUKVUAVUPAVVBVUBVUARLVUBUBFVUBQZWIWJZAVUIVUOVUDVUJAUCVUBVUAVUHVVI
+      WLZWMWNWMWOWEWPUYSUDUEVUBUXRVULCSCVTOZVVKQZUYSCACWQPUYRACACDFHLUYHWRWSWEX
+      AAVUBSPUYRAUYTUBVUAVUBSVVHVOSSWTXKVNSPAFSPVUASPXBXCAFVMLXDVNFSSVOXEXFXGZW
+      EUYSUDUEVRXLZUDUEVUBVUBUYSUDVHZVUBPZUEVHZVUBPZVIZVIVVBVVPVVRVVNAVVBUYRVVS
+      LTUYSVVPVVRXHUYSVVPVVRXIVVOVVQVUBUBFVVHXJVAXMUYSUXRCXNOPZUXRCXOOPZAVVTUYR
+      AUXRCVBOZPZVVTAVWCUXRUYIPZUXRUXSUMZAUYAUXQUYBUMZVWDUYDAFUYBGAUYBDEFGIJUYF
+      LUYHXPZUSZBUXQUYBEKUYFXQYBUYPAVWCUXREUXSXRVPZVBOZPZVWDVWEVIZAVWBVWJUXRACV
+      WIVBAVVBDXSPZCVWIRLMCDEUXSFVMXSHIUYEUUCYBZXTYAAUYJVWKVWLWHUYMUXSUXREVWIVW
+      IQZUUDWJUUAYCZUXRCUUBWJWEUXRCUUEWJZUYSNVUBVUKUXRUYSVUCVUBPZVIZCYDPZUXRCVC
+      OZPZVUDCUULOZUJOZPVUIUXRPVUKUXRPAVWTUYRVWRACDFHLUYHUUFTZAVXBUYRVWRAUXRVWI
+      VCOZVXAAUXRVXFPZUXRUYKPZVWEAUYAVWFVXHUYDVWHBUXQUYKUYBEKUYFUYOUUGYBUYPAEYD
+      PUYLVXGVXHVWEVIWHADEFVMILUYHUUHUYNUYKVXFUXSUXREVWIVWOUYOVXFQUUIYBYCACVWIV
+      CVWNXTYETVWSVUDDUJOZVXDUYSVUBVXIVUCUYQUYSUXSVUBCDUBFVXIUYQHVXIQZUYEVVHVVG
+      UUJZYFVWSDVXCUJUYSDVXCRVWRUYSCDFVMWFHVVCVVFUUKZWEXTUUMZVWSVUICUUNOZUFFUFV
+      HZVUCOZVXOGOZVXNUUOOZVPZWBZWDVPZUXRVWSVUIVUOVYAAVUIVUORUYRVWRVVJTZVWSUCCD
+      VUFUFVXRVXNFGVUCVUGHVUTVVAAVVBUYRVWRLTZVXNQZVXRQZJAVWMUYRVWRMTVWSVWRVUCVU
+      APZUYSVWRWKAVWRVYFWHUYRVWRAVUBVUAVUCVVIYATUUPZUUQYLVWSFUXRVXTVXNCVSOZCVYH
+      VXNVYDVYHQZUURZAVXNYGPZUYRVWRACXSPVYKACDFHLMUVBCVXNVYDUUSWJZTVYCVWSVWCUXR
+      VXNXOOPAVWCUYRVWRVWPTUXRCVXNVYDUUTWJVWSUFFVXSUXRVWSVXOFPZVIZAVXPVNPVXQUXR
+      PVXSUXRPAUYRVWRVYMUVAVWSFVNVXOVUCUYSVWRFVNVUCYMZVUCVJVKVLVMPZUYSVVBVWRVYO
+      VYPVIWHVVCVUBUBVUCFVMVVHUVCWJUVDYFVYNUXQUXRVXQAUXQUXRUMZUYRVWRVYMAUYAVWFV
+      YQUYDVWHBUXQUYBEKUYFUVEYBUVFVWSGFXKZVYMVXQUXQPAVYRUYRVWRAFUYBGVWGUVKTFVXO
+      GUVGUVHUVIAUDUEUXSCUVSOZUXRVXRVXNVXPYGVXQVYHUXSCVXNVYDUYEUVJVYECVYSVXNVYD
+      VYSQZUVLVYLUYPAVWCVVOUXRPVVQUXRPVVOVVQVYSVPUXRPVWPUXRCVYSVVOVVQVYTUVMUVNV
+      YJAVWCVYHUXRPVWPUXRCVYHVYIUVOWJUVPVAYHUVQYIVXDVXAVUJUXRVXCCVUDVUIVXCQZVVD
+      VXDQZVXAQUVRUVTYHZUYSUGVHZVMPZWUDUYQUWAZUMZUHVHZUYQOVUGRZUHWUFWUDYJZYKZUW
+      IZVULVVKYNYOUGUYSUGUHUYQVUGUYRUYQVUGYNYOZAUYRUYQUYBPWUMUYBCDEUXSFUYQVUGHI
+      UYFVUTUYEUWBUWCYPUWDUYSWULVIZVUBUXRULVULSWUDVVKUYSVUBUXRVULYMWULWUCWEAVUL
+      SPUYRWULANVUBVUKSVVMUWETUYSVVKUXRPZWULUYSVWAWUOVWQUXRCVVKVVLUWFWJWEUYSWUE
+      WUGWUKUWGWUNWUDWUFVUBUYSWUEWUGWUKUWJUYSWUFVUBRWULUYSVUBVXIUYQVXKYQWEVGWUN
+      ULVHZVUBWUDYJZPZVIZWUPVULOWUPUYQOZUCVUBUCULVRZVUFVUGWAZWBZVUJVPZVXCVTOZWV
+      CVUJVPZVVKWUSNWUPVUKWVDVUBVULUXSVULQNULVRZVUDWUTVUIWVCVUJVUCWUPUYQUWHWVGU
+      CVUBVUHWVBWVGVUEWVAVUFVUGNULUCUWKUWLUWMZUWNZWURWUPVUBPZWUNWUPVUBWUDUWOZYP
+      UYSWURWVDUXSPZWULWURUYSWVJWVLWVKUYSWVLULVUBUYSVUKUXSPZNVUBYKWVLULVUBYKUYS
+      WVMNVUBVWSVUDVUJVXCVXDUXSCVUIUYEWUAVVDWUBVXEVXMVWSVUIVUOUXSVYBVWSUCUXSCDV
+      UFFVUCVUGHUYEVUTVVAVYCAVVEUYRVWRUYHTVYGUWSYIZUWPYRWVMWVLNULVUBWVGVUKWVDUX
+      SWVIUWQUWRUWTUXIUXAYSUXBWUSWUTWVEWVCVUJWUSWUTVUGWVEWUSWUIWUTVUGRUHWUJWUPW
+      UHWUPVUGUYQUXCWUEWUGWUKUYSWURUXDWUSWUPWUQWUJWUNWURWKUYSWUJWUQRWULWURUYSWU
+      FVUBWUDUYSVUBVXIUYQUYRVUBVXIUYQYMAUYRUYBVUBDEUBFVXIUYQIVXJVVHUYFUXSUYBUYQ
+      UYGUXEUXJYPYQUXFTYEYTUYSVUGWVERWULWURUYSDVXCVTVXLXTTYLUXGUYSWURWVFVVKRZWU
+      LUYSWURVIWVEVUIVUJVPZVVKRZWVONVUBWUPWVGWVPWVFVVKWVGVUIWVCWVEVUJWVHWMUXHUY
+      SWVQNVUBYKWURUYSWVQNVUBVWSVWTVUIUXSPWVQVXEWVNVUJVXCWVEUXSCVUIVVKUYEWUAVVD
+      WVEQVVLUXKYBYRWEWURWVJUYSWVKYPYTYSUXLUXMUXNUXOYIUXP $.
   $}
 
 
