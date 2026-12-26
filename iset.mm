@@ -187114,6 +187114,29 @@ $)
       OVFUJMBVATDUKUMULUN $.
   $}
 
+  ${
+    $d ph y $.  $d B y $.  $d D y $.  $d I f y $.  $d R f y $.  $d W y $.
+    $d X y $.  $d .0. f y $.
+    mplascl.p $e |- P = ( I mPoly R ) $.
+    mplascl.z $e |- .0. = ( 0g ` R ) $.
+    mplascl.b $e |- B = ( Base ` R ) $.
+    mplascl.a $e |- A = ( algSc ` P ) $.
+    mplasclfi.i $e |- ( ph -> I e. Fin ) $.
+    mplascl.r $e |- ( ph -> R e. Ring ) $.
+    mplascl.x $e |- ( ph -> X e. B ) $.
+    $( Value of the scalar injection into the polynomial algebra.  (Contributed
+       by Stefan O'Rear, 9-Mar-2015.) $)
+    mplasclfi $p |- ( ph -> ( A ` X ) =
+        ( y e. ( NN0 ^m I ) |-> if ( y = ( I X. { 0 } ) , X , .0. ) ) ) $=
+      ( cfv co cn0 eqid cur cvsca cmap cv cc0 csn cxp wceq cif cmpt cbs cfn crg
+      mplsca fveq2d eqtrid eleqtrd mpllmodfid mplringfid asclvald mpl1fi oveq2d
+      csca wcel wf 0nn0 fconst6 cvv nn0ex a1i elmapd mpbiri mplmon2fi 3eqtrd )
+      AHCQHEUAQZEUBQZRHBSGUCRZBUDGUEUFUGZUHZFUAQZIUIUJZVPRBVQVSHIUIUJACVPVOEVCQ
+      ZWBUKQZEHMWBTWCTVPTZVOTZAHDWCPADFUKQWCLAFWBUKAEFGULUMJNOUNUOUPUQAEFGJNOUR
+      AEFGJNOUSUTAVOWAHVPABEFVOVTGIJKVTTZWENOVAVBABDEFVPVTGVRHIJWDWFKLNOAVRVQVD
+      GSVRVEGUESVFVGASGVRVHULSVHVDAVIVJNVKVLPVMVN $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
