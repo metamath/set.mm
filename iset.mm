@@ -187152,6 +187152,38 @@ $)
       ULUMDKULTDEFHUCDEFHUDUMTIUGUEAGUMCBAGEPOUMJAEULPADEFQSHLMUFUHUIUJUK $.
   $}
 
+  ${
+    $d x A $.  $d x C $.  $d f x y H $.  $d f x y I $.  $d x K $.  $d x y ph $.
+    $d f x y R $.  $d x y T $.  $d x y W $.  $d x X $.
+    subrgascl.p $e |- P = ( I mPoly R ) $.
+    subrgascl.a $e |- A = ( algSc ` P ) $.
+    subrgascl.h $e |- H = ( R |`s T ) $.
+    subrgascl.u $e |- U = ( I mPoly H ) $.
+    subrgasclfi.i $e |- ( ph -> I e. Fin ) $.
+    subrgascl.r $e |- ( ph -> T e. ( SubRing ` R ) ) $.
+    ${
+      subrgascl.c $e |- C = ( algSc ` U ) $.
+      $( The scalar injection function in a subring algebra is the same up to a
+         restriction to the subring.  (Contributed by Mario Carneiro,
+         4-Jul-2015.) $)
+      subrgasclfi $p |- ( ph -> C = ( A |` T ) ) $=
+        ( vy cfv eqid wcel vx cres wfn csca cbs csubrg crg subrgring mpllmodfid
+        syl mplringfid asclfnd wceq subrgbas cfn cvv co subrgrcl ressex syl2anc
+        cress eqeltrid mplsca fveq2d eqtrd fneq2d mpbird subrgss fnssresd cv wa
+        wss fvres adantl cn0 cmap cc0 csn cxp c0g cif cmpt subrg0 ifeq2d adantr
+        mpteq2dv sselda mplasclfi eleq2d biimpa 3eqtr4d eqtr2d eqfnfvd ) AUAFCB
+        FUBZACFUCCGUDRZUERZUCACWOWPGPWOSWPSAGHIMNAFEUFRZTZHUGTZOFEHLUHUJZUIAGHI
+        MNWTUKULAFWPCAFHUERZWPAWRFXAUMOFEHLUNUJZAHWOUEAGHIUOUPMNAHEFVAUQZUPLAEU
+        GTZWRXCUPTAWRXDOFEURUJZOFEUGWQUSUTVBVCVDVEVFVGAEUERZFBABXFUCBDUDRZUERZU
+        CABXGXHDKXGSXHSADEIJNXEUIADEIJNXEUKULAXFXHBAEXGUEADEIUOUGJNXEVCVDVFVGAW
+        RFXFVLOFXFEXFSZVHUJZVIAUAVJZFTZVKZXKWNRZXKBRZXKCRZXLXNXOUMAXKFBVMVNXMQV
+        OIVPUQZQVJIVQVRVSUMZXKEVTRZWAZWBQXQXRXKHVTRZWAZWBXOXPXMQXQXTYBAXTYBUMXL
+        AXRXSYAXKAWRXSYAUMOFEHXSLXSSZWCUJWDWEWFXMQBXFDEIXKXSJYCXIKAIUOTXLNWEZAX
+        DXLXEWEAFXFXKXJWGWHXMQCXAGHIXKYAMYASXASPYDAWSXLWTWEAXLXKXATAFXAXKXBWIWJ
+        WHWKWLWM $.
+    $}
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
