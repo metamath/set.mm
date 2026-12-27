@@ -187182,6 +187182,29 @@ $)
         DXLXEWEAFXFXKXJWGWHXMQCXAGHIXKYAMYASXASPYDAWSXLWTWEAXLXKXATAFXAXKXBWIWJ
         WHWKWLWM $.
     $}
+
+    subrgasclcl.b $e |- B = ( Base ` U ) $.
+    subrgasclcl.k $e |- K = ( Base ` R ) $.
+    subrgasclcl.x $e |- ( ph -> X e. K ) $.
+    $( The scalars in a polynomial algebra are in the subring algebra iff the
+       scalar value is in the subring.  (Contributed by Mario Carneiro,
+       4-Jul-2015.) $)
+    subrgasclclfi $p |- ( ph -> ( ( A ` X ) e. B <-> X e. T ) ) $=
+      ( vx cfv wcel wa cbs cc0 csn cxp wceq c0g cif cn0 cmap iftrue eleq1d cmpt
+      cv co wf wral cmps cfn adantr csubrg crg subrgrcl syl mplasclfi subrgring
+      eqid wss mplsubrgfi subrgss sselda eqeltrrd psrelbasfi sylibr fconst6 cvv
+      fmpt 0nn0 nn0ex elmapd mpbiri rspcdva subrgbas eleqtrrd cascl subrgasclfi
+      cres fveq1d fvres sylan9eq csca mplringfi mpllmodfi syl2anc mplsca fveq2d
+      a1i asclf eqtrd eleq2d biimpa ffvelcdmd impbida ) AKBUBZCUCZKFUCZAXHUDZKH
+      UEUBZFXJUAUQIUFUGUHZUIZKEUJUBZUKZXKUCZKXKUCUAULIUMURZXLXMXOKXKXMKXNUNUOXJ
+      XQXKUAXQXOUPZUSXPUAXQUTXJIHVAURZUEUBZHXSIXKXRXSVJZXKVJAIVBUCZXHPVCXTVJZXJ
+      XGXRXTAXGXRUIXHAUABJDEIKXNLXNVJSMPAFEVDUBUCZEVEUCQFEVFVGTVHVCACXTXGACXSVD
+      UBUCCXTVKAGHXSCIYAORPAYDHVEUCZQFEHNVIVGZVLCXTXSYCVMVGVNVOVPUAXQXKXOXRXRVJ
+      VTVQAXLXQUCZXHAYGIULXLUSIUFULWAVRAULIXLVSVBULVSUCAWBWTPWCWDVCWEAFXKUIZXHA
+      YDYHQFEHNWFVGZVCWGAXIUDZKGWHUBZUBZXGCAXIYLKBFWJZUBXGAKYKYMABYKDEFGHILMNOP
+      QYKVJZWIWKKFBWLWMYJGWNUBZUEUBZCKYKAYPCYKUSZXIAYBYEYQPYFYBYEUDYKCYOYPGYNYO
+      VJGHIOWOGHIOWPYPVJRXAWQVCAXIKYPUCAFYPKAFXKYPYIAHYOUEAGHIVBVEOPYFWRWSXBXCX
+      DXEVOXF $.
   $}
 
 
