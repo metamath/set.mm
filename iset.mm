@@ -187207,6 +187207,31 @@ $)
       DXEVOXF $.
   $}
 
+  ${
+    mplmon2cl.p $e |- P = ( I mPoly R ) $.
+    mplmon2cl.z $e |- .0. = ( 0g ` R ) $.
+    mplmon2cl.c $e |- C = ( Base ` R ) $.
+    mplmon2clfi.i $e |- ( ph -> I e. Fin ) $.
+
+    ${
+      $d ph y $.  $d C y $.  $d I f y $.  $d K f y $.  $d R y $.  $d X y $.
+      $d .0. y $.
+      mplmon2cl.r $e |- ( ph -> R e. Ring ) $.
+      mplmon2cl.b $e |- B = ( Base ` P ) $.
+      mplmon2cl.x $e |- ( ph -> X e. C ) $.
+      mplmon2clfi.k $e |- ( ph -> K e. ( NN0 ^m I ) ) $.
+      $( A scaled monomial is a polynomial.  (Contributed by Stefan O'Rear,
+         8-Mar-2015.) $)
+      mplmon2clfi $p |- ( ph
+          -> ( y e. ( NN0 ^m I ) |-> if ( y = K , X , .0. ) ) e. B ) $=
+        ( cfv eqid cn0 cmap co cv wceq cur cmpt cvsca mplmon2fi csca mpllmodfid
+        cif cbs cfn mplsca fveq2d eqtrid eleqtrd mplmonfi lmodvscld eqeltrrd
+        crg ) AIBUAGUBUCZBUDHUEZFUFSZJULUGZEUHSZUCBVCVDIJULUGCABDEFVGVEGHIJKVGT
+        ZVETZLMNORQUIAIVGEUJSZVJUMSZCEVFPVJTVHVKTAEFGKNOUKAIDVKQADFUMSVKMAFVJUM
+        AEFGUNVBKNOUOUPUQURABCEFVEGHJKPLVINORUSUTVA $.
+    $}
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
