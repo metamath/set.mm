@@ -66069,9 +66069,26 @@ $)
     ccnv coeq1 sylan9req ) BDZABEZCFABGZHZTBPZEZCUCESABUCEZEZAIUAHZEUDUBSUEUGAB
     JKUDUFABUCLMAUANOTCUCQR $.
 
+  $( A subset of a single-rooted class is single-rooted.  (Contributed by AV,
+     20-Nov-2020.)  Remove requirement that ` A ` be a function.  (Revised by
+     Eric Schmidt, 23-Dec-2026.) $)
+  funcnvss $p |- ( ( Fun `' A /\ B C_ A ) -> Fun `' B ) $=
+    ( wss ccnv wfun wi cnvss funss syl impcom ) BACZADZEZBDZEZKNLCMOFBAGNLHIJ
+    $.
+
   $( A subset of an injective function is injective.  (Contributed by AV,
-     20-Nov-2020.) $)
-  f1ssf1 $p |- ( ( Fun F /\ Fun `' F /\ G C_ F ) -> Fun `' G ) $=
+     20-Nov-2020.)  (Revised by AV, 24-Dec-2026.) $)
+  f1ssf1 $p |- ( ( F : A -1-1-> B /\ G C_ F ) -> G : dom G -1-1-> B ) $=
+    ( wf1 wss wa cdm wf ccnv wfun f1fun funss mpan9 crn fdmrn rnss df-f1 adantr
+    frn sylbi sylan9ssr anim1ci ffrnb sylibr ex biimtrid simprbi funcnvss sylan
+    mpd sylanbrc ) ABCEZDCFZGZDHZBDIZDJKZUPBDEUODKZUQUMCKUNUSABCLDCMNUSUPDOZDIZ
+    UOUQDPUOVAUQUOVAGVAUTBFZGUQUOVBVAUNUMUTCOZBDCQUMABCIZCJKZGVCBFZABCRZVDVFVEA
+    BCTSUAUBUCUPBDUDUEUFUGUKUMVEUNURUMVDVEVGUHCDUIUJUPBDRUL $.
+
+  $( Obsolete version of ~ funcnvss and ~ f1ssf1 as of 24-Dec-2026.
+     (Contributed by AV, 20-Nov-2020.)  (Proof modification is discouraged.)
+     (New usage is discouraged.) $)
+  f1ssf1OLD $p |- ( ( Fun F /\ Fun `' F /\ G C_ F ) -> Fun `' G ) $=
     ( wfun ccnv wss wi cdm cres funssres funres11 cnveq funeqd imbitrrid eqcoms
     wa wceq syl ex com23 3imp ) ACZADCZBAEZBDZCZUAUCUBUEUAUCUBUEFZUAUCOABGZHZBP
     UFABIUFBUHUBUEBUHPZUHDZCUGAJUIUDUJBUHKLMNQRST $.
@@ -66112,19 +66129,21 @@ $)
 
   $( A restriction of the identity relation is a one-to-one onto function.
      (Contributed by NM, 30-Apr-1998.)  (Proof shortened by Andrew Salmon,
-     22-Oct-2011.)  Avoid ~ ax-12 .  (Revised by TM, 10-Feb-2026.) $)
+     22-Oct-2011.)  Avoid ~ ax-12 .  (Revised by TM, 10-Feb-2026.)  Restore
+     previous version that no longer needs ~ ax-12 .  (Revised by Eric Schmidt,
+     26-Dec-2026.) $)
   f1oi $p |- ( _I |` A ) : A -1-1-onto-> A $=
-    ( cid cres wf1o ccnv wfun wceq fnresi funi cnvi funeqi mpbir funres11 ax-mp
-    wfn crn rnresi dff1o2 mpbir3an ) AABACZDTAOTEFZTPAGAHBEZFZUAUCBFIUBBJKLABMN
-    AQAATRS $.
+    ( cid cres wf1o wfn ccnv fnresi cnvresid fneq1i mpbir dff1o4 mpbir2an ) AAB
+    ACZDMAEZMFZAEZAGZPNQAOMAHIJAAMKL $.
   $( $j usage 'f1oi' avoids 'ax-12'; $)
 
-  $( Obsolete version of ~ f1oi as of 10-Feb-2026.  (Contributed by NM,
+  $( Obsolete version of ~ f1oi as of 26-Dec-2026.  (Contributed by NM,
      30-Apr-1998.)  (Proof modification is discouraged.)
      (New usage is discouraged.) $)
   f1oiOLD $p |- ( _I |` A ) : A -1-1-onto-> A $=
-    ( cid cres wf1o wfn ccnv fnresi cnvresid fneq1i mpbir dff1o4 mpbir2an ) AAB
-    ACZDMAEZMFZAEZAGZPNQAOMAHIJAAMKL $.
+    ( cid cres wf1o ccnv wfun wceq fnresi funi cnvi funeqi mpbir funres11 ax-mp
+    wfn crn rnresi dff1o2 mpbir3an ) AABACZDTAOTEFZTPAGAHBEZFZUAUCBFIUBBJKLABMN
+    AQAATRS $.
 
   $( The identity relation is a one-to-one onto function on the universe.
      (Contributed by NM, 16-May-2004.) $)
@@ -293262,7 +293281,7 @@ $)
       ${
         $d S k l y x $.
         mplcoe5.s $e |- ( ph -> S C_ I ) $.
-        $( Lemma for ~ mplcoe4 .  (Contributed by AV, 7-Oct-2019.) $)
+        $( Lemma for ~ mplcoe5 .  (Contributed by AV, 7-Oct-2019.) $)
         mplcoe5lem $p |- ( ph -> ran ( k e. S |-> ( ( Y ` k ) .^ ( V ` k ) ) )
               C_ ( ( Cntz ` G ) ` ran ( k e. S
                                         |-> ( ( Y ` k ) .^ ( V ` k ) ) ) ) ) $=
@@ -461442,17 +461461,16 @@ $)
       ( ve vx vy cusgr wcel cvtx cfv wss ciedg cpw wa eqid cv adantl adantr syl
       wfun cvv csubgr wbr cedg w3a wi subgrprop2 cdm chash c2 wceq crab wf ccnv
       wf1 wfn crn cuhgr usgruhgr subgruhgrfun sylan ancoms funfnd cumgr simplrl
-      wral usgrumgr simpr subumgredg2 syl3anc ralrimiva fnfvrnss sylanbrc simp2
-      syl2anc df-f usgrfs df-f1 ffun anim1i sylbi anim12ci df-3an sylibr f1ssf1
-      wb subgrv isusgrs mpbird ex anabsi8 ) BFGZABUAUBZAFGZWLAHIZBHIZJZAKIZBKIZ
-      JZAUCIZWNLZJZUDZWLWKMZWMUEWOWRAWTBWQWNWNNZWONZWQNZWRNZWTNUFXCXDWMXCXDMZWM
-      WQUGZCOUHIUIUJCXAUKZWQUNZXIXJXKWQULZWQUMSZXLXIWQXJUOZWQUPXKJZXMXDXOXCXDWQ
-      WKWLWQSZWKBUQGWLXQBURABUSUTVAVBPZXIXODOZWQIXKGZDXJVEXPXRXIXTDXJXIXSXJGZMW
-      LBVCGZYAXTXCWLWKYAVDXIYBYAXDYBXCWKYBWLBVFPPQXIYAVGACBWQWNXSXEXGVHVIVJDXJX
-      KWQVKVNXJXKWQVOVLXIWRSZWRUMSZWSUDZXNXIYCYDMZWSMYEXCWSXDYFWPWSXBVMWKYFWLWK
-      WRUGZEOUHIUIUJEWOLUKZWRUNZYFEWRBWOXFXHVPYIYGYHWRULZYDMYFYGYHWRVQYJYCYDYGY
-      HWRVRVSVTRPWAYCYDWSWBWCWRWQWDRXJXKWQVQVLXDWMXLWEZXCWLYKWKWLATGZBTGZMYKABW
-      FYLYKYMCTWQAWNXEXGWGQRQPWHWIRWJ $.
+      wral usgrumgr simpr subumgredg2 syl3anc ralrimiva fnfvrnss syl2anc usgrfs
+      sylanbrc df-f1 simprbi simp2 funcnvss syl2anr wb subgrv isusgrs mpbird ex
+      df-f anabsi8 ) BFGZABUAUBZAFGZWHAHIZBHIZJZAKIZBKIZJZAUCIZWJLZJZUDZWHWGMZW
+      IUEWKWNAWPBWMWJWJNZWKNZWMNZWNNZWPNUFWSWTWIWSWTMZWIWMUGZCOUHIUIUJCWQUKZWMU
+      NZXEXFXGWMULZWMUMSZXHXEWMXFUOZWMUPXGJZXIWTXKWSWTWMWGWHWMSZWGBUQGWHXMBURAB
+      USUTVAVBPZXEXKDOZWMIXGGZDXFVEXLXNXEXPDXFXEXOXFGZMWHBVCGZXQXPWSWHWGXQVDXEX
+      RXQWTXRWSWGXRWHBVFPPQXEXQVGACBWMWJXOXAXCVHVIVJDXFXGWMVKVLXFXGWMWEVNWTWNUM
+      SZWOXJWSWGXSWHWGWNUGZEOUHIUIUJEWKLUKZWNUNZXSEWNBWKXBXDVMYBXTYAWNULXSXTYAW
+      NVOVPRPWLWOWRVQWNWMVRVSXFXGWMVOVNWTWIXHVTZWSWHYCWGWHATGZBTGZMYCABWAYDYCYE
+      CTWMAWJXAXCWBQRQPWCWDRWF $.
   $}
 
   ${
@@ -599144,6 +599162,114 @@ $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
 $)
 
+
+$(
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+  Elements and proper subsets
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+$)
+
+  ${
+    $d A v w x y $.  $d A u v w y $.
+    $( Lemma for ~ elpssmo and ~ elpssmow .  (Contributed by Adrian Ducourtial,
+       20-Dec-2026.) $)
+    elpssmolem $p |- ( E* x x e. A -> E* y y C. A ) $=
+      ( vu vv vw cv wcel wmo weq wi wal wex c0 wceq cvv wa wn alrimiv eleq1w wb
+      wpss 0ex a1i pssss sseld cbvmovw equequ1 imbi12d equcomiv syl6com equequ2
+      dfmo spvv imbi2d albidv syl6 ibd com12 exlimiv sylbi elequ1 notbid imim2d
+      biimprcd alimdv syl9 impcomd exlimdv pssnel impel syl2an2 pm2.01 sylg eq0
+      alsyl sylibr ex eqeq2 spcedv ) AGCHZAIZBGZCUBZBDJZKZBLZDMWDBIWBWGWDWCNOZK
+      ZBLDPNNPHWBUCUDWBWIBWBWDWHWBWDQZEGZWCHZRZELWHWJWLWMKZWMEWDWLWKCHZKZELWBWO
+      WMKZELZWNELWDWPEWDWCCWKWCCUEUFSWBFGZCHZWSWCHZRZQZFMWRWDWBXCWRFWBXBWTWRWBW
+      TWOEFJZKZELZXBWRWBWOEIZWTXFKZWAWOAEAECTUGXGWOEDJZKZELZDMXHWOEDUMXKXHDWTXK
+      XFWTXKXFWTXKDFJZXKXFUAXKWTFDJZXLXJWTXMKEFXDWOWTXIXMEFCTEFDUHUIUNFDUJUKXLX
+      JXEEXLXIXDWODFEULUOUPUQURUSUTVAVAXBXEWQEXBXDWMWOXDWMXBXDWLXAEFBVBVCVEVDVF
+      VGVHVIFWCCVJVKWLWOWMEVPVLWLVMVNEWCVOVQVRSDGZNOZWFWIBXOWEWHWDXNNWCVSUOUPVT
+      WDBDUMVQ $.
+  $}
+
+  ${
+    $d A x y $.
+    $( A class has an element just in case it has a proper subset.
+       (Contributed by Adrian Ducourtial, 26-Oct-2026.) $)
+    elpssex $p |- ( E. x x e. A <-> E. y y C. A ) $=
+      ( cv wcel wex wpss wss wne 0ss a1i ne0i necomd df-pss sylanbrc 0ex psseq1
+      c0 syl exlimiv spcev wn wa pssnel exsimpl impbii ) ADZCEZAFZBDZCGZBFZUHUL
+      AUHRCGZULUHRCHZRCIUMUNUHCJKUHCRCUGLMRCNOUKUMBRPUJRCQUASTUKUIBUKUHUGUJEUBZ
+      UCAFUIAUJCUDUHUOAUESTUF $.
+  $}
+
+  ${
+    $d A v x y $.  $d A u x y $.
+    $( Uniqueness of elements is equivalent to uniqueness of proper subsets.
+       (Contributed by Adrian Ducourtial, 26-Oct-2026.) $)
+    elpssmo $p |- ( E* x x e. A <-> E* y y C. A ) $=
+      ( vu vv cv wcel wmo wpss wa weq wi wal w3a c0 wceq wn wss ssnelpss psseq1
+      elpssmolem csn vsnid simp1 velsn notbii snssi syl11 sylan2br com23 3imp21
+      n0ii ex noel 0ss ax-mp mpan2 vsnex anbi1d eqeq1 imbi12d albidv spcv sylbi
+      mo4 0ex anbi2d eqeq2 ancomsd com12 sylan syl2anc 3expia 3impia mt3i 3comr
+      syl equcomd 3expib alrimivv eleq1w sylibr impbii ) AFZCGZAHZBFZCIZBHZABCU
+      AWIWEDFZCGZJZADKZLZDMAMWFWIWNADWIWEWKWMWIWEWKNDAWEWKWIDAKZWEWKWINWOWDUBZO
+      PZWDWPAUCULWEWKWIWOQZWQLWLWRWIWQWEWKWRWIWQLZWEWKWRNWEWPCIZWSWEWKWRUDWKWEW
+      RWTWKWRWEWTWKWRWEWTLZWRWKWJWPGZQZXAXBWODWDUEUFWPCRWKXCJWTWEWPCWJSWDCUGUHU
+      IUMUJUKWEOCIZWTWSWEWDOGQZXDWDUNOCRWEXEJXDLCUOOCWDSUPUQWIXDWTJWQWIWTXDWQWI
+      WTEFZCIZJZWPXFPZLZEMZWTXDJZWQLZWIWHXGJZBEKZLZEMZBMXKWHXGBEWGXFCTVEXQXKBWP
+      AURWGWPPZXPXJEXRXNXHXOXIXRWHWTXGWGWPCTUSWGWPXFUTVAVBVCVDXJXMEOVFXFOPZXHXL
+      XIWQXSXGXDWTXFOCTVGXFOWPVHVAVCVQVIVJVKVLVMUJVNVOVPVRVSVTWEWKADADCWAVEWBWC
+      $.
+  $}
+
+  ${
+    $d A x y $.
+    $( A class has a unique element just in case it has a unique proper subset.
+       (Contributed by Adrian Ducourtial, 26-Oct-2026.) $)
+    elpsseu $p |- ( E! x x e. A <-> E! y y C. A ) $=
+      ( cv wcel wex wmo wa wpss weu elpssex elpssmo anbi12i df-eu 3bitr4i ) ADC
+      EZAFZPAGZHBDCIZBFZSBGZHPAJSBJQTRUAABCKABCLMPANSBNO $.
+  $}
+
+  ${
+    $d A u y $.  $d V u x $.  $d A v x y $.
+    $( Weaker version of ~ elpssmo with sethood antecedent.  Unlike the latter,
+       this theorem does not depend on ~ ax-pr for its proof.  (Contributed by
+       Adrian Ducourtial, 20-Dec-2026.) $)
+    elpssmow $p |- ( A e. V -> ( E* x x e. A <-> E* y y C. A ) ) $=
+      ( vu vv wcel cv wpss wa weq wi wal w3a c0 wceq wn ex com23 psseq1 wmo csn
+      elpssmolem vsnid n0ii simp1 velsn notbii wss ssnelpss snssi sylan2br noel
+      syl11 3imp21 0ss ax-mp mpan2 ancli mo4 ssexg ancoms sylan2 anbi1d imbi12d
+      cvv eqeq1 albidv spcgv syl biimtrid 0ex anbi2d eqeq2 spcv syl6 an4s an31s
+      imp syl2anc impd 3expia 3impia mt3i equcomd 3expib alrimivv eleq1w sylibr
+      3comr impbid2 ) CDGZAHZCGZAUAZBHZCIZBUAZABCUCWLWRWOWLWRJZWNEHZCGZJZAEKZLZ
+      EMAMWOWSXDAEWSWNXAXCWSWNXANEAWNXAWSEAKZWNXAWSNXEWMUBZOPZWMXFAUDUEWNXAWSXE
+      QZXGLXBXHWSXGWNXAXHWSXGLWNXAXHNZWLWRXGXIWNXFCIZWLWRXGLZLWNXAXHUFXAWNXHXJX
+      AXHWNXJXAXHWNXJLZXHXAWTXFGZQZXLXMXEEWMUGUHXFCUIZXAXNJXJWNXFCWTUJWMCUKZUNU
+      LRSUOWNXJJWLXKWLXJWNXKWNWLXJJWNOCIZJXKWNXQWNWMOGQZXQWMUMOCUIWNXRJXQLCUPOC
+      WMUJUQURUSWLWNXJXQXKWLWNJZXJXQJZXKXSWRXTXGXSWRXJFHZCIZJZXFYAPZLZFMZXTXGLZ
+      WRWQYBJZBFKZLZFMZBMZXSYFWQYBBFWPYACTUTXSXFVFGZYLYFLWNWLXOYMXPXOWLYMXFCDVA
+      VBVCYKYFBXFVFWPXFPZYJYEFYNYHYCYIYDYNWQXJYBWPXFCTVDWPXFYAVGVEVHVIVJVKYEYGF
+      OVLYAOPZYCXTYDXGYOYBXQXJYAOCTVMYAOXFVNVEVOVPSVSVQVCVRRVTWAWBSWCWDWJWEWFWG
+      WNXAAEAECWHUTWIRWK $.
+    $( $j usage 'elpssmow' avoids 'ax-pr'; $)
+  $}
+
+  ${
+    $d V x $.  $d A x y $.
+    $( Weaker version of ~ elpsseu with sethood antecedent.  (Contributed by
+       Adrian Ducourtial, 20-Dec-2026.) $)
+    elpsseuw $p |- ( A e. V -> ( E! x x e. A <-> E! y y C. A ) ) $=
+      ( wcel cv wex wmo wa wpss weu elpssex a1i elpssmow anbi12d df-eu 3bitr4g
+      wb ) CDEZAFCEZAGZTAHZIBFCJZBGZUCBHZITAKUCBKSUAUDUBUEUAUDRSABCLMABCDNOTAPU
+      CBPQ $.
+    $( $j usage 'elpsseuw' avoids 'ax-pr'; $)
+  $}
+
+
+$(
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+  Grounded and founded sets
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+$)
+
   ${
     $d M m $.  $d V m $.  $d f g m n $.  $d f g n x $.  $d M f n x $.
     $d V f n x $.
@@ -599308,57 +599434,6 @@ $)
       UVAKAKAVCZUVOUUTUYKUVNUUSEUYKUVMUULUUIUURUVLUUKUUJYRYSUUAUUBYTUVSUVJKDKDV
       CZUVRUVICUYLUVQUVCUVHKDCUUCUUDUUEYTUUFIJUUG $.
     $( $j usage 'groundfoundeq' avoids 'ax-reg'; $)
-  $}
-
-  ${
-    $d A x y $.
-    $( A class has an element just in case it has a proper subset.
-       (Contributed by Adrian Ducourtial, 26-Oct-2026.) $)
-    elpssex $p |- ( E. x x e. A <-> E. y y C. A ) $=
-      ( cv wcel wex wpss wss wne 0ss a1i ne0i necomd df-pss sylanbrc 0ex psseq1
-      c0 syl exlimiv spcev wn wa pssnel exsimpl impbii ) ADZCEZAFZBDZCGZBFZUHUL
-      AUHRCGZULUHRCHZRCIUMUNUHCJKUHCRCUGLMRCNOUKUMBRPUJRCQUASTUKUIBUKUHUGUJEUBZ
-      UCAFUIAUJCUDUHUOAUESTUF $.
-  $}
-
-  ${
-    $d A u y $.  $d A v w z $.  $d A v w x y $.
-    $( Uniqueness of elements is equivalent to uniqueness of proper subsets.
-       (Contributed by Adrian Ducourtial, 26-Oct-2026.) $)
-    elpssmo $p |- ( E* x x e. A <-> E* y y C. A ) $=
-      ( vu vv vw vz cv wcel wmo wpss weq wi wal wex c0 wceq wa wn imbi12d pssss
-      cvv 0ex a1i sseld alrimiv eleq1w cbvmovw dfmo equequ1 spvv com12 equcomiv
-      wb syl6 equequ2 imbi2d albidv exlimiv sylbi elequ1 notbid biimprcd imim2d
-      alimdv syl9 impcomd exlimdv pssnel impel alsyl syl2an2 pm2.01 sylg sylibr
-      ibd eq0 eqeq2 spcedv w3a csn vsnid n0ii simp1 velsn notbii ssnelpss snssi
-      ex wss syl11 sylan2br com23 3imp21 noel 0ss ax-mp mpan2 psseq1 mo4 anbi1d
-      vsnex eqeq1 spcv anbi2d ancomsd sylan syl2anc 3expia 3impia 3comr equcomd
-      syl mt3i 3expib alrimivv impbii ) AHZCIZAJZBHZCKZBJZXTYBBDLZMZBNZDOYCXTYF
-      YBYAPQZMZBNDUBPPUBIXTUCUDXTYHBXTYBYGXTYBRZEHZYAIZSZENYGYIYKYLMZYLEYBYKYJC
-      IZMZENXTYNYLMZENZYMENYBYOEYBYACYJYACUAUEUFXTFHZCIZYRYAIZSZRZFOYQYBXTUUBYQ
-      FXTUUAYSYQXTYSYNEFLZMZENZUUAYQXTYNEJZYSUUEMZXSYNAEAECUGZUHUUFYNEGLZMZENZG
-      OUUGYNEGUIUUKUUGGYSUUKUUEYSUUKUUEYSUUKGFLZUUKUUEUNYSUUKFGLZUULUUKYSUUMUUJ
-      YSUUMMEFUUCYNYSUUIUUMEFCUGEFGUJTUKULFGUMUOUULUUJUUDEUULUUIUUCYNGFEUPUQURU
-      OVPULUSUTUTUUAUUDYPEUUAUUCYLYNUUCYLUUAUUCYKYTEFBVAVBVCVDVEVFVGVHFYACVIVJY
-      KYNYLEVKVLYKVMVNEYAVQVOWIUFDHZPQZYEYHBUUOYDYGYBUUNPYAVRUQURVSYBBDUIVOYCXS
-      YNRZAELZMZENANXTYCUURAEYCXSYNUUQYCXSYNVTEAXSYNYCEALZXSYNYCVTUUSXRWAZPQZXR
-      UUTAWBWCXSYNYCUUSSZUVAMUUPUVBYCUVAXSYNUVBYCUVAMZXSYNUVBVTXSUUTCKZUVCXSYNU
-      VBWDYNXSUVBUVDYNUVBXSUVDYNUVBXSUVDMZUVBYNYJUUTIZSZUVEUVFUUSEXRWEWFUUTCWJY
-      NUVGRUVDXSUUTCYJWGXRCWHWKWLWIWMWNXSPCKZUVDUVCXSXRPISZUVHXRWOPCWJXSUVIRUVH
-      MCWPPCXRWGWQWRYCUVHUVDRUVAYCUVDUVHUVAYCUVDYRCKZRZUUTYRQZMZFNZUVDUVHRZUVAM
-      ZYCYBUVJRZBFLZMZFNZBNUVNYBUVJBFYAYRCWSWTUVTUVNBUUTAXBYAUUTQZUVSUVMFUWAUVQ
-      UVKUVRUVLUWAYBUVDUVJYAUUTCWSXAYAUUTYRXCTURXDUTUVMUVPFPUCYRPQZUVKUVOUVLUVA
-      UWBUVJUVHUVDYRPCWSXEYRPUUTVRTXDXMXFULXGXHXIWMXJXNXKXLXOXPXSYNAEUUHWTVOXQ
-      $.
-  $}
-
-  ${
-    $d A x y $.
-    $( A class has a unique element just in case it has a unique proper subset.
-       (Contributed by Adrian Ducourtial, 26-Oct-2026.) $)
-    elpsseu $p |- ( E! x x e. A <-> E! y y C. A ) $=
-      ( cv wcel wex wmo wa wpss weu elpssex elpssmo anbi12i df-eu 3bitr4i ) ADC
-      EZAFZPAGZHBDCIZBFZSBGZHPAJSBJQTRUAABCKABCLMPANSBNO $.
   $}
 
 
@@ -894770,6 +894845,166 @@ $)
       UIARBRZQFSZCVLTVSCOTVLVKOVIHVKUJVJUKULVMVRVSCVLVMVNVLPZVRQQZVPFSZVRFRVSVT
       WBVMVRCDVLEFVIVOLMHCVKHCUMVHVOLVGVNDJUQUNUOZUPURWAVRFVMVTVRUSUTVPVRFVAVBA
       BCDVLEWCGVCVDVSCVLOVEVF $.
+  $}
+
+$(
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+  Extending simple paths
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+
+  In an undirected pseudograph, a simple path can be extended by one edge to
+  any vertex adjacent to its last vertex that has not yet occurred on the path.
+  Thus every neighbor of the last vertex of a longest simple path is already on
+  the path.
+
+$)
+
+  $( The vertices of a simple path are distinct, so the converse of the vertex
+     word ` P ` is a function.  As in ~ upgrwlkdvspth , dv stands for distinct
+     vertices.  (Contributed by Mingli Yuan, 11-Aug-2026.) $)
+  spthdv $p |- ( F ( SPaths ` G ) P -> Fun `' P ) $=
+    ( cspths cfv wbr ctrls ccnv wfun isspth simprbi ) BACDEFBACGEFAHIABCJK $.
+
+  ${
+    $d G f $.  $d P f $.
+    $( In an undirected pseudograph, a walk given by a word of distinct
+       vertices admits a sequence of edge indices making it a simple path.
+       This is the word version of ~ upgrwlkdvspth .  (Contributed by Mingli
+       Yuan, 11-Aug-2026.)  (Revised by Mingli Yuan, 20-Dec-2026.) $)
+    upgrwwlkdvspth $p |- ( ( G e. UPGraph /\ P e. ( WWalks ` G ) /\
+                              Fun `' P ) ->
+                            E. f f ( SPaths ` G ) P ) $=
+      ( cupgr wcel cwwlks cfv ccnv wfun w3a cv cwlks wbr cspths wlkiswwlksupgr2
+      wex imp 3adant3 wa adantr simp1 simpr upgrwlkdvspth syl3anc ex eximdv mpd
+      simp3 ) CDEZACFGEZAHIZJZBKZACLGMZBPZUMACNGMZBPUIUJUOUKUIUJUOABCOQRULUNUPB
+      ULUNUPULUNSUIUNUKUPULUIUNUIUJUKUATULUNUBULUKUNUIUJUKUHTAUMCUCUDUEUFUG $.
+  $}
+
+  ${
+    $d G f $.  $d N f $.  $d W f $.
+    $( The vertices of a simple path of length ` N ` are distinct.  Apply
+       ~ spthdv to an edge sequence supplied by ~ wspthnp .  (Contributed by
+       Mingli Yuan, 11-Aug-2026.)  (Revised by Mingli Yuan, 20-Dec-2026.) $)
+    wspthndv $p |- ( W e. ( N WSPathsN G ) -> Fun `' W ) $=
+      ( vf cwwspthsn co wcel cv cspths cfv wbr wex ccnv wfun cn0 cvv wa cwwlksn
+      wspthnp simp3d spthdv exlimiv syl ) CBAEFGZDHZCAIJKZDLZCMNZUDBOGAPGQCBARF
+      GUGDABCSTUFUHDCUEAUAUBUC $.
+  $}
+
+  $( The vertex word of a simple path of length ` N ` is a word over the vertex
+     set of the graph.  (Contributed by Mingli Yuan, 11-Aug-2026.) $)
+  wspthnwrd $p |- ( W e. ( N WSPathsN G ) ->
+                         W e. Word ( Vtx ` G ) ) $=
+    ( cwwspthsn co wcel cwwlksn cfv cword wspthsswwlkn sseli cn0 chash c1 caddc
+    cvtx wceq wwlknbp1 simp2d syl ) CBADEZFCBAGEZFZCAPHIFZUAUBCABJKUCBLFUDCMHBN
+    OEQABCRST $.
+
+  $( The vertex word of a simple path of length ` N ` maps its domain
+     one-to-one into the vertex set.  Combine ~ wspthnwrd and ~ wspthndv using
+     ~ df-f1 .  (Contributed by Mingli Yuan, 11-Aug-2026.) $)
+  wspthnf1vtx $p |- ( W e. ( N WSPathsN G ) ->
+      W : dom W -1-1-> ( Vtx ` G ) ) $=
+    ( cwwspthsn co wcel cdm cvtx cfv wf1 wf ccnv wfun cc0 chash cfzo cword wceq
+    wspthnwrd syl wrddm eqcomd wrdf feq2dd wspthndv wa wb df-f1 a1i mpbir2and )
+    CBADEFZCGZAHIZCJZULUMCKZCLMZUKNCOIPEZULUMCUKCUMQFZUQULRABCSZURULUQUMCUAUBTU
+    KURUQUMCKUSUMCUCTUDABCUEUNUOUPUFUGUKULUMCUHUIUJ $.
+
+  $( Appending a vertex ` S ` outside the range of ` W ` preserves injectivity
+     of the vertex word.  No adjacency assumption is needed.  (Contributed by
+     Mingli Yuan, 11-Aug-2026.)  (Revised by Mingli Yuan, 20-Dec-2026.) $)
+  wspthnextf1 $p |- ( ( W e. ( N WSPathsN G ) /\
+                         S e. ( Vtx ` G ) /\ -. S e. ran W ) ->
+      ( W ++ <" S "> ) : dom ( W ++ <" S "> ) -1-1-> ( Vtx ` G ) ) $=
+    ( cwwspthsn co wcel cvtx cfv crn w3a cs1 3ad2ant1 3ad2ant2 cdm wf1 cin wceq
+    wn c0 cvv fvexd cword wspthnwrd s1cl wspthnf1vtx s1f1 csn s1rn ineq2d simp3
+    id disjsn sylibr eqtrd ccatf1 ) DCBEFGZABHIZGZADJZGSZKZDALZURUAVBBHUBUQUSDU
+    RUCZGVABCDUDMUSUQVCVDGVAAURUENUQUSDOURDPVABCDUFMUSUQVCOURVCPVAUSURAUSULUGNV
+    BUTVCJZQUTAUHZQZTVBVEVFUTUSUQVEVFRVAAURUINUJVBVAVGTRUQUSVAUKUTAUMUNUOUP $.
+
+  $( After appending a vertex outside the range of ` W ` , the converse of the
+     extended word is a function.  This expresses the distinctness of its
+     vertices.  (Contributed by Mingli Yuan, 11-Aug-2026.) $)
+  wspthnextdv $p |- ( ( W e. ( N WSPathsN G ) /\
+                          S e. ( Vtx ` G ) /\ -. S e. ran W ) ->
+                         Fun `' ( W ++ <" S "> ) ) $=
+    ( cwwspthsn wcel cvtx cfv crn w3a cs1 cconcat cdm wf1 ccnv wfun wspthnextf1
+    co wn wf df-f1 simprbi syl ) DCBERFABGHZFADIFSJDAKLRZMZUDUENZUEOPZABCDQUGUF
+    UDUETUHUFUDUEUAUBUC $.
+
+  $( Appending a vertex adjacent to the last vertex of a simple path of length
+     ` N ` gives a walk of length ` N + 1 ` .  The appended vertex may already
+     occur on the path.  (Contributed by Mingli Yuan, 11-Aug-2026.)  (Revised
+     by Mingli Yuan, 20-Dec-2026.) $)
+  wspthnextwwlk $p |- ( ( W e. ( N WSPathsN G ) /\
+                           S e. ( Vtx ` G ) /\
+                           { ( lastS ` W ) , S } e. ( Edg ` G ) ) ->
+      ( W ++ <" S "> ) e. ( ( N + 1 ) WWalksN G ) ) $=
+    ( cwwspthsn co wcel cwwlksn cvtx cfv clsw cpr cedg cs1 cconcat wspthsswwlkn
+    c1 caddc sseli eqid wwlksnext syl3an1 ) DCBEFZGDCBHFZGABIJZGDKJALBMJZGDANOF
+    CQRFBHFGUCUDDBCPSADUFBCUEUETUFTUAUB $.
+
+  $( Lemma for ~ wspthnext .  Adjacency gives a walk one edge longer by
+     ~ wspthnextwwlk .  The condition that ` S ` is new gives distinct vertices
+     by ~ wspthnextdv .  (Contributed by Mingli Yuan, 11-Aug-2026.)  (Revised
+     by Mingli Yuan, 20-Dec-2026.) $)
+  wspthnextlem $p |- ( ( W e. ( N WSPathsN G ) /\
+                         S e. ( Vtx ` G ) /\
+                         ( { ( lastS ` W ) , S } e. ( Edg ` G ) /\
+                           -. S e. ran W ) ) ->
+      ( ( W ++ <" S "> ) e. ( ( N + 1 ) WWalksN G ) /\
+        Fun `' ( W ++ <" S "> ) ) ) $=
+    ( cwwspthsn co wcel cvtx cfv clsw cpr crn wn wa w3a cs1 cconcat c1 syld3an3
+    cedg caddc cwwlksn ccnv wfun simp3 simpld wspthnextwwlk simprd wspthnextdv
+    jca ) DCBEFGZABHIGZDJIAKBTIGZADLGMZNZOZDAPQFZCRUAFBUBFGZUQUCUDZUKULUOUMURUP
+    UMUNUKULUOUEZUFABCDUGSUKULUOUNUSUPUMUNUTUHABCDUISUJ $.
+
+  ${
+    $d G f $.  $d S f $.  $d W f $.
+    $( In an undirected pseudograph, appending a vertex adjacent to the last
+       vertex of a simple path extends the path by one edge if the vertex does
+       not already occur on the path.  Use ~ upgrwwlkdvspth to obtain the edge
+       indices of the extended path.  (Contributed by Mingli Yuan,
+       11-Aug-2026.) $)
+    wspthnext $p |- ( ( G e. UPGraph /\
+        ( W e. ( N WSPathsN G ) /\ S e. ( Vtx ` G ) /\
+          ( { ( lastS ` W ) , S } e. ( Edg ` G ) /\ -. S e. ran W ) ) ) ->
+        ( W ++ <" S "> ) e. ( ( N + 1 ) WSPathsN G ) ) $=
+      ( vf cupgr wcel cwwspthsn co cvtx cfv clsw cpr cedg crn wn wa w3a cs1 syl
+      cconcat c1 caddc cwwlksn cv cspths wbr wex ccnv simpr wspthnextlem simpld
+      wfun cwwlks simpl wwlkswwlksn simprd 3jca upgrwwlkdvspth iswspthn sylibr
+      jca ) BFGZDCBHIGABJKGDLKAMBNKGADOGPQRZQZDASUAIZCUBUCIZBUDIGZEUEVFBUFKUGEU
+      HZQVFVGBHIGVEVHVIVEVHVFUIUMZVEVDVHVJQVCVDUJABCDUKTZULZVEVCVFBUNKGZVJRVIVE
+      VCVMVJVCVDUOVEVHVMVLBVGVFUPTVEVHVJVKUQURVFEBUSTVBEBVGVFUTVA $.
+  $}
+
+  ${
+    $d G m w $.  $d N m w $.  $d S m w $.  $d W m w $.  $d m w $.
+    $( In an undirected pseudograph, every vertex joined by an edge to the last
+       vertex of a longest simple path occurs on the path.  If ` S ` did not
+       occur in ` W ` , ~ wspthnext would give a simple path of length
+       ` ( N + 1 ) ` , contradicting the upper bound ` N ` .
+
+       Here ` N ` counts the edges of the path represented by ` W ` .  If
+       ` N = 0 ` , the path consists of a single vertex.  The conclusion then
+       says that ` S ` is that vertex, so the edge in the antecedent is a loop
+       in ` G ` .  (Contributed by Mingli Yuan, 11-Aug-2026.)  (Revised by
+       Mingli Yuan, 20-Dec-2026.)  (Revised by Mingli Yuan, 22-Dec-2026.) $)
+    wspthmaxend $p |- ( ( ( G e. UPGraph /\
+          W e. ( N WSPathsN G ) /\
+          A. m A. w ( w e. ( m WSPathsN G ) -> m <_ N ) ) /\
+        ( S e. ( Vtx ` G ) /\
+          { ( lastS ` W ) , S } e. ( Edg ` G ) ) ) ->
+        S e. ran W ) $=
+      ( wcel cwwspthsn co cv cle wbr wi wal cfv wa c1 caddc wn cvv w3a cvtx cpr
+      cupgr clsw cedg crn clt cn0 simpl2 wspthnn0 nn0re 3syl ltp1d peano2re syl
+      cr ltnled mpbid cs1 cconcat simpll3 simpll1 simpll2 simplrl simplrr simpr
+      jca wspthnext syl13anc ovex wceq simpl oveq1d eleq12d breq1d spc2gv mp2an
+      imbi12d sylc ex mt3d ) DUDGZFEDHIGZAJZCJZDHIZGZWFEKLZMZANCNZUAZBDUBOGZFUE
+      OBUCDUFOGZPZPZBFUGGZEQRIZEKLZWPEWRUHLWSSWPEWPWDEUIGEUQGZWCWDWKWOUJDEFUKEU
+      LUMZUNWPEWRXAWPWTWRUQGXAEUOUPURUSWPWQSZWSWPXBPZWKFBUTZVAIZWRDHIZGZWSWCWDW
+      KWOXBVBXCWCWDWMWNXBPXGWCWDWKWOXBVCWCWDWKWOXBVDWLWMWNXBVEXCWNXBWLWMWNXBVFW
+      PXBVGVHBDEFVIVJWRTGXETGWKXGWSMZMEQRVKFXDVAVKWJXHCAWRXETTWFWRVLZWEXEVLZPZW
+      HXGWIWSXKWEXEWGXFXIXJVGXKWFWRDHXIXJVMZVNVOXKWFWREKXLVPVSVQVRVTWAWB $.
   $}
 
 $(
