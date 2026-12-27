@@ -187230,6 +187230,40 @@ $)
         ZVETZLMNORQUIAIVGEUJSZVJUMSZCEVFPVJTVHVKTAEFGKNOUKAIDVKQADFUMSVKMAFVJUM
         AEFGUNVBKNOUOUPUQURABCEFVEGHJKPLVINORUSUTVA $.
     $}
+
+    $d ph y $.  $d C y $.  $d F y $.  $d G y $.  $d I f y $.  $d R y $.
+    $d .x. y $.  $d X f y $.  $d Y f y $.  $d .0. y $.
+    mplmon2mul.r $e |- ( ph -> R e. CRing ) $.
+    mplmon2mul.t $e |- .xb = ( .r ` P ) $.
+    mplmon2mul.u $e |- .x. = ( .r ` R ) $.
+    mplmon2mulfi.x $e |- ( ph -> X e. ( NN0 ^m I ) ) $.
+    mplmon2mulfi.y $e |- ( ph -> Y e. ( NN0 ^m I ) ) $.
+    mplmon2mul.f $e |- ( ph -> F e. C ) $.
+    mplmon2mul.g $e |- ( ph -> G e. C ) $.
+    $( Product of scaled monomials.  (Contributed by Stefan O'Rear,
+       8-Mar-2015.) $)
+    mplmon2mulfi $p |- ( ph
+        -> ( ( y e. ( NN0 ^m I ) |-> if ( y = X , F , .0. ) ) .xb
+            ( y e. ( NN0 ^m I ) |-> if ( y = Y , G , .0. ) ) ) =
+          ( y e. ( NN0 ^m I ) |-> if ( y = ( X oF + Y ) ,
+            ( F .x. G ) , .0. ) ) ) $=
+      ( cn0 cmap co cv wceq cur cfv cif cmpt cvsca caddc cof casa wcel csca cbs
+      cfn ccrg mplassafi syl2anc mplsca fveq2d eleqtrd crngringd mplmonfi clmod
+      eqtrid eqid assalmod syl lmodvscld assaass syl13anc assaassr oveq2d cmulr
+      mplmonmulfi psrbagaddclfi syl3anc lmodvsass eqtr2id oveq1d 3eqtr2d 3eqtrd
+      oveqd mplmon2fi oveq12d ringcld 3eqtr3d ) AHBUEJUFUGZBUHZKUIZEUJUKZMULUMZ
+      DUNUKZUGZIBWNWOLUIZWQMULUMZWSUGZFUGZHIGUGZBWNWOKLUOUPUGZUIZWQMULUMZWSUGZB
+      WNWPHMULUMZBWNXAIMULUMZFUGBWNXGXEMULUMAXDHWRXCFUGZWSUGZHIWRXBFUGZWSUGZWSU
+      GZXIADUQURZHDUSUKZUTUKZURZWRDUTUKZURZXCYAURXDXMUIAJVAURZEVBURXQQRDEJNVCVD
+      ZAHCXSUCACEUTUKXSPAEXRUTADEJVAVBNQRVEZVFVKZVGZABYADEWQJKMNYAVLZOWQVLZQAER
+      VHZUAVIZAIWSXRXSYADXBYHXRVLZWSVLZXSVLZAXQDVJURZYDDVMVNZAICXSUDYFVGZABYADE
+      WQJLMNYHOYIQYJUBVIZVOHXSWSFXRYADWRXCYHYLYNYMSVPVQAXLXOHWSAXQIXSURZYBXBYAU
+      RXLXOUIYDYQYKYRIXSWSFXRYADWRXBYHYLYNYMSVRVQVSAXPHIXHWSUGZWSUGZHIXRVTUKZUG
+      ZXHWSUGZXIAXOYTHWSAXNXHIWSABYADEFWQJKLMNYHOYIQYJUASUBWAVSVSAYOXTYSXHYAURU
+      UDUUAUIYPYGYQABYADEWQJXFMNYHOYIQYJAKWNURLWNURYCXFWNURUAUBQKLJWBWCZVIHIWSU
+      UBXRXSYADXHYHYLYMYNUUBVLWDVQAUUCXEXHWSAUUBGHIAGEVTUKUUBTAEXRVTYEVFWEWIWFW
+      GWHAWTXJXCXKFABCDEWSWQJKHMNYMYIOPQYJUAUCWJABCDEWSWQJLIMNYMYIOPQYJUBUDWJWK
+      ABCDEWSWQJXFXEMNYMYIOPQYJUUEACEGHIPTYJUCUDWLWJWM $.
   $}
 
 
