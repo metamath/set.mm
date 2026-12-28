@@ -93,6 +93,8 @@ make a github issue.)
 
 DONE:
 Date      Old         New         Notes
+28-Dec-26 ---         ---         Moved section "Eisenstein integers - basic
+                                  theorems"  from AV's mathbox to main set.mm
 28-Dec-26 cnfldsrngbas [same]     Moved from AV's mathbox to main set.mm 
 28-Dec-26 cnfldsrngadd [same]     Moved from AV's mathbox to main set.mm 
 28-Dec-26 cnfldsrngmul [same]     Moved from AV's mathbox to main set.mm

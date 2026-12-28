@@ -421440,6 +421440,177 @@ $)
 
 
 $(
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+  Eisenstein integers - basic theorems
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+
+  The _Eisenstein integers_ are complex numbers which are constructed by
+  adjoining the basic cubic root of unity to the integers:
+  ` ( Z[] `` ( bRoU `` 3 ) ) `.  This is analog to the construction of Gaussian
+  integers where the basic 4th root of unity ` _i ` is adjoined to the
+  integers: ` Z[i] = ( Z[] `` _i ) = ( Z[] `` ( bRoU `` 4 ) ) ` , see ~ df-gz ,
+  ~ gzilaz and ~ bru4 .
+
+  With a possible definition of "linear adjunctions of a complex number to the
+  ring of integers" ` Z[]l ` , see ~ df-laz , the set of Eisenstein integers
+  can be denoted by ` ( Z[]l `` ( bRoU `` 3 ) ) `, see ~ ezsubrgOLD resp.
+  ~ ezlbru3b without an explicit definition for linear adjunctions.  This
+  corresponds to Wikipedia ("Eisenstein integer", 27-Oct-2026,
+  ~ https://en.wikipedia.org/wiki/Eisenstein_integer ): "the Eisenstein
+  integers (named after Gotthold Eisenstein) ... are the complex numbers of the
+  form ` z = a + b _om ` where ` a ` and ` b ` are integers and ` _om ` is a
+  primitive (hence non-real) cube root of unity."
+
+$)
+
+  ${
+    $d A a b x $.  $d a b i j x $.
+    $( A complex number is an Eisenstein integer iff it is a linear combination
+       of the basic cube root of unity over the integers.  This corresponds to
+       the definition in Wikipedia.  (Contributed by AV, 20-Nov-2026.) $)
+    ezlbru3b $p |- ( A e. ( Z[] ` ( bRoU ` 3 ) )
+               <-> E. a e. ZZ E. b e. ZZ A = ( a + ( b x. ( bRoU ` 3 ) ) ) ) $=
+      ( vx vi vj cv c3 cfv cmul co caddc wceq cz wrex cc wcel wa 3nn a1i caz cn
+      cbru crab eqeq1 2rexbidv elrab brucn c2 cexp c1 oveq1 oveq1d eqeq2d oveq2
+      cneg neg1z bru3sqbru2 2rspcedvdw lazssazeq eqcomd ax-mp eleq2i zcn adantr
+      eqid adantl mulcld addcld eleq1 syl5ibrcom rexlimivv pm4.71ri 3bitr4i ) A
+      DGZBGZCGZHUCIZJKZLKZMZCNOBNOZDPUDZQAPQZAVTMZCNOBNOZRAVRUAIZQWFWBWFDAPVOAM
+      WAWEBCNNVOAVTUEUFUGWGWCAHUBQZWGWCMSWHWCWGWHDEFVRBCHUHZWHVRUIUJKZEGZVRJKZF
+      GZLKZMWJUKUPZVRJKZWMLKZMWJWPWOLKZMZEFWOWONNWKWOMZWNWQWJWTWLWPWMLWKWOVRJUL
+      UMUNWMWOMWQWRWJWMWOWPLUOUNWONQWHUQTZXAWSWHVRVRVFURTUSUTVAVBVCWFWDWEWDBCNN
+      VPNQZVQNQZRZWDWEVTPQXDVPVSXBVPPQXCVPVDVEXDVQVRXCVQPQXBVQVDVGVRPQZXDWHXESW
+      IVBTVHVIAVTPVJVKVLVMVN $.
+  $}
+
+  $( The Eisenstein integers form a subring of the complex numbers.
+     (Contributed by AV, 26-Oct-2026.)  (Revised by AV, 20-Nov-2026.) $)
+  ezsubrg $p |- ( Z[] ` ( bRoU ` 3 ) ) e. ( SubRing ` CCfld ) $=
+    ( c3 cn wcel cbru cfv cc caz ccnfld csubrg 3nn brucn azsubrg mp2b ) ABCADEZ
+    FCNGEHIECJAKNLM $.
+
+  $( The square of the basic cube root of unity is an Eisenstein integer.
+     (Contributed by AV, 26-Oct-2026.)  Proof prepared with AI assistance from
+     OpenAI Codex.  (Revised by Beckett Kaplinski, 28-Nov-2026.) $)
+  ezbrusqcl $p |- ( ( bRoU ` 3 ) ^ 2 ) e. ( Z[] ` ( bRoU ` 3 ) ) $=
+    ( c3 cbru cfv c2 cexp co cneg cmul caddc neg1cn wcel ax-mp neg1z ccnfld syl
+    c1 wa zelaz syl2anc syl3anc caz eqid bru3sqbru2 cn 3nn brucn mulcli addcomi
+    cc eqtri cz csubrg simpl azsubrg simprl adcnelaz cnfldmul subrgmcl cnfldadd
+    wi simprr subrgacl ex mp2an eqeltri ) ABCZDEFZPGZVHVFHFZIFZVFUACZVGVIVHIFVJ
+    VFVFUBUCVIVHVHVFJAUDKVFUIKZUEAUFLZUGJUHUJVHUKKZVNVJVKKZMMVLVNVNQZVOUTVMVLVP
+    VOVLVPQZVKNULCKZVHVKKZVIVKKZVOVQVLVRVLVPUMZVFUNOZVQVLVNVSWAVLVNVNUOVHVFRSVQ
+    VRVSVFVKKZVTWBVQVLVNVSWAVLVNVNVAVHVFRSVQVLWCWAVFUPOVKNHVHVFUQURTVKINVHVIUSV
+    BTVCLVDVE $.
+
+  $( The Eisenstein integers are a subset of the complex numbers.  (Contributed
+     by AV, 26-Oct-2026.)  (Revised by AV, 20-Nov-2026.) $)
+  ezsscn $p |- ( Z[] ` ( bRoU ` 3 ) ) C_ CC $=
+    ( c3 cbru cfv caz ccnfld csubrg wcel cc wss ezsubrg subrgccsscc ax-mp ) ABC
+    DCZEFCGMHIJMKL $.
+
+  $( The Eisenstein integers form an integral domain.  (Contributed by AV,
+     26-Oct-2026.)  (Revised by AV, 20-Nov-2026.) $)
+  ezidom $p |- ( CCfld |`s ( Z[] ` ( bRoU ` 3 ) ) ) e. IDomn $=
+    ( ccnfld c3 cbru cfv caz cress co eqid ezsubrg subrgccidom ) ABCDEDZFGZKLHI
+    J $.
+
+  $( Splitting a linear combination of the basic cube root of unity in its real
+     and imaginary parts.  (Contributed by AV, 21-Nov-2026.) $)
+  lbru3reim $p |- ( ( A e. CC /\ B e. CC ) -> ( A + ( B x. ( bRoU ` 3 ) ) )
+                           = ( ( A - ( B / 2 ) )
+                               + ( _i x. ( ( sqrt ` 3 ) x. ( B / 2 ) ) ) ) ) $=
+    ( cc wcel wa c3 cfv cmul co caddc c2 cdiv ci wceq a1i oveq2d neg1cn 3eqtr2d
+    ax-icn mulcld cbru cneg csqrt cmin eqid bru3val simpr 2cnd 3cn sqrtcl ax-mp
+    c1 mulcli addcli cc0 wne div32d halfcld mulcomd adddird eqtrd simpl addassd
+    2ne0 halfcl addneg1mul sylan2 mulassd oveq12d ) ACDZBCDZEZABFUAGZHIZJIAULUB
+    ZBKLIZHIZMFUCGZHIZVPHIZJIZJIAVQJIZVTJIAVPUDIZMVRVPHIHIZJIVLVNWAAJVLVNBVOVSJ
+    IZKLIZHIVPWEHIZWAVLVMWFBHVMWFNVLVMVMUEUFOPVLBKWEVJVKUGZVLUHWECDVLVOVSQMVRSF
+    CDVRCDZUIFUJUKZUMZUNOZKUOUPVLVDOUQVLWGWEVPHIWAVLVPWEVLBWHURZWLUSVLVOVSVPVOC
+    DVLQOZVSCDVLWKOZWMUTVARPVLAVQVTVJVKVBVLVOVPWNWMTVLVSVPWOWMTVCVLWBWCVTWDJVKV
+    JVPCDWBWCNBVEAVPVFVGVLMVRVPMCDVLSOWIVLWJOWMVHVIR $.
+
+  ${
+    $d Z a b $.
+    $( An Eisenstein integer expressed by its real and imaginary parts.
+       (Contributed by AV, 21-Nov-2026.) $)
+    ezreim $p |- ( Z e. ( Z[] ` ( bRoU ` 3 ) )
+                   -> Z = ( ( ( Re ` Z ) + ( ( Im ` Z ) / ( sqrt ` 3 ) ) )
+                            + ( ( ( 2 x. ( Im ` Z ) ) / ( sqrt ` 3 ) )
+                                x. ( bRoU ` 3 ) ) ) ) $=
+      ( va vb c3 cfv wcel cmul co caddc wceq cz cre cdiv c2 cc cr adantr oveq1d
+      a1i cc0 cbru caz cv wrex cim csqrt ezlbru3b wa ci lbru3reim syl2an eqeq2d
+      cmin zcn biimpa zre adantl rehalfcld resubcld 3re 3pos sqrtpclii remulcld
+      fveq2 crimd sylan9eqr crred w3a halfcld 3cn sqrtcl ax-mp wne 3ne0 cle wbr
+      wb 0re ltleii sqrt00 nemtbir neir divcan3d oveq2d npcand eqtr2d 2cnd 2ne0
+      mp2an divassd eqcomd mulcld divcan2d eqtrd oveq12d 3ad2ant1 simp1lr simp3
+      oveq1 3ad2ant2 oveq2 3eqtr4d mpd3an23 mpdan ex rexlimivv sylbi ) ADUAEZUB
+      EFABUCZCUCZXHGHZIHZJZCKUDBKUDAALEZAUEEZDUFEZMHZIHZNXOGHZXPMHZXHGHZIHZJZAB
+      CUGXMYCBCKKXIKFZXJKFZUHZXMYCYFXMUHZAXIXJNMHZUMHZUIXPYHGHZGHIHZJZYCYFXMYLY
+      FXLYKAYDXIOFZXJOFXLYKJYEXIUNZXJUNZXIXJUJUKULUOYGYLUHZXOYJJZXNYIJZYCYLYGXO
+      YKUEEZYJAYKUEVDYFYSYJJXMYFYIYJYFXIYHYDXIPFYEXIUPQYFXJYEXJPFYDXJUPUQURZUSZ
+      YFXPYHXPPFYFDUTVAVBSYTVCZVEQVFYLYGXNYKLEZYIAYKLVDYFUUCYIJXMYFYIYJUUAUUBVG
+      QVFYPYQYRVHZXLYIYJXPMHZIHZNYJGHZXPMHZXHGHZIHZAYBYPYQXLUUJJZYRYGUUKYLYFUUK
+      XMYFXIUUFXKUUIIYFUUFYIYHIHXIYFUUEYHYIIYFYHXPYEYHOFYDYEXJYOVIUQZXPOFZYFDOF
+      UUMVJDVKVLZSXPTVMZYFXPTXPTJZDTVNDPFTDVOVPUUPDTJVQUTTDVRUTVAVSDVTWIWAWBZSW
+      CWDYFXIYHYDYMYEYNQUULWEWFYFXJUUHXHGYFUUHXJYEUUHXJJYDYEUUHXPXJGHZXPMHXJYEU
+      UGUURXPMYEUUGNUURNMHZGHUURYEYJUUSNGYEUUSYJYEXPXJNUUMYEUUNSZYOYEWGZNTVMYEW
+      HSZWJWKWDYEUURNYEXPXJUUTYOWLUVAUVBWMWNRYEXJXPYOUUTUUOYEUUQSWCWNUQWKRWOQQW
+      PYFXMYLYQYRWQUUDXRUUFYAUUIIUUDXNYIXQUUEIYPYQYRWRYQYPXQUUEJYRXOYJXPMWSWTWO
+      YQYPYAUUIJYRYQXTUUHXHGYQXSUUGXPMXOYJNGXARRWTWOXBXCXDXEXFXG $.
+  $}
+
+  ${
+    $d A a b $.  $d R a b $.
+    ezcjcl.r $e |- R = ( Z[] ` ( bRoU ` 3 ) ) $.
+    $( The Eisenstein integers are closed under complex conjugation.  Proof
+       prepared with AI assistance from OpenAI Codex.  (Contributed by Beckett
+       Kaplinski, 28-Nov-2026.)  (Proof shortened by AV, 7-Dec-2026.) $)
+    ezcjcl $p |- ( A e. R -> ( * ` A ) e. R ) $=
+      ( va vb wcel cv c3 cfv cmul co caddc cz wrex ccj cc wa zcn adantl ccnfld
+      cbru wceq caz eleq2i ezlbru3b bitri wi cn brucn ax-mp cexp ezbrusqcl eqid
+      3nn c2 bru3cj 3eltr4i fveq2 ad2antrl simpl mulcl syl2anr cjaddd zre cjred
+      adantr cjmuld oveq1d eqtrd oveq12d sylan9eqr csubrg ezsubrg eqeltri zelaz
+      cr ad2ant2r eleqtrrdi simpr anim12ci a1i adantrr simprr subrgmcld syl2anc
+      cnfldmul cnfldadd subrgacl mp3an2i eqeltrd ex rexlimdvva mp2an sylbi ) AB
+      FZADGZEGZHUAIZJKZLKZUBZEMNDMNZAOIZBFZWOAWRUCIZFXBBXEACUDADEUEUFWRPFZWROIZ
+      BFZXBXDUGHUHFXFUNHUIUJWRUOUKKXEXGBULWRWRUMUPCUQXFXHQZXAXDDEMMXIWPMFZWQMFZ
+      QZQZXAXDXMXAQXCWPWQXGJKZLKZBXAXMXCWTOIZXOAWTOURXMXPWPOIZWSOIZLKXOXMWPWSXJ
+      WPPFXIXKWPRUSXLWQPFZXFWSPFXIXKXSXJWQRSZXFXHUTZWQWRVAVBVCXMXQWPXRXNLXMWPXJ
+      WPVPFXIXKWPVDUSVEXMXRWQOIZXGJKXNXMWQWRXLXSXIXTSXIXFXLYAVFZVGXMYBWQXGJXMWQ
+      XLWQVPFZXIXKYDXJWQVDSSVEVHVIVJVIVKXMXOBFZXABTVLIZFZXMWPBFXNBFZYEBXEYFCVMV
+      NZXMWPXEBXFXJWPXEFXHXKWPWRVOVQCVRXMXFXKXHQZYHYCXIXHXLXKXFXHVSXJXKVSVTXFYJ
+      QZBTJWQXGWFYGYKYIWAYKWQXEBXFXKWQXEFXHWQWRVOWBCVRXFXKXHWCWDWEBLTWPXNWGWHWI
+      VFWJWKWLWMWN $.
+  $}
+
+  ${
+    eznormre.a $e |- ( ph -> A e. RR ) $.
+    eznormre.b $e |- ( ph -> B e. RR ) $.
+    $( The squared absolute value of a linear combination of the basic cube
+       root of unity with real coefficients.  Proof prepared with AI assistance
+       from OpenAI Codex.  (Contributed by Beckett Kaplinski, 22-Nov-2026.) $)
+    eznormre $p |- ( ph -> ( ( abs ` ( A + ( B x. ( bRoU ` 3 ) ) ) ) ^ 2 )
+                           = ( ( ( A ^ 2 ) - ( A x. B ) ) + ( B ^ 2 ) ) ) $=
+      ( c3 cfv cmul co caddc c2 cexp ccj wcel mulcld a1i oveq12d eqtrd oveq2d
+      c1 cbru cabs cneg cmin recnd cn cc 3nn brucn mp1i addcld absvalsqd cjaddd
+      cjred cjmuld wceq eqid bru3cj sqcld muladdd sqvald mulridd mul4d cn0 1nn0
+      eqcomd 2nn0 expaddd 2p1e3 bruvalexp exp1d 3eqtr3rd 3eqtr4d mulassd adddid
+      1cnd bru3eq mvlraddd df-neg eqtr4di 3eqtr2d mulneg2d negeqd 3eqtrd negcld
+      cc0 add32d negsubd oveq1d ) ABCFUAGZHIZJIZUBGKLIZWLBCWJKLIZHIZJIZHIZBKLIZ
+      CKLIZJIZBCHIZUCZJIZWRXAUDIZWSJIZAWMWLWLMGZHIWQAWLABWKABDUEZACWJACEUEZFUFN
+      ZWJUGNAUHFUIUJZOZUKULAXFWPWLHAXFBMGZWKMGZJIWPABWKXGXKUMAXLBXMWOJABDUNAXMC
+      MGZWJMGZHIWOACWJXHXJUOAXNCXOWNHACEUNXOWNUPAWJWJUQZURPQRQRSRAWQBBHIZWOWKHI
+      ZJIZBWOHIZBWKHIZJIZJIXCABWKBWOXGXKXGACWNXHAWJXJUSZOUTAXSWTYBXBJAXQWRXRWSJ
+      AWRXQABXGVAVFACCHIZTHIZYDXRWSAYDACCXHXHOVBAXRYDWNWJHIZHIYEACWNCWJXHYCXHXJ
+      VCAYFTYDHAWJKTJIZLIZWNWJTLIZHITYFAWJKTXJTVDNAVEPKVDNAVGPVHAYHWJFLIZTAYGFW
+      JLYGFUPAVIPSXIYJTUPAUHFVJUJRAYIWJWNHAWJXJVKSVLSRACXHVAVMQAYBXATUCZHIZXATH
+      IZUCXBAYBXAWNHIZXAWJHIZJIXAWNWJJIZHIYLAXTYNYAYOJAYNXTABCWNXGXHYCVNVFAYOYA
+      ABCWJXGXHXJVNVFQAXAWNWJABCXGXHOZYCXJVOAYPYKXAHAYPWFTUDIYKAYPTWFAWNWJYCXJU
+      KAVPZYPTJIWFUPAWJXPVQPVRTVSVTSWAAXATYQYRWBAYMXAAXAYQVBWCWDQRAXCWRXBJIZWSJ
+      IXEAWRWSXBABXGUSZACXHUSAXAYQWEWGAYSXDWSJAWRXAYTYQWHWIRWD $.
+  $}
+
+
+$(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
   Fermat's Last Theorem
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
@@ -862302,176 +862473,6 @@ $)
     ( ccnfld c3 cbru cfv claz cress co eqid ezsubrgOLD subrgccidom ) ABCDEDZFGZ
     KLHIJ $.
 
-
-$(
--.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
-  Eisenstein integers - basic theorems
--.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
-
-  The _Eisenstein integers_ are complex numbers which are constructed by
-  adjoining the basic cubic root of unity to the integers:
-  ` ( Z[] `` ( bRoU `` 3 ) ) `.  This is analog to the construction of Gaussian
-  integers where the basic 4th root of unity ` _i ` is adjoined to the
-  integers: ` Z[i] = ( Z[] `` _i ) = ( Z[] `` ( bRoU `` 4 ) ) ` , see ~ df-gz ,
-  ~ gzilaz and ~ bru4 .
-
-  With a possible definition of "linear adjunctions of a complex number to the
-  ring of integers" ` Z[]l ` , see ~ df-laz , the set of Eisenstein integers
-  can be denoted by ` ( Z[]l `` ( bRoU `` 3 ) ) `, see ~ ezsubrgOLD resp.
-  ~ ezlbru3b without an explicit definition for linear adjunctions.  This
-  corresponds to Wikipedia ("Eisenstein integer", 27-Oct-2026,
-  ~ https://en.wikipedia.org/wiki/Eisenstein_integer ): "the Eisenstein
-  integers (named after Gotthold Eisenstein) ... are the complex numbers of the
-  form ` z = a + b _om ` where ` a ` and ` b ` are integers and ` _om ` is a
-  primitive (hence non-real) cube root of unity."
-
-$)
-
-  ${
-    $d A a b x $.  $d a b i j x $.
-    $( A complex number is an Eisenstein integer iff it is a linear combination
-       of the basic cube root of unity over the integers.  This corresponds to
-       the definition in Wikipedia.  (Contributed by AV, 20-Nov-2026.) $)
-    ezlbru3b $p |- ( A e. ( Z[] ` ( bRoU ` 3 ) )
-               <-> E. a e. ZZ E. b e. ZZ A = ( a + ( b x. ( bRoU ` 3 ) ) ) ) $=
-      ( vx vi vj cv c3 cfv cmul co caddc wceq cz wrex cc wcel wa 3nn a1i caz cn
-      cbru crab eqeq1 2rexbidv elrab brucn c2 cexp c1 oveq1 oveq1d eqeq2d oveq2
-      cneg neg1z bru3sqbru2 2rspcedvdw lazssazeq eqcomd ax-mp eleq2i zcn adantr
-      eqid adantl mulcld addcld eleq1 syl5ibrcom rexlimivv pm4.71ri 3bitr4i ) A
-      DGZBGZCGZHUCIZJKZLKZMZCNOBNOZDPUDZQAPQZAVTMZCNOBNOZRAVRUAIZQWFWBWFDAPVOAM
-      WAWEBCNNVOAVTUEUFUGWGWCAHUBQZWGWCMSWHWCWGWHDEFVRBCHUHZWHVRUIUJKZEGZVRJKZF
-      GZLKZMWJUKUPZVRJKZWMLKZMWJWPWOLKZMZEFWOWONNWKWOMZWNWQWJWTWLWPWMLWKWOVRJUL
-      UMUNWMWOMWQWRWJWMWOWPLUOUNWONQWHUQTZXAWSWHVRVRVFURTUSUTVAVBVCWFWDWEWDBCNN
-      VPNQZVQNQZRZWDWEVTPQXDVPVSXBVPPQXCVPVDVEXDVQVRXCVQPQXBVQVDVGVRPQZXDWHXESW
-      IVBTVHVIAVTPVJVKVLVMVN $.
-  $}
-
-  $( The Eisenstein integers form a subring of the complex numbers.
-     (Contributed by AV, 26-Oct-2026.)  (Revised by AV, 20-Nov-2026.) $)
-  ezsubrg $p |- ( Z[] ` ( bRoU ` 3 ) ) e. ( SubRing ` CCfld ) $=
-    ( c3 cn wcel cbru cfv cc caz ccnfld csubrg 3nn brucn azsubrg mp2b ) ABCADEZ
-    FCNGEHIECJAKNLM $.
-
-  $( The square of the basic cube root of unity is an Eisenstein integer.
-     (Contributed by AV, 26-Oct-2026.)  Proof prepared with AI assistance from
-     OpenAI Codex.  (Revised by Beckett Kaplinski, 28-Nov-2026.) $)
-  ezbrusqcl $p |- ( ( bRoU ` 3 ) ^ 2 ) e. ( Z[] ` ( bRoU ` 3 ) ) $=
-    ( c3 cbru cfv c2 cexp co cneg cmul caddc neg1cn wcel ax-mp neg1z ccnfld syl
-    c1 wa zelaz syl2anc syl3anc caz eqid bru3sqbru2 cn 3nn brucn mulcli addcomi
-    cc eqtri cz csubrg simpl azsubrg simprl adcnelaz cnfldmul subrgmcl cnfldadd
-    wi simprr subrgacl ex mp2an eqeltri ) ABCZDEFZPGZVHVFHFZIFZVFUACZVGVIVHIFVJ
-    VFVFUBUCVIVHVHVFJAUDKVFUIKZUEAUFLZUGJUHUJVHUKKZVNVJVKKZMMVLVNVNQZVOUTVMVLVP
-    VOVLVPQZVKNULCKZVHVKKZVIVKKZVOVQVLVRVLVPUMZVFUNOZVQVLVNVSWAVLVNVNUOVHVFRSVQ
-    VRVSVFVKKZVTWBVQVLVNVSWAVLVNVNVAVHVFRSVQVLWCWAVFUPOVKNHVHVFUQURTVKINVHVIUSV
-    BTVCLVDVE $.
-
-  $( The Eisenstein integers are a subset of the complex numbers.  (Contributed
-     by AV, 26-Oct-2026.)  (Revised by AV, 20-Nov-2026.) $)
-  ezsscn $p |- ( Z[] ` ( bRoU ` 3 ) ) C_ CC $=
-    ( c3 cbru cfv caz ccnfld csubrg wcel cc wss ezsubrg subrgccsscc ax-mp ) ABC
-    DCZEFCGMHIJMKL $.
-
-  $( The Eisenstein integers form an integral domain.  (Contributed by AV,
-     26-Oct-2026.)  (Revised by AV, 20-Nov-2026.) $)
-  ezidom $p |- ( CCfld |`s ( Z[] ` ( bRoU ` 3 ) ) ) e. IDomn $=
-    ( ccnfld c3 cbru cfv caz cress co eqid ezsubrg subrgccidom ) ABCDEDZFGZKLHI
-    J $.
-
-  $( Splitting a linear combination of the basic cube root of unity in its real
-     and imaginary parts.  (Contributed by AV, 21-Nov-2026.) $)
-  lbru3reim $p |- ( ( A e. CC /\ B e. CC ) -> ( A + ( B x. ( bRoU ` 3 ) ) )
-                           = ( ( A - ( B / 2 ) )
-                               + ( _i x. ( ( sqrt ` 3 ) x. ( B / 2 ) ) ) ) ) $=
-    ( cc wcel wa c3 cfv cmul co caddc c2 cdiv ci wceq a1i oveq2d neg1cn 3eqtr2d
-    ax-icn mulcld cbru cneg csqrt cmin eqid bru3val simpr 2cnd 3cn sqrtcl ax-mp
-    c1 mulcli addcli cc0 wne div32d halfcld mulcomd adddird eqtrd simpl addassd
-    2ne0 halfcl addneg1mul sylan2 mulassd oveq12d ) ACDZBCDZEZABFUAGZHIZJIAULUB
-    ZBKLIZHIZMFUCGZHIZVPHIZJIZJIAVQJIZVTJIAVPUDIZMVRVPHIHIZJIVLVNWAAJVLVNBVOVSJ
-    IZKLIZHIVPWEHIZWAVLVMWFBHVMWFNVLVMVMUEUFOPVLBKWEVJVKUGZVLUHWECDVLVOVSQMVRSF
-    CDVRCDZUIFUJUKZUMZUNOZKUOUPVLVDOUQVLWGWEVPHIWAVLVPWEVLBWHURZWLUSVLVOVSVPVOC
-    DVLQOZVSCDVLWKOZWMUTVARPVLAVQVTVJVKVBVLVOVPWNWMTVLVSVPWOWMTVCVLWBWCVTWDJVKV
-    JVPCDWBWCNBVEAVPVFVGVLMVRVPMCDVLSOWIVLWJOWMVHVIR $.
-
-  ${
-    $d Z a b $.
-    $( An Eisenstein integer expressed by its real and imaginary parts.
-       (Contributed by AV, 21-Nov-2026.) $)
-    ezreim $p |- ( Z e. ( Z[] ` ( bRoU ` 3 ) )
-                   -> Z = ( ( ( Re ` Z ) + ( ( Im ` Z ) / ( sqrt ` 3 ) ) )
-                            + ( ( ( 2 x. ( Im ` Z ) ) / ( sqrt ` 3 ) )
-                                x. ( bRoU ` 3 ) ) ) ) $=
-      ( va vb c3 cfv wcel cmul co caddc wceq cz cre cdiv c2 cc cr adantr oveq1d
-      a1i cc0 cbru caz cv wrex cim csqrt ezlbru3b wa ci lbru3reim syl2an eqeq2d
-      cmin zcn biimpa zre adantl rehalfcld resubcld 3re 3pos sqrtpclii remulcld
-      fveq2 crimd sylan9eqr crred w3a halfcld 3cn sqrtcl ax-mp wne 3ne0 cle wbr
-      wb 0re ltleii sqrt00 nemtbir neir divcan3d oveq2d npcand eqtr2d 2cnd 2ne0
-      mp2an divassd eqcomd mulcld divcan2d eqtrd oveq12d 3ad2ant1 simp1lr simp3
-      oveq1 3ad2ant2 oveq2 3eqtr4d mpd3an23 mpdan ex rexlimivv sylbi ) ADUAEZUB
-      EFABUCZCUCZXHGHZIHZJZCKUDBKUDAALEZAUEEZDUFEZMHZIHZNXOGHZXPMHZXHGHZIHZJZAB
-      CUGXMYCBCKKXIKFZXJKFZUHZXMYCYFXMUHZAXIXJNMHZUMHZUIXPYHGHZGHIHZJZYCYFXMYLY
-      FXLYKAYDXIOFZXJOFXLYKJYEXIUNZXJUNZXIXJUJUKULUOYGYLUHZXOYJJZXNYIJZYCYLYGXO
-      YKUEEZYJAYKUEVDYFYSYJJXMYFYIYJYFXIYHYDXIPFYEXIUPQYFXJYEXJPFYDXJUPUQURZUSZ
-      YFXPYHXPPFYFDUTVAVBSYTVCZVEQVFYLYGXNYKLEZYIAYKLVDYFUUCYIJXMYFYIYJUUAUUBVG
-      QVFYPYQYRVHZXLYIYJXPMHZIHZNYJGHZXPMHZXHGHZIHZAYBYPYQXLUUJJZYRYGUUKYLYFUUK
-      XMYFXIUUFXKUUIIYFUUFYIYHIHXIYFUUEYHYIIYFYHXPYEYHOFYDYEXJYOVIUQZXPOFZYFDOF
-      UUMVJDVKVLZSXPTVMZYFXPTXPTJZDTVNDPFTDVOVPUUPDTJVQUTTDVRUTVAVSDVTWIWAWBZSW
-      CWDYFXIYHYDYMYEYNQUULWEWFYFXJUUHXHGYFUUHXJYEUUHXJJYDYEUUHXPXJGHZXPMHXJYEU
-      UGUURXPMYEUUGNUURNMHZGHUURYEYJUUSNGYEUUSYJYEXPXJNUUMYEUUNSZYOYEWGZNTVMYEW
-      HSZWJWKWDYEUURNYEXPXJUUTYOWLUVAUVBWMWNRYEXJXPYOUUTUUOYEUUQSWCWNUQWKRWOQQW
-      PYFXMYLYQYRWQUUDXRUUFYAUUIIUUDXNYIXQUUEIYPYQYRWRYQYPXQUUEJYRXOYJXPMWSWTWO
-      YQYPYAUUIJYRYQXTUUHXHGYQXSUUGXPMXOYJNGXARRWTWOXBXCXDXEXFXG $.
-  $}
-
-  ${
-    $d A a b $.  $d R a b $.
-    ezcjcl.r $e |- R = ( Z[] ` ( bRoU ` 3 ) ) $.
-    $( The Eisenstein integers are closed under complex conjugation.  Proof
-       prepared with AI assistance from OpenAI Codex.  (Contributed by Beckett
-       Kaplinski, 28-Nov-2026.)  (Proof shortened by AV, 7-Dec-2026.) $)
-    ezcjcl $p |- ( A e. R -> ( * ` A ) e. R ) $=
-      ( va vb wcel cv c3 cfv cmul co caddc cz wrex ccj cc wa zcn adantl ccnfld
-      cbru wceq caz eleq2i ezlbru3b bitri wi cn brucn ax-mp cexp ezbrusqcl eqid
-      3nn c2 bru3cj 3eltr4i fveq2 ad2antrl simpl mulcl syl2anr cjaddd zre cjred
-      adantr cjmuld oveq1d eqtrd oveq12d sylan9eqr csubrg ezsubrg eqeltri zelaz
-      cr ad2ant2r eleqtrrdi simpr anim12ci a1i adantrr simprr subrgmcld syl2anc
-      cnfldmul cnfldadd subrgacl mp3an2i eqeltrd ex rexlimdvva mp2an sylbi ) AB
-      FZADGZEGZHUAIZJKZLKZUBZEMNDMNZAOIZBFZWOAWRUCIZFXBBXEACUDADEUEUFWRPFZWROIZ
-      BFZXBXDUGHUHFXFUNHUIUJWRUOUKKXEXGBULWRWRUMUPCUQXFXHQZXAXDDEMMXIWPMFZWQMFZ
-      QZQZXAXDXMXAQXCWPWQXGJKZLKZBXAXMXCWTOIZXOAWTOURXMXPWPOIZWSOIZLKXOXMWPWSXJ
-      WPPFXIXKWPRUSXLWQPFZXFWSPFXIXKXSXJWQRSZXFXHUTZWQWRVAVBVCXMXQWPXRXNLXMWPXJ
-      WPVPFXIXKWPVDUSVEXMXRWQOIZXGJKXNXMWQWRXLXSXIXTSXIXFXLYAVFZVGXMYBWQXGJXMWQ
-      XLWQVPFZXIXKYDXJWQVDSSVEVHVIVJVIVKXMXOBFZXABTVLIZFZXMWPBFXNBFZYEBXEYFCVMV
-      NZXMWPXEBXFXJWPXEFXHXKWPWRVOVQCVRXMXFXKXHQZYHYCXIXHXLXKXFXHVSXJXKVSVTXFYJ
-      QZBTJWQXGWFYGYKYIWAYKWQXEBXFXKWQXEFXHWQWRVOWBCVRXFXKXHWCWDWEBLTWPXNWGWHWI
-      VFWJWKWLWMWN $.
-  $}
-
-  ${
-    eznormre.a $e |- ( ph -> A e. RR ) $.
-    eznormre.b $e |- ( ph -> B e. RR ) $.
-    $( The squared absolute value of a linear combination of the basic cube
-       root of unity with real coefficients.  Proof prepared with AI assistance
-       from OpenAI Codex.  (Contributed by Beckett Kaplinski, 22-Nov-2026.) $)
-    eznormre $p |- ( ph -> ( ( abs ` ( A + ( B x. ( bRoU ` 3 ) ) ) ) ^ 2 )
-                           = ( ( ( A ^ 2 ) - ( A x. B ) ) + ( B ^ 2 ) ) ) $=
-      ( c3 cfv cmul co caddc c2 cexp ccj wcel mulcld a1i oveq12d eqtrd oveq2d
-      c1 cbru cabs cneg cmin recnd cn cc 3nn brucn mp1i addcld absvalsqd cjaddd
-      cjred cjmuld wceq eqid bru3cj sqcld muladdd sqvald mulridd mul4d cn0 1nn0
-      eqcomd 2nn0 expaddd 2p1e3 bruvalexp exp1d 3eqtr3rd 3eqtr4d mulassd adddid
-      1cnd bru3eq mvlraddd df-neg eqtr4di 3eqtr2d mulneg2d negeqd 3eqtrd negcld
-      cc0 add32d negsubd oveq1d ) ABCFUAGZHIZJIZUBGKLIZWLBCWJKLIZHIZJIZHIZBKLIZ
-      CKLIZJIZBCHIZUCZJIZWRXAUDIZWSJIZAWMWLWLMGZHIWQAWLABWKABDUEZACWJACEUEZFUFN
-      ZWJUGNAUHFUIUJZOZUKULAXFWPWLHAXFBMGZWKMGZJIWPABWKXGXKUMAXLBXMWOJABDUNAXMC
-      MGZWJMGZHIWOACWJXHXJUOAXNCXOWNHACEUNXOWNUPAWJWJUQZURPQRQRSRAWQBBHIZWOWKHI
-      ZJIZBWOHIZBWKHIZJIZJIXCABWKBWOXGXKXGACWNXHAWJXJUSZOUTAXSWTYBXBJAXQWRXRWSJ
-      AWRXQABXGVAVFACCHIZTHIZYDXRWSAYDACCXHXHOVBAXRYDWNWJHIZHIYEACWNCWJXHYCXHXJ
-      VCAYFTYDHAWJKTJIZLIZWNWJTLIZHITYFAWJKTXJTVDNAVEPKVDNAVGPVHAYHWJFLIZTAYGFW
-      JLYGFUPAVIPSXIYJTUPAUHFVJUJRAYIWJWNHAWJXJVKSVLSRACXHVAVMQAYBXATUCZHIZXATH
-      IZUCXBAYBXAWNHIZXAWJHIZJIXAWNWJJIZHIYLAXTYNYAYOJAYNXTABCWNXGXHYCVNVFAYOYA
-      ABCWJXGXHXJVNVFQAXAWNWJABCXGXHOZYCXJVOAYPYKXAHAYPWFTUDIYKAYPTWFAWNWJYCXJU
-      KAVPZYPTJIWFUPAWJXPVQPVRTVSVTSWAAXATYQYRWBAYMXAAXAYQVBWCWDQRAXCWRXBJIZWSJ
-      IXEAWRWSXBABXGUSZACXHUSAXAYQWEWGAYSXDWSJAWRXAYTYQWHWIRWD $.
-  $}
 
 $(
 -.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
