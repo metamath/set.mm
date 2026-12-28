@@ -381032,6 +381032,64 @@ $)
   $}
 
   ${
+    $d C k z $.  $d S k z $.  $d X k z $.
+    linplyfv.p $e |- P = ( z e. CC |-> sum_ k e. ( 0 ... 1 )
+                                        ( ( C ` k ) x. ( z ^ k ) ) ) $.
+    $( The evaluation of a linear polynomial over a subset of the complex
+       numbers at a complex number.  (Contributed by AV, 31-Oct-2026.) $)
+    linplyfv $p |- ( ( S C_ CC /\ C e. ( S ^m NN0 ) /\ X e. CC )
+                     -> ( P ` X ) = ( ( C ` 0 ) + ( ( C ` 1 ) x. X ) ) ) $=
+      ( cc cn0 co wcel cc0 c1 cexp cmul caddc wceq a1i cz 3ad2ant3 wss cmap w3a
+      cfz cfv csu cvv cmpt oveq1 oveq2d a1d ralrimiv sumeq2d cpr fz01pr sumeq1i
+      cv fveq2 oveq2 oveq12d cnex simp1 mapss sylancr simp2 sseldd elmaprd 0nn0
+      ffvelcdmd id expcld mulcld 1nn0 jca wa 0z 1z pm3.2i wne 0ne1 exp0 mulridd
+      sumpr eqtrd exp1 eqtrid sylan9eqr simp3 ovexd fvmptd ) DHUAZBDIUBJZKZFHKZ
+      UCZAFLMUDJZEUQZBUEZAUQZWQNJZOJZEUFZLBUEZMBUEZFOJZPJZHCUGCAHXBUHQWOGRWSFQZ
+      WOXBWPWRFWQNJZOJZEUFZXFXGWPXAXIEXGXAXIQZEWPXGXKWQWPKXGWTXHWROWSFWQNUIUJUK
+      ULUMWOXJLMUNZXIEUFZXFWPXLXIEUOUPWOXMXCFLNJZOJZXDFMNJZOJZPJXFWOLMXIXOEXQSS
+      WQLQWRXCXHXNOWQLBURWQLFNUSUTWQMQWRXDXHXPOWQMBURWQMFNUSUTWOXOHKXQHKWOXCXNW
+      OIHLBWOIHBWOWLHIUBJZBWOHUGKWKWLXRUAVAWKWMWNVBDHIUGVCVDWKWMWNVEVFVGZLIKZWO
+      VHRVIZWNWKXNHKWMWNFLWNVJZXTWNVHRVKTVLWOXDXPWOIHMBXSMIKZWOVMRVIWNWKXPHKWMW
+      NFMYBYCWNVMRVKTVLVNLSKZMSKZVOWOYDYEVPVQVRRLMVSWOVTRWCWOXOXCXQXEPWOXOXCMOJ
+      XCWOXNMXCOWNWKXNMQWMFWATUJWOXCYAWBWDWOXPFXDOWNWKXPFQWMFWETUJUTWDWFWGWKWMW
+      NWHWOXCXEPWIWJ $.
+
+    ${
+      $d A x $.  $d B x $.  $d S x $.  $d X x $.
+      linplyfv2.c $e |- C = ( x e. NN0 |-> if ( x = 0 , A , B ) ) $.
+      $( The evaluation of a linear polynomial over a subset of the complex
+         numbers with explicit coefficients at a complex number.  (Contributed
+         by AV, 31-Oct-2026.) $)
+      linply2cfv $p |- ( ( S C_ CC /\ ( A e. S /\ B e. S ) /\ X e. CC )
+                       -> ( P ` X ) = ( A + ( B x. X ) ) ) $=
+        ( cc wcel cc0 c1 co cn0 wceq cvv a1i wss wa w3a cfv cmul cmap cnex ssex
+        caddc 3ad2ant1 nn0ex cv cif ifcl 3ad2ant2 adantr fmptd elmapdd linplyfv
+        syld3an2 cmpt iftrue adantl 0nn0 simprl fvmptd wn ax-1ne0 neii iffalsed
+        eqeq1 mtbiri 1nn0 simprr oveq1d oveq12d 3adant3 eqtrd ) GLUAZCGMZDGMZUB
+        ZILMZUCZIFUDZNEUDZOEUDZIUEPZUIPZCDIUEPZUIPZVSEGQUFPMWBWCWEWIRWDGQESSVSW
+        BGSMWCGLUGUHUJQSMWDUKTWDAQAULZNRZCDUMZGEWDWNGMZWLQMWBVSWOWCWMCDGUNUOUPK
+        UQURBEFGHIJUSUTVSWBWIWKRWCVSWBUBZWFCWHWJUIWPANWNCQEGEAQWNVARWPKTZWMWNCR
+        WPWMCDVBVCNQMWPVDTVSVTWAVEVFWPWGDIUEWPAOWNDQEGWQWPWLORZUBWMCDWRWMVGWPWR
+        WMONRONVHVIWLONVKVLVCVJOQMWPVMTVSVTWAVNVFVOVPVQVR $.
+    $}
+
+    $d C c $.  $d P c n $.  $d S c k n p z $.
+    $( A linear polynomial over a subset of the complex numbers is a polynomial
+       over the subset of the complex numbers.  (Contributed by AV,
+       31-Oct-2026.) $)
+    linply $p |- ( ( S C_ CC /\ C e. ( S ^m NN0 ) ) -> P e. ( Poly ` S ) ) $=
+      ( vn vc cc wss cn0 co wcel cc0 cv cfz cfv wceq c1 cvv cmap cexp cmul cmpt
+      wa csu csn cun wrex cply simpl oveq2 sumeq1d mpteq2dv eqeq2d fveq1 oveq1d
+      a1d ralrimiv sumeq2d 1nn0 cnex ssex snex unexd ssun1 mapss sylancl sselda
+      a1i 2rspcedvdw elply sylanbrc ) DIJZBDKUALZMZUEZVNCAINGOZPLZEOZHOZQZAOVTU
+      BLZUCLZEUFZUDZRZHDNUGZUHZKUALZUIGKUICDUJQMVNVPUKVQWGCAINSPLZWDEUFZUDZRCAI
+      WKVTBQZWCUCLZEUFZUDZRZGHSBKWJVRSRZWFWMCWSAIWEWLWSVSWKWDEVRSNPULUMUNUOWABR
+      ZWMWQCWTAIWLWPWTWKWDWOEWTWDWORZEWKWTXAVTWKMWTWBWNWCUCVTWABUPUQURUSUTUNUOS
+      KMVQVAVJVNVOWJBVNWITMDWIJVOWJJVNDWHTTDIVBVCWHTMVNNVDVJVEDWHVFDWIKTVGVHVIW
+      RVQFVJVKADEGCHVLVM $.
+  $}
+
+  ${
     $d a f k n x z A $.  $d a f k n x z E $.  $d a f k n x z S $.
     plypf1.r $e |- R = ( CCfld |`s S ) $.
     plypf1.p $e |- P = ( Poly1 ` R ) $.
@@ -421098,6 +421156,194 @@ $)
       YSUUAUUBFUUPCYTYRUUIUVFUXJUUJUXLUWMUUJJOUNTUUNUNPZUWPUSUUJUWMUWLCPZUWPUYF
       UYGABCUWEDUUNGIKLMUUCUUDFUWLCYTYRUUEUUFUUGUUH $.
   $}
+
+
+$(
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+  Eisenstein integers
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+$)
+
+$(
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+  Adjunction of a complex number to the ring of integers
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+$)
+
+  $c Z[] $.
+
+  $( Extend class notation with the adjunctions of a complex number to the ring
+     of integers. $)
+  caz $a class Z[] $.
+
+  $( Define the mapping yielding the adjunctions of a complex number to the
+     ring of integers.  See also Wikipedia
+     ~ https://en.wikipedia.org/wiki/Subring#Adjoining .  (Proposed by TA,
+     29-Oct-2026.)  (Contributed by AV, 30-Oct-2026.) $)
+  df-az $a |- Z[] = ( s e. CC
+                       |-> ( ( RingSpan ` CCfld ) ` ( ZZ u. { s } ) ) ) $.
+
+  ${
+    $d S s $.
+    $( An adjunction of a complex number to the ring of integers.  (Contributed
+       by AV, 30-Oct-2026.) $)
+    azval $p |- ( S e. CC -> ( Z[] ` S )
+                              = ( ( RingSpan ` CCfld ) ` ( ZZ u. { S } ) ) ) $=
+      ( vs cz cv csn cun ccnfld crgspn cfv cc caz wceq sneq uneq2d fveq2d df-az
+      fvex fvmpt ) BACBDZEZFZGHIZICAEZFZUBIJKSALZUAUDUBUETUCCSAMNOBPUDUBQR $.
+  $}
+
+  $( Elementhood in an adjunction of a complex number to the ring of integers.
+     Such an element is called "extended integer" in the following.
+     (Contributed by AV, 30-Oct-2026.) $)
+  elaz $p |- ( S e. CC -> ( A e. ( Z[] ` S )
+                     <-> A e. ( ( RingSpan ` CCfld ) ` ( ZZ u. { S } ) ) ) ) $=
+    ( cc wcel caz cfv cz csn cun ccnfld crgspn azval eleq2d ) BCDBEFGBHIJKFFABL
+    M $.
+
+  $( The union of the integers and the adjoined complex number are a subset of
+     the adjunction.  (Contributed by AV, 31-Oct-2026.) $)
+  azssid $p |- ( S e. CC -> ( ZZ u. { S } ) C_ ( Z[] ` S ) ) $=
+    ( cc wcel cz csn cun ccnfld caz cfv crgspn crg cnring a1i cbs wceq cnfldbas
+    wss zsscn snssi unssd eqidd azval rgspnssid ) ABCZDAEZFBGAHIGJIZGKCUDLMBGNI
+    OUDPMUDDUEBDBQUDRMABSTUDUFUAAUBUC $.
+
+  $( Representation of an extended integer.  (Contributed by AV,
+     31-Oct-2026.) $)
+  elazim $p |- ( ( S e. CC /\ A e. ( Z[] ` S ) )
+                 -> A e. ( ( RingSpan ` CCfld ) ` ( ZZ u. { S } ) ) ) $=
+    ( cc wcel caz cfv cz csn cun ccnfld crgspn elaz biimpa ) BCDABEFDAGBHIJKFFD
+    ABLM $.
+
+  $( An extended integer is a complex number.  (Contributed by AV,
+     31-Oct-2026.) $)
+  azcn $p |- ( S e. CC -> ( A e. ( Z[] ` S ) -> A e. CC ) ) $=
+    ( cc wcel caz cfv wa ccnfld csubrg csn cun crgspn crg a1i wceq cnfldbas wss
+    cz adantr ex cnring cbs zsscn snssi unssd eqidd azval rgspncl subrgss simpr
+    wi simpl sseldd adantl syl5 mpd ) BCDZABEFZDZACDZUQUSGZURHIFDZUTVARBJZKZCHU
+    RHLFZHMDVAUANCHUBFOVAPNUQVDCQUSUQRVCCRCQUQUCNBCUDUESVAVEUFUQURVDVEFOUSBUGSU
+    HVBURCQZVAUTURCHPUIUSVFUTUKUQUSVFUTUSVFGURCAUSVFUJUSVFULUMTUNUOUPT $.
+
+  $( An integer is an extended integer.  (Contributed by AV, 31-Oct-2026.) $)
+  zelaz $p |- ( ( S e. CC /\ A e. ZZ ) -> A e. ( Z[] ` S ) ) $=
+    ( cc wcel cz caz cfv csn azssid unssad sselda ) BCDZEBFGZALEBHMBIJK $.
+
+  $( The adjoined complex number is an extended integer.  (Contributed by AV,
+     31-Oct-2026.) $)
+  adcnelaz $p |- ( S e. CC -> S e. ( Z[] ` S ) ) $=
+    ( cc wcel cz csn cun caz cfv azssid wo snidg olcd elun sylibr sseldd ) ABCZ
+    DAEZFZAGHAAIPADCZAQCZJARCPTSABKLADQMNO $.
+
+  $( The adjunction of the complex number to the ring of integers is a subring
+     of the complex numbers.  (Contributed by AV, 18-Nov-2026.) $)
+  azsubrg $p |- ( S e. CC -> ( Z[] ` S ) e. ( SubRing ` CCfld ) ) $=
+    ( cc wcel cz csn cun ccnfld caz cfv crgspn crg cnring a1i cbs wceq cnfldbas
+    wss zsscn snssi unssd eqidd azval rgspncl ) ABCZDAEZFBGAHIGJIZGKCUDLMBGNIOU
+    DPMUDDUEBDBQUDRMABSTUDUFUAAUBUC $.
+
+  ${
+    $d X a b c i p x y $.
+    $( A linear adjunction of a complex number to the ring of integers is a
+       subset of the adjunction of the complex number to the ring of integers.
+       (Contributed by AV, 31-Oct-2026.) $)
+    lazssaz $p |- ( X e. CC -> { x e. CC | E. a e. ZZ E. b e. ZZ
+                                 x = ( a + ( b x. X ) ) } C_ ( Z[] ` X ) ) $=
+      ( vy vp vc vi cc wcel cv co wceq cz wrex cfv wa cn0 cvv a1i cmul crab caz
+      caddc weq eqeq1 rexbidv elrab csn cun ccnfld crgspn cply cc0 cfz cif cmpt
+      c1 cexp csu wss cmap zsscn zex nn0ex ifcl adantl adantr eqid fmptd linply
+      elmapdd sylancr wb fveq1 eqeq2d simpll linply2cfv mp3an2i eqcomd rspcedvd
+      simpr csubrg zsubrg eqidd rngunsnply mpbird elaz eleq1 syl5ibrcom expimpd
+      rexlimdvva biimtrid ssrdv ) BIJZEAKZCKZDKZBUALUDLZMZDNOZCNOZAIUBZBUCPZEKZ
+      XCJXEIJZXEWSMZDNOZCNOZQWOXEXDJZXBXIAXEIAEUEZXAXHCNXKWTXGDNWPXEWSUFUGUGUHW
+      OXFXIXJWOXFQZXGXJCDNNXLWQNJWRNJQZQZXJXGWSXDJZXNXOWSNBUIUJUKULPPZJZXNXQWSB
+      FKZPZMZFNUMPZOXNXTWSBGIUNURUOLHKZARWPUNMZWQWRUPZUQZPGKYBUSLUALHUTUQZPZMZF
+      YFYAXNNIVAZYENRVBLJYFYAJVCXNNRYESSNSJXNVDTRSJXNVETXNARYDNYEXNYDNJZWPRJXMY
+      JXLYCWQWRNVFVGVHYEVIZVJVLGYEYFNHYFVIZVKVMXRYFMZXTYHVNXNYMXSYGWSBXRYFVOVPV
+      GXNYGWSYIXNXMWOYGWSMVCXLXMWBWOXFXMVQZAGWQWRYEYFNHBYLYKVRVSVTWAXNNXPWSBFNU
+      KWCPJXNWDTYNXNXPWEWFWGXLXOXQVNZXMWOYOXFWSBWHVHVHWGXEWSXDWIWJWLWKWMWN $.
+  $}
+
+  ${
+    $d X a b i j x y $.  $d ph a b i j y $.
+    lazssazeq.s $e |- ( ph -> X e. CC ) $.
+    lazssazeq.l $e |- ( ph -> E. i e. ZZ E. j e. ZZ
+                              ( X ^ 2 ) = ( ( i x. X ) + j ) ) $.
+    $( An adjunction of a complex number with characteristic polynomial of
+       degree 2 to the ring of integers is a linear adjunction of the complex
+       number to the ring of integers.  (Contributed by AV, 16-Nov-2026.) $)
+    lazssazeq $p |- ( ph -> { x e. CC | E. a e. ZZ E. b e. ZZ
+                              x = ( a + ( b x. X ) ) } = ( Z[] ` X ) ) $=
+      ( cv co wceq cz wrex cc cfv wcel wa ccnfld eqid vy cmul caddc caz lazssaz
+      crab wss syl wi azcn imp c2 cexp adantr cress cpl1 ces1 cbs cmgp cnfldbas
+      cmg crgspn ccrg cncrng a1i cdr cnzr cndrng drngnzr csubrg zsubrg ad2antrr
+      mp1i csn cun elaz cnfldadd cnfldmul simplrl simplrr 2nn0 cnfldexp sylancl
+      biimpd cn0 eqcomd eqeq1d biimpa rngunsnply1chr2 rexlimdvva mpd rexcom zcn
+      sylibr adantl mulcld addcomd eqeq2d 2rexbidva mpbird eqeq1 2rexbidv elrab
+      ex weq sylanbrc ssrdv eqssd ) ABJZFJZGJZEUBKZUCKZLZGMNFMNZBOUFZEUDPZAEOQZ
+      XPXQUGHBEFGUEUHAUAXQXPAUAJZXQQZXSXPQZAXTRZXSOQZXSXMLZGMNFMNZYAAXTYCAXRXTY
+      CUIHXSEUJUHUKYBYEXSXLXJUCKZLZGMNFMNZYBYGFMNGMNZYHYBEULUMKZCJZEUBKDJZUCKZL
+      ZDMNCMNZYIAYOXTIUNYBYNYICDMMYBYKMQZYLMQZRZRZYNYIYSYNRZYKYLSMUOKUPPZUCSMUQ
+      KZSMUBUUAURPZSUSPVAPZSVBPZOEXSGFUTUUATUUCTUUBTSVCQYTVDVESVFQSVGQYTVHSVIVM
+      MSVJPQYTVKVEYBXRYRYNAXRXTHUNVLYBXSMEVNVOUUEPQZYRYNAXTUUFAXRXTUUFUIHXRXTUU
+      FXSEVPWDUHUKVLUUETVQVRUUDTYBYPYQYNVSYBYPYQYNVTYSYNULEUUDKZYMLYSYJUUGYMAYJ
+      UUGLXTYRAUUGYJAXRULWEQUUGYJLHWAEULWBWCWFVLWGWHWIXDWJWKYGFGMMWLWNYBYDYGFGM
+      MYBXJMQZXKMQZRZRZXMYFXSUUKXJXLUUJXJOQZYBUUHUULUUIXJWMUNWOUUKXKEUUJXKOQZYB
+      UUIUUMUUHXKWMWOWOAXRXTUUJHVLWPWQWRWSWTXOYEBXSOBUAXEXNYDFGMMXIXSXMXAXBXCXF
+      XDXGXH $.
+  $}
+
+  ${
+    $d a b s x $.  $d ph y $.
+    $( The Gaussian integers are the linear adjunction of ` _i ` to the ring of
+       integers.  (Contributed by AV, 25-Oct-2026.)  (Revised by AV,
+       18-Nov-2026.) $)
+    gzilaz $p |- Z[i] = { x e. CC | E. a e. ZZ E. b e. ZZ
+                                    x = ( a + ( b x. _i ) ) } $=
+      ( vs cv ci cmul co caddc wceq cz wrex cc wcel cre cfv cim oveq2d ad2antll
+      wa cgz w3a 3anass oveq1 eqeq2d simprl simprr simpl replimd ax-icn a1i zcn
+      crab mulcomd eqtrd 2rspcedvdw ex fveq2d cr zre ad2antrl crred eqeltrd jca
+      crimd fveq2 eleq1d anbi12d syl5ibrcom rexlimdvva impbid pm5.32i bitri weq
+      elgz eqeq1 2rexbidv elrab 3bitr4i eqriv ) DUAAEZBEZCEZFGHZIHZJZCKLBKLZAMU
+      MZDEZMNZWIOPZKNZWIQPZKNZUBZWJWIWEJZCKLBKLZTZWIUANWIWHNWOWJWLWNTZTZWRWJWLW
+      NUCWJWSWQWJWSWQWJWSWQWTWPWIWKWDIHZJWIWKWMFGHZIHZJBCWKWMKKWBWKJWEXAWIWBWKW
+      DIUDUEWCWMJZXAXCWIXDWDXBWKIWCWMFGUDRUEWJWLWNUFWJWLWNUGWTWIWKFWMGHZIHXCWTW
+      IWJWSUHUIWTXEXBWKIWTFWMFMNZWTUJUKWNWMMNWJWLWMULSUNRUOUPUQWJWPWSBCKKWJWBKN
+      ZWCKNZTTZWSWPWEOPZKNZWEQPZKNZTXIXKXMXIXJWBKXIXJWBFWCGHZIHZOPWBXIWEXOOXIWD
+      XNWBIXIWCFXHWCMNWJXGWCULSXFXIUJUKUNRZURXIWBWCXGWBUSNWJXHWBUTVAZXHWCUSNWJX
+      GWCUTSZVBUOWJXGXHUFVCXIXLWCKXIXLXOQPWCXIWEXOQXPURXIWBWCXQXRVEUOWJXGXHUGVC
+      VDWPWLXKWNXMWPWKXJKWIWEOVFVGWPWMXLKWIWEQVFVGVHVIVJVKVLVMWIVOWGWQAWIMADVNW
+      FWPBCKKWAWIWEVPVQVRVSVT $.
+
+    $d a b i j x $.
+    $( The Gaussian integers are the adjunction of ` _i ` to the ring of
+       integers.  (Contributed by AV, 18-Nov-2026.) $)
+    gziaz $p |- Z[i] = ( Z[] ` _i ) $=
+      ( vx va vb vi vj cgz cv ci cmul co caddc wceq cz wrex cc crab wcel oveq1d
+      cc0 eqeq2d caz cfv gzilaz ax-icn id c2 cexp c1 cneg oveq1 oveq2 0zd neg1z
+      a1i mul02 neg1cn addlidi eqtrdi eqtr4id 2rspcedvdw lazssazeq ax-mp eqtri
+      i2 ) FAGBGCGHIJKJLCMNBMNAOPZHUAUBZABCUCHOQZVEVFLUDVGADEHBCVGUEVGHUFUGJZDG
+      ZHIJZEGZKJZLVHSHIJZVKKJZLVHVMUHUIZKJZLDESVOMMVISLZVLVNVHVQVJVMVKKVISHIUJR
+      TVKVOLVNVPVHVKVOVMKUKTVGULVOMQVGUMUNVGVHVOVPVDVGVPSVOKJVOVGVMSVOKHUORVOUP
+      UQURUSUTVAVBVC $.
+  $}
+
+  $( The gaussian integers form a subring of the complex numbers.  (Contributed
+     by Mario Carneiro, 4-Dec-2014.)  Alternate (shorter) proof.  (Revised by
+     AV, 18-Nov-2026.)  (Proof modification is discouraged.)
+     (New usage is discouraged.) $)
+  gzsubrgALT $p |- Z[i] e. ( SubRing ` CCfld ) $=
+    ( cgz ci caz cfv ccnfld csubrg gziaz cc wcel ax-icn azsubrg ax-mp eqeltri )
+    ABCDZEFDZGBHINOIJBKLM $.
+
+  $( The gaussian integers are closed under multiplication.  (Contributed by
+     Mario Carneiro, 14-Jul-2014.)  Alternate (shorter) proof.  (Revised by AV,
+     18-Nov-2026.)  (Proof modification is discouraged.)
+     (New usage is discouraged.) $)
+  gzmulclALT $p |- ( ( A e. Z[i] /\ B e. Z[i] ) -> ( A x. B ) e. Z[i] ) $=
+    ( cgz ccnfld csubrg cfv wcel cmul co gzsubrgALT cnfldmul subrgmcl mp3an1 )
+    CDEFGACGBCGABHICGJCDHABKLM $.
+
+
 
 
 $(
@@ -861714,251 +861960,6 @@ $)
       ( cidom wcel ccrg cdomn subrgcccrng subrgccdom isidom mpbir2an ) AEFAGFAH
       FABCDIABCDJAKL $.
   $}
-
-
-$(
--.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
-  Elementary properties of complex polynomials (extension)
--.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
-$)
-
-  ${
-    $d C k z $.  $d S k z $.  $d X k z $.
-    linplyfv.p $e |- P = ( z e. CC |-> sum_ k e. ( 0 ... 1 )
-                                        ( ( C ` k ) x. ( z ^ k ) ) ) $.
-    $( The evaluation of a linear polynomial over a subset of the complex
-       numbers at a complex number.  (Contributed by AV, 31-Oct-2026.) $)
-    linplyfv $p |- ( ( S C_ CC /\ C e. ( S ^m NN0 ) /\ X e. CC )
-                     -> ( P ` X ) = ( ( C ` 0 ) + ( ( C ` 1 ) x. X ) ) ) $=
-      ( cc cn0 co wcel cc0 c1 cexp cmul caddc wceq a1i cz 3ad2ant3 wss cmap w3a
-      cfz cfv csu cvv cmpt oveq1 oveq2d a1d ralrimiv sumeq2d cpr fz01pr sumeq1i
-      cv fveq2 oveq2 oveq12d cnex simp1 mapss sylancr simp2 sseldd elmaprd 0nn0
-      ffvelcdmd id expcld mulcld 1nn0 jca wa 0z 1z pm3.2i wne 0ne1 exp0 mulridd
-      sumpr eqtrd exp1 eqtrid sylan9eqr simp3 ovexd fvmptd ) DHUAZBDIUBJZKZFHKZ
-      UCZAFLMUDJZEUQZBUEZAUQZWQNJZOJZEUFZLBUEZMBUEZFOJZPJZHCUGCAHXBUHQWOGRWSFQZ
-      WOXBWPWRFWQNJZOJZEUFZXFXGWPXAXIEXGXAXIQZEWPXGXKWQWPKXGWTXHWROWSFWQNUIUJUK
-      ULUMWOXJLMUNZXIEUFZXFWPXLXIEUOUPWOXMXCFLNJZOJZXDFMNJZOJZPJXFWOLMXIXOEXQSS
-      WQLQWRXCXHXNOWQLBURWQLFNUSUTWQMQWRXDXHXPOWQMBURWQMFNUSUTWOXOHKXQHKWOXCXNW
-      OIHLBWOIHBWOWLHIUBJZBWOHUGKWKWLXRUAVAWKWMWNVBDHIUGVCVDWKWMWNVEVFVGZLIKZWO
-      VHRVIZWNWKXNHKWMWNFLWNVJZXTWNVHRVKTVLWOXDXPWOIHMBXSMIKZWOVMRVIWNWKXPHKWMW
-      NFMYBYCWNVMRVKTVLVNLSKZMSKZVOWOYDYEVPVQVRRLMVSWOVTRWCWOXOXCXQXEPWOXOXCMOJ
-      XCWOXNMXCOWNWKXNMQWMFWATUJWOXCYAWBWDWOXPFXDOWNWKXPFQWMFWETUJUTWDWFWGWKWMW
-      NWHWOXCXEPWIWJ $.
-
-    ${
-      $d A x $.  $d B x $.  $d S x $.  $d X x $.
-      linplyfv2.c $e |- C = ( x e. NN0 |-> if ( x = 0 , A , B ) ) $.
-      $( The evaluation of a linear polynomial over a subset of the complex
-         numbers with explicit coefficients at a complex number.  (Contributed
-         by AV, 31-Oct-2026.) $)
-      linply2cfv $p |- ( ( S C_ CC /\ ( A e. S /\ B e. S ) /\ X e. CC )
-                       -> ( P ` X ) = ( A + ( B x. X ) ) ) $=
-        ( cc wcel cc0 c1 co cn0 wceq cvv a1i wss wa w3a cfv cmul cmap cnex ssex
-        caddc 3ad2ant1 nn0ex cv cif ifcl 3ad2ant2 adantr fmptd elmapdd linplyfv
-        syld3an2 cmpt iftrue adantl 0nn0 simprl fvmptd wn ax-1ne0 neii iffalsed
-        eqeq1 mtbiri 1nn0 simprr oveq1d oveq12d 3adant3 eqtrd ) GLUAZCGMZDGMZUB
-        ZILMZUCZIFUDZNEUDZOEUDZIUEPZUIPZCDIUEPZUIPZVSEGQUFPMWBWCWEWIRWDGQESSVSW
-        BGSMWCGLUGUHUJQSMWDUKTWDAQAULZNRZCDUMZGEWDWNGMZWLQMWBVSWOWCWMCDGUNUOUPK
-        UQURBEFGHIJUSUTVSWBWIWKRWCVSWBUBZWFCWHWJUIWPANWNCQEGEAQWNVARWPKTZWMWNCR
-        WPWMCDVBVCNQMWPVDTVSVTWAVEVFWPWGDIUEWPAOWNDQEGWQWPWLORZUBWMCDWRWMVGWPWR
-        WMONRONVHVIWLONVKVLVCVJOQMWPVMTVSVTWAVNVFVOVPVQVR $.
-    $}
-
-    $d C c $.  $d P c n $.  $d S c k n p z $.
-    $( A linear polynomial over a subset of the complex numbers is a polynomial
-       over the subset of the complex numbers.  (Contributed by AV,
-       31-Oct-2026.) $)
-    linply $p |- ( ( S C_ CC /\ C e. ( S ^m NN0 ) ) -> P e. ( Poly ` S ) ) $=
-      ( vn vc cc wss cn0 co wcel cc0 cv cfz cfv wceq c1 cvv cmap cexp cmul cmpt
-      wa csu csn cun wrex cply simpl oveq2 sumeq1d mpteq2dv eqeq2d fveq1 oveq1d
-      a1d ralrimiv sumeq2d 1nn0 cnex ssex snex unexd ssun1 mapss sylancl sselda
-      a1i 2rspcedvdw elply sylanbrc ) DIJZBDKUALZMZUEZVNCAINGOZPLZEOZHOZQZAOVTU
-      BLZUCLZEUFZUDZRZHDNUGZUHZKUALZUIGKUICDUJQMVNVPUKVQWGCAINSPLZWDEUFZUDZRCAI
-      WKVTBQZWCUCLZEUFZUDZRZGHSBKWJVRSRZWFWMCWSAIWEWLWSVSWKWDEVRSNPULUMUNUOWABR
-      ZWMWQCWTAIWLWPWTWKWDWOEWTWDWORZEWKWTXAVTWKMWTWBWNWCUCVTWABUPUQURUSUTUNUOS
-      KMVQVAVJVNVOWJBVNWITMDWIJVOWJJVNDWHTTDIVBVCWHTMVNNVDVJVEDWHVFDWIKTVGVHVIW
-      RVQFVJVKADEGCHVLVM $.
-  $}
-
-
-$(
--.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
-  Adjunction of a complex number to the ring of integers
--.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
-$)
-
-  $c Z[] $.
-
-  $( Extend class notation with the adjunctions of a complex number to the ring
-     of integers. $)
-  caz $a class Z[] $.
-
-  $( Define the mapping yielding the adjunctions of a complex number to the
-     ring of integers.  See also Wikipedia
-     ~ https://en.wikipedia.org/wiki/Subring#Adjoining .  (Proposed by TA,
-     29-Oct-2026.)  (Contributed by AV, 30-Oct-2026.) $)
-  df-az $a |- Z[] = ( s e. CC
-                       |-> ( ( RingSpan ` CCfld ) ` ( ZZ u. { s } ) ) ) $.
-
-  ${
-    $d S s $.
-    $( An adjunction of a complex number to the ring of integers.  (Contributed
-       by AV, 30-Oct-2026.) $)
-    azval $p |- ( S e. CC -> ( Z[] ` S )
-                              = ( ( RingSpan ` CCfld ) ` ( ZZ u. { S } ) ) ) $=
-      ( vs cz cv csn cun ccnfld crgspn cfv cc caz wceq sneq uneq2d fveq2d df-az
-      fvex fvmpt ) BACBDZEZFZGHIZICAEZFZUBIJKSALZUAUDUBUETUCCSAMNOBPUDUBQR $.
-  $}
-
-  $( Elementhood in an adjunction of a complex number to the ring of integers.
-     Such an element is called "extended integer" in the following.
-     (Contributed by AV, 30-Oct-2026.) $)
-  elaz $p |- ( S e. CC -> ( A e. ( Z[] ` S )
-                     <-> A e. ( ( RingSpan ` CCfld ) ` ( ZZ u. { S } ) ) ) ) $=
-    ( cc wcel caz cfv cz csn cun ccnfld crgspn azval eleq2d ) BCDBEFGBHIJKFFABL
-    M $.
-
-  $( The union of the integers and the adjoined complex number are a subset of
-     the adjunction.  (Contributed by AV, 31-Oct-2026.) $)
-  azssid $p |- ( S e. CC -> ( ZZ u. { S } ) C_ ( Z[] ` S ) ) $=
-    ( cc wcel cz csn cun ccnfld caz cfv crgspn crg cnring a1i cbs wceq cnfldbas
-    wss zsscn snssi unssd eqidd azval rgspnssid ) ABCZDAEZFBGAHIGJIZGKCUDLMBGNI
-    OUDPMUDDUEBDBQUDRMABSTUDUFUAAUBUC $.
-
-  $( Representation of an extended integer.  (Contributed by AV,
-     31-Oct-2026.) $)
-  elazim $p |- ( ( S e. CC /\ A e. ( Z[] ` S ) )
-                 -> A e. ( ( RingSpan ` CCfld ) ` ( ZZ u. { S } ) ) ) $=
-    ( cc wcel caz cfv cz csn cun ccnfld crgspn elaz biimpa ) BCDABEFDAGBHIJKFFD
-    ABLM $.
-
-  $( An extended integer is a complex number.  (Contributed by AV,
-     31-Oct-2026.) $)
-  azcn $p |- ( S e. CC -> ( A e. ( Z[] ` S ) -> A e. CC ) ) $=
-    ( cc wcel caz cfv wa ccnfld csubrg csn cun crgspn crg a1i wceq cnfldbas wss
-    cz adantr ex cnring cbs zsscn snssi unssd eqidd azval rgspncl subrgss simpr
-    wi simpl sseldd adantl syl5 mpd ) BCDZABEFZDZACDZUQUSGZURHIFDZUTVARBJZKZCHU
-    RHLFZHMDVAUANCHUBFOVAPNUQVDCQUSUQRVCCRCQUQUCNBCUDUESVAVEUFUQURVDVEFOUSBUGSU
-    HVBURCQZVAUTURCHPUIUSVFUTUKUQUSVFUTUSVFGURCAUSVFUJUSVFULUMTUNUOUPT $.
-
-  $( An integer is an extended integer.  (Contributed by AV, 31-Oct-2026.) $)
-  zelaz $p |- ( ( S e. CC /\ A e. ZZ ) -> A e. ( Z[] ` S ) ) $=
-    ( cc wcel cz caz cfv csn azssid unssad sselda ) BCDZEBFGZALEBHMBIJK $.
-
-  $( The adjoined complex number is an extended integer.  (Contributed by AV,
-     31-Oct-2026.) $)
-  adcnelaz $p |- ( S e. CC -> S e. ( Z[] ` S ) ) $=
-    ( cc wcel cz csn cun caz cfv azssid wo snidg olcd elun sylibr sseldd ) ABCZ
-    DAEZFZAGHAAIPADCZAQCZJARCPTSABKLADQMNO $.
-
-  $( The adjunction of the complex number to the ring of integers is a subring
-     of the complex numbers.  (Contributed by AV, 18-Nov-2026.) $)
-  azsubrg $p |- ( S e. CC -> ( Z[] ` S ) e. ( SubRing ` CCfld ) ) $=
-    ( cc wcel cz csn cun ccnfld caz cfv crgspn crg cnring a1i cbs wceq cnfldbas
-    wss zsscn snssi unssd eqidd azval rgspncl ) ABCZDAEZFBGAHIGJIZGKCUDLMBGNIOU
-    DPMUDDUEBDBQUDRMABSTUDUFUAAUBUC $.
-
-  ${
-    $d X a b c i p x y $.
-    $( A linear adjunction of a complex number to the ring of integers is a
-       subset of the adjunction of the complex number to the ring of integers.
-       (Contributed by AV, 31-Oct-2026.) $)
-    lazssaz $p |- ( X e. CC -> { x e. CC | E. a e. ZZ E. b e. ZZ
-                                 x = ( a + ( b x. X ) ) } C_ ( Z[] ` X ) ) $=
-      ( vy vp vc vi cc wcel cv co wceq cz wrex cfv wa cn0 cvv a1i cmul crab caz
-      caddc weq eqeq1 rexbidv elrab csn cun ccnfld crgspn cply cc0 cfz cif cmpt
-      c1 cexp csu wss cmap zsscn zex nn0ex ifcl adantl adantr eqid fmptd linply
-      elmapdd sylancr wb fveq1 eqeq2d simpll linply2cfv mp3an2i eqcomd rspcedvd
-      simpr csubrg zsubrg eqidd rngunsnply mpbird elaz eleq1 syl5ibrcom expimpd
-      rexlimdvva biimtrid ssrdv ) BIJZEAKZCKZDKZBUALUDLZMZDNOZCNOZAIUBZBUCPZEKZ
-      XCJXEIJZXEWSMZDNOZCNOZQWOXEXDJZXBXIAXEIAEUEZXAXHCNXKWTXGDNWPXEWSUFUGUGUHW
-      OXFXIXJWOXFQZXGXJCDNNXLWQNJWRNJQZQZXJXGWSXDJZXNXOWSNBUIUJUKULPPZJZXNXQWSB
-      FKZPZMZFNUMPZOXNXTWSBGIUNURUOLHKZARWPUNMZWQWRUPZUQZPGKYBUSLUALHUTUQZPZMZF
-      YFYAXNNIVAZYENRVBLJYFYAJVCXNNRYESSNSJXNVDTRSJXNVETXNARYDNYEXNYDNJZWPRJXMY
-      JXLYCWQWRNVFVGVHYEVIZVJVLGYEYFNHYFVIZVKVMXRYFMZXTYHVNXNYMXSYGWSBXRYFVOVPV
-      GXNYGWSYIXNXMWOYGWSMVCXLXMWBWOXFXMVQZAGWQWRYEYFNHBYLYKVRVSVTWAXNNXPWSBFNU
-      KWCPJXNWDTYNXNXPWEWFWGXLXOXQVNZXMWOYOXFWSBWHVHVHWGXEWSXDWIWJWLWKWMWN $.
-  $}
-
-  ${
-    $d X a b i j x y $.  $d ph a b i j y $.
-    lazssazeq.s $e |- ( ph -> X e. CC ) $.
-    lazssazeq.l $e |- ( ph -> E. i e. ZZ E. j e. ZZ
-                              ( X ^ 2 ) = ( ( i x. X ) + j ) ) $.
-    $( An adjunction of a complex number with characteristic polynomial of
-       degree 2 to the ring of integers is a linear adjunction of the complex
-       number to the ring of integers.  (Contributed by AV, 16-Nov-2026.) $)
-    lazssazeq $p |- ( ph -> { x e. CC | E. a e. ZZ E. b e. ZZ
-                              x = ( a + ( b x. X ) ) } = ( Z[] ` X ) ) $=
-      ( cv co wceq cz wrex cc cfv wcel wa ccnfld eqid vy cmul caddc caz lazssaz
-      crab wss syl wi azcn imp c2 cexp adantr cress cpl1 ces1 cbs cmgp cnfldbas
-      cmg crgspn ccrg cncrng a1i cdr cnzr cndrng drngnzr csubrg zsubrg ad2antrr
-      mp1i csn cun elaz cnfldadd cnfldmul simplrl simplrr 2nn0 cnfldexp sylancl
-      biimpd cn0 eqcomd eqeq1d biimpa rngunsnply1chr2 rexlimdvva mpd rexcom zcn
-      sylibr adantl mulcld addcomd eqeq2d 2rexbidva mpbird eqeq1 2rexbidv elrab
-      ex weq sylanbrc ssrdv eqssd ) ABJZFJZGJZEUBKZUCKZLZGMNFMNZBOUFZEUDPZAEOQZ
-      XPXQUGHBEFGUEUHAUAXQXPAUAJZXQQZXSXPQZAXTRZXSOQZXSXMLZGMNFMNZYAAXTYCAXRXTY
-      CUIHXSEUJUHUKYBYEXSXLXJUCKZLZGMNFMNZYBYGFMNGMNZYHYBEULUMKZCJZEUBKDJZUCKZL
-      ZDMNCMNZYIAYOXTIUNYBYNYICDMMYBYKMQZYLMQZRZRZYNYIYSYNRZYKYLSMUOKUPPZUCSMUQ
-      KZSMUBUUAURPZSUSPVAPZSVBPZOEXSGFUTUUATUUCTUUBTSVCQYTVDVESVFQSVGQYTVHSVIVM
-      MSVJPQYTVKVEYBXRYRYNAXRXTHUNVLYBXSMEVNVOUUEPQZYRYNAXTUUFAXRXTUUFUIHXRXTUU
-      FXSEVPWDUHUKVLUUETVQVRUUDTYBYPYQYNVSYBYPYQYNVTYSYNULEUUDKZYMLYSYJUUGYMAYJ
-      UUGLXTYRAUUGYJAXRULWEQUUGYJLHWAEULWBWCWFVLWGWHWIXDWJWKYGFGMMWLWNYBYDYGFGM
-      MYBXJMQZXKMQZRZRZXMYFXSUUKXJXLUUJXJOQZYBUUHUULUUIXJWMUNWOUUKXKEUUJXKOQZYB
-      UUIUUMUUHXKWMWOWOAXRXTUUJHVLWPWQWRWSWTXOYEBXSOBUAXEXNYDFGMMXIXSXMXAXBXCXF
-      XDXGXH $.
-  $}
-
-  ${
-    $d a b s x $.  $d ph y $.
-    $( The Gaussian integers are the linear adjunction of ` _i ` to the ring of
-       integers.  (Contributed by AV, 25-Oct-2026.)  (Revised by AV,
-       18-Nov-2026.) $)
-    gzilaz $p |- Z[i] = { x e. CC | E. a e. ZZ E. b e. ZZ
-                                    x = ( a + ( b x. _i ) ) } $=
-      ( vs cv ci cmul co caddc wceq cz wrex cc wcel cre cfv cim oveq2d ad2antll
-      wa cgz w3a 3anass oveq1 eqeq2d simprl simprr simpl replimd ax-icn a1i zcn
-      crab mulcomd eqtrd 2rspcedvdw ex fveq2d cr zre ad2antrl crred eqeltrd jca
-      crimd fveq2 eleq1d anbi12d syl5ibrcom rexlimdvva impbid pm5.32i bitri weq
-      elgz eqeq1 2rexbidv elrab 3bitr4i eqriv ) DUAAEZBEZCEZFGHZIHZJZCKLBKLZAMU
-      MZDEZMNZWIOPZKNZWIQPZKNZUBZWJWIWEJZCKLBKLZTZWIUANWIWHNWOWJWLWNTZTZWRWJWLW
-      NUCWJWSWQWJWSWQWJWSWQWTWPWIWKWDIHZJWIWKWMFGHZIHZJBCWKWMKKWBWKJWEXAWIWBWKW
-      DIUDUEWCWMJZXAXCWIXDWDXBWKIWCWMFGUDRUEWJWLWNUFWJWLWNUGWTWIWKFWMGHZIHXCWTW
-      IWJWSUHUIWTXEXBWKIWTFWMFMNZWTUJUKWNWMMNWJWLWMULSUNRUOUPUQWJWPWSBCKKWJWBKN
-      ZWCKNZTTZWSWPWEOPZKNZWEQPZKNZTXIXKXMXIXJWBKXIXJWBFWCGHZIHZOPWBXIWEXOOXIWD
-      XNWBIXIWCFXHWCMNWJXGWCULSXFXIUJUKUNRZURXIWBWCXGWBUSNWJXHWBUTVAZXHWCUSNWJX
-      GWCUTSZVBUOWJXGXHUFVCXIXLWCKXIXLXOQPWCXIWEXOQXPURXIWBWCXQXRVEUOWJXGXHUGVC
-      VDWPWLXKWNXMWPWKXJKWIWEOVFVGWPWMXLKWIWEQVFVGVHVIVJVKVLVMWIVOWGWQAWIMADVNW
-      FWPBCKKWAWIWEVPVQVRVSVT $.
-
-    $d a b i j x $.
-    $( The Gaussian integers are the adjunction of ` _i ` to the ring of
-       integers.  (Contributed by AV, 18-Nov-2026.) $)
-    gziaz $p |- Z[i] = ( Z[] ` _i ) $=
-      ( vx va vb vi vj cgz cv ci cmul co caddc wceq cz wrex cc crab wcel oveq1d
-      cc0 eqeq2d caz cfv gzilaz ax-icn id c2 cexp c1 cneg oveq1 oveq2 0zd neg1z
-      a1i mul02 neg1cn addlidi eqtrdi eqtr4id 2rspcedvdw lazssazeq ax-mp eqtri
-      i2 ) FAGBGCGHIJKJLCMNBMNAOPZHUAUBZABCUCHOQZVEVFLUDVGADEHBCVGUEVGHUFUGJZDG
-      ZHIJZEGZKJZLVHSHIJZVKKJZLVHVMUHUIZKJZLDESVOMMVISLZVLVNVHVQVJVMVKKVISHIUJR
-      TVKVOLVNVPVHVKVOVMKUKTVGULVOMQVGUMUNVGVHVOVPVDVGVPSVOKJVOVGVMSVOKHUORVOUP
-      UQURUSUTVAVBVC $.
-  $}
-
-  $( The gaussian integers form a subring of the complex numbers.  (Contributed
-     by Mario Carneiro, 4-Dec-2014.)  Alternate (shorter) proof.  (Revised by
-     AV, 18-Nov-2026.)  (Proof modification is discouraged.)
-     (New usage is discouraged.) $)
-  gzsubrgALT $p |- Z[i] e. ( SubRing ` CCfld ) $=
-    ( cgz ci caz cfv ccnfld csubrg gziaz cc wcel ax-icn azsubrg ax-mp eqeltri )
-    ABCDZEFDZGBHINOIJBKLM $.
-
-  $( The gaussian integers are closed under multiplication.  (Contributed by
-     Mario Carneiro, 14-Jul-2014.)  Alternate (shorter) proof.  (Revised by AV,
-     18-Nov-2026.)  (Proof modification is discouraged.)
-     (New usage is discouraged.) $)
-  gzmulclALT $p |- ( ( A e. Z[i] /\ B e. Z[i] ) -> ( A x. B ) e. Z[i] ) $=
-    ( cgz ccnfld csubrg cfv wcel cmul co gzsubrgALT cnfldmul subrgmcl mp3an1 )
-    CDEFGACGBCGABHICGJCDHABKLM $.
 
 
 $(
