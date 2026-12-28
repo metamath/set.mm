@@ -203406,7 +203406,7 @@ $)
     $( A positive factor of a positive integer power of a nonzero integer is
        itself that power of its gcd with the base, provided the other factor is
        coprime to it.  Proof prepared with AI assistance from OpenAI Codex.
-       TODO-AV: Why is prime count used/necessary for the proof?  (Contributed
+       TODO-AV:  Why is prime count used/necessary for the proof?  (Contributed
        by Beckett Kaplinski, 22-Nov-2026.) $)
     rpmulexpgcd $p |- ( ph -> ( ( A gcd C ) ^ N ) = A ) $=
       ( co wcel wa cc0 syl adantr eqtrd vp cgcd cexp wceq cv cpc cprime cle wbr
@@ -203451,6 +203451,7 @@ $)
       zq nnne0d qdivcl zcnd nnnn0d expdivd cmul eqcomd oveq1d rpmulexpgcd nncnd
       oveq2d divcan3d eqtrd eqeltrd qexpz jca ) ADBDUANZONZPQZVHERNZCUBAVHSQZEU
       CQZVJPQZUDVIAVKVLVMADSQZVGSQZVGUEUFZUDVKAVNVOVPADPQZVNIDUJTAVGPQVOAVGABPQ
+      ZVQDUEUFZUDVGUCQAVRVQVSABFUGIJUHBDUITZUGZVGUJTAVGVTUKZUHDVGULTKAVJCPAVJDE
       RNZVGERNZONZCADVGEADIUMAVGWAUMWBAEKUNUOAWEBCUPNZWDONZCAWCWFWDOAWFWCMUQURA
       WGWFBONCAWDBWFOABCDEFGHIJKLMUSVAACBACGUMABFUTABFUKVBVCVCVCZGVDUHVHEVETWHV
       F $.
@@ -422728,7 +422729,6 @@ $)
       TACUSUFUKUGPUDUHWFVQLTAUKBDQPUTVAVDWFVQMTWHBDVNOPQPZCVPOPZCVOOPAWIWJUHWFV
       QNTWHVPVOCOWHVOVPWGVQVEVBVCVFVGVHVIVJ $.
   $}
-
 
 
 $(
