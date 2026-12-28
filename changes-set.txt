@@ -93,6 +93,11 @@ make a github issue.)
 
 DONE:
 Date      Old         New         Notes
+28-Dec-26 cnfldsrngbas [same]     Moved from AV's mathbox to main set.mm 
+28-Dec-26 cnfldsrngadd [same]     Moved from AV's mathbox to main set.mm 
+28-Dec-26 cnfldsrngmul [same]     Moved from AV's mathbox to main set.mm
+28-Dec-26 ---         ---         Moved section "Subrings of the complex
+                                  numbers" from AV's mathbox to main set.mm
 28-Dec-26 ---         ---         Moved section "Adjunction of a complex number
                                   to the ring of integers" from AV's mathbox
                                   to main set.mm

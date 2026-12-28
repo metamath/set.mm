@@ -421166,6 +421166,83 @@ $)
 
 $(
 -.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+  Subrings of the complex numbers
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+$)
+
+  ${
+    cnfldsrngbas.r $e |- R = ( CCfld |`s S ) $.
+    $( The base set of a subring of the field of complex numbers.  (Contributed
+       by AV, 31-Jan-2020.) $)
+    cnfldsrngbas $p |- ( S C_ CC -> S = ( Base ` R ) ) $=
+      ( cc ccnfld cnfldbas ressbas2 ) BDAECFG $.
+
+    $( The group addition operation of a subring of the field of complex
+       numbers.  (Contributed by AV, 31-Jan-2020.) $)
+    cnfldsrngadd $p |- ( S e. V -> + = ( +g ` R ) ) $=
+      ( caddc ccnfld cnfldadd ressplusg ) BEFACDGH $.
+
+    $( The ring multiplication operation of a subring of the field of complex
+       numbers.  (Contributed by AV, 31-Jan-2020.) $)
+    cnfldsrngmul $p |- ( S e. V -> x. = ( .r ` R ) ) $=
+      ( ccnfld cmul cnfldmul ressmulr ) BEAFCDGH $.
+  $}
+
+  $( A subring of the complex numbers is a subset of the complex numbers.
+     (Contributed by AV, 26-Oct-2026.) $)
+  subrgccsscc $p |- ( S e. ( SubRing ` CCfld ) -> S C_ CC ) $=
+    ( cc ccnfld cnfldbas subrgss ) ABCDE $.
+
+  ${
+    subrgcccrng.r $e |- R = ( CCfld |`s S ) $.
+    subrgcccrng.s $e |- S e. ( SubRing ` CCfld ) $.
+    $( A subring of the complex numbers is a commutative ring.  (Contributed by
+       AV, 26-Oct-2026.) $)
+    subrgcccrng $p |- R e. CRing $=
+      ( ccnfld ccrg wcel csubrg cfv cncrng subrgcrng mp2an ) EFGBEHIGAFGJDBEACK
+      L $.
+
+    $( The zero of a subring of the complex numbers.  (Contributed by AV,
+       26-Oct-2026.) $)
+    subrgcccrng0 $p |- 0 = ( 0g ` R ) $=
+      ( ccnfld csubrg cfv wcel cc0 c0g wceq cnfld0 subrg0 ax-mp ) BEFGHIAJGKDBE
+      AICLMN $.
+
+    $( The one of a subring of the complex numbers.  (Contributed by AV,
+       26-Oct-2026.) $)
+    subrgcccrng1 $p |- 1 = ( 1r ` R ) $=
+      ( ccnfld csubrg cfv wcel c1 cur wceq cnfld1 subrg1 ax-mp ) BEFGHIAJGKDBEA
+      ICLMN $.
+
+    $( A subring of the complex numbers is a nonzero ring.  (Contributed by AV,
+       26-Oct-2026.) $)
+    subrgccnzr $p |- R e. NzRing $=
+      ( cnzr wcel crg c1 cc0 wne ccrg subrgcccrng crngring ax-1ne0 subrgcccrng1
+      ax-mp subrgcccrng0 isnzr mpbir2an ) AEFAGFZHIJAKFTABCDLAMPNAHIABCDOABCDQR
+      S $.
+
+    $d R x y $.  $d S x y $.
+    $( A subring of the complex numbers is a domain.  (Contributed by AV,
+       26-Oct-2026.) $)
+    subrgccdom $p |- R e. Domn $=
+      ( vx vy cdomn wcel cv cmul co cc0 wceq wral ccnfld cfv ax-mp sseli cmulr
+      cc cnzr wo wi subrgccnzr wa wb csubrg wss subrgccsscc mul0or syl2an rgen2
+      biimpd cnfldsrngbas eqid cnfldsrngmul fveq2i eqtr4i subrgcccrng0 mpbir2an
+      cbs cress isdomn ) AGHAUAHEIZFIZJKLMZVDLMVELMUBZUCZFBNEBNABCDUDVHEFBBVDBH
+      ZVEBHZUEVFVGVIVDTHVETHVFVGUFVJBTVDBOUGPZHZBTUHZDBUIQZRBTVEVNRVDVEUJUKUMUL
+      EFBAJLVMBAVAPMVNABCUNQJOBVBKZSPZASPVLJVPMDVOBVKVOUOUPQAVOSCUQURABCDUSVCUT
+      $.
+
+    $( A subring of the complex numbers is an integral domain.  (Contributed by
+       AV, 26-Oct-2026.) $)
+    subrgccidom $p |- R e. IDomn $=
+      ( cidom wcel ccrg cdomn subrgcccrng subrgccdom isidom mpbir2an ) AEFAGFAH
+      FABCDIABCDJAKL $.
+  $}
+
+
+$(
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
   Adjunction of a complex number to the ring of integers
 -.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
 
@@ -859451,24 +859528,6 @@ $)
     ( cxp wfn cdm wceq fndm dmeq dmxpid eqtrdi syl ) BAACZDBEZLFZMEZAFLBGNOLEAM
     LHAIJK $.
 
-  ${
-    cnfldsrngbas.r $e |- R = ( CCfld |`s S ) $.
-    $( The base set of a subring of the field of complex numbers.  (Contributed
-       by AV, 31-Jan-2020.) $)
-    cnfldsrngbas $p |- ( S C_ CC -> S = ( Base ` R ) ) $=
-      ( cc ccnfld cnfldbas ressbas2 ) BDAECFG $.
-
-    $( The group addition operation of a subring of the field of complex
-       numbers.  (Contributed by AV, 31-Jan-2020.) $)
-    cnfldsrngadd $p |- ( S e. V -> + = ( +g ` R ) ) $=
-      ( caddc ccnfld cnfldadd ressplusg ) BEFACDGH $.
-
-    $( The ring multiplication operation of a subring of the field of complex
-       numbers.  (Contributed by AV, 31-Jan-2020.) $)
-    cnfldsrngmul $p |- ( S e. V -> x. = ( .r ` R ) ) $=
-      ( ccnfld cmul cnfldmul ressmulr ) BEAFCDGH $.
-  $}
-
 
 $(
 -.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
@@ -861919,64 +861978,6 @@ $)
       WQWREDWRWLWOUSWJ $.
   $}
 
-$(
--.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
-  Subrings of the complex numbers
--.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
-$)
-
-  $( A subring of the complex numbers is a subset of the complex numbers.
-     (Contributed by AV, 26-Oct-2026.) $)
-  subrgccsscc $p |- ( S e. ( SubRing ` CCfld ) -> S C_ CC ) $=
-    ( cc ccnfld cnfldbas subrgss ) ABCDE $.
-
-  ${
-    subrgcccrng.r $e |- R = ( CCfld |`s S ) $.
-    subrgcccrng.s $e |- S e. ( SubRing ` CCfld ) $.
-    $( A subring of the complex numbers is a commutative ring.  (Contributed by
-       AV, 26-Oct-2026.) $)
-    subrgcccrng $p |- R e. CRing $=
-      ( ccnfld ccrg wcel csubrg cfv cncrng subrgcrng mp2an ) EFGBEHIGAFGJDBEACK
-      L $.
-
-    $( The zero of a subring of the complex numbers.  (Contributed by AV,
-       26-Oct-2026.) $)
-    subrgcccrng0 $p |- 0 = ( 0g ` R ) $=
-      ( ccnfld csubrg cfv wcel cc0 c0g wceq cnfld0 subrg0 ax-mp ) BEFGHIAJGKDBE
-      AICLMN $.
-
-    $( The one of a subring of the complex numbers.  (Contributed by AV,
-       26-Oct-2026.) $)
-    subrgcccrng1 $p |- 1 = ( 1r ` R ) $=
-      ( ccnfld csubrg cfv wcel c1 cur wceq cnfld1 subrg1 ax-mp ) BEFGHIAJGKDBEA
-      ICLMN $.
-
-    $( A subring of the complex numbers is a nonzero ring.  (Contributed by AV,
-       26-Oct-2026.) $)
-    subrgccnzr $p |- R e. NzRing $=
-      ( cnzr wcel crg c1 cc0 wne ccrg subrgcccrng crngring ax-1ne0 subrgcccrng1
-      ax-mp subrgcccrng0 isnzr mpbir2an ) AEFAGFZHIJAKFTABCDLAMPNAHIABCDOABCDQR
-      S $.
-
-    $d R x y $.  $d S x y $.
-    $( A subring of the complex numbers is a domain.  (Contributed by AV,
-       26-Oct-2026.) $)
-    subrgccdom $p |- R e. Domn $=
-      ( vx vy cdomn wcel cv cmul co cc0 wceq wral ccnfld cfv ax-mp sseli cmulr
-      cc cnzr wo wi subrgccnzr wa wb csubrg wss subrgccsscc mul0or syl2an rgen2
-      biimpd cnfldsrngbas eqid cnfldsrngmul fveq2i eqtr4i subrgcccrng0 mpbir2an
-      cbs cress isdomn ) AGHAUAHEIZFIZJKLMZVDLMVELMUBZUCZFBNEBNABCDUDVHEFBBVDBH
-      ZVEBHZUEVFVGVIVDTHVETHVFVGUFVJBTVDBOUGPZHZBTUHZDBUIQZRBTVEVNRVDVEUJUKUMUL
-      EFBAJLVMBAVAPMVNABCUNQJOBVBKZSPZASPVLJVPMDVOBVKVOUOUPQAVOSCUQURABCDUSVCUT
-      $.
-
-    $( A subring of the complex numbers is an integral domain.  (Contributed by
-       AV, 26-Oct-2026.) $)
-    subrgccidom $p |- R e. IDomn $=
-      ( cidom wcel ccrg cdomn subrgcccrng subrgccdom isidom mpbir2an ) AEFAGFAH
-      FABCDIABCDJAKL $.
-  $}
-
 
 $(
 -.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
@@ -862264,10 +862265,47 @@ $)
     eqeltri gzilazALT lazmulcl mp2an ) CDECFGHZIEAIEBIEJABKHIELMUENOZIPUFQEUFIE
     RUFSTUAABICUBUCUD $.
 
+  $( Obsolete version of ~ ezbrusqcl as of 28-Nov-2026.  The square of the
+     basic 3rd root of unity is an Eisenstein integer.  (Contributed by AV,
+     26-Oct-2026.)  (Proof modification is discouraged.)
+     (New usage is discouraged.) $)
+  bru3sqezOLD $p |- ( ( bRoU ` 3 ) ^ 2 ) e. ( Z[]l ` ( bRoU ` 3 ) ) $=
+    ( c3 cbru cfv c2 cexp co c1 cneg cmin claz eqid bru3sqbru cc wcel wa cn 3nn
+    brucn ax-mp cz neg1z zellaz mp2an adcnellaz pm3.2i lazsubcl mp2 eqeltri ) A
+    BCZDEFGHZUIIFZUIJCZUIUIKLUIMNZUJULNZUIULNZOUKULNAPNUMQARSZUNUOUMUJTNUNUPUAU
+    JUIUBUCUMUOUPUIUDSUEUJUIULUIULKUFUGUH $.
+
+  ${
+    $d a b $.
+    $( Obsolete version of ~ ezsubrg as of 20-Nov-2026.  (Contributed by AV,
+       26-Oct-2026.)  (Proof modification is discouraged.)
+       (New usage is discouraged.) $)
+    ezsubrgOLD $p |- ( Z[]l ` ( bRoU ` 3 ) ) e. ( SubRing ` CCfld ) $=
+      ( va vb c3 cbru cfv claz cc cv wi cn 3nn brucn ax-mp lazcn wa caddc co c1
+      wcel mp2an eqid lazaddcl cneg laznegcl cz 1z zellaz cexp cmul bru3sqezOLD
+      c2 lazmulcl cnsubrglem ) ABCDEZFEZUNGSZAHZUOSZUQGSICJSUPKCLMZUQUNNMUPURBH
+      ZUOSOZUQUTPQUOSIUSUQUTUOUNUOUAZUBMUPURUQUCUOSIUSUQUOUNVBUDMUPRUESRUOSUSUF
+      RUNUGTUPUNUKUHQUOSVAUQUTUIQUOSIUSUJUQUTUOUNVBULTUM $.
+  $}
+
+  $( Obsolete version of ~ ezsscn as of 20-Nov-2026.  (Contributed by AV,
+     26-Oct-2026.)  (Proof modification is discouraged.)
+     (New usage is discouraged.) $)
+  ezsscnOLD $p |- ( Z[]l ` ( bRoU ` 3 ) ) C_ CC $=
+    ( c3 cbru cfv claz ccnfld csubrg wcel cc wss ezsubrgOLD subrgccsscc ax-mp )
+    ABCDCZEFCGMHIJMKL $.
+
+  $( Obsolete version of ~ ezidom as of 20-Nov-2026.  (Contributed by AV,
+     26-Oct-2026.)  (Proof modification is discouraged.)
+     (New usage is discouraged.) $)
+  ezidomOLD $p |- ( CCfld |`s ( Z[]l ` ( bRoU ` 3 ) ) ) e. IDomn $=
+    ( ccnfld c3 cbru cfv claz cress co eqid ezsubrgOLD subrgccidom ) ABCDEDZFGZ
+    KLHIJ $.
+
 
 $(
 -.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
-  Eisenstein integers
+  Eisenstein integers - basic theorems
 -.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
 
   The _Eisenstein integers_ are complex numbers which are constructed by
@@ -862327,54 +862365,17 @@ $)
     VRVSVFVKKZVTWBVQVLVNVSWAVLVNVNVAVHVFRSVQVLWCWAVFUPOVKNHVHVFUQURTVKINVHVIUSV
     BTVCLVDVE $.
 
-  $( Obsolete version of ~ ezbrusqcl as of 28-Nov-2026.  The square of the
-     basic 3rd root of unity is an Eisenstein integer.  (Contributed by AV,
-     26-Oct-2026.)  (Proof modification is discouraged.)
-     (New usage is discouraged.) $)
-  bru3sqezOLD $p |- ( ( bRoU ` 3 ) ^ 2 ) e. ( Z[]l ` ( bRoU ` 3 ) ) $=
-    ( c3 cbru cfv c2 cexp co c1 cneg cmin claz eqid bru3sqbru cc wcel wa cn 3nn
-    brucn ax-mp cz neg1z zellaz mp2an adcnellaz pm3.2i lazsubcl mp2 eqeltri ) A
-    BCZDEFGHZUIIFZUIJCZUIUIKLUIMNZUJULNZUIULNZOUKULNAPNUMQARSZUNUOUMUJTNUNUPUAU
-    JUIUBUCUMUOUPUIUDSUEUJUIULUIULKUFUGUH $.
-
-  ${
-    $d a b $.
-    $( Obsolete version of ~ ezsubrg as of 20-Nov-2026.  (Contributed by AV,
-       26-Oct-2026.)  (Proof modification is discouraged.)
-       (New usage is discouraged.) $)
-    ezsubrgOLD $p |- ( Z[]l ` ( bRoU ` 3 ) ) e. ( SubRing ` CCfld ) $=
-      ( va vb c3 cbru cfv claz cc cv wi cn 3nn brucn ax-mp lazcn wa caddc co c1
-      wcel mp2an eqid lazaddcl cneg laznegcl cz 1z zellaz cexp cmul bru3sqezOLD
-      c2 lazmulcl cnsubrglem ) ABCDEZFEZUNGSZAHZUOSZUQGSICJSUPKCLMZUQUNNMUPURBH
-      ZUOSOZUQUTPQUOSIUSUQUTUOUNUOUAZUBMUPURUQUCUOSIUSUQUOUNVBUDMUPRUESRUOSUSUF
-      RUNUGTUPUNUKUHQUOSVAUQUTUIQUOSIUSUJUQUTUOUNVBULTUM $.
-  $}
-
   $( The Eisenstein integers are a subset of the complex numbers.  (Contributed
      by AV, 26-Oct-2026.)  (Revised by AV, 20-Nov-2026.) $)
   ezsscn $p |- ( Z[] ` ( bRoU ` 3 ) ) C_ CC $=
     ( c3 cbru cfv caz ccnfld csubrg wcel cc wss ezsubrg subrgccsscc ax-mp ) ABC
     DCZEFCGMHIJMKL $.
 
-  $( Obsolete version of ~ ezsscn as of 20-Nov-2026.  (Contributed by AV,
-     26-Oct-2026.)  (Proof modification is discouraged.)
-     (New usage is discouraged.) $)
-  ezsscnOLD $p |- ( Z[]l ` ( bRoU ` 3 ) ) C_ CC $=
-    ( c3 cbru cfv claz ccnfld csubrg wcel cc wss ezsubrgOLD subrgccsscc ax-mp )
-    ABCDCZEFCGMHIJMKL $.
-
   $( The Eisenstein integers form an integral domain.  (Contributed by AV,
      26-Oct-2026.)  (Revised by AV, 20-Nov-2026.) $)
   ezidom $p |- ( CCfld |`s ( Z[] ` ( bRoU ` 3 ) ) ) e. IDomn $=
     ( ccnfld c3 cbru cfv caz cress co eqid ezsubrg subrgccidom ) ABCDEDZFGZKLHI
     J $.
-
-  $( Obsolete version of ~ ezidom as of 20-Nov-2026.  (Contributed by AV,
-     26-Oct-2026.)  (Proof modification is discouraged.)
-     (New usage is discouraged.) $)
-  ezidomOLD $p |- ( CCfld |`s ( Z[]l ` ( bRoU ` 3 ) ) ) e. IDomn $=
-    ( ccnfld c3 cbru cfv claz cress co eqid ezsubrgOLD subrgccidom ) ABCDEDZFGZ
-    KLHIJ $.
 
   $( Splitting a linear combination of the basic cube root of unity in its real
      and imaginary parts.  (Contributed by AV, 21-Nov-2026.) $)
@@ -862471,6 +862472,12 @@ $)
       KAVPZYPTJIWFUPAWJXPVQPVRTVSVTSWAAXATYQYRWBAYMXAAXAYQVBWCWDQRAXCWRXBJIZWSJ
       IXEAWRWSXBABXGUSZACXHUSAXAYQWEWGAYSXDWSJAWRXAYTYQWHWIRWD $.
   $}
+
+$(
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+  Eisenstein integers: norm, division and approximation
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+$)
 
   $( The norm of the ring of Eisenstein integers.  (Contributed by AV,
      22-Nov-2026.)  (Proof shortened by AV, 7-Dec-2026.) $)
@@ -863380,6 +863387,13 @@ $)
       TACUSUFUKUGPUDUHWFVQLTAUKBDQPUTVAVDWFVQMTWHBDVNOPQPZCVPOPZCVOOPAWIWJUHWFV
       QNTWHVPVOCOWHVOVPWGVQVEVBVCVFVGVHVIVJ $.
   $}
+
+
+$(
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+  Eisenstein integers form a principal ideal domain
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+$)
 
   ${
     $d g h j m n u $.  $d g h j m n u ph $.  $d g h j m n u I $.
