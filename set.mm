@@ -421611,6 +421611,922 @@ $)
 
 
 $(
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+  Eisenstein integers: norm, division and approximation
+-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
+$)
+
+  $( The norm of the ring of Eisenstein integers.  (Contributed by AV,
+     22-Nov-2026.)  (Proof shortened by AV, 7-Dec-2026.) $)
+  eznorm $p |- ( ( A e. ZZ /\ B e. ZZ )
+                 -> ( ( abs ` ( A + ( B x. ( bRoU ` 3 ) ) ) ) ^ 2 )
+                    = ( ( ( A ^ 2 ) - ( A x. B ) ) + ( B ^ 2 ) ) ) $=
+    ( cz wcel wa cr zre adantr adantl eznormre ) ACDZBCDZEABKAFDLAGHLBFDKBGIJ
+    $.
+
+  ${
+    $d A a b x $.
+    $( The squared absolute value of an Eisenstein integer, i.e., its norm, is
+       a nonnegative integer.  Proof prepared with AI assistance from OpenAI
+       Codex.  (Contributed by Beckett Kaplinski, 22-Nov-2026.) $)
+    eznormcl $p |- ( A e. ( Z[] ` ( bRoU ` 3 ) )
+                     -> ( ( abs ` A ) ^ 2 ) e. NN0 ) $=
+      ( va vb c3 cfv wcel cabs c2 cexp co cz cv cmul caddc wceq wrex wa zexpcld
+      cn0 cc cbru caz cc0 cle ezlbru3b biimpi cmin simpr fveq2d oveq1d ad2antlr
+      wbr eznorm eqtrd simplrl 2nn0 a1i simplrr zmulcld zsubcld zaddcld eqeltrd
+      ex rexlimdvva mpd cn wi 3nn brucn azcn mp2b abscld sqge0d elnn0z sylanbrc
+      ) ADUAEZUBEFZAGEZHIJZKFZUCVSUDULVSSFVQABLZCLZVPMJNJZOZCKPBKPZVTVQWEABCUEU
+      FVQWDVTBCKKVQWAKFZWBKFZQZQZWDVTWIWDQZVSWAHIJZWAWBMJZUGJZWBHIJZNJZKWJVSWCG
+      EZHIJZWOWJVRWPHIWJAWCGWIWDUHUIUJWHWQWOOVQWDWAWBUMUKUNWJWMWNWJWKWLWJWAHVQW
+      FWGWDUOZHSFWJUPUQZRWJWAWBWRVQWFWGWDURZUSUTWJWBHWTWSRVAVBVCVDVEVQVRVQADVFF
+      VPTFVQATFVGVHDVIAVPVJVKVLVMVSVNVO $.
+  $}
+
+  ${
+    eznormlt1.a $e |- ( ph -> A e. RR ) $.
+    eznormlt1.b $e |- ( ph -> B e. RR ) $.
+    eznormlt1.1 $e |- ( ph -> ( abs ` A ) <_ ( 1 / 2 ) ) $.
+    eznormlt1.2 $e |- ( ph -> ( abs ` B ) <_ ( 1 / 2 ) ) $.
+    $( The Eisenstein norm is less than or equal to three quarters when both
+       real coordinates have absolute value at most one half.  Proof prepared
+       with AI assistance from OpenAI Codex.  (Contributed by Beckett
+       Kaplinski, 22-Nov-2026.)  Extracted from proof for ~ eznormlt1 and proof
+       revised.  (Revised by AV, 10-Dec-2026.) $)
+    eznormle3qu $p |- ( ph
+           -> ( ( abs ` ( A + ( B x. ( bRoU ` 3 ) ) ) ) ^ 2 ) <_ ( 3 / 4 ) ) $=
+      ( cfv cmul co caddc cabs c2 cexp c1 c4 cdiv cle recnd wcel cbru cmin cneg
+      c3 eznormre resqcld remulcld negsubd oveq1d renegcld readdcld cr 4re 4ne0
+      rereccli readdcli a1i wceq absresq abscld sqvald eqtr3d absge0d lemul12ad
+      syl halfre cc cc0 wne wa ax-1cn divmuldiv mp4an 1t1e1 2t2e4 oveq12i eqtri
+      2cnne0 breqtrdi eqbrtrd leabsd absnegd absmuld eqtrd lemul1ad wbr halfge0
+      lemul2ad letrd le2addd eqbrtrrd 4cn divdiri 1p1e2 oveq1i eqtr3i 2cn 2p1e3
+      ) ABCUDUAHIJKJLHMNJZOPQJZWTKJZWTKJZUDPQJZRAWSBMNJZBCIJZUBJZCMNJZKJZXBRABC
+      DEUEAXDXEUCZKJZXGKJXHXBRAXJXFXGKAXDXEAXDABDUFZSAXEABCDEUGZSZUHUIAXJXGXAWT
+      AXDXIXKAXEXLUJZUKACEUFXAULTAWTWTPUMUNUOZXOUPUQWTULTAXOUQZAXDXIWTWTXKXNXPX
+      PAXDBLHZXQIJZWTRAXQMNJZXDXRABULTXSXDURDBUSVEAXQAXQABABDSZUTZSVAVBAXROMQJZ
+      YBIJZWTRAXQYBXQYBYAYBULTAVFUQZYAYDABXTVCZYEFFVDYCOOIJZMMIJZQJZWTOVGTZYIMV
+      GTMVHVIVJZYJYCYHURVKVKVRVROOMMVLVMYFOYGPQVNVOVPVQZVSVTAXIXILHZWTXNAXIAXIX
+      NSUTXPAXIXNWAAYLXQCLHZIJZWTRAYLXELHYNAXEXMWBABCXTACESZWCWDAYNYCWTRAYNYBYM
+      IJYCAXQYMYAACYOUTZUGAYBYMYDYPUGAYBYBYDYDUGAXQYBYMYAYDYPACYOVCZFWEAYMYBYBY
+      PYDYDVHYBRWFAWGUQGWHWIYKVSVTWIWJAXGYMYMIJZWTRAYMMNJZXGYRACULTYSXGURECUSVE
+      AYMAYMYPSVAVBAYRYCWTRAYMYBYMYBYPYDYPYDYQYQGGVDYKVSVTWJWKVTXBMPQJZWTKJZXCX
+      AYTWTKOOKJZPQJXAYTOOPVKVKWLUNWMUUBMPQWNWOWPWOMOKJZPQJUUAXCMOPWQVKWLUNWMUU
+      CUDPQWRWOWPVQVS $.
+
+    $( The Eisenstein norm is less than one when both real coordinates have
+       absolute value at most one half.  Proof prepared with AI assistance from
+       OpenAI Codex.  (Contributed by Beckett Kaplinski, 22-Nov-2026.)  Proof
+       shortened using extracted ~ eznormle3qu and ~ 3qult1 .  (Proof shortened
+       by AV, 10-Dec-2026.) $)
+    eznormlt1 $p |- ( ph
+                    -> ( ( abs ` ( A + ( B x. ( bRoU ` 3 ) ) ) ) ^ 2 ) < 1 ) $=
+      ( c3 cbru cfv cmul co caddc cabs c2 c4 c1 recnd wcel a1i cexp cdiv cn 3nn
+      brucn mp1i mulcld addcld abscld resqcld 3re 4re 4ne0 redivcli eznormle3qu
+      cc cr 1red clt wbr 3qult1 lelttrd ) ABCHIJZKLZMLZNJZOUALHPUBLZQAVFAVEABVD
+      ABDRACVCACERHUCSVCUPSAUDHUEUFUGUHUIUJVGUQSAHPUKULUMUNTAURABCDEFGUOVGQUSUT
+      AVATVB $.
+  $}
+
+  ${
+    ezapproxcn.s $e |- S = ( sqrt ` 3 ) $.
+    ezapproxcn.i $e |- I = ( Im ` X ) $.
+    $( Lemma 1 for ~ ezapproxcn .  Proof prepared with AI assistance from
+       OpenAI Codex.  (Contributed by Beckett Kaplinski, 22-Nov-2026.)
+       Extracted from proof for ~ eznormapprox and proof revised.  (Revised by
+       AV, 10-Dec-2026.) $)
+    ezapproxcnlem1 $p |- ( X e. CC -> ( I / S ) e. RR ) $=
+      ( cc wcel cdiv co cim cfv c3 csqrt cr oveq12i imcl 3re 3pos sqrtpclii a1i
+      cc0 wne sqrtgt0ii gt0ne0ii redivcld eqeltrid ) CFGZBAHICJKZLMKZHINBUHAUIH
+      EDOUGUHUICPUINGUGLQRSZTUIUAUBUGUIUJLQRUCUDTUEUF $.
+
+    ezapproxcn.r $e |- R = ( Re ` X ) $.
+    ezapproxcn.a $e |- A = ( |_ ` ( ( R + ( I / S ) ) + ( 1 / 2 ) ) ) $.
+    ezapproxcn.b $e |- B = ( |_ ` ( ( 2 x. ( I / S ) ) + ( 1 / 2 ) ) ) $.
+    $( Lemma 2 for ~ ezapproxcn .  Proof prepared with AI assistance from
+       OpenAI Codex.  (Contributed by Beckett Kaplinski, 22-Nov-2026.)
+       Extracted from proof for ~ eznormapprox and proof revised.  (Revised by
+       AV, 10-Dec-2026.) $)
+    ezapproxcnlem2 $p |- ( X e. CC -> ( A e. ZZ /\ B e. ZZ ) ) $=
+      ( wcel cz co caddc c2 cfv cr eqeltrid readdcld cc cdiv cfl ezapproxcnlem1
+      c1 cre recl halfre a1i flcld cmul 2re remulcld jca ) FUALZAMLBMLUOACEDUBN
+      ZONZUEPUBNZONZUCQMJUOUSUOUQURUOCUPUOCFUFQRIFUGSDEFGHUDZTURRLUOUHUIZTUJSUO
+      BPUPUKNZURONZUCQMKUOVCUOVBURUOPUPPRLUOULUIUTUMVATUJSUN $.
+
+    $( Lemma 3 for ~ ezapproxcn .  Proof prepared with AI assistance from
+       OpenAI Codex.  (Contributed by Beckett Kaplinski, 22-Nov-2026.)
+       Extracted from proof for ~ eznormapprox and proof revised.  (Revised by
+       AV, 10-Dec-2026.) $)
+    ezapproxcnlem3 $p |- ( X e. CC -> ( abs ` ( A - ( R + ( I / S ) ) ) )
+                                      <_ ( 1 / 2 ) ) $=
+      ( wcel cdiv co caddc cr cmin cabs cfv cle cc c1 c2 wbr cre ezapproxcnlem1
+      recl eqeltrid readdcld cfl oveq1i fveq2i rddif eqbrtrid syl ) FUALZCEDMNZ
+      ONZPLZAURQNZRSZUBUCMNZTUDUPCUQUPCFUESPIFUGUHDEFGHUFUIUSVAURVBONUJSZURQNZR
+      SVBTUTVDRAVCURQJUKULURUMUNUO $.
+
+    $( Lemma 4 for ~ ezapproxcn .  Proof prepared with AI assistance from
+       OpenAI Codex.  (Contributed by Beckett Kaplinski, 22-Nov-2026.)
+       Extracted from proof for ~ eznormapprox and proof revised.  (Revised by
+       AV, 11-Dec-2026.) $)
+    ezapproxcnlem4 $p |- ( X e. CC -> ( abs ` ( B - ( 2 x. ( I / S ) ) ) )
+                                      <_ ( 1 / 2 ) ) $=
+      ( wcel c2 cdiv co cr cmin cabs cfv cle cc cmul wbr 2re a1i ezapproxcnlem1
+      c1 remulcld caddc cfl oveq1i fveq2i rddif eqbrtrid syl ) FUALZMEDNOZUBOZP
+      LZBURQOZRSZUGMNOZTUCUPMUQMPLUPUDUEDEFGHUFUHUSVAURVBUIOUJSZURQOZRSVBTUTVDR
+      BVCURQKUKULURUMUNUO $.
+
+    ezapproxcn.e $e |- E = ( A + ( B x. ( bRoU ` 3 ) ) ) $.
+    $( Lemma 5 for ~ ezapproxcn .  Proof prepared with AI assistance from
+       OpenAI Codex.  (Contributed by Beckett Kaplinski, 22-Nov-2026.)
+       Extracted from proof for ~ eznormapprox and proof revised.  (Revised by
+       AV, 11-Dec-2026.) $)
+    ezapproxcnlem5 $p |- ( X e. CC -> ( E - X ) = ( ( A - ( R + ( I / S ) ) )
+                        + ( ( B - ( 2 x. ( I / S ) ) ) x. ( bRoU ` 3 ) ) ) ) $=
+      ( cc wcel co caddc c2 cmul ci cmin cdiv cbru cfv cneg recl ezapproxcnlem1
+      c3 cre cim recnd negcld ax-icn a1i cr imcl eqeltrid mulcld addcld addassd
+      cc0 addcomd add32d oveq2i eqtrdi oveq1d negidd 3eqtrd addlidd oveq2d wceq
+      eqtrd oveq1i c1 csqrt 2cnd cn 3nn mp1i mul32d mulcomd eqid bru3val neg1cn
+      brucn 3cn sqrtcl 2ne0 divcan2d adddid 1cnd mulneg2d mulridd negeqd mul12d
+      wne 3re 3pos sqrtpclii sqrtgt0ii gt0ne0ii divcan1d eqtrid replim 3eqtr4rd
+      oveq12d cz ezapproxcnlem2 zcn adantr syl simpl2im addsub4d subdird eqcomd
+      wa ) GNOZEGUAPECFDUBPZQPZRXRSPZUHUCUDZSPZQPZUAPZAXSUAPZBYASPZYBUAPZQPZYEB
+      XTUAPYASPZQPXQGYCEUAXQGUIUDZXRQPZXRUEZTFSPZQPZQPZYJTGUJUDZSPZQPZYCGXQYOYJ
+      XRYNQPZQPYRXQYJXRYNXQYJGUFZUKXQXRDFGHIUGUKZXQYLYMXQXRUUAULZXQTFTNOXQUMUNZ
+      XQFXQFYPUOIGUPZUQUKZURZUSZUTXQYSYQYJQXQYSYNXRQPZVAYQQPZYQXQXRYNUUAUUGVBXQ
+      UUHYLXRQPZYQQPZXRYLQPZYQQPUUIXQUUHUUJYMQPUUKXQYLYMXRUUBUUFUUAVCYMYQUUJQFY
+      PTSIVDVDVEXQUUJUULYQQXQYLXRUUBUUAVBVFXQUULVAYQQXQXRUUAVGVFVHXQYQXQTYPUUCX
+      QYPUUDUKURVIVHVJVLXQXSYKYBYNQXSYKVKXQCYJXRQJVMUNXQYBXRRYASPZSPZXRVNUEZTUH
+      VOUDZSPZQPZSPZYNXQYBUUMXRSPUUNXQRXRYAXQVPZUUAUHVQOYANOXQVRUHWEVSZVTXQUUMX
+      RXQRYAUUTUVAURUUAWAVLXQUUMUURXRSXQUUMRUURRUBPZSPUURXQYAUVBRSYAUVBVKXQYAYA
+      WBWCUNVJXQUURRXQUUOUUQUUONOXQWDUNZXQTUUPUUCUHNOUUPNOXQWFUHWGVSZURZUSUUTRV
+      AWPXQWHUNWIVLVJXQUUSXRUUOSPZXRUUQSPZQPYNXQXRUUOUUQUUAUVCUVEWJXQUVFYLUVGYM
+      QXQUVFXRVNSPZUEYLXQXRVNUUAXQWKWLXQUVHXRXQXRUUAWMWNVLXQUVGTXRUUPSPZSPYMXQX
+      RTUUPUUAUUCUVDWOXQUVIFTSXQUVIFUUPUBPZUUPSPFXRUVJUUPSDUUPFUBHVDVMXQFUUPUUE
+      UVDUUPVAWPXQUUPUHWQWRWSUHWQWRWTXAUNXBXCVJVLXFVLVHXFGXDXEVJXQYDAYFQPZYCUAP
+      YHEUVKYCUAMVMXQAYFXSYBXQAXGOZBXGOZXPANOZABCDFGHIJKLXHZUVLUVNUVMAXIXJXKXQB
+      YAXQUVLUVMBNOUVOBXIXLZUVAURXQCXRXQCXQCYJUOJYTUQUKUUAUSXQXTYAXQRXRUUTUUAUR
+      ZUVAURXMXCXQYGYIYEQXQYIYGXQBXTYAUVPUVQUVAXNXOVJVH $.
+
+    $( Construction of an Eisenstein integer which is within squared distance
+       less than one of a given complex number.  Proof prepared with AI
+       assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
+       22-Nov-2026.)  Extracted from proof for ~ eznormapprox and proof
+       revised.  (Revised by AV, 11-Dec-2026.) $)
+    ezapproxcn $p |- ( X e. CC -> ( ( abs ` ( E - X ) ) ^ 2 ) < 1 ) $=
+      ( wcel cmin co cabs cfv c2 cr cc cexp cdiv caddc cmul cbru ezapproxcnlem5
+      c3 c1 clt fveq2d oveq1d cz wa ezapproxcnlem2 zre adantr syl eleq1i sylibr
+      cre recl ezapproxcnlem1 readdcld resubcld 2re a1i remulcld ezapproxcnlem3
+      adantl ezapproxcnlem4 eznormlt1 eqbrtrd ) GUANZEGOPZQRZSUBPACFDUCPZUDPZOP
+      ZBSVQUEPZOPZUHUFRUEPUDPZQRZSUBPUIUJVNVPWCSUBVNVOWBQABCDEFGHIJKLMUGUKULVNV
+      SWAVNAVRVNAUMNZBUMNZUNZATNZABCDFGHIJKLUOZWDWGWEAUPUQURVNCVQVNGVARZTNCTNGV
+      BCWITJUSUTDFGHIVCZVDVEVNBVTVNWFBTNZWHWEWKWDBUPVJURVNSVQSTNVNVFVGWJVHVEABC
+      DFGHIJKLVIABCDFGHIJKLVKVLVM $.
+
+    $( The constructed number is an Eisenstein integer.  Proof prepared with AI
+       assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
+       22-Nov-2026.)  Extracted from proof for ~ eznormapprox and proof
+       revised.  (Revised by AV, 11-Dec-2026.) $)
+    ezapproxcnez $p |- ( X e. CC -> E e. ( Z[] ` ( bRoU ` 3 ) ) ) $=
+      ( cc wcel c3 cfv cz wa ccnfld cbru caz cn 3nn brucn ezapproxcnlem2 ancomd
+      ax-mp csubrg cmul azsubrg adantr zelaz adantrl cnfldmul adantrr subrgmcld
+      co adcnelaz w3a caddc cnfldadd subrgacl eqeltrid syl3anc sylancr ) GNOZPU
+      AQZNOZBROZAROZSZEVHUBQZOZPUCOVIUDPUEUHVGVKVJABCDFGHIJKLUFUGVIVLSZVMTUIQOZ
+      AVMOZBVHUJURZVMOZVNVIVPVLVHUKULZVIVKVQVJAVHUMUNVOVMTUJBVHUOVTVIVJBVMOVKBV
+      HUMUPVIVHVMOVLVHUSULUQVPVQVSUTEAVRVAURVMMVMVATAVRVBVCVDVEVF $.
+  $}
+
+  ${
+    $d A q $.
+    $( Every complex number is within squared distance less than one of an
+       Eisenstein integer.  Proof prepared with AI assistance from OpenAI
+       Codex.  (Contributed by Beckett Kaplinski, 22-Nov-2026.)  Proof
+       shortened by extraction of ~ ezapproxcn and ~ ezapproxcnez .  (Proof
+       shortened by AV, 11-Dec-2026.) $)
+    eznormapprox $p |- ( A e. CC -> E. q e. ( Z[] ` ( bRoU ` 3 ) )
+                                    ( ( abs ` ( q - A ) ) ^ 2 ) < 1 ) $=
+      ( cc wcel cv cmin co cabs cfv c2 cexp c1 clt wbr cdiv caddc cfl cmul eqid
+      c3 cre cim csqrt cbru caz wceq fvoveq1 oveq1d breq1d ezapproxcn rspcedvdw
+      ezapproxcnez ) ACDBEZAFGHIZJKGZLMNAUAIZAUBIZTUCIZOGZPGLJOGZPGQIZJUSRGUTPG
+      QIZTUDIZRGPGZAFGHIZJKGZLMNBVDVCUEIUMVDUFZUOVFLMVGUNVEJKUMVDAHFUGUHUIVAVBU
+      PURVDUQAURSZUQSZUPSZVASZVBSZVDSZULVAVBUPURVDUQAVHVIVJVKVLVMUJUK $.
+  $}
+
+  ${
+    $d k q $.  $d ph k q $.  $d A k q $.  $d B k q $.  $d Z k q $.
+    ezdivalg.z $e |- Z = ( Z[] ` ( bRoU ` 3 ) ) $.
+    ezdivalg.a $e |- ( ph -> A e. Z ) $.
+    ezdivalg.b $e |- ( ph -> B e. Z ) $.
+    ezdivalg.n $e |- ( ph -> B =/= 0 ) $.
+    $( Division with a strictly smaller remainder norm in the Eisenstein
+       integers.  Proof prepared with AI assistance from OpenAI Codex.
+       (Contributed by Beckett Kaplinski, 22-Nov-2026.)  Proof restructured and
+       shortened.  (Proof shortened by AV, 9-Dec-2026.) $)
+    ezdivalg $p |- ( ph -> E. q e. Z ( ( A - ( B x. q ) ) e. Z
+                                       /\ ( ( abs ` ( A - ( B x. q ) ) ) ^ 2 )
+                                          < ( ( abs ` B ) ^ 2 ) ) ) $=
+      ( co cmin cabs cfv c2 cexp cmul wcel wa adantr cc vk cv cdiv clt wbr wrex
+      c1 wceq oveq2 oveq2d eleq1d fveq2d oveq1d breq1d anbi12d simpr c3 cbru cn
+      3nn brucn mp1i ezbrusqcl eleqtrri ccnfld cnfldmul csubrg azsubrg eqeltrid
+      caz jctir ad2antrr simprl subrgmcld syl12anc cnfldsub csubg subrgsubg syl
+      simprr subgsubcld ezsscn eqsstri sselid divcld sseli adantl subcld subdid
+      absmuld cc0 divcan2d eqtrd abssubd 3eqtr3d abscld recnd sqmuld cr resqcld
+      wne 1red crp absne0d sqgt0d elrpd eqbrtrd sqcld mulridd breqtrd rspcedvdw
+      ltmul2dd jca eznormapprox rexeqi sylibr rexlimddv2 ) AUAUBZBCUCJZKJZLMZNO
+      JZUGUDUEZBCEUBZPJZKJZDQZYFLMZNOJZCLMZNOJZUDUEZRZEDUFUADAXRDQZRZYCRZYMBCXR
+      PJZKJZDQZYRLMZNOJZYKUDUEZREXRDYDXRUHZYGYSYLUUBUUCYFYRDUUCYEYQBKYDXRCPUIUJ
+      ZUKUUCYIUUAYKUDUUCYHYTNOUUCYFYRLUUDULUMUNUOYOYNYCAYNUPZSYPYSUUBYOYSYCYOUQ
+      URMZTQZBDQZYQDQZYSUQUSQUUGYOUTUQVAVBZAUUHYNGSYOUUGUUFNOJZDQZRZCDQZYNUUIYO
+      UUGUULUUJUUKUUFVJMZDVCFVDVKAUUNYNHSUUEUUMUUNYNRZRDVEPCXRVFUUGDVEVGMZQZUUL
+      UUPUUGDUUOUUQFUUFVHVIZVLUUMUUNYNVMUUMUUNYNVTVNVOUUGUUHUUIRZRZDVEKBYQVPUVA
+      UURDVEVQMQUUGUURUUTUUSSDVEVRVSUUGUUHUUIVMUUGUUHUUIVTWAVOSYPUUAYKUGPJZYKUD
+      YPUUAYKYBPJZUVBUDYOUUAUVCUHYCYOUUAYJYAPJZNOJUVCYOYTUVDNOYOCXSXRKJZPJZLMYJ
+      UVELMZPJYTUVDYOCUVEACTQYNADTCDUUOTFWBWCZHWDZSZYOXSXRAXSTQZYNABCADTBUVHGWD
+      ZUVIIWEZSZYNXRTQADTXRUVHWFWGZWHWJYOUVFYRLYOUVFCXSPJZYQKJYRYOCXSXRUVJUVNUV
+      OWIYOUVPBYQKYOBCABTQYNUVLSUVJACWKXAYNISWLUMWMULYOUVGYAYJPYOXSXRUVNUVOWNUJ
+      WOUMYOYJYAAYJTQYNAYJACUVIWPZWQZSYOYAYOXTYOXRXSUVOUVNWHWPZWQWRWMSYPYBUGYKY
+      OYBWSQYCYOYAUVSWTSYPXBAYKXCQYNYCAYKAYJUVQWTAYJUVQACUVIIXDXEXFVLYOYCUPXLXG
+      AUVBYKUHYNYCAYKAYJUVRXHXIVLXJXMXKAUVKYCUADUFZUVMUVKYCUAUUOUFUVTXSUAXNYCUA
+      DUUOFXOXPVSXQ $.
+
+    $d A r $.  $d B r $.  $d Z r $.  $d ph q r $.
+    $( Division algorithm for Eisenstein integers:  For two Eisenstein integers
+       ` A ` and ` B ` with ` B =/= 0 ` there are Eisenstein integers ` q ` and
+       ` r ` so that ` A = q x. B + r ` and ` || r || < || B || ` ( where
+       ` || X || ` is the norm for the Eisenstein integers). ` q ` can be
+       selected so that ` || q - A / B || < 1 ` ( such a ` q ` exists because
+       of ~ eznormapprox , and such a ` q ` can be constructed, see ` E ` in
+       ~ ezapproxcn and ~ ezapproxcnez ), then ` r = A - B x. q ` being an
+       Eisenstein integer with ` || r || < || B || ` by ~ ezdivalg .
+       (Contributed by AV, 9-Dec-2026.) $)
+    ezdivalgo $p |- ( ph -> E. q e. Z E. r e. Z
+                          ( A = ( ( q x. B ) + r )
+                            /\ ( ( abs ` r ) ^ 2 ) < ( ( abs ` B ) ^ 2 ) ) ) $=
+      ( co wcel cabs cfv c2 cexp clt wa caddc cc cmul cmin wbr wceq wrex eqeq2d
+      cv oveq2 fveq2 oveq1d breq1d anbi12d simprl c3 cbru ezsscn eqsstri sselid
+      caz adantr sseli adantl mulcld mulcomd oveq2d lsubrotld anim12i rspcedvdw
+      eqcomd simpr ezdivalg reximddv3 ) ABCFUGZUAKZUBKZDLZVOMNZOPKZCMNOPKZQUCZR
+      ZBVMCUAKZEUGZSKZUDZWCMNZOPKZVSQUCZRZEDUEFDAVMDLZRZWARWIBWBVOSKZUDZVTREVOD
+      WCVOUDZWEWMWHVTWNWDWLBWCVOWBSUHUFWNWGVRVSQWNWFVQOPWCVOMUIUJUKULWKVPVTUMWK
+      WMWAVTWKWLBWKBWBVOABTLWJADTBDUNUONUSNTGUPUQZHURUTWKVMCWJVMTLADTVMWOVAVBZA
+      CTLWJADTCWOIURUTZVCWKWBVNBUBWKVMCWPWQVDVEVFVIVPVTVJVGVHABCDFGHIJVKVL $.
+  $}
+
+  ${
+    eztrnorm.u $e |- ( ph -> U e. ZZ ) $.
+    eztrnorm.v $e |- ( ph -> V e. ZZ ) $.
+    $( The two Eisenstein factors of the quadratic form, with their sum and
+       product.  Proof prepared with AI assistance from OpenAI Codex.
+       (Contributed by Beckett Kaplinski, 22-Nov-2026.) $)
+    eztrnorm $p |- ( ph -> ( ( ( U + ( V x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) )
+                               e. ( Z[] ` ( bRoU ` 3 ) )
+                            /\ ( U - ( V x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) )
+                               e. ( Z[] ` ( bRoU ` 3 ) ) )
+           /\ ( ( U + ( V x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) )
+                + ( U - ( V x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) ) ) = ( 2 x. U )
+           /\ ( ( U + ( V x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) )
+                x. ( U - ( V x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) ) )
+              = ( ( U ^ 2 ) + ( 3 x. ( V ^ 2 ) ) ) ) ) $=
+      ( c1 c2 c3 cfv cmul co caddc wcel cmin wa cexp cc a1i syl2anc ccnfld cbru
+      caz wceq cn 3nn brucn ax-mp cz zelaz ezbrusqcl 1zzd csubrg azsubrg adantr
+      jctir 2z simprl syldan cnfldmul simprr adcnelaz cnfldadd subrgacl syl3anc
+      subrgmcld jca ad2antrr cnfldsub csubg subrgsubg subgsubcld zcnd azcn sylc
+      mulcld add32d oveq1d addcld addsubassd pncand 2timesd eqtr4d 3eqtr3d cneg
+      syl sqmuld ci cc0 cdiv eqid bru3val oveq2d neg1cn ax-icn 3cn sqrtcld 2cnd
+      csqrt wne 2ne0 divcan2d eqtrd 1cnd addassd negidd addlidd sqsqrtd oveq12d
+      3eqtrd i2 mulm1d sqcld mulneg2d mulcomd negeqd subsq subnegd 3jca ) ABCFG
+      HUAIZJKZLKZJKZLKZXSUBIZMZBYBNKZYDMZOYCYFLKZGBJKZUCYCYFJKZBGPKZHCGPKZJKZLK
+      ZUCAYEYGAXSQMZBYDMZYBYDMZOZYEYOAHUDMYOUEHUFUGRZAYPYQAYOBUHMYPYSDBXSUISAYO
+      XSGPKYDMZOZCYDMZYAYDMZOZYQAYOYTYSUJUOAUUBUUCAYOCUHMUUBYSECXSUISAYOFUHMZGU
+      HMZOZUUCYSAUUEUUFAUKUPUOYOUUGOZYDTULIMZFYDMZXTYDMUUCYOUUIUUGXSUMZUNZYOUUG
+      UUEUUJYOUUEUUFUQFXSUIURUUHYDTJGXSUSUULYOUUGUUFGYDMYOUUEUUFUTGXSUIURYOXSYD
+      MUUGXSVAUNVEYDLTFXTVBVCVDSZVFUUAUUDOYDTJCYAUSYOUUIYTUUDUUKVGUUAUUBUUCUQUU
+      AUUBUUCUTVESVFZYOYROZUUIYPYQYEYOUUIYRUUKUNZYOYPYQUQZYOYPYQUTZYDLTBYBVBVCV
+      DSAYOYRYGYSUUNUUOYDTNBYBVHUUOUUIYDTVIIMUUPYDTVJWEUUQUURVKSVFAYCBLKZYBNKBB
+      LKZYBLKZYBNKZYHYIAUUSUVAYBNABYBBABDVLZACYAACEVLZAYOUUCYAQMYSUUMYAXSVMVNZV
+      OZUVCVPVQAYCBYBABYBUVCUVFVRUVCUVFVSAUVBUUTYIAUUTYBABBUVCUVCVRUVFVTABUVCWA
+      WBWCAYKYBGPKZNKZYKYMWDZNKYJYNAUVGUVIYKNAUVGYLYAGPKZJKYLHWDZJKZUVIACYAUVDU
+      VEWFAUVJUVKYLJAUVJWGHWRIZJKZGPKZFWDZHJKZUVKAYAUVNGPAYAFUVPLKZUVNLKZWHUVNL
+      KUVNAYAFUVPUVNLKZLKUVSAXTUVTFLAXTGUVTGWIKZJKUVTAXSUWAGJXSUWAUCAXSXSWJWKRW
+      LAUVTGAUVPUVNUVPQMAWMRZAWGUVMWGQMAWNRZAHHQMAWORZWPZVOZVRAWQGWHWSAWTRXAXBW
+      LAFUVPUVNAXCZUWBUWFXDWBAUVRWHUVNLAFUWGXEVQAUVNUWFXFXIVQAUVOWGGPKZUVMGPKZJ
+      KUVQAWGUVMUWCUWEWFAUWHUVPUWIHJUWHUVPUCAXJRAHUWDXGXHXBAHUWDXKXIWLAUVLYLHJK
+      ZWDUVIAYLHACUVDXLZUWDXMAUWJYMAYLHUWKUWDXNXOXBXIWLABQMYBQMUVHYJUCUVCUVFBYB
+      XPSAYKYMABUVCXLAHYLUWDUWKVOXQWCXR $.
+  $}
+
+  ${
+    ezring.s $e |- S = ( Z[] ` ( bRoU ` 3 ) ) $.
+    ezring.d $e |- D = ( CCfld |`s S ) $.
+    ${
+      $d A z $.  $d D z $.  $d S z $.
+      $( An Eisenstein integer is a unit exactly when its squared absolute
+         value is one.  Proof prepared with AI assistance from OpenAI Codex.
+         (Contributed by Beckett Kaplinski, 22-Nov-2026.) $)
+      eznormunit $p |- ( A e. ( Unit ` D )
+                         <-> ( A e. S /\ ( ( abs ` A ) ^ 2 ) = 1 ) ) $=
+        ( vz cfv wcel cabs c2 cexp co c1 wceq cc ax-mp eqid cdvds cmul syl cbru
+        cui wa wss cbs ccnfld csubrg c3 caz ezsubrg eqeltri cnfldsrngbas unitcl
+        subrgccsscc wbr cinvr cn0 eleqtrdi eznormcl nn0zd crg cidom subrgccidom
+        a1i idomringd unitinvcl mpancom dvdsmul1 syl2anc sselid absmuld mulcomd
+        cz oveq1d cvv cmulr fvexi cnfldsrngmul subrgcccrng1 unitlinv eqtrd abs1
+        fveq2d eqtrdi sq1 abscld recnd sqmuld 3eqtr3rd breqtrd dvds1 mpbid cdsr
+        wb jca cv ccj oveq1 eqeq1d simpl ezcjcl eleqtrrdi cjcld absvalsqd simpr
+        wrex 3eqtr2d rspcedvdw dvdsr2 mpbird ccrg idomcringd crngunit impbii )
+        ABUBGZHZACHZAIGZJKLZMNZUCZXPXQXTCBXOACOUDZCBUEGNCUFUGGZHYBCUHUAGZUIGZYC
+        DUJUKZCUNPZBCEULPZXOQZUMZXPXSMRUOZXTXPXSXSABUPGZGZIGZJKLZSLZMRXPXSVMHYO
+        VMHXSYPRUOXPXSXPAYEHZXSUQHZXPACYEYJDURAUSTZUTXPYOXPYMYEHYOUQHXPYMCYEXPY
+        MXOHZYMCHBVAHZXPYTXPBBVBHZXPBCEYFVCZVDVEZBXOYLAYIYLQZVFVGCBXOYMYHYIUMTZ
+        DURYMUSTUTXSYOVHVIXPAYMSLZIGZJKLZXRYNSLZJKLMYPXPUUHUUJJKXPAYMXPCOAYGYJV
+        JZXPCOYMYGUUFVJZVKVNXPUUIMJKLMXPUUHMJKXPUUHMIGMXPUUGMIXPUUGYMASLZMXPAYM
+        UUKUULVLUUAXPUUMMNUUDBSXOMYLAYIUUECVOHSBVPGNCYDUIDVQBCVOEVRPZBCEYFVSZVT
+        VGWAWCWBWDVNWEWDXPXRYNXPXRXPAUUKWFWGXPYNXPYMUULWFWGWHWIWJXPYRYKXTWNYSXS
+        WKTWLWOYAXPAMBWMGZUOZYAUUQFWPZASLZMNZFCXFZYAUUTAWQGZASLZMNFUVBCUURUVBNU
+        USUVCMUURUVBASWRWSYAUVBYECYAYQUVBYEHYAACYEXQXTWTZDURAYEYEQXATDXBYAUVCAU
+        VBSLXSMYAUVBAYAAYACOAYGUVDVJZXCUVEVLYAAUVEXDXQXTXEXGXHYAXQUUQUVAWNUVDFC
+        UUPBSAMYHUUPQZUUNXITXJYABXKHXPUUQWNYABUUBYAUUCVDXLUUPBXOMAYIUUOUVFXMTXJ
+        XN $.
+    $}
+
+    ${
+      $d ph a b $.  $d I a b $.  $d U a b $.  $d V a b $.
+      eztrnormideal.i $e |- ( ph -> I e. ( LIdeal ` D ) ) $.
+      eztrnormideal.u $e |- ( ph -> U e. ZZ ) $.
+      eztrnormideal.v $e |- ( ph -> V e. ZZ ) $.
+      eztrnormideal.g $e |- ( ph
+              -> ( ( 2 x. U ) gcd ( ( U ^ 2 ) + ( 3 x. ( V ^ 2 ) ) ) ) = 1 ) $.
+      eztrnormideal.p $e |- ( ph
+                    -> ( U + ( V x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) ) e. I ) $.
+      eztrnormideal.m $e |- ( ph
+                    -> ( U - ( V x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) ) e. I ) $.
+      $( An ideal containing the two Eisenstein factors is the whole ring when
+         their trace and product are coprime integers.  Proof prepared with AI
+         assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
+         22-Nov-2026.) $)
+      eztrnormideal $p |- ( ph -> I = S ) $=
+        ( wcel c2 cmul co caddc cz va vb c1 wceq cexp c3 cgcd cv 2z a1i zmulcld
+        wrex cn0 2nn0 zexpcld 3z zaddcld bezout syl2anc wa adantr eqtr3d simprl
+        simpr zcnd mulcomd simprr oveq12d crg clidl cfv cidom caz ccnfld csubrg
+        cbru ezsubrg eqeltri subrgccidom idomringd cc wss cbs subrgccsscc ax-mp
+        eqid cnfldsrngbas cvv cmulr fvexi cnfldsrngmul cn brucn zelaz eleqtrrdi
+        3nn cmin eztrnorm simp2d cplusg cnfldsrngadd syl22anc eqeltrrd lidlmcld
+        lidlacl simp3d simp1d simpld eqeltrd ex rexlimdvva subrgcccrng1 lidl1el
+        mpd wb mpbid ) AUCEOZECUDZAPDQRZDPUERZUFFPUERZQRZSRZUGRZXSUAUHZQRZYCUBU
+        HZQRZSRZUDZUBTULUATULZXQAXSTOZYCTOZYKAPDPTOAUIUJJUKZAXTYBADPJPUMOAUNUJZ
+        UOAUFYAUFTOAUPUJAFPKYOUOUKUQZUAUBXSYCURUSAYJXQUAUBTTAYETOZYGTOZUTZUTZYJ
+        XQYTYJUTZUCYIEUUAYDUCYIYTYDUCUDZYJAUUBYSLVAVAYTYJVDVBYTYIEOYJYTYEXSQRZY
+        GYCQRZSRZYIEYTUUCYFUUDYHSYTYEXSYTYEAYQYRVCZVEYTXSAYLYSYNVAVEVFYTYGYCYTY
+        GAYQYRVGZVEYTYCAYMYSYPVAVEVFVHYTBVIOZEBVJVKZOZUUCEOUUDEOUUEEOAUUHYSABBV
+        LOABCHCUFVPVKZVMVKZVNVOVKZGVQVRZVSUJVTZVAZAUUJYSIVAZYTCBQUUIEYEXSUUIWFZ
+        CWAWBZCBWCVKUDCUUMOUUSUUNCWDWEBCHWGWEZCWHOZQBWIVKUDCUUKVMGWJZBCWHHWKWEZ
+        UUPUUQYTYEUULCYTUUKWAOZYQYEUULOUVDYTUFWLOUVDWPUFWMWEUJZUUFYEUUKWNUSGWOA
+        XSEOYSADFUCPUUKQRSRQRZSRZDUVFWQRZSRZXSEAUVGUULOZUVHUULOZUTZUVIXSUDZUVGU
+        VHQRZYCUDZADFJKWRZWSAUUHUUJUVGEOUVHEOUVIEOUUOIMNSBUUIEUVGUVHUURUVASBWTV
+        KUDUVBBCWHHXAWEZXEXBXCVAXDYTCBQUUIEYGYCUURUUTUVCUUPUUQYTYGUULCYTUVDYRYG
+        UULOUVEUUGYGUUKWNUSGWOAYCEOYSAUVNYCEAUVLUVMUVOUVPXFACBQUUIEUVGUVHUURUUT
+        UVCUUOIAUVGUULCAUVJUVKAUVLUVMUVOUVPXGXHGWONXDXCVAXDSBUUIEUUCUUDUURUVQXE
+        XBXCVAXIXJXKXNAUUHUUJXQXRXOUUOICBUUIUCEUURUUTBCHUUNXLXMUSXP $.
+    $}
+  $}
+
+  $( The integral Eisenstein basis element for the quadratic form and its
+     square.  Proof prepared with AI assistance from OpenAI Codex.
+     (Contributed by Beckett Kaplinski, 22-Nov-2026.) $)
+  ezquadbasis $p |- ( ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) = ( _i x. ( sqrt ` 3 ) )
+                 /\ ( ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ^ 2 ) = -u 3 ) $=
+    ( c1 c2 c3 cbru cfv cmul co caddc ci wceq cexp cneg wtru cc0 oveq2d cc wcel
+    a1i eqtrd oveq1d csqrt wa cdiv eqid bru3val neg1cn ax-icn 3cn mulcld addcld
+    sqrtcld 2cnd 2ne0 divcan2d addassd negidd 3eqtr2d addlidd sqmuld i2 sqsqrtd
+    wne 1cnd oveq12d mulm1d jca mptru ) ABCDEZFGZHGZICUAEZFGZJZVJBKGZCLZJZUBMVM
+    VPMVJNVLHGZVLMVJAALZVLHGZHGAVRHGZVLHGVQMVIVSAHMVIBVSBUCGZFGVSMVHWABFVHWAJMV
+    HVHUDUEROMVSBMVRVLVRPQMUFRZMIVKIPQMUGRZMCCPQMUHRZUKZUIZUJMULBNVBMUMRUNSOMAV
+    RVLMVCZWBWFUOMVTNVLHMAWGUPTUQMVLWFURSZMVNVLBKGZVOMVJVLBKWHTMWIVRCFGZVOMWIIB
+    KGZVKBKGZFGWJMIVKWCWEUSMWKVRWLCFWKVRJMUTRMCWDVAVDSMCWDVESSVFVG $.
+
+  ${
+    ezcubeform.a $e |- ( ph -> A e. CC ) $.
+    ezcubeform.b $e |- ( ph -> B e. CC ) $.
+    $( Expand the cube of a complex linear combination of 1 and the square root
+       of -3, expressed using the basic cube root of unity.  Proof prepared
+       with AI assistance from OpenAI Codex.  (Contributed by Beckett
+       Kaplinski, 22-Nov-2026.) $)
+    ezcubeform $p |- ( ph
+                -> ( ( A + ( B x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) ) ^ 3 )
+                   = ( ( ( A ^ 3 ) - ( 9 x. ( A x. ( B ^ 2 ) ) ) )
+                       + ( ( ( 3 x. ( ( A ^ 2 ) x. B ) ) - ( 3 x. ( B ^ 3 ) ) )
+                           x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) ) ) $=
+      ( c1 c2 c3 cmul co caddc cexp c9 cneg cc wcel a1i mulcld oveq2d 3eqtrd ci
+      cbru cfv cmin wceq csqrt wa ezquadbasis simpld ax-icn 3cn sqrtcld eqeltrd
+      binom3 syl2anc sqcld mulassd eqcomd eqtr4d sqmuld simprd mulneg2d mulcomd
+      eqtrd mul12d 3t3e9 oveq1d negeqd cn0 3nn0 mulexpd 2p1e3 1nn0 2nn0 expaddd
+      exp1d mulneg1d expcld oveq12d 9cn negcld add4d negsubd subdird ) ABCFGHUB
+      UCIJKJZIJZKJHLJZBHLJZHBGLJZWFIJZIJZKJZHBWFGLJZIJZIJZWFHLJZKJZKJZWHHWICIJZ
+      IJZWEIJZKJZMBCGLJZIJZIJZNZHCHLJZIJZWEIJZNZKJZKJZWHXEUDJZWTXHUDJWEIJZKJZAB
+      OPWFOPWGWRUEDACWEEAWEUAHUFUCZIJZOAWEXQUEZWEGLJZHNZUEZXRYAUGAUHQZUIAUAXPUA
+      OPAUJQAHHOPAUKQZULRUMZRBWFUNUOAWLXBWQXKKAWKXAWHKAWKHWSWEIJZIJXAAWJYEHIAYE
+      WJAWICWEABDUPZEYDUQURSAHWSWEYCAWICYFERZYDUQUSSAWOXFWPXJKAWOHBXCHIJZIJZNZI
+      JZHYIIJZNXFAWOHBYHNZIJZIJYKAWNYNHIAWMYMBIAWMXCXSIJXCXTIJYMACWEEYDUTAXSXTX
+      CIAXRYAYBVAZSAXCHACEUPZYCVBTSSAYNYJHIABYHDAXCHYPYCRZVBSVDAHYIYCABYHDYQRVB
+      AYLXEAYLHXDHIJZIJZHHIJZXDIJZXEAYIYRHIAYRYIABXCHDYPYCUQURSAYSXDYTIJUUAAHXD
+      HYCABXCDYPRZYCVEAXDYTUUBAHHYCYCRVCVDAYTMXDIYTMUEAVFQVGTVHTAWPXGHWEIJZNZIJ
+      ZXGUUCIJZNXJAWPXGWEHLJZIJUUEACWEHEYDHVIPAVJQZVKAUUGUUDXGIAUUGXSWEIJZXTWEI
+      JUUDAUUGWEGFKJZLJZXSWEFLJZIJUUIAUUKUUGAUUJHWELUUJHUEAVLQSURAWEGFYDFVIPAVM
+      QGVIPAVNQVOAUULWEXSIAWEYDVPSTAXSXTWEIYOVGAHWEYCYDVQTSVDAXGUUCACHEUUHVRZAH
+      WEYCYDRVBAUUFXIAUUFHXGWEIJIJXIAXGHWEUUMYCYDVEAHXGWEYCUUMYDUQUSVHTVSVSAXLW
+      HXFKJZXAXJKJZKJXOAWHXAXFXJABHDUUHVRZAWTWEAHWSYCYGRZYDRZAXEAMXDMOPAVTQUUBR
+      ZWAAXIAXHWEAHXGYCUUMRZYDRZWAWBAUUNXMUUOXNKAWHXEUUPUUSWCAUUOXAXIUDJXNAXAXI
+      UURUVAWCAWTXHWEUUQUUTYDWDUSVSVDT $.
+  $}
+
+  ${
+    ezcubecoords.a $e |- ( ph -> A e. ZZ ) $.
+    ezcubecoords.b $e |- ( ph -> B e. ZZ ) $.
+    ezcubecoords.u $e |- ( ph -> U e. ZZ ) $.
+    ezcubecoords.v $e |- ( ph -> V e. ZZ ) $.
+    ezcubecoords.e $e |- ( ph -> ( U + ( V x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) )
+                  = ( ( A + ( B x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) ) ^ 3 ) ) $.
+    $( The integer coordinate equations obtained from a cube in the quadratic
+       basis.  Proof prepared with AI assistance from OpenAI Codex.
+       (Contributed by Beckett Kaplinski, 22-Nov-2026.) $)
+    ezcubecoords $p |- ( ph
+           -> ( U = ( ( A ^ 3 ) - ( 9 x. ( A x. ( B ^ 2 ) ) ) )
+             /\ V = ( ( 3 x. ( ( A ^ 2 ) x. B ) ) - ( 3 x. ( B ^ 3 ) ) ) ) ) $=
+      ( c3 cexp co cmul ci cfv caddc a1i wcel remulcld c9 c2 cmin wceq csqrt c1
+      cbru zcnd ezcubeform eqtrd cneg wa ezquadbasis simpld oveq2d cc ax-icn cr
+      cre 3re 3pos sqrtpclii recnd mul12d resqcld cn0 reexpcld resubcld 3eqtr3d
+      zred 3nn0 fveq2d crred 9re crp 3rp sqrtgt0d gt0ne0d cim crimd mulcan2ad
+      jca ) ADBKLMZUABCUBLMZNMZNMZUCMZUDEKBUBLMZCNMZNMZKCKLMZNMZUCMZUDADOEKUEPZ
+      NMZNMZQMZUSPWGOWMWNNMZNMZQMZUSPDWGAWQWTUSADEUFUBKUGPNMQMZNMZQMZWGWMXANMZQ
+      MZWQWTAXCBCXANMQMKLMXEJABCABFUHACGUHUIUJAXBWPDQAXBEOWNNMZNMWPAXAXFENAXAXF
+      UDZXAUBLMKUKUDZXGXHULAUMRUNZUOAEOWNAEIUHZOUPSAUQRZAWNWNURSAKUTVAVBRZVCZVD
+      UJUOAXDWSWGQAXDWMXFNMWSAXAXFWMNXIUOAWMOWNAWMAWJWLAKWIKURSAUTRZAWHCABABFVJ
+      ZVEACGVJZTTAKWKXNACKXPKVFSAVKRZVGTVHZVCZXKXMVDUJUOVIZVLADWOADHVJZAEWNAEIV
+      JXLTZVMAWGWRAWCWFABKXOXQVGAUAWEUAURSAVNRABWDXOACXPVETTVHZAWMWNXRXLTZVMVIA
+      EWMWNXJXSXMAWNAKKVOSAVPRVQVRAWQVSPWTVSPWOWRAWQWTVSXTVLADWOYAYBVTAWGWRYCYD
+      VTVIWAWB $.
+  $}
+
+  ${
+    flt3cubelin.a $e |- ( ph -> A e. CC ) $.
+    flt3cubelin.b $e |- ( ph -> B e. CC ) $.
+    $( The linear factors of the two coordinates of the cube in the quadratic
+       basis.  Proof prepared with AI assistance from OpenAI Codex.
+       (Contributed by Beckett Kaplinski, 22-Nov-2026.) $)
+    flt3cubelin $p |- ( ph -> ( ( ( A ^ 3 ) - ( 9 x. ( A x. ( B ^ 2 ) ) ) )
+                        = ( A x. ( ( A + ( 3 x. B ) ) x. ( A - ( 3 x. B ) ) ) )
+                     /\ ( ( 3 x. ( ( A ^ 2 ) x. B ) ) - ( 3 x. ( B ^ 3 ) ) )
+                        = ( ( 3 x. B ) x. ( ( A + B ) x. ( A - B ) ) ) ) ) $=
+      ( c3 cexp co c9 c2 cmul cmin caddc wceq cc wcel a1i oveq2d c1 eqtrd sqcld
+      3cn mulcld subdid subsq syl2anc cn0 1nn0 2nn0 expaddd 2p1e3 exp1d 3eqtr3d
+      mulcomd eqtr2d sqmuld sq3 oveq1d 9cn mul12d oveq12d 3eqtr3rd mulassd jca
+      ) ABFGHZIBCJGHZKHKHZLHZBBFCKHZMHBVILHKHZKHZNFBJGHZCKHZKHZFCFGHZKHZLHZVIBC
+      MHBCLHKHZKHZNABVLVIJGHZLHZKHBVLKHZBVTKHZLHVKVHABVLVTDABDUAZAVIAFCFOPAUBQZ
+      EUCZUAUDAWAVJBKABOPZVIOPWAVJNDWFBVIUEUFRAWBVEWCVGLAVEVLBKHZWBABJSMHZGHVLB
+      SGHZKHVEWHABJSDSUGPAUHQZJUGPAUIQZUJAWIFBGWIFNAUKQZRAWJBVLKABDULRUMAVLBWDD
+      UNUOAWCBIVFKHZKHVGAVTWNBKAVTFJGHZVFKHWNAFCWEEUPAWOIVFKWOINAUQQURTRABIVFDI
+      OPAUSQACEUAZUTTVAVBAVIVLVFLHZKHVIVLKHZVIVFKHZLHVSVQAVIVLVFWFWDWPUDAWQVRVI
+      KAWGCOPWQVRNDEBCUEUFRAWRVNWSVPLAWRFCVLKHZKHVNAFCVLWEEWDVCAWTVMFKACVLEWDUN
+      RTAWSFCVFKHZKHVPAFCVFWEEWPVCAXAVOFKAVOVFCKHZXAACWIGHVFCSGHZKHVOXBACJSEWKW
+      LUJAWIFCGWMRAXCCVFKACEULRUMAVFCWPEUNUORTVAVBVD $.
+  $}
+
+  ${
+    ezmullin.a $e |- ( ph -> A e. CC ) $.
+    ezmullin.b $e |- ( ph -> B e. CC ) $.
+    $( The linear coordinates after multiplication by the basic cube root of
+       unity.  Proof prepared with AI assistance from OpenAI Codex.
+       (Contributed by Beckett Kaplinski, 22-Nov-2026.) $)
+    ezmullin $p |- ( ph -> ( ( A + ( B x. ( bRoU ` 3 ) ) ) x. ( bRoU ` 3 ) )
+                           = ( -u B + ( ( A - B ) x. ( bRoU ` 3 ) ) ) ) $=
+      ( c3 cmul co caddc cneg cmin wcel cc mulcld c1 eqcomd oveq2d eqtrd 3eqtrd
+      a1i cbru cfv cn 3nn brucn mp1i c2 cexp mulassd sqvald wceq eqid bru3sqbru
+      neg1cn subdid 1cnd mulridd negeqd oveq1d joinlmuladdmuld negcld addsub12d
+      mulneg2d subdird ) ABCFUAUBZGHZIHVEGHBVEGHZCJZVFKHZIHZVHVGVFKHZIHVHBCKHVE
+      GHZIHABVEVFVJDFUCLVEMLAUDFUEUFZACVEEVMNZAVFVEGHZVIVGIAVOCVEUGUHHZGHZCOJZV
+      EKHZGHZVIAVOCVEVEGHZGHVQACVEVEEVMVMUIAWAVPCGAVPWAAVEVMUJPQRAVPVSCGVPVSUKA
+      VEVEULUMTQAVTCVRGHZVFKHVIACVRVEEVRMLAUNTVMUOAWBVHVFKAWBCOGHZJVHACOEAUPVCA
+      WCCACEUQURRUSRSQUTAVGVHVFABVEDVMNACEVAVNVBAVKVLVHIAVLVKABCVEDEVMVDPQS $.
+  $}
+
+  ${
+    ezrotcube.a $e |- ( ph -> A e. CC ) $.
+    ezrotcube.b $e |- ( ph -> B e. CC ) $.
+    $( Rotation by the basic cube root of unity leaves the cube of a linear
+       Eisenstein expression unchanged.  Proof prepared with AI assistance from
+       OpenAI Codex.  (Contributed by Beckett Kaplinski, 22-Nov-2026.) $)
+    ezrotcube $p |- ( ph -> ( ( -u B + ( ( A - B ) x. ( bRoU ` 3 ) ) ) ^ 3 )
+                            = ( ( A + ( B x. ( bRoU ` 3 ) ) ) ^ 3 ) ) $=
+      ( c3 cbru cfv cmul co caddc cexp cneg cmin ezmullin oveq1d wcel 3nn mp1i
+      c1 cn cc brucn mulcld addcld cn0 3nn0 a1i mulexpd bruvalexp oveq2d expcld
+      wceq mulridd 3eqtrd eqtr3d ) ABCFGHZIJZKJZUQIJZFLJZCMBCNJUQIJKJZFLJUSFLJZ
+      AUTVBFLABCDEOPAVAVCUQFLJZIJVCTIJVCAUSUQFABURDACUQEFUAQZUQUBQARFUCSZUDUEZV
+      FFUFQAUGUHZUIAVDTVCIVEVDTUMARFUJSUKAVCAUSFVGVHULUNUOUP $.
+  $}
+
+  ${
+    $d A a b $.  $d B a b $.  $d ph a b $.  $d a b $.
+    ezcuberoteven.a $e |- ( ph -> A e. ZZ ) $.
+    ezcuberoteven.b $e |- ( ph -> B e. ZZ ) $.
+    ezcuberoteven.e $e |- ( ph -> 2 || B ) $.
+    $( A linear Eisenstein expression with even second coefficient is a cube in
+       the quadratic basis after cubing.  Proof prepared with AI assistance
+       from OpenAI Codex.  (Contributed by Beckett Kaplinski, 22-Nov-2026.) $)
+    ezcuberoteven $p |- ( ph -> E. a e. ZZ E. b e. ZZ
+                         ( ( a + ( b x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) ) ^ 3 )
+                         = ( ( A + ( B x. ( bRoU ` 3 ) ) ) ^ 3 ) ) $=
+      ( c1 c2 c3 cmul co caddc cexp wceq cz oveq1d wcel zcnd cbru cfv cdiv cmin
+      cv oveq1 eqeq1d oveq2d cdvds wbr cc0 wb 2z 2ne0 dvdsval2 mp3an12i zsubcld
+      wne mpbid 1cnd 2cnd cn cc 3nn brucn mulcld adddid mulridd dmmcand oveq12d
+      mp1i a1i eqtrd addassd npcand 3eqtr2d 2rspcedvdw ) ADUEZEUEZIJKUAUBZLMZNM
+      ZLMZNMZKOMZBCVTLMZNMZKOMZPBCJUCMZUDMZWCNMZKOMZWHPWJWIWBLMZNMZKOMZWHPDEWJW
+      IQQVRWJPZWEWLWHWPWDWKKOVRWJWCNUFRUGVSWIPZWLWOWHWQWKWNKOWQWCWMWJNVSWIWBLUF
+      UHRUGABWIFAJCUIUJZWIQSZHJQSJUKURZACQSWRWSULUMUNGJCUOUPUSZUQZXAAWNWGKOAWNW
+      JWIWFNMZNMWJWINMZWFNMWGAWMXCWJNAWMWIILMZWIWALMZNMXCAWIIWAAWIXATZAUTAJVTAV
+      AZKVBSVTVCSAVDKVEVKZVFVGAXEWIXFWFNAWIXGVHACJVTACGTZXHXIWTAUNVLVIVJVMUHAWJ
+      WIWFAWJXBTXGACVTXJXIVFVNAXDBWFNABWIABFTXGVORVPRVQ $.
+  $}
+
+  ${
+    $d A a b $.  $d B a b $.  $d ph a b $.  $d a b $.
+    ezcubelinear.a $e |- ( ph -> A e. ZZ ) $.
+    ezcubelinear.b $e |- ( ph -> B e. ZZ ) $.
+    $( Every cube in linear Eisenstein coordinates is the cube of an expression
+       in the quadratic basis with integral coordinates.  Proof prepared with
+       AI assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
+       22-Nov-2026.) $)
+    ezcubelinear $p |- ( ph -> E. a e. ZZ E. b e. ZZ
+                         ( ( a + ( b x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) ) ^ 3 )
+                         = ( ( A + ( B x. ( bRoU ` 3 ) ) ) ^ 3 ) ) $=
+      ( c2 cdvds wbr c3 cmul co caddc cexp cz wrex wa ad2antrr zcnd cv cbru cfv
+      c1 wceq wcel simpr ezcuberoteven wn cmin cneg zsubcld znegcld wb dvdsnegb
+      adantr sylancr mpbid ezrotcube negnegd subnegd npcand eqtrd oveq1d eqtr3d
+      2z oveq12d eqeq2d 2rexbidv simplr omoe syl22anc pm2.61dan ) AHCIJZDUAEUAU
+      DHKUBUCZLMNMLMNMKOMZBCVOLMZNMZKOMZUEZEPQDPQZAVNRBCDEABPUFZVNFUPACPUFZVNGU
+      PAVNUGUHAVNUIZRZHBIJZWAWEWFRZVPCBUJMZBUKZVOLMNMKOMZUEZEPQDPQWAWGWHWIDEWGC
+      BAWCWDWFGSZAWBWDWFFSZULZWGBWMUMZWGWFHWIIJZWEWFUGWGHPUFWBWFWPUNVFWMHBUOUQU
+      RUHWGWKVTDEPPWGWJVSVPWGWIUKZWHWIUJMZVOLMZNMZKOMWJVSWGWHWIWGWHWNTZWGWIWOTU
+      SWGWTVRKOWGWQBWSVQNWGBWGBWMTZUTWGWRCVOLWGWRWHBNMCWGWHBXAXBVAWGCBWGCWLTXBV
+      BVCVDVGVDVEVHVIURWEWFUIZRZVPCUKZBCUJMZVOLMNMKOMZUEZEPQDPQWAXDXEXFDEXDCAWC
+      WDXCGSZUMXDBCAWBWDXCFSZXIULXDWBXCWCWDHXFIJXJWEXCUGXIAWDXCVJBCVKVLUHXDXHVT
+      DEPPXDXGVSVPXDBCXDBXJTXDCXITUSVHVIURVMVM $.
+  $}
+
+  ${
+    $d X u v a b $.  $d a b u v $.
+    $( Every Eisenstein cube is a cube in the integral quadratic basis.  Proof
+       prepared with AI assistance from OpenAI Codex.  (Contributed by Beckett
+       Kaplinski, 22-Nov-2026.) $)
+    ezcubebasis $p |- ( X e. ( Z[] ` ( bRoU ` 3 ) ) -> E. a e. ZZ E. b e. ZZ
+        ( ( a + ( b x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) ) ^ 3 ) = ( X ^ 3 ) ) $=
+      ( vu vv c3 cbru cfv caz wcel cv cmul co caddc wceq cz wrex c1 cexp wa mpd
+      ezlbru3b biimpi simplrl simplrr ezcubelinear simpr oveq1d eqcomd 2rexbidv
+      c2 eqeq2d mpbid ex rexlimdvva ) AFGHZIHJZADKZEKZUPLMNMZOZEPQDPQZBKCKRUKUP
+      LMNMLMNMFSMZAFSMZOZCPQBPQZUQVBADEUBUCUQVAVFDEPPUQURPJZUSPJZTTZVAVFVIVATZV
+      CUTFSMZOZCPQBPQVFVJURUSBCUQVGVHVAUDUQVGVHVAUEUFVJVLVEBCPPVJVKVDVCVJVDVKVJ
+      AUTFSVIVAUGUHUIULUJUMUNUOUA $.
+  $}
+
+  ${
+    ezunitcoef.a $e |- ( ph -> A e. ZZ ) $.
+    ezunitcoef.b $e |- ( ph -> B e. ZZ ) $.
+    ezunitcoef.n $e |- ( ph
+                         -> ( ( ( A ^ 2 ) - ( A x. B ) ) + ( B ^ 2 ) ) = 1 ) $.
+    $( The second coordinate of a norm-one Eisenstein integer is zero, one, or
+       minus one.  Proof prepared with AI assistance from OpenAI Codex.
+       (Contributed by Beckett Kaplinski, 22-Nov-2026.) $)
+    ezunitcoef $p |- ( ph -> ( B = 0 \/ ( B = 1 \/ B = -u 1 ) ) ) $=
+      ( wcel cc0 wceq c1 wo adantr cle wbr caddc co clt c2 a1i cmin cabs cfv cn
+      cneg wa simpr eqcomd negeqd cc zcnd negnegd eqtrd cr zred cexp c4 resqcld
+      absord 2re readdcld resubcld addlidd 0red sqge0d leadd1dd eqbrtrrd addcld
+      4re sqcld addridd leadd2dd letrd binom2sub syl2anc mulcld addsubd 2timesd
+      cmul 2cnd oveq2d 3eqtr2d addsub4d addsubassd oveq12d 3eqtr3d breqtrd 2lt4
+      1p1e2 lelttrd absresq syl sq2 3brtr4d abscld cz cn0 nn0abscl nn0ge0d 2nn0
+      lt2sqd mpbird breqtrrdi 1zzd zleltp1 nnge1d 1red letri3d mpbir2and eqeq1d
+      wb nn0zd orbi12d mpbid orim12da olcd abs00d orcd elnn0 sylib mpjaodan ) A
+      CUAUBZUCGZCHIZCJIZCJUDZIZKZKYAHIZAYBUEZYGYCYIJCIZJCUDZIZYDYFYIYJUEJCYIYJU
+      FUGYIYLUEZYECYMYEYKUDCYMJYKYIYLUFUHYMCYICUIGZYLAYNYBACEUJZLLUKULUGYIYACIZ
+      YAYKIZKYJYLKYICACUMGZYBACEUNZLURYIYPYJYQYLYIYAJCYIYAJIYAJMNZJYAMNAYTYBAYT
+      YAJJOPZQNZAYARUUAQAYARQNYARUOPZRRUOPZQNACRUOPZUPUUCUUDQAUUERUPACYSUQZRUMG
+      AUSSZUPUMGAVHSAUUEBRUOPZUUEOPZBCTPZRUOPZOPZRMAUUEUUIUULUUFAUUHUUEABABDUNZ
+      UQZUUFUTZAUUIUUKUUOAUUJABCUUMYSVAZUQZUTAHUUEOPUUEUUIMAUUEACYOVIZVBAHUUHUU
+      EAVCZUUNUUFABUUMVDVEVFAUUIHOPUUIUULMAUUIAUUHUUEABABDUJZVIZUURVGZVJAHUUKUU
+      IUUSUUQUUOAUUJUUPVDVKVFVLAUULUUIUUIBCVRPZUVCOPZTPZOPZRAUUKUVEUUIOAUUKUUHR
+      UVCVRPZTPUUEOPZUUIUVGTPUVEABUIGYNUUKUVHIUUTYOBCVMVNAUUHUUEUVGUVAUURARUVCA
+      VSABCUUTYOVOZVOVPAUVGUVDUUITAUVCUVIVQVTWAVTAUUIUUIOPUVDTPUUIUVCTPZUVJOPZU
+      VFRAUUIUUIUVCUVCUVBUVBUVIUVIWBAUUIUUIUVDUVBUVBAUVCUVCUVIUVIVGWCAUVKUUHUVC
+      TPUUEOPZUVLOPZRAUVJUVLUVJUVLOAUUHUUEUVCUVAUURUVIVPZUVNWDAUVMUUARAUVLJUVLJ
+      OFFWDUUARIAWHSULULWEULWFRUPQNAWGSWIAYRUUCUUEIYSCWJWKUUDUPIAWLSWMAYARACYOW
+      NZUUGAYAACWOGYAWPGZECWQWKZWRARRWPGAWSSWRWTXAWHXBAYAWOGJWOGYTUUBXJAYAUVQXK
+      AXCYAJXDVNXALYIYAAYBUFXEYIYAJAYAUMGYBUVOLYIXFXGXHZXIYIYAJYKUVRXIXLXMXNXOA
+      YHUEZYCYGUVSCAYNYHYOLAYHUFXPXQAUVPYBYHKUVQYAXRXSXT $.
+  $}
+
+  ${
+    eznormonelinear.a $e |- ( ph -> A e. ZZ ) $.
+    eznormonelinear.b $e |- ( ph -> B e. ZZ ) $.
+    eznormonelinear.n $e |- ( ph
+                         -> ( ( ( A ^ 2 ) - ( A x. B ) ) + ( B ^ 2 ) ) = 1 ) $.
+    $( The six possible norm-one elements, from their linear Eisenstein
+       coordinates.  Proof prepared with AI assistance from OpenAI Codex.
+       (Contributed by Beckett Kaplinski, 22-Nov-2026.) $)
+    eznormonelinear $p |- ( ph
+      -> ( ( ( A + ( B x. ( bRoU ` 3 ) ) ) = 1
+          \/ ( A + ( B x. ( bRoU ` 3 ) ) ) = -u 1 )
+      \/ ( ( ( A + ( B x. ( bRoU ` 3 ) ) ) = ( bRoU ` 3 )
+          \/ ( A + ( B x. ( bRoU ` 3 ) ) ) = -u ( bRoU ` 3 ) )
+        \/ ( ( A + ( B x. ( bRoU ` 3 ) ) ) = ( ( bRoU ` 3 ) ^ 2 )
+          \/ ( A + ( B x. ( bRoU ` 3 ) ) ) = -u ( ( bRoU ` 3 ) ^ 2 ) ) ) ) ) $=
+      ( cc0 wceq cmul co caddc c1 wo wa simpr oveq1d eqtrd adantr cmin 3eqtrd
+      c3 cbru cfv cneg c2 cexp cn wcel cc brucn mp1i mul02d oveq2d zcnd addridd
+      3nn cz olcd orcd subsq syl2anc eqcomd sqcld mul01d mulcld subcld mvlraddd
+      1cnd sq0id subid1d 3eqtr3rd sq1 eqtr4di subeq0bd addcld mul0ord wb addeq0
+      mpbid subeq0ad orbi12d mpjaodan neg1cn negsubdid negnegd bru3sqbru negeqd
+      a1i mulridd adddid 3eqtr4d simplr mullidd 3eqtr4rd addlidd subdird sqvald
+      eqid mulcomd oveq12d eqtrdi subidd orbi1d mulm1d sqnegd jaodan ezunitcoef
+      negcon1ad ) ACGHZBCUAUBUCZIJZKJZLHZXLLUDZHZMZXLXJHZXLXJUDZHZMZXLXJUEUFJZH
+      ZXLYAUDZHZMZMZMZCLHZCXNHZMAXINZBXNHZYGBLHZYJYKNZXPYFYMXOXMYMXLBXNYJXLBHZY
+      KYJXLBGKJBYJXKGBKYJXKGXJIJGYJCGXJIAXIOZPYJXJUAUGUHZXJUIUHZYJUPUAUJZUKULQU
+      MYJBYJBABUQUHZXIDRUNZUOQZRYJYKOQURUSYJYLNZXPYFUUBXMXOUUBXLBLYJYNYLUUARYJY
+      LOQUSUSYJBLKJZGHZBLSJZGHZMZYKYLMYJUUCUUEIJZGHUUGYJUUHBUEUFJZLUEUFJZSJZGYJ
+      UUKUUHYJBUIUHZLUIUHZUUKUUHHYTYJVHZBLUTVAVBYJUUIUUJYJBYTVCZYJUUILUUJYJUUIB
+      CIJZSJZUUIGSJLUUIYJUUPGUUISYJUUPBGIJGYJCGBIYOUMYJBYTVDQUMYJUUQLCUEUFJZSJZ
+      LGSJLYJUUQUURLYJUUIUUPUUOYJBCYTYJCACUQUHZXIERUNZVEVFYJCUVAVCAUUQUURKJLHZX
+      IFRVGYJUURGLSYJCYOVIUMYJLUUNVJTYJUUIUUOVJVKVLVMVNQYJUUCUUEYJBLYTUUNVOYJBL
+      YTUUNVFVPVSYJUUDYKUUFYLYJUULUUMUUDYKVQYTUUNBLVRVAYJBLYTUUNVTWAVSWBAYHYGYI
+      AYHNZBCHZYGBGHZUVCUVDNZYFXPUVFYEXTUVFYDYBUVFXNXJSJZUDZLXJKJZYCXLUVFUVHXNU
+      DZXJKJZUVIUVFXNXJXNUIUHZUVFWCWHYPYQUVFUPYRUKZWDUVFUVJLXJKUVFLUVFVHZWEPQUV
+      FYAUVGYAUVGHZUVFXJXJWRWFZWHWGUVFXLCUVIIJZLUVIIJUVIUVFCXKKJZCLIJZXKKJZXLUV
+      QUVFCUVSXKKUVFUVSCUVFCUVCCUIUHZUVDUVCCAUUTYHERUNZRZWIVBPUVFBCXKKUVCUVDOPU
+      VFCLXJUWCUVNUVMWJWKUVFCLUVIIAYHUVDWLPUVFUVIUVFLXJUVNUVMVOWMTWNURURURUVCUV
+      ENZYFXPUWDXTYEUWDXQXSUWDXLXKLXJIJXJUWDXLGXKKJZXKUWDBGXKKUVCUVEOPUWDXKUWDC
+      XJUVCUWAUVEUWBRYPYQUWDUPYRUKZVEWOQUWDCLXJIAYHUVEWLPUWDXJUWFWMTUSUSURUVCBC
+      SJZGHZUVEMZUVDUVEMZUVCUWGBIJZGHZUWIUVCUWKBBIJZCBIJZSJZUUQGUVCBCBUVCBAYSYH
+      DRUNZUWBUWPWPUVCUWMUUIUWNUUPSUVCUUIUWMUVCBUWPWQVBUVCCBUWBUWPWSWTUVCUUQUUS
+      LLSJZGUVCUUQUURLUVCUUIUUPUVCBUWPVCUVCBCUWPUWBVEVFUVCCUWBVCAUVBYHFRVGUVCUU
+      RLLSUVCUURUUJLUVCCLUEUFAYHOPVLXAUMUVCLUVCVHXBTTUVCUWGBUVCBCUWPUWBVFUWPVPV
+      SUVCUWHUVDUVEUVCBCUWPUWBVTXCVSWBAYINZUVDYGUVEUWRUVDNZYFXPUWSYEXTUWSYBYDUW
+      SXLXNUVIIJZUVIUDYAUWSXLUVQUWTUWSUVRUVTXLUVQUWSCUVSXKKUWSUVSCUWSCUWRUWAUVD
+      UWRCAUUTYIERUNZRZWIVBPUWSBCXKKUWRUVDOPUWSCLXJUXBUWSVHZYPYQUWSUPYRUKZWJWKU
+      WSCXNUVIIAYIUVDWLPQUWSUVIUWSLXJUXCUXDVOXDUWSYAUVIUWSXJUXDVCUWSYCUVHUVKUVI
+      UWSYAUVGUVOUWSUVPWHWGUWSXNXJUVLUWSWCWHUXDWDUWSUVJLXJKUWSLUXCWEPTXHTUSURUR
+      UWRUVENZYFXPUXEXTYEUXEXSXQUXEXLXKXNXJIJXRUXEXLUWEXKUXEBGXKKUWRUVEOPUXEXKU
+      XECXJUWRUWAUVEUXARYPYQUXEUPYRUKZVEWOQUXECXNXJIAYIUVEWLPUXEXJUXFXDTURUSURU
+      WRUWIUWJUWRUWLUWIUWRUWKUWOUUQGUWRBCBUWRBAYSYIDRUNZUXAUXGWPUWRUWMUUIUWNUUP
+      SUWRUUIUWMUWRBUXGWQVBUWRCBUXAUXGWSWTUWRUUQUUSUWQGUWRUUQUURLUWRUUIUUPUWRBU
+      XGVCUWRBCUXGUXAVEVFUWRCUXAVCAUVBYIFRVGUWRUURLLSUWRUURXNUEUFJZLUWRCXNUEUFA
+      YIOPUWRUXHUUJLUWRLUWRVHZXEVLXAQUMUWRLUXIXBTTUWRUWGBUWRBCUXGUXAVFUXGVPVSUW
+      RUWHUVDUVEUWRBCUXGUXAVTXCVSWBXFABCDEFXGWB $.
+  $}
+
+  ${
+    $d X a b $.  $d a b $.
+    $( Every norm-one Eisenstein integer is one of the six signed cube roots of
+       unity.  Proof prepared with AI assistance from OpenAI Codex.
+       (Contributed by Beckett Kaplinski, 22-Nov-2026.) $)
+    eznormonesix $p |- ( ( X e. ( Z[] ` ( bRoU ` 3 ) )
+                           /\ ( ( abs ` X ) ^ 2 ) = 1 )
+                         -> ( ( X = 1 \/ X = -u 1 )
+                         \/ ( ( X = ( bRoU ` 3 ) \/ X = -u ( bRoU ` 3 ) )
+                           \/ ( X = ( ( bRoU ` 3 ) ^ 2 )
+                                \/ X = -u ( ( bRoU ` 3 ) ^ 2 ) ) ) ) ) $=
+      ( va vb cfv wcel cabs c2 cexp co c1 wceq wa cv cmul caddc cz cneg orbi12d
+      wo eqeq1d cbru caz wrex ezlbru3b birani simplrl simplrr cmin simpr fveq2d
+      oveq1d simpllr eznorm ad2antlr 3eqtr3rd eznormonelinear mpbird rexlimdvva
+      c3 ex mpd ) AUSUADZUBDEZAFDZGHIZJKZLZABMZCMZVBNIOIZKZCPUCBPUCZAJKZAJQZKZS
+      ZAVBKZAVBQZKZSZAVBGHIZKZAWAQZKZSZSZSZVCVLVFABCUDUEVGVKWGBCPPVGVHPEZVIPEZL
+      ZLZVKWGWKVKLZWGVJJKZVJVNKZSZVJVBKZVJVRKZSZVJWAKZVJWCKZSZSZSWLVHVIVGWHWIVK
+      UFVGWHWIVKUGWLVEVJFDZGHIZJVHGHIVHVINIUHIVIGHIOIZWLVDXCGHWLAVJFWKVKUIZUJUK
+      VCVFWJVKULWJXDXEKVGVKVHVIUMUNUOUPWLVPWOWFXBWLVMWMVOWNWLAVJJXFTWLAVJVNXFTR
+      WLVTWRWEXAWLVQWPVSWQWLAVJVBXFTWLAVJVRXFTRWLWBWSWDWTWLAVJWAXFTWLAVJWCXFTRR
+      RUQUTURVA $.
+  $}
+
+  ${
+    ezquadlin.a $e |- ( ph -> A e. CC ) $.
+    ezquadlin.b $e |- ( ph -> B e. CC ) $.
+    $( Change from the quadratic basis to linear Eisenstein coordinates.  Proof
+       prepared with AI assistance from OpenAI Codex.  (Contributed by Beckett
+       Kaplinski, 22-Nov-2026.) $)
+    ezquadlin $p |- ( ph -> ( A + ( B x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) )
+                          = ( ( A + B ) + ( ( 2 x. B ) x. ( bRoU ` 3 ) ) ) ) $=
+      ( c1 c2 c3 cbru cfv cmul co caddc 1cnd 2cnd cn wcel cc 3nn mulcld mulridd
+      brucn adddid mulassd mulcomd oveq1d eqtr3d oveq12d oveq2d addassd eqtr4d
+      mp1i eqtrd ) ABCFGHIJZKLZMLKLZMLBCGCKLZUNKLZMLZMLBCMLURMLAUPUSBMAUPCFKLZC
+      UOKLZMLUSACFUOEANAGUNAOZHPQUNRQASHUBULZTUCAUTCVAURMACEUAACGKLZUNKLVAURACG
+      UNEVBVCUDAVDUQUNKACGEVBUEUFUGUHUMUIABCURDEAUQUNAGCVBETVCTUJUK $.
+  $}
+
+  ${
+    ezlineareq.a $e |- ( ph -> A e. RR ) $.
+    ezlineareq.b $e |- ( ph -> B e. RR ) $.
+    ezlineareq.c $e |- ( ph -> C e. RR ) $.
+    ezlineareq.d $e |- ( ph -> D e. RR ) $.
+    ezlineareq.e $e |- ( ph -> ( A + ( B x. ( bRoU ` 3 ) ) )
+                               = ( C + ( D x. ( bRoU ` 3 ) ) ) ) $.
+    $( Uniqueness of the two real linear coordinates in the Eisenstein basis.
+       Proof prepared with AI assistance from OpenAI Codex.  (Contributed by
+       Beckett Kaplinski, 22-Nov-2026.) $)
+    ezlineareq $p |- ( ph -> ( A = C /\ B = D ) ) $=
+      ( c3 cfv cmul co recnd wcel caddc cim c2 a1i wceq cbru cn cc brucn mulcld
+      3nn mp1i imcld csqrt cdiv c1 cneg ci eqid bru3val fveq2d cr neg1cn ax-icn
+      cc0 2re 3pos sqrtpclii addcld 2ne0 imdivd neg1rr crimd oveq1d 3eqtrd 2cnd
+      3re wne crp gt0ne0d divne0d eqnetrd imaddd reim0d immul2d oveq12d addlidd
+      3rp sqrtgt0d eqcomd mulcan2ad oveq2d eqtrd addcan2ad jca ) ABDUACEUAABDCK
+      UBLZMNZABFOZADHOZACWLACGOZKUCPWLUDPAUGKUEUHZUFZABWMQNZDEWLMNZQNZDWMQNJAWT
+      WMDQAECWLMACEACEWLRLZWPAEIOZAXBAWLWQUIOZAXBKUJLZSUKNZVAAXBULUMZUNXEMNZQNZ
+      SUKNZRLXIRLZSUKNXFAWLXJRWLXJUAAWLWLUOUPTUQASXISURPAVBTAXGXHXGUDPAUSTAUNXE
+      UNUDPAUTTAXEXEURPAKVMVCVDTZOZUFVESVAVNAVFTZVGAXKXESUKAXGXEXGURPAVHTXLVIVJ
+      VKAXESXMAVLAXEAKKVOPAWDTWEVPXNVQVRACXBMNZWSRLZXARLZEXBMNZAXPXOAXPBRLZWMRL
+      ZQNVAXOQNXOABWMWNWRVSAXSVAXTXOQABFVTACWLGWQWAWBAXOACXBWPXDUFWCVKWFAWSXARJ
+      UQAXQDRLZWTRLZQNVAXRQNXRADWTWOAEWLXCWQUFVSAYAVAYBXRQADHVTAEWLIWQWAWBAXRAE
+      XBXCXDUFWCVKVKWGZWFVJWHWIWJYCWK $.
+  $}
+
+  ${
+    ezquadrorot.a $e |- ( ph -> A e. ZZ ) $.
+    ezquadrorot.b $e |- ( ph -> B e. ZZ ) $.
+    ezquadrorot.u $e |- ( ph -> U e. ZZ ) $.
+    ezquadrorot.v $e |- ( ph -> V e. ZZ ) $.
+    ezquadrorot.p $e |- ( ph -> -. 2 || ( U + V ) ) $.
+    $( A quadratic-basis expression with odd coordinate sum cannot be a
+       rotation by the basic cube root of unity of another integral
+       quadratic-basis expression, in either direction.  Proof prepared with AI
+       assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
+       22-Nov-2026.) $)
+    ezquadrorot $p |- ( ph -> ( ( U + ( V x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) )
+         =/= ( ( A + ( B x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) ) x. ( bRoU ` 3 ) )
+      /\ ( ( U + ( V x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) ) x. ( bRoU ` 3 ) )
+         =/= ( A + ( B x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) ) ) ) $=
+      ( c2 cmul co caddc wceq cz wcel adantr zred zcnd c1 c3 cbru cfv wne cdvds
+      wbr wa cneg 2z dvdsmul1 sylancr wb zmulcld dvdsnegb mpbid zaddcld znegcld
+      a1i cmin zsubcld simpr ezquadlin oveq1d ezmullin eqtrd 3eqtr3d ezlineareq
+      simpld breqtrrd mtand neqned simprd dvds2addd cc npcand breqtrd jca ) ADE
+      UAKUBUCUDZLMNMZLMNMZBCVTLMNMZVSLMZUEWAVSLMZWBUEAWAWCAWAWCOZKDENMZUFUGZJAW
+      EUHZKKCLMZUIZWFUFAKWJUFUGZWEAKWIUFUGZWKAKPQZCPQWLUJGKCUKULZAWMWIPQZWLWKUM
+      UJAKCWMAUJUSZGUNZKWIUOULUPRWHWFWJOKELMZBCNMZWIUTMZOWHWFWRWJWTWHWFAWFPQWEA
+      DEHIUQZRSWHWRAWRPQZWEAKEWPIUNZRSWHWJAWJPQWEAWIWQURRSWHWTAWTPQWEAWSWIABCFG
+      UQZWQVARSWHWAWCWFWRVSLMNMZWJWTVSLMNMZAWEVBAWAXEOWEADEADHTAEITVCZRAWCXFOWE
+      AWCWSWIVSLMNMZVSLMXFAWBXHVSLABCABFTACGTVCZVDAWSWIAWSXDTAWIWQTVEVFRVGVHVIV
+      JVKVLAWDWBAWDWBOZWGJAXJUHZKWFWRUTMZWRNMWFUFXKKXLWRWMXKUJUSAXLPQXJAWFWRXAX
+      CVARZAXBXJXCRXKKWIXLUFAWLXJWNRXKWRUIZWSOXLWIOXKXNXLWSWIXKXNAXNPQXJAWRXCUR
+      RSXKXLXMSXKWSAWSPQXJXDRSXKWIAWOXJWQRSXKWDWBXNXLVSLMNMZXHAXJVBAWDXOOXJAWDX
+      EVSLMXOAWAXEVSLXGVDAWFWRAWFXATZAWRXCTZVEVFRAWBXHOXJXIRVGVHVMVJAKWRUFUGZXJ
+      AWMEPQXRUJIKEUKULRVNXKWFWRAWFVOQXJXPRAWRVOQXJXQRVPVQVKVLVR $.
+  $}
+
+  ${
+    ezquadneg.a $e |- ( ph -> A e. CC ) $.
+    ezquadneg.b $e |- ( ph -> B e. CC ) $.
+    $( Negating an expression in the quadratic basis negates both coordinates.
+       Proof prepared with AI assistance from OpenAI Codex.  (Contributed by
+       Beckett Kaplinski, 22-Nov-2026.) $)
+    ezquadneg $p |- ( ph -> -u ( A + ( B x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) )
+                    = ( -u A + ( -u B x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) ) ) $=
+      ( c1 cneg c2 c3 cfv cmul co caddc cc wcel a1i ci wceq mulcld mulm1d csqrt
+      cbru neg1cn cexp wa ezquadbasis simpld ax-icn 3cn sqrtcld eqeltrd mulassd
+      adddid addcld oveq1d eqtr3d oveq12d 3eqtr3d ) AFGZBCFHIUBJKLMLZKLZMLZKLUS
+      BKLZUSVAKLZMLVBGBGZCGZUTKLZMLAUSBVAUSNOAUCPZDACUTEAUTQIUAJZKLZNAUTVJRZUTH
+      UDLIGRZVKVLUEAUFPUGAQVIQNOAUHPAIINOAUIPUJSUKZSZUMAVBABVADVNUNTAVCVEVDVGMA
+      BDTAUSCKLZUTKLVDVGAUSCUTVHEVMULAVOVFUTKACETUOUPUQUR $.
+  $}
+
+  ${
+    $d F a b $.  $d ph a b $.
+    ezrealunit.a $e |- ( ph -> A e. ZZ ) $.
+    ezrealunit.b $e |- ( ph -> B e. ZZ ) $.
+    ezrealunit.u $e |- ( ph -> U e. ZZ ) $.
+    ezrealunit.v $e |- ( ph -> V e. ZZ ) $.
+    ezrealunit.n $e |- ( ph -> ( ( abs ` F ) ^ 2 ) = 1 ) $.
+    ezrealunit.i $e |- ( ph -> F e. ( Z[] ` ( bRoU ` 3 ) ) ) $.
+    ezrealunit.o $e |- ( ph -> -. 2 || ( U + V ) ) $.
+    ezrealunit.e $e |- ( ph -> ( U + ( V x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) )
+                 = ( F x. ( A + ( B x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) ) ) ) $.
+    $( If a norm-one Eisenstein multiplier sends an integral quadratic-basis
+       expression to one with odd coordinate sum, the multiplier is 1 or -1.
+       Proof prepared with AI assistance from OpenAI Codex.  (Contributed by
+       Beckett Kaplinski, 22-Nov-2026.) $)
+    ezrealunit $p |- ( ph -> ( F = 1 \/ F = -u 1 ) ) $=
+      ( c1 co cmul adantr wcel a1i wceq cneg wo c3 cbru cfv c2 cexp simpr ex wa
+      caddc oveq1d cc cn brucn ax-mp cz zcnd ci csqrt ezquadbasis simpld ax-icn
+      3nn 3cn sqrtcld mulcld eqeltrd addcld mulcomd 3eqtrd cdvds wn ezquadrorot
+      wne pm2.21ddne mulneg1d negeqd ezquadneg 3eqtr2d eqtrd znegcld jaod sqcld
+      wbr mulassd cn0 1nn0 expaddd 2p1e3 oveq2d exp1d 3eqtr3d bruvalexp eqtr3di
+      2nn0 mulridd simprd caz cabs eznormonesix syl2anc mpjaod ) AEOUAEOUBUAUCZ
+      XEEUDUEUFZUAZEXFUBZUAZUCZEXFUGUHPZUAZEXKUBZUAZUCZUCZAXEXEAXEUIUJAXJXEXOAX
+      GXEXIAXGXEAXGUKZXEDFOUGXFQPULPZQPULPZBCXRQPZULPZXFQPZXQXSEYAQPZXFYAQPZYBA
+      XSYCUAZXGNRXQEXFYAQAXGUIUMXQXFYAXFUNSZXQUDUOSZYFVEUDUPUQZTXQBXTXQBABURSZX
+      GGRZUSXQCXRXQCACURSZXGHRZUSAXRUNSZXGAXRUTUDVAUFZQPZUNAXRYOUAZXRUGUHPUDUBU
+      AZYPYQUKAVBTVCAUTYNUTUNSAVDTAUDUDUNSAVFTVGVHVIZRVHVJVKVLXQXSYBVPZXSXFQPZY
+      AVPZXQBCDFYJYLADURSZXGIRAFURSZXGJRAUGDFULPVMWFVNZXGMRVOVCVQUJAXIXEAXIUKZX
+      EXSBUBZCUBZXRQPZULPZXFQPZUUEXSYCXHYAQPZUUJAYEXINRUUEEXHYAQAXIUIUMUUEUUKYD
+      UBZUUJUUEXFYAYFUUEYHTZUUEBXTUUEBAYIXIGRZUSUUECXRUUECAYKXIHRZUSAYMXIYRRVHV
+      JZVRUUEUULYBUBYAUBZXFQPUUJUUEYDYBUUEXFYAUUMUUPVKVSUUEYAXFUUPUUMVRUUEUUQUU
+      IXFQUUEBCABUNSZXIABGUSZRACUNSZXIACHUSZRVTUMWAWBVLUUEXSUUJVPZYTUUIVPZUUEUU
+      FUUGDFUUEBUUNWCUUECUUOWCAUUBXIIRAUUCXIJRAUUDXIMRVOVCVQUJWDAXLXEXNAXLXEAXL
+      UKZXEYTYAUVDYTYAXKQPZXFQPZYAOQPZYAUVDXSUVEXFQUVDXSYCXKYAQPZUVEAYEXLNRUVDE
+      XKYAQAXLUIUMUVDXKYAUVDXFYFUVDYHTZWEZUVDBXTUVDBAYIXLGRZUSUVDCXRUVDCAYKXLHR
+      ZUSAYMXLYRRVHVJZVKVLUMUVDUVFYAXKXFQPZQPUVGUVDYAXKXFUVMUVJUVIWGUVDUVNOYAQU
+      VDXFUDUHPZUVNOUVDXFUGOULPZUHPZXKXFOUHPZQPZUVOUVNUVDXFUGOUVIOWHSZUVDWITUGW
+      HSZUVDWQTWJUVDUVPUDXFUHUVPUDUAZUVDWKTWLUVDUVRXFXKQUVDXFUVIWMWLWNYGUVOOUAV
+      EUDWOUQZWPWLWBUVDYAUVMWRVLUVDYSUUAUVDBCDFUVKUVLAUUBXLIRAUUCXLJRAUUDXLMRVO
+      WSVQUJAXNXEAXNUKZXEYTUUIUWDYTUUIXKQPZXFQPZUUIOQPZUUIUWDXSUWEXFQUWDXSYCXMY
+      AQPZUWEAYEXNNRUWDEXMYAQAXNUIUMUWDUWHUVHUBZUWEUWDXKYAUWDXFYFUWDYHTZWEZUWDB
+      XTUWDBAYIXNGRZUSUWDCXRUWDCAYKXNHRZUSAYMXNYRRZVHVJZVRUWDUWIUVEUBUUQXKQPUWE
+      UWDUVHUVEUWDXKYAUWKUWOVKVSUWDYAXKUWOUWKVRUWDUUQUUIXKQUWDBCAUURXNUUSRAUUTX
+      NUVARVTUMWAWBVLUMUWDUWFUUIUVNQPUWGUWDUUIXKXFUWDUUFUUHUWDUUFUWDBUWLWCZUSUW
+      DUUGXRUWDUUGUWDCUWMWCZUSUWNVHVJZUWKUWJWGUWDUVNOUUIQUWDUVOUVNOUWDUVQUVSUVO
+      UVNUWDXFUGOUWJUVTUWDWITUWAUWDWQTWJUWDUVPUDXFUHUWBUWDWKTWLUWDUVRXFXKQUWDXF
+      UWJWMWLWNUWCWPWLWBUWDUUIUWRWRVLUWDUVBUVCUWDUUFUUGDFUWPUWQAUUBXNIRAUUCXNJR
+      AUUDXNMRVOWSVQUJWDWDAEXFWTUFSEXAUFUGUHPOUAXEXPUCLKEXBXCXD $.
+  $}
+
+  ${
+    $d a b $.  $d a b A $.  $d a b B $.  $d a b U $.  $d a b V $.  $d a b F $.
+    $d a b ph $.
+    ezparambasisunit.a $e |- ( ph -> A e. ZZ ) $.
+    ezparambasisunit.b $e |- ( ph -> B e. ZZ ) $.
+    ezparambasisunit.u $e |- ( ph -> U e. ZZ ) $.
+    ezparambasisunit.v $e |- ( ph -> V e. ZZ ) $.
+    ezparambasisunit.f $e |- ( ph -> F e. ( Z[] ` ( bRoU ` 3 ) ) ) $.
+    ezparambasisunit.n $e |- ( ph -> ( ( abs ` F ) ^ 2 ) = 1 ) $.
+    ezparambasisunit.o $e |- ( ph -> -. 2 || ( U + V ) ) $.
+    ezparambasisunit.e $e |- ( ph
+      -> ( U + ( V x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) )
+         = ( F x. ( ( A + ( B x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) ) ^ 3 ) ) ) $.
+    $( Recover the two factored integer coordinates from a cube in the
+       quadratic basis multiplied by a unit.  Proof prepared with AI assistance
+       from OpenAI Codex.  (Contributed by Beckett Kaplinski, 22-Nov-2026.) $)
+    ezparambasisunit $p |- ( ph -> E. a e. ZZ E. b e. ZZ
+                    ( U = ( a x. ( ( a + ( 3 x. b ) ) x. ( a - ( 3 x. b ) ) ) )
+                   /\ V = ( ( 3 x. b ) x. ( ( a + b ) x. ( a - b ) ) ) ) ) $=
+      ( wceq c3 cmul co c1 cv caddc cmin wa cz wrex cneg id oveq1 eqeq2d oveq2d
+      oveq12d anbi12d oveq2 wcel adantr cexp c9 c2 cbru simpr oveq1d cc zcnd ci
+      cfv csqrt ezquadbasis a1i simpld ax-icn 3cn sqrtcld mulcld eqeltrd addcld
+      cn0 3nn0 expcld mullidd 3eqtrd ezcubecoords flt3cubelin simprd 2rspcedvdw
+      eqtrd jca znegcld mulm1d cn cdvds wbr 3nn n2dvds3 oexpneg syl3anc 3eqtr2d
+      wn ezquadneg zexpcld 9nn nnzi 2nn0 zmulcld zsubcld 3z ezcubeform mpjaodan
+      ezrealunit ) AEUAQZDGUBZXLRHUBZSTZUCTZXLXNUDTZSTZSTZQZFXNXLXMUCTZXLXMUDTZ
+      STZSTZQZUEZHUFUGGUFUGEUAUHZQZAXKUEZYEDBBXNUCTZBXNUDTZSTZSTZQZFXNBXMUCTZBX
+      MUDTZSTZSTZQZUEDBBRCSTZUCTZBYSUDTZSTZSTZQZFYSBCUCTZBCUDTZSTZSTZQZUEGHBCUF
+      UFXLBQZXSYMYDYRUUJXRYLDUUJXLBXQYKSUUJUIUUJXOYIXPYJSXLBXNUCUJXLBXNUDUJUMUM
+      UKUUJYCYQFUUJYBYPXNSUUJXTYNYAYOSXLBXMUCUJXLBXMUDUJUMULUKUNXMCQZYMUUDYRUUI
+      UUKYLUUCDUUKYKUUBBSUUKYIYTYJUUASUUKXNYSBUCXMCRSUOZULUUKXNYSBUDUULULUMULUK
+      UUKYQUUHFUUKXNYSYPUUGSUULUUKYNUUEYOUUFSXMCBUCUOXMCBUDUOUMUMUKUNABUFUPZXKI
+      UQZACUFUPZXKJUQZYHUUDUUIYHDBRURTZUSBCUTURTZSTZSTZUDTZUUCYHDUVAQZFRBUTURTZ
+      CSTZSTZRCRURTZSTZUDTZQZYHBCDFUUNUUPADUFUPZXKKUQAFUFUPZXKLUQYHDFUAUTRVAVGS
+      TUCTZSTUCTZEBCUVLSTZUCTZRURTZSTZUAUVPSTUVPAUVMUVQQZXKPUQYHEUAUVPSAXKVBVCY
+      HUVPYHUVORYHBUVNABVDUPZXKABIVEZUQYHCUVLACVDUPZXKACJVEZUQAUVLVDUPZXKAUVLVF
+      RVHVGZSTZVDAUVLUWEQZUVLUTURTRUHQZUWFUWGUEAVIVJVKAVFUWDVFVDUPAVLVJARRVDUPA
+      VMVJVNVOVPZUQVOVQRVRUPZYHVSVJVTWAWBWCZVKYHUVAUUCQZUVHUUHQZYHBCYHBUUNVEYHC
+      UUPVEWDZVKWGYHFUVHUUHYHUVBUVIUWJWEYHUWKUWLUWMWEWGWHWFAYGUEZYEDBUHZUWOXNUC
+      TZUWOXNUDTZSTZSTZQZFXNUWOXMUCTZUWOXMUDTZSTZSTZQZUEDUWOUWORCUHZSTZUCTZUWOU
+      XGUDTZSTZSTZQZFUXGUWOUXFUCTZUWOUXFUDTZSTZSTZQZUEGHUWOUXFUFUFXLUWOQZXSUWTY
+      DUXEUXRXRUWSDUXRXLUWOXQUWRSUXRUIUXRXOUWPXPUWQSXLUWOXNUCUJXLUWOXNUDUJUMUMU
+      KUXRYCUXDFUXRYBUXCXNSUXRXTUXAYAUXBSXLUWOXMUCUJXLUWOXMUDUJUMULUKUNXMUXFQZU
+      WTUXLUXEUXQUXSUWSUXKDUXSUWRUXJUWOSUXSUWPUXHUWQUXISUXSXNUXGUWOUCXMUXFRSUOZ
+      ULUXSXNUXGUWOUDUXTULUMULUKUXSUXDUXPFUXSXNUXGUXCUXOSUXTUXSUXAUXMUXBUXNSXMU
+      XFUWOUCUOXMUXFUWOUDUOUMUMUKUNUWNBAUUMYGIUQWIZUWNCAUUOYGJUQWIZUWNUXLUXQUWN
+      DUWORURTUSUWOUXFUTURTSTSTUDTZUXKUWNDUYCQZFRUWOUTURTUXFSTSTRUXFRURTSTUDTZQ
+      ZUWNUWOUXFDFUYAUYBAUVJYGKUQAUVKYGLUQUWNUVMUVPUHZUVOUHZRURTZUWOUXFUVLSTUCT
+      ZRURTUWNUVMUVQYFUVPSTUYGAUVRYGPUQUWNEYFUVPSAYGVBVCUWNUVPUWNUVORUWNBUVNAUV
+      SYGUVTUQZUWNCUVLAUWAYGUWBUQZAUWCYGUWHUQVOVQZUWIUWNVSVJVTWJWBUWNUVOVDUPRWK
+      UPZUTRWLWMWSZUYIUYGQUYMUYNUWNWNVJUYOUWNWOVJUVORWPWQUWNUYHUYJRURUWNBCUYKUY
+      LWTVCWRWCZVKUWNUYCUXKQZUYEUXPQZUWNUWOUXFUWNUWOUYAVEUWNUXFUYBVEWDZVKWGUWNF
+      UYEUXPUWNUYDUYFUYPWEUWNUYQUYRUYSWEWGWHWFAUVAUVHDEFAUUQUUTABRIUWIAVSVJZXAA
+      USUUSUSUFUPAUSXBXCVJABUURIACUTJUTVRUPAXDVJZXAXEXEXFAUVEUVGARUVDRUFUPAXGVJ
+      ZAUVCCABUTIVUAXAJXEXEARUVFVUBACRJUYTXAXEXFKLNMOAUVMUVQEUVAUVHUVLSTUCTZSTP
+      AUVPVUCESABCUVTUWBXHULWGXJXI $.
+  $}
+
+  ${
+    $d a b c d $.  $d a b c d X $.  $d a b c d U $.  $d a b c d V $.
+    $d a b c d F $.  $d a b c d ph $.  $d u v a b c d $.
+    ezparamupunit.u $e |- ( ph -> U e. ZZ ) $.
+    ezparamupunit.v $e |- ( ph -> V e. ZZ ) $.
+    ezparamupunit.x $e |- ( ph -> X e. ( Z[] ` ( bRoU ` 3 ) ) ) $.
+    ezparamupunit.f $e |- ( ph -> F e. ( Z[] ` ( bRoU ` 3 ) ) ) $.
+    ezparamupunit.n $e |- ( ph -> ( ( abs ` F ) ^ 2 ) = 1 ) $.
+    ezparamupunit.o $e |- ( ph -> -. 2 || ( U + V ) ) $.
+    ezparamupunit.e $e |- ( ph
+                              -> ( U + ( V x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) )
+                                 = ( F x. ( X ^ 3 ) ) ) $.
+    $( A cube up to a norm-one multiplier has the integer coordinate
+       factorizations needed for infinite descent when the input coordinate sum
+       is odd.  Proof prepared with AI assistance from OpenAI Codex.
+       (Contributed by Beckett Kaplinski, 22-Nov-2026.) $)
+    ezparamupunit $p |- ( ph -> E. a e. ZZ E. b e. ZZ
+                    ( U = ( a x. ( ( a + ( 3 x. b ) ) x. ( a - ( 3 x. b ) ) ) )
+                   /\ V = ( ( 3 x. b ) x. ( ( a + b ) x. ( a - b ) ) ) ) ) $=
+      ( cmul co caddc cz wcel ad2antrr vc vd cv c1 cbru cfv cexp wceq wrex cmin
+      c2 c3 wa caz ezcubebasis syl simplrl simplrr cabs cdvds wbr eqcomd oveq2d
+      wn simpr eqtrd ezparambasisunit ex rexlimdvva mpd ) AUAUCZUBUCZUDUKULUEUF
+      ZOPQPZOPQPULUGPZEULUGPZUHZUBRUIUARUIZBFUCZVSULGUCZOPZQPVSWAUJPOPOPUHDWAVS
+      VTQPVSVTUJPOPOPUHUMGRUIFRUIZAEVMUNUFZSVRJEUAUBUOUPAVQWBUAUBRRAVKRSZVLRSZU
+      MZUMZVQWBWGVQUMZVKVLBCDFGAWDWEVQUQAWDWEVQURABRSWFVQHTADRSWFVQITACWCSWFVQK
+      TACUSUFUKUGPUDUHWFVQLTAUKBDQPUTVAVDWFVQMTWHBDVNOPQPZCVPOPZCVOOPAWIWJUHWFV
+      QNTWHVPVOCOWHVOVPWGVQVEVBVCVFVGVHVIVJ $.
+  $}
+
+
+$(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
   Fermat's Last Theorem
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
@@ -862472,922 +863388,6 @@ $)
   ezidomOLD $p |- ( CCfld |`s ( Z[]l ` ( bRoU ` 3 ) ) ) e. IDomn $=
     ( ccnfld c3 cbru cfv claz cress co eqid ezsubrgOLD subrgccidom ) ABCDEDZFGZ
     KLHIJ $.
-
-
-$(
--.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
-  Eisenstein integers: norm, division and approximation
--.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
-$)
-
-  $( The norm of the ring of Eisenstein integers.  (Contributed by AV,
-     22-Nov-2026.)  (Proof shortened by AV, 7-Dec-2026.) $)
-  eznorm $p |- ( ( A e. ZZ /\ B e. ZZ )
-                 -> ( ( abs ` ( A + ( B x. ( bRoU ` 3 ) ) ) ) ^ 2 )
-                    = ( ( ( A ^ 2 ) - ( A x. B ) ) + ( B ^ 2 ) ) ) $=
-    ( cz wcel wa cr zre adantr adantl eznormre ) ACDZBCDZEABKAFDLAGHLBFDKBGIJ
-    $.
-
-  ${
-    $d A a b x $.
-    $( The squared absolute value of an Eisenstein integer, i.e., its norm, is
-       a nonnegative integer.  Proof prepared with AI assistance from OpenAI
-       Codex.  (Contributed by Beckett Kaplinski, 22-Nov-2026.) $)
-    eznormcl $p |- ( A e. ( Z[] ` ( bRoU ` 3 ) )
-                     -> ( ( abs ` A ) ^ 2 ) e. NN0 ) $=
-      ( va vb c3 cfv wcel cabs c2 cexp co cz cv cmul caddc wceq wrex wa zexpcld
-      cn0 cc cbru caz cc0 cle ezlbru3b biimpi cmin simpr fveq2d oveq1d ad2antlr
-      wbr eznorm eqtrd simplrl 2nn0 a1i simplrr zmulcld zsubcld zaddcld eqeltrd
-      ex rexlimdvva mpd cn wi 3nn brucn azcn mp2b abscld sqge0d elnn0z sylanbrc
-      ) ADUAEZUBEFZAGEZHIJZKFZUCVSUDULVSSFVQABLZCLZVPMJNJZOZCKPBKPZVTVQWEABCUEU
-      FVQWDVTBCKKVQWAKFZWBKFZQZQZWDVTWIWDQZVSWAHIJZWAWBMJZUGJZWBHIJZNJZKWJVSWCG
-      EZHIJZWOWJVRWPHIWJAWCGWIWDUHUIUJWHWQWOOVQWDWAWBUMUKUNWJWMWNWJWKWLWJWAHVQW
-      FWGWDUOZHSFWJUPUQZRWJWAWBWRVQWFWGWDURZUSUTWJWBHWTWSRVAVBVCVDVEVQVRVQADVFF
-      VPTFVQATFVGVHDVIAVPVJVKVLVMVSVNVO $.
-  $}
-
-  ${
-    eznormlt1.a $e |- ( ph -> A e. RR ) $.
-    eznormlt1.b $e |- ( ph -> B e. RR ) $.
-    eznormlt1.1 $e |- ( ph -> ( abs ` A ) <_ ( 1 / 2 ) ) $.
-    eznormlt1.2 $e |- ( ph -> ( abs ` B ) <_ ( 1 / 2 ) ) $.
-    $( The Eisenstein norm is less than or equal to three quarters when both
-       real coordinates have absolute value at most one half.  Proof prepared
-       with AI assistance from OpenAI Codex.  (Contributed by Beckett
-       Kaplinski, 22-Nov-2026.)  Extracted from proof for ~ eznormlt1 and proof
-       revised.  (Revised by AV, 10-Dec-2026.) $)
-    eznormle3qu $p |- ( ph
-           -> ( ( abs ` ( A + ( B x. ( bRoU ` 3 ) ) ) ) ^ 2 ) <_ ( 3 / 4 ) ) $=
-      ( cfv cmul co caddc cabs c2 cexp c1 c4 cdiv cle recnd wcel cbru cmin cneg
-      c3 eznormre resqcld remulcld negsubd oveq1d renegcld readdcld cr 4re 4ne0
-      rereccli readdcli a1i wceq absresq abscld sqvald eqtr3d absge0d lemul12ad
-      syl halfre cc cc0 wne wa ax-1cn divmuldiv mp4an 1t1e1 2t2e4 oveq12i eqtri
-      2cnne0 breqtrdi eqbrtrd leabsd absnegd absmuld eqtrd lemul1ad wbr halfge0
-      lemul2ad letrd le2addd eqbrtrrd 4cn divdiri 1p1e2 oveq1i eqtr3i 2cn 2p1e3
-      ) ABCUDUAHIJKJLHMNJZOPQJZWTKJZWTKJZUDPQJZRAWSBMNJZBCIJZUBJZCMNJZKJZXBRABC
-      DEUEAXDXEUCZKJZXGKJXHXBRAXJXFXGKAXDXEAXDABDUFZSAXEABCDEUGZSZUHUIAXJXGXAWT
-      AXDXIXKAXEXLUJZUKACEUFXAULTAWTWTPUMUNUOZXOUPUQWTULTAXOUQZAXDXIWTWTXKXNXPX
-      PAXDBLHZXQIJZWTRAXQMNJZXDXRABULTXSXDURDBUSVEAXQAXQABABDSZUTZSVAVBAXROMQJZ
-      YBIJZWTRAXQYBXQYBYAYBULTAVFUQZYAYDABXTVCZYEFFVDYCOOIJZMMIJZQJZWTOVGTZYIMV
-      GTMVHVIVJZYJYCYHURVKVKVRVROOMMVLVMYFOYGPQVNVOVPVQZVSVTAXIXILHZWTXNAXIAXIX
-      NSUTXPAXIXNWAAYLXQCLHZIJZWTRAYLXELHYNAXEXMWBABCXTACESZWCWDAYNYCWTRAYNYBYM
-      IJYCAXQYMYAACYOUTZUGAYBYMYDYPUGAYBYBYDYDUGAXQYBYMYAYDYPACYOVCZFWEAYMYBYBY
-      PYDYDVHYBRWFAWGUQGWHWIYKVSVTWIWJAXGYMYMIJZWTRAYMMNJZXGYRACULTYSXGURECUSVE
-      AYMAYMYPSVAVBAYRYCWTRAYMYBYMYBYPYDYPYDYQYQGGVDYKVSVTWJWKVTXBMPQJZWTKJZXCX
-      AYTWTKOOKJZPQJXAYTOOPVKVKWLUNWMUUBMPQWNWOWPWOMOKJZPQJUUAXCMOPWQVKWLUNWMUU
-      CUDPQWRWOWPVQVS $.
-
-    $( The Eisenstein norm is less than one when both real coordinates have
-       absolute value at most one half.  Proof prepared with AI assistance from
-       OpenAI Codex.  (Contributed by Beckett Kaplinski, 22-Nov-2026.)  Proof
-       shortened using extracted ~ eznormle3qu and ~ 3qult1 .  (Proof shortened
-       by AV, 10-Dec-2026.) $)
-    eznormlt1 $p |- ( ph
-                    -> ( ( abs ` ( A + ( B x. ( bRoU ` 3 ) ) ) ) ^ 2 ) < 1 ) $=
-      ( c3 cbru cfv cmul co caddc cabs c2 c4 c1 recnd wcel a1i cexp cdiv cn 3nn
-      brucn mp1i mulcld addcld abscld resqcld 3re 4re 4ne0 redivcli eznormle3qu
-      cc cr 1red clt wbr 3qult1 lelttrd ) ABCHIJZKLZMLZNJZOUALHPUBLZQAVFAVEABVD
-      ABDRACVCACERHUCSVCUPSAUDHUEUFUGUHUIUJVGUQSAHPUKULUMUNTAURABCDEFGUOVGQUSUT
-      AVATVB $.
-  $}
-
-  ${
-    ezapproxcn.s $e |- S = ( sqrt ` 3 ) $.
-    ezapproxcn.i $e |- I = ( Im ` X ) $.
-    $( Lemma 1 for ~ ezapproxcn .  Proof prepared with AI assistance from
-       OpenAI Codex.  (Contributed by Beckett Kaplinski, 22-Nov-2026.)
-       Extracted from proof for ~ eznormapprox and proof revised.  (Revised by
-       AV, 10-Dec-2026.) $)
-    ezapproxcnlem1 $p |- ( X e. CC -> ( I / S ) e. RR ) $=
-      ( cc wcel cdiv co cim cfv c3 csqrt cr oveq12i imcl 3re 3pos sqrtpclii a1i
-      cc0 wne sqrtgt0ii gt0ne0ii redivcld eqeltrid ) CFGZBAHICJKZLMKZHINBUHAUIH
-      EDOUGUHUICPUINGUGLQRSZTUIUAUBUGUIUJLQRUCUDTUEUF $.
-
-    ezapproxcn.r $e |- R = ( Re ` X ) $.
-    ezapproxcn.a $e |- A = ( |_ ` ( ( R + ( I / S ) ) + ( 1 / 2 ) ) ) $.
-    ezapproxcn.b $e |- B = ( |_ ` ( ( 2 x. ( I / S ) ) + ( 1 / 2 ) ) ) $.
-    $( Lemma 2 for ~ ezapproxcn .  Proof prepared with AI assistance from
-       OpenAI Codex.  (Contributed by Beckett Kaplinski, 22-Nov-2026.)
-       Extracted from proof for ~ eznormapprox and proof revised.  (Revised by
-       AV, 10-Dec-2026.) $)
-    ezapproxcnlem2 $p |- ( X e. CC -> ( A e. ZZ /\ B e. ZZ ) ) $=
-      ( wcel cz co caddc c2 cfv cr eqeltrid readdcld cc cdiv cfl ezapproxcnlem1
-      c1 cre recl halfre a1i flcld cmul 2re remulcld jca ) FUALZAMLBMLUOACEDUBN
-      ZONZUEPUBNZONZUCQMJUOUSUOUQURUOCUPUOCFUFQRIFUGSDEFGHUDZTURRLUOUHUIZTUJSUO
-      BPUPUKNZURONZUCQMKUOVCUOVBURUOPUPPRLUOULUIUTUMVATUJSUN $.
-
-    $( Lemma 3 for ~ ezapproxcn .  Proof prepared with AI assistance from
-       OpenAI Codex.  (Contributed by Beckett Kaplinski, 22-Nov-2026.)
-       Extracted from proof for ~ eznormapprox and proof revised.  (Revised by
-       AV, 10-Dec-2026.) $)
-    ezapproxcnlem3 $p |- ( X e. CC -> ( abs ` ( A - ( R + ( I / S ) ) ) )
-                                      <_ ( 1 / 2 ) ) $=
-      ( wcel cdiv co caddc cr cmin cabs cfv cle cc c1 c2 wbr cre ezapproxcnlem1
-      recl eqeltrid readdcld cfl oveq1i fveq2i rddif eqbrtrid syl ) FUALZCEDMNZ
-      ONZPLZAURQNZRSZUBUCMNZTUDUPCUQUPCFUESPIFUGUHDEFGHUFUIUSVAURVBONUJSZURQNZR
-      SVBTUTVDRAVCURQJUKULURUMUNUO $.
-
-    $( Lemma 4 for ~ ezapproxcn .  Proof prepared with AI assistance from
-       OpenAI Codex.  (Contributed by Beckett Kaplinski, 22-Nov-2026.)
-       Extracted from proof for ~ eznormapprox and proof revised.  (Revised by
-       AV, 11-Dec-2026.) $)
-    ezapproxcnlem4 $p |- ( X e. CC -> ( abs ` ( B - ( 2 x. ( I / S ) ) ) )
-                                      <_ ( 1 / 2 ) ) $=
-      ( wcel c2 cdiv co cr cmin cabs cfv cle cc cmul wbr 2re a1i ezapproxcnlem1
-      c1 remulcld caddc cfl oveq1i fveq2i rddif eqbrtrid syl ) FUALZMEDNOZUBOZP
-      LZBURQOZRSZUGMNOZTUCUPMUQMPLUPUDUEDEFGHUFUHUSVAURVBUIOUJSZURQOZRSVBTUTVDR
-      BVCURQKUKULURUMUNUO $.
-
-    ezapproxcn.e $e |- E = ( A + ( B x. ( bRoU ` 3 ) ) ) $.
-    $( Lemma 5 for ~ ezapproxcn .  Proof prepared with AI assistance from
-       OpenAI Codex.  (Contributed by Beckett Kaplinski, 22-Nov-2026.)
-       Extracted from proof for ~ eznormapprox and proof revised.  (Revised by
-       AV, 11-Dec-2026.) $)
-    ezapproxcnlem5 $p |- ( X e. CC -> ( E - X ) = ( ( A - ( R + ( I / S ) ) )
-                        + ( ( B - ( 2 x. ( I / S ) ) ) x. ( bRoU ` 3 ) ) ) ) $=
-      ( cc wcel co caddc c2 cmul ci cmin cdiv cbru cfv cneg recl ezapproxcnlem1
-      c3 cre cim recnd negcld ax-icn a1i cr imcl eqeltrid mulcld addcld addassd
-      cc0 addcomd add32d oveq2i eqtrdi oveq1d negidd 3eqtrd addlidd oveq2d wceq
-      eqtrd oveq1i c1 csqrt 2cnd cn 3nn mp1i mul32d mulcomd eqid bru3val neg1cn
-      brucn 3cn sqrtcl 2ne0 divcan2d adddid 1cnd mulneg2d mulridd negeqd mul12d
-      wne 3re 3pos sqrtpclii sqrtgt0ii gt0ne0ii divcan1d eqtrid replim 3eqtr4rd
-      oveq12d cz ezapproxcnlem2 zcn adantr syl simpl2im addsub4d subdird eqcomd
-      wa ) GNOZEGUAPECFDUBPZQPZRXRSPZUHUCUDZSPZQPZUAPZAXSUAPZBYASPZYBUAPZQPZYEB
-      XTUAPYASPZQPXQGYCEUAXQGUIUDZXRQPZXRUEZTFSPZQPZQPZYJTGUJUDZSPZQPZYCGXQYOYJ
-      XRYNQPZQPYRXQYJXRYNXQYJGUFZUKXQXRDFGHIUGUKZXQYLYMXQXRUUAULZXQTFTNOXQUMUNZ
-      XQFXQFYPUOIGUPZUQUKZURZUSZUTXQYSYQYJQXQYSYNXRQPZVAYQQPZYQXQXRYNUUAUUGVBXQ
-      UUHYLXRQPZYQQPZXRYLQPZYQQPUUIXQUUHUUJYMQPUUKXQYLYMXRUUBUUFUUAVCYMYQUUJQFY
-      PTSIVDVDVEXQUUJUULYQQXQYLXRUUBUUAVBVFXQUULVAYQQXQXRUUAVGVFVHXQYQXQTYPUUCX
-      QYPUUDUKURVIVHVJVLXQXSYKYBYNQXSYKVKXQCYJXRQJVMUNXQYBXRRYASPZSPZXRVNUEZTUH
-      VOUDZSPZQPZSPZYNXQYBUUMXRSPUUNXQRXRYAXQVPZUUAUHVQOYANOXQVRUHWEVSZVTXQUUMX
-      RXQRYAUUTUVAURUUAWAVLXQUUMUURXRSXQUUMRUURRUBPZSPUURXQYAUVBRSYAUVBVKXQYAYA
-      WBWCUNVJXQUURRXQUUOUUQUUONOXQWDUNZXQTUUPUUCUHNOUUPNOXQWFUHWGVSZURZUSUUTRV
-      AWPXQWHUNWIVLVJXQUUSXRUUOSPZXRUUQSPZQPYNXQXRUUOUUQUUAUVCUVEWJXQUVFYLUVGYM
-      QXQUVFXRVNSPZUEYLXQXRVNUUAXQWKWLXQUVHXRXQXRUUAWMWNVLXQUVGTXRUUPSPZSPYMXQX
-      RTUUPUUAUUCUVDWOXQUVIFTSXQUVIFUUPUBPZUUPSPFXRUVJUUPSDUUPFUBHVDVMXQFUUPUUE
-      UVDUUPVAWPXQUUPUHWQWRWSUHWQWRWTXAUNXBXCVJVLXFVLVHXFGXDXEVJXQYDAYFQPZYCUAP
-      YHEUVKYCUAMVMXQAYFXSYBXQAXGOZBXGOZXPANOZABCDFGHIJKLXHZUVLUVNUVMAXIXJXKXQB
-      YAXQUVLUVMBNOUVOBXIXLZUVAURXQCXRXQCXQCYJUOJYTUQUKUUAUSXQXTYAXQRXRUUTUUAUR
-      ZUVAURXMXCXQYGYIYEQXQYIYGXQBXTYAUVPUVQUVAXNXOVJVH $.
-
-    $( Construction of an Eisenstein integer which is within squared distance
-       less than one of a given complex number.  Proof prepared with AI
-       assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
-       22-Nov-2026.)  Extracted from proof for ~ eznormapprox and proof
-       revised.  (Revised by AV, 11-Dec-2026.) $)
-    ezapproxcn $p |- ( X e. CC -> ( ( abs ` ( E - X ) ) ^ 2 ) < 1 ) $=
-      ( wcel cmin co cabs cfv c2 cr cc cexp cdiv caddc cmul cbru ezapproxcnlem5
-      c3 c1 clt fveq2d oveq1d cz wa ezapproxcnlem2 zre adantr syl eleq1i sylibr
-      cre recl ezapproxcnlem1 readdcld resubcld 2re a1i remulcld ezapproxcnlem3
-      adantl ezapproxcnlem4 eznormlt1 eqbrtrd ) GUANZEGOPZQRZSUBPACFDUCPZUDPZOP
-      ZBSVQUEPZOPZUHUFRUEPUDPZQRZSUBPUIUJVNVPWCSUBVNVOWBQABCDEFGHIJKLMUGUKULVNV
-      SWAVNAVRVNAUMNZBUMNZUNZATNZABCDFGHIJKLUOZWDWGWEAUPUQURVNCVQVNGVARZTNCTNGV
-      BCWITJUSUTDFGHIVCZVDVEVNBVTVNWFBTNZWHWEWKWDBUPVJURVNSVQSTNVNVFVGWJVHVEABC
-      DFGHIJKLVIABCDFGHIJKLVKVLVM $.
-
-    $( The constructed number is an Eisenstein integer.  Proof prepared with AI
-       assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
-       22-Nov-2026.)  Extracted from proof for ~ eznormapprox and proof
-       revised.  (Revised by AV, 11-Dec-2026.) $)
-    ezapproxcnez $p |- ( X e. CC -> E e. ( Z[] ` ( bRoU ` 3 ) ) ) $=
-      ( cc wcel c3 cfv cz wa ccnfld cbru caz cn 3nn brucn ezapproxcnlem2 ancomd
-      ax-mp csubrg cmul azsubrg adantr zelaz adantrl cnfldmul adantrr subrgmcld
-      co adcnelaz w3a caddc cnfldadd subrgacl eqeltrid syl3anc sylancr ) GNOZPU
-      AQZNOZBROZAROZSZEVHUBQZOZPUCOVIUDPUEUHVGVKVJABCDFGHIJKLUFUGVIVLSZVMTUIQOZ
-      AVMOZBVHUJURZVMOZVNVIVPVLVHUKULZVIVKVQVJAVHUMUNVOVMTUJBVHUOVTVIVJBVMOVKBV
-      HUMUPVIVHVMOVLVHUSULUQVPVQVSUTEAVRVAURVMMVMVATAVRVBVCVDVEVF $.
-  $}
-
-  ${
-    $d A q $.
-    $( Every complex number is within squared distance less than one of an
-       Eisenstein integer.  Proof prepared with AI assistance from OpenAI
-       Codex.  (Contributed by Beckett Kaplinski, 22-Nov-2026.)  Proof
-       shortened by extraction of ~ ezapproxcn and ~ ezapproxcnez .  (Proof
-       shortened by AV, 11-Dec-2026.) $)
-    eznormapprox $p |- ( A e. CC -> E. q e. ( Z[] ` ( bRoU ` 3 ) )
-                                    ( ( abs ` ( q - A ) ) ^ 2 ) < 1 ) $=
-      ( cc wcel cv cmin co cabs cfv c2 cexp c1 clt wbr cdiv caddc cfl cmul eqid
-      c3 cre cim csqrt cbru caz wceq fvoveq1 oveq1d breq1d ezapproxcn rspcedvdw
-      ezapproxcnez ) ACDBEZAFGHIZJKGZLMNAUAIZAUBIZTUCIZOGZPGLJOGZPGQIZJUSRGUTPG
-      QIZTUDIZRGPGZAFGHIZJKGZLMNBVDVCUEIUMVDUFZUOVFLMVGUNVEJKUMVDAHFUGUHUIVAVBU
-      PURVDUQAURSZUQSZUPSZVASZVBSZVDSZULVAVBUPURVDUQAVHVIVJVKVLVMUJUK $.
-  $}
-
-  ${
-    $d k q $.  $d ph k q $.  $d A k q $.  $d B k q $.  $d Z k q $.
-    ezdivalg.z $e |- Z = ( Z[] ` ( bRoU ` 3 ) ) $.
-    ezdivalg.a $e |- ( ph -> A e. Z ) $.
-    ezdivalg.b $e |- ( ph -> B e. Z ) $.
-    ezdivalg.n $e |- ( ph -> B =/= 0 ) $.
-    $( Division with a strictly smaller remainder norm in the Eisenstein
-       integers.  Proof prepared with AI assistance from OpenAI Codex.
-       (Contributed by Beckett Kaplinski, 22-Nov-2026.)  Proof restructured and
-       shortened.  (Proof shortened by AV, 9-Dec-2026.) $)
-    ezdivalg $p |- ( ph -> E. q e. Z ( ( A - ( B x. q ) ) e. Z
-                                       /\ ( ( abs ` ( A - ( B x. q ) ) ) ^ 2 )
-                                          < ( ( abs ` B ) ^ 2 ) ) ) $=
-      ( co cmin cabs cfv c2 cexp cmul wcel wa adantr cc vk cv cdiv clt wbr wrex
-      c1 wceq oveq2 oveq2d eleq1d fveq2d oveq1d breq1d anbi12d simpr c3 cbru cn
-      3nn brucn mp1i ezbrusqcl eleqtrri ccnfld cnfldmul csubrg azsubrg eqeltrid
-      caz jctir ad2antrr simprl subrgmcld syl12anc cnfldsub csubg subrgsubg syl
-      simprr subgsubcld ezsscn eqsstri sselid divcld sseli adantl subcld subdid
-      absmuld cc0 divcan2d eqtrd abssubd 3eqtr3d abscld recnd sqmuld cr resqcld
-      wne 1red crp absne0d sqgt0d elrpd eqbrtrd sqcld mulridd breqtrd rspcedvdw
-      ltmul2dd jca eznormapprox rexeqi sylibr rexlimddv2 ) AUAUBZBCUCJZKJZLMZNO
-      JZUGUDUEZBCEUBZPJZKJZDQZYFLMZNOJZCLMZNOJZUDUEZRZEDUFUADAXRDQZRZYCRZYMBCXR
-      PJZKJZDQZYRLMZNOJZYKUDUEZREXRDYDXRUHZYGYSYLUUBUUCYFYRDUUCYEYQBKYDXRCPUIUJ
-      ZUKUUCYIUUAYKUDUUCYHYTNOUUCYFYRLUUDULUMUNUOYOYNYCAYNUPZSYPYSUUBYOYSYCYOUQ
-      URMZTQZBDQZYQDQZYSUQUSQUUGYOUTUQVAVBZAUUHYNGSYOUUGUUFNOJZDQZRZCDQZYNUUIYO
-      UUGUULUUJUUKUUFVJMZDVCFVDVKAUUNYNHSUUEUUMUUNYNRZRDVEPCXRVFUUGDVEVGMZQZUUL
-      UUPUUGDUUOUUQFUUFVHVIZVLUUMUUNYNVMUUMUUNYNVTVNVOUUGUUHUUIRZRZDVEKBYQVPUVA
-      UURDVEVQMQUUGUURUUTUUSSDVEVRVSUUGUUHUUIVMUUGUUHUUIVTWAVOSYPUUAYKUGPJZYKUD
-      YPUUAYKYBPJZUVBUDYOUUAUVCUHYCYOUUAYJYAPJZNOJUVCYOYTUVDNOYOCXSXRKJZPJZLMYJ
-      UVELMZPJYTUVDYOCUVEACTQYNADTCDUUOTFWBWCZHWDZSZYOXSXRAXSTQZYNABCADTBUVHGWD
-      ZUVIIWEZSZYNXRTQADTXRUVHWFWGZWHWJYOUVFYRLYOUVFCXSPJZYQKJYRYOCXSXRUVJUVNUV
-      OWIYOUVPBYQKYOBCABTQYNUVLSUVJACWKXAYNISWLUMWMULYOUVGYAYJPYOXSXRUVNUVOWNUJ
-      WOUMYOYJYAAYJTQYNAYJACUVIWPZWQZSYOYAYOXTYOXRXSUVOUVNWHWPZWQWRWMSYPYBUGYKY
-      OYBWSQYCYOYAUVSWTSYPXBAYKXCQYNYCAYKAYJUVQWTAYJUVQACUVIIXDXEXFVLYOYCUPXLXG
-      AUVBYKUHYNYCAYKAYJUVRXHXIVLXJXMXKAUVKYCUADUFZUVMUVKYCUAUUOUFUVTXSUAXNYCUA
-      DUUOFXOXPVSXQ $.
-
-    $d A r $.  $d B r $.  $d Z r $.  $d ph q r $.
-    $( Division algorithm for Eisenstein integers:  For two Eisenstein integers
-       ` A ` and ` B ` with ` B =/= 0 ` there are Eisenstein integers ` q ` and
-       ` r ` so that ` A = q x. B + r ` and ` || r || < || B || ` ( where
-       ` || X || ` is the norm for the Eisenstein integers). ` q ` can be
-       selected so that ` || q - A / B || < 1 ` ( such a ` q ` exists because
-       of ~ eznormapprox , and such a ` q ` can be constructed, see ` E ` in
-       ~ ezapproxcn and ~ ezapproxcnez ), then ` r = A - B x. q ` being an
-       Eisenstein integer with ` || r || < || B || ` by ~ ezdivalg .
-       (Contributed by AV, 9-Dec-2026.) $)
-    ezdivalgo $p |- ( ph -> E. q e. Z E. r e. Z
-                          ( A = ( ( q x. B ) + r )
-                            /\ ( ( abs ` r ) ^ 2 ) < ( ( abs ` B ) ^ 2 ) ) ) $=
-      ( co wcel cabs cfv c2 cexp clt wa caddc cc cmul cmin wbr wceq wrex eqeq2d
-      cv oveq2 fveq2 oveq1d breq1d anbi12d simprl c3 cbru ezsscn eqsstri sselid
-      caz adantr sseli adantl mulcld mulcomd oveq2d lsubrotld anim12i rspcedvdw
-      eqcomd simpr ezdivalg reximddv3 ) ABCFUGZUAKZUBKZDLZVOMNZOPKZCMNOPKZQUCZR
-      ZBVMCUAKZEUGZSKZUDZWCMNZOPKZVSQUCZRZEDUEFDAVMDLZRZWARWIBWBVOSKZUDZVTREVOD
-      WCVOUDZWEWMWHVTWNWDWLBWCVOWBSUHUFWNWGVRVSQWNWFVQOPWCVOMUIUJUKULWKVPVTUMWK
-      WMWAVTWKWLBWKBWBVOABTLWJADTBDUNUONUSNTGUPUQZHURUTWKVMCWJVMTLADTVMWOVAVBZA
-      CTLWJADTCWOIURUTZVCWKWBVNBUBWKVMCWPWQVDVEVFVIVPVTVJVGVHABCDFGHIJVKVL $.
-  $}
-
-  ${
-    eztrnorm.u $e |- ( ph -> U e. ZZ ) $.
-    eztrnorm.v $e |- ( ph -> V e. ZZ ) $.
-    $( The two Eisenstein factors of the quadratic form, with their sum and
-       product.  Proof prepared with AI assistance from OpenAI Codex.
-       (Contributed by Beckett Kaplinski, 22-Nov-2026.) $)
-    eztrnorm $p |- ( ph -> ( ( ( U + ( V x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) )
-                               e. ( Z[] ` ( bRoU ` 3 ) )
-                            /\ ( U - ( V x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) )
-                               e. ( Z[] ` ( bRoU ` 3 ) ) )
-           /\ ( ( U + ( V x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) )
-                + ( U - ( V x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) ) ) = ( 2 x. U )
-           /\ ( ( U + ( V x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) )
-                x. ( U - ( V x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) ) )
-              = ( ( U ^ 2 ) + ( 3 x. ( V ^ 2 ) ) ) ) ) $=
-      ( c1 c2 c3 cfv cmul co caddc wcel cmin wa cexp cc a1i syl2anc ccnfld cbru
-      caz wceq cn 3nn brucn ax-mp cz zelaz ezbrusqcl 1zzd csubrg azsubrg adantr
-      jctir 2z simprl syldan cnfldmul simprr adcnelaz cnfldadd subrgacl syl3anc
-      subrgmcld jca ad2antrr cnfldsub csubg subrgsubg subgsubcld zcnd azcn sylc
-      mulcld add32d oveq1d addcld addsubassd pncand 2timesd eqtr4d 3eqtr3d cneg
-      syl sqmuld ci cc0 cdiv eqid bru3val oveq2d neg1cn ax-icn 3cn sqrtcld 2cnd
-      csqrt wne 2ne0 divcan2d eqtrd 1cnd addassd negidd addlidd sqsqrtd oveq12d
-      3eqtrd i2 mulm1d sqcld mulneg2d mulcomd negeqd subsq subnegd 3jca ) ABCFG
-      HUAIZJKZLKZJKZLKZXSUBIZMZBYBNKZYDMZOYCYFLKZGBJKZUCYCYFJKZBGPKZHCGPKZJKZLK
-      ZUCAYEYGAXSQMZBYDMZYBYDMZOZYEYOAHUDMYOUEHUFUGRZAYPYQAYOBUHMYPYSDBXSUISAYO
-      XSGPKYDMZOZCYDMZYAYDMZOZYQAYOYTYSUJUOAUUBUUCAYOCUHMUUBYSECXSUISAYOFUHMZGU
-      HMZOZUUCYSAUUEUUFAUKUPUOYOUUGOZYDTULIMZFYDMZXTYDMUUCYOUUIUUGXSUMZUNZYOUUG
-      UUEUUJYOUUEUUFUQFXSUIURUUHYDTJGXSUSUULYOUUGUUFGYDMYOUUEUUFUTGXSUIURYOXSYD
-      MUUGXSVAUNVEYDLTFXTVBVCVDSZVFUUAUUDOYDTJCYAUSYOUUIYTUUDUUKVGUUAUUBUUCUQUU
-      AUUBUUCUTVESVFZYOYROZUUIYPYQYEYOUUIYRUUKUNZYOYPYQUQZYOYPYQUTZYDLTBYBVBVCV
-      DSAYOYRYGYSUUNUUOYDTNBYBVHUUOUUIYDTVIIMUUPYDTVJWEUUQUURVKSVFAYCBLKZYBNKBB
-      LKZYBLKZYBNKZYHYIAUUSUVAYBNABYBBABDVLZACYAACEVLZAYOUUCYAQMYSUUMYAXSVMVNZV
-      OZUVCVPVQAYCBYBABYBUVCUVFVRUVCUVFVSAUVBUUTYIAUUTYBABBUVCUVCVRUVFVTABUVCWA
-      WBWCAYKYBGPKZNKZYKYMWDZNKYJYNAUVGUVIYKNAUVGYLYAGPKZJKYLHWDZJKZUVIACYAUVDU
-      VEWFAUVJUVKYLJAUVJWGHWRIZJKZGPKZFWDZHJKZUVKAYAUVNGPAYAFUVPLKZUVNLKZWHUVNL
-      KUVNAYAFUVPUVNLKZLKUVSAXTUVTFLAXTGUVTGWIKZJKUVTAXSUWAGJXSUWAUCAXSXSWJWKRW
-      LAUVTGAUVPUVNUVPQMAWMRZAWGUVMWGQMAWNRZAHHQMAWORZWPZVOZVRAWQGWHWSAWTRXAXBW
-      LAFUVPUVNAXCZUWBUWFXDWBAUVRWHUVNLAFUWGXEVQAUVNUWFXFXIVQAUVOWGGPKZUVMGPKZJ
-      KUVQAWGUVMUWCUWEWFAUWHUVPUWIHJUWHUVPUCAXJRAHUWDXGXHXBAHUWDXKXIWLAUVLYLHJK
-      ZWDUVIAYLHACUVDXLZUWDXMAUWJYMAYLHUWKUWDXNXOXBXIWLABQMYBQMUVHYJUCUVCUVFBYB
-      XPSAYKYMABUVCXLAHYLUWDUWKVOXQWCXR $.
-  $}
-
-  ${
-    ezring.s $e |- S = ( Z[] ` ( bRoU ` 3 ) ) $.
-    ezring.d $e |- D = ( CCfld |`s S ) $.
-    ${
-      $d A z $.  $d D z $.  $d S z $.
-      $( An Eisenstein integer is a unit exactly when its squared absolute
-         value is one.  Proof prepared with AI assistance from OpenAI Codex.
-         (Contributed by Beckett Kaplinski, 22-Nov-2026.) $)
-      eznormunit $p |- ( A e. ( Unit ` D )
-                         <-> ( A e. S /\ ( ( abs ` A ) ^ 2 ) = 1 ) ) $=
-        ( vz cfv wcel cabs c2 cexp co c1 wceq cc ax-mp eqid cdvds cmul syl cbru
-        cui wa wss cbs ccnfld csubrg c3 caz ezsubrg eqeltri cnfldsrngbas unitcl
-        subrgccsscc wbr cinvr cn0 eleqtrdi eznormcl nn0zd crg cidom subrgccidom
-        a1i idomringd unitinvcl mpancom dvdsmul1 syl2anc sselid absmuld mulcomd
-        cz oveq1d cvv cmulr fvexi cnfldsrngmul subrgcccrng1 unitlinv eqtrd abs1
-        fveq2d eqtrdi sq1 abscld recnd sqmuld 3eqtr3rd breqtrd dvds1 mpbid cdsr
-        wb jca cv ccj oveq1 eqeq1d simpl ezcjcl eleqtrrdi cjcld absvalsqd simpr
-        wrex 3eqtr2d rspcedvdw dvdsr2 mpbird ccrg idomcringd crngunit impbii )
-        ABUBGZHZACHZAIGZJKLZMNZUCZXPXQXTCBXOACOUDZCBUEGNCUFUGGZHYBCUHUAGZUIGZYC
-        DUJUKZCUNPZBCEULPZXOQZUMZXPXSMRUOZXTXPXSXSABUPGZGZIGZJKLZSLZMRXPXSVMHYO
-        VMHXSYPRUOXPXSXPAYEHZXSUQHZXPACYEYJDURAUSTZUTXPYOXPYMYEHYOUQHXPYMCYEXPY
-        MXOHZYMCHBVAHZXPYTXPBBVBHZXPBCEYFVCZVDVEZBXOYLAYIYLQZVFVGCBXOYMYHYIUMTZ
-        DURYMUSTUTXSYOVHVIXPAYMSLZIGZJKLZXRYNSLZJKLMYPXPUUHUUJJKXPAYMXPCOAYGYJV
-        JZXPCOYMYGUUFVJZVKVNXPUUIMJKLMXPUUHMJKXPUUHMIGMXPUUGMIXPUUGYMASLZMXPAYM
-        UUKUULVLUUAXPUUMMNUUDBSXOMYLAYIUUECVOHSBVPGNCYDUIDVQBCVOEVRPZBCEYFVSZVT
-        VGWAWCWBWDVNWEWDXPXRYNXPXRXPAUUKWFWGXPYNXPYMUULWFWGWHWIWJXPYRYKXTWNYSXS
-        WKTWLWOYAXPAMBWMGZUOZYAUUQFWPZASLZMNZFCXFZYAUUTAWQGZASLZMNFUVBCUURUVBNU
-        USUVCMUURUVBASWRWSYAUVBYECYAYQUVBYEHYAACYEXQXTWTZDURAYEYEQXATDXBYAUVCAU
-        VBSLXSMYAUVBAYAAYACOAYGUVDVJZXCUVEVLYAAUVEXDXQXTXEXGXHYAXQUUQUVAWNUVDFC
-        UUPBSAMYHUUPQZUUNXITXJYABXKHXPUUQWNYABUUBYAUUCVDXLUUPBXOMAYIUUOUVFXMTXJ
-        XN $.
-    $}
-
-    ${
-      $d ph a b $.  $d I a b $.  $d U a b $.  $d V a b $.
-      eztrnormideal.i $e |- ( ph -> I e. ( LIdeal ` D ) ) $.
-      eztrnormideal.u $e |- ( ph -> U e. ZZ ) $.
-      eztrnormideal.v $e |- ( ph -> V e. ZZ ) $.
-      eztrnormideal.g $e |- ( ph
-              -> ( ( 2 x. U ) gcd ( ( U ^ 2 ) + ( 3 x. ( V ^ 2 ) ) ) ) = 1 ) $.
-      eztrnormideal.p $e |- ( ph
-                    -> ( U + ( V x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) ) e. I ) $.
-      eztrnormideal.m $e |- ( ph
-                    -> ( U - ( V x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) ) e. I ) $.
-      $( An ideal containing the two Eisenstein factors is the whole ring when
-         their trace and product are coprime integers.  Proof prepared with AI
-         assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
-         22-Nov-2026.) $)
-      eztrnormideal $p |- ( ph -> I = S ) $=
-        ( wcel c2 cmul co caddc cz va vb c1 wceq cexp c3 cgcd cv 2z a1i zmulcld
-        wrex cn0 2nn0 zexpcld 3z zaddcld bezout syl2anc wa adantr eqtr3d simprl
-        simpr zcnd mulcomd simprr oveq12d crg clidl cfv cidom caz ccnfld csubrg
-        cbru ezsubrg eqeltri subrgccidom idomringd cc wss cbs subrgccsscc ax-mp
-        eqid cnfldsrngbas cvv cmulr fvexi cnfldsrngmul cn brucn zelaz eleqtrrdi
-        3nn cmin eztrnorm simp2d cplusg cnfldsrngadd syl22anc eqeltrrd lidlmcld
-        lidlacl simp3d simp1d simpld eqeltrd ex rexlimdvva subrgcccrng1 lidl1el
-        mpd wb mpbid ) AUCEOZECUDZAPDQRZDPUERZUFFPUERZQRZSRZUGRZXSUAUHZQRZYCUBU
-        HZQRZSRZUDZUBTULUATULZXQAXSTOZYCTOZYKAPDPTOAUIUJJUKZAXTYBADPJPUMOAUNUJZ
-        UOAUFYAUFTOAUPUJAFPKYOUOUKUQZUAUBXSYCURUSAYJXQUAUBTTAYETOZYGTOZUTZUTZYJ
-        XQYTYJUTZUCYIEUUAYDUCYIYTYDUCUDZYJAUUBYSLVAVAYTYJVDVBYTYIEOYJYTYEXSQRZY
-        GYCQRZSRZYIEYTUUCYFUUDYHSYTYEXSYTYEAYQYRVCZVEYTXSAYLYSYNVAVEVFYTYGYCYTY
-        GAYQYRVGZVEYTYCAYMYSYPVAVEVFVHYTBVIOZEBVJVKZOZUUCEOUUDEOUUEEOAUUHYSABBV
-        LOABCHCUFVPVKZVMVKZVNVOVKZGVQVRZVSUJVTZVAZAUUJYSIVAZYTCBQUUIEYEXSUUIWFZ
-        CWAWBZCBWCVKUDCUUMOUUSUUNCWDWEBCHWGWEZCWHOZQBWIVKUDCUUKVMGWJZBCWHHWKWEZ
-        UUPUUQYTYEUULCYTUUKWAOZYQYEUULOUVDYTUFWLOUVDWPUFWMWEUJZUUFYEUUKWNUSGWOA
-        XSEOYSADFUCPUUKQRSRQRZSRZDUVFWQRZSRZXSEAUVGUULOZUVHUULOZUTZUVIXSUDZUVGU
-        VHQRZYCUDZADFJKWRZWSAUUHUUJUVGEOUVHEOUVIEOUUOIMNSBUUIEUVGUVHUURUVASBWTV
-        KUDUVBBCWHHXAWEZXEXBXCVAXDYTCBQUUIEYGYCUURUUTUVCUUPUUQYTYGUULCYTUVDYRYG
-        UULOUVEUUGYGUUKWNUSGWOAYCEOYSAUVNYCEAUVLUVMUVOUVPXFACBQUUIEUVGUVHUURUUT
-        UVCUUOIAUVGUULCAUVJUVKAUVLUVMUVOUVPXGXHGWONXDXCVAXDSBUUIEUUCUUDUURUVQXE
-        XBXCVAXIXJXKXNAUUHUUJXQXRXOUUOICBUUIUCEUURUUTBCHUUNXLXMUSXP $.
-    $}
-  $}
-
-  $( The integral Eisenstein basis element for the quadratic form and its
-     square.  Proof prepared with AI assistance from OpenAI Codex.
-     (Contributed by Beckett Kaplinski, 22-Nov-2026.) $)
-  ezquadbasis $p |- ( ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) = ( _i x. ( sqrt ` 3 ) )
-                 /\ ( ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ^ 2 ) = -u 3 ) $=
-    ( c1 c2 c3 cbru cfv cmul co caddc ci wceq cexp cneg wtru cc0 oveq2d cc wcel
-    a1i eqtrd oveq1d csqrt wa cdiv eqid bru3val neg1cn ax-icn 3cn mulcld addcld
-    sqrtcld 2cnd 2ne0 divcan2d addassd negidd 3eqtr2d addlidd sqmuld i2 sqsqrtd
-    wne 1cnd oveq12d mulm1d jca mptru ) ABCDEZFGZHGZICUAEZFGZJZVJBKGZCLZJZUBMVM
-    VPMVJNVLHGZVLMVJAALZVLHGZHGAVRHGZVLHGVQMVIVSAHMVIBVSBUCGZFGVSMVHWABFVHWAJMV
-    HVHUDUEROMVSBMVRVLVRPQMUFRZMIVKIPQMUGRZMCCPQMUHRZUKZUIZUJMULBNVBMUMRUNSOMAV
-    RVLMVCZWBWFUOMVTNVLHMAWGUPTUQMVLWFURSZMVNVLBKGZVOMVJVLBKWHTMWIVRCFGZVOMWIIB
-    KGZVKBKGZFGWJMIVKWCWEUSMWKVRWLCFWKVRJMUTRMCWDVAVDSMCWDVESSVFVG $.
-
-  ${
-    ezcubeform.a $e |- ( ph -> A e. CC ) $.
-    ezcubeform.b $e |- ( ph -> B e. CC ) $.
-    $( Expand the cube of a complex linear combination of 1 and the square root
-       of -3, expressed using the basic cube root of unity.  Proof prepared
-       with AI assistance from OpenAI Codex.  (Contributed by Beckett
-       Kaplinski, 22-Nov-2026.) $)
-    ezcubeform $p |- ( ph
-                -> ( ( A + ( B x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) ) ^ 3 )
-                   = ( ( ( A ^ 3 ) - ( 9 x. ( A x. ( B ^ 2 ) ) ) )
-                       + ( ( ( 3 x. ( ( A ^ 2 ) x. B ) ) - ( 3 x. ( B ^ 3 ) ) )
-                           x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) ) ) $=
-      ( c1 c2 c3 cmul co caddc cexp c9 cneg cc wcel a1i mulcld oveq2d 3eqtrd ci
-      cbru cfv cmin wceq csqrt wa ezquadbasis simpld ax-icn 3cn sqrtcld eqeltrd
-      binom3 syl2anc sqcld mulassd eqcomd eqtr4d sqmuld simprd mulneg2d mulcomd
-      eqtrd mul12d 3t3e9 oveq1d negeqd cn0 3nn0 mulexpd 2p1e3 1nn0 2nn0 expaddd
-      exp1d mulneg1d expcld oveq12d 9cn negcld add4d negsubd subdird ) ABCFGHUB
-      UCIJKJZIJZKJHLJZBHLJZHBGLJZWFIJZIJZKJZHBWFGLJZIJZIJZWFHLJZKJZKJZWHHWICIJZ
-      IJZWEIJZKJZMBCGLJZIJZIJZNZHCHLJZIJZWEIJZNZKJZKJZWHXEUDJZWTXHUDJWEIJZKJZAB
-      OPWFOPWGWRUEDACWEEAWEUAHUFUCZIJZOAWEXQUEZWEGLJZHNZUEZXRYAUGAUHQZUIAUAXPUA
-      OPAUJQAHHOPAUKQZULRUMZRBWFUNUOAWLXBWQXKKAWKXAWHKAWKHWSWEIJZIJXAAWJYEHIAYE
-      WJAWICWEABDUPZEYDUQURSAHWSWEYCAWICYFERZYDUQUSSAWOXFWPXJKAWOHBXCHIJZIJZNZI
-      JZHYIIJZNXFAWOHBYHNZIJZIJYKAWNYNHIAWMYMBIAWMXCXSIJXCXTIJYMACWEEYDUTAXSXTX
-      CIAXRYAYBVAZSAXCHACEUPZYCVBTSSAYNYJHIABYHDAXCHYPYCRZVBSVDAHYIYCABYHDYQRVB
-      AYLXEAYLHXDHIJZIJZHHIJZXDIJZXEAYIYRHIAYRYIABXCHDYPYCUQURSAYSXDYTIJUUAAHXD
-      HYCABXCDYPRZYCVEAXDYTUUBAHHYCYCRVCVDAYTMXDIYTMUEAVFQVGTVHTAWPXGHWEIJZNZIJ
-      ZXGUUCIJZNXJAWPXGWEHLJZIJUUEACWEHEYDHVIPAVJQZVKAUUGUUDXGIAUUGXSWEIJZXTWEI
-      JUUDAUUGWEGFKJZLJZXSWEFLJZIJUUIAUUKUUGAUUJHWELUUJHUEAVLQSURAWEGFYDFVIPAVM
-      QGVIPAVNQVOAUULWEXSIAWEYDVPSTAXSXTWEIYOVGAHWEYCYDVQTSVDAXGUUCACHEUUHVRZAH
-      WEYCYDRVBAUUFXIAUUFHXGWEIJIJXIAXGHWEUUMYCYDVEAHXGWEYCUUMYDUQUSVHTVSVSAXLW
-      HXFKJZXAXJKJZKJXOAWHXAXFXJABHDUUHVRZAWTWEAHWSYCYGRZYDRZAXEAMXDMOPAVTQUUBR
-      ZWAAXIAXHWEAHXGYCUUMRZYDRZWAWBAUUNXMUUOXNKAWHXEUUPUUSWCAUUOXAXIUDJXNAXAXI
-      UURUVAWCAWTXHWEUUQUUTYDWDUSVSVDT $.
-  $}
-
-  ${
-    ezcubecoords.a $e |- ( ph -> A e. ZZ ) $.
-    ezcubecoords.b $e |- ( ph -> B e. ZZ ) $.
-    ezcubecoords.u $e |- ( ph -> U e. ZZ ) $.
-    ezcubecoords.v $e |- ( ph -> V e. ZZ ) $.
-    ezcubecoords.e $e |- ( ph -> ( U + ( V x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) )
-                  = ( ( A + ( B x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) ) ^ 3 ) ) $.
-    $( The integer coordinate equations obtained from a cube in the quadratic
-       basis.  Proof prepared with AI assistance from OpenAI Codex.
-       (Contributed by Beckett Kaplinski, 22-Nov-2026.) $)
-    ezcubecoords $p |- ( ph
-           -> ( U = ( ( A ^ 3 ) - ( 9 x. ( A x. ( B ^ 2 ) ) ) )
-             /\ V = ( ( 3 x. ( ( A ^ 2 ) x. B ) ) - ( 3 x. ( B ^ 3 ) ) ) ) ) $=
-      ( c3 cexp co cmul ci cfv caddc a1i wcel remulcld c9 c2 cmin wceq csqrt c1
-      cbru zcnd ezcubeform eqtrd cneg wa ezquadbasis simpld oveq2d cc ax-icn cr
-      cre 3re 3pos sqrtpclii recnd mul12d resqcld cn0 reexpcld resubcld 3eqtr3d
-      zred 3nn0 fveq2d crred 9re crp 3rp sqrtgt0d gt0ne0d cim crimd mulcan2ad
-      jca ) ADBKLMZUABCUBLMZNMZNMZUCMZUDEKBUBLMZCNMZNMZKCKLMZNMZUCMZUDADOEKUEPZ
-      NMZNMZQMZUSPWGOWMWNNMZNMZQMZUSPDWGAWQWTUSADEUFUBKUGPNMQMZNMZQMZWGWMXANMZQ
-      MZWQWTAXCBCXANMQMKLMXEJABCABFUHACGUHUIUJAXBWPDQAXBEOWNNMZNMWPAXAXFENAXAXF
-      UDZXAUBLMKUKUDZXGXHULAUMRUNZUOAEOWNAEIUHZOUPSAUQRZAWNWNURSAKUTVAVBRZVCZVD
-      UJUOAXDWSWGQAXDWMXFNMWSAXAXFWMNXIUOAWMOWNAWMAWJWLAKWIKURSAUTRZAWHCABABFVJ
-      ZVEACGVJZTTAKWKXNACKXPKVFSAVKRZVGTVHZVCZXKXMVDUJUOVIZVLADWOADHVJZAEWNAEIV
-      JXLTZVMAWGWRAWCWFABKXOXQVGAUAWEUAURSAVNRABWDXOACXPVETTVHZAWMWNXRXLTZVMVIA
-      EWMWNXJXSXMAWNAKKVOSAVPRVQVRAWQVSPWTVSPWOWRAWQWTVSXTVLADWOYAYBVTAWGWRYCYD
-      VTVIWAWB $.
-  $}
-
-  ${
-    flt3cubelin.a $e |- ( ph -> A e. CC ) $.
-    flt3cubelin.b $e |- ( ph -> B e. CC ) $.
-    $( The linear factors of the two coordinates of the cube in the quadratic
-       basis.  Proof prepared with AI assistance from OpenAI Codex.
-       (Contributed by Beckett Kaplinski, 22-Nov-2026.) $)
-    flt3cubelin $p |- ( ph -> ( ( ( A ^ 3 ) - ( 9 x. ( A x. ( B ^ 2 ) ) ) )
-                        = ( A x. ( ( A + ( 3 x. B ) ) x. ( A - ( 3 x. B ) ) ) )
-                     /\ ( ( 3 x. ( ( A ^ 2 ) x. B ) ) - ( 3 x. ( B ^ 3 ) ) )
-                        = ( ( 3 x. B ) x. ( ( A + B ) x. ( A - B ) ) ) ) ) $=
-      ( c3 cexp co c9 c2 cmul cmin caddc wceq cc wcel a1i oveq2d c1 eqtrd sqcld
-      3cn mulcld subdid subsq syl2anc cn0 1nn0 2nn0 expaddd 2p1e3 exp1d 3eqtr3d
-      mulcomd eqtr2d sqmuld sq3 oveq1d 9cn mul12d oveq12d 3eqtr3rd mulassd jca
-      ) ABFGHZIBCJGHZKHKHZLHZBBFCKHZMHBVILHKHZKHZNFBJGHZCKHZKHZFCFGHZKHZLHZVIBC
-      MHBCLHKHZKHZNABVLVIJGHZLHZKHBVLKHZBVTKHZLHVKVHABVLVTDABDUAZAVIAFCFOPAUBQZ
-      EUCZUAUDAWAVJBKABOPZVIOPWAVJNDWFBVIUEUFRAWBVEWCVGLAVEVLBKHZWBABJSMHZGHVLB
-      SGHZKHVEWHABJSDSUGPAUHQZJUGPAUIQZUJAWIFBGWIFNAUKQZRAWJBVLKABDULRUMAVLBWDD
-      UNUOAWCBIVFKHZKHVGAVTWNBKAVTFJGHZVFKHWNAFCWEEUPAWOIVFKWOINAUQQURTRABIVFDI
-      OPAUSQACEUAZUTTVAVBAVIVLVFLHZKHVIVLKHZVIVFKHZLHVSVQAVIVLVFWFWDWPUDAWQVRVI
-      KAWGCOPWQVRNDEBCUEUFRAWRVNWSVPLAWRFCVLKHZKHVNAFCVLWEEWDVCAWTVMFKACVLEWDUN
-      RTAWSFCVFKHZKHVPAFCVFWEEWPVCAXAVOFKAVOVFCKHZXAACWIGHVFCSGHZKHVOXBACJSEWKW
-      LUJAWIFCGWMRAXCCVFKACEULRUMAVFCWPEUNUORTVAVBVD $.
-  $}
-
-  ${
-    ezmullin.a $e |- ( ph -> A e. CC ) $.
-    ezmullin.b $e |- ( ph -> B e. CC ) $.
-    $( The linear coordinates after multiplication by the basic cube root of
-       unity.  Proof prepared with AI assistance from OpenAI Codex.
-       (Contributed by Beckett Kaplinski, 22-Nov-2026.) $)
-    ezmullin $p |- ( ph -> ( ( A + ( B x. ( bRoU ` 3 ) ) ) x. ( bRoU ` 3 ) )
-                           = ( -u B + ( ( A - B ) x. ( bRoU ` 3 ) ) ) ) $=
-      ( c3 cmul co caddc cneg cmin wcel cc mulcld c1 eqcomd oveq2d eqtrd 3eqtrd
-      a1i cbru cfv cn 3nn brucn mp1i c2 cexp mulassd sqvald wceq eqid bru3sqbru
-      neg1cn subdid 1cnd mulridd negeqd oveq1d joinlmuladdmuld negcld addsub12d
-      mulneg2d subdird ) ABCFUAUBZGHZIHVEGHBVEGHZCJZVFKHZIHZVHVGVFKHZIHVHBCKHVE
-      GHZIHABVEVFVJDFUCLVEMLAUDFUEUFZACVEEVMNZAVFVEGHZVIVGIAVOCVEUGUHHZGHZCOJZV
-      EKHZGHZVIAVOCVEVEGHZGHVQACVEVEEVMVMUIAWAVPCGAVPWAAVEVMUJPQRAVPVSCGVPVSUKA
-      VEVEULUMTQAVTCVRGHZVFKHVIACVRVEEVRMLAUNTVMUOAWBVHVFKAWBCOGHZJVHACOEAUPVCA
-      WCCACEUQURRUSRSQUTAVGVHVFABVEDVMNACEVAVNVBAVKVLVHIAVLVKABCVEDEVMVDPQS $.
-  $}
-
-  ${
-    ezrotcube.a $e |- ( ph -> A e. CC ) $.
-    ezrotcube.b $e |- ( ph -> B e. CC ) $.
-    $( Rotation by the basic cube root of unity leaves the cube of a linear
-       Eisenstein expression unchanged.  Proof prepared with AI assistance from
-       OpenAI Codex.  (Contributed by Beckett Kaplinski, 22-Nov-2026.) $)
-    ezrotcube $p |- ( ph -> ( ( -u B + ( ( A - B ) x. ( bRoU ` 3 ) ) ) ^ 3 )
-                            = ( ( A + ( B x. ( bRoU ` 3 ) ) ) ^ 3 ) ) $=
-      ( c3 cbru cfv cmul co caddc cexp cneg cmin ezmullin oveq1d wcel 3nn mp1i
-      c1 cn cc brucn mulcld addcld cn0 3nn0 a1i mulexpd bruvalexp oveq2d expcld
-      wceq mulridd 3eqtrd eqtr3d ) ABCFGHZIJZKJZUQIJZFLJZCMBCNJUQIJKJZFLJUSFLJZ
-      AUTVBFLABCDEOPAVAVCUQFLJZIJVCTIJVCAUSUQFABURDACUQEFUAQZUQUBQARFUCSZUDUEZV
-      FFUFQAUGUHZUIAVDTVCIVEVDTUMARFUJSUKAVCAUSFVGVHULUNUOUP $.
-  $}
-
-  ${
-    $d A a b $.  $d B a b $.  $d ph a b $.  $d a b $.
-    ezcuberoteven.a $e |- ( ph -> A e. ZZ ) $.
-    ezcuberoteven.b $e |- ( ph -> B e. ZZ ) $.
-    ezcuberoteven.e $e |- ( ph -> 2 || B ) $.
-    $( A linear Eisenstein expression with even second coefficient is a cube in
-       the quadratic basis after cubing.  Proof prepared with AI assistance
-       from OpenAI Codex.  (Contributed by Beckett Kaplinski, 22-Nov-2026.) $)
-    ezcuberoteven $p |- ( ph -> E. a e. ZZ E. b e. ZZ
-                         ( ( a + ( b x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) ) ^ 3 )
-                         = ( ( A + ( B x. ( bRoU ` 3 ) ) ) ^ 3 ) ) $=
-      ( c1 c2 c3 cmul co caddc cexp wceq cz oveq1d wcel zcnd cbru cfv cdiv cmin
-      cv oveq1 eqeq1d oveq2d cdvds wbr cc0 wb 2z 2ne0 dvdsval2 mp3an12i zsubcld
-      wne mpbid 1cnd 2cnd cn cc 3nn brucn mulcld adddid mulridd dmmcand oveq12d
-      mp1i a1i eqtrd addassd npcand 3eqtr2d 2rspcedvdw ) ADUEZEUEZIJKUAUBZLMZNM
-      ZLMZNMZKOMZBCVTLMZNMZKOMZPBCJUCMZUDMZWCNMZKOMZWHPWJWIWBLMZNMZKOMZWHPDEWJW
-      IQQVRWJPZWEWLWHWPWDWKKOVRWJWCNUFRUGVSWIPZWLWOWHWQWKWNKOWQWCWMWJNVSWIWBLUF
-      UHRUGABWIFAJCUIUJZWIQSZHJQSJUKURZACQSWRWSULUMUNGJCUOUPUSZUQZXAAWNWGKOAWNW
-      JWIWFNMZNMWJWINMZWFNMWGAWMXCWJNAWMWIILMZWIWALMZNMXCAWIIWAAWIXATZAUTAJVTAV
-      AZKVBSVTVCSAVDKVEVKZVFVGAXEWIXFWFNAWIXGVHACJVTACGTZXHXIWTAUNVLVIVJVMUHAWJ
-      WIWFAWJXBTXGACVTXJXIVFVNAXDBWFNABWIABFTXGVORVPRVQ $.
-  $}
-
-  ${
-    $d A a b $.  $d B a b $.  $d ph a b $.  $d a b $.
-    ezcubelinear.a $e |- ( ph -> A e. ZZ ) $.
-    ezcubelinear.b $e |- ( ph -> B e. ZZ ) $.
-    $( Every cube in linear Eisenstein coordinates is the cube of an expression
-       in the quadratic basis with integral coordinates.  Proof prepared with
-       AI assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
-       22-Nov-2026.) $)
-    ezcubelinear $p |- ( ph -> E. a e. ZZ E. b e. ZZ
-                         ( ( a + ( b x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) ) ^ 3 )
-                         = ( ( A + ( B x. ( bRoU ` 3 ) ) ) ^ 3 ) ) $=
-      ( c2 cdvds wbr c3 cmul co caddc cexp cz wrex wa ad2antrr zcnd cv cbru cfv
-      c1 wceq wcel simpr ezcuberoteven wn cmin cneg zsubcld znegcld wb dvdsnegb
-      adantr sylancr mpbid ezrotcube negnegd subnegd npcand eqtrd oveq1d eqtr3d
-      2z oveq12d eqeq2d 2rexbidv simplr omoe syl22anc pm2.61dan ) AHCIJZDUAEUAU
-      DHKUBUCZLMNMLMNMKOMZBCVOLMZNMZKOMZUEZEPQDPQZAVNRBCDEABPUFZVNFUPACPUFZVNGU
-      PAVNUGUHAVNUIZRZHBIJZWAWEWFRZVPCBUJMZBUKZVOLMNMKOMZUEZEPQDPQWAWGWHWIDEWGC
-      BAWCWDWFGSZAWBWDWFFSZULZWGBWMUMZWGWFHWIIJZWEWFUGWGHPUFWBWFWPUNVFWMHBUOUQU
-      RUHWGWKVTDEPPWGWJVSVPWGWIUKZWHWIUJMZVOLMZNMZKOMWJVSWGWHWIWGWHWNTZWGWIWOTU
-      SWGWTVRKOWGWQBWSVQNWGBWGBWMTZUTWGWRCVOLWGWRWHBNMCWGWHBXAXBVAWGCBWGCWLTXBV
-      BVCVDVGVDVEVHVIURWEWFUIZRZVPCUKZBCUJMZVOLMNMKOMZUEZEPQDPQWAXDXEXFDEXDCAWC
-      WDXCGSZUMXDBCAWBWDXCFSZXIULXDWBXCWCWDHXFIJXJWEXCUGXIAWDXCVJBCVKVLUHXDXHVT
-      DEPPXDXGVSVPXDBCXDBXJTXDCXITUSVHVIURVMVM $.
-  $}
-
-  ${
-    $d X u v a b $.  $d a b u v $.
-    $( Every Eisenstein cube is a cube in the integral quadratic basis.  Proof
-       prepared with AI assistance from OpenAI Codex.  (Contributed by Beckett
-       Kaplinski, 22-Nov-2026.) $)
-    ezcubebasis $p |- ( X e. ( Z[] ` ( bRoU ` 3 ) ) -> E. a e. ZZ E. b e. ZZ
-        ( ( a + ( b x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) ) ^ 3 ) = ( X ^ 3 ) ) $=
-      ( vu vv c3 cbru cfv caz wcel cv cmul co caddc wceq cz wrex c1 cexp wa mpd
-      ezlbru3b biimpi simplrl simplrr ezcubelinear simpr oveq1d eqcomd 2rexbidv
-      c2 eqeq2d mpbid ex rexlimdvva ) AFGHZIHJZADKZEKZUPLMNMZOZEPQDPQZBKCKRUKUP
-      LMNMLMNMFSMZAFSMZOZCPQBPQZUQVBADEUBUCUQVAVFDEPPUQURPJZUSPJZTTZVAVFVIVATZV
-      CUTFSMZOZCPQBPQVFVJURUSBCUQVGVHVAUDUQVGVHVAUEUFVJVLVEBCPPVJVKVDVCVJVDVKVJ
-      AUTFSVIVAUGUHUIULUJUMUNUOUA $.
-  $}
-
-  ${
-    ezunitcoef.a $e |- ( ph -> A e. ZZ ) $.
-    ezunitcoef.b $e |- ( ph -> B e. ZZ ) $.
-    ezunitcoef.n $e |- ( ph
-                         -> ( ( ( A ^ 2 ) - ( A x. B ) ) + ( B ^ 2 ) ) = 1 ) $.
-    $( The second coordinate of a norm-one Eisenstein integer is zero, one, or
-       minus one.  Proof prepared with AI assistance from OpenAI Codex.
-       (Contributed by Beckett Kaplinski, 22-Nov-2026.) $)
-    ezunitcoef $p |- ( ph -> ( B = 0 \/ ( B = 1 \/ B = -u 1 ) ) ) $=
-      ( wcel cc0 wceq c1 wo adantr cle wbr caddc co clt c2 a1i cmin cabs cfv cn
-      cneg wa simpr eqcomd negeqd cc zcnd negnegd eqtrd cr zred cexp c4 resqcld
-      absord 2re readdcld resubcld addlidd 0red sqge0d leadd1dd eqbrtrrd addcld
-      4re sqcld addridd leadd2dd letrd binom2sub syl2anc mulcld addsubd 2timesd
-      cmul 2cnd oveq2d 3eqtr2d addsub4d addsubassd oveq12d 3eqtr3d breqtrd 2lt4
-      1p1e2 lelttrd absresq syl sq2 3brtr4d abscld cz cn0 nn0abscl nn0ge0d 2nn0
-      lt2sqd mpbird breqtrrdi 1zzd zleltp1 nnge1d 1red letri3d mpbir2and eqeq1d
-      wb nn0zd orbi12d mpbid orim12da olcd abs00d orcd elnn0 sylib mpjaodan ) A
-      CUAUBZUCGZCHIZCJIZCJUDZIZKZKYAHIZAYBUEZYGYCYIJCIZJCUDZIZYDYFYIYJUEJCYIYJU
-      FUGYIYLUEZYECYMYEYKUDCYMJYKYIYLUFUHYMCYICUIGZYLAYNYBACEUJZLLUKULUGYIYACIZ
-      YAYKIZKYJYLKYICACUMGZYBACEUNZLURYIYPYJYQYLYIYAJCYIYAJIYAJMNZJYAMNAYTYBAYT
-      YAJJOPZQNZAYARUUAQAYARQNYARUOPZRRUOPZQNACRUOPZUPUUCUUDQAUUERUPACYSUQZRUMG
-      AUSSZUPUMGAVHSAUUEBRUOPZUUEOPZBCTPZRUOPZOPZRMAUUEUUIUULUUFAUUHUUEABABDUNZ
-      UQZUUFUTZAUUIUUKUUOAUUJABCUUMYSVAZUQZUTAHUUEOPUUEUUIMAUUEACYOVIZVBAHUUHUU
-      EAVCZUUNUUFABUUMVDVEVFAUUIHOPUUIUULMAUUIAUUHUUEABABDUJZVIZUURVGZVJAHUUKUU
-      IUUSUUQUUOAUUJUUPVDVKVFVLAUULUUIUUIBCVRPZUVCOPZTPZOPZRAUUKUVEUUIOAUUKUUHR
-      UVCVRPZTPUUEOPZUUIUVGTPUVEABUIGYNUUKUVHIUUTYOBCVMVNAUUHUUEUVGUVAUURARUVCA
-      VSABCUUTYOVOZVOVPAUVGUVDUUITAUVCUVIVQVTWAVTAUUIUUIOPUVDTPUUIUVCTPZUVJOPZU
-      VFRAUUIUUIUVCUVCUVBUVBUVIUVIWBAUUIUUIUVDUVBUVBAUVCUVCUVIUVIVGWCAUVKUUHUVC
-      TPUUEOPZUVLOPZRAUVJUVLUVJUVLOAUUHUUEUVCUVAUURUVIVPZUVNWDAUVMUUARAUVLJUVLJ
-      OFFWDUUARIAWHSULULWEULWFRUPQNAWGSWIAYRUUCUUEIYSCWJWKUUDUPIAWLSWMAYARACYOW
-      NZUUGAYAACWOGYAWPGZECWQWKZWRARRWPGAWSSWRWTXAWHXBAYAWOGJWOGYTUUBXJAYAUVQXK
-      AXCYAJXDVNXALYIYAAYBUFXEYIYAJAYAUMGYBUVOLYIXFXGXHZXIYIYAJYKUVRXIXLXMXNXOA
-      YHUEZYCYGUVSCAYNYHYOLAYHUFXPXQAUVPYBYHKUVQYAXRXSXT $.
-  $}
-
-  ${
-    eznormonelinear.a $e |- ( ph -> A e. ZZ ) $.
-    eznormonelinear.b $e |- ( ph -> B e. ZZ ) $.
-    eznormonelinear.n $e |- ( ph
-                         -> ( ( ( A ^ 2 ) - ( A x. B ) ) + ( B ^ 2 ) ) = 1 ) $.
-    $( The six possible norm-one elements, from their linear Eisenstein
-       coordinates.  Proof prepared with AI assistance from OpenAI Codex.
-       (Contributed by Beckett Kaplinski, 22-Nov-2026.) $)
-    eznormonelinear $p |- ( ph
-      -> ( ( ( A + ( B x. ( bRoU ` 3 ) ) ) = 1
-          \/ ( A + ( B x. ( bRoU ` 3 ) ) ) = -u 1 )
-      \/ ( ( ( A + ( B x. ( bRoU ` 3 ) ) ) = ( bRoU ` 3 )
-          \/ ( A + ( B x. ( bRoU ` 3 ) ) ) = -u ( bRoU ` 3 ) )
-        \/ ( ( A + ( B x. ( bRoU ` 3 ) ) ) = ( ( bRoU ` 3 ) ^ 2 )
-          \/ ( A + ( B x. ( bRoU ` 3 ) ) ) = -u ( ( bRoU ` 3 ) ^ 2 ) ) ) ) ) $=
-      ( cc0 wceq cmul co caddc c1 wo wa simpr oveq1d eqtrd adantr cmin 3eqtrd
-      c3 cbru cfv cneg c2 cexp cn wcel cc brucn mp1i mul02d oveq2d zcnd addridd
-      3nn cz olcd orcd subsq syl2anc eqcomd sqcld mul01d mulcld subcld mvlraddd
-      1cnd sq0id subid1d 3eqtr3rd sq1 eqtr4di subeq0bd addcld mul0ord wb addeq0
-      mpbid subeq0ad orbi12d mpjaodan neg1cn negsubdid negnegd bru3sqbru negeqd
-      a1i mulridd adddid 3eqtr4d simplr mullidd 3eqtr4rd addlidd subdird sqvald
-      eqid mulcomd oveq12d eqtrdi subidd orbi1d mulm1d sqnegd jaodan ezunitcoef
-      negcon1ad ) ACGHZBCUAUBUCZIJZKJZLHZXLLUDZHZMZXLXJHZXLXJUDZHZMZXLXJUEUFJZH
-      ZXLYAUDZHZMZMZMZCLHZCXNHZMAXINZBXNHZYGBLHZYJYKNZXPYFYMXOXMYMXLBXNYJXLBHZY
-      KYJXLBGKJBYJXKGBKYJXKGXJIJGYJCGXJIAXIOZPYJXJUAUGUHZXJUIUHZYJUPUAUJZUKULQU
-      MYJBYJBABUQUHZXIDRUNZUOQZRYJYKOQURUSYJYLNZXPYFUUBXMXOUUBXLBLYJYNYLUUARYJY
-      LOQUSUSYJBLKJZGHZBLSJZGHZMZYKYLMYJUUCUUEIJZGHUUGYJUUHBUEUFJZLUEUFJZSJZGYJ
-      UUKUUHYJBUIUHZLUIUHZUUKUUHHYTYJVHZBLUTVAVBYJUUIUUJYJBYTVCZYJUUILUUJYJUUIB
-      CIJZSJZUUIGSJLUUIYJUUPGUUISYJUUPBGIJGYJCGBIYOUMYJBYTVDQUMYJUUQLCUEUFJZSJZ
-      LGSJLYJUUQUURLYJUUIUUPUUOYJBCYTYJCACUQUHZXIERUNZVEVFYJCUVAVCAUUQUURKJLHZX
-      IFRVGYJUURGLSYJCYOVIUMYJLUUNVJTYJUUIUUOVJVKVLVMVNQYJUUCUUEYJBLYTUUNVOYJBL
-      YTUUNVFVPVSYJUUDYKUUFYLYJUULUUMUUDYKVQYTUUNBLVRVAYJBLYTUUNVTWAVSWBAYHYGYI
-      AYHNZBCHZYGBGHZUVCUVDNZYFXPUVFYEXTUVFYDYBUVFXNXJSJZUDZLXJKJZYCXLUVFUVHXNU
-      DZXJKJZUVIUVFXNXJXNUIUHZUVFWCWHYPYQUVFUPYRUKZWDUVFUVJLXJKUVFLUVFVHZWEPQUV
-      FYAUVGYAUVGHZUVFXJXJWRWFZWHWGUVFXLCUVIIJZLUVIIJUVIUVFCXKKJZCLIJZXKKJZXLUV
-      QUVFCUVSXKKUVFUVSCUVFCUVCCUIUHZUVDUVCCAUUTYHERUNZRZWIVBPUVFBCXKKUVCUVDOPU
-      VFCLXJUWCUVNUVMWJWKUVFCLUVIIAYHUVDWLPUVFUVIUVFLXJUVNUVMVOWMTWNURURURUVCUV
-      ENZYFXPUWDXTYEUWDXQXSUWDXLXKLXJIJXJUWDXLGXKKJZXKUWDBGXKKUVCUVEOPUWDXKUWDC
-      XJUVCUWAUVEUWBRYPYQUWDUPYRUKZVEWOQUWDCLXJIAYHUVEWLPUWDXJUWFWMTUSUSURUVCBC
-      SJZGHZUVEMZUVDUVEMZUVCUWGBIJZGHZUWIUVCUWKBBIJZCBIJZSJZUUQGUVCBCBUVCBAYSYH
-      DRUNZUWBUWPWPUVCUWMUUIUWNUUPSUVCUUIUWMUVCBUWPWQVBUVCCBUWBUWPWSWTUVCUUQUUS
-      LLSJZGUVCUUQUURLUVCUUIUUPUVCBUWPVCUVCBCUWPUWBVEVFUVCCUWBVCAUVBYHFRVGUVCUU
-      RLLSUVCUURUUJLUVCCLUEUFAYHOPVLXAUMUVCLUVCVHXBTTUVCUWGBUVCBCUWPUWBVFUWPVPV
-      SUVCUWHUVDUVEUVCBCUWPUWBVTXCVSWBAYINZUVDYGUVEUWRUVDNZYFXPUWSYEXTUWSYBYDUW
-      SXLXNUVIIJZUVIUDYAUWSXLUVQUWTUWSUVRUVTXLUVQUWSCUVSXKKUWSUVSCUWSCUWRUWAUVD
-      UWRCAUUTYIERUNZRZWIVBPUWSBCXKKUWRUVDOPUWSCLXJUXBUWSVHZYPYQUWSUPYRUKZWJWKU
-      WSCXNUVIIAYIUVDWLPQUWSUVIUWSLXJUXCUXDVOXDUWSYAUVIUWSXJUXDVCUWSYCUVHUVKUVI
-      UWSYAUVGUVOUWSUVPWHWGUWSXNXJUVLUWSWCWHUXDWDUWSUVJLXJKUWSLUXCWEPTXHTUSURUR
-      UWRUVENZYFXPUXEXTYEUXEXSXQUXEXLXKXNXJIJXRUXEXLUWEXKUXEBGXKKUWRUVEOPUXEXKU
-      XECXJUWRUWAUVEUXARYPYQUXEUPYRUKZVEWOQUXECXNXJIAYIUVEWLPUXEXJUXFXDTURUSURU
-      WRUWIUWJUWRUWLUWIUWRUWKUWOUUQGUWRBCBUWRBAYSYIDRUNZUXAUXGWPUWRUWMUUIUWNUUP
-      SUWRUUIUWMUWRBUXGWQVBUWRCBUXAUXGWSWTUWRUUQUUSUWQGUWRUUQUURLUWRUUIUUPUWRBU
-      XGVCUWRBCUXGUXAVEVFUWRCUXAVCAUVBYIFRVGUWRUURLLSUWRUURXNUEUFJZLUWRCXNUEUFA
-      YIOPUWRUXHUUJLUWRLUWRVHZXEVLXAQUMUWRLUXIXBTTUWRUWGBUWRBCUXGUXAVFUXGVPVSUW
-      RUWHUVDUVEUWRBCUXGUXAVTXCVSWBXFABCDEFXGWB $.
-  $}
-
-  ${
-    $d X a b $.  $d a b $.
-    $( Every norm-one Eisenstein integer is one of the six signed cube roots of
-       unity.  Proof prepared with AI assistance from OpenAI Codex.
-       (Contributed by Beckett Kaplinski, 22-Nov-2026.) $)
-    eznormonesix $p |- ( ( X e. ( Z[] ` ( bRoU ` 3 ) )
-                           /\ ( ( abs ` X ) ^ 2 ) = 1 )
-                         -> ( ( X = 1 \/ X = -u 1 )
-                         \/ ( ( X = ( bRoU ` 3 ) \/ X = -u ( bRoU ` 3 ) )
-                           \/ ( X = ( ( bRoU ` 3 ) ^ 2 )
-                                \/ X = -u ( ( bRoU ` 3 ) ^ 2 ) ) ) ) ) $=
-      ( va vb cfv wcel cabs c2 cexp co c1 wceq wa cv cmul caddc cz cneg orbi12d
-      wo eqeq1d cbru caz wrex ezlbru3b birani simplrl simplrr cmin simpr fveq2d
-      oveq1d simpllr eznorm ad2antlr 3eqtr3rd eznormonelinear mpbird rexlimdvva
-      c3 ex mpd ) AUSUADZUBDEZAFDZGHIZJKZLZABMZCMZVBNIOIZKZCPUCBPUCZAJKZAJQZKZS
-      ZAVBKZAVBQZKZSZAVBGHIZKZAWAQZKZSZSZSZVCVLVFABCUDUEVGVKWGBCPPVGVHPEZVIPEZL
-      ZLZVKWGWKVKLZWGVJJKZVJVNKZSZVJVBKZVJVRKZSZVJWAKZVJWCKZSZSZSWLVHVIVGWHWIVK
-      UFVGWHWIVKUGWLVEVJFDZGHIZJVHGHIVHVINIUHIVIGHIOIZWLVDXCGHWLAVJFWKVKUIZUJUK
-      VCVFWJVKULWJXDXEKVGVKVHVIUMUNUOUPWLVPWOWFXBWLVMWMVOWNWLAVJJXFTWLAVJVNXFTR
-      WLVTWRWEXAWLVQWPVSWQWLAVJVBXFTWLAVJVRXFTRWLWBWSWDWTWLAVJWAXFTWLAVJWCXFTRR
-      RUQUTURVA $.
-  $}
-
-  ${
-    ezquadlin.a $e |- ( ph -> A e. CC ) $.
-    ezquadlin.b $e |- ( ph -> B e. CC ) $.
-    $( Change from the quadratic basis to linear Eisenstein coordinates.  Proof
-       prepared with AI assistance from OpenAI Codex.  (Contributed by Beckett
-       Kaplinski, 22-Nov-2026.) $)
-    ezquadlin $p |- ( ph -> ( A + ( B x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) )
-                          = ( ( A + B ) + ( ( 2 x. B ) x. ( bRoU ` 3 ) ) ) ) $=
-      ( c1 c2 c3 cbru cfv cmul co caddc 1cnd 2cnd cn wcel cc 3nn mulcld mulridd
-      brucn adddid mulassd mulcomd oveq1d eqtr3d oveq12d oveq2d addassd eqtr4d
-      mp1i eqtrd ) ABCFGHIJZKLZMLKLZMLBCGCKLZUNKLZMLZMLBCMLURMLAUPUSBMAUPCFKLZC
-      UOKLZMLUSACFUOEANAGUNAOZHPQUNRQASHUBULZTUCAUTCVAURMACEUAACGKLZUNKLVAURACG
-      UNEVBVCUDAVDUQUNKACGEVBUEUFUGUHUMUIABCURDEAUQUNAGCVBETVCTUJUK $.
-  $}
-
-  ${
-    ezlineareq.a $e |- ( ph -> A e. RR ) $.
-    ezlineareq.b $e |- ( ph -> B e. RR ) $.
-    ezlineareq.c $e |- ( ph -> C e. RR ) $.
-    ezlineareq.d $e |- ( ph -> D e. RR ) $.
-    ezlineareq.e $e |- ( ph -> ( A + ( B x. ( bRoU ` 3 ) ) )
-                               = ( C + ( D x. ( bRoU ` 3 ) ) ) ) $.
-    $( Uniqueness of the two real linear coordinates in the Eisenstein basis.
-       Proof prepared with AI assistance from OpenAI Codex.  (Contributed by
-       Beckett Kaplinski, 22-Nov-2026.) $)
-    ezlineareq $p |- ( ph -> ( A = C /\ B = D ) ) $=
-      ( c3 cfv cmul co recnd wcel caddc cim c2 a1i wceq cbru cn cc brucn mulcld
-      3nn mp1i imcld csqrt cdiv c1 cneg ci eqid bru3val fveq2d cr neg1cn ax-icn
-      cc0 2re 3pos sqrtpclii addcld 2ne0 imdivd neg1rr crimd oveq1d 3eqtrd 2cnd
-      3re wne crp gt0ne0d divne0d eqnetrd imaddd reim0d immul2d oveq12d addlidd
-      3rp sqrtgt0d eqcomd mulcan2ad oveq2d eqtrd addcan2ad jca ) ABDUACEUAABDCK
-      UBLZMNZABFOZADHOZACWLACGOZKUCPWLUDPAUGKUEUHZUFZABWMQNZDEWLMNZQNZDWMQNJAWT
-      WMDQAECWLMACEACEWLRLZWPAEIOZAXBAWLWQUIOZAXBKUJLZSUKNZVAAXBULUMZUNXEMNZQNZ
-      SUKNZRLXIRLZSUKNXFAWLXJRWLXJUAAWLWLUOUPTUQASXISURPAVBTAXGXHXGUDPAUSTAUNXE
-      UNUDPAUTTAXEXEURPAKVMVCVDTZOZUFVESVAVNAVFTZVGAXKXESUKAXGXEXGURPAVHTXLVIVJ
-      VKAXESXMAVLAXEAKKVOPAWDTWEVPXNVQVRACXBMNZWSRLZXARLZEXBMNZAXPXOAXPBRLZWMRL
-      ZQNVAXOQNXOABWMWNWRVSAXSVAXTXOQABFVTACWLGWQWAWBAXOACXBWPXDUFWCVKWFAWSXARJ
-      UQAXQDRLZWTRLZQNVAXRQNXRADWTWOAEWLXCWQUFVSAYAVAYBXRQADHVTAEWLIWQWAWBAXRAE
-      XBXCXDUFWCVKVKWGZWFVJWHWIWJYCWK $.
-  $}
-
-  ${
-    ezquadrorot.a $e |- ( ph -> A e. ZZ ) $.
-    ezquadrorot.b $e |- ( ph -> B e. ZZ ) $.
-    ezquadrorot.u $e |- ( ph -> U e. ZZ ) $.
-    ezquadrorot.v $e |- ( ph -> V e. ZZ ) $.
-    ezquadrorot.p $e |- ( ph -> -. 2 || ( U + V ) ) $.
-    $( A quadratic-basis expression with odd coordinate sum cannot be a
-       rotation by the basic cube root of unity of another integral
-       quadratic-basis expression, in either direction.  Proof prepared with AI
-       assistance from OpenAI Codex.  (Contributed by Beckett Kaplinski,
-       22-Nov-2026.) $)
-    ezquadrorot $p |- ( ph -> ( ( U + ( V x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) )
-         =/= ( ( A + ( B x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) ) x. ( bRoU ` 3 ) )
-      /\ ( ( U + ( V x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) ) x. ( bRoU ` 3 ) )
-         =/= ( A + ( B x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) ) ) ) $=
-      ( c2 cmul co caddc wceq cz wcel adantr zred zcnd c1 c3 cbru cfv wne cdvds
-      wbr wa cneg 2z dvdsmul1 sylancr wb zmulcld dvdsnegb mpbid zaddcld znegcld
-      a1i cmin zsubcld simpr ezquadlin oveq1d ezmullin eqtrd 3eqtr3d ezlineareq
-      simpld breqtrrd mtand neqned simprd dvds2addd cc npcand breqtrd jca ) ADE
-      UAKUBUCUDZLMNMZLMNMZBCVTLMNMZVSLMZUEWAVSLMZWBUEAWAWCAWAWCOZKDENMZUFUGZJAW
-      EUHZKKCLMZUIZWFUFAKWJUFUGZWEAKWIUFUGZWKAKPQZCPQWLUJGKCUKULZAWMWIPQZWLWKUM
-      UJAKCWMAUJUSZGUNZKWIUOULUPRWHWFWJOKELMZBCNMZWIUTMZOWHWFWRWJWTWHWFAWFPQWEA
-      DEHIUQZRSWHWRAWRPQZWEAKEWPIUNZRSWHWJAWJPQWEAWIWQURRSWHWTAWTPQWEAWSWIABCFG
-      UQZWQVARSWHWAWCWFWRVSLMNMZWJWTVSLMNMZAWEVBAWAXEOWEADEADHTAEITVCZRAWCXFOWE
-      AWCWSWIVSLMNMZVSLMXFAWBXHVSLABCABFTACGTVCZVDAWSWIAWSXDTAWIWQTVEVFRVGVHVIV
-      JVKVLAWDWBAWDWBOZWGJAXJUHZKWFWRUTMZWRNMWFUFXKKXLWRWMXKUJUSAXLPQXJAWFWRXAX
-      CVARZAXBXJXCRXKKWIXLUFAWLXJWNRXKWRUIZWSOXLWIOXKXNXLWSWIXKXNAXNPQXJAWRXCUR
-      RSXKXLXMSXKWSAWSPQXJXDRSXKWIAWOXJWQRSXKWDWBXNXLVSLMNMZXHAXJVBAWDXOOXJAWDX
-      EVSLMXOAWAXEVSLXGVDAWFWRAWFXATZAWRXCTZVEVFRAWBXHOXJXIRVGVHVMVJAKWRUFUGZXJ
-      AWMEPQXRUJIKEUKULRVNXKWFWRAWFVOQXJXPRAWRVOQXJXQRVPVQVKVLVR $.
-  $}
-
-  ${
-    ezquadneg.a $e |- ( ph -> A e. CC ) $.
-    ezquadneg.b $e |- ( ph -> B e. CC ) $.
-    $( Negating an expression in the quadratic basis negates both coordinates.
-       Proof prepared with AI assistance from OpenAI Codex.  (Contributed by
-       Beckett Kaplinski, 22-Nov-2026.) $)
-    ezquadneg $p |- ( ph -> -u ( A + ( B x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) )
-                    = ( -u A + ( -u B x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) ) ) $=
-      ( c1 cneg c2 c3 cfv cmul co caddc cc wcel a1i ci wceq mulcld mulm1d csqrt
-      cbru neg1cn cexp wa ezquadbasis simpld ax-icn 3cn sqrtcld eqeltrd mulassd
-      adddid addcld oveq1d eqtr3d oveq12d 3eqtr3d ) AFGZBCFHIUBJKLMLZKLZMLZKLUS
-      BKLZUSVAKLZMLVBGBGZCGZUTKLZMLAUSBVAUSNOAUCPZDACUTEAUTQIUAJZKLZNAUTVJRZUTH
-      UDLIGRZVKVLUEAUFPUGAQVIQNOAUHPAIINOAUIPUJSUKZSZUMAVBABVADVNUNTAVCVEVDVGMA
-      BDTAUSCKLZUTKLVDVGAUSCUTVHEVMULAVOVFUTKACETUOUPUQUR $.
-  $}
-
-  ${
-    $d F a b $.  $d ph a b $.
-    ezrealunit.a $e |- ( ph -> A e. ZZ ) $.
-    ezrealunit.b $e |- ( ph -> B e. ZZ ) $.
-    ezrealunit.u $e |- ( ph -> U e. ZZ ) $.
-    ezrealunit.v $e |- ( ph -> V e. ZZ ) $.
-    ezrealunit.n $e |- ( ph -> ( ( abs ` F ) ^ 2 ) = 1 ) $.
-    ezrealunit.i $e |- ( ph -> F e. ( Z[] ` ( bRoU ` 3 ) ) ) $.
-    ezrealunit.o $e |- ( ph -> -. 2 || ( U + V ) ) $.
-    ezrealunit.e $e |- ( ph -> ( U + ( V x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) )
-                 = ( F x. ( A + ( B x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) ) ) ) $.
-    $( If a norm-one Eisenstein multiplier sends an integral quadratic-basis
-       expression to one with odd coordinate sum, the multiplier is 1 or -1.
-       Proof prepared with AI assistance from OpenAI Codex.  (Contributed by
-       Beckett Kaplinski, 22-Nov-2026.) $)
-    ezrealunit $p |- ( ph -> ( F = 1 \/ F = -u 1 ) ) $=
-      ( c1 co cmul adantr wcel a1i wceq cneg wo c3 cbru cfv c2 cexp simpr ex wa
-      caddc oveq1d cc cn brucn ax-mp cz zcnd ci csqrt ezquadbasis simpld ax-icn
-      3nn 3cn sqrtcld mulcld eqeltrd addcld mulcomd 3eqtrd cdvds wn ezquadrorot
-      wne pm2.21ddne mulneg1d negeqd ezquadneg 3eqtr2d eqtrd znegcld jaod sqcld
-      wbr mulassd cn0 1nn0 expaddd 2p1e3 oveq2d exp1d 3eqtr3d bruvalexp eqtr3di
-      2nn0 mulridd simprd caz cabs eznormonesix syl2anc mpjaod ) AEOUAEOUBUAUCZ
-      XEEUDUEUFZUAZEXFUBZUAZUCZEXFUGUHPZUAZEXKUBZUAZUCZUCZAXEXEAXEUIUJAXJXEXOAX
-      GXEXIAXGXEAXGUKZXEDFOUGXFQPULPZQPULPZBCXRQPZULPZXFQPZXQXSEYAQPZXFYAQPZYBA
-      XSYCUAZXGNRXQEXFYAQAXGUIUMXQXFYAXFUNSZXQUDUOSZYFVEUDUPUQZTXQBXTXQBABURSZX
-      GGRZUSXQCXRXQCACURSZXGHRZUSAXRUNSZXGAXRUTUDVAUFZQPZUNAXRYOUAZXRUGUHPUDUBU
-      AZYPYQUKAVBTVCAUTYNUTUNSAVDTAUDUDUNSAVFTVGVHVIZRVHVJVKVLXQXSYBVPZXSXFQPZY
-      AVPZXQBCDFYJYLADURSZXGIRAFURSZXGJRAUGDFULPVMWFVNZXGMRVOVCVQUJAXIXEAXIUKZX
-      EXSBUBZCUBZXRQPZULPZXFQPZUUEXSYCXHYAQPZUUJAYEXINRUUEEXHYAQAXIUIUMUUEUUKYD
-      UBZUUJUUEXFYAYFUUEYHTZUUEBXTUUEBAYIXIGRZUSUUECXRUUECAYKXIHRZUSAYMXIYRRVHV
-      JZVRUUEUULYBUBYAUBZXFQPUUJUUEYDYBUUEXFYAUUMUUPVKVSUUEYAXFUUPUUMVRUUEUUQUU
-      IXFQUUEBCABUNSZXIABGUSZRACUNSZXIACHUSZRVTUMWAWBVLUUEXSUUJVPZYTUUIVPZUUEUU
-      FUUGDFUUEBUUNWCUUECUUOWCAUUBXIIRAUUCXIJRAUUDXIMRVOVCVQUJWDAXLXEXNAXLXEAXL
-      UKZXEYTYAUVDYTYAXKQPZXFQPZYAOQPZYAUVDXSUVEXFQUVDXSYCXKYAQPZUVEAYEXLNRUVDE
-      XKYAQAXLUIUMUVDXKYAUVDXFYFUVDYHTZWEZUVDBXTUVDBAYIXLGRZUSUVDCXRUVDCAYKXLHR
-      ZUSAYMXLYRRVHVJZVKVLUMUVDUVFYAXKXFQPZQPUVGUVDYAXKXFUVMUVJUVIWGUVDUVNOYAQU
-      VDXFUDUHPZUVNOUVDXFUGOULPZUHPZXKXFOUHPZQPZUVOUVNUVDXFUGOUVIOWHSZUVDWITUGW
-      HSZUVDWQTWJUVDUVPUDXFUHUVPUDUAZUVDWKTWLUVDUVRXFXKQUVDXFUVIWMWLWNYGUVOOUAV
-      EUDWOUQZWPWLWBUVDYAUVMWRVLUVDYSUUAUVDBCDFUVKUVLAUUBXLIRAUUCXLJRAUUDXLMRVO
-      WSVQUJAXNXEAXNUKZXEYTUUIUWDYTUUIXKQPZXFQPZUUIOQPZUUIUWDXSUWEXFQUWDXSYCXMY
-      AQPZUWEAYEXNNRUWDEXMYAQAXNUIUMUWDUWHUVHUBZUWEUWDXKYAUWDXFYFUWDYHTZWEZUWDB
-      XTUWDBAYIXNGRZUSUWDCXRUWDCAYKXNHRZUSAYMXNYRRZVHVJZVRUWDUWIUVEUBUUQXKQPUWE
-      UWDUVHUVEUWDXKYAUWKUWOVKVSUWDYAXKUWOUWKVRUWDUUQUUIXKQUWDBCAUURXNUUSRAUUTX
-      NUVARVTUMWAWBVLUMUWDUWFUUIUVNQPUWGUWDUUIXKXFUWDUUFUUHUWDUUFUWDBUWLWCZUSUW
-      DUUGXRUWDUUGUWDCUWMWCZUSUWNVHVJZUWKUWJWGUWDUVNOUUIQUWDUVOUVNOUWDUVQUVSUVO
-      UVNUWDXFUGOUWJUVTUWDWITUWAUWDWQTWJUWDUVPUDXFUHUWBUWDWKTWLUWDUVRXFXKQUWDXF
-      UWJWMWLWNUWCWPWLWBUWDUUIUWRWRVLUWDUVBUVCUWDUUFUUGDFUWPUWQAUUBXNIRAUUCXNJR
-      AUUDXNMRVOWSVQUJWDWDAEXFWTUFSEXAUFUGUHPOUAXEXPUCLKEXBXCXD $.
-  $}
-
-  ${
-    $d a b $.  $d a b A $.  $d a b B $.  $d a b U $.  $d a b V $.  $d a b F $.
-    $d a b ph $.
-    ezparambasisunit.a $e |- ( ph -> A e. ZZ ) $.
-    ezparambasisunit.b $e |- ( ph -> B e. ZZ ) $.
-    ezparambasisunit.u $e |- ( ph -> U e. ZZ ) $.
-    ezparambasisunit.v $e |- ( ph -> V e. ZZ ) $.
-    ezparambasisunit.f $e |- ( ph -> F e. ( Z[] ` ( bRoU ` 3 ) ) ) $.
-    ezparambasisunit.n $e |- ( ph -> ( ( abs ` F ) ^ 2 ) = 1 ) $.
-    ezparambasisunit.o $e |- ( ph -> -. 2 || ( U + V ) ) $.
-    ezparambasisunit.e $e |- ( ph
-      -> ( U + ( V x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) )
-         = ( F x. ( ( A + ( B x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) ) ^ 3 ) ) ) $.
-    $( Recover the two factored integer coordinates from a cube in the
-       quadratic basis multiplied by a unit.  Proof prepared with AI assistance
-       from OpenAI Codex.  (Contributed by Beckett Kaplinski, 22-Nov-2026.) $)
-    ezparambasisunit $p |- ( ph -> E. a e. ZZ E. b e. ZZ
-                    ( U = ( a x. ( ( a + ( 3 x. b ) ) x. ( a - ( 3 x. b ) ) ) )
-                   /\ V = ( ( 3 x. b ) x. ( ( a + b ) x. ( a - b ) ) ) ) ) $=
-      ( wceq c3 cmul co c1 cv caddc cmin wa cz wrex cneg id oveq1 eqeq2d oveq2d
-      oveq12d anbi12d oveq2 wcel adantr cexp c9 c2 cbru simpr oveq1d cc zcnd ci
-      cfv csqrt ezquadbasis a1i simpld ax-icn 3cn sqrtcld mulcld eqeltrd addcld
-      cn0 3nn0 expcld mullidd 3eqtrd ezcubecoords flt3cubelin simprd 2rspcedvdw
-      eqtrd jca znegcld mulm1d cn cdvds wbr 3nn n2dvds3 oexpneg syl3anc 3eqtr2d
-      wn ezquadneg zexpcld 9nn nnzi 2nn0 zmulcld zsubcld 3z ezcubeform mpjaodan
-      ezrealunit ) AEUAQZDGUBZXLRHUBZSTZUCTZXLXNUDTZSTZSTZQZFXNXLXMUCTZXLXMUDTZ
-      STZSTZQZUEZHUFUGGUFUGEUAUHZQZAXKUEZYEDBBXNUCTZBXNUDTZSTZSTZQZFXNBXMUCTZBX
-      MUDTZSTZSTZQZUEDBBRCSTZUCTZBYSUDTZSTZSTZQZFYSBCUCTZBCUDTZSTZSTZQZUEGHBCUF
-      UFXLBQZXSYMYDYRUUJXRYLDUUJXLBXQYKSUUJUIUUJXOYIXPYJSXLBXNUCUJXLBXNUDUJUMUM
-      UKUUJYCYQFUUJYBYPXNSUUJXTYNYAYOSXLBXMUCUJXLBXMUDUJUMULUKUNXMCQZYMUUDYRUUI
-      UUKYLUUCDUUKYKUUBBSUUKYIYTYJUUASUUKXNYSBUCXMCRSUOZULUUKXNYSBUDUULULUMULUK
-      UUKYQUUHFUUKXNYSYPUUGSUULUUKYNUUEYOUUFSXMCBUCUOXMCBUDUOUMUMUKUNABUFUPZXKI
-      UQZACUFUPZXKJUQZYHUUDUUIYHDBRURTZUSBCUTURTZSTZSTZUDTZUUCYHDUVAQZFRBUTURTZ
-      CSTZSTZRCRURTZSTZUDTZQZYHBCDFUUNUUPADUFUPZXKKUQAFUFUPZXKLUQYHDFUAUTRVAVGS
-      TUCTZSTUCTZEBCUVLSTZUCTZRURTZSTZUAUVPSTUVPAUVMUVQQZXKPUQYHEUAUVPSAXKVBVCY
-      HUVPYHUVORYHBUVNABVDUPZXKABIVEZUQYHCUVLACVDUPZXKACJVEZUQAUVLVDUPZXKAUVLVF
-      RVHVGZSTZVDAUVLUWEQZUVLUTURTRUHQZUWFUWGUEAVIVJVKAVFUWDVFVDUPAVLVJARRVDUPA
-      VMVJVNVOVPZUQVOVQRVRUPZYHVSVJVTWAWBWCZVKYHUVAUUCQZUVHUUHQZYHBCYHBUUNVEYHC
-      UUPVEWDZVKWGYHFUVHUUHYHUVBUVIUWJWEYHUWKUWLUWMWEWGWHWFAYGUEZYEDBUHZUWOXNUC
-      TZUWOXNUDTZSTZSTZQZFXNUWOXMUCTZUWOXMUDTZSTZSTZQZUEDUWOUWORCUHZSTZUCTZUWOU
-      XGUDTZSTZSTZQZFUXGUWOUXFUCTZUWOUXFUDTZSTZSTZQZUEGHUWOUXFUFUFXLUWOQZXSUWTY
-      DUXEUXRXRUWSDUXRXLUWOXQUWRSUXRUIUXRXOUWPXPUWQSXLUWOXNUCUJXLUWOXNUDUJUMUMU
-      KUXRYCUXDFUXRYBUXCXNSUXRXTUXAYAUXBSXLUWOXMUCUJXLUWOXMUDUJUMULUKUNXMUXFQZU
-      WTUXLUXEUXQUXSUWSUXKDUXSUWRUXJUWOSUXSUWPUXHUWQUXISUXSXNUXGUWOUCXMUXFRSUOZ
-      ULUXSXNUXGUWOUDUXTULUMULUKUXSUXDUXPFUXSXNUXGUXCUXOSUXTUXSUXAUXMUXBUXNSXMU
-      XFUWOUCUOXMUXFUWOUDUOUMUMUKUNUWNBAUUMYGIUQWIZUWNCAUUOYGJUQWIZUWNUXLUXQUWN
-      DUWORURTUSUWOUXFUTURTSTSTUDTZUXKUWNDUYCQZFRUWOUTURTUXFSTSTRUXFRURTSTUDTZQ
-      ZUWNUWOUXFDFUYAUYBAUVJYGKUQAUVKYGLUQUWNUVMUVPUHZUVOUHZRURTZUWOUXFUVLSTUCT
-      ZRURTUWNUVMUVQYFUVPSTUYGAUVRYGPUQUWNEYFUVPSAYGVBVCUWNUVPUWNUVORUWNBUVNAUV
-      SYGUVTUQZUWNCUVLAUWAYGUWBUQZAUWCYGUWHUQVOVQZUWIUWNVSVJVTWJWBUWNUVOVDUPRWK
-      UPZUTRWLWMWSZUYIUYGQUYMUYNUWNWNVJUYOUWNWOVJUVORWPWQUWNUYHUYJRURUWNBCUYKUY
-      LWTVCWRWCZVKUWNUYCUXKQZUYEUXPQZUWNUWOUXFUWNUWOUYAVEUWNUXFUYBVEWDZVKWGUWNF
-      UYEUXPUWNUYDUYFUYPWEUWNUYQUYRUYSWEWGWHWFAUVAUVHDEFAUUQUUTABRIUWIAVSVJZXAA
-      USUUSUSUFUPAUSXBXCVJABUURIACUTJUTVRUPAXDVJZXAXEXEXFAUVEUVGARUVDRUFUPAXGVJ
-      ZAUVCCABUTIVUAXAJXEXEARUVFVUBACRJUYTXAXEXFKLNMOAUVMUVQEUVAUVHUVLSTUCTZSTP
-      AUVPVUCESABCUVTUWBXHULWGXJXI $.
-  $}
-
-  ${
-    $d a b c d $.  $d a b c d X $.  $d a b c d U $.  $d a b c d V $.
-    $d a b c d F $.  $d a b c d ph $.  $d u v a b c d $.
-    ezparamupunit.u $e |- ( ph -> U e. ZZ ) $.
-    ezparamupunit.v $e |- ( ph -> V e. ZZ ) $.
-    ezparamupunit.x $e |- ( ph -> X e. ( Z[] ` ( bRoU ` 3 ) ) ) $.
-    ezparamupunit.f $e |- ( ph -> F e. ( Z[] ` ( bRoU ` 3 ) ) ) $.
-    ezparamupunit.n $e |- ( ph -> ( ( abs ` F ) ^ 2 ) = 1 ) $.
-    ezparamupunit.o $e |- ( ph -> -. 2 || ( U + V ) ) $.
-    ezparamupunit.e $e |- ( ph
-                              -> ( U + ( V x. ( 1 + ( 2 x. ( bRoU ` 3 ) ) ) ) )
-                                 = ( F x. ( X ^ 3 ) ) ) $.
-    $( A cube up to a norm-one multiplier has the integer coordinate
-       factorizations needed for infinite descent when the input coordinate sum
-       is odd.  Proof prepared with AI assistance from OpenAI Codex.
-       (Contributed by Beckett Kaplinski, 22-Nov-2026.) $)
-    ezparamupunit $p |- ( ph -> E. a e. ZZ E. b e. ZZ
-                    ( U = ( a x. ( ( a + ( 3 x. b ) ) x. ( a - ( 3 x. b ) ) ) )
-                   /\ V = ( ( 3 x. b ) x. ( ( a + b ) x. ( a - b ) ) ) ) ) $=
-      ( cmul co caddc cz wcel ad2antrr vc vd cv c1 cbru cfv cexp wceq wrex cmin
-      c2 c3 wa caz ezcubebasis syl simplrl simplrr cabs cdvds wbr eqcomd oveq2d
-      wn simpr eqtrd ezparambasisunit ex rexlimdvva mpd ) AUAUCZUBUCZUDUKULUEUF
-      ZOPQPZOPQPULUGPZEULUGPZUHZUBRUIUARUIZBFUCZVSULGUCZOPZQPVSWAUJPOPOPUHDWAVS
-      VTQPVSVTUJPOPOPUHUMGRUIFRUIZAEVMUNUFZSVRJEUAUBUOUPAVQWBUAUBRRAVKRSZVLRSZU
-      MZUMZVQWBWGVQUMZVKVLBCDFGAWDWEVQUQAWDWEVQURABRSWFVQHTADRSWFVQITACWCSWFVQK
-      TACUSUFUKUGPUDUHWFVQLTAUKBDQPUTVAVDWFVQMTWHBDVNOPQPZCVPOPZCVOOPAWIWJUHWFV
-      QNTWHVPVOCOWHVOVPWGVQVEVBVCVFVGVHVIVJ $.
-  $}
 
 
 $(
