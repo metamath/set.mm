@@ -93,6 +93,12 @@ make a github issue.)
 
 DONE:
 Date      Old         New         Notes
+28-Dec-26 ---         ---         Moved section "Adjunction of a complex number
+                                  to the ring of integers" from AV's mathbox
+                                  to main set.mm
+28-Dec-26 linplyfv    [same]      Moved from AV's mathbox to main set.mm
+28-Dec-26 linply2cfv  [same]      Moved from AV's mathbox to main set.mm
+28-Dec-26 linply      [same]      Moved from AV's mathbox to main set.mm
 23-Dec-26 f1ssf1      funcnvss    Functionality antecedent removed
 22-Dec-26 r19.29af    rexlimddv2f
 22-Dec-26 r19.29af2   rexlimddv2f2
