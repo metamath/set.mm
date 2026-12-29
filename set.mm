@@ -400614,8 +400614,8 @@ $)
        ` 1 - 2 ^ ( 1 - s ) ` , which has zeroes other than ` 1 ` .  To extract
        the correct value of the zeta function at these points, we extend the
        divided alternating zeta function by continuity.  (Contributed by Mario
-       Carneiro, 18-Jul-2014.) Exponent corrected with AI assistance from
-       OpenAI Codex. (Revised by Owen Orger, 20-Dec-2026.) $)
+       Carneiro, 18-Jul-2014.)  Exponent corrected with AI assistance from
+       OpenAI Codex.  (Revised by Owen Orger, 20-Dec-2026.) $)
     df-zeta $a |- zeta = ( iota_ f e. ( ( CC \ { 1 } ) -cn-> CC )
       A. s e. ( CC \ { 1 } ) ( ( 1 - ( 2 ^c ( 1 - s ) ) ) x. ( f ` s ) ) =
       sum_ n e. NN0 ( sum_ k e. ( 0 ... n ) ( ( ( -u 1 ^ k ) x. ( n _C k ) ) x.
