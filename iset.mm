@@ -187338,6 +187338,27 @@ $)
       FVVGUWDVEZVVJVEUUQYTUURUVFUVCUWDUVJUVEUWBUVRVWHUUTWBUVAUFUVBYM $.
   $}
 
+  ${
+    $d ph k y $.  $d B k $.  $d D k y $.  $d I f k y $.  $d P k y $.
+    $d R f k y $.  $d W y k $.  $d X f k y $.  $d .0. f k y $.
+    mplcoe4.p $e |- P = ( I mPoly R ) $.
+    mplcoe4.z $e |- .0. = ( 0g ` R ) $.
+    mplcoe4.b $e |- B = ( Base ` P ) $.
+    mplcoe4fi.i $e |- ( ph -> I e. Fin ) $.
+    mplcoe4.r $e |- ( ph -> R e. Ring ) $.
+    mplcoe4.x $e |- ( ph -> X e. B ) $.
+    $( Decompose a polynomial into a finite sum of scaled monomials.
+       (Contributed by Stefan O'Rear, 8-Mar-2015.) $)
+    mplcoe4fi $p |- ( ph -> X = ( P gsum ( k e. ( NN0 ^m I ) |->
+        ( y e. ( NN0 ^m I ) |-> if ( y = k , ( X ` k ) , .0. ) ) ) ) ) $=
+      ( co cfv cmpt cgsu eqid cn0 cmap weq cur cif cvsca mplcoe1fi wcel cbs cfn
+      cv wa adantr crg simpr mplbasss psrelbasfi ffvelcdmda mplmon2fi mpteq2dva
+      cmps sselid oveq2d eqtrd ) AHDFUAGUBPZFUKZHQZBVEBFUCZEUDQZIUERDUFQZPZRZSP
+      DFVEBVEVHVGIUERZRZSPABCDEVJVIFGHIJKVITZMLVJTZNOUGAVLVNDSAFVEVKVMAVFVEUHZU
+      LBEUIQZDEVJVIGVFVGIJVPVOKVRTZAGUJUHVQMUMAEUNUHVQNUMAVQUOAVEVRVFHAGEVAPZUI
+      QZEVTGVRHVTTZVSMWATZACWAHWADEVTCGJWBLWCUPOVBUQURUSUTVCVD $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
