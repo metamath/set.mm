@@ -223273,6 +223273,18 @@ $)
       FDAUPBCUPUGUHUMUOJUPUIUJ $.
   $}
 
+  $( Sum of exponents law for cardinal arithmetic.  The proof uses ~ pw1mapen
+     which lets us use the ` ^m ` notation to express the number of subsets of
+     a set (and thus apply ~ mapdjuen ).  (Contributed by Mario Carneiro,
+     15-May-2015.) $)
+  pwdjuen $p |- ( ( A e. V /\ B e. W ) ->
+      ~P ( A |_| B ) ~~ ( ~P A X. ~P B ) ) $=
+    ( wcel wa cdju cpw c1o cmap co cen wbr cxp djuex pw1mapen con0 entr syl2anc
+    cvv syl ensymd pw1on mapdjuen mp3an1 xpen syl2an ) ACEZBDEZFZABGZHZIHZUKJKZ
+    LMUNAHZBHZNZLMZULUQLMUJUNULUJUKTEUNULLMABCDOUKTPUAUBUJUNUMAJKZUMBJKZNZLMZVA
+    UQLMZURUMQEUHUIVBUCUMABQCDUDUEUHUSUOLMUTUPLMVCUIACPBDPUSUOUTUPUFUGUNVAUQRSU
+    LUNUQRS $.
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
