@@ -11318,13 +11318,6 @@ intuitionistic and it is lightly used in set.mm</TD>
 </TR>
 
 <TR>
-  <TD>harmonic</TD>
-  <TD><I>none</I></TD>
-  <TD>Should be feasible once we get climcnds (or a similar
-  theorem).  A Metamath 100 theorem but otherwise unused in set.mm.</TD>
-</TR>
-
-<TR>
   <TD>geoserg</TD>
   <TD>~ geosergap</TD>
   <TD>Not equal is changed to apart</TD>
@@ -12410,9 +12403,9 @@ intuitionistic and it is lightly used in set.mm</TD>
 </tr>
 
 <tr>
-  <td>~ df-gsumfi</td>
+  <td>~ df-gsumfsupp</td>
   <td>... and an alternate syntax ` gsum ` for sums indexed
-  by finite sets where the order does not matter</td>
+  by finitely supported functions where the order does not matter</td>
 </tr>
 
 <TR>
@@ -14729,7 +14722,7 @@ intuitionistic and it is lightly used in set.mm</TD>
 
 <tr>
   <td>snifpsrbag</td>
-  <td>~ snifpsrbagfi</td>
+  <td>~ snifpsrbagfifi</td>
   <td>adds conditions that the index set is finite and that
   ` X ` is an element of the index set</td>
 </tr>
@@ -14854,8 +14847,8 @@ intuitionistic and it is lightly used in set.mm</TD>
 
 <tr>
   <td>psrcom</td>
-  <td><i>none</i></td>
-  <td>depends on a variety of ` mPwSer ` and ` gsum ` theorems</td>
+  <td>~ psrcomfi</td>
+  <td>for a finite number of variables</td>
 </tr>
 
 <tr>
@@ -14879,9 +14872,8 @@ intuitionistic and it is lightly used in set.mm</TD>
 
 <tr>
   <td>psrcrng</td>
-  <td><i>none</i></td>
-  <td>presumably provable (for a finite number of variables)
-  if we have psrcom</td>
+  <td>~ psrcrngfi</td>
+  <td>for a finite number of variables</td>
 </tr>
 
 <tr>
@@ -15020,28 +15012,9 @@ intuitionistic and it is lightly used in set.mm</TD>
 </tr>
 
 <tr>
-  <td>mplsca</td>
-  <td><i>none</i></td>
-  <td>since we have ~ ressscag it would appear we just
-  need psrsca</td>
-</tr>
-
-<tr>
-  <td>mplvsca2</td>
-  <td><i>none</i></td>
-  <td>the set.mm theorem would seem to only need small changes</td>
-</tr>
-
-<tr>
-  <td>mplvsca</td>
-  <td><i>none</i></td>
-  <td>the set.mm proof uses mplvsca2 and psrvsca</td>
-</tr>
-
-<tr>
   <td>mplvscaval</td>
   <td><i>none</i></td>
-  <td>the set.mm proof uses mplvsca</td>
+  <td>presumably provable, perhaps with small changes</td>
 </tr>
 
 <tr>
@@ -15051,9 +15024,15 @@ intuitionistic and it is lightly used in set.mm</TD>
 </tr>
 
 <tr>
-  <td>mpllmod , mpllmodd</td>
-  <td><i>none</i></td>
-  <td>may be possible now that we have ~ psrlmod and ~ mpllssfi</td>
+  <td>mpllmod</td>
+  <td>~ mpllmodfi</td>
+  <td>requires a finite index set</td>
+</tr>
+
+<tr>
+  <td>mpllmodd</td>
+  <td>~ mpllmodfid</td>
+  <td>requires a finite index set</td>
 </tr>
 
 <tr>
@@ -15067,13 +15046,21 @@ intuitionistic and it is lightly used in set.mm</TD>
   <td>mpllvec</td>
   <td><i>none</i></td>
   <td>would appear to be feasible given development of
-  vector spaces, mplsca , and mpllmod</td>
+  vector spaces (we do have ~ mpllmodfi )</td>
 </tr>
 
 <tr>
-  <td>mplcrng , mplcrngd</td>
-  <td><i>none</i></td>
-  <td>would appear to be feasible if we have psrcrng</td>
+  <td>mplcrng</td>
+  <td>~ mplcrngfi</td>
+  <td>requires polynomials to have a finite number of
+  variables</td>
+</tr>
+
+<tr>
+  <td>mplcrngd</td>
+  <td>~ mplcrngfid</td>
+  <td>requires polynomials to have a finite number of
+  variables</td>
 </tr>
 
 <tr>
@@ -15152,6 +15139,31 @@ intuitionistic and it is lightly used in set.mm</TD>
 </tr>
 
 <tr>
+  <td>mplcoe1</td>
+  <td>~ mplcoe1fi</td>
+  <td>for a finite index set</td>
+</tr>
+
+<tr>
+  <td>mplcoe3</td>
+  <td>~ mplcoe3fi</td>
+  <td>for a finite index set</td>
+</tr>
+
+<tr>
+  <td>mplcoe5lem</td>
+  <td><i>none</i></td>
+  <td>not needed because ~ mplcoe5fi requires a commutative
+  ring</td>
+</tr>
+
+<tr>
+  <td>mplcoe5</td>
+  <td>~ mplcoe5fi</td>
+  <td>for a finite index set and commutative ring</td>
+</tr>
+
+<tr>
   <td>evlslem4</td>
   <td><i>none</i></td>
   <td>this would appear to be doable only if the ring has
@@ -15198,7 +15210,7 @@ intuitionistic and it is lightly used in set.mm</TD>
 <tr>
   <td>evlslem1</td>
   <td><i>none</i></td>
-  <td>the set.mm proof uses mplascl , evlslem3 , mplassa , mplsca ,
+  <td>the set.mm proof uses mplascl , evlslem3 , mplassa ,
   evlslem6 , evlslem2 , and gsumpt</td>
 </tr>
 
@@ -20064,13 +20076,6 @@ of Transcendental Numbers</td>
   </tr>
 
   <tr>
-    <td>34.  Divergence of the Harmonic Series</td>
-    <td>The set.mm proof depends on climcnds .
-    Seems like this should be provable one way or
-    another.</td>
-  </tr>
-
-  <tr>
     <td>35.  Taylor's Theorem</td>
     <td>The set.mm proof depends on df-tsms , df-flf, df-tayl ,
     df-dvn , and df-dgr .</td>
@@ -20087,7 +20092,7 @@ of Transcendental Numbers</td>
     seen in set.mm see <a
     href="#missing-amgmlem" >entry for theorem amgmlem
     above</a> .  As for notation we could
-    use the ` gsum ` ( ~ df-gsumfi ) notation (roughly as
+    use the ` gsum ` ( ~ df-gsumfsupp ) notation (roughly as
     set.mm does). We could also make a version
     using the ` sum_ ` ( ~ df-sumdc ) and ` prod_ `
     ( ~ df-proddc ) notations.
