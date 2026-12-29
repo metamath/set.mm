@@ -282507,101 +282507,6 @@ $)
   $}
 
   ${
-    $d x y z R $.
-    $( The rational numbers form a division subring of the complex numbers.
-       (Contributed by Mario Carneiro, 4-Dec-2014.) $)
-    qsubdrg $p |-
-        ( QQ e. ( SubRing ` CCfld ) /\ ( CCfld |`s QQ ) e. DivRing ) $=
-      ( vx vy cq cv qcn qaddcl qnegcl cz c1 1z sselii qmulcl qreccl cnsubdrglem
-      zssq ) ABCADZEPBDZFPGHCIOJKPQLPMN $.
-
-    $( The integers form a subring of the complex numbers.  (Contributed by
-       Mario Carneiro, 4-Dec-2014.) $)
-    zsubrg $p |- ZZ e. ( SubRing ` CCfld ) $=
-      ( vx vy cz cv zcn zaddcl znegcl 1z zmulcl cnsubrglem ) ABCADZEKBDZFKGHKLI
-      J $.
-
-    $( The gaussian integers form a subring of the complex numbers.
-       (Contributed by Mario Carneiro, 4-Dec-2014.) $)
-    gzsubrg $p |- Z[i] e. ( SubRing ` CCfld ) $=
-      ( vx vy cgz cv gzcn gzaddcl gznegcl c1 cz 1z zgz ax-mp gzmulcl cnsubrglem
-      wcel ) ABCADZEPBDZFPGHIOHCOJHKLPQMN $.
-
-    $( The nonnegative integers form a submonoid of the complex numbers.
-       (Contributed by Mario Carneiro, 18-Jun-2015.) $)
-    nn0subm $p |- NN0 e. ( SubMnd ` CCfld ) $=
-      ( vx vy cn0 cv nn0cn nn0addcl 0nn0 cnsubmlem ) ABCADZEIBDFGH $.
-
-    $( The nonnegative reals form a submonoid of the complex numbers.
-       (Contributed by Mario Carneiro, 20-Jun-2015.) $)
-    rege0subm $p |- ( 0 [,) +oo ) e. ( SubMnd ` CCfld ) $=
-      ( vx vy cc0 cpnf cico co cv wcel rge0ssre sseli recnd 0e0icopnf cnsubmlem
-      cr ge0addcl ) ABCDEFZAGZPHQPNQIJKQBGOLM $.
-
-    $( The regular absolute value function on the complex numbers is in fact an
-       absolute value under our definition.  (Contributed by Mario Carneiro,
-       4-Dec-2014.) $)
-    absabv $p |- abs e. ( AbsVal ` CCfld ) $=
-      ( vx vy cabs ccnfld cfv wcel wtru caddc cmul cc0 wceq a1i wne wbr 3adant1
-      cc cv wa co ad2ant2r cabv eqidd cbs cnfldbas cplusg cnfldadd cnfldmul c0g
-      cmulr cnfld0 crg cnring cr wf absf clt absgt0 biimpa absmul abstri isabvd
-      abs0 cle mptru ) CDUAEZFGABVEPHDICJGVEUBPDUCEKGUDLHDUEEKGUFLIDUIEKGUGLJDU
-      HEKGUJLDUKFGULLPUMCUNGUOLJCEJKGVBLAQZPFZVFJMZJVFCEZUPNZGVGVHVJVFUQUROVGVH
-      RZBQZPFZVLJMZRZVFVLISCEVIVLCEZISKZGVGVMVQVHVNVFVLUSTOVKVOVFVLHSCEVIVPHSVC
-      NZGVGVMVRVHVNVFVLUTTOVAVD $.
-
-    $( The integers are a subset of any subring of the complex numbers.
-       (Contributed by Mario Carneiro, 15-Oct-2015.) $)
-    zsssubrg $p |- ( R e. ( SubRing ` CCfld ) -> ZZ C_ R ) $=
-      ( vx ccnfld csubrg cfv wcel cz cv wa c1 cmg co cmul wceq ax-1cn cnfldmulg
-      cc simpr sylancl adantr zcn adantl mulridd eqtrd csubg subrgsubg subrg1cl
-      cnfld1 eqid subgmulgcl syl3anc eqeltrrd ex ssrdv ) ACDEFZBGAUOBHZGFZUPAFU
-      OUQIZUPJCKEZLZUPAURUTUPJMLZUPURUQJQFUTVANUOUQRZOUPJPSURUPUQUPQFUOUPUAUBUC
-      UDURACUEEFZUQJAFZUTAFUOVCUQACUFTVBUOVDUQACJUHUGTAUSCUPJUSUIUJUKULUMUN $.
-
-    $( The rational numbers are a subset of any subfield of the complex
-       numbers.  (Contributed by Mario Carneiro, 15-Oct-2015.) $)
-    qsssubdrg $p |- ( ( R e. ( SubRing ` CCfld ) /\
-      ( CCfld |`s R ) e. DivRing ) -> QQ C_ R ) $=
-      ( vz vx vy ccnfld cfv wcel co wa cq cv cdiv wceq cn wrex cz ad2antrr eqid
-      sseldd cc0 csubrg cdr elq cdvr cbs crg cui drngring ad2antlr wss zsssubrg
-      cress subrgbas sseqtrd simprl c0g wne nnz ad2antll nnne0 cnfld0 subrg0 wb
-      neeqtrd drngunit dvrcl syl3anc simpll cnflddiv subrgdv 3eltr4d syl5ibrcom
-      mpbir2and eleq1 rexlimdvva biimtrid ssrdv ) AEUAFGZEAULHZUBGZIZBJABKZJGWB
-      CKZDKZLHZMZDNOCPOWAWBAGZCDWBUCWAWFWGCDPNWAWCPGZWDNGZIZIZWGWFWEAGWKWCWDVSU
-      DFZHZVSUEFZWEAWKVSUFGZWCWNGWDVSUGFZGZWMWNGVTWOVRWJVSUHUIWKPWNWCWKPAWNVRPA
-      UJVTWJAUKQZVRAWNMVTWJAEVSVSRZUMQZUNZWAWHWIUOZSWKWQWDWNGZWDVSUPFZUQZWKPWNW
-      DXAWIWDPGWAWHWDURUSSWKWDTXDWIWDTUQWAWHWDUTUSVRTXDMVTWJAEVSTWSVAVBQVDVTWQX
-      CXEIVCVRWJWNVSWPWDXDWNRZWPRZXDRVEUIVMZWNWLVSWPWCWDXFXGWLRZVFVGWKVRWCAGWQW
-      EWMMVRVTWJVHWKPAWCWRXBSXHALEVSWPWLWCWDWSVIXGXIVJVGWTVKWBWEAVNVLVOVPVQ $.
-
-    $( There are no subrings of the complex numbers strictly between ` RR ` and
-       ` CC ` .  (Contributed by Mario Carneiro, 15-Oct-2015.) $)
-    cnsubrg $p |- ( ( R e. ( SubRing ` CCfld ) /\ RR C_ R ) ->
-      R e. { RR , CC } ) $=
-      ( vx ccnfld cfv wcel cr wss wa cc wceq c0 simplr syl ci co caddc ad2antll
-      cmul sseldd syl3anc vy csubrg cpr wo cdif ssdif0 simpr eqssd sylan2br wne
-      orcd cv wex n0 simpll cnfldbas subrgss cre cim replim recl c1 cdiv ax-icn
-      a1i eldifi adantl recnd wn cc0 eldifn wb reim0b necon3bbid mpbid divcan4d
-      imcl mulcl sylancr divrecd eqtr3d cneg cmin negsubd oveq1d pncan2d 3eqtrd
-      recld renegcld cnfldadd subrgacl eqeltrrd rereccld cnfldmul subrgmcl expr
-      eqeltrd adantrr ssrdv olcd ex exlimdv imp sylan2b pm2.61dane elprg adantr
-      mpbird ) ACUBDZEZFAGZHZAFIUCEZAFJZAIJZUDZXLXPAFUEZKXQKJXLAFGZXPAFUFXLXRHZ
-      XNXOXSAFXLXRUGXJXKXRLUHUKUIXQKUJXLBULZXQEZBUMZXPBXQUNXLYBXPXLYAXPBXLYAXPX
-      LYAHZXOXNYCAIYCXJAIGXJXKYAUOZAICUPUQMZYCUAIAXLYAUAULZIEZYFAEXLYAYGHZHZYFY
-      FURDZNYFUSDZROZPOZAYGYFYMJXLYAYFUTQYIXJYJAEYLAEZYMAEXJXKYHUOZYIFAYJXJXKYH
-      LZYGYJFEXLYAYFVAQSYIXJNAEZYKAEYNYOXLYAYQYGYCNNXTUSDZROZVBYRVCOZROZAYCYSYR
-      VCONUUAYCNYRNIEZYCVDVEYCYRYCXTIEZYRFEYCAIXTYEYAXTAEZXLXTAFVFVGZSZXTVQMZVH
-      ZYCXTFEZVIZYRVJUJZYAUUJXLXTAFVKVGYCUUCUUJUUKVLUUFUUCUUIYRVJXTVMVNMVOZVPYC
-      YSYRYCUUBYRIEYSIEVDUUHNYRVRVSZUUHUULVTWAYCXJYSAEYTAEUUAAEYDYCXTXTURDZWBZP
-      OZYSAYCUUPXTUUNWCOUUNYSPOZUUNWCOYSYCXTUUNUUFYCUUNYCXTUUFWHZVHZWDYCXTUUQUU
-      NWCYCUUCXTUUQJUUFXTUTMWEYCUUNYSUUSUUMWFWGYCXJUUDUUOAEUUPAEYDUUEYCFAUUOXJX
-      KYALZYCUUNUURWISAPCXTUUOWJWKTWLYCFAYTUUTYCYRUUGUULWMSACRYSYTWNWOTWQWRYIFA
-      YKYPYGYKFEXLYAYFVQQSACRNYKWNWOTAPCYJYLWJWKTWQWPWSUHWTXAXBXCXDXEXJXMXPVLXK
-      AFIXIXFXGXH $.
-  $}
-
-  ${
     $d x y A $.  $d x y M $.
     cnmgpabl.m $e |- M = ( ( mulGrp ` CCfld ) |`s ( CC \ { 0 } ) ) $.
     $( The unit group of the complex numbers is an abelian group.  (Contributed
@@ -282645,159 +282550,6 @@ $)
     rpmsubg $p |- RR+ e. ( SubGrp ` M ) $=
       ( vx vy crp cv rpcn rpne0 rpmulcl 1rp rpreccl cnmsubglem ) CDEABCFZGMHMDF
       IJMKL $.
-  $}
-
-  ${
-    gzrng.1 $e |- Z = ( CCfld |`s Z[i] ) $.
-    $( Lemma for ~ gzrngunit .  (Contributed by Mario Carneiro, 4-Dec-2014.) $)
-    gzrngunitlem $p |- ( A e. ( Unit ` Z ) -> 1 <_ ( abs ` A ) ) $=
-      ( cfv wcel c1 cle wbr c2 cexp co cc0 cgz ccnfld wceq wb gzsubrg ax-mp syl
-      mp2b cui cabs sq1 cn ax-1ne0 csubrg subrgring eqid csubg subrgsubg cnfld0
-      crg c0g subg0 cur cnfld1 subrg1 0unit nemtbir wn cn0 cbs unitcl gzabssqcl
-      wo subrgbas elnn0 sylib ord gzcn abscld recnd sqeq0 abs00ad eleq1 biimpcd
-      cc sylbid syld mt3i nnge1d eqbrtrid cr absge0d 0le1 le2sq mpanl12 syl2anc
-      wa 1re mpbird ) ABUADZEZFAUBDZGHZFIJKZWNIJKZGHZWMWPFWQGUCWMWQWMWQUDEZLWLE
-      ZWTFLUEMNUFDEZBULEWTFLOPQMNBCUGBWLFLWLUHZXAMNUIDELBUMDOQMNUJMNBLCUKUNTXAF
-      BUODOQMNBFCUPUQRURTUSWMWSUTWQLOZWTWMWSXCWMWQVAEZWSXCVEWMAMEZXDMBWLAXAMBVB
-      DOQMNBCVFRXBVCZAVDSWQVGVHVIWMXCWNLOZWTWMWNVQEXCXGPWMWNWMAWMXEAVQEXFAVJSZV
-      KZVLWNVMSWMXGALOZWTWMAXHVNXJWMWTALWLVOVPVRVRVSVTWAWBWMWNWCEZLWNGHZWOWRPZX
-      IWMAXHWDFWCELFGHXKXLWIXMWJWEFWNWFWGWHWK $.
-
-    $( The units on ` ZZ [ _i ] ` are the gaussian integers with norm ` 1 ` .
-       (Contributed by Mario Carneiro, 4-Dec-2014.) $)
-    gzrngunit $p |- ( A e. ( Unit ` Z ) <->
-      ( A e. Z[i] /\ ( abs ` A ) = 1 ) ) $=
-      ( cfv wcel cgz cabs c1 wceq ccnfld gzsubrg ax-mp eqid cle wbr cdiv co cc0
-      cc wne cui wa csubrg cbs subrgbas unitcl cinvr subrginv mpan gzcn 0red cr
-      syl 1re a1i clt 0lt1 gzrngunitlem ltletrd gt0ne0d abs00ad necon3bid mpbid
-      abscld cnfldinv syl2anc subrgring unitinvcl eqeltrrd 1cnd absdivd breqtrd
-      eqtr3d 1div1e1 abs1 eqcomi oveq1i 3brtr4g wb lerec syl22anc mpbird letri3
-      crg sylancl mpbir2and jca csn cdif adantr simpr ax-1ne0 fveq2 abs0 eqtrdi
-      eqnetrd necon3i eldifsn sylanbrc simpl ccj cmul cexp absvalsqd oveq1d sq1
-      c2 cjcld divcan3d 3eqtr2d gzcjcl eqeltrd cnfldbas cnfld0 cndrng subrgunit
-      w3a drngui syl3anbrc impbii ) ABUADZEZAFEZAGDZHIZUBZYBYCYEFBYAAFJUCDEZFBU
-      DDIKFJBCUELYAMZUFZYBYEYDHNOZHYDNOZYBYJHHPQZHYDPQZNOZYBHHGDZYDPQZYLYMNYBHH
-      APQZGDZYPNYBYQYAEHYRNOYBABUGDZDZYQYAYBAJUGDZDZYTYQYGYBUUBYTIKFJBYAUUAYSAC
-      UUAMZYHYSMZUHUIYBASEZARTZUUBYQIZYBYCUUEYIAUJZUMZYBYDRTZUUFYBYDYBRHYDYBUKH
-      ULEZYBUNUOZYBAUUIVDZRHUPOZYBUQUOZABCURZUSZUTYBYDRARYBAUUIVAVBVCZAVEZVFVMB
-      WDEZYBYTYAEYGUUTKFJBCVGLBYAYSAYHUUDVHUIVIYQBCURUMYBHAYBVJUUIUURVKVLVNHYOY
-      DPYOHVOVPVQVRYBYDULEZRYDUPOUUKUUNYJYNVSUUMUUQUULUUOYDHVTWAWBUUPYBUVAUUKYE
-      YJYKUBVSUUMUNYDHWCWEWFWGYFASRWHWIZEZYCUUBFEZYBYFUUEUUFUVCYCUUEYEUUHWJZYFU
-      UJUUFYFYDHRYCYEWKZHRTYFWLUOWPARYDRARIYDRGDRARGWMWNWOWQUMZASRWRWSYCYEWTYFU
-      UBAXADZFYFUUBYQAUVHXBQZAPQUVHYFUUEUUFUUGUVEUVGUUSVFYFUVIHAPYFYDXGXCQZUVIH
-      YFAUVEXDYFUVJHXGXCQHYFYDHXGXCUVFXEXFWOVMXEYFUVHAYFAUVEXHUVEUVGXIXJYCUVHFE
-      YEAXKWJXLYGYBUVCYCUVDXQVSKFJBUVBUUAYAACSJRXMXNXOXRYHUUCXPLXSXT $.
-  $}
-
-  ${
-    $d f k n x A $.  $d f n x B $.  $d f k n x ph $.
-    gsumfsum.1 $e |- ( ph -> A e. Fin ) $.
-    gsumfsum.2 $e |- ( ( ph /\ k e. A ) -> B e. CC ) $.
-    $( Relate a group sum on ` CCfld ` to a finite sum on the complex numbers.
-       (Contributed by Mario Carneiro, 28-Dec-2014.) $)
-    gsumfsum $p |- ( ph -> ( CCfld gsum ( k e. A |-> B ) ) = sum_ k e. A B ) $=
-      ( vf vx c0 wceq ccnfld cgsu co csu cfv wcel cv wa cc0 cc vn cmpt chash cn
-      c1 cfz wf1o wex mpteq1 mpt0 eqtrdi oveq2d cnfld0 gsum0 sum0 eqtr4i sumeq1
-      wi eqtr4d a1i caddc ccom cseq cfn csupp ccntz cnfldbas cnfldadd eqid cmnd
-      crg cnring ringmnd mp1i adantr wf fmpttd ccmn ringcmn cntzcmnf simprl wf1
-      simprr f1of1 syl crn suppssdm fssdm wfo f1ofo forn 3syl sseqtrrd gsumval3
-      sumfc fveq2 ffvelcdmda f1of fvco3 sylan fsum eqtr3id expr exlimdv expimpd
-      wo fz1f1o mpjaod ) ABIJZKDBCUBZLMZBCDNZJZBUCOZUDPZUEXNUFMZBGQZUGZGUHZRZXI
-      XMURAXIXKICDNZXLXIXKKILMZYAXIXJIKLXIXJDICUBIDBICUIDCUJUKULYBSYAKSUMUNCDUO
-      UPUKBICDUQUSUTAXOXSXMAXORXRXMGAXOXRXMAXOXRRZRZXKXNVAXJXQVBZUEVCOZXLYDBTVA
-      XJKXQXNVDYESVEMZSKVFOZVGUMVHYHVIZKVKPZKVJPYDVLKVMVNABVDPZYCEVOABTXJVPYCAD
-      BCTFVQVOZYDBTXJKYHVGYIYJKVRPYDVLKVSVNYLVTAXOXRWAZYDXRXPBXQWBAXOXRWCZXPBXQ
-      WDWEYDXJSVEMZBXQWFZYDBTYOXJXJSWGYLWHYDXRXPBXQWIYPBJYNXPBXQWJXPBXQWKWLWMYG
-      VIWNYDXLBHQZXJOZHNYFBCHDWOYDBYRUAQZXQOZXJOZHUAXQYEXNYQYTXJWPYMYNYDBTYQXJY
-      LWQYDXPBXQVPZYSXPPYSYEOUUAJYDXRUUBYNXPBXQWRWEXPBYSXJXQWSWTXAXBUSXCXDXEAYK
-      XIXTXFEBGXGWEXH $.
-  $}
-
-  ${
-    $d k A $.  $d k x ph $.
-    regsumfsum.1 $e |- ( ph -> A e. Fin ) $.
-    regsumfsum.2 $e |- ( ( ph /\ k e. A ) -> B e. RR ) $.
-    $( Relate a group sum on ` ( CCfld |``s RR ) ` to a finite sum on the
-       reals.  Cf. ~ gsumfsum .  (Contributed by Thierry Arnoux,
-       7-Sep-2018.) $)
-    regsumfsum $p |- ( ph -> ( ( CCfld |`s RR ) gsum ( k e. A |-> B ) )
-                         = sum_ k e. A B ) $=
-      ( vx ccnfld cgsu co cr cc caddc cvv cc0 wcel a1i cv wa wceq cress csu cfn
-      cmpt cnfldbas cnfldadd eqid cnfldex ax-resscn fmpttd 0red addlidd addridd
-      wss simpr jca gsumress recnd gsumfsum eqtr3d ) AHDBCUDZIJHKUAJZVAIJBCDUBA
-      GBLMKVAHVBNUCOUEUFVBUGHNPAUHQEKLUNAUIQADBCKFUJAUKAGRZLPZSZOVCMJVCTVCOMJVC
-      TVEVCAVDUOZULVEVCVFUMUPUQABCDEADRBPSCFURUSUT $.
-  $}
-
-  ${
-    $d x y z A $.  $d y z M $.  $d y z N $.
-    expmhm.1 $e |- N = ( CCfld |`s NN0 ) $.
-    expmhm.2 $e |- M = ( mulGrp ` CCfld ) $.
-    $( Exponentiation is a monoid homomorphism from addition to multiplication.
-       (Contributed by Mario Carneiro, 18-Jun-2015.) $)
-    expmhm $p |- ( A e. CC -> ( x e. NN0 |-> ( A ^ x ) ) e. ( N MndHom M ) ) $=
-      ( vy vz cc wcel cn0 cexp co caddc cfv cmul wceq cc0 ax-mp ccnfld cv wf c1
-      cmpt wral cmhm expcl fmpttd expadd 3expb nn0addcl adantl oveq2 eqid fvmpt
-      wa ovex syl oveqan12d 3eqtr4d ralrimivva 0nn0 exp0 eqtrid csubmnd nn0subm
-      cmnd w3a submmnd crg cnring ringmgp pm3.2i submbas cnfldbas mgpbas cplusg
-      cbs cnfldadd ressplusg cnfldmul mgpplusg c0g cnfld0 subm0 ringidval ismhm
-      cnfld1 mpbiran syl3anbrc ) BIJZKIAKBAUAZLMZUDZUBZGUAZHUAZNMZWNOZWPWNOZWQW
-      NOZPMZQZHKUEGKUEZRWNOZUCQZWNDCUFMJZWKAKWMIBWLUGUHWKXCGHKKWKWPKJZWQKJZUPZU
-      PZBWRLMZBWPLMZBWQLMZPMZWSXBWKXHXIXLXOQBWPWQUIUJXKWRKJZWSXLQXJXPWKWPWQUKUL
-      AWRWMXLKWNWLWRBLUMWNUNZBWRLUQUOURXJXBXOQWKXHXIWTXMXAXNPAWPWMXMKWNWLWPBLUM
-      XQBWPLUQUOAWQWMXNKWNWLWQBLUMXQBWQLUQUOUSULUTVAWKXEBRLMZUCRKJXEXRQVBARWMXR
-      KWNWLRBLUMXQBRLUQUOSBVCVDXGDVGJZCVGJZUPWOXDXFVHXSXTKTVEOZJZXSVFKDTEVISTVJ
-      JXTVKTCFVLSVMGHKINPDCWNUCRYBKDVROQVFKDTEVNSITCFVOVPYBNDVQOQVFKNTDYAEVSVTS
-      TPCFWAWBYBRDWCOQVFKDTREWDWESTUCCFWHWFWGWIWJ $.
-  $}
-
-  ${
-    $d x y z $.
-    $( The nonnegative integers form a semiring (commutative by ~ subcmn ).
-       (Contributed by Thierry Arnoux, 1-May-2018.) $)
-    nn0srg $p |- ( CCfld |`s NN0 ) e. SRing $=
-      ( vx vy vz ccnfld cn0 co wcel ccmn cfv cmnd caddc cmul wceq wa wral ax-mp
-      cc0 eqid cvv cc cress csrg cmgp cv csubmnd cnring ringcmn nn0subm submcmn
-      crg mp2an nn0ex mgpress wss c1 nn0sscn 1nn0 nn0mulcl rgen2 w3a wb ringmgp
-      cnfldbas mgpbas cnfld1 cnfldmul mgpplusg issubm mpbir3an submmnd eqeltrri
-      ringidval simpl nn0cnd simprl simprr adddid adddird jca ralrimivva mul02d
-      nn0cn mul01d jca32 rgen ressbas2 cplusg cnfldadd ressplusg cmulr ressmulr
-      cbs c0g ringmnd 0nn0 cnfld0 ress0g mp3an issrg ) DEUAFZUBGWTHGZWTUCIZJGAU
-      DZBUDZCUDZKFLFXCXDLFZXCXELFZKFMZXCXDKFXELFXGXDXELFKFMZNZCEOBEOZQXCLFQMZXC
-      QLFQMZNNZAEODHGZEDUEIGXADUJGZXOUFDUGPZUHEDWTWTRZUIUKDUCIZEUAFZXBJXOESGZXT
-      XBMXQULEDWTXSHSXRXSRZUMUKEXSUEIGZXTJGYCETUNZUOEGZXFEGZBEOAEOZUPUQYFABEEXC
-      XDURUSXSJGZYCYDYEYGUTVAXPYHUFDXSYBVBPABTLEXSUOTDXSYBVCVDDUOXSYBVEVLDLXSYB
-      VFVGVHPVIEXTXSXTRVJPVKXNAEXCEGZXKXLXMYIXJBCEEYIXDEGZXEEGZNZNZXHXIYMXCXDXE
-      YMXCYIYLVMVNZYMXDYIYJYKVOVNZYMXEYIYJYKVPVNZVQYMXCXDXEYNYOYPVRVSVTYIXCXCWB
-      ZWAYIXCYQWCWDWEABCEKWTLXBQYDEWTWLIMUPETWTDXRVCWFPXBRYAKWTWGIMULEKDWTSXRWH
-      WIPYALWTWJIMULEDWTLSXRVFWKPDJGZQEGYDQWTWMIMXPYRUFDWNPWOUPETDWTQXRVCWPWQWR
-      WSVI $.
-  $}
-
-  ${
-    $d x y z $.
-    $( The nonnegative real numbers form a semiring (commutative by ~ subcmn ).
-       (Contributed by Thierry Arnoux, 6-Sep-2018.) $)
-    rge0srg $p |- ( CCfld |`s ( 0 [,) +oo ) ) e. SRing $=
-      ( vx vy vz ccnfld cc0 cpnf co wcel cfv cmnd cv caddc cmul wceq wral ax-mp
-      wa cc c1 cvv cico cress csrg ccmn cmgp csubmnd crg ringcmn rege0subm eqid
-      cnring submcmn mp2an wss cr rge0ssre ax-resscn sstri cle wbr clt 1re 0le1
-      ltpnf cxr w3a wb 0re pnfxr elico2 mpbir3an ge0mulcl rgen2 cnfldbas mgpbas
-      ringmgp cnfld1 cnfldmul mgpplusg issubm mp2b submmnd simpll sselid simplr
-      ringidval simpr adddid adddird jca ralrimiva sseli mul02d mul01d rgen cbs
-      jca32 ressbas2 cnfldex ovex mgpress cnfldadd ressplusg cmulr ressmulr c0g
-      cplusg ringmnd 0e0icopnf cnfld0 ress0g mp3an issrg ) DEFUAGZUBGZUCHXOUDHZ
-      DUEIZXNUBGZJHZAKZBKZCKZLGMGXTYAMGZXTYBMGZLGNZXTYALGYBMGYDYAYBMGLGNZQZCXNO
-      ZBXNOZEXTMGENZXTEMGENZQQZAXNODUDHZXNDUFIHXPDUGHZYMUKDUHPUIXNDXOXOUJZULUMX
-      NXQUFIHZXSYPXNRUNZSXNHZYCXNHZBXNOAXNOZXNUORUPUQURZYRSUOHZESUSUTZSFVAUTZVB
-      VCUUBUUDVBSVDPEUOHFVEHYRUUBUUCUUDVFVGVHVIEFSVJUMVKYSABXNXNXTYAVLVMYNXQJHY
-      PYQYRYTVFVGUKDXQXQUJZVPABRMXNXQSRDXQUUEVNVODSXQUUEVQWFDMXQUUEVRVSVTWAVKXN
-      XRXQXRUJWBPYLAXNXTXNHZYIYJYKUUFYHBXNUUFYAXNHZQZYGCXNUUHYBXNHZQZYEYFUUJXTY
-      AYBUUJXNRXTUUAUUFUUGUUIWCWDZUUJXNRYAUUAUUFUUGUUIWEWDZUUJXNRYBUUAUUHUUIWGW
-      DZWHUUJXTYAYBUUKUULUUMWIWJWKWKUUFXTXNRXTUUAWLZWMUUFXTUUNWNWQWOABCXNLXOMXR
-      EYQXNXOWPINUUAXNRXODYOVNWRPDTHXNTHZXRXOUEINWSEFUAWTZXNDXOXQTTYOUUEXAUMUUO
-      LXOXGINUUPXNLDXOTYOXBXCPUUOMXOXDINUUPXNDXOMTYOVRXEPDJHZEXNHYQEXOXFINYNUUQ
-      UKDXHPXIUUAXNRDXOEYOVNXJXKXLXMVK $.
   $}
 
   $( The additive law of the extended nonnegative real numbers monoid is the
@@ -282961,6 +282713,254 @@ $)
     subrgccidom $p |- R e. IDomn $=
       ( cidom wcel ccrg cdomn subrgcccrng subrgccdom isidom mpbir2an ) AEFAGFAH
       FABCDIABCDJAKL $.
+  $}
+
+  ${
+    $d x y z R $.
+    $( The rational numbers form a division subring of the complex numbers.
+       (Contributed by Mario Carneiro, 4-Dec-2014.) $)
+    qsubdrg $p |-
+        ( QQ e. ( SubRing ` CCfld ) /\ ( CCfld |`s QQ ) e. DivRing ) $=
+      ( vx vy cq cv qcn qaddcl qnegcl cz c1 1z sselii qmulcl qreccl cnsubdrglem
+      zssq ) ABCADZEPBDZFPGHCIOJKPQLPMN $.
+
+    $( The integers form a subring of the complex numbers.  (Contributed by
+       Mario Carneiro, 4-Dec-2014.) $)
+    zsubrg $p |- ZZ e. ( SubRing ` CCfld ) $=
+      ( vx vy cz cv zcn zaddcl znegcl 1z zmulcl cnsubrglem ) ABCADZEKBDZFKGHKLI
+      J $.
+
+    $( The gaussian integers form a subring of the complex numbers.
+       (Contributed by Mario Carneiro, 4-Dec-2014.) $)
+    gzsubrg $p |- Z[i] e. ( SubRing ` CCfld ) $=
+      ( vx vy cgz cv gzcn gzaddcl gznegcl c1 cz 1z zgz ax-mp gzmulcl cnsubrglem
+      wcel ) ABCADZEPBDZFPGHIOHCOJHKLPQMN $.
+
+    $( The nonnegative integers form a submonoid of the complex numbers.
+       (Contributed by Mario Carneiro, 18-Jun-2015.) $)
+    nn0subm $p |- NN0 e. ( SubMnd ` CCfld ) $=
+      ( vx vy cn0 cv nn0cn nn0addcl 0nn0 cnsubmlem ) ABCADZEIBDFGH $.
+
+    $( The nonnegative reals form a submonoid of the complex numbers.
+       (Contributed by Mario Carneiro, 20-Jun-2015.) $)
+    rege0subm $p |- ( 0 [,) +oo ) e. ( SubMnd ` CCfld ) $=
+      ( vx vy cc0 cpnf cico co cv wcel rge0ssre sseli recnd 0e0icopnf cnsubmlem
+      cr ge0addcl ) ABCDEFZAGZPHQPNQIJKQBGOLM $.
+
+    $( The regular absolute value function on the complex numbers is in fact an
+       absolute value under our definition.  (Contributed by Mario Carneiro,
+       4-Dec-2014.) $)
+    absabv $p |- abs e. ( AbsVal ` CCfld ) $=
+      ( vx vy cabs ccnfld cfv wcel wtru caddc cmul cc0 wceq a1i wne wbr 3adant1
+      cc cv wa co ad2ant2r cabv eqidd cbs cnfldbas cplusg cnfldadd cnfldmul c0g
+      cmulr cnfld0 crg cnring cr wf absf clt absgt0 biimpa absmul abstri isabvd
+      abs0 cle mptru ) CDUAEZFGABVEPHDICJGVEUBPDUCEKGUDLHDUEEKGUFLIDUIEKGUGLJDU
+      HEKGUJLDUKFGULLPUMCUNGUOLJCEJKGVBLAQZPFZVFJMZJVFCEZUPNZGVGVHVJVFUQUROVGVH
+      RZBQZPFZVLJMZRZVFVLISCEVIVLCEZISKZGVGVMVQVHVNVFVLUSTOVKVOVFVLHSCEVIVPHSVC
+      NZGVGVMVRVHVNVFVLUTTOVAVD $.
+
+    $( The integers are a subset of any subring of the complex numbers.
+       (Contributed by Mario Carneiro, 15-Oct-2015.) $)
+    zsssubrg $p |- ( R e. ( SubRing ` CCfld ) -> ZZ C_ R ) $=
+      ( vx ccnfld csubrg cfv wcel cz cv wa c1 cmg co cmul wceq ax-1cn cnfldmulg
+      cc simpr sylancl adantr zcn adantl mulridd eqtrd csubg subrgsubg subrg1cl
+      cnfld1 eqid subgmulgcl syl3anc eqeltrrd ex ssrdv ) ACDEFZBGAUOBHZGFZUPAFU
+      OUQIZUPJCKEZLZUPAURUTUPJMLZUPURUQJQFUTVANUOUQRZOUPJPSURUPUQUPQFUOUPUAUBUC
+      UDURACUEEFZUQJAFZUTAFUOVCUQACUFTVBUOVDUQACJUHUGTAUSCUPJUSUIUJUKULUMUN $.
+
+    $( The rational numbers are a subset of any subfield of the complex
+       numbers.  (Contributed by Mario Carneiro, 15-Oct-2015.) $)
+    qsssubdrg $p |- ( ( R e. ( SubRing ` CCfld ) /\
+      ( CCfld |`s R ) e. DivRing ) -> QQ C_ R ) $=
+      ( vz vx vy ccnfld cfv wcel co wa cq cv cdiv wceq cn wrex cz ad2antrr eqid
+      sseldd cc0 csubrg cdr elq cdvr cbs crg cui drngring ad2antlr wss zsssubrg
+      cress subrgbas sseqtrd simprl c0g wne nnz ad2antll nnne0 cnfld0 subrg0 wb
+      neeqtrd drngunit dvrcl syl3anc simpll cnflddiv subrgdv 3eltr4d syl5ibrcom
+      mpbir2and eleq1 rexlimdvva biimtrid ssrdv ) AEUAFGZEAULHZUBGZIZBJABKZJGWB
+      CKZDKZLHZMZDNOCPOWAWBAGZCDWBUCWAWFWGCDPNWAWCPGZWDNGZIZIZWGWFWEAGWKWCWDVSU
+      DFZHZVSUEFZWEAWKVSUFGZWCWNGWDVSUGFZGZWMWNGVTWOVRWJVSUHUIWKPWNWCWKPAWNVRPA
+      UJVTWJAUKQZVRAWNMVTWJAEVSVSRZUMQZUNZWAWHWIUOZSWKWQWDWNGZWDVSUPFZUQZWKPWNW
+      DXAWIWDPGWAWHWDURUSSWKWDTXDWIWDTUQWAWHWDUTUSVRTXDMVTWJAEVSTWSVAVBQVDVTWQX
+      CXEIVCVRWJWNVSWPWDXDWNRZWPRZXDRVEUIVMZWNWLVSWPWCWDXFXGWLRZVFVGWKVRWCAGWQW
+      EWMMVRVTWJVHWKPAWCWRXBSXHALEVSWPWLWCWDWSVIXGXIVJVGWTVKWBWEAVNVLVOVPVQ $.
+
+    $( There are no subrings of the complex numbers strictly between ` RR ` and
+       ` CC ` .  (Contributed by Mario Carneiro, 15-Oct-2015.) $)
+    cnsubrg $p |- ( ( R e. ( SubRing ` CCfld ) /\ RR C_ R ) ->
+      R e. { RR , CC } ) $=
+      ( vx ccnfld cfv wcel cr wss wa cc wceq c0 simplr syl ci co caddc ad2antll
+      cmul sseldd syl3anc vy csubrg cpr wo cdif ssdif0 simpr eqssd sylan2br wne
+      orcd cv wex n0 simpll cnfldbas subrgss cre cim replim recl c1 cdiv ax-icn
+      a1i eldifi adantl recnd wn cc0 eldifn wb reim0b necon3bbid mpbid divcan4d
+      imcl mulcl sylancr divrecd eqtr3d cneg cmin negsubd oveq1d pncan2d 3eqtrd
+      recld renegcld cnfldadd subrgacl eqeltrrd rereccld cnfldmul subrgmcl expr
+      eqeltrd adantrr ssrdv olcd ex exlimdv imp sylan2b pm2.61dane elprg adantr
+      mpbird ) ACUBDZEZFAGZHZAFIUCEZAFJZAIJZUDZXLXPAFUEZKXQKJXLAFGZXPAFUFXLXRHZ
+      XNXOXSAFXLXRUGXJXKXRLUHUKUIXQKUJXLBULZXQEZBUMZXPBXQUNXLYBXPXLYAXPBXLYAXPX
+      LYAHZXOXNYCAIYCXJAIGXJXKYAUOZAICUPUQMZYCUAIAXLYAUAULZIEZYFAEXLYAYGHZHZYFY
+      FURDZNYFUSDZROZPOZAYGYFYMJXLYAYFUTQYIXJYJAEYLAEZYMAEXJXKYHUOZYIFAYJXJXKYH
+      LZYGYJFEXLYAYFVAQSYIXJNAEZYKAEYNYOXLYAYQYGYCNNXTUSDZROZVBYRVCOZROZAYCYSYR
+      VCONUUAYCNYRNIEZYCVDVEYCYRYCXTIEZYRFEYCAIXTYEYAXTAEZXLXTAFVFVGZSZXTVQMZVH
+      ZYCXTFEZVIZYRVJUJZYAUUJXLXTAFVKVGYCUUCUUJUUKVLUUFUUCUUIYRVJXTVMVNMVOZVPYC
+      YSYRYCUUBYRIEYSIEVDUUHNYRVRVSZUUHUULVTWAYCXJYSAEYTAEUUAAEYDYCXTXTURDZWBZP
+      OZYSAYCUUPXTUUNWCOUUNYSPOZUUNWCOYSYCXTUUNUUFYCUUNYCXTUUFWHZVHZWDYCXTUUQUU
+      NWCYCUUCXTUUQJUUFXTUTMWEYCUUNYSUUSUUMWFWGYCXJUUDUUOAEUUPAEYDUUEYCFAUUOXJX
+      KYALZYCUUNUURWISAPCXTUUOWJWKTWLYCFAYTUUTYCYRUUGUULWMSACRYSYTWNWOTWQWRYIFA
+      YKYPYGYKFEXLYAYFVQQSACRNYKWNWOTAPCYJYLWJWKTWQWPWSUHWTXAXBXCXDXEXJXMXPVLXK
+      AFIXIXFXGXH $.
+  $}
+
+  ${
+    gzrng.1 $e |- Z = ( CCfld |`s Z[i] ) $.
+    $( Lemma for ~ gzrngunit .  (Contributed by Mario Carneiro, 4-Dec-2014.) $)
+    gzrngunitlem $p |- ( A e. ( Unit ` Z ) -> 1 <_ ( abs ` A ) ) $=
+      ( cfv wcel c1 cle wbr c2 cexp co cc0 cgz ccnfld wceq wb gzsubrg ax-mp syl
+      mp2b cui cabs sq1 cn ax-1ne0 csubrg subrgring eqid csubg subrgsubg cnfld0
+      crg c0g subg0 cur cnfld1 subrg1 0unit nemtbir wn cn0 cbs unitcl gzabssqcl
+      wo subrgbas elnn0 sylib ord gzcn abscld recnd sqeq0 abs00ad eleq1 biimpcd
+      cc sylbid syld mt3i nnge1d eqbrtrid cr absge0d 0le1 le2sq mpanl12 syl2anc
+      wa 1re mpbird ) ABUADZEZFAUBDZGHZFIJKZWNIJKZGHZWMWPFWQGUCWMWQWMWQUDEZLWLE
+      ZWTFLUEMNUFDEZBULEWTFLOPQMNBCUGBWLFLWLUHZXAMNUIDELBUMDOQMNUJMNBLCUKUNTXAF
+      BUODOQMNBFCUPUQRURTUSWMWSUTWQLOZWTWMWSXCWMWQVAEZWSXCVEWMAMEZXDMBWLAXAMBVB
+      DOQMNBCVFRXBVCZAVDSWQVGVHVIWMXCWNLOZWTWMWNVQEXCXGPWMWNWMAWMXEAVQEXFAVJSZV
+      KZVLWNVMSWMXGALOZWTWMAXHVNXJWMWTALWLVOVPVRVRVSVTWAWBWMWNWCEZLWNGHZWOWRPZX
+      IWMAXHWDFWCELFGHXKXLWIXMWJWEFWNWFWGWHWK $.
+
+    $( The units on ` ZZ [ _i ] ` are the gaussian integers with norm ` 1 ` .
+       (Contributed by Mario Carneiro, 4-Dec-2014.) $)
+    gzrngunit $p |- ( A e. ( Unit ` Z ) <->
+      ( A e. Z[i] /\ ( abs ` A ) = 1 ) ) $=
+      ( cfv wcel cgz cabs c1 wceq ccnfld gzsubrg ax-mp eqid cle wbr cdiv co cc0
+      cc wne cui wa csubrg cbs subrgbas unitcl cinvr subrginv mpan gzcn 0red cr
+      syl 1re a1i clt 0lt1 gzrngunitlem ltletrd gt0ne0d abs00ad necon3bid mpbid
+      abscld cnfldinv syl2anc subrgring unitinvcl eqeltrrd 1cnd absdivd breqtrd
+      eqtr3d 1div1e1 abs1 eqcomi oveq1i 3brtr4g wb lerec syl22anc mpbird letri3
+      crg sylancl mpbir2and jca csn cdif adantr simpr ax-1ne0 fveq2 abs0 eqtrdi
+      eqnetrd necon3i eldifsn sylanbrc simpl ccj cmul cexp absvalsqd oveq1d sq1
+      c2 cjcld divcan3d 3eqtr2d gzcjcl eqeltrd cnfldbas cnfld0 cndrng subrgunit
+      w3a drngui syl3anbrc impbii ) ABUADZEZAFEZAGDZHIZUBZYBYCYEFBYAAFJUCDEZFBU
+      DDIKFJBCUELYAMZUFZYBYEYDHNOZHYDNOZYBYJHHPQZHYDPQZNOZYBHHGDZYDPQZYLYMNYBHH
+      APQZGDZYPNYBYQYAEHYRNOYBABUGDZDZYQYAYBAJUGDZDZYTYQYGYBUUBYTIKFJBYAUUAYSAC
+      UUAMZYHYSMZUHUIYBASEZARTZUUBYQIZYBYCUUEYIAUJZUMZYBYDRTZUUFYBYDYBRHYDYBUKH
+      ULEZYBUNUOZYBAUUIVDZRHUPOZYBUQUOZABCURZUSZUTYBYDRARYBAUUIVAVBVCZAVEZVFVMB
+      WDEZYBYTYAEYGUUTKFJBCVGLBYAYSAYHUUDVHUIVIYQBCURUMYBHAYBVJUUIUURVKVLVNHYOY
+      DPYOHVOVPVQVRYBYDULEZRYDUPOUUKUUNYJYNVSUUMUUQUULUUOYDHVTWAWBUUPYBUVAUUKYE
+      YJYKUBVSUUMUNYDHWCWEWFWGYFASRWHWIZEZYCUUBFEZYBYFUUEUUFUVCYCUUEYEUUHWJZYFU
+      UJUUFYFYDHRYCYEWKZHRTYFWLUOWPARYDRARIYDRGDRARGWMWNWOWQUMZASRWRWSYCYEWTYFU
+      UBAXADZFYFUUBYQAUVHXBQZAPQUVHYFUUEUUFUUGUVEUVGUUSVFYFUVIHAPYFYDXGXCQZUVIH
+      YFAUVEXDYFUVJHXGXCQHYFYDHXGXCUVFXEXFWOVMXEYFUVHAYFAUVEXHUVEUVGXIXJYCUVHFE
+      YEAXKWJXLYGYBUVCYCUVDXQVSKFJBUVBUUAYAACSJRXMXNXOXRYHUUCXPLXSXT $.
+  $}
+
+  ${
+    $d f k n x A $.  $d f n x B $.  $d f k n x ph $.
+    gsumfsum.1 $e |- ( ph -> A e. Fin ) $.
+    gsumfsum.2 $e |- ( ( ph /\ k e. A ) -> B e. CC ) $.
+    $( Relate a group sum on ` CCfld ` to a finite sum on the complex numbers.
+       (Contributed by Mario Carneiro, 28-Dec-2014.) $)
+    gsumfsum $p |- ( ph -> ( CCfld gsum ( k e. A |-> B ) ) = sum_ k e. A B ) $=
+      ( vf vx c0 wceq ccnfld cgsu co csu cfv wcel cv wa cc0 cc vn cmpt chash cn
+      c1 cfz wf1o wex mpteq1 mpt0 eqtrdi oveq2d cnfld0 gsum0 sum0 eqtr4i sumeq1
+      wi eqtr4d a1i caddc ccom cseq cfn csupp ccntz cnfldbas cnfldadd eqid cmnd
+      crg cnring ringmnd mp1i adantr wf fmpttd ccmn ringcmn cntzcmnf simprl wf1
+      simprr f1of1 syl crn suppssdm fssdm wfo f1ofo forn 3syl sseqtrrd gsumval3
+      sumfc fveq2 ffvelcdmda f1of fvco3 sylan fsum eqtr3id expr exlimdv expimpd
+      wo fz1f1o mpjaod ) ABIJZKDBCUBZLMZBCDNZJZBUCOZUDPZUEXNUFMZBGQZUGZGUHZRZXI
+      XMURAXIXKICDNZXLXIXKKILMZYAXIXJIKLXIXJDICUBIDBICUIDCUJUKULYBSYAKSUMUNCDUO
+      UPUKBICDUQUSUTAXOXSXMAXORXRXMGAXOXRXMAXOXRRZRZXKXNVAXJXQVBZUEVCOZXLYDBTVA
+      XJKXQXNVDYESVEMZSKVFOZVGUMVHYHVIZKVKPZKVJPYDVLKVMVNABVDPZYCEVOABTXJVPYCAD
+      BCTFVQVOZYDBTXJKYHVGYIYJKVRPYDVLKVSVNYLVTAXOXRWAZYDXRXPBXQWBAXOXRWCZXPBXQ
+      WDWEYDXJSVEMZBXQWFZYDBTYOXJXJSWGYLWHYDXRXPBXQWIYPBJYNXPBXQWJXPBXQWKWLWMYG
+      VIWNYDXLBHQZXJOZHNYFBCHDWOYDBYRUAQZXQOZXJOZHUAXQYEXNYQYTXJWPYMYNYDBTYQXJY
+      LWQYDXPBXQVPZYSXPPYSYEOUUAJYDXRUUBYNXPBXQWRWEXPBYSXJXQWSWTXAXBUSXCXDXEAYK
+      XIXTXFEBGXGWEXH $.
+  $}
+
+  ${
+    $d k A $.  $d k x ph $.
+    regsumfsum.1 $e |- ( ph -> A e. Fin ) $.
+    regsumfsum.2 $e |- ( ( ph /\ k e. A ) -> B e. RR ) $.
+    $( Relate a group sum on ` ( CCfld |``s RR ) ` to a finite sum on the
+       reals.  Cf. ~ gsumfsum .  (Contributed by Thierry Arnoux,
+       7-Sep-2018.) $)
+    regsumfsum $p |- ( ph -> ( ( CCfld |`s RR ) gsum ( k e. A |-> B ) )
+                         = sum_ k e. A B ) $=
+      ( vx ccnfld cgsu co cr cc caddc cvv cc0 wcel a1i cv wa wceq cress csu cfn
+      cmpt cnfldbas cnfldadd eqid cnfldex ax-resscn fmpttd 0red addlidd addridd
+      wss simpr jca gsumress recnd gsumfsum eqtr3d ) AHDBCUDZIJHKUAJZVAIJBCDUBA
+      GBLMKVAHVBNUCOUEUFVBUGHNPAUHQEKLUNAUIQADBCKFUJAUKAGRZLPZSZOVCMJVCTVCOMJVC
+      TVEVCAVDUOZULVEVCVFUMUPUQABCDEADRBPSCFURUSUT $.
+  $}
+
+  ${
+    $d x y z A $.  $d y z M $.  $d y z N $.
+    expmhm.1 $e |- N = ( CCfld |`s NN0 ) $.
+    expmhm.2 $e |- M = ( mulGrp ` CCfld ) $.
+    $( Exponentiation is a monoid homomorphism from addition to multiplication.
+       (Contributed by Mario Carneiro, 18-Jun-2015.) $)
+    expmhm $p |- ( A e. CC -> ( x e. NN0 |-> ( A ^ x ) ) e. ( N MndHom M ) ) $=
+      ( vy vz cc wcel cn0 cexp co caddc cfv cmul wceq cc0 ax-mp ccnfld cv wf c1
+      cmpt wral cmhm expcl fmpttd expadd 3expb nn0addcl adantl oveq2 eqid fvmpt
+      wa ovex syl oveqan12d 3eqtr4d ralrimivva 0nn0 exp0 eqtrid csubmnd nn0subm
+      cmnd w3a submmnd crg cnring ringmgp pm3.2i submbas cnfldbas mgpbas cplusg
+      cbs cnfldadd ressplusg cnfldmul mgpplusg c0g cnfld0 subm0 ringidval ismhm
+      cnfld1 mpbiran syl3anbrc ) BIJZKIAKBAUAZLMZUDZUBZGUAZHUAZNMZWNOZWPWNOZWQW
+      NOZPMZQZHKUEGKUEZRWNOZUCQZWNDCUFMJZWKAKWMIBWLUGUHWKXCGHKKWKWPKJZWQKJZUPZU
+      PZBWRLMZBWPLMZBWQLMZPMZWSXBWKXHXIXLXOQBWPWQUIUJXKWRKJZWSXLQXJXPWKWPWQUKUL
+      AWRWMXLKWNWLWRBLUMWNUNZBWRLUQUOURXJXBXOQWKXHXIWTXMXAXNPAWPWMXMKWNWLWPBLUM
+      XQBWPLUQUOAWQWMXNKWNWLWQBLUMXQBWQLUQUOUSULUTVAWKXEBRLMZUCRKJXEXRQVBARWMXR
+      KWNWLRBLUMXQBRLUQUOSBVCVDXGDVGJZCVGJZUPWOXDXFVHXSXTKTVEOZJZXSVFKDTEVISTVJ
+      JXTVKTCFVLSVMGHKINPDCWNUCRYBKDVROQVFKDTEVNSITCFVOVPYBNDVQOQVFKNTDYAEVSVTS
+      TPCFWAWBYBRDWCOQVFKDTREWDWESTUCCFWHWFWGWIWJ $.
+  $}
+
+  ${
+    $d x y z $.
+    $( The nonnegative integers form a semiring (commutative by ~ subcmn ).
+       (Contributed by Thierry Arnoux, 1-May-2018.) $)
+    nn0srg $p |- ( CCfld |`s NN0 ) e. SRing $=
+      ( vx vy vz ccnfld cn0 co wcel ccmn cfv cmnd caddc cmul wceq wa wral ax-mp
+      cc0 eqid cvv cc cress csrg cmgp cv csubmnd cnring ringcmn nn0subm submcmn
+      crg mp2an nn0ex mgpress wss c1 nn0sscn 1nn0 nn0mulcl rgen2 w3a wb ringmgp
+      cnfldbas mgpbas cnfld1 cnfldmul mgpplusg issubm mpbir3an submmnd eqeltrri
+      ringidval simpl nn0cnd simprl simprr adddid adddird jca ralrimivva mul02d
+      nn0cn mul01d jca32 rgen ressbas2 cplusg cnfldadd ressplusg cmulr ressmulr
+      cbs c0g ringmnd 0nn0 cnfld0 ress0g mp3an issrg ) DEUAFZUBGWTHGZWTUCIZJGAU
+      DZBUDZCUDZKFLFXCXDLFZXCXELFZKFMZXCXDKFXELFXGXDXELFKFMZNZCEOBEOZQXCLFQMZXC
+      QLFQMZNNZAEODHGZEDUEIGXADUJGZXOUFDUGPZUHEDWTWTRZUIUKDUCIZEUAFZXBJXOESGZXT
+      XBMXQULEDWTXSHSXRXSRZUMUKEXSUEIGZXTJGYCETUNZUOEGZXFEGZBEOAEOZUPUQYFABEEXC
+      XDURUSXSJGZYCYDYEYGUTVAXPYHUFDXSYBVBPABTLEXSUOTDXSYBVCVDDUOXSYBVEVLDLXSYB
+      VFVGVHPVIEXTXSXTRVJPVKXNAEXCEGZXKXLXMYIXJBCEEYIXDEGZXEEGZNZNZXHXIYMXCXDXE
+      YMXCYIYLVMVNZYMXDYIYJYKVOVNZYMXEYIYJYKVPVNZVQYMXCXDXEYNYOYPVRVSVTYIXCXCWB
+      ZWAYIXCYQWCWDWEABCEKWTLXBQYDEWTWLIMUPETWTDXRVCWFPXBRYAKWTWGIMULEKDWTSXRWH
+      WIPYALWTWJIMULEDWTLSXRVFWKPDJGZQEGYDQWTWMIMXPYRUFDWNPWOUPETDWTQXRVCWPWQWR
+      WSVI $.
+  $}
+
+  ${
+    $d x y z $.
+    $( The nonnegative real numbers form a semiring (commutative by ~ subcmn ).
+       (Contributed by Thierry Arnoux, 6-Sep-2018.) $)
+    rge0srg $p |- ( CCfld |`s ( 0 [,) +oo ) ) e. SRing $=
+      ( vx vy vz ccnfld cc0 cpnf co wcel cfv cmnd cv caddc cmul wceq wral ax-mp
+      wa cc c1 cvv cico cress csrg ccmn cmgp csubmnd crg ringcmn rege0subm eqid
+      cnring submcmn mp2an wss cr rge0ssre ax-resscn sstri cle wbr clt 1re 0le1
+      ltpnf cxr w3a wb 0re pnfxr elico2 mpbir3an ge0mulcl rgen2 cnfldbas mgpbas
+      ringmgp cnfld1 cnfldmul mgpplusg issubm mp2b submmnd simpll sselid simplr
+      ringidval simpr adddid adddird jca ralrimiva sseli mul02d mul01d rgen cbs
+      jca32 ressbas2 cnfldex ovex mgpress cnfldadd ressplusg cmulr ressmulr c0g
+      cplusg ringmnd 0e0icopnf cnfld0 ress0g mp3an issrg ) DEFUAGZUBGZUCHXOUDHZ
+      DUEIZXNUBGZJHZAKZBKZCKZLGMGXTYAMGZXTYBMGZLGNZXTYALGYBMGYDYAYBMGLGNZQZCXNO
+      ZBXNOZEXTMGENZXTEMGENZQQZAXNODUDHZXNDUFIHXPDUGHZYMUKDUHPUIXNDXOXOUJZULUMX
+      NXQUFIHZXSYPXNRUNZSXNHZYCXNHZBXNOAXNOZXNUORUPUQURZYRSUOHZESUSUTZSFVAUTZVB
+      VCUUBUUDVBSVDPEUOHFVEHYRUUBUUCUUDVFVGVHVIEFSVJUMVKYSABXNXNXTYAVLVMYNXQJHY
+      PYQYRYTVFVGUKDXQXQUJZVPABRMXNXQSRDXQUUEVNVODSXQUUEVQWFDMXQUUEVRVSVTWAVKXN
+      XRXQXRUJWBPYLAXNXTXNHZYIYJYKUUFYHBXNUUFYAXNHZQZYGCXNUUHYBXNHZQZYEYFUUJXTY
+      AYBUUJXNRXTUUAUUFUUGUUIWCWDZUUJXNRYAUUAUUFUUGUUIWEWDZUUJXNRYBUUAUUHUUIWGW
+      DZWHUUJXTYAYBUUKUULUUMWIWJWKWKUUFXTXNRXTUUAWLZWMUUFXTUUNWNWQWOABCXNLXOMXR
+      EYQXNXOWPINUUAXNRXODYOVNWRPDTHXNTHZXRXOUEINWSEFUAWTZXNDXOXQTTYOUUEXAUMUUO
+      LXOXGINUUPXNLDXOTYOXBXCPUUOMXOXDINUUPXNDXOMTYOVRXEPDJHZEXNHYQEXOXFINYNUUQ
+      UKDXHPXIUUAXNRDXOEYOVNXJXKXLXMVK $.
   $}
 
 
