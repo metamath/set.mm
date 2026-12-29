@@ -76638,6 +76638,20 @@ $)
     HAJHVTJWDJABCUKULAVMVOUMAUOUPUQVHVNVIVPURUSVLAVMVOMZHVQVKWEABCUTULAVMVOVAVB
     VCT $.
 
+  $( Sum of exponents law for cardinal arithmetic.  Theorem 6I(4) of [Enderton]
+     p. 142.  (Contributed by NM, 27-Sep-2004.)  (Revised by Mario Carneiro,
+     29-Apr-2015.) $)
+  mapdjuen $p |- ( ( A e. V /\ B e. W /\ C e. X ) ->
+      ( A ^m ( B |_| C ) ) ~~ ( ( A ^m B ) X. ( A ^m C ) ) ) $=
+    ( wcel cmap co c0 csn cxp c1o cen wbr cvv 0ex snex sylancr syl2anc w3a cdju
+    cun df-dju cin wceq simp2 xpexg 1oex simp3 simp1 xp01disjl mapunen syl31anc
+    oveq2i a1i eqbrtrid enrefg syl xpsnen2g mapen con0 1on xpen entr ) ADGZBEGZ
+    CFGZUAZABCUBZHIZAJKZBLZHIZAMKZCLZHIZLZNOVRABHIZACHIZLZNOZVKWANOVIVKAVMVPUCZ
+    HIZVRNVJWCAHBCUDUOVIVMPGZVPPGZVFVMVPUEJUFZWDVRNOVIVLPGVGWEJQRVFVGVHUGZVLBPE
+    UHSVIVOPGVHWFMUIRVFVGVHUJZVOCPFUHSVFVGVHUKZWGVIBCULUPVMVPAPPDUMUNUQVIVNVSNO
+    ZVQVTNOZWBVIAANOZVMBNOZWKVIVFWMWJADURUSZVIJPGVGWNQWHJBPEUTSAAVMBVATVIWMVPCN
+    OZWLWOVIMVBGVHWPVCWIMCVBFUTSAAVPCVATVNVSVQVTVDTVKVRWAVET $.
+
   ${
     $d A f $.  $d B f $.
     $( A set is dominated by its disjoint union with another.  (Contributed by
