@@ -282886,6 +282886,84 @@ $)
       VHOVIVJ $.
   $}
 
+
+$(
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+  Subrings of the complex numbers
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+$)
+
+  ${
+    cnfldsrngbas.r $e |- R = ( CCfld |`s S ) $.
+    $( The base set of a subring of the field of complex numbers.  (Contributed
+       by AV, 31-Jan-2020.) $)
+    cnfldsrngbas $p |- ( S C_ CC -> S = ( Base ` R ) ) $=
+      ( cc ccnfld cnfldbas ressbas2 ) BDAECFG $.
+
+    $( The group addition operation of a subring of the field of complex
+       numbers.  (Contributed by AV, 31-Jan-2020.) $)
+    cnfldsrngadd $p |- ( S e. V -> + = ( +g ` R ) ) $=
+      ( caddc ccnfld cnfldadd ressplusg ) BEFACDGH $.
+
+    $( The ring multiplication operation of a subring of the field of complex
+       numbers.  (Contributed by AV, 31-Jan-2020.) $)
+    cnfldsrngmul $p |- ( S e. V -> x. = ( .r ` R ) ) $=
+      ( ccnfld cmul cnfldmul ressmulr ) BEAFCDGH $.
+  $}
+
+  $( A subring of the complex numbers is a subset of the complex numbers.
+     (Contributed by AV, 26-Oct-2026.) $)
+  subrgccsscc $p |- ( S e. ( SubRing ` CCfld ) -> S C_ CC ) $=
+    ( cc ccnfld cnfldbas subrgss ) ABCDE $.
+
+  ${
+    subrgcccrng.r $e |- R = ( CCfld |`s S ) $.
+    subrgcccrng.s $e |- S e. ( SubRing ` CCfld ) $.
+    $( A subring of the complex numbers is a commutative ring.  (Contributed by
+       AV, 26-Oct-2026.) $)
+    subrgcccrng $p |- R e. CRing $=
+      ( ccnfld ccrg wcel csubrg cfv cncrng subrgcrng mp2an ) EFGBEHIGAFGJDBEACK
+      L $.
+
+    $( The zero of a subring of the complex numbers.  (Contributed by AV,
+       26-Oct-2026.) $)
+    subrgcccrng0 $p |- 0 = ( 0g ` R ) $=
+      ( ccnfld csubrg cfv wcel cc0 c0g wceq cnfld0 subrg0 ax-mp ) BEFGHIAJGKDBE
+      AICLMN $.
+
+    $( The one of a subring of the complex numbers.  (Contributed by AV,
+       26-Oct-2026.) $)
+    subrgcccrng1 $p |- 1 = ( 1r ` R ) $=
+      ( ccnfld csubrg cfv wcel c1 cur wceq cnfld1 subrg1 ax-mp ) BEFGHIAJGKDBEA
+      ICLMN $.
+
+    $( A subring of the complex numbers is a nonzero ring.  (Contributed by AV,
+       26-Oct-2026.) $)
+    subrgccnzr $p |- R e. NzRing $=
+      ( cnzr wcel crg c1 cc0 wne ccrg subrgcccrng crngring ax-1ne0 subrgcccrng1
+      ax-mp subrgcccrng0 isnzr mpbir2an ) AEFAGFZHIJAKFTABCDLAMPNAHIABCDOABCDQR
+      S $.
+
+    $d R x y $.  $d S x y $.
+    $( A subring of the complex numbers is a domain.  (Contributed by AV,
+       26-Oct-2026.) $)
+    subrgccdom $p |- R e. Domn $=
+      ( vx vy cdomn wcel cv cmul co cc0 wceq wral ccnfld cfv ax-mp sseli cmulr
+      cc cnzr wo wi subrgccnzr wa wb csubrg wss subrgccsscc mul0or syl2an rgen2
+      biimpd cnfldsrngbas eqid cnfldsrngmul fveq2i eqtr4i subrgcccrng0 mpbir2an
+      cbs cress isdomn ) AGHAUAHEIZFIZJKLMZVDLMVELMUBZUCZFBNEBNABCDUDVHEFBBVDBH
+      ZVEBHZUEVFVGVIVDTHVETHVFVGUFVJBTVDBOUGPZHZBTUHZDBUIQZRBTVEVNRVDVEUJUKUMUL
+      EFBAJLVMBAVAPMVNABCUNQJOBVBKZSPZASPVLJVPMDVOBVKVOUOUPQAVOSCUQURABCDUSVCUT
+      $.
+
+    $( A subring of the complex numbers is an integral domain.  (Contributed by
+       AV, 26-Oct-2026.) $)
+    subrgccidom $p |- R e. IDomn $=
+      ( cidom wcel ccrg cdomn subrgcccrng subrgccdom isidom mpbir2an ) AEFAGFAH
+      FABCDIABCDJAKL $.
+  $}
+
+
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
   Ring of integers
@@ -421368,82 +421446,6 @@ $(
   Eisenstein integers
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
 $)
-
-$(
--.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
-  Subrings of the complex numbers
--.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-.-
-$)
-
-  ${
-    cnfldsrngbas.r $e |- R = ( CCfld |`s S ) $.
-    $( The base set of a subring of the field of complex numbers.  (Contributed
-       by AV, 31-Jan-2020.) $)
-    cnfldsrngbas $p |- ( S C_ CC -> S = ( Base ` R ) ) $=
-      ( cc ccnfld cnfldbas ressbas2 ) BDAECFG $.
-
-    $( The group addition operation of a subring of the field of complex
-       numbers.  (Contributed by AV, 31-Jan-2020.) $)
-    cnfldsrngadd $p |- ( S e. V -> + = ( +g ` R ) ) $=
-      ( caddc ccnfld cnfldadd ressplusg ) BEFACDGH $.
-
-    $( The ring multiplication operation of a subring of the field of complex
-       numbers.  (Contributed by AV, 31-Jan-2020.) $)
-    cnfldsrngmul $p |- ( S e. V -> x. = ( .r ` R ) ) $=
-      ( ccnfld cmul cnfldmul ressmulr ) BEAFCDGH $.
-  $}
-
-  $( A subring of the complex numbers is a subset of the complex numbers.
-     (Contributed by AV, 26-Oct-2026.) $)
-  subrgccsscc $p |- ( S e. ( SubRing ` CCfld ) -> S C_ CC ) $=
-    ( cc ccnfld cnfldbas subrgss ) ABCDE $.
-
-  ${
-    subrgcccrng.r $e |- R = ( CCfld |`s S ) $.
-    subrgcccrng.s $e |- S e. ( SubRing ` CCfld ) $.
-    $( A subring of the complex numbers is a commutative ring.  (Contributed by
-       AV, 26-Oct-2026.) $)
-    subrgcccrng $p |- R e. CRing $=
-      ( ccnfld ccrg wcel csubrg cfv cncrng subrgcrng mp2an ) EFGBEHIGAFGJDBEACK
-      L $.
-
-    $( The zero of a subring of the complex numbers.  (Contributed by AV,
-       26-Oct-2026.) $)
-    subrgcccrng0 $p |- 0 = ( 0g ` R ) $=
-      ( ccnfld csubrg cfv wcel cc0 c0g wceq cnfld0 subrg0 ax-mp ) BEFGHIAJGKDBE
-      AICLMN $.
-
-    $( The one of a subring of the complex numbers.  (Contributed by AV,
-       26-Oct-2026.) $)
-    subrgcccrng1 $p |- 1 = ( 1r ` R ) $=
-      ( ccnfld csubrg cfv wcel c1 cur wceq cnfld1 subrg1 ax-mp ) BEFGHIAJGKDBEA
-      ICLMN $.
-
-    $( A subring of the complex numbers is a nonzero ring.  (Contributed by AV,
-       26-Oct-2026.) $)
-    subrgccnzr $p |- R e. NzRing $=
-      ( cnzr wcel crg c1 cc0 wne ccrg subrgcccrng crngring ax-1ne0 subrgcccrng1
-      ax-mp subrgcccrng0 isnzr mpbir2an ) AEFAGFZHIJAKFTABCDLAMPNAHIABCDOABCDQR
-      S $.
-
-    $d R x y $.  $d S x y $.
-    $( A subring of the complex numbers is a domain.  (Contributed by AV,
-       26-Oct-2026.) $)
-    subrgccdom $p |- R e. Domn $=
-      ( vx vy cdomn wcel cv cmul co cc0 wceq wral ccnfld cfv ax-mp sseli cmulr
-      cc cnzr wo wi subrgccnzr wa wb csubrg wss subrgccsscc mul0or syl2an rgen2
-      biimpd cnfldsrngbas eqid cnfldsrngmul fveq2i eqtr4i subrgcccrng0 mpbir2an
-      cbs cress isdomn ) AGHAUAHEIZFIZJKLMZVDLMVELMUBZUCZFBNEBNABCDUDVHEFBBVDBH
-      ZVEBHZUEVFVGVIVDTHVETHVFVGUFVJBTVDBOUGPZHZBTUHZDBUIQZRBTVEVNRVDVEUJUKUMUL
-      EFBAJLVMBAVAPMVNABCUNQJOBVBKZSPZASPVLJVPMDVOBVKVOUOUPQAVOSCUQURABCDUSVCUT
-      $.
-
-    $( A subring of the complex numbers is an integral domain.  (Contributed by
-       AV, 26-Oct-2026.) $)
-    subrgccidom $p |- R e. IDomn $=
-      ( cidom wcel ccrg cdomn subrgcccrng subrgccdom isidom mpbir2an ) AEFAGFAH
-      FABCDIABCDJAKL $.
-  $}
 
 
 $(
