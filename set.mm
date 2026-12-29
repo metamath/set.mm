@@ -421464,7 +421464,7 @@ $(
   ` = ( CCfld |``s ZZ ) ` and ` s e. CC `, resulting in ring extensions
   ` T = ( Z[] `` s ) ` which are subrings of ` CCfld `, see ~ azsubrg .
 
-  The Gaussian integers (` Z[i] = ( Z[] `` _i )`, see ~ gziaz ) and the
+  The Gaussian integers (` Z[i] = ( Z[] `` _i ) `, see ~ gziaz ) and the
   Eisenstein integers (` ( Z[] `` ( bRoU `` 3 ) ) `, see ~ ezsubrg ) are such
   ring extensions of ` ZZring `.
 
