@@ -400613,9 +400613,13 @@ $)
        function to the regular zeta function requires dividing by
        ` 1 - 2 ^ ( 1 - s ) ` , which has zeroes other than ` 1 ` .  To extract
        the correct value of the zeta function at these points, we extend the
-       divided alternating zeta function by continuity.  (Contributed by Mario
-       Carneiro, 18-Jul-2014.)  Exponent corrected with AI assistance from
-       OpenAI Codex.  (Revised by Owen Orger, 20-Dec-2026.) $)
+       divided alternating zeta function by continuity.  This formula can be
+       attributed to Hasse, in the appendix of his 1930 paper, attributing the
+       conjecture to Konrad Knopp.  See
+       ~ https://mathworld.wolfram.com/RiemannZetaFunction.html , where this
+       formula is labelled (19) .  (Contributed by Mario Carneiro,
+       18-Jul-2014.)  Exponent corrected with AI assistance from OpenAI Codex.
+       (Revised by Owen Orger, 20-Dec-2026.) $)
     df-zeta $a |- zeta = ( iota_ f e. ( ( CC \ { 1 } ) -cn-> CC )
       A. s e. ( CC \ { 1 } ) ( ( 1 - ( 2 ^c ( 1 - s ) ) ) x. ( f ` s ) ) =
       sum_ n e. NN0 ( sum_ k e. ( 0 ... n ) ( ( ( -u 1 ^ k ) x. ( n _C k ) ) x.
@@ -400681,6 +400685,70 @@ $)
       NVUJUXQVCUVCYTAUYBOLVUJVWHVULMUYOUYBVUIYRUVGVWCVWIVWDVWENVWCVWDVXFUVHUVIY
       TVUMVWCVWGVWEVWDNVWCVXBVWGVWEMVWCVXCVUJVXBYSVXAVXDXDUAVWDUVPVWEUCUVQUVMVW
       DUVOIULUWEVWDUVOIUNUOVMVTUVJUVKXOUVL $.
+  $}
+
+  ${
+    $d N k $.
+    $( Lemma for ~~? zeta0 .  The inner sum of ~ df-zeta at ` s = 0 ` .
+       (Contributed by Thierry Arnoux using Claude Opus 5.6, 29-Dec-2026.) $)
+    zeta0lem1 $p |- ( N e. NN0 -> sum_ k e. ( 0 ... N ) ( ( ( -u 1 ^ k )
+                    x. ( N _C k ) ) x. ( ( k + 1 ) ^c -u 0 ) ) = ( 0 ^ N ) ) $=
+      ( cn0 wcel cc0 cfz co c1 cneg cexp cmul caddc ccxp csu cc neg1cn wceq syl
+      eqtrd oveq2d cv cbc bccl2 nncnd a1i elfznn0 expcld mulcomd fznn0sub nn0zd
+      cmin 1exp oveq1d mullidd neg0 oveq2i nn0cnd peano2cn cxp0d eqtrid mulridd
+      cz mulcld 3eqtr4rd sumeq2i 1pneg1e0 oveq1i ax-1cn mp3an12 eqtr3id eqtr4id
+      binom ) BCDZEBFGZHIZAUAZJGZBVPUBGZKGZVPHLGZEIZMGZKGZANVNVRHBVPUKGZJGZVQKG
+      ZKGZANZEBJGZVNWCWGAVPVNDZVRVQKGVSWGWCWJVRVQWJVRVPBUCUDZWJVOVPVOODZWJPUEVP
+      BUFZUGZUHWJWFVQVRKWJWFHVQKGVQWJWEHVQKWJWDVBDWEHQWJWDVPEBUIUJWDULRUMWJVQWN
+      UNSTWJWCVSHKGVSWJWBHVSKWJWBVTEMGHWAEVTMUOUPWJVTWJVPODVTODWJVPWMUQVPURRUSU
+      TTWJVSWJVQVRWNWKVCVASVDVEVMWIHVOLGZBJGZWHWOEBJVFVGHODWLVMWPWHQVHPHVOABVLV
+      IVJVK $.
+  $}
+
+  ${
+    $d k n $.
+    $( Lemma for ~~? zeta0 .  The series of ~ df-zeta at ` s = 0 ` .  Only its
+       first term is not zero.  (Contributed by Thierry Arnoux using Claude
+       Opus 5.6, 29-Dec-2026.) $)
+    zeta0lem2 $p |- sum_ n e. NN0 ( sum_ k e. ( 0 ... n ) ( ( ( -u 1 ^ k )
+               x. ( n _C k ) ) x. ( ( k + 1 ) ^c -u 0 ) ) / ( 2 ^ ( n + 1 ) ) )
+          = ( 1 / 2 ) $=
+      ( cn0 cc0 cv co c1 cneg cexp cmul caddc csu c2 cdiv wcel wceq wtru eqtrdi
+      cc cn cfz cbc ccxp csn zeta0lem1 oveq1d sumeq2i wss 0nn0 snssi mp1i elsni
+      oveq2 0exp0e1 oveq1 0p1e1 oveq2d 2cn ax-mp oveq12d halfcn eqeltrdi adantl
+      exp1 syl cdif dfn2 eleq2i 0exp 2nn nnnn0 peano2nn0 nnexpcl sylancr nnne0d
+      nncnd div0d eqtrd sylbir cuz cfv nn0uz eqimssi sumss mptru sumsn 3eqtr2i
+      a1i mp2an ) CDBEZUAFGHAEZIFWJWKUBFJFWKGKFDHUCFJFALZMWJGKFZIFZNFZBLCDWJIFZ
+      WNNFZBLZDUDZWQBLZGMNFZCWOWQBWJCOZWLWPWNNAWJUEUFUGWTWRPQWSCWQBDDCOZWSCUHQU
+      IDCUJUKWJWSOZWQSOZQXDWJDPZXEWJDULXFWQXASXFWPGWNMNXFWPDDIFGWJDDIUMUNRXFWNM
+      GIFZMXFWMGMIXFWMDGKFGWJDGKUOUPRUQMSOXGMPURMVDUSRUTZVAVBVEVCWJCWSVFZOZWQDP
+      ZQXJWJTOZXKTXIWJVGVHXLWQDWNNFDXLWPDWNNWJVIUFXLWNXLWNXLMTOWMCOZWNTOVJXLXBX
+      MWJVKWJVLVEMWMVMVNZVPXLWNXNVOVQVRVSVCCDVTWAZUHQCXOWBWCWHWDWEXCXASOWTXAPUI
+      VAWQXABDCXHWFWIWG $.
+  $}
+
+  ${
+    $d F s $.  $d k n s $.
+    zeta0lem3.f $e |- ( ph -> F : ( CC \ { 1 } ) --> CC ) $.
+    zeta0lem3.1 $e |- ( ph -> A. s e. ( CC \ { 1 } )
+         ( ( 1 - ( 2 ^c ( 1 - s ) ) ) x. ( F ` s ) )
+       = sum_ n e. NN0 ( sum_ k e. ( 0 ... n ) ( ( ( -u 1 ^ k ) x. ( n _C k ) )
+           x. ( ( k + 1 ) ^c -u s ) ) / ( 2 ^ ( n + 1 ) ) ) ) $.
+    $( Lemma for ~~? zeta0 .  Any function satisfying the defining equation of
+       ~ df-zeta has the value ` -u ( 1 / 2 ) ` at zero.  (Contributed by
+       Thierry Arnoux using Claude Opus 5.6, 29-Dec-2026.) $)
+    zeta0lem3 $p |- ( ph -> ( F ` 0 ) = -u ( 1 / 2 ) ) $=
+      ( c1 c2 cdiv co cneg cc0 cc cmul cmin ccxp csu wceq eqtrdi cdif wcel 0ne1
+      cfv csn wne 0cn eldifsn mpbir2an a1i ffvelcdmd mulm1d cv cn0 cfz cexp cbc
+      caddc oveq2 1m0e1 oveq2d cxp1 ax-mp ax-1cn negsubdi2i 2m1e1 negeqi eqtr3i
+      2cn fveq2 oveq12d negeq sumeq2sdv oveq1d zeta0lem2 eqeq12d rspcdva eqtr3d
+      negcon1ad eqcomd ) AHIJKZLMDUDZAWBWAANHUEUAZNMDFMWCUBZAWDMNUBMHUFUGUCMNHU
+      HUIUJZUKZAHLZWBOKZWBLWAAWBWFULAHIHEUMZPKZQKZPKZWIDUDZOKZUNMCUMZUOKZWGBUMZ
+      UPKWOWQUQKOKZWQHURKZWILZQKZOKZBRZIWOHURKUPKZJKZCRZSWHWASEWCMWIMSZWNWHXFWA
+      XGWLWGWMWBOXGWLHIPKZWGXGWKIHPXGWKIHQKZIXGWJHIQXGWJHMPKHWIMHPUSUTTVAINUBXI
+      ISVIIVBVCTVAIHPKZLXHWGIHVIVDVEXJHVFVGVHTWIMDVJVKXGXFUNWPWRWSMLZQKZOKZBRZX
+      DJKZCRWAXGUNXEXOCXGXCXNXDJXGWPXBXMBXGXAXLWROXGWTXKWSQWIMVLVAVAVMVNVMBCVOT
+      VPGWEVQVRVSVT $.
   $}
 
   $(
