@@ -76638,6 +76638,20 @@ $)
     HAJHVTJWDJABCUKULAVMVOUMAUOUPUQVHVNVIVPURUSVLAVMVOMZHVQVKWEABCUTULAVMVOVAVB
     VCT $.
 
+  $( Sum of exponents law for cardinal arithmetic.  Theorem 6I(4) of [Enderton]
+     p. 142.  (Contributed by NM, 27-Sep-2004.)  (Revised by Mario Carneiro,
+     29-Apr-2015.) $)
+  mapdjuen $p |- ( ( A e. V /\ B e. W /\ C e. X ) ->
+      ( A ^m ( B |_| C ) ) ~~ ( ( A ^m B ) X. ( A ^m C ) ) ) $=
+    ( wcel cmap co c0 csn cxp c1o cen wbr cvv 0ex snex sylancr syl2anc w3a cdju
+    cun df-dju cin wceq simp2 xpexg 1oex simp3 simp1 xp01disjl mapunen syl31anc
+    oveq2i a1i eqbrtrid enrefg syl xpsnen2g mapen con0 1on xpen entr ) ADGZBEGZ
+    CFGZUAZABCUBZHIZAJKZBLZHIZAMKZCLZHIZLZNOVRABHIZACHIZLZNOZVKWANOVIVKAVMVPUCZ
+    HIZVRNVJWCAHBCUDUOVIVMPGZVPPGZVFVMVPUEJUFZWDVRNOVIVLPGVGWEJQRVFVGVHUGZVLBPE
+    UHSVIVOPGVHWFMUIRVFVGVHUJZVOCPFUHSVFVGVHUKZWGVIBCULUPVMVPAPPDUMUNUQVIVNVSNO
+    ZVQVTNOZWBVIAANOZVMBNOZWKVIVFWMWJADURUSZVIJPGVGWNQWHJBPEUTSAAVMBVATVIWMVPCN
+    OZWLWOVIMVBGVHWPVCWIMCVBFUTSAAVPCVATVNVSVQVTVDTVKVRWAVET $.
+
   ${
     $d A f $.  $d B f $.
     $( A set is dominated by its disjoint union with another.  (Contributed by
@@ -223258,6 +223272,18 @@ $)
       FGZAHIZJEZUMAGZCUMDTCTKFLDAMNZOUMUOPQHJJRSULJEUKAJEUNUAFUBUCABUDULAJJHUEU
       FDAUPBCUPUGUHUMUOJUPUIUJ $.
   $}
+
+  $( Sum of exponents law for cardinal arithmetic.  The proof uses ~ pw1mapen
+     which lets us use the ` ^m ` notation to express the number of subsets of
+     a set (and thus apply ~ mapdjuen ).  (Contributed by Mario Carneiro,
+     15-May-2015.) $)
+  pwdjuen $p |- ( ( A e. V /\ B e. W ) ->
+      ~P ( A |_| B ) ~~ ( ~P A X. ~P B ) ) $=
+    ( wcel wa cdju cpw c1o cmap co cen wbr cxp djuex pw1mapen con0 entr syl2anc
+    cvv syl ensymd pw1on mapdjuen mp3an1 xpen syl2an ) ACEZBDEZFZABGZHZIHZUKJKZ
+    LMUNAHZBHZNZLMZULUQLMUJUNULUJUKTEUNULLMABCDOUKTPUAUBUJUNUMAJKZUMBJKZNZLMZVA
+    UQLMZURUMQEUHUIVBUCUMABQCDUDUEUHUSUOLMUTUPLMVCUIACPBDPUSUOUTUPUFUGUNVAUQRSU
+    LUNUQRS $.
 
 
 $(
