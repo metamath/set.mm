@@ -54350,7 +54350,7 @@ $)
     isso2i.2 $e |- ( ( x e. A /\ y e. A /\ z e. A ) ->
                      ( ( x R y /\ y R z ) -> x R z ) ) $.
     $( Deduce strict ordering from its properties.  (Contributed by NM,
-       29-Jan-1996.)  (Revised by Mario Carneiro, 9-Jul-2014.)  Avoid ~ ax-12.
+       29-Jan-1996.)  (Revised by Mario Carneiro, 9-Jul-2014.)  Avoid ~ ax-12 .
        (Revised by OpenAI, 30-Dec-2026.) $)
     isso2i $p |- R Or A $=
       ( cv wcel wbr wn wa weq wo eqid orci wb wi eleq1 anbi2d breq1 breq2 mpbii
