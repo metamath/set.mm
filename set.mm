@@ -54350,8 +54350,20 @@ $)
     isso2i.2 $e |- ( ( x e. A /\ y e. A /\ z e. A ) ->
                      ( ( x R y /\ y R z ) -> x R z ) ) $.
     $( Deduce strict ordering from its properties.  (Contributed by NM,
-       29-Jan-1996.)  (Revised by Mario Carneiro, 9-Jul-2014.) $)
+       29-Jan-1996.)  (Revised by Mario Carneiro, 9-Jul-2014.)  Avoid ~ ax-12 .
+       (Revised by OpenAI, 30-Dec-2026.) $)
     isso2i $p |- R Or A $=
+      ( cv wcel wbr wn wa weq wo eqid orci wb wi eleq1 anbi2d breq1 breq2 mpbii
+      equequ2 orbi12d notbid bibi12d imbi12d con2bid chvarvv anidms w3o biimprd
+      orrd 3orass sylibr issoi ) ABCDEAHZDIZURUREJZKZUSUSLZAAMZUTNZVAVCUTUROPUS
+      BHZDIZLZABMZVEUREJZNZURVEEJZKZQZRVBVDVAQZRBABAMZVGVBVMVNVOVFUSUSVEURDSTVO
+      VJVDVLVAVOVHVCVIUTBAAUDVEURUREUAUEVOVKUTVEURUREUBUFUGUHVGVKVJFUIZUJUCUKGV
+      GVKVJNVKVHVIULVGVKVJVGVJVLVPUMUNVKVHVIUOUPUQ $.
+
+    $( Obsolete version of ~ isso2i as of 30-Dec-2026.  (Contributed by NM,
+       29-Jan-1996.)  (Revised by Mario Carneiro, 9-Jul-2014.)
+       (New usage is discouraged.)  (Proof modification is discouraged.) $)
+    isso2iOLD $p |- R Or A $=
       ( cv wcel wbr wn wa weq wo equid orci wb wi nfv eleq1w anbi2d breq1 breq2
       equequ2 orbi12d notbid bibi12d imbi12d con2bid chvarfv anidms w3o biimprd
       mpbii orrd 3orass sylibr issoi ) ABCDEAHZDIZUSUSEJZKZUTUTLZAAMZVANZVBVDVA
