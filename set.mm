@@ -55760,14 +55760,6 @@ $)
       eleq2s ) BEFGLZHEUGMECNZDNZOZPZUHFMUIGMQZQZDRCRBCDEFGSUMBCDUKULBULAUKBKAB
       TUJEJUAUBUCUDUEIUF $.
     $( $j usage 'optocl' avoids 'ax-sep' 'ax-nul' 'ax-pr'; $)
-
-    $( Obsolete version of ~ optocl as of 29-Dec-2025.  (Contributed by NM,
-       5-Mar-1995.)  (Proof modification is discouraged.)
-       (New usage is discouraged.) $)
-    optoclOLD $p |- ( A e. D -> ps ) $=
-      ( cxp wcel cv cop wceq wa wex elxp3 sylbi opelxp imbitrid exlimivv eleq2s
-      imp ) BEFGLZHEUFMCNZDNZOZEPZUIUFMZQZDRCRBCDEFGSULBCDUJUKBUKAUJBUKUGFMUHGM
-      QAUGUHFGUAKTJUBUEUCTIUD $.
   $}
 
   ${
@@ -57838,18 +57830,6 @@ $)
     $( $j usage 'dmcoss' avoids 'ax-10' 'ax-12'; $)
   $}
 
-  ${
-    $d x y z A $.  $d x y z B $.
-    $( Obsolete version of ~ dmcosseq as of 31-Dec-2025.  (Contributed by NM,
-       19-Mar-1998.)  (Proof shortened by Andrew Salmon, 27-Aug-2011.)
-       (Proof modification is discouraged.)  (New usage is discouraged.) $)
-    dmcossOLD $p |- dom ( A o. B ) C_ dom B $=
-      ( vx vy vz ccom cdm cv cop wcel wex wbr nfe1 wa exsimpl vex breq2 cbvexvw
-      opelco 3imtr4i exlimi eldm2 eldm ssriv ) CABFZGZBGZCHZDHZIUEJZDKUHUIBLZDK
-      ZUHUFJUHUGJUJULDUKDMUHEHZBLZUMUIALZNEKUNEKUJULUNUOEOEUHUIABCPZDPSUKUNDEUI
-      UMUHBQRTUADUHUEUPUBDUHBUPUCTUD $.
-  $}
-
   $( Range of a composition.  (Contributed by NM, 19-Mar-1998.) $)
   rncoss $p |- ran ( A o. B ) C_ ran A $=
     ( ccnv ccom cdm crn dmcoss df-rn cnvco dmeqi eqtri 3sstr4i ) BCZACZDZEZNEAB
@@ -57873,28 +57853,9 @@ $)
     $( $j usage 'dmcosseq' avoids 'ax-10' 'ax-11' 'ax-12'; $)
   $}
 
-  ${
-    $d A w x y z $.  $d B w x y z $.
-    $( Obsolete version of ~ dmcosseq as of 31-Dec-2025.  (Contributed by NM,
-       28-May-1998.)  (Proof shortened by Andrew Salmon, 27-Aug-2011.)  Avoid
-       ~ ax-11 .  (Revised by BTernaryTau, 23-Jun-2025.)
-       (Proof modification is discouraged.)  (New usage is discouraged.) $)
-    dmcosseqOLD $p |- ( ran B C_ dom A -> dom ( A o. B ) = dom B ) $=
-      ( vx vy vz vw crn cdm wss ccom dmcoss cv wbr wex wcel wa vex eldm eximdv
-      wi a1i cop ssel elrn imbi12i 19.8a imim1i pm3.2 sylbi syl weq breq2 breq1
-      sylcom anbi12d excomimw opelco exbii imbitrrdi eldm2 3imtr4g ssrdv eqssd
-      syl6 ) BGZAHZIZABJZHZBHZVIVJIVGABKUAVGCVJVIVGCLZDLZBMZDNZVKELZUBVHOZENZVK
-      VJOVKVIOVGVNVMVLVOAMZPZDNZENZVQVGVNVSENZDNWAVGVMWBDVGVLVEOZVLVFOZTZVMWBTZ
-      VEVFVLUCWEVMCNZVRENZTZWFWCWGWDWHCVLBDQZUDEVLAWJRUEWIVMWHWBVMWGWHVMCUFUGVM
-      VRVSEVMVRUHSUNUIUJSVSVKFLZBMZWKVOAMZPDEFDFUKVMWLVRWMVLWKVKBULVLWKVOAUMUOU
-      PVDVPVTEDVKVOABCQZEQUQURUSDVKBWNREVKVHWNUTVAVBVC $.
-    $( $j usage 'dmcosseqOLD' avoids 'ax-11'; $)
-
-    $( Domain of a composition.  (Contributed by NM, 19-Mar-1998.) $)
-    dmcoeq $p |- ( dom A = ran B -> dom ( A o. B ) = dom B ) $=
-      ( cdm crn wceq wss ccom eqimss2 dmcosseq syl ) ACZBDZELKFABGCBCELKHABIJ
-      $.
-  $}
+  $( Domain of a composition.  (Contributed by NM, 19-Mar-1998.) $)
+  dmcoeq $p |- ( dom A = ran B -> dom ( A o. B ) = dom B ) $=
+    ( cdm crn wceq wss ccom eqimss2 dmcosseq syl ) ACZBDZELKFABGCBCELKHABIJ $.
 
   $( The domain of a class postcomposed with its converse is equal to its
      domain.  (Contributed by BJ, 25-Oct-2026.) $)
@@ -103100,21 +103061,6 @@ $)
   $}
 
   ${
-    $d A x y z $.
-    $( Obsolete version of ~ zfregcl as of 31-Dec-2025.  (Contributed by NM,
-       5-Aug-1994.)  Replace sethood hypothesis with sethood antecedent.
-       (Revised by BJ, 27-Apr-2021.)  (Proof modification is discouraged.)
-       (New usage is discouraged.) $)
-    zfregclOLD $p |-
-              ( A e. V -> ( E. x x e. A -> E. x e. A A. y e. x -. y e. A ) ) $=
-      ( vz wel wex wn cv wral wrex wi wcel wceq eleq2 exbidv ralbidv rexeqbi1dv
-      notbid imbi12d nfre1 wal axreg2 df-ral rexbii df-rex bitr2i exlimi vtoclg
-      wa sylib ) AEFZAGZBEFZHZBAIZJZAEIZKZLUPCMZAGZBIZCMZHZBUPJZACKZLECDURCNZUM
-      VAUSVFVGULUTAURCUPOPUQVEAURCVGUOVDBUPVGUNVCURCVBOSQRTULUSAUQAURUAULULBAFU
-      OLBUBZUJAGZUSAEBUCUSVHAURKVIUQVHAURUOBUPUDUEVHAURUFUGUKUHUI $.
-  $}
-
-  ${
     $d A x y $.
     $( The Axiom of Regularity using abbreviations.  Axiom 6 of [TakeutiZaring]
        p. 21.  This is called the "weak form".  Axiom Reg of [BellMachover]
@@ -103171,21 +103117,6 @@ $)
   $}
 
   ${
-    $d x y z $.
-    $( Obsolete version of ~ elirrv as of 27-Dec-2025.  (Contributed by NM,
-       19-Aug-1993.)  (Proof modification is discouraged.)
-       (New usage is discouraged.) $)
-    elirrvOLDOLD $p |- -. x e. x $=
-      ( vz vy cv wcel csn wn wral cvv wex vsnex eleq1w vsnid speivw zfregcl mp2
-      wrex weq velsn wi ax9 equcoms com12 biimtrid notbid rspccv nsyli ralrimiv
-      mt2i con2d ralnex sylib mt2 ) ADZUNEZBDUNFZEZGZBCDZHZCUPQZUPIEUSUPEZCJVAA
-      KVBUNUPEZCACAUPLAMZNCBUPIOPUOUTGZCUPHVAGUOVECUPUOUTVBUOVBUNUSEZUTVBCARZUO
-      VFCUNSVGUOVFUOVFTACACAUAUBUCUDUTVFVCVDURVCGBUNUSBARUQVCBAUPLUEUFUIUGUJUHU
-      TCUPUKULUM $.
-    $( $j usage 'elirrvOLDOLD' avoids 'ax-13'; $)
-  $}
-
-  ${
     $d A x $.
     $( No class is a member of itself.  Exercise 6 of [TakeutiZaring] p. 22.
        Theorem 1.9(i) of [Schloeder] p. 1.  (Contributed by NM, 7-Aug-1994.)
@@ -103215,13 +103146,6 @@ $)
     ( wcel wceq wn wi wa elirr eleq2 mtbii con2i imnan mpbi ) ABCZABDZEFNOGEONO
     AACNAHABAIJKNOLM $.
 
-  $( Obsolete version of ~ nelaneq as of 31-Dec-2025.  (Proposed by BJ,
-     18-Jun-2022.)  (Contributed by AV, 18-Jun-2022.)
-     (Proof modification is discouraged.)  (New usage is discouraged.) $)
-  nelaneqOLDOLD $p |- -. ( A e. B /\ A = B ) $=
-    ( wcel wceq wa wn wo wne wi elneq orc neneq olcd ja ax-mp ianor mpbir ) ABC
-    ZABDZEFRFZSFZGZRABHZIUBABJRUCUBTUAKUCUATABLMNORSPQ $.
-
   ${
     $d x y $.
     $( The membership relation and the identity relation are disjoint.
@@ -103240,14 +103164,6 @@ $)
     ( cvv wcel wn csuc wceq sucprc csn wss elirr snssg mtbii cun df-suc ssequn2
     eqeq1i sylbb2 nsyl3 impbii ) ABCZDAEZAFZAGTAHZAIZUBTAACUDAJAABKLUBAUCMZAFUD
     UAUEAANPUCAOQRS $.
-
-  $( Obsolete version of ~ sucprcreg as of 31-Dec-2025.  (Contributed by NM,
-     9-Jul-2004.)  (Proof shortened by BJ, 16-Apr-2019.)
-     (Proof modification is discouraged.)  (New usage is discouraged.) $)
-  sucprcregOLD $p |- ( -. A e. _V <-> suc A = A ) $=
-    ( cvv wcel wn csuc sucprc wa elirr csn wss cun df-suc eqeq1i ssequn2 sylbb2
-    wceq snidg ssel2 syl2an mto imnani impbii ) ABCZDAEZAPZAFUEUCUEUCGAACZAHUEA
-    IZAJZAUGCUFUCUEAUGKZAPUHUDUIAALMUGANOABQUGAARSTUAUB $.
 
   $( The Russell class is equal to the universe ` _V ` .  Exercise 5 of
      [TakeutiZaring] p. 22.  (Contributed by Alan Sare, 4-Oct-2008.) $)
