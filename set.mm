@@ -77,6 +77,7 @@ PM  Peter Mazsa
 RM  Rodolfo Medina
 NM  Norman Megill
 MKU metakunt
+MMX mmxed
 DM  David Moews
 MM  Mykola Mostovenko
 LM  Luke Murphy
@@ -494498,6 +494499,9 @@ htmldef "LMod" as
     "<IMG SRC='_lmod.gif' WIDTH=36 HEIGHT=19 ALT=' LMod' TITLE='LMod'>";
   althtmldef "LMod" as "LMod";
   latexdef "LMod" as "\mathrm{LMod}";
+htmldef "LieAlg" as "LieAlg";
+  althtmldef "LieAlg" as "LieAlg";
+  latexdef "LieAlg" as "\mathrm{LieAlg}";
 htmldef ".sf" as
     "<IMG SRC='_cds.gif' WIDTH=9 HEIGHT=19 ALT=' .s' TITLE='.s'>" +
     "<IMG SRC='subf.gif' WIDTH=6 HEIGHT=19 ALT='f' TITLE='f'>";
@@ -728345,6 +728349,400 @@ $)
 
 $( (End of metakunt's mathbox.) $)
 $( End $[ set-mbox-mku.mm $] $)
+
+
+$( Begin $[ set-mbox-mmxed.mm $] $)
+$( Skip $[ set-main.mm $] $)
+$(
+#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
+  Mathbox for mmxed
+#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#*#
+$)
+
+
+$(
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+  Definition of Lie algebras
+=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
+$)
+
+  $c LieAlg $.
+  $( Extend class notation with the class of Lie algebras. $)
+  clie $a class LieAlg $.
+
+  ${
+    $d w r x y z $.
+    $( Define the class of Lie algebras over a commutative ring of scalars:
+       left modules with a bilinear, alternating bracket that satisfies the
+       Jacobi identity.  The bracket is held in the ` .r ` slot, but it is not
+       a ring multiplication: neither associativity nor a unit is assumed.  See
+       Bourbaki, _Lie Groups and Lie Algebras_, Ch.  I, Section 1, no. 2,
+       Definition 1, p. 3; the scalar ring is introduced at the opening of Ch.
+       I, p. 1.  (Contributed by mmxed, 20-Nov-2026.) $)
+    df-lie $a |- LieAlg = { w e. LMod | ( ( Scalar ` w ) e. CRing /\ ( A. x e.
+      (
+      Base ` w ) A. y e. ( Base ` w ) ( x ( .r ` w ) y ) e. ( Base ` w ) /\ (
+      A. x e. ( Base ` w ) A. y e. ( Base ` w ) A. z e. ( Base ` w ) ( ( x ( +g
+      ` w ) y ) ( .r ` w ) z ) = ( ( x ( .r ` w ) z ) ( +g ` w ) ( y ( .r ` w )
+      z ) ) /\ ( A. x e. ( Base ` w ) A. y e. ( Base ` w ) A. z e. ( Base ` w )
+      ( x ( .r ` w ) ( y ( +g ` w ) z ) ) = ( ( x ( .r ` w ) y ) ( +g ` w ) ( x
+      ( .r ` w ) z ) ) /\ ( A. r e. ( Base ` ( Scalar ` w ) ) A. x e. ( Base `
+      w ) A. y e. ( Base ` w ) ( ( r ( .s ` w ) x ) ( .r ` w ) y ) = ( r ( .s `
+      w ) ( x ( .r ` w ) y ) ) /\ ( A. r e. ( Base ` ( Scalar ` w ) ) A. x e. (
+      Base ` w ) A. y e. ( Base ` w ) ( x ( .r ` w ) ( r ( .s ` w ) y ) ) = ( r
+      ( .s ` w ) ( x ( .r ` w ) y ) ) /\ ( A. x e. ( Base ` w ) ( x ( .r ` w )
+      x ) = ( 0g ` w ) /\ A. x e. ( Base ` w ) A. y e. ( Base ` w ) A. z e. (
+      Base ` w ) ( ( ( x ( .r ` w ) ( y ( .r ` w ) z ) ) ( +g ` w ) ( y ( .r `
+      w ) ( z ( .r ` w ) x ) ) ) ( +g ` w ) ( z ( .r ` w ) ( x ( .r ` w ) y ) )
+      ) = ( 0g ` w ) ) ) ) ) ) ) ) } $.
+  $}
+
+  ${
+    $d w r x y z $.  $d a b c s v $.  $d w a b c s v $.  $d r a b c s v $.
+    $d x a b c s v $.  $d y a b c s v $.  $d z a b c s v $.
+    $( Justified restatement of ~ df-lie .  The second hypothesis of the final
+       ~ a1ii step is the definiens with every bound variable renamed, which
+       shows that the definition does not depend on the choice of its bound
+       variables.  (Contributed by mmxed, 26-Dec-2026.) $)
+    dflie $p |- LieAlg = { w e. LMod | ( ( Scalar ` w ) e. CRing /\ ( A. x e. (
+      Base ` w ) A. y e. ( Base ` w ) ( x ( .r ` w ) y ) e. ( Base ` w ) /\ (
+      A. x e. ( Base ` w ) A. y e. ( Base ` w ) A. z e. ( Base ` w ) ( ( x ( +g
+      ` w ) y ) ( .r ` w ) z ) = ( ( x ( .r ` w ) z ) ( +g ` w ) ( y ( .r ` w )
+      z ) ) /\ ( A. x e. ( Base ` w ) A. y e. ( Base ` w ) A. z e. ( Base ` w )
+      ( x ( .r ` w ) ( y ( +g ` w ) z ) ) = ( ( x ( .r ` w ) y ) ( +g ` w ) ( x
+      ( .r ` w ) z ) ) /\ ( A. r e. ( Base ` ( Scalar ` w ) ) A. x e. ( Base `
+      w ) A. y e. ( Base ` w ) ( ( r ( .s ` w ) x ) ( .r ` w ) y ) = ( r ( .s `
+      w ) ( x ( .r ` w ) y ) ) /\ ( A. r e. ( Base ` ( Scalar ` w ) ) A. x e. (
+      Base ` w ) A. y e. ( Base ` w ) ( x ( .r ` w ) ( r ( .s ` w ) y ) ) = ( r
+      ( .s ` w ) ( x ( .r ` w ) y ) ) /\ ( A. x e. ( Base ` w ) ( x ( .r ` w )
+      x ) = ( 0g ` w ) /\ A. x e. ( Base ` w ) A. y e. ( Base ` w ) A. z e. (
+      Base ` w ) ( ( ( x ( .r ` w ) ( y ( .r ` w ) z ) ) ( +g ` w ) ( y ( .r `
+      w ) ( z ( .r ` w ) x ) ) ) ( +g ` w ) ( z ( .r ` w ) ( x ( .r ` w ) y ) )
+      ) = ( 0g ` w ) ) ) ) ) ) ) ) } $=
+      ( va vb vc vs cv co wral wceq wa oveq123d raleqbidv eqeq12d oveq1d oveq2d
+      cfv vv clie csca ccrg wcel cmulr cbs cplusg cvsca c0g clmod df-lie fveq2d
+      crab id eleq1d eqidd eleq12d anbi12d cbvral2vw oveq12d cbvral3vw cbvralvw
+      eqeq1d anbi12i anbi2i bitrdi cbvrabv a1ii ) UBDJZUCTZUDUEZAJZBJZVJUFTZKZV
+      JUGTZUEZBVQLAVQLZVMVNVJUHTZKZCJZVOKZVMWBVOKZVNWBVOKZVTKZMZCVQLBVQLAVQLZVM
+      VNWBVTKZVOKZVPWDVTKZMZCVQLBVQLAVQLZEJZVMVJUITZKZVNVOKZWNVPWOKZMZBVQLAVQLE
+      VKUGTZLZVMWNVNWOKZVOKZWRMZBVQLAVQLEWTLZVMVMVOKZVJUJTZMZAVQLZVMWEVOKZVNWBV
+      MVOKZVOKZVTKZWBVPVOKZVTKZXGMZCVQLBVQLAVQLZNZNZNZNZNZNZNZDUKUNZMUAJZUCTZUD
+      UEZFJZGJZYFUFTZKZYFUGTZUEZGYMLZFYMLZYIYJYFUHTZKZHJZYKKZYIYSYKKZYJYSYKKZYQ
+      KZMZHYMLZGYMLZFYMLZYIYJYSYQKZYKKZYLUUAYQKZMZHYMLZGYMLZFYMLZIJZYIYFUITZKZY
+      JYKKZUUOYLUUPKZMZGYMLZFYMLZIYGUGTZLZYIUUOYJUUPKZYKKZUUSMZGYMLZFYMLZIUVCLZ
+      YIYIYKKZYFUJTZMZFYMLZYIUUBYKKZYJYSYIYKKZYKKZYQKZYSYLYKKZYQKZUVLMZHYMLZGYM
+      LZFYMLZNZNZNZNZNZNZNZUAUKUNYEMABCDEULUWKYDUADUKYFVJMZUWKVLYIYJVOKZVQUEZGV
+      QLZFVQLZYIYJVTKZYSVOKZYIYSVOKZYJYSVOKZVTKZMZHVQLZGVQLZFVQLZYIYJYSVTKZVOKZ
+      UWMUWSVTKZMZHVQLZGVQLZFVQLZUUOYIWOKZYJVOKZUUOUWMWOKZMZGVQLZFVQLZIWTLZYIUU
+      OYJWOKZVOKZUXOMZGVQLZFVQLZIWTLZYIYIVOKZXGMZFVQLZYIUWTVOKZYJYSYIVOKZVOKZVT
+      KZYSUWMVOKZVTKZXGMZHVQLZGVQLZFVQLZNZNZNZNZNZNZNYDUWLYHVLUWJVUDUWLYGVKUDUW
+      LYFVJUCUWLUOZUMZUPUWLYPUWPUWIVUCUWLYOUWOFYMVQUWLYFVJUGVUEUMZUWLYNUWNGYMVQ
+      VUGUWLYLUWMYMVQUWLYIYIYJYJYKVOUWLYFVJUFVUEUMZUWLYIUQZUWLYJUQZOZVUGURPPUWL
+      UUGUXEUWHVUBUWLUUFUXDFYMVQVUGUWLUUEUXCGYMVQVUGUWLUUDUXBHYMVQVUGUWLYTUWRUU
+      CUXAUWLYRUWQYSYSYKVOVUHUWLYIYIYJYJYQVTUWLYFVJUHVUEUMZVUIVUJOUWLYSUQZOUWLU
+      UAUWSUUBUWTYQVTVULUWLYIYIYSYSYKVOVUHVUIVUMOZUWLYJYJYSYSYKVOVUHVUJVUMOZOQP
+      PPUWLUUNUXLUWGVUAUWLUUMUXKFYMVQVUGUWLUULUXJGYMVQVUGUWLUUKUXIHYMVQVUGUWLUU
+      IUXGUUJUXHUWLYIYIUUHUXFYKVOVUHVUIUWLYJYJYSYSYQVTVULVUJVUMOOUWLYLUWMUUAUWS
+      YQVTVULVUKVUNOQPPPUWLUVDUXSUWFUYTUWLUVBUXRIUVCWTUWLYGVKUGVUFUMZUWLUVAUXQF
+      YMVQVUGUWLUUTUXPGYMVQVUGUWLUURUXNUUSUXOUWLUUQUXMYJYJYKVOVUHUWLUUOUUOYIYIU
+      UPWOUWLYFVJUIVUEUMZUWLUUOUQZVUIOVUJOUWLUUOUUOYLUWMUUPWOVUQVURVUKOZQPPPUWL
+      UVJUYEUWEUYSUWLUVIUYDIUVCWTVUPUWLUVHUYCFYMVQVUGUWLUVGUYBGYMVQVUGUWLUVFUYA
+      UUSUXOUWLYIYIUVEUXTYKVOVUHVUIUWLUUOUUOYJYJUUPWOVUQVURVUJOOVUSQPPPUWLUVNUY
+      HUWDUYRUWLUVMUYGFYMVQVUGUWLUVKUYFUVLXGUWLYIYIYIYIYKVOVUHVUIVUIOUWLYFVJUJV
+      UEUMZQPUWLUWCUYQFYMVQVUGUWLUWBUYPGYMVQVUGUWLUWAUYOHYMVQVUGUWLUVTUYNUVLXGU
+      WLUVRUYLUVSUYMYQVTVULUWLUVOUYIUVQUYKYQVTVULUWLYIYIUUBUWTYKVOVUHVUIVUOOUWL
+      YJYJUVPUYJYKVOVUHVUJUWLYSYSYIYIYKVOVUHVUMVUIOOOUWLYSYSYLUWMYKVOVUHVUMVUKO
+      OVUTQPPPUSUSUSUSUSUSUSVUDYCVLUWPVSVUCYBUWNVRVMYJVOKZVQUEFGABVQVQYIVMMZUWM
+      VVAVQVVBYIVMYJVOVVBUOZRZUPYJVNMZVVAVPVQVVEYJVNVMVOVVEUOZSZUPUTUXEWHVUBYAU
+      XBWGVMYJVTKZYSVOKZVMYSVOKZUWTVTKZMWAYSVOKZVVJVNYSVOKZVTKZMFGHABCVQVQVQVVB
+      UWRVVIUXAVVKVVBUWQVVHYSVOVVBYIVMYJVTVVCRRVVBUWSVVJUWTVTVVBYIVMYSVOVVCRZRQ
+      VVEVVIVVLVVKVVNVVEVVHWAYSVOVVEYJVNVMVTVVFSRVVEUWTVVMVVJVTVVEYJVNYSVOVVFRZ
+      SQYSWBMZVVLWCVVNWFVVQYSWBWAVOVVQUOZSVVQVVJWDVVMWEVTVVQYSWBVMVOVVRSZVVQYSW
+      BVNVOVVRSZVAQVBUXLWMVUAXTUXIWLVMUXFVOKZVVAVVJVTKZMVMVNYSVTKZVOKZVPVVJVTKZ
+      MFGHABCVQVQVQVVBUXGVWAUXHVWBVVBYIVMUXFVOVVCRVVBUWMVVAUWSVVJVTVVDVVOVAQVVE
+      VWAVWDVWBVWEVVEUXFVWCVMVOVVEYJVNYSVTVVFRSVVEVVAVPVVJVTVVGRQVVQVWDWJVWEWKV
+      VQVWCWIVMVOVVQYSWBVNVTVVRSSVVQVVJWDVPVTVVSSQVBUXSXAUYTXSUXPWSWNYIWOKZYJVO
+      KZWNUWMWOKZMWPYJVOKZWNVVAWOKZMIFGEABWTVQVQUUOWNMZUXNVWGUXOVWHVWKUXMVWFYJV
+      OVWKUUOWNYIWOVWKUOZRRVWKUUOWNUWMWOVWLRZQVVBVWGVWIVWHVWJVVBVWFWPYJVOVVBYIV
+      MWNWOVVCSRVVBUWMVVAWNWOVVDSZQVVEVWIWQVWJWRVVEYJVNWPVOVVFSVVEVVAVPWNWOVVGS
+      ZQVBUYEXEUYSXRUYBXDYIWNYJWOKZVOKZVWHMVMVWPVOKZVWJMIFGEABWTVQVQVWKUYAVWQUX
+      OVWHVWKUXTVWPYIVOVWKUUOWNYJWOVWLRSVWMQVVBVWQVWRVWHVWJVVBYIVMVWPVOVVCRVWNQ
+      VVEVWRXCVWJWRVVEVWPXBVMVOVVEYJVNWNWOVVFSSVWOQVBUYHXIUYRXQUYGXHFAVQVVBUYFX
+      FXGVVBYIVMYIVMVOVVCVVCVAVDVCUYOXPVMUWTVOKZYJYSVMVOKZVOKZVTKZYSVVAVOKZVTKZ
+      XGMVMVVMVOKZVNVWTVOKZVTKZYSVPVOKZVTKZXGMFGHABCVQVQVQVVBUYNVXDXGVVBUYLVXBU
+      YMVXCVTVVBUYIVWSUYKVXAVTVVBYIVMUWTVOVVCRVVBUYJVWTYJVOVVBYIVMYSVOVVCSSVAVV
+      BUWMVVAYSVOVVDSVAVDVVEVXDVXIXGVVEVXBVXGVXCVXHVTVVEVWSVXEVXAVXFVTVVEUWTVVM
+      VMVOVVPSVVEYJVNVWTVOVVFRVAVVEVVAVPYSVOVVGSVAVDVVQVXIXOXGVVQVXGXMVXHXNVTVV
+      QVXEXJVXFXLVTVVQVVMWEVMVOVVTSVVQVWTXKVNVOVVQYSWBVMVOVVRRSVAVVQYSWBVPVOVVR
+      RVAVDVBVEVEVEVEVEVEVFVGVHVI $.
+  $}
+
+  ${
+    $d w W $.  $d w V $.  $d w F $.  $d w B $.  $d w .+ $.  $d w .x. $.
+    $d w .X. $.  $d w .0. $.  $d w r $.  $d w x $.  $d w y $.  $d w z $.
+    $d r x y z $.  $d W r x y z $.  $d V r x y z $.  $d F r x y z $.
+    $d B r x y z $.  $d .+ r x y z $.  $d .x. r x y z $.  $d .X. r x y z $.
+    $d .0. r x y z $.
+    islie.v $e |- V = ( Base ` W ) $.
+    islie.f $e |- F = ( Scalar ` W ) $.
+    islie.b $e |- B = ( Base ` F ) $.
+    islie.a $e |- .+ = ( +g ` W ) $.
+    islie.s $e |- .x. = ( .s ` W ) $.
+    islie.t $e |- .X. = ( .r ` W ) $.
+    islie.o $e |- .0. = ( 0g ` W ) $.
+    $( Membership in the class of Lie algebras, expressed through the base,
+       scalar and operation identifications.  See Bourbaki, _Lie Groups and Lie
+       Algebras_, Ch.  I, Section 1, no. 2, Definition 1, p. 3.  (Contributed
+       by mmxed, 1-Dec-2026.) $)
+    islie $p |- ( W e. LieAlg <-> ( W e. LMod /\ ( F e. CRing /\ ( A. x e. V A.
+      y
+      e. V ( x .X. y ) e. V /\ ( A. x e. V A. y e. V A. z e. V ( ( x .+ y ) .X.
+      z ) = ( ( x .X. z ) .+ ( y .X. z ) ) /\ ( A. x e. V A. y e. V A. z e. V (
+      x .X. ( y .+ z ) ) = ( ( x .X. y ) .+ ( x .X. z ) ) /\ ( A. r e. B A. x
+      e. V A. y e. V ( ( r .x. x ) .X. y ) = ( r .x. ( x .X. y ) ) /\ ( A. r e.
+      B A. x e. V A. y e. V ( x .X. ( r .x. y ) ) = ( r .x. ( x .X. y ) ) /\ (
+      A. x e. V ( x .X. x ) = .0. /\ A. x e. V A. y e. V A. z e. V ( ( ( x .X.
+      ( y .X. z ) ) .+ ( y .X. ( z .X. x ) ) ) .+ ( z .X. ( x .X. y ) ) ) = .0.
+      ) ) ) ) ) ) ) ) ) $=
+      ( co vw cv csca cfv ccrg wcel cmulr cbs wral cplusg wceq cvsca clmod clie
+      c0g wa fveq2 eqtr4di eleq1d oveqd eleq12d raleqbidv eqidd oveq123d fveq2d
+      eqeq12d anbi12d dflie elrab2 ) UAUBZUCUDZUEUFZAUBZBUBZVJUGUDZTZVJUHUDZUFZ
+      BVQUIZAVQUIZVMVNVJUJUDZTZCUBZVOTZVMWCVOTZVNWCVOTZWATZUKZCVQUIZBVQUIZAVQUI
+      ZVMVNWCWATZVOTZVPWEWATZUKZCVQUIZBVQUIZAVQUIZLUBZVMVJULUDZTZVNVOTZWSVPWTTZ
+      UKZBVQUIZAVQUIZLVKUHUDZUIZVMWSVNWTTZVOTZXCUKZBVQUIZAVQUIZLXGUIZVMVMVOTZVJ
+      UOUDZUKZAVQUIZVMWFVOTZVNWCVMVOTZVOTZWATZWCVPVOTZWATZXPUKZCVQUIZBVQUIZAVQU
+      IZUPZUPZUPZUPZUPZUPZUPHUEUFZVMVNGTZIUFZBIUIZAIUIZVMVNETZWCGTZVMWCGTZVNWCG
+      TZETZUKZCIUIZBIUIZAIUIZVMVNWCETZGTZYPUUBETZUKZCIUIZBIUIZAIUIZWSVMFTZVNGTZ
+      WSYPFTZUKZBIUIZAIUIZLDUIZVMWSVNFTZGTZUURUKZBIUIZAIUIZLDUIZVMVMGTZKUKZAIUI
+      ZVMUUCGTZVNWCVMGTZGTZETZWCYPGTZETZKUKZCIUIZBIUIZAIUIZUPZUPZUPZUPZUPZUPZUP
+      UAJUMUNVJJUKZVLYOYNUWGUWHVKHUEUWHVKJUCUDHVJJUCUQNURZUSUWHVTYSYMUWFUWHVSYR
+      AVQIUWHVQJUHUDIVJJUHUQMURZUWHVRYQBVQIUWJUWHVPYPVQIUWHVOGVMVNUWHVOJUGUDGVJ
+      JUGUQRURZUTZUWJVAVBVBUWHWKUUHYLUWEUWHWJUUGAVQIUWJUWHWIUUFBVQIUWJUWHWHUUEC
+      VQIUWJUWHWDUUAWGUUDUWHWBYTWCWCVOGUWKUWHWAEVMVNUWHWAJUJUDEVJJUJUQPURZUTUWH
+      WCVCZVDUWHWEUUBWFUUCWAEUWMUWHVOGVMWCUWKUTZUWHVOGVNWCUWKUTZVDVFVBVBVBUWHWR
+      UUOYKUWDUWHWQUUNAVQIUWJUWHWPUUMBVQIUWJUWHWOUULCVQIUWJUWHWMUUJWNUUKUWHVMVM
+      WLUUIVOGUWKUWHVMVCZUWHWAEVNWCUWMUTVDUWHVPYPWEUUBWAEUWMUWLUWOVDVFVBVBVBUWH
+      XHUVBYJUWCUWHXFUVALXGDUWHXGHUHUDDUWHVKHUHUWIVEOURZUWHXEUUTAVQIUWJUWHXDUUS
+      BVQIUWJUWHXBUUQXCUURUWHXAUUPVNVNVOGUWKUWHWTFWSVMUWHWTJULUDFVJJULUQQURZUTU
+      WHVNVCZVDUWHWSWSVPYPWTFUWSUWHWSVCUWLVDZVFVBVBVBUWHXNUVHYIUWBUWHXMUVGLXGDU
+      WRUWHXLUVFAVQIUWJUWHXKUVEBVQIUWJUWHXJUVDXCUURUWHVMVMXIUVCVOGUWKUWQUWHWTFW
+      SVNUWSUTVDUXAVFVBVBVBUWHXRUVKYHUWAUWHXQUVJAVQIUWJUWHXOUVIXPKUWHVOGVMVMUWK
+      UTUWHXPJUOUDKVJJUOUQSURZVFVBUWHYGUVTAVQIUWJUWHYFUVSBVQIUWJUWHYEUVRCVQIUWJ
+      UWHYDUVQXPKUWHYBUVOYCUVPWAEUWMUWHXSUVLYAUVNWAEUWMUWHVMVMWFUUCVOGUWKUWQUWP
+      VDUWHVNVNXTUVMVOGUWKUWTUWHVOGWCVMUWKUTVDVDUWHWCWCVPYPVOGUWKUWNUWLVDVDUXBV
+      FVBVBVBVGVGVGVGVGVGVGABCUALVHVI $.
+  $}
+
+  ${
+    $d r x y z $.  $d W r x y z $.  $d V r x y z $.  $d F r x y z $.
+    $d B r x y z $.  $d .+ r x y z $.  $d .x. r x y z $.  $d .X. r x y z $.
+    $d .0. r x y z $.  $d X r x y z $.  $d Y r x y z $.
+    liecl.v $e |- V = ( Base ` W ) $.
+    liecl.f $e |- F = ( Scalar ` W ) $.
+    liecl.b $e |- B = ( Base ` F ) $.
+    liecl.a $e |- .+ = ( +g ` W ) $.
+    liecl.s $e |- .x. = ( .s ` W ) $.
+    liecl.t $e |- .X. = ( .r ` W ) $.
+    liecl.o $e |- .0. = ( 0g ` W ) $.
+    $( Closure of the bracket of a Lie algebra.  (Contributed by mmxed,
+       13-Dec-2026.) $)
+    liecl $p |- ( ( W e. LieAlg /\ X e. V /\ Y e. V ) -> ( X .X. Y ) e. V ) $=
+      ( vx co wral vy vz vr clie wcel wa cv wceq ccrg clmod islie biimpi simprd
+      simpld eqidd id oveq123d eleq12d rspc2v syl5com imp 3impb ) GUDUEZHFUEZIF
+      UEZHIDSZFUEZVCVDVEUFZVGVCRUGZUAUGZDSZFUEZUAFTRFTZVHVGVCVMVIVJBSUBUGZDSVIV
+      NDSZVJVNDSZBSUHUBFTUAFTRFTVIVJVNBSDSVKVOBSUHUBFTUAFTRFTUCUGZVICSVJDSVQVKC
+      SZUHUAFTRFTUCATVIVQVJCSDSVRUHUAFTRFTUCATVIVIDSJUHRFTVIVPDSVJVNVIDSDSBSVNV
+      KDSBSJUHUBFTUAFTRFTUFUFUFUFUFZVCEUIUEZVMVSUFZVCGUJUEZVTWAUFZVCWBWCUFRUAUB
+      ABCDEFGJUCKLMNOPQUKULUMUMUNVLVGHVJDSZFUERUAHIFFVIHUHZVKWDFFWEVIHVJVJDDWED
+      UOWEUPWEVJUOUQWEFUOURVJIUHZWDVFFFWFHHVJIDDWFDUOWFHUOWFUPUQWFFUOURUSUTVAVB
+      $.
+  $}
+
+  ${
+    $d r x y z $.  $d W r x y z $.  $d V r x y z $.  $d F r x y z $.
+    $d B r x y z $.  $d .+ r x y z $.  $d .x. r x y z $.  $d .X. r x y z $.
+    $d .0. r x y z $.  $d X r x y z $.  $d Y r x y z $.  $d Z r x y z $.
+    liedirl.v $e |- V = ( Base ` W ) $.
+    liedirl.f $e |- F = ( Scalar ` W ) $.
+    liedirl.b $e |- B = ( Base ` F ) $.
+    liedirl.a $e |- .+ = ( +g ` W ) $.
+    liedirl.s $e |- .x. = ( .s ` W ) $.
+    liedirl.t $e |- .X. = ( .r ` W ) $.
+    liedirl.o $e |- .0. = ( 0g ` W ) $.
+    $( The bracket of a Lie algebra is additive in its first argument.
+       (Contributed by mmxed, 14-Dec-2026.) $)
+    liedirl $p |- ( ( W e. LieAlg /\ ( X e. V /\ Y e. V /\ Z e. V ) ) -> ( ( X
+      .+
+      Y ) .X. Z ) = ( ( X .X. Z ) .+ ( Y .X. Z ) ) ) $=
+      ( co wral vx vy vz vr clie wcel wceq cv wa ccrg clmod islie biimpi simprd
+      w3a simpld eqidd id oveq123d eqeq12d rspc3v syl5com imp ) GUEUFZHFUFIFUFK
+      FUFUOZHIBSZKDSZHKDSZIKDSZBSZUGZVDUAUHZUBUHZBSZUCUHZDSZVLVODSZVMVODSZBSZUG
+      ZUCFTUBFTUAFTZVEVKVDWAVLVMVOBSDSVLVMDSZVQBSUGUCFTUBFTUAFTUDUHZVLCSVMDSWCW
+      BCSZUGUBFTUAFTUDATVLWCVMCSDSWDUGUBFTUAFTUDATVLVLDSJUGUAFTVLVRDSVMVOVLDSDS
+      BSVOWBDSBSJUGUCFTUBFTUAFTUIUIUIUIZVDWBFUFUBFTUAFTZWAWEUIZVDEUJUFZWFWGUIZV
+      DGUKUFZWHWIUIZVDWJWKUIUAUBUCABCDEFGJUDLMNOPQRULUMUNUNUNUPVTVKHVMBSZVODSZH
+      VODSZVRBSZUGVFVODSZWNIVODSZBSZUGUAUBUCHIKFFFVLHUGZVPWMVSWOWSVNWLVOVODDWSD
+      UQZWSVLHVMVMBBWSBUQZWSURZWSVMUQUSWSVOUQZUSWSVQWNVRVRBBXAWSVLHVOVODDWTXBXC
+      USWSVRUQUSUTVMIUGZWMWPWOWRXDWLVFVOVODDXDDUQZXDHHVMIBBXDBUQZXDHUQXDURZUSXD
+      VOUQZUSXDWNWNVRWQBBXFXDWNUQXDVMIVOVODDXEXGXHUSUSUTVOKUGZWPVGWRVJXIVFVFVOK
+      DDXIDUQZXIVFUQXIURZUSXIWNVHWQVIBBXIBUQXIHHVOKDDXJXIHUQXKUSXIIIVOKDDXJXIIU
+      QXKUSUSUTVAVBVC $.
+  $}
+
+  ${
+    $d r x y z $.  $d W r x y z $.  $d V r x y z $.  $d F r x y z $.
+    $d B r x y z $.  $d .+ r x y z $.  $d .x. r x y z $.  $d .X. r x y z $.
+    $d .0. r x y z $.  $d X r x y z $.  $d Y r x y z $.  $d Z r x y z $.
+    liedirr.v $e |- V = ( Base ` W ) $.
+    liedirr.f $e |- F = ( Scalar ` W ) $.
+    liedirr.b $e |- B = ( Base ` F ) $.
+    liedirr.a $e |- .+ = ( +g ` W ) $.
+    liedirr.s $e |- .x. = ( .s ` W ) $.
+    liedirr.t $e |- .X. = ( .r ` W ) $.
+    liedirr.o $e |- .0. = ( 0g ` W ) $.
+    $( The bracket of a Lie algebra is additive in its second argument.
+       (Contributed by mmxed, 14-Dec-2026.) $)
+    liedirr $p |- ( ( W e. LieAlg /\ ( X e. V /\ Y e. V /\ Z e. V ) ) -> ( X
+      .X.
+      ( Y .+ Z ) ) = ( ( X .X. Y ) .+ ( X .X. Z ) ) ) $=
+      ( co wral vx vy vz vr clie wcel wceq cv wa ccrg clmod islie biimpi simprd
+      w3a simpld eqidd id oveq123d eqeq12d rspc3v syl5com imp ) GUEUFZHFUFIFUFK
+      FUFUOZHIKBSZDSZHIDSZHKDSZBSZUGZVDUAUHZUBUHZUCUHZBSZDSZVLVMDSZVLVNDSZBSZUG
+      ZUCFTUBFTUAFTZVEVKVDWAUDUHZVLCSVMDSWBVQCSZUGUBFTUAFTUDATVLWBVMCSDSWCUGUBF
+      TUAFTUDATVLVLDSJUGUAFTVLVMVNDSZDSVMVNVLDSDSBSVNVQDSBSJUGUCFTUBFTUAFTUIUIU
+      IZVDVLVMBSVNDSVRWDBSUGUCFTUBFTUAFTZWAWEUIZVDVQFUFUBFTUAFTZWFWGUIZVDEUJUFZ
+      WHWIUIZVDGUKUFZWJWKUIZVDWLWMUIUAUBUCABCDEFGJUDLMNOPQRULUMUNUNUNUNUPVTVKHV
+      ODSZHVMDSZHVNDSZBSZUGHIVNBSZDSZVHWPBSZUGUAUBUCHIKFFFVLHUGZVPWNVSWQXAVLHVO
+      VODDXADUQZXAURZXAVOUQUSXAVQWOVRWPBBXABUQXAVLHVMVMDDXBXCXAVMUQUSXAVLHVNVND
+      DXBXCXAVNUQUSUSUTVMIUGZWNWSWQWTXDHHVOWRDDXDDUQZXDHUQZXDVMIVNVNBBXDBUQZXDU
+      RZXDVNUQUSUSXDWOVHWPWPBBXGXDHHVMIDDXEXFXHUSXDWPUQUSUTVNKUGZWSVGWTVJXIHHWR
+      VFDDXIDUQZXIHUQZXIIIVNKBBXIBUQZXIIUQXIURZUSUSXIVHVHWPVIBBXLXIVHUQXIHHVNKD
+      DXJXKXMUSUSUTVAVBVC $.
+  $}
+
+  ${
+    $d r x y z $.  $d W r x y z $.  $d V r x y z $.  $d F r x y z $.
+    $d B r x y z $.  $d .+ r x y z $.  $d .x. r x y z $.  $d .X. r x y z $.
+    $d .0. r x y z $.  $d A r x y z $.  $d X r x y z $.  $d Y r x y z $.
+    lieass.v $e |- V = ( Base ` W ) $.
+    lieass.f $e |- F = ( Scalar ` W ) $.
+    lieass.b $e |- B = ( Base ` F ) $.
+    lieass.a $e |- .+ = ( +g ` W ) $.
+    lieass.s $e |- .x. = ( .s ` W ) $.
+    lieass.t $e |- .X. = ( .r ` W ) $.
+    lieass.o $e |- .0. = ( 0g ` W ) $.
+    $( The bracket of a Lie algebra is compatible with scalar multiplication in
+       its first argument.  (Contributed by mmxed, 14-Dec-2026.) $)
+    lieass $p |- ( ( W e. LieAlg /\ ( A e. B /\ X e. V /\ Y e. V ) ) -> ( ( A
+      .x.
+      X ) .X. Y ) = ( A .x. ( X .X. Y ) ) ) $=
+      ( co wral vr vx vy vz clie wcel wceq cv wa ccrg clmod islie biimpi simprd
+      w3a simpld eqidd id oveq123d eqeq12d rspc3v syl5com imp ) HUEUFZABUFIGUFJ
+      GUFUOZAIDSZJESZAIJESZDSZUGZVDUAUHZUBUHZDSZUCUHZESZVKVLVNESZDSZUGZUCGTUBGT
+      UABTZVEVJVDVSVLVKVNDSESVQUGUCGTUBGTUABTVLVLESKUGUBGTVLVNUDUHZESZESVNVTVLE
+      SESCSVTVPESCSKUGUDGTUCGTUBGTUIUIZVDVLVNVTCSESVPVLVTESZCSUGUDGTUCGTUBGTZVS
+      WBUIZVDVLVNCSVTESWCWACSUGUDGTUCGTUBGTZWDWEUIZVDVPGUFUCGTUBGTZWFWGUIZVDFUJ
+      UFZWHWIUIZVDHUKUFZWJWKUIZVDWLWMUIUBUCUDBCDEFGHKUALMNOPQRULUMUNUNUNUNUNUPV
+      RVJAVLDSZVNESZAVPDSZUGVFVNESZAIVNESZDSZUGUAUBUCAIJBGGVKAUGZVOWOVQWPWTVMWN
+      VNVNEEWTEUQWTVKAVLVLDDWTDUQZWTURZWTVLUQUSWTVNUQUSWTVKAVPVPDDXAXBWTVPUQUSU
+      TVLIUGZWOWQWPWSXCWNVFVNVNEEXCEUQZXCAAVLIDDXCDUQZXCAUQZXCURZUSXCVNUQZUSXCA
+      AVPWRDDXEXFXCVLIVNVNEEXDXGXHUSUSUTVNJUGZWQVGWSVIXIVFVFVNJEEXIEUQZXIVFUQXI
+      URZUSXIAAWRVHDDXIDUQXIAUQXIIIVNJEEXJXIIUQXKUSUSUTVAVBVC $.
+  $}
+
+  ${
+    $d r x y z $.  $d W r x y z $.  $d V r x y z $.  $d F r x y z $.
+    $d B r x y z $.  $d .+ r x y z $.  $d .x. r x y z $.  $d .X. r x y z $.
+    $d .0. r x y z $.  $d A r x y z $.  $d X r x y z $.  $d Y r x y z $.
+    lieassr.v $e |- V = ( Base ` W ) $.
+    lieassr.f $e |- F = ( Scalar ` W ) $.
+    lieassr.b $e |- B = ( Base ` F ) $.
+    lieassr.a $e |- .+ = ( +g ` W ) $.
+    lieassr.s $e |- .x. = ( .s ` W ) $.
+    lieassr.t $e |- .X. = ( .r ` W ) $.
+    lieassr.o $e |- .0. = ( 0g ` W ) $.
+    $( The bracket of a Lie algebra is compatible with scalar multiplication in
+       its second argument.  (Contributed by mmxed, 14-Dec-2026.) $)
+    lieassr $p |- ( ( W e. LieAlg /\ ( A e. B /\ X e. V /\ Y e. V ) ) -> ( X
+      .X.
+      ( A .x. Y ) ) = ( A .x. ( X .X. Y ) ) ) $=
+      ( co wral vx vr vy vz clie wcel wceq cv wa ccrg clmod islie biimpi simprd
+      w3a simpld eqidd id oveq123d eqeq12d rspc3v syl5com imp ) HUEUFZABUFIGUFJ
+      GUFUOZIAJDSZESZAIJESZDSZUGZVDUAUHZUBUHZUCUHZDSZESZVLVKVMESZDSZUGZUCGTUAGT
+      UBBTZVEVJVDVSVKVKESKUGUAGTVKVMUDUHZESZESVMVTVKESESCSVTVPESCSKUGUDGTUCGTUA
+      GTUIZVDVLVKDSVMESVQUGUCGTUAGTUBBTZVSWBUIZVDVKVMVTCSESVPVKVTESZCSUGUDGTUCG
+      TUAGTZWCWDUIZVDVKVMCSVTESWEWACSUGUDGTUCGTUAGTZWFWGUIZVDVPGUFUCGTUAGTZWHWI
+      UIZVDFUJUFZWJWKUIZVDHUKUFZWLWMUIZVDWNWOUIUAUCUDBCDEFGHKUBLMNOPQRULUMUNUNU
+      NUNUNUNUPVRVJVKAVMDSZESZAVPDSZUGIWPESZAIVMESZDSZUGUBUAUCAIJBGGVLAUGZVOWQV
+      QWRXBVKVKVNWPEEXBEUQXBVKUQXBVLAVMVMDDXBDUQZXBURZXBVMUQUSUSXBVLAVPVPDDXCXD
+      XBVPUQUSUTVKIUGZWQWSWRXAXEVKIWPWPEEXEEUQZXEURZXEWPUQUSXEAAVPWTDDXEDUQXEAU
+      QXEVKIVMVMEEXFXGXEVMUQUSUSUTVMJUGZWSVGXAVIXHIIWPVFEEXHEUQZXHIUQZXHAAVMJDD
+      XHDUQZXHAUQZXHURZUSUSXHAAWTVHDDXKXLXHIIVMJEEXIXJXMUSUSUTVAVBVC $.
+  $}
+
+  ${
+    $d r x y z $.  $d W r x y z $.  $d V r x y z $.  $d F r x y z $.
+    $d B r x y z $.  $d .+ r x y z $.  $d .x. r x y z $.  $d .X. r x y z $.
+    $d .0. r x y z $.  $d X r x y z $.
+    liealt.v $e |- V = ( Base ` W ) $.
+    liealt.f $e |- F = ( Scalar ` W ) $.
+    liealt.b $e |- B = ( Base ` F ) $.
+    liealt.a $e |- .+ = ( +g ` W ) $.
+    liealt.s $e |- .x. = ( .s ` W ) $.
+    liealt.t $e |- .X. = ( .r ` W ) $.
+    liealt.o $e |- .0. = ( 0g ` W ) $.
+    $( The bracket of a Lie algebra is alternating: the bracket of an element
+       with itself is zero.  Identity (1) of Bourbaki, _Lie Groups and Lie
+       Algebras_, Ch.  I, Section 1, no. 2, Definition 1, p. 3.  (Contributed
+       by mmxed, 14-Dec-2026.) $)
+    liealt $p |- ( ( W e. LieAlg /\ X e. V ) -> ( X .X. X ) = .0. ) $=
+      ( vx vy co wral vz vr clie wcel wceq cv wa ccrg clmod islie biimpi simprd
+      simpld eqidd id oveq123d eqeq12d rspcv syl5com imp ) GUCUDZHFUDZHHDSZIUEZ
+      VAQUFZVEDSZIUEZQFTZVBVDVAVHVERUFZUAUFZDSZDSVIVJVEDSDSBSVJVEVIDSZDSBSIUEUA
+      FTRFTQFTZVAVEUBUFZVICSDSVNVLCSZUERFTQFTUBATZVHVMUGZVAVNVECSVIDSVOUERFTQFT
+      UBATZVPVQUGZVAVEVIVJBSDSVLVEVJDSZBSUEUAFTRFTQFTZVRVSUGZVAVEVIBSVJDSVTVKBS
+      UEUAFTRFTQFTZWAWBUGZVAVLFUDRFTQFTZWCWDUGZVAEUHUDZWEWFUGZVAGUIUDZWGWHUGZVA
+      WIWJUGQRUAABCDEFGIUBJKLMNOPUJUKULULULULULULULUMVGVDQHFVEHUEZVFVCIIWKVEHVE
+      HDDWKDUNWKUOZWLUPWKIUNUQURUSUT $.
+  $}
+
+  ${
+    $d r x y z $.  $d W r x y z $.  $d V r x y z $.  $d F r x y z $.
+    $d B r x y z $.  $d .+ r x y z $.  $d .x. r x y z $.  $d .X. r x y z $.
+    $d .0. r x y z $.  $d X r x y z $.  $d Y r x y z $.  $d Z r x y z $.
+    liejac.v $e |- V = ( Base ` W ) $.
+    liejac.f $e |- F = ( Scalar ` W ) $.
+    liejac.b $e |- B = ( Base ` F ) $.
+    liejac.a $e |- .+ = ( +g ` W ) $.
+    liejac.s $e |- .x. = ( .s ` W ) $.
+    liejac.t $e |- .X. = ( .r ` W ) $.
+    liejac.o $e |- .0. = ( 0g ` W ) $.
+    $( The Jacobi identity for the bracket of a Lie algebra, in cyclic form.
+       Identity (2) of Bourbaki, _Lie Groups and Lie Algebras_, Ch.  I, Section
+       1, no. 2, Definition 1, p. 3.  (Contributed by mmxed, 14-Dec-2026.) $)
+    liejac $p |- ( ( W e. LieAlg /\ ( X e. V /\ Y e. V /\ Z e. V ) ) -> ( ( ( X
+      .X. ( Y .X. Z ) ) .+ ( Y .X. ( Z .X. X ) ) ) .+ ( Z .X. ( X .X. Y ) ) ) =
+      .0. ) $=
+      ( co oveq123d vx vy vz vr clie wcel w3a wceq cv wral wa ccrg clmod biimpi
+      islie simprd eqidd id eqeq12d rspc3v syl5com imp ) GUEUFZHFUFIFUFKFUFUGZH
+      IKDSZDSZIKHDSZDSZBSZKHIDSZDSZBSZJUHZVCUAUIZUBUIZUCUIZDSZDSZVOVPVNDSZDSZBS
+      ZVPVNVODSZDSZBSZJUHZUCFUJUBFUJUAFUJZVDVMVCVNVNDSJUHUAFUJZWFVCVNUDUIZVOCSD
+      SWHWBCSZUHUBFUJUAFUJUDAUJZWGWFUKZVCWHVNCSVODSWIUHUBFUJUAFUJUDAUJZWJWKUKZV
+      CVNVOVPBSDSWBVNVPDSZBSUHUCFUJUBFUJUAFUJZWLWMUKZVCVNVOBSVPDSWNVQBSUHUCFUJU
+      BFUJUAFUJZWOWPUKZVCWBFUFUBFUJUAFUJZWQWRUKZVCEULUFZWSWTUKZVCGUMUFZXAXBUKZV
+      CXCXDUKUAUBUCABCDEFGJUDLMNOPQRUOUNUPUPUPUPUPUPUPUPWEVMHVQDSZVOVPHDSZDSZBS
+      ZVPHVODSZDSZBSZJUHHIVPDSZDSZIXFDSZBSZVPVJDSZBSZJUHUAUBUCHIKFFFVNHUHZWDXKJ
+      JXRWAXHWCXJBBXRBUQZXRVRXEVTXGBBXSXRVNHVQVQDDXRDUQZXRURZXRVQUQTXRVOVOVSXFD
+      DXTXRVOUQZXRVPVPVNHDDXTXRVPUQZYATTTXRVPVPWBXIDDXTYCXRVNHVOVODDXTYAYBTTTXR
+      JUQUSVOIUHZXKXQJJYDXHXOXJXPBBYDBUQZYDXEXMXGXNBBYEYDHHVQXLDDYDDUQZYDHUQZYD
+      VOIVPVPDDYFYDURZYDVPUQZTTYDVOIXFXFDDYFYHYDXFUQTTYDVPVPXIVJDDYFYIYDHHVOIDD
+      YFYGYHTTTYDJUQUSVPKUHZXQVLJJYJXOVIXPVKBBYJBUQZYJXMVFXNVHBBYKYJHHXLVEDDYJD
+      UQZYJHUQZYJIIVPKDDYLYJIUQZYJURZTTYJIIXFVGDDYLYNYJVPKHHDDYLYOYMTTTYJVPKVJV
+      JDDYLYOYJVJUQTTYJJUQUSUTVAVB $.
+  $}
+
+$( (End of mmxed's mathbox.) $)
+$( End $[ set-mbox-mmxed.mm $] $)
 
 
 $( Begin $[ set-mbox-lm.mm $] $)
