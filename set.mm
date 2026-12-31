@@ -35196,7 +35196,7 @@ $)
       WDWKRUQVCWLVOVSVRAWDWFVRURWGVRUSAVRUTVAVDVEVFVGVHVTWIWDVSBDVIVJSVKVPBCVLV
       TCDVMSVN $.
 
-    $( Obsolete version of ~ reu6 as of 31-Dec-2026..  (Contributed by NM,
+    $( Obsolete version of ~ reu6 as of 31-Dec-2026.  (Contributed by NM,
        20-Oct-2006.)  (Proof modification is discouraged.)
        (New usage is discouraged.) $)
     reu6OLD $p |- ( E! x e. A ph <-> E. y e. A A. x e. A ( ph <-> x = y ) ) $=
