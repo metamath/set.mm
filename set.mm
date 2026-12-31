@@ -35186,15 +35186,14 @@ $)
        20-Oct-2006.)  (Proof shortened by Wolf Lammen, 31-Dec-2026.) $)
     reu6 $p |- ( E! x e. A ph <-> E. y e. A A. x e. A ( ph <-> x = y ) ) $=
       ( wreu cv wcel wa weu weq wb wral wrex df-reu wal wex wi biimprcd 3bitr4i
-      19.28v bicom pm5.501 eleq1w biimpd adantrd sylbird biimtrid spimvw bibi1d
-      ibar sps axc4i biimp imim2i impd adantl adantr simplr simpr biimpr syl6ci
-      jca imp jcai ex impbid alimi impbii df-ral anbi2i exbii eu6 df-rex bitri
-      ) ABDEBFDGZAHZBIZABCJZKZBDLZCDMZABDNVPVRKZBOZCPCFDGZVTHZCPVQWAWCWECWDVOVS
-      QZHZBOZWDWFBOZHWCWEWDWFBTWCWHWBWGBWCWDWFWBWDBCWBVRVPKZVRWDVPVRUAVRWJVPWDV
-      RVPUBVRVOWDAVRVOWDBCDUCZUDUEUFUGUHWBWFBVOVSWBVOAVPVRVOAUJUIRUKVBULWGWBBWG
-      VPVRWFVPVRQWDWFVOAVRVSAVRQVOAVRUMUNUOUPWGVRVPWGVRHZVOAWGVRVOWDVRVOQWFVRVO
-      WDWKRUQVCWLVOVSVRAWDWFVRURWGVRUSAVRUTVAVDVEVFVGVHVTWIWDVSBDVIVJSVKVPBCVLV
-      TCDVMSVN $.
+      biimpr 19.28v com12 eleq1w biimpd adantrd syld spimvw ibar bibi1d sps jca
+      axc4i biimp imim2i impd adantl adantr imp simplr simpr syl6ci jcai impbid
+      ex alimi impbii df-ral anbi2i exbii eu6 df-rex bitri ) ABDEBFDGZAHZBIZABC
+      JZKZBDLZCDMZABDNVNVPKZBOZCPCFDGZVRHZCPVOVSWAWCCWBVMVQQZHZBOZWBWDBOZHWAWCW
+      BWDBUAWAWFVTWEBWAWBWDVTWBBCVPVTVNWBVTVPVNVNVPTUBVPVMWBAVPVMWBBCDUCZUDUEUF
+      UGVTWDBVMVQVTVMAVNVPVMAUHUIRUJUKULWEVTBWEVNVPWDVNVPQWBWDVMAVPVQAVPQVMAVPU
+      MUNUOUPWEVPVNWEVPHZVMAWEVPVMWBVPVMQWDVPVMWBWHRUQURWIVMVQVPAWBWDVPUSWEVPUT
+      AVPTVAVBVDVCVEVFVRWGWBVQBDVGVHSVIVNBCVJVRCDVKSVL $.
 
     $( Obsolete version of ~ reu6 as of 31-Dec-2026.  (Contributed by NM,
        20-Oct-2006.)  (Proof modification is discouraged.)
