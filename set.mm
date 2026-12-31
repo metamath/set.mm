@@ -1237,9 +1237,10 @@ $)
     imim12i.2 $e |- ( ch -> th ) $.
     $( Inference joining two implications.  Inference associated with
        ~ imim12 .  Its associated inference is ~ 3syl .  (Contributed by NM,
-       12-Mar-1993.)  (Proof shortened by Mel L. O'Cat, 29-Oct-2011.) $)
+       12-Mar-1993.)  (Proof shortened by Mel L. O'Cat, 29-Oct-2011.)  (Proof
+       shortened by TalShiYar, 31-Dec-2026.) $)
     imim12i $p |- ( ( ps -> ch ) -> ( ph -> th ) ) $=
-      ( wi imim2i syl5 ) ABBCGDECDBFHI $.
+      ( wi id syl56 ) ABBCGZCDEJHFI $.
   $}
 
   ${
@@ -1540,9 +1541,10 @@ $)
 
     $( Commutation of antecedents.  Swap 3rd and 5th.  Deduction associated
        with ~ com24 .  Double deduction associated with ~ com13 .  (Contributed
-       by Jeff Hankins, 28-Jun-2009.) $)
+       by Jeff Hankins, 28-Jun-2009.)  (Proof shortened by TalShiYar,
+       31-Dec-2026.) $)
     com35 $p |- ( ph -> ( ps -> ( ta -> ( th -> ( ch -> et ) ) ) ) ) $=
-      ( wi com34 com45 ) ABDECFHABDCEFABCDEFHGIJI $.
+      ( wi com45 com34 ) ABECDFABCEDFHABCDEFGIJI $.
 
     $( Commutation of antecedents.  Swap 2nd and 5th.  Deduction associated
        with ~ com14 .  (Contributed by Jeff Hankins, 28-Jun-2009.) $)
@@ -1615,9 +1617,10 @@ $)
   ${
     pm2.86i.1 $e |- ( ( ph -> ps ) -> ( ph -> ch ) ) $.
     $( Inference associated with ~ pm2.86 .  (Contributed by NM, 5-Aug-1993.)
-       (Proof shortened by Wolf Lammen, 3-Apr-2013.) $)
+       (Proof shortened by Wolf Lammen, 3-Apr-2013.)  (Proof shortened by
+       TalShiYar, 31-Dec-2026.) $)
     pm2.86i $p |- ( ph -> ( ps -> ch ) ) $=
-      ( wi jarri com12 ) BACABACEDFG $.
+      ( wi ax-1 syl11 ) ABEACBDBAFG $.
   $}
 
   $( The Linearity Axiom of the infinite-valued sentential logic (L-infinity)
@@ -1709,9 +1712,10 @@ $)
     pm2.24ii.1 $e |- ph $.
     pm2.24ii.2 $e |- -. ph $.
     $( A contradiction implies anything.  Inference associated with ~ pm2.21i
-       and ~ pm2.24i .  (Contributed by NM, 27-Feb-2008.) $)
+       and ~ pm2.24i .  (Contributed by NM, 27-Feb-2008.)  (Proof shortened by
+       TalShiYar, 31-Dec-2026.) $)
     pm2.24ii $p |- ps $=
-      ( pm2.21i ax-mp ) ABCABDEF $.
+      ( wn a1i mt4 ) ABCAEBEDFG $.
     $( $j usage 'pm2.24ii' avoids 'ax-2'; $)
   $}
 
@@ -1916,9 +1920,9 @@ $)
     notnotd.1 $e |- ( ph -> ps ) $.
     $( Deduction associated with ~ notnot and ~ notnoti .  (Contributed by
        Jarvin Udandy, 2-Sep-2016.)  Avoid biconditional.  (Revised by Wolf
-       Lammen, 27-Mar-2021.) $)
+       Lammen, 27-Mar-2021.)  (Proof shortened by TalShiYar, 31-Dec-2026.) $)
     notnotd $p |- ( ph -> -. -. ps ) $=
-      ( wn notnot syl ) ABBDDCBEF $.
+      ( wn id nsyl3 ) BDZBAGECF $.
   $}
 
   ${
@@ -2112,9 +2116,10 @@ $)
     ( wi ax-1 con3i ) BABCBADE $.
 
   $( Weakening of ~ conax1 .  General instance of ~ pm2.51 and of ~ pm2.52 .
-     (Contributed by BJ, 28-Oct-2023.) $)
+     (Contributed by BJ, 28-Oct-2023.)  (Proof shortened by TalShiYar,
+     31-Dec-2026.) $)
   conax1k $p |- ( -. ( ph -> ps ) -> ( ch -> -. ps ) ) $=
-    ( wi wn conax1 a1d ) ABDEBECABFG $.
+    ( wi ax1w con3rr3 ) CBABDCBAEF $.
 
   $( Theorem *2.51 of [WhiteheadRussell] p. 107.  (Contributed by NM,
      3-Jan-2005.) $)
@@ -2127,9 +2132,10 @@ $)
     ( wn conax1k ) ABACD $.
 
   $( A general instance of Theorem *2.521 of [WhiteheadRussell] p. 107.
-     (Contributed by BJ, 28-Oct-2023.) $)
+     (Contributed by BJ, 28-Oct-2023.)  (Proof shortened by TalShiYar,
+     31-Dec-2026.) $)
   pm2.521g $p |- ( -. ( ph -> ps ) -> ( ps -> ch ) ) $=
-    ( wi wn conax1 pm2.21d ) ABDEBCABFG $.
+    ( wi jarr jarli ) ABDCBCDABCEF $.
 
   $( A general instance of Theorem *2.521 of [WhiteheadRussell] p. 107.
      (Contributed by NM, 3-Jan-2005.)  (Proof shortened by Wolf Lammen,
@@ -2260,9 +2266,9 @@ $)
   ${
     pm2.01i.1 $e |- ( ph -> -. ph ) $.
     $( Inference associated with the weak Clavius law ~ pm2.01 .  (Contributed
-       by BJ, 30-Mar-2020.) $)
+       by BJ, 30-Mar-2020.)  (Proof shortened by TalShiYar, 31-Dec-2026.) $)
     pm2.01i $p |- -. ph $=
-      ( wn wi pm2.01 ax-mp ) AACZDGBAEF $.
+      ( wn id pm2.61i ) AACZBFDE $.
   $}
 
   ${
@@ -2385,17 +2391,18 @@ $)
      non-intuitionistic positive statement, see ~ curryax .  When ` F. ` is
      substituted for ` ps ` , then this becomes the Clavius law ~ pm2.18 .
      (Contributed by NM, 29-Dec-1992.)  (Proof shortened by Wolf Lammen,
-     9-Oct-2012.) $)
+     9-Oct-2012.)  (Proof shortened by TalShiYar, 31-Dec-2026.) $)
   peirce $p |- ( ( ( ph -> ps ) -> ph ) -> ph ) $=
-    ( wi simplim id ja ) ABCAAABDAEF $.
+    ( wi jarl pm2.18d ) ABCACAABADE $.
 
   $( The Inversion Axiom of the infinite-valued sentential logic (L-infinity)
      of Lukasiewicz.  Using ~ dfor2 , we can see that this essentially
      expresses "disjunction is commutative".  Theorem *2.69 of
      [WhiteheadRussell] p. 108.  It is a special instance of the axiom "Roll",
-     see ~ peirceroll .  (Contributed by NM, 12-Aug-2004.) $)
+     see ~ peirceroll .  (Contributed by NM, 12-Aug-2004.)  (Proof shortened by
+     TalShiYar, 31-Dec-2026.) $)
   looinv $p |- ( ( ( ph -> ps ) -> ps ) -> ( ( ps -> ph ) -> ph ) ) $=
-    ( wi imim1 peirce syl6 ) ABCZBCBACGACAGBADABEF $.
+    ( wi pm2.521g2 pm2.27 ja ) ABCBBACZACABGDBAEF $.
 
   $( A self-implication (see ~ id ) does not imply its own negation.  The
      justification theorem ~ bijust is one of its instances.  (Contributed by
@@ -3040,9 +3047,10 @@ $)
   ${
     ibir.1 $e |- ( ph -> ( ps <-> ph ) ) $.
     $( Inference that converts a biconditional implied by one of its arguments,
-       into an implication.  (Contributed by NM, 22-Jul-2004.) $)
+       into an implication.  (Contributed by NM, 22-Jul-2004.)  (Proof
+       shortened by TalShiYar, 31-Dec-2026.) $)
     ibir $p |- ( ph -> ps ) $=
-      ( bicomd ibi ) ABABACDE $.
+      ( id mpbird ) ABAADCE $.
   $}
 
   ${
@@ -3354,9 +3362,10 @@ $)
     3bitr4i.3 $e |- ( th <-> ps ) $.
     $( A chained inference from transitive law for logical equivalence.  This
        inference is frequently used to apply a definition to both sides of a
-       logical equivalence.  (Contributed by NM, 3-Jan-1993.) $)
+       logical equivalence.  (Contributed by NM, 3-Jan-1993.)  (Proof shortened
+       by TalShiYar, 31-Dec-2026.) $)
     3bitr4i $p |- ( ch <-> th ) $=
-      ( bitr4i bitri ) CADFABDEGHI $.
+      ( bitr4i ) CADFDBAGEHH $.
 
     $( A chained inference from transitive law for logical equivalence.
        (Contributed by NM, 2-Sep-1995.) $)
@@ -4383,9 +4392,10 @@ $)
 
   ${
     imp5.1 $e |- ( ph -> ( ps -> ( ch -> ( th -> ( ta -> et ) ) ) ) ) $.
-    $( An importation inference.  (Contributed by Jeff Hankins, 7-Jul-2009.) $)
+    $( An importation inference.  (Contributed by Jeff Hankins, 7-Jul-2009.)
+       (Proof shortened by TalShiYar, 31-Dec-2026.) $)
     imp5d $p |- ( ( ( ph /\ ps ) /\ ch ) -> ( ( th /\ ta ) -> et ) ) $=
-      ( wa wi imp31 impd ) ABHCHDEFABCDEFIIGJK $.
+      ( wa wi imp imp4b ) ABHCDEFABCDEFIIIGJK $.
 
     $( An importation inference.  (Contributed by Jeff Hankins, 7-Jul-2009.)
        (Proof shortened by Wolf Lammen, 2-Aug-2022.) $)
@@ -4509,9 +4519,9 @@ $)
   ${
     ancoms.1 $e |- ( ( ph /\ ps ) -> ch ) $.
     $( Inference commuting conjunction in antecedent.  (Contributed by NM,
-       21-Apr-1994.) $)
+       21-Apr-1994.)  (Proof shortened by TalShiYar, 31-Dec-2026.) $)
     ancoms $p |- ( ( ps /\ ph ) -> ch ) $=
-      ( expcom imp ) BACABCDEF $.
+      ( ex impcom ) ABCABCDEF $.
   $}
 
   $( Theorem *3.22 of [WhiteheadRussell] p. 111.  (Contributed by NM,
@@ -4740,14 +4750,14 @@ $)
   $}
 
   $( Theorem *3.41 of [WhiteheadRussell] p. 113.  (Contributed by NM,
-     3-Jan-2005.) $)
+     3-Jan-2005.)  (Proof shortened by TalShiYar, 31-Dec-2026.) $)
   pm3.41 $p |- ( ( ph -> ch ) -> ( ( ph /\ ps ) -> ch ) ) $=
-    ( wa simpl imim1i ) ABDACABEF $.
+    ( wi id adantrd ) ACDZACBGEF $.
 
   $( Theorem *3.42 of [WhiteheadRussell] p. 113.  (Contributed by NM,
-     3-Jan-2005.) $)
+     3-Jan-2005.)  (Proof shortened by TalShiYar, 31-Dec-2026.) $)
   pm3.42 $p |- ( ( ps -> ch ) -> ( ( ph /\ ps ) -> ch ) ) $=
-    ( wa simpr imim1i ) ABDBCABEF $.
+    ( wi id adantld ) BCDZBCAGEF $.
 
   ${
     simpld.1 $e |- ( ph -> ( ps /\ ch ) ) $.
@@ -4769,16 +4779,18 @@ $)
 
   ${
     simplbi.1 $e |- ( ph <-> ( ps /\ ch ) ) $.
-    $( Deduction eliminating a conjunct.  (Contributed by NM, 27-May-1998.) $)
+    $( Deduction eliminating a conjunct.  (Contributed by NM, 27-May-1998.)
+       (Proof shortened by TalShiYar, 31-Dec-2026.) $)
     simplbi $p |- ( ph -> ps ) $=
-      ( wa biimpi simpld ) ABCABCEDFG $.
+      ( wa simpl sylbi ) ABCEBDBCFG $.
   $}
 
   ${
     simprbi.1 $e |- ( ph <-> ( ps /\ ch ) ) $.
-    $( Deduction eliminating a conjunct.  (Contributed by NM, 27-May-1998.) $)
+    $( Deduction eliminating a conjunct.  (Contributed by NM, 27-May-1998.)
+       (Proof shortened by TalShiYar, 31-Dec-2026.) $)
     simprbi $p |- ( ph -> ch ) $=
-      ( wa biimpi simprd ) ABCABCEDFG $.
+      ( wa simpr sylbi ) ABCECDBCFG $.
   $}
 
   ${
@@ -5210,9 +5222,10 @@ $)
     ancrd.1 $e |- ( ph -> ( ps -> ch ) ) $.
     $( Deduction conjoining antecedent to right of consequent in nested
        implication.  (Contributed by NM, 15-Aug-1994.)  (Proof shortened by
-       Wolf Lammen, 1-Nov-2012.) $)
+       Wolf Lammen, 1-Nov-2012.)  (Proof shortened by TalShiYar,
+       31-Dec-2026.) $)
     ancrd $p |- ( ph -> ( ps -> ( ch /\ ps ) ) ) $=
-      ( idd jcad ) ABCBDABEF $.
+      ( id jca2 ) ABCBDBEF $.
   $}
 
   ${
@@ -5711,9 +5724,10 @@ $)
   ${
     anim1d.1 $e |- ( ph -> ( ps -> ch ) ) $.
     $( Add a conjunct to right of antecedent and consequent in a deduction.
-       (Contributed by NM, 3-Apr-1994.) $)
+       (Contributed by NM, 3-Apr-1994.)  (Proof shortened by TalShiYar,
+       31-Dec-2026.) $)
     anim1d $p |- ( ph -> ( ( ps /\ th ) -> ( ch /\ th ) ) ) $=
-      ( idd anim12d ) ABCDDEADFG $.
+      ( id anim12d1 ) ABCDDEDFG $.
 
     $( Add a conjunct to left of antecedent and consequent in a deduction.
        (Contributed by NM, 14-May-1993.) $)
@@ -5730,9 +5744,9 @@ $)
       ( wa id syl2an ) ABDBDGZCEFJHI $.
 
     $( Variant of ~ anim12i with commutation.  (Contributed by Jonathan
-       Ben-Naim, 3-Jun-2011.) $)
+       Ben-Naim, 3-Jun-2011.)  (Proof shortened by TalShiYar, 31-Dec-2026.) $)
     anim12ci $p |- ( ( ph /\ ch ) -> ( th /\ ps ) ) $=
-      ( wa anim12i ancoms ) CADBGCDABFEHI $.
+      ( wa id syl2anr ) CDBDBGZAFEJHI $.
   $}
 
   ${
@@ -6275,9 +6289,10 @@ $)
     mpan.1 $e |- ph $.
     mpan.2 $e |- ( ( ph /\ ps ) -> ch ) $.
     $( An inference based on modus ponens.  (Contributed by NM, 30-Aug-1993.)
-       (Proof shortened by Wolf Lammen, 7-Apr-2013.) $)
+       (Proof shortened by Wolf Lammen, 7-Apr-2013.)  (Proof shortened by
+       TalShiYar, 31-Dec-2026.) $)
     mpan $p |- ( ps -> ch ) $=
-      ( a1i mpancom ) ABCABDFEG $.
+      ( id sylancr ) BABCDBFEG $.
   $}
 
   ${
@@ -7046,9 +7061,10 @@ $( Restating theorems using conjunction. $)
     ( wb bibi1 biimpar ) ABDACDBCDABCEF $.
 
   $( A transitive law of equivalence.  Compare Theorem *4.22 of
-     [WhiteheadRussell] p. 117.  (Contributed by NM, 18-Aug-1993.) $)
+     [WhiteheadRussell] p. 117.  (Contributed by NM, 18-Aug-1993.)  (Proof
+     shortened by TalShiYar, 31-Dec-2026.) $)
   biantr $p |- ( ( ( ph <-> ps ) /\ ( ch <-> ps ) ) -> ( ph <-> ch ) ) $=
-    ( wb id bibi2d biimparc ) CBDZACDABDHCBAHEFG $.
+    ( wb id bicom1 sylan9bb ) ABDZABCBDCHECBFG $.
 
   $( Theorem *4.14 of [WhiteheadRussell] p. 117.  Related to ~ con34b .
      (Contributed by NM, 3-Jan-2005.)  (Proof shortened by Wolf Lammen,
@@ -7217,10 +7233,9 @@ $( Relation of conjunction to biconditional. $)
 
   $( Introduce one conjunct as equivalent to the other.  "abab" stands for
      "and, biconditional, and, biconditional".  (Contributed by Wolf Lammen,
-     4-Jun-2026.) $)
+     4-Jun-2026.)  (Proof shortened by TalShiYar, 31-Dec-2026.) $)
   abab $p |- ( ( ph /\ ps ) <-> ( ph /\ ( ph <-> ps ) ) ) $=
-    ( wa wb simpl pm5.1 jca wi biimp anim2i abai sylibr impbii ) ABCZAABDZCZNAO
-    ABEABFGPAABHZCNOQAABIJABKLM $.
+    ( wb pm5.501 pm5.32i ) ABABCABDE $.
 
   $( Conjunction with implication.  Compare Theorem *4.45 of [WhiteheadRussell]
      p. 119.  (Contributed by NM, 17-May-1998.) $)
@@ -7749,9 +7764,9 @@ $)
     ( wn id orri ) AABZECD $.
 
   $( Law of excluded middle in a context.  (Contributed by Mario Carneiro,
-     9-Feb-2017.) $)
+     9-Feb-2017.)  (Proof shortened by TalShiYar, 31-Dec-2026.) $)
   exmidd $p |- ( ph -> ( ps \/ -. ps ) ) $=
-    ( wn wo exmid a1i ) BBCDABEF $.
+    ( wn idd orrd ) ABBCZAFDE $.
 
   $( Theorem *2.1 of [WhiteheadRussell] p. 101.  (Contributed by NM,
      3-Jan-2005.)  (Proof shortened by Wolf Lammen, 23-Nov-2012.) $)
@@ -8450,14 +8465,16 @@ $)
   ${
     orsild.1 $e |- ( ph -> -. ( ps \/ ch ) ) $.
     $( A lemma for not-or-not elimination, in deduction form.  (Contributed by
-       Giovanni Mascellani, 15-Sep-2017.) $)
+       Giovanni Mascellani, 15-Sep-2017.)  (Proof shortened by TalShiYar,
+       31-Dec-2026.) $)
     orsild $p |- ( ph -> -. ps ) $=
-      ( wn wo wa ioran sylib simpld ) ABEZCEZABCFEKLGDBCHIJ $.
+      ( wo animorrl mtand ) ABBCEDABCFG $.
 
     $( A lemma for not-or-not elimination, in deduction form.  (Contributed by
-       Giovanni Mascellani, 15-Sep-2017.) $)
+       Giovanni Mascellani, 15-Sep-2017.)  (Proof shortened by TalShiYar,
+       31-Dec-2026.) $)
     orsird $p |- ( ph -> -. ch ) $=
-      ( wn wo wa ioran sylib simprd ) ABEZCEZABCFEKLGDBCHIJ $.
+      ( wo animorr mtand ) ACBCEDACBFG $.
   $}
 
   $( Theorem *4.79 of [WhiteheadRussell] p. 121.  (Contributed by NM,
@@ -8879,9 +8896,9 @@ $( Theorems relating XOR to conjunction or disjunction. $)
 
   $( A closed form of ~ mpbir , analogous to ~ pm2.27 (assertion).
      (Contributed by Jonathan Ben-Naim, 3-Jun-2011.)  (Proof shortened by Roger
-     Witte, 17-Aug-2020.) $)
+     Witte, 17-Aug-2020.)  (Proof shortened by TalShiYar, 31-Dec-2026.) $)
   bianir $p |- ( ( ph /\ ( ps <-> ph ) ) -> ps ) $=
-    ( wb biimpr impcom ) BACABBADE $.
+    ( wb id biimparc ) BACZBAFDE $.
 
   ${
     jaoi2.1 $e |- ( ( ph \/ ( -. ph /\ ch ) ) -> ps ) $.
@@ -9871,29 +9888,35 @@ $)
   simpr3 $p |- ( ( ph /\ ( ps /\ ch /\ th ) ) -> th ) $=
     ( simpr 3ad2antr3 ) ABDDCADEF $.
 
-  $( Simplification of triple conjunction.  (Contributed by NM, 9-Nov-2011.) $)
+  $( Simplification of triple conjunction.  (Contributed by NM, 9-Nov-2011.)
+     (Proof shortened by TalShiYar, 31-Dec-2026.) $)
   simp1l $p |- ( ( ( ph /\ ps ) /\ ch /\ th ) -> ph ) $=
-    ( wa simpl 3ad2ant1 ) ABECADABFG $.
+    ( simp1 3adant1r ) ACDABACDEF $.
 
-  $( Simplification of triple conjunction.  (Contributed by NM, 9-Nov-2011.) $)
+  $( Simplification of triple conjunction.  (Contributed by NM, 9-Nov-2011.)
+     (Proof shortened by TalShiYar, 31-Dec-2026.) $)
   simp1r $p |- ( ( ( ph /\ ps ) /\ ch /\ th ) -> ps ) $=
-    ( wa simpr 3ad2ant1 ) ABECBDABFG $.
+    ( simp1 3adant1l ) BCDBABCDEF $.
 
-  $( Simplification of triple conjunction.  (Contributed by NM, 9-Nov-2011.) $)
+  $( Simplification of triple conjunction.  (Contributed by NM, 9-Nov-2011.)
+     (Proof shortened by TalShiYar, 31-Dec-2026.) $)
   simp2l $p |- ( ( ph /\ ( ps /\ ch ) /\ th ) -> ps ) $=
-    ( wa simpl 3ad2ant2 ) BCEABDBCFG $.
+    ( simp2 3adant2r ) ABDBCABDEF $.
 
-  $( Simplification of triple conjunction.  (Contributed by NM, 9-Nov-2011.) $)
+  $( Simplification of triple conjunction.  (Contributed by NM, 9-Nov-2011.)
+     (Proof shortened by TalShiYar, 31-Dec-2026.) $)
   simp2r $p |- ( ( ph /\ ( ps /\ ch ) /\ th ) -> ch ) $=
-    ( wa simpr 3ad2ant2 ) BCEACDBCFG $.
+    ( simp2 3adant2l ) ACDCBACDEF $.
 
-  $( Simplification of triple conjunction.  (Contributed by NM, 9-Nov-2011.) $)
+  $( Simplification of triple conjunction.  (Contributed by NM, 9-Nov-2011.)
+     (Proof shortened by TalShiYar, 31-Dec-2026.) $)
   simp3l $p |- ( ( ph /\ ps /\ ( ch /\ th ) ) -> ch ) $=
-    ( wa simpl 3ad2ant3 ) CDEACBCDFG $.
+    ( simp3 3adant3r ) ABCCDABCEF $.
 
-  $( Simplification of triple conjunction.  (Contributed by NM, 9-Nov-2011.) $)
+  $( Simplification of triple conjunction.  (Contributed by NM, 9-Nov-2011.)
+     (Proof shortened by TalShiYar, 31-Dec-2026.) $)
   simp3r $p |- ( ( ph /\ ps /\ ( ch /\ th ) ) -> th ) $=
-    ( wa simpr 3ad2ant3 ) CDEADBCDFG $.
+    ( simp3 3adant3l ) ABDDCABDEF $.
 
   $( Simplification of doubly triple conjunction.  (Contributed by NM,
      17-Nov-2011.) $)
@@ -10198,77 +10221,95 @@ $)
   simpr33 $p |- ( ( et /\ ( th /\ ta /\ ( ph /\ ps /\ ch ) ) ) -> ch ) $=
     ( w3a simpr3 3ad2antr3 ) FDABCGCEFABCHI $.
 
-  $( Simplification of conjunction.  (Contributed by NM, 9-Mar-2012.) $)
+  $( Simplification of conjunction.  (Contributed by NM, 9-Mar-2012.)  (Proof
+     shortened by TalShiYar, 31-Dec-2026.) $)
   simp1l1 $p |- ( ( ( ( ph /\ ps /\ ch ) /\ th ) /\ ta /\ et ) -> ph ) $=
-    ( w3a wa simpl1 3ad2ant1 ) ABCGDHEAFABCDIJ $.
+    ( w3a simp11 3adant1r ) ABCGEFADABCEFHI $.
 
-  $( Simplification of conjunction.  (Contributed by NM, 9-Mar-2012.) $)
+  $( Simplification of conjunction.  (Contributed by NM, 9-Mar-2012.)  (Proof
+     shortened by TalShiYar, 31-Dec-2026.) $)
   simp1l2 $p |- ( ( ( ( ph /\ ps /\ ch ) /\ th ) /\ ta /\ et ) -> ps ) $=
-    ( w3a wa simpl2 3ad2ant1 ) ABCGDHEBFABCDIJ $.
+    ( w3a simp12 3adant1r ) ABCGEFBDABCEFHI $.
 
-  $( Simplification of conjunction.  (Contributed by NM, 9-Mar-2012.) $)
+  $( Simplification of conjunction.  (Contributed by NM, 9-Mar-2012.)  (Proof
+     shortened by TalShiYar, 31-Dec-2026.) $)
   simp1l3 $p |- ( ( ( ( ph /\ ps /\ ch ) /\ th ) /\ ta /\ et ) -> ch ) $=
-    ( w3a wa simpl3 3ad2ant1 ) ABCGDHECFABCDIJ $.
+    ( w3a simp13 3adant1r ) ABCGEFCDABCEFHI $.
 
-  $( Simplification of conjunction.  (Contributed by NM, 9-Mar-2012.) $)
+  $( Simplification of conjunction.  (Contributed by NM, 9-Mar-2012.)  (Proof
+     shortened by TalShiYar, 31-Dec-2026.) $)
   simp1r1 $p |- ( ( ( th /\ ( ph /\ ps /\ ch ) ) /\ ta /\ et ) -> ph ) $=
-    ( w3a wa simpr1 3ad2ant1 ) DABCGHEAFDABCIJ $.
+    ( w3a simp11 3adant1l ) ABCGEFADABCEFHI $.
 
-  $( Simplification of conjunction.  (Contributed by NM, 9-Mar-2012.) $)
+  $( Simplification of conjunction.  (Contributed by NM, 9-Mar-2012.)  (Proof
+     shortened by TalShiYar, 31-Dec-2026.) $)
   simp1r2 $p |- ( ( ( th /\ ( ph /\ ps /\ ch ) ) /\ ta /\ et ) -> ps ) $=
-    ( w3a wa simpr2 3ad2ant1 ) DABCGHEBFDABCIJ $.
+    ( w3a simp12 3adant1l ) ABCGEFBDABCEFHI $.
 
-  $( Simplification of conjunction.  (Contributed by NM, 9-Mar-2012.) $)
+  $( Simplification of conjunction.  (Contributed by NM, 9-Mar-2012.)  (Proof
+     shortened by TalShiYar, 31-Dec-2026.) $)
   simp1r3 $p |- ( ( ( th /\ ( ph /\ ps /\ ch ) ) /\ ta /\ et ) -> ch ) $=
-    ( w3a wa simpr3 3ad2ant1 ) DABCGHECFDABCIJ $.
+    ( w3a simp13 3adant1l ) ABCGEFCDABCEFHI $.
 
-  $( Simplification of conjunction.  (Contributed by NM, 9-Mar-2012.) $)
+  $( Simplification of conjunction.  (Contributed by NM, 9-Mar-2012.)  (Proof
+     shortened by TalShiYar, 31-Dec-2026.) $)
   simp2l1 $p |- ( ( ta /\ ( ( ph /\ ps /\ ch ) /\ th ) /\ et ) -> ph ) $=
-    ( w3a wa simpl1 3ad2ant2 ) ABCGDHEAFABCDIJ $.
+    ( w3a simp21 3adant2r ) EABCGFADEABCFHI $.
 
-  $( Simplification of conjunction.  (Contributed by NM, 9-Mar-2012.) $)
+  $( Simplification of conjunction.  (Contributed by NM, 9-Mar-2012.)  (Proof
+     shortened by TalShiYar, 31-Dec-2026.) $)
   simp2l2 $p |- ( ( ta /\ ( ( ph /\ ps /\ ch ) /\ th ) /\ et ) -> ps ) $=
-    ( w3a wa simpl2 3ad2ant2 ) ABCGDHEBFABCDIJ $.
+    ( w3a simp22 3adant2r ) EABCGFBDEABCFHI $.
 
-  $( Simplification of conjunction.  (Contributed by NM, 9-Mar-2012.) $)
+  $( Simplification of conjunction.  (Contributed by NM, 9-Mar-2012.)  (Proof
+     shortened by TalShiYar, 31-Dec-2026.) $)
   simp2l3 $p |- ( ( ta /\ ( ( ph /\ ps /\ ch ) /\ th ) /\ et ) -> ch ) $=
-    ( w3a wa simpl3 3ad2ant2 ) ABCGDHECFABCDIJ $.
+    ( w3a simp23 3adant2r ) EABCGFCDEABCFHI $.
 
-  $( Simplification of conjunction.  (Contributed by NM, 9-Mar-2012.) $)
+  $( Simplification of conjunction.  (Contributed by NM, 9-Mar-2012.)  (Proof
+     shortened by TalShiYar, 31-Dec-2026.) $)
   simp2r1 $p |- ( ( ta /\ ( th /\ ( ph /\ ps /\ ch ) ) /\ et ) -> ph ) $=
-    ( w3a wa simpr1 3ad2ant2 ) DABCGHEAFDABCIJ $.
+    ( w3a simp21 3adant2l ) EABCGFADEABCFHI $.
 
-  $( Simplification of conjunction.  (Contributed by NM, 9-Mar-2012.) $)
+  $( Simplification of conjunction.  (Contributed by NM, 9-Mar-2012.)  (Proof
+     shortened by TalShiYar, 31-Dec-2026.) $)
   simp2r2 $p |- ( ( ta /\ ( th /\ ( ph /\ ps /\ ch ) ) /\ et ) -> ps ) $=
-    ( w3a wa simpr2 3ad2ant2 ) DABCGHEBFDABCIJ $.
+    ( w3a simp22 3adant2l ) EABCGFBDEABCFHI $.
 
-  $( Simplification of conjunction.  (Contributed by NM, 9-Mar-2012.) $)
+  $( Simplification of conjunction.  (Contributed by NM, 9-Mar-2012.)  (Proof
+     shortened by TalShiYar, 31-Dec-2026.) $)
   simp2r3 $p |- ( ( ta /\ ( th /\ ( ph /\ ps /\ ch ) ) /\ et ) -> ch ) $=
-    ( w3a wa simpr3 3ad2ant2 ) DABCGHECFDABCIJ $.
+    ( w3a simp23 3adant2l ) EABCGFCDEABCFHI $.
 
-  $( Simplification of conjunction.  (Contributed by NM, 9-Mar-2012.) $)
+  $( Simplification of conjunction.  (Contributed by NM, 9-Mar-2012.)  (Proof
+     shortened by TalShiYar, 31-Dec-2026.) $)
   simp3l1 $p |- ( ( ta /\ et /\ ( ( ph /\ ps /\ ch ) /\ th ) ) -> ph ) $=
-    ( w3a wa simpl1 3ad2ant3 ) ABCGDHEAFABCDIJ $.
+    ( w3a simp31 3adant3r ) EFABCGADEFABCHI $.
 
-  $( Simplification of conjunction.  (Contributed by NM, 9-Mar-2012.) $)
+  $( Simplification of conjunction.  (Contributed by NM, 9-Mar-2012.)  (Proof
+     shortened by TalShiYar, 31-Dec-2026.) $)
   simp3l2 $p |- ( ( ta /\ et /\ ( ( ph /\ ps /\ ch ) /\ th ) ) -> ps ) $=
-    ( w3a wa simpl2 3ad2ant3 ) ABCGDHEBFABCDIJ $.
+    ( w3a simp32 3adant3r ) EFABCGBDEFABCHI $.
 
-  $( Simplification of conjunction.  (Contributed by NM, 9-Mar-2012.) $)
+  $( Simplification of conjunction.  (Contributed by NM, 9-Mar-2012.)  (Proof
+     shortened by TalShiYar, 31-Dec-2026.) $)
   simp3l3 $p |- ( ( ta /\ et /\ ( ( ph /\ ps /\ ch ) /\ th ) ) -> ch ) $=
-    ( w3a wa simpl3 3ad2ant3 ) ABCGDHECFABCDIJ $.
+    ( w3a simp33 3adant3r ) EFABCGCDEFABCHI $.
 
-  $( Simplification of conjunction.  (Contributed by NM, 9-Mar-2012.) $)
+  $( Simplification of conjunction.  (Contributed by NM, 9-Mar-2012.)  (Proof
+     shortened by TalShiYar, 31-Dec-2026.) $)
   simp3r1 $p |- ( ( ta /\ et /\ ( th /\ ( ph /\ ps /\ ch ) ) ) -> ph ) $=
-    ( w3a wa simpr1 3ad2ant3 ) DABCGHEAFDABCIJ $.
+    ( w3a simp31 3adant3l ) EFABCGADEFABCHI $.
 
-  $( Simplification of conjunction.  (Contributed by NM, 9-Mar-2012.) $)
+  $( Simplification of conjunction.  (Contributed by NM, 9-Mar-2012.)  (Proof
+     shortened by TalShiYar, 31-Dec-2026.) $)
   simp3r2 $p |- ( ( ta /\ et /\ ( th /\ ( ph /\ ps /\ ch ) ) ) -> ps ) $=
-    ( w3a wa simpr2 3ad2ant3 ) DABCGHEBFDABCIJ $.
+    ( w3a simp32 3adant3l ) EFABCGBDEFABCHI $.
 
-  $( Simplification of conjunction.  (Contributed by NM, 9-Mar-2012.) $)
+  $( Simplification of conjunction.  (Contributed by NM, 9-Mar-2012.)  (Proof
+     shortened by TalShiYar, 31-Dec-2026.) $)
   simp3r3 $p |- ( ( ta /\ et /\ ( th /\ ( ph /\ ps /\ ch ) ) ) -> ch ) $=
-    ( w3a wa simpr3 3ad2ant3 ) DABCGHECFDABCIJ $.
+    ( w3a simp33 3adant3l ) EFABCGCDEFABCHI $.
 
   $( Simplification of conjunction.  (Contributed by NM, 9-Mar-2012.) $)
   simp11l $p |- ( ( ( ( ph /\ ps ) /\ ch /\ th ) /\ ta /\ et ) -> ph ) $=
@@ -15345,9 +15386,10 @@ $)
       ( wal albii ) ADFBDFCABDEGG $.
 
     $( Inference adding three universal quantifiers to both sides of an
-       equivalence.  (Contributed by Peter Mazsa, 10-Aug-2018.) $)
+       equivalence.  (Contributed by Peter Mazsa, 10-Aug-2018.)  (Proof
+       shortened by TalShiYar, 31-Dec-2026.) $)
     3albii $p |- ( A. x A. y A. z ph <-> A. x A. y A. z ps ) $=
-      ( wal 2albii albii ) AEGDGBEGDGCABDEFHI $.
+      ( wal albii 2albii ) AEGBEGCDABEFHI $.
   $}
 
   $( Closed form of ~ sylg .  (Contributed by BJ, 2-May-2019.) $)
