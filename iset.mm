@@ -187072,6 +187072,307 @@ $)
       WVEQVVLUXKYBYRWEWURWVJUYSWVKYPYTYSUXLUXMUXNUXOYIUXP $.
   $}
 
+  ${
+    $d ph y $.  $d B y $.  $d D y $.  $d I f y $.  $d K f y $.  $d .1. y $.
+    $d R y $.  $d X y $.  $d .0. y $.
+    mplmon2.p $e |- P = ( I mPoly R ) $.
+    mplmon2.v $e |- .x. = ( .s ` P ) $.
+    mplmon2.o $e |- .1. = ( 1r ` R ) $.
+    mplmon2.z $e |- .0. = ( 0g ` R ) $.
+    mplmon2.b $e |- B = ( Base ` R ) $.
+    mplmon2fi.i $e |- ( ph -> I e. Fin ) $.
+    mplmon2.r $e |- ( ph -> R e. Ring ) $.
+    mplmon2fi.k $e |- ( ph -> K e. ( NN0 ^m I ) ) $.
+    mplmon2.x $e |- ( ph -> X e. B ) $.
+    $( Express a scaled monomial.  (Contributed by Stefan O'Rear,
+       8-Mar-2015.) $)
+    mplmon2fi $p |- ( ph
+        -> ( X .x. ( y e. ( NN0 ^m I ) |-> if ( y = K , .1. , .0. ) ) )
+        = ( y e. ( NN0 ^m I ) |-> if ( y = K , X , .0. ) ) ) $=
+      ( cn0 cmap co wceq cif cmpt cmulr cfv cof cbs eqid mplmonfi mplvscafi cvv
+      cv cxp wfn wcel fnmap nn0ex cfn elexd fnovex mp3an12i adantr crg ringidcl
+      wa syl ring0cl ifexd eqidd offval2 oveq2 eqeq1d ringridmd iftrue sylan9eq
+      eqcomd adantlr wn ringrzd iffalse simpr psrbagfidceq ifbothdadc mpteq2dva
+      wdc syl3anc 3eqtrd ) AJBUAHUBUCZBUOZIUDZGKUEZUFZFUCBWKJUFZWOEUGUHZUIUCBWK
+      JWNWQUCZUFBWKWMJKUEZUFABDUJUHZDEFWQWOHCJLMPWTUKZWQUKZTABWTDEGHIKLXAONQRSU
+      LQUMABWKJWNWQWPWOUNCUNUBUNUNUPUQUAUNURAHUNURWKUNURUSUTAHVAQVBUAHUNUNUBVCV
+      DAJCURWLWKURZTVEAXCVHZWMGKCCAGCURZXCAEVFURZXERCEGPNVGVIVEAKCURZXCAXFXGRCE
+      KPOVJVIVEVKAWPVLAWOVLVMABWKWRWSWMJGWQUCZWSUDZJKWQUCZWSUDZWRWSUDXDGKGWNUDX
+      HWRWSGWNJWQVNVOKWNUDXJWRWSKWNJWQVNVOAWMXIXCAWMXHJWSACEWQGJPXBNRTVPWMWSJWM
+      JKVQVSVRVTAWMWAZXKXCAXLXJKWSACEWQJKPXBORTWBXLWSKWMJKWCVSVRVTXDHVAURZXCIWK
+      URZWMWHAXMXCQVEAXCWDAXNXCSVEWLIHWEWIWFWGWJ $.
+  $}
+
+  ${
+    $d I f x $.  $d K f x $.
+    psrbag0.d $e |- D = { f e. ( NN0 ^m I ) | ( `' f " NN ) e. Fin } $.
+    $( The empty bag is a bag.  (Contributed by Stefan O'Rear, 9-Mar-2015.) $)
+    psrbag0 $p |- ( I e. V -> ( I X. { 0 } ) e. D ) $=
+      ( wcel cc0 csn cxp cn0 wf ccnv cn cima cfn wa 0nn0 c0 cin wceq c0ex incom
+      fconst6 fconst wn disjsn mpbir eqtri fimacnvdisj mp2an 0fi eqeltri pm3.2i
+      0nnn psrbag mpbiri ) CDFCGHZIZAFCJURKZURLMNZOFZPUSVACGJQUCUTROCUQURKUQMSZ
+      RTUTRTCGUAUDVBMUQSZRUQMUBVCRTGMFUEUNMGUFUGUHCUQMURUIUJUKULUMABURCDEUOUP
+      $.
+  $}
+
+  ${
+    $d I x $.  $d K x $.
+    $( A singleton bag is a bag.  (Contributed by Stefan O'Rear,
+       9-Mar-2015.) $)
+    psrbagsnfi $p |- ( ( I e. Fin /\ K e. I )
+        -> ( x e. I |-> if ( x = K , 1 , 0 ) ) e. ( NN0 ^m I ) ) $=
+      ( cfn wcel wa cv wceq c1 cc0 cif cmpt cn0 cmap co wf 1nn0 a1i 0nn0 cvv wb
+      wdc simpll simpr simplr fidceq syl3anc ifcldcd fmpttd nn0ex elmapg adantr
+      mpan mpbird ) BDEZCBEZFZABAGZCHZIJKZLZMBNOEZBMVAPZUQABUTMUQURBEZFZUSIJMIM
+      EVEQRJMEVESRVEUOVDUPUSUBUOUPVDUCUQVDUDUOUPVDUEBURCUFUGUHUIUOVBVCUAZUPMTEU
+      OVFUJMBVATDUKUMULUN $.
+  $}
+
+  ${
+    $d ph y $.  $d B y $.  $d D y $.  $d I f y $.  $d R f y $.  $d W y $.
+    $d X y $.  $d .0. f y $.
+    mplascl.p $e |- P = ( I mPoly R ) $.
+    mplascl.z $e |- .0. = ( 0g ` R ) $.
+    mplascl.b $e |- B = ( Base ` R ) $.
+    mplascl.a $e |- A = ( algSc ` P ) $.
+    mplasclfi.i $e |- ( ph -> I e. Fin ) $.
+    mplascl.r $e |- ( ph -> R e. Ring ) $.
+    mplascl.x $e |- ( ph -> X e. B ) $.
+    $( Value of the scalar injection into the polynomial algebra.  (Contributed
+       by Stefan O'Rear, 9-Mar-2015.) $)
+    mplasclfi $p |- ( ph -> ( A ` X ) =
+        ( y e. ( NN0 ^m I ) |-> if ( y = ( I X. { 0 } ) , X , .0. ) ) ) $=
+      ( cfv co cn0 eqid cur cvsca cmap cv cc0 csn cxp wceq cif cmpt cbs cfn crg
+      mplsca fveq2d eqtrid eleqtrd mpllmodfid mplringfid asclvald mpl1fi oveq2d
+      csca wcel wf 0nn0 fconst6 cvv nn0ex a1i elmapd mpbiri mplmon2fi 3eqtrd )
+      AHCQHEUAQZEUBQZRHBSGUCRZBUDGUEUFUGZUHZFUAQZIUIUJZVPRBVQVSHIUIUJACVPVOEVCQ
+      ZWBUKQZEHMWBTWCTVPTZVOTZAHDWCPADFUKQWCLAFWBUKAEFGULUMJNOUNUOUPUQAEFGJNOUR
+      AEFGJNOUSUTAVOWAHVPABEFVOVTGIJKVTTZWENOVAVBABDEFVPVTGVRHIJWDWFKLNOAVRVQVD
+      GSVRVEGUESVFVGASGVRVHULSVHVDAVIVJNVKVLPVMVN $.
+  $}
+
+  ${
+    mplasclf.p $e |- P = ( I mPoly R ) $.
+    mplasclf.b $e |- B = ( Base ` P ) $.
+    mplasclf.k $e |- K = ( Base ` R ) $.
+    mplasclf.a $e |- A = ( algSc ` P ) $.
+    mplasclffi.i $e |- ( ph -> I e. Fin ) $.
+    mplasclf.r $e |- ( ph -> R e. Ring ) $.
+    $( The scalar injection is a function into the polynomial algebra.
+       (Contributed by Stefan O'Rear, 9-Mar-2015.) $)
+    mplasclffi $p |- ( ph -> A : K --> B ) $=
+      ( wf cfv cbs cfn wcel crg eqid csca wa mplringfi mpllmodfi syl2anc mplsca
+      asclf fveq2d eqtrid feq2d mpbird ) AGCBNDUAOZPOZCBNZAFQRZESRZUNLMUOUPUBBC
+      ULUMDKULTDEFHUCDEFHUDUMTIUGUEAGUMCBAGEPOUMJAEULPADEFQSHLMUFUHUIUJUK $.
+  $}
+
+  ${
+    $d x A $.  $d x C $.  $d f x y H $.  $d f x y I $.  $d x K $.  $d x y ph $.
+    $d f x y R $.  $d x y T $.  $d x y W $.  $d x X $.
+    subrgascl.p $e |- P = ( I mPoly R ) $.
+    subrgascl.a $e |- A = ( algSc ` P ) $.
+    subrgascl.h $e |- H = ( R |`s T ) $.
+    subrgascl.u $e |- U = ( I mPoly H ) $.
+    subrgasclfi.i $e |- ( ph -> I e. Fin ) $.
+    subrgascl.r $e |- ( ph -> T e. ( SubRing ` R ) ) $.
+    ${
+      subrgascl.c $e |- C = ( algSc ` U ) $.
+      $( The scalar injection function in a subring algebra is the same up to a
+         restriction to the subring.  (Contributed by Mario Carneiro,
+         4-Jul-2015.) $)
+      subrgasclfi $p |- ( ph -> C = ( A |` T ) ) $=
+        ( vy cfv eqid wcel vx cres wfn csca cbs csubrg crg subrgring mpllmodfid
+        syl mplringfid asclfnd wceq subrgbas cfn cvv co subrgrcl ressex syl2anc
+        cress eqeltrid mplsca fveq2d eqtrd fneq2d mpbird subrgss fnssresd cv wa
+        wss fvres adantl cn0 cmap cc0 csn cxp c0g cif cmpt subrg0 ifeq2d adantr
+        mpteq2dv sselda mplasclfi eleq2d biimpa 3eqtr4d eqtr2d eqfnfvd ) AUAFCB
+        FUBZACFUCCGUDRZUERZUCACWOWPGPWOSWPSAGHIMNAFEUFRZTZHUGTZOFEHLUHUJZUIAGHI
+        MNWTUKULAFWPCAFHUERZWPAWRFXAUMOFEHLUNUJZAHWOUEAGHIUOUPMNAHEFVAUQZUPLAEU
+        GTZWRXCUPTAWRXDOFEURUJZOFEUGWQUSUTVBVCVDVEVFVGAEUERZFBABXFUCBDUDRZUERZU
+        CABXGXHDKXGSXHSADEIJNXEUIADEIJNXEUKULAXFXHBAEXGUEADEIUOUGJNXEVCVDVFVGAW
+        RFXFVLOFXFEXFSZVHUJZVIAUAVJZFTZVKZXKWNRZXKBRZXKCRZXLXNXOUMAXKFBVMVNXMQV
+        OIVPUQZQVJIVQVRVSUMZXKEVTRZWAZWBQXQXRXKHVTRZWAZWBXOXPXMQXQXTYBAXTYBUMXL
+        AXRXSYAXKAWRXSYAUMOFEHXSLXSSZWCUJWDWEWFXMQBXFDEIXKXSJYCXIKAIUOTXLNWEZAX
+        DXLXEWEAFXFXKXJWGWHXMQCXAGHIXKYAMYASXASPYDAWSXLWTWEAXLXKXATAFXAXKXBWIWJ
+        WHWKWLWM $.
+    $}
+
+    subrgasclcl.b $e |- B = ( Base ` U ) $.
+    subrgasclcl.k $e |- K = ( Base ` R ) $.
+    subrgasclcl.x $e |- ( ph -> X e. K ) $.
+    $( The scalars in a polynomial algebra are in the subring algebra iff the
+       scalar value is in the subring.  (Contributed by Mario Carneiro,
+       4-Jul-2015.) $)
+    subrgasclclfi $p |- ( ph -> ( ( A ` X ) e. B <-> X e. T ) ) $=
+      ( vx cfv wcel wa cbs cc0 csn cxp wceq c0g cif cn0 cmap iftrue eleq1d cmpt
+      cv co wf wral cmps cfn adantr csubrg crg subrgrcl syl mplasclfi subrgring
+      eqid wss mplsubrgfi subrgss sselda eqeltrrd psrelbasfi sylibr fconst6 cvv
+      fmpt 0nn0 nn0ex elmapd mpbiri rspcdva subrgbas eleqtrrd cascl subrgasclfi
+      cres fveq1d fvres sylan9eq csca mplringfi mpllmodfi syl2anc mplsca fveq2d
+      a1i asclf eqtrd eleq2d biimpa ffvelcdmd impbida ) AKBUBZCUCZKFUCZAXHUDZKH
+      UEUBZFXJUAUQIUFUGUHZUIZKEUJUBZUKZXKUCZKXKUCUAULIUMURZXLXMXOKXKXMKXNUNUOXJ
+      XQXKUAXQXOUPZUSXPUAXQUTXJIHVAURZUEUBZHXSIXKXRXSVJZXKVJAIVBUCZXHPVCXTVJZXJ
+      XGXRXTAXGXRUIXHAUABJDEIKXNLXNVJSMPAFEVDUBUCZEVEUCQFEVFVGTVHVCACXTXGACXSVD
+      UBUCCXTVKAGHXSCIYAORPAYDHVEUCZQFEHNVIVGZVLCXTXSYCVMVGVNVOVPUAXQXKXOXRXRVJ
+      VTVQAXLXQUCZXHAYGIULXLUSIUFULWAVRAULIXLVSVBULVSUCAWBWTPWCWDVCWEAFXKUIZXHA
+      YDYHQFEHNWFVGZVCWGAXIUDZKGWHUBZUBZXGCAXIYLKBFWJZUBXGAKYKYMABYKDEFGHILMNOP
+      QYKVJZWIWKKFBWLWMYJGWNUBZUEUBZCKYKAYPCYKUSZXIAYBYEYQPYFYBYEUDYKCYOYPGYNYO
+      VJGHIOWOGHIOWPYPVJRXAWQVCAXIKYPUCAFYPKAFXKYPYIAHYOUEAGHIVBVEOPYFWRWSXBXCX
+      DXEVOXF $.
+  $}
+
+  ${
+    mplmon2cl.p $e |- P = ( I mPoly R ) $.
+    mplmon2cl.z $e |- .0. = ( 0g ` R ) $.
+    mplmon2cl.c $e |- C = ( Base ` R ) $.
+    mplmon2clfi.i $e |- ( ph -> I e. Fin ) $.
+
+    ${
+      $d ph y $.  $d C y $.  $d I f y $.  $d K f y $.  $d R y $.  $d X y $.
+      $d .0. y $.
+      mplmon2cl.r $e |- ( ph -> R e. Ring ) $.
+      mplmon2cl.b $e |- B = ( Base ` P ) $.
+      mplmon2cl.x $e |- ( ph -> X e. C ) $.
+      mplmon2clfi.k $e |- ( ph -> K e. ( NN0 ^m I ) ) $.
+      $( A scaled monomial is a polynomial.  (Contributed by Stefan O'Rear,
+         8-Mar-2015.) $)
+      mplmon2clfi $p |- ( ph
+          -> ( y e. ( NN0 ^m I ) |-> if ( y = K , X , .0. ) ) e. B ) $=
+        ( cfv eqid cn0 cmap co cv wceq cur cmpt cvsca mplmon2fi csca mpllmodfid
+        cif cbs cfn mplsca fveq2d eqtrid eleqtrd mplmonfi lmodvscld eqeltrrd
+        crg ) AIBUAGUBUCZBUDHUEZFUFSZJULUGZEUHSZUCBVCVDIJULUGCABDEFVGVEGHIJKVGT
+        ZVETZLMNORQUIAIVGEUJSZVJUMSZCEVFPVJTVHVKTAEFGKNOUKAIDVKQADFUMSVKMAFVJUM
+        AEFGUNVBKNOUOUPUQURABCEFVEGHJKPLVINORUSUTVA $.
+    $}
+
+    $d ph y $.  $d C y $.  $d F y $.  $d G y $.  $d I f y $.  $d R y $.
+    $d .x. y $.  $d X f y $.  $d Y f y $.  $d .0. y $.
+    mplmon2mul.r $e |- ( ph -> R e. CRing ) $.
+    mplmon2mul.t $e |- .xb = ( .r ` P ) $.
+    mplmon2mul.u $e |- .x. = ( .r ` R ) $.
+    mplmon2mulfi.x $e |- ( ph -> X e. ( NN0 ^m I ) ) $.
+    mplmon2mulfi.y $e |- ( ph -> Y e. ( NN0 ^m I ) ) $.
+    mplmon2mul.f $e |- ( ph -> F e. C ) $.
+    mplmon2mul.g $e |- ( ph -> G e. C ) $.
+    $( Product of scaled monomials.  (Contributed by Stefan O'Rear,
+       8-Mar-2015.) $)
+    mplmon2mulfi $p |- ( ph
+        -> ( ( y e. ( NN0 ^m I ) |-> if ( y = X , F , .0. ) ) .xb
+            ( y e. ( NN0 ^m I ) |-> if ( y = Y , G , .0. ) ) ) =
+          ( y e. ( NN0 ^m I ) |-> if ( y = ( X oF + Y ) ,
+            ( F .x. G ) , .0. ) ) ) $=
+      ( cn0 cmap co cv wceq cur cfv cif cmpt cvsca caddc cof casa wcel csca cbs
+      cfn ccrg mplassafi syl2anc mplsca fveq2d eleqtrd crngringd mplmonfi clmod
+      eqtrid eqid assalmod syl lmodvscld assaass syl13anc assaassr oveq2d cmulr
+      mplmonmulfi psrbagaddclfi syl3anc lmodvsass eqtr2id oveq1d 3eqtr2d 3eqtrd
+      oveqd mplmon2fi oveq12d ringcld 3eqtr3d ) AHBUEJUFUGZBUHZKUIZEUJUKZMULUMZ
+      DUNUKZUGZIBWNWOLUIZWQMULUMZWSUGZFUGZHIGUGZBWNWOKLUOUPUGZUIZWQMULUMZWSUGZB
+      WNWPHMULUMZBWNXAIMULUMZFUGBWNXGXEMULUMAXDHWRXCFUGZWSUGZHIWRXBFUGZWSUGZWSU
+      GZXIADUQURZHDUSUKZUTUKZURZWRDUTUKZURZXCYAURXDXMUIAJVAURZEVBURXQQRDEJNVCVD
+      ZAHCXSUCACEUTUKXSPAEXRUTADEJVAVBNQRVEZVFVKZVGZABYADEWQJKMNYAVLZOWQVLZQAER
+      VHZUAVIZAIWSXRXSYADXBYHXRVLZWSVLZXSVLZAXQDVJURZYDDVMVNZAICXSUDYFVGZABYADE
+      WQJLMNYHOYIQYJUBVIZVOHXSWSFXRYADWRXCYHYLYNYMSVPVQAXLXOHWSAXQIXSURZYBXBYAU
+      RXLXOUIYDYQYKYRIXSWSFXRYADWRXBYHYLYNYMSVRVQVSAXPHIXHWSUGZWSUGZHIXRVTUKZUG
+      ZXHWSUGZXIAXOYTHWSAXNXHIWSABYADEFWQJKLMNYHOYIQYJUASUBWAVSVSAYOXTYSXHYAURU
+      UDUUAUIYPYGYQABYADEWQJXFMNYHOYIQYJAKWNURLWNURYCXFWNURUAUBQKLJWBWCZVIHIWSU
+      UBXRXSYADXHYHYLYMYNUUBVLWDVQAUUCXEXHWSAUUBGHIAGEVTUKUUBTAEXRVTYEVFWEWIWFW
+      GWHAWTXJXCXKFABCDEWSWQJKHMNYMYIOPQYJUAUCWJABCDEWSWQJLIMNYMYIOPQYJUBUDWJWK
+      ABCDEWSWQJXFXEMNYMYIOPQYJUUEACEGHIPTYJUCUDWLWJWM $.
+  $}
+
+  ${
+    $d w x y z u .+ $.  $d w x y z u B $.  $d x y C $.  $d x I $.
+    $d w x y z ph $.  $d w x y z u H $.  $d x K $.  $d x y .x. $.  $d x V $.
+    $d w x y z u Y $.
+    mplind.sk $e |- K = ( Base ` R ) $.
+    mplind.sv $e |- V = ( I mVar R ) $.
+    mplind.sy $e |- Y = ( I mPoly R ) $.
+    mplind.sp $e |- .+ = ( +g ` Y ) $.
+    mplind.st $e |- .x. = ( .r ` Y ) $.
+    mplind.sc $e |- C = ( algSc ` Y ) $.
+    mplind.sb $e |- B = ( Base ` Y ) $.
+    mplind.p $e |- ( ( ph /\ ( x e. H /\ y e. H ) ) -> ( x .+ y ) e. H ) $.
+    mplind.t $e |- ( ( ph /\ ( x e. H /\ y e. H ) ) -> ( x .x. y ) e. H ) $.
+    mplind.s $e |- ( ( ph /\ x e. K ) -> ( C ` x ) e. H ) $.
+    mplind.v $e |- ( ( ph /\ x e. I ) -> ( V ` x ) e. H ) $.
+    mplind.x $e |- ( ph -> X e. B ) $.
+    mplindfi.i $e |- ( ph -> I e. Fin ) $.
+    mplind.r $e |- ( ph -> R e. CRing ) $.
+    $( Prove a property of polynomials by "structural" induction, under a
+       simplified model of structure which loses the sum of products structure.
+       The commutativity condition is stronger than strictly needed.
+       (Contributed by Stefan O'Rear, 11-Mar-2015.) $)
+    mplindfi $p |- ( ph -> X e. H ) $=
+      ( vu vz vw cin crn cmps casp cfv casa wcel cbs wss psrassafi inss2 csubrg
+      co eqid crngringd mplsubrgfi subrgss syl sstrid cv wral mvrf2fi ralrimiva
+      wfn ffnd fnfvrnss syl2anc frnd ssind aspss syl3anc mplbas2fi eqtr4di clss
+      wceq cress csubg cur wex cminusg a1i csca crh ccrg mplassafi asclrhm rhm1
+      wa cfn eleq1d crg mplsca eqeltrrd ringidcl fveq2d eqtrid eleqtrrd rspcdva
+      fveq2 assaring elind elex2 elinel1 anim12i caovclg cgrp assalmod lmodgrpd
+      sylan2 clmod adantr simprl elin2d simprr grpcld simpr ringnegl simpl cghm
+      anassrs grpinvcld elin1d jca w3a wb mpbir3and ralrimivva eleqtrd simprbda
+      rhmghm ghminv eqtrd ringgrpd syl12anc issubg2m issubrg2 mplval2g subsubrg
+      mpllssfi cvsca asclmul1 syldan lmodvscld islss4 mpbir2and lsslss syl21anc
+      ringcld aspid 3sstr3d sseldd ) AIDMADIDULZMALUMZJGUNVDZUOUPZUPZUVCUVFUPZD
+      UVCAUVEUQURZUVCUVEUSUPZUTUVDUVCUTUVGUVHUTAGUVEJUVEVEZUGUHVAZAUVCDUVJIDVBZ
+      ADUVEVCUPZURZDUVJUTANGUVEDJUVKQUAUGAGUHVFZVGZDUVJUVEUVJVEZVHVIVJAUVDIDALJ
+      VOBVKZLUPIURZBJVLUVDIUTAJDLADNGJLQPUAUGUVPVMZVPAUVTBJUEVNBJILVQVRAJDLUWAV
+      SVTUVFUVCUVDUVJUVEUVFVEZUVRWAWBAUVGNUSUPDAUVFNGUVEJLQUVKPUWBUGUHWCUAWDAUV
+      IUVCUVNURZUVCUVEWEUPZURZUVHUVCWFUVLAUVOUVCUVEDWGVDZVCUPZURZUWCUVQAUVCNVCU
+      PZUWGAUVCUWIURZUVCNWHUPURZNWIUPZUVCURZUVSCVKZHVDZUVCURZCUVCVLBUVCVLZAUWKU
+      VCDUTZUIVKUVCURUIWJZUJVKZUKVKZFVDZUVCURZUKUVCVLZUWTNWKUPZUPZUVCURZWSZUJUV
+      CVLZUWRAUVMWLAUWMUWSAIDUWLANWMUPZWIUPZEUPZUWLIAEUXJNWNVDURZUXLUWLWFANUQUR
+      ZUXMAJWTURZGWOURZUXNUGUHNGJQWPVRZEUXJNTUXJVEZWQVIZUXJNUXKEUWLUXKVEZUWLVEZ
+      WRVIZAUVSEUPZIURZUXLIURBKUXKUVSUXKWFUYCUXLIUVSUXKEXJXAAUYDBKUDVNZAUXKUXJU
+      SUPZKAUXJXBURUXKUYFURZAGUXJXBANGJWTWOQUGUHXCZUVPXDZUYFUXJUXKUYFVEZUXTXEVI
+      ZAKGUSUPUYFOAGUXJUSUYHXFXGZXHXIXDANXBURZUWLDURAUXNUYMUXQNXKVIZDNUWLUAUYAX
+      EVIXLZUIUWLUVCXMVIAUXHUJUVCAUWTUVCURZWSZUXDUXGUYQUXCUKUVCAUYPUXAUVCURZUXC
+      AUYPUYRWSZWSZIDUXBUYSAUWTIURZUXAIURZWSUXBIURUYPVUAUYRVUBUWTIDXNUXAIDXNXOA
+      BCUWTUXAIIIFUBXPXTUYTDFNUWTUXAUARANXQURZUYSANAUXNNYAURZUXQNXRVIZXSZYBUYTI
+      DUWTAUYPUYRYCYDUYTIDUXAAUYPUYRYEYDYFXLYKVNUYQIDUXFUYQUWLUXEUPZUWTHVDZUXFI
+      UYQDNHUWLUXEUWTUASUYAUXEVEZAUYMUYPUYNYBUYQIDUWTAUYPYGZYDZYHUYQAVUGIURZVUA
+      VUHIURAUYPYIAVULUYPAUXKUXJWKUPZUPZEUPZVUGIAVUOUXLUXEUPZVUGAEUXJNYJVDURZUY
+      GVUOVUPWFAUXMVUQUXSUXJNEUUAVIUYKUYFUXJNEVUMUXEUXKUYJVUMVEZVUIUUBVRAUXLUWL
+      UXEUYBXFUUCAUYDVUOIURBKVUNUVSVUNWFUYCVUOIUVSVUNEXJXAUYEAVUNUYFKAUYFUXJVUM
+      UXKUYJVURAUXJUYIUUDUYKYLUYLXHXIXDYBUYQIDUWTVUJYMABCVUGUWTIIIHUCXPUUEXDUYQ
+      DNUXEUWTUAVUIAVUCUYPVUFYBVUKYLXLYNVNAVUCUWKUWRUWSUXIYOYPVUFUJUKUIDFUVCNUX
+      EUARVUIUUFVIYQZUYOAUWPBCUVCUVCAUVSUVCURZUWNUVCURZWSZWSZIDUWOVVBAUVSIURZUW
+      NIURZWSUWOIURVUTVVDVVAVVEUVSIDXNUWNIDXNXOUCXTVVCDNHUVSUWNUASAUYMVVBUYNYBV
+      VCIDUVSAVUTVVAYCYDVVCIDUWNAVUTVVAYEYDUUSXLYRAUYMUWJUWKUWMUWQYOYPUYNBCUVCD
+      NHUWLUAUYASUUGVIYQANUWFVCAUXOUXPNUWFWFUGUHNGUVEDJWTWOQUVKUAUUHVRZXFYSUVOU
+      WHUWCUWRDUVCUVEUWFUWFVEZUUIYTVRAUVEYAURZDUWDURZUVCUWFWEUPZURZUWEAUVIVVHUV
+      LUVEXRVIANGUVEDJUVKQUAUGUVPUUJAUVCNWEUPZVVJAUVCVVLURZUWKUWTUXANUUKUPZVDZU
+      VCURZUKUVCVLUJUYFVLZVUSAVVPUJUKUYFUVCAUWTUYFURZUYRWSZWSZIDVVOVVTUWTEUPZUX
+      AHVDZVVOIVVTUXNVVRUXADURVWBVVOWFAUXNVVSUXQYBAVVRUYRYCZVVTIDUXAAVVRUYRYEZY
+      DZEUWTVVNHUXJUYFDNUXATUXRUYJUASVVNVEZUULWBAVVSVWAIURZVUBWSVWBIURVVTVWGVUB
+      VVTUYDVWGBKUWTUVSUWTWFUYCVWAIUVSUWTEXJXAAUYDBKVLVVSUYEYBVVTUWTUYFKVWCAKUY
+      FWFVVSUYLYBXHXIVVTIDUXAVWDYMYNABCVWAUXAIIIHUCXPUUMXDVVTUWTVVNUXJUYFDNUXAU
+      AUXRVWFUYJAVUDVVSVUEYBVWCVWEUUNXLYRAVUDVVMUWKVVQWSYPVUEUYFVVLVVNUVCUXJDNU
+      JUKUXRUYJUAVWFVVLVEUUOVIUUPANUWFWEVVFXFYSVVHVVIWSVVKUWEUWRUWDVVJDUVCUVEUW
+      FVVGUWDVEZVVJVEUUQYTUURUVFUVCUWDUVJUVEUWBUVRVWHUUTWBUVAUFUVBYM $.
+  $}
+
+  ${
+    $d ph k y $.  $d B k $.  $d D k y $.  $d I f k y $.  $d P k y $.
+    $d R f k y $.  $d W y k $.  $d X f k y $.  $d .0. f k y $.
+    mplcoe4.p $e |- P = ( I mPoly R ) $.
+    mplcoe4.z $e |- .0. = ( 0g ` R ) $.
+    mplcoe4.b $e |- B = ( Base ` P ) $.
+    mplcoe4fi.i $e |- ( ph -> I e. Fin ) $.
+    mplcoe4.r $e |- ( ph -> R e. Ring ) $.
+    mplcoe4.x $e |- ( ph -> X e. B ) $.
+    $( Decompose a polynomial into a finite sum of scaled monomials.
+       (Contributed by Stefan O'Rear, 8-Mar-2015.) $)
+    mplcoe4fi $p |- ( ph -> X = ( P gsum ( k e. ( NN0 ^m I ) |->
+        ( y e. ( NN0 ^m I ) |-> if ( y = k , ( X ` k ) , .0. ) ) ) ) ) $=
+      ( co cfv cmpt cgsu eqid cn0 cmap weq cur cif cvsca mplcoe1fi wcel cbs cfn
+      cv wa adantr crg simpr mplbasss psrelbasfi ffvelcdmda mplmon2fi mpteq2dva
+      cmps sselid oveq2d eqtrd ) AHDFUAGUBPZFUKZHQZBVEBFUCZEUDQZIUERDUFQZPZRZSP
+      DFVEBVEVHVGIUERZRZSPABCDEVJVIFGHIJKVITZMLVJTZNOUGAVLVNDSAFVEVKVMAVFVEUHZU
+      LBEUIQZDEVJVIGVFVGIJVPVOKVRTZAGUJUHVQMUMAEUNUHVQNUMAVQUOAVEVRVFHAGEVAPZUI
+      QZEVTGVRHVTTZVSMWATZACWAHWADEVTCGJWBLWCUPOVBUQURUSUTVCVD $.
+  $}
+
 
 $(
 =-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=-=
