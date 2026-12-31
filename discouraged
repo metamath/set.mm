@@ -17608,7 +17608,6 @@ New usage of "issh" is discouraged (3 uses).
 New usage of "issh2" is discouraged (10 uses).
 New usage of "issh3" is discouraged (1 uses).
 New usage of "issmgrpOLD" is discouraged (3 uses).
-New usage of "isso2iOLD" is discouraged (0 uses).
 New usage of "isssp" is discouraged (8 uses).
 New usage of "isst" is discouraged (4 uses).
 New usage of "issubgoilem" is discouraged (0 uses).
@@ -20930,7 +20929,6 @@ Proof modification of "isrngohom" is discouraged (260 steps).
 Proof modification of "isrngoiso" is discouraged (63 steps).
 Proof modification of "issgrpALT" is discouraged (53 steps).
 Proof modification of "issmgrpOLD" is discouraged (85 steps).
-Proof modification of "isso2iOLD" is discouraged (138 steps).
 Proof modification of "istrkg2d" is discouraged (439 steps).
 Proof modification of "isvcOLD" is discouraged (170 steps).
 Proof modification of "isvciOLD" is discouraged (178 steps).
