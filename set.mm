@@ -599420,7 +599420,7 @@ $)
     $d j x y $.
     $( Define the pi-zero pointclasses of a topology ` j ` .  For ordinal
        ` u ` , the pointsets in ` ( ( Pi0 `` j ) `` u ) ` are precisely the
-       complements (relative to ` j ` ) of the pointsets in
+       complements (relative to ` U. j ` ) of the pointsets in
        ` ( ( Sgm0 `` j ) `` u ) ` .  See Subsection 11.B of [Kechris] p. 68.
 
        The pi-zero pointclasses constitute one half of the Borel hierarchy over
@@ -599430,9 +599430,9 @@ $)
        Note that the Borel pointclasses are traditionally defined over the
        positive ordinal numbers, beginning with ` 1o e. On ` .  For simplicity,
        we here define them over all the ordinals, setting
-       ` ( ( Pi0 `` j ) `` (/) ) = j ` (which does not alter the outcome of the
-       rest of the construction).  (Contributed by Adrian Ducourtial,
-       17-Nov-2026.) $)
+       ` ( ( Pi0 `` j ) `` (/) ) = ( Clsd `` j ) ` (which does not alter the
+       outcome of the rest of the construction).  (Contributed by Adrian
+       Ducourtial, 17-Nov-2026.) $)
     df-pi0 $a |- Pi0 = ( j e. Top |-> ( x e. On |-> { y e. ~P U. j | ( U. j \ y
               ) e. ( ( Sgm0 ` j ) ` x ) } ) ) $.
   $}
