@@ -1540,10 +1540,9 @@ $)
 
     $( Commutation of antecedents.  Swap 3rd and 5th.  Deduction associated
        with ~ com24 .  Double deduction associated with ~ com13 .  (Contributed
-       by Jeff Hankins, 28-Jun-2009.)  (Proof shortened by TalShiYar,
-       31-Dec-2026.) $)
+       by Jeff Hankins, 28-Jun-2009.) $)
     com35 $p |- ( ph -> ( ps -> ( ta -> ( th -> ( ch -> et ) ) ) ) ) $=
-      ( wi com45 com34 ) ABECDFABCEDFHABCDEFGIJI $.
+      ( wi com34 com45 ) ABDECFHABDCEFABCDEFHGIJI $.
 
     $( Commutation of antecedents.  Swap 2nd and 5th.  Deduction associated
        with ~ com14 .  (Contributed by Jeff Hankins, 28-Jun-2009.) $)
@@ -2113,10 +2112,9 @@ $)
     ( wi ax-1 con3i ) BABCBADE $.
 
   $( Weakening of ~ conax1 .  General instance of ~ pm2.51 and of ~ pm2.52 .
-     (Contributed by BJ, 28-Oct-2023.)  (Proof shortened by TalShiYar,
-     31-Dec-2026.) $)
+     (Contributed by BJ, 28-Oct-2023.) $)
   conax1k $p |- ( -. ( ph -> ps ) -> ( ch -> -. ps ) ) $=
-    ( wi ax1w con3rr3 ) CBABDCBAEF $.
+    ( wi wn conax1 a1d ) ABDEBECABFG $.
 
   $( Theorem *2.51 of [WhiteheadRussell] p. 107.  (Contributed by NM,
      3-Jan-2005.) $)
@@ -2262,9 +2260,9 @@ $)
   ${
     pm2.01i.1 $e |- ( ph -> -. ph ) $.
     $( Inference associated with the weak Clavius law ~ pm2.01 .  (Contributed
-       by BJ, 30-Mar-2020.)  (Proof shortened by TalShiYar, 31-Dec-2026.) $)
+       by BJ, 30-Mar-2020.) $)
     pm2.01i $p |- -. ph $=
-      ( wn id pm2.61i ) AACZBFDE $.
+      ( wn wi pm2.01 ax-mp ) AACZDGBAEF $.
   $}
 
   ${
@@ -2387,18 +2385,17 @@ $)
      non-intuitionistic positive statement, see ~ curryax .  When ` F. ` is
      substituted for ` ps ` , then this becomes the Clavius law ~ pm2.18 .
      (Contributed by NM, 29-Dec-1992.)  (Proof shortened by Wolf Lammen,
-     9-Oct-2012.)  (Proof shortened by TalShiYar, 31-Dec-2026.) $)
+     9-Oct-2012.) $)
   peirce $p |- ( ( ( ph -> ps ) -> ph ) -> ph ) $=
-    ( wi jarl pm2.18d ) ABCACAABADE $.
+    ( wi simplim id ja ) ABCAAABDAEF $.
 
   $( The Inversion Axiom of the infinite-valued sentential logic (L-infinity)
      of Lukasiewicz.  Using ~ dfor2 , we can see that this essentially
      expresses "disjunction is commutative".  Theorem *2.69 of
      [WhiteheadRussell] p. 108.  It is a special instance of the axiom "Roll",
-     see ~ peirceroll .  (Contributed by NM, 12-Aug-2004.)  (Proof shortened by
-     TalShiYar, 31-Dec-2026.) $)
+     see ~ peirceroll .  (Contributed by NM, 12-Aug-2004.) $)
   looinv $p |- ( ( ( ph -> ps ) -> ps ) -> ( ( ps -> ph ) -> ph ) ) $=
-    ( wi pm2.521g2 pm2.27 ja ) ABCBBACZACABGDBAEF $.
+    ( wi imim1 peirce syl6 ) ABCZBCBACGACAGBADABEF $.
 
   $( A self-implication (see ~ id ) does not imply its own negation.  The
      justification theorem ~ bijust is one of its instances.  (Contributed by
@@ -3043,10 +3040,9 @@ $)
   ${
     ibir.1 $e |- ( ph -> ( ps <-> ph ) ) $.
     $( Inference that converts a biconditional implied by one of its arguments,
-       into an implication.  (Contributed by NM, 22-Jul-2004.)  (Proof
-       shortened by TalShiYar, 31-Dec-2026.) $)
+       into an implication.  (Contributed by NM, 22-Jul-2004.) $)
     ibir $p |- ( ph -> ps ) $=
-      ( id mpbird ) ABAADCE $.
+      ( bicomd ibi ) ABABACDE $.
   $}
 
   ${
@@ -5214,10 +5210,9 @@ $)
     ancrd.1 $e |- ( ph -> ( ps -> ch ) ) $.
     $( Deduction conjoining antecedent to right of consequent in nested
        implication.  (Contributed by NM, 15-Aug-1994.)  (Proof shortened by
-       Wolf Lammen, 1-Nov-2012.)  (Proof shortened by TalShiYar,
-       31-Dec-2026.) $)
+       Wolf Lammen, 1-Nov-2012.) $)
     ancrd $p |- ( ph -> ( ps -> ( ch /\ ps ) ) ) $=
-      ( id jca2 ) ABCBDBEF $.
+      ( idd jcad ) ABCBDABEF $.
   $}
 
   ${
@@ -5716,10 +5711,9 @@ $)
   ${
     anim1d.1 $e |- ( ph -> ( ps -> ch ) ) $.
     $( Add a conjunct to right of antecedent and consequent in a deduction.
-       (Contributed by NM, 3-Apr-1994.)  (Proof shortened by TalShiYar,
-       31-Dec-2026.) $)
+       (Contributed by NM, 3-Apr-1994.) $)
     anim1d $p |- ( ph -> ( ( ps /\ th ) -> ( ch /\ th ) ) ) $=
-      ( id anim12d1 ) ABCDDEDFG $.
+      ( idd anim12d ) ABCDDEADFG $.
 
     $( Add a conjunct to left of antecedent and consequent in a deduction.
        (Contributed by NM, 14-May-1993.) $)
@@ -7052,10 +7046,9 @@ $( Restating theorems using conjunction. $)
     ( wb bibi1 biimpar ) ABDACDBCDABCEF $.
 
   $( A transitive law of equivalence.  Compare Theorem *4.22 of
-     [WhiteheadRussell] p. 117.  (Contributed by NM, 18-Aug-1993.)  (Proof
-     shortened by TalShiYar, 31-Dec-2026.) $)
+     [WhiteheadRussell] p. 117.  (Contributed by NM, 18-Aug-1993.) $)
   biantr $p |- ( ( ( ph <-> ps ) /\ ( ch <-> ps ) ) -> ( ph <-> ch ) ) $=
-    ( wb id bicom1 sylan9bb ) ABDZABCBDCHECBFG $.
+    ( wb id bibi2d biimparc ) CBDZACDABDHCBAHEFG $.
 
   $( Theorem *4.14 of [WhiteheadRussell] p. 117.  Related to ~ con34b .
      (Contributed by NM, 3-Jan-2005.)  (Proof shortened by Wolf Lammen,
@@ -8456,14 +8449,12 @@ $)
   ${
     orsild.1 $e |- ( ph -> -. ( ps \/ ch ) ) $.
     $( A lemma for not-or-not elimination, in deduction form.  (Contributed by
-       Giovanni Mascellani, 15-Sep-2017.)  (Proof shortened by TalShiYar,
-       31-Dec-2026.) $)
+       Giovanni Mascellani, 15-Sep-2017.) $)
     orsild $p |- ( ph -> -. ps ) $=
       ( wo animorrl mtand ) ABBCEDABCFG $.
 
     $( A lemma for not-or-not elimination, in deduction form.  (Contributed by
-       Giovanni Mascellani, 15-Sep-2017.)  (Proof shortened by TalShiYar,
-       31-Dec-2026.) $)
+       Giovanni Mascellani, 15-Sep-2017.) $)
     orsird $p |- ( ph -> -. ch ) $=
       ( wo animorr mtand ) ACBCEDACBFG $.
   $}
@@ -15353,10 +15344,9 @@ $)
       ( wal albii ) ADFBDFCABDEGG $.
 
     $( Inference adding three universal quantifiers to both sides of an
-       equivalence.  (Contributed by Peter Mazsa, 10-Aug-2018.)  (Proof
-       shortened by TalShiYar, 31-Dec-2026.) $)
+       equivalence.  (Contributed by Peter Mazsa, 10-Aug-2018.) $)
     3albii $p |- ( A. x A. y A. z ph <-> A. x A. y A. z ps ) $=
-      ( wal albii 2albii ) AEGBEGCDABEFHI $.
+      ( wal 2albii albii ) AEGDGBEGDGCABDEFHI $.
   $}
 
   $( Closed form of ~ sylg .  (Contributed by BJ, 2-May-2019.) $)
