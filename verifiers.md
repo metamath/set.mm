@@ -34,6 +34,12 @@ All other databases' proofs are verified by one verifier (metamath.exe).
 Other checks are also performed.
 Text markup is checked by metamath-exe, and definitions are checked by mmj2.
 
+In addition to the five verifiers above, CI runs
+[metamath-knife](https://github.com/metamath/metamath-knife), a fork of
+smetamath-rs, on both set.mm and iset.mm via [scripts/verify-knife](scripts/verify-knife).
+This checks proofs, statement parsing, axiom usage and markup, and compares
+the regenerated discouraged files with the checked-in versions.
+
 The actual script that implements these checks is
 [verifiers.yml](.github/workflows/verifiers.yml)
 which you can investigate for yourself.
