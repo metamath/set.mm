@@ -837,17 +837,18 @@ $)
   $}
 
   ${
-    ax-hbl1.1 $e |- A : ga $.
+    ax-hbl1.1 $e |- A : be $.
     ax-hbl1.2 $e |- B : al $.
     $( ` x ` is bound in ` \ x A ` .  (Contributed by Mario Carneiro,
-       8-Oct-2014.) $)
-    ax-hbl1 $a |- T. |= [ ( \ x : al . \ x : be . A B ) = \ x : be . A ] $.
+       8-Oct-2014.)  Give the same type to both occurrences of the binding
+       variable.  (Revised by BJ, 30-Dec-2026.) $)
+    ax-hbl1 $a |- T. |= [ ( \ x : al . \ x : al . A B ) = \ x : al . A ] $.
 
     hbl1.3 $e |- R : bool $.
     $( Inference form of ~ ax-hbl1 .  (Contributed by Mario Carneiro,
        8-Oct-2014.) $)
-    hbl1 $p |- R |= [ ( \ x : al . \ x : be . A B ) = \ x : be . A ] $=
-      ( kl kc ke kbr ax-hbl1 a1i ) ADBDEKZKFLQMNGJABCDEFHIOP $.
+    hbl1 $p |- R |= [ ( \ x : al . \ x : al . A B ) = \ x : al . A ] $=
+      ( kl kc ke kbr ax-hbl1 a1i ) ACACDJZJEKPLMFIABCDEGHNO $.
   $}
 
   ${
@@ -946,7 +947,7 @@ $)
   $}
 
   ${
-    $d x y $.  $d y B $.  $d y S $.
+    $d x y C $.  $d y B $.  $d y S $.
     ax-inst.1 $e |- R |= A $.
     ax-inst.2 $e |- T. |= [ ( \ x : al . B y : al ) = B ] $.
     ax-inst.3 $e |- T. |= [ ( \ x : al . S y : al ) = S ] $.
@@ -960,7 +961,7 @@ $)
   $}
 
   ${
-    $d x y R $.  $d y B $.
+    $d x y R $.  $d y B $.  $d x y C $.
     insti.1 $e |- C : al $.
     insti.2 $e |- B : bool $.
     insti.3 $e |- R |= A $.
@@ -974,7 +975,7 @@ $)
   $}
 
   ${
-    $d y A $.  $d y B $.  $d y C $.  $d x y al $.
+    $d y A $.  $d y B $.  $d x y C $.  $d x y al $.
     clf.1 $e |- A : be $.
     clf.2 $e |- C : al $.
     clf.3 $e |- [ x : al = C ] |= [ A = B ] $.
@@ -986,8 +987,8 @@ $)
       ( kl tv kc ke kbr kt wc hb wl eqtypi weqi ax-cb1 beta a1i wv ht a17i hbl1
       weq hbc hbov id ceq2 oveq12 insti ) ACDACEMZACNZOZEPQZURGOZFPQGRIBVBFABUR
       GABCEHUAZISZBEFUSGPQZHJUBZUCVARACFMADNZOFPQRKUDZABCEHUEUFABBTCVBVGFPRBUKZ
-      VDADUGZVFABBTUHUHCPVGRVIVJVHUIAABCGVGURRVCIVJAABCEVGRHVJVHUJLULKUMBBTUTEV
-      BPVEFVIABURUSVCACUGZSHABUSGURVEVCVKVEAUSGVKIUCUNUOJUPUQ $.
+      VDADUGZVFABBTUHUHCPVGRVIVJVHUIAABCGVGURRVCIVJABCEVGRHVJVHUJLULKUMBBTUTEVB
+      PVEFVIABURUSVCACUGZSHABUSGURVEVCVKVEAUSGVKIUCUNUOJUPUQ $.
   $}
 
   ${
@@ -1456,9 +1457,9 @@ $)
       wctr wov ex ax-hbl1 hbc hbov weqi beta eqcomi a1i id ceq2 eqtri oveq1 imp
       insti exlimdv2 ) AGABCUAZDEAIBCDCEDCUBZFUCUFZUDZDVCAGJZKZEAIVCVGVFAGLZMZE
       VDFUEZABHCENOVHENOVGDVIIIIVHENPVJVKUGDCEFUHAIIIBVHAHJZENQPVJAHLZVKAIIIRRB
-      NVLPVMSAAIBVGVLVCQVFVIVMAAIBCVLVEVMUIAABVGVLVIVMSUJAIBEVLVKVMSUKIIICEVHNA
-      BJZVGTOZPVEVKICVCVNKZVHVOVECVPTOVOAVNVGABLZVIULZIVPCQAIVCVNVFVQMAIBCVEUMU
-      NUOAIVNVGVCVOVFVQVOVRUPUQURUSVAUTVB $.
+      NVLPVMSAAIBVGVLVCQVFVIVMAIBCVLVEVMUIAABVGVLVIVMSUJAIBEVLVKVMSUKIIICEVHNAB
+      JZVGTOZPVEVKICVCVNKZVHVOVECVPTOVOAVNVGABLZVIULZIVPCQAIVCVNVFVQMAIBCVEUMUN
+      UOAIVNVGVCVOVFVQVOVRUPUQURUSVAUTVB $.
   $}
 
   ${
@@ -1586,10 +1587,10 @@ $)
       id ) ABMALACFNZALOZPZNALADGNZVFPZNQVEVHABLVGABVEVFABCFHUAZALUJZRZUAABLVGV
       IQVLADEVEADOZPZGSTVGVISTVFQVKBVGVIVLABVHVFABDGBFGACOVMSTHKUBZUAZVKRZUCABC
       EFGVMHADUJZKJAACVMAEOZVRAEUJZUDUEABBUKDVGVSVISQBUFZVLVTVQABBUKMMDSVSWAVTU
-      DAABDVFVSVEQVJVKVTAABDCFVSQHVTIUGAADVFVSVKVTUDZUHAABDVFVSVHQVPVKVTAABDGVS
-      QVOVTADFNVSPFSTQIUIULWBUHUMBBUKVNGVGSVMVFSTZVIWAABVEVMVJVRRVOABVMVFVEWCVJ
-      VRWCAVMVFVRVKUCVDZUNZBGVHVMPZVIWCVOGWFSTWCVNVGSTWCWEUIBWFGQABVHVMVPVRRABD
-      GVOUOUPUQABVMVFVHWCVPVRWDUNURUSUTVAABLVEVJVBABLVHVPVBVC $.
+      DAABDVFVSVEQVJVKVTAABDCFVSQHVTIUGAADVFVSVKVTUDZUHAABDVFVSVHQVPVKVTABDGVSQ
+      VOVTADFNVSPFSTQIUIULWBUHUMBBUKVNGVGSVMVFSTZVIWAABVEVMVJVRRVOABVMVFVEWCVJV
+      RWCAVMVFVRVKUCVDZUNZBGVHVMPZVIWCVOGWFSTWCVNVGSTWCWEUIBWFGQABVHVMVPVRRABDG
+      VOUOUPUQABVMVFVHWCVPVRWDUNURUSUTVAABLVEVJVBABLVHVPVBVC $.
   $}
 
   ${
@@ -1616,10 +1617,10 @@ $)
       ABLAKACEMZAKNZOZMZAKACFMZVCOZMZGVBVFABKVDABVBVCABCEHUAZAKUBZPZUAABKVDVGGV
       KACDVBACNZOZVFVLOZQRVDVGQRVCGGBEFGVMVNHIVMEQRGEFQRGIUCZABCEHUDSVNFQRGVOAB
       CFBEFGHIUEZUDSUFABBTCVDADNZVGQUGBUHZVKADUBZABVFVCABCFVPUAZVJPABBTLLCQVQVR
-      VSUIAABCVCVQVBUGVIVJVSAABCEVQHVSUJAACVCVQVJVSUIZUKAABCVCVQVFUGVTVJVSAABCF
-      VQVPVSUJWAUKULJBBTVMVNVDQVLVCQRZVGVRABVBVLVIACUBZPABVFVLVTWCPABVLVCVBWBVI
-      WCWBAVLVCWCVJUMZUNZUOABVLVCVFWBVTWCWEUOUPTGWBWDVOUQURUSVEVBQRGVOABKVBVIUT
-      SVHVFQRGVOABKVFVTUTSVA $.
+      VSUIAABCVCVQVBUGVIVJVSABCEVQHVSUJAACVCVQVJVSUIZUKAABCVCVQVFUGVTVJVSABCFVQ
+      VPVSUJWAUKULJBBTVMVNVDQVLVCQRZVGVRABVBVLVIACUBZPABVFVLVTWCPABVLVCVBWBVIWC
+      WBAVLVCWCVJUMZUNZUOABVLVCVFWBVTWCWEUOUPTGWBWDVOUQURUSVEVBQRGVOABKVBVIUTSV
+      HVFQRGVOABKVFVTUTSVA $.
   $}
 
   ${
@@ -1649,13 +1650,13 @@ $)
       leq oveq12 cla4v syl ) EUAABDKZLZUHZMAJWAAJNZLZFOPZKZLZFFEDUHZGUBZEWBWHAJ
       WFEEEWFQQQWEFORAQWAWDAQBDEDFWIGUCZUDZUEZAJUFZUIZWJSZEEDWKUGZUJEWFOPZEWQAB
       CEDFOPZOPWRWDTWNQQQEWFORWQWPSTEWSETWSEDFGUKULUMUKAQQQBEACNZWFOTRWQACUFZWP
-      AQQQVCVCBOWTRXAUNZHAQQQBWEWTFOTRWOXAWJXBAAQBWDWTWATWMWNXAAAQBDWTWLXAUOAAB
-      WDWTWNXAUNUPIUQUQQQQEWSOABNZWDVDPZWFRWQQQQDFORWLWJSQQQDFWEOXDRWLWJQDWAXCL
-      ZWEXDWLDXEVDPXDAXCWDABUFZWNURZQXEDTAQWAXCWMXFUIAQBDWLUSUTVAAQXCWDWAXDWMXF
-      XDXGUJVBVEVFVGVHVAVIVJAQVCZQUAWAAVKWMUIZVLZWCMQCMAJWEQCNZOPZKZLZXKOPZKLZW
-      HFOPZWBXPWCEWBWQXIVMWBXPVDPWCWHWCXJUCAJCWAWMVNVAVOQCXOFXQQQQXNXKORXHQMXMA
-      VPZAQJXLQQQWEXKORWOQCUFZSZUEZUIZXSSWJQQQXNXKWHOXKFVDPZFRYBXSXHQXMWGMYCXRY
-      AAQJXLWFYCXTQQQWEXKOYCFRWOXSYCQXKFXSWJURUJZVGVQVBYDVRVSVTVI $.
+      AQQQVCVCBOWTRXAUNZHAQQQBWEWTFOTRWOXAWJXBAAQBWDWTWATWMWNXAAQBDWTWLXAUOAABW
+      DWTWNXAUNUPIUQUQQQQEWSOABNZWDVDPZWFRWQQQQDFORWLWJSQQQDFWEOXDRWLWJQDWAXCLZ
+      WEXDWLDXEVDPXDAXCWDABUFZWNURZQXEDTAQWAXCWMXFUIAQBDWLUSUTVAAQXCWDWAXDWMXFX
+      DXGUJVBVEVFVGVHVAVIVJAQVCZQUAWAAVKWMUIZVLZWCMQCMAJWEQCNZOPZKZLZXKOPZKLZWH
+      FOPZWBXPWCEWBWQXIVMWBXPVDPWCWHWCXJUCAJCWAWMVNVAVOQCXOFXQQQQXNXKORXHQMXMAV
+      PZAQJXLQQQWEXKORWOQCUFZSZUEZUIZXSSWJQQQXNXKWHOXKFVDPZFRYBXSXHQXMWGMYCXRYA
+      AQJXLWFYCXTQQQWEXKOYCFRWOXSYCQXKFXSWJURUJZVGVQVBYDVRVSVTVI $.
   $}
 
   ${
@@ -1667,14 +1668,14 @@ $)
       ( vy tal kl kc kct ax-cb1 wctr ax4 wctl adantl kt hb ht ax-17 tv wv wl wc
       syldan wal ax-hbl1 hbc hbct alrimi ) ABGDEHABCIZJZKDEULCULECABCECDECKFLZM
       ZNECUMOZPFUEABEAGUAZULQUOAGUBZARSZRHUKAUFZARBCUNUCZUDARBEUPUOUQTAURRBUKUP
-      HQUSUTUQAURRSBHUPUSUQTAARBCUPUNUQUGUHUIUJ $.
+      HQUSUTUQAURRSBHUPUSUQTARBCUPUNUQUGUHUIUJ $.
 
     $( Deduction from Theorem 19.22 of [Margaris] p. 90.  (Contributed by Mario
        Carneiro, 9-Oct-2014.) $)
     eximdv $p |- ( R , ( ? \ x : al . A ) ) |= ( ? \ x : al . B ) $=
       ( vy tex kl kc kct ax-cb2 19.8a syl hb tv ax-cb1 wctl ax-17 ht wv ax-hbl1
       kt wex wl hbc exlimd ) ABGCEHABDIZJZECKZDUIFABDDUJFLZMNAOBEAGPZECDUJFQRAG
-      UAZSAAOTZOBUHULHUCAUDZAOBDUKUEUMAUNOTBHULUOUMSAAOBDULUKUMUBUFUG $.
+      UAZSAAOTZOBUHULHUCAUDZAOBDUKUEUMAUNOTBHULUOUMSAOBDULUKUMUBUFUG $.
   $}
 
   ${
@@ -1688,10 +1689,10 @@ $)
       wc ke ax-cb1 notval a1i imp tv wal wl wv ax-hbl1 exlimd ex wex mpbir wtru
       19.8a adantl con3d trul alrimi dedi ) FABGCHZIZHZGJABCIZHZHZVIKLMZVJVGVGV
       IKABECVGKVGCKDNVECKLMZVGABVEOOGCPDUCZUAZVEVLUDMVGVEVGVNUEZCDUFUGUBUHAAOQZ
-      OBVFAEUIZFRAUJZAOBVEVMUKAEULZAVPOQZBFVQVRVSSAAOBVEVQVMVSUMTAOBKVQNVSSUNUO
-      VJVKUDMVGVOVIVPOJVHAUPZAOBCDUKZUCZUFUGUQABEVEVJVJVERCVICRVIABCDUSURUTVAVB
-      AOOBVIVQGRPWCVSAOOQBGVQPVSSAVPOBVHVQJRWAWBVSAVTBJVQWAVSSAAOBCVQDVSUMTTVCV
-      D $.
+      OBVFAEUIZFRAUJZAOBVEVMUKAEULZAVPOQZBFVQVRVSSAOBVEVQVMVSUMTAOBKVQNVSSUNUOV
+      JVKUDMVGVOVIVPOJVHAUPZAOBCDUKZUCZUFUGUQABEVEVJVJVERCVICRVIABCDUSURUTVAVBA
+      OOBVIVQGRPWCVSAOOQBGVQPVSSAVPOBVHVQJRWAWBVSAVTBJVQWAVSSAOBCVQDVSUMTTVCVD
+      $.
 
     $( Forward direction of ~ exnal .  (Contributed by Mario Carneiro,
        10-Oct-2014.) $)
@@ -1787,29 +1788,31 @@ $)
   $}
 
   ${
-    $d x y A $.  $d x al $.
+    $d x y z A $.  $d x al $.
     exmid.1 $e |- A : bool $.
     $( Diaconescu's theorem, which derives the law of the excluded middle from
        the axiom of choice.  (Contributed by Mario Carneiro, 10-Oct-2014.) $)
     exmid $p |- T. |= [ A \/ ( ~ A ) ] $=
-      ( vx vy tat hb tor kbr kc kt tne wor wc wnot wtru ke weqi id tfal wfal tv
-      kl ht wat wv wov wl orc oveq1 cl mpbir ac syl ax-17 ax-hbl1 hbc hbov mpbi
-      clf ceq2 tim simpr notval eqtru eqcomi a1i eqtri kct wct simpl simpld olc
-      ex leq adantl simprd ax-cb1 mpd ecase ) EFCFCUAZAGHZUBZIZAJAKAIZGHZFFUCZF
-      EWBFUDZFFCWAFFFVTAGLFCUEZBUFZUGZMZBFFFAWDGLBFFKANBMZUFZWBWCIZWCAGHZJJWBJI
-      ZWNJAGHZWPJJAOBUHZFFCWAWQJWIOFFFVTAJGVTJPHZLWHBWSFVTJWHOQRUIUJUKFJWBWJOUL
-      UMFFCDWAWOWCWIWKFFFVTAWCGVTWCPHZLWHBWTFVTWCWHWKQRUIFFFFCWCFDUAZAGJLWKFDUE
-      ZBFFWFUCCGXALXBUNZFWFFCWBXAEJWGWJXBFWFFUCCEXAWGXBUNZFFFCWAXAWIXBUOUPZFFCA
-      XABXBUNZUQXEUSURWCJWEKEFCKVTIZAGHZUBZIZIZAWCWEFFKXJNWFFEXIWGFFCXHFFFXGAGL
-      FFKVTNWHMZBUFZUGZMZMZBWMXKAGHZWCWKXIXJIZXQJJXISIZXRWQXSJWRFFCXHWQSXMTFFFX
-      GAJGVTSPHZLXLBFXGKSIZJXTXLFFVTSKXTNWHXTFVTSWHTQZRUTYAJPHXTYBFJYAJOYAJSSVA
-      HYAJJSSJSOTVBVMSTVCUKVDVEVFVGUIUJUKFSXIXNTULUMFFCDXHXQXJXMXOFFFXGAXKGVTXJ
-      PHZLXLBFFVTXJKYCNWHYCFVTXJWHXOQRUTUIFFFFCXKXAAGJLXPXBBXCFFFCXJXAKJNXOXBFW
-      FCKXANXBUNFWFFCXIXAEJWGXNXBXDFFFCXHXAXMXBUOUPZUPXFUQYDUSURVFWCXKVHZWDWEAS
-      VAHZWDYEYEASYEAVHZXJSTWCXJYGYGWCXKYEAWCXKWKXPVIZBVJZVKAYEWCXJPHWFFWBXIEAW
-      GWJFFCWAXHAWIFWAJXHAWIFJWAAOWAAVTAWHBVLVDVEXHAXGAXLBVLVDVGVNUTYHVOURXKXJS
-      VAHZYGYGWCXKYIVPXKYJPHYGYEYGYIVQXJXOVCVFURVRVMWDYFPHYEYHABVCVFUKAWDBWLVLU
-      MAWCWEAWDBWLUHZWKVOVSOVOAJWEYKOVOVS $.
+      ( vx vy hb tor kbr kc kt tne wor wov wc wnot wtru ke weqi oveq1 ceq2 tfal
+      vz tat tv kl ht wat wv wl orc id cl mpbir syl ax-17 weq oveq12 insti mpbi
+      ac wfal tim simpr ex notval eqtru eqcomi a1i eqtri kct wct simpld olc leq
+      simpl adantl simprd ax-cb1 mpd ecase ) UBECECUCZAFGZUDZHZAIAJAHZFGZEEUEZE
+      UBWBEUFZEECWAEEEVTAFKECUGZBLZUHZMZBEEEAWDFKBEEJANBMZLZWBWCHZWCAFGZIIWBIHZ
+      WNIAFGZWPIIAOBUIZEECWAWQIWIOEEEVTAIFVTIPGZKWHBWSEVTIWHOQUJRUKULEIWBWJOUSU
+      MEDUAWBEDUCZHZWTAFGZPGWNWOPGZWCIWKEWNWOEEWBWCWJWKMEEEWCAFKWKBLQZEECWAXBWT
+      WIEDUGZEEEVTAWTFVTWTPGZKWHBXFEVTWTWHXEQUJZRUKEEDXCEUAUCZXDEUAUGZUNEEEXAXB
+      WNPWTWCPGZWOEUOZEEWBWTWJXEMEEEWTAFKXEBLEEWTWCWBXJWJXEXJEWTWCXEWKQUJZSEEEW
+      TAWCFXJKXEBXLRUPUQURWCIWEJUBECJVTHZAFGZUDZHZHZAWCWEEEJXPNWFEUBXOWGEECXNEE
+      EXMAFKEEJVTNWHMZBLZUHZMZMZBWMXQAFGZWCWKXOXPHZYCIIXOTHZYDWQYEIWREECXNWQTXS
+      UTEEEXMAIFVTTPGZKXRBEXMJTHZIYFXREEVTTJYFNWHYFEVTTWHUTQZUJSYGIPGYFYHEIYGIO
+      YGITTVAGYGIITTITOUTVBVCTUTVDULVEVFVGVHRUKULETXOXTUTUSUMEDUAXOWTHZJWTHZAFG
+      ZPGYDYCPGZXPIYAEYDYCEEXOXPXTYAMEEEXQAFKYBBLQZEECXNYKWTXSXEEEEXMAYJFXFKXRB
+      EEVTWTJXFNWHXGSRUKEEDYLXHYMXIUNEEEYIYKYDPWTXPPGZYCXKEEXOWTXTXEMEEEYJAFKEE
+      JWTNXEMZBLEEWTXPXOYNXTXEYNEWTXPXEYAQUJZSEEEYJAXQFYNKYOBEEWTXPJYNNXEYPSRUP
+      UQURVGWCXQVIZWDWEATVAGZWDYQYQATYQAVIZXPTUTWCXPYSYSWCXQYQAWCXQWKYBVJZBVNZV
+      KAYQWCXPPGWFEWBXOUBAWGWJEECWAXNAWIEWAIXNAWIEIWAAOWAAVTAWHBVLVEVFXNAXMAXRB
+      VLVEVHVMSYTVOURXQXPTVAGZYSYSWCXQUUAVPXQUUBPGYSYQYSUUAVQXPYAVDVGURVRVCWDYR
+      PGYQYTABVDVGULAWDBWLVLUMAWCWEAWDBWLUIZWKVOVSOVOAIWEUUCOVOVS $.
 
     $( Rule of double negation.  (Contributed by Mario Carneiro,
        10-Oct-2014.) $)
@@ -1898,8 +1901,8 @@ $)
       wc ax-cb1 adantr mpd tv wv ax-17 hbct alrimi ex wtru ) HIABCDJKZLZMZIABCL
       ZMZIABDLMZJKZURHVBURUTVAABGDURUTUAZVCCDFUTURCABCENZAOPZOIUQAUBZAOBUPOOOCD
       JUCEFUDZQZUEZRURUTUPABUPVGNCUTVDUFZUGUHABURAGUIZUTHVIAGUJZVJAVEOBUQVKIHVF
-      VHVLAVEOPBIVKVFVLUKZAAOBUPVKVGVLSTAVEOBUSVKIHVFAOBCEQVLVMAAOBCVKEVLSTULUM
-      UNUORUN $.
+      VHVLAVEOPBIVKVFVLUKZAOBUPVKVGVLSTAVEOBUSVKIHVFAOBCEQVLVMAOBCVKEVLSTULUMUN
+      UORUN $.
   $}
 
   ${
@@ -1911,7 +1914,7 @@ $)
       ( ! \ x : al . ( ~ ( ! \ x : al . R ) ) ) ] $=
       ( vy tne tal kl kc hb wnot ht wal wl wc tv kt wv ax-17 hbc ax-hbl1 isfree
       ) ABEFGABCHZIZIJJFUDKAJLZJGUCAMZAJBCDNZOZOAJJBUDAEPZFQKUHAERZAJJLBFUIKUJS
-      AUEJBUCUIGQUFUGUJAUEJLBGUIUFUJSAAJBCUIDUJUATTUB $.
+      AUEJBUCUIGQUFUGUJAUEJLBGUIUFUJSAJBCUIDUJUATTUB $.
   $}
 
   ${
@@ -1925,8 +1928,8 @@ $)
       ( vz kt tal kl kc hb ht wal wl wc ax4 ax-17 ax-hbl1 hbc alrimi syl tv hbl
       wv wtru adantl ex ) GHABHACDIZJZIZJZHACHABDIJZIJZUKGUMACFULUKABFDUKUKUIDA
       BUIAKLZKHUHAMZAKCDENZOZPACDEPUAAUNKBUJAFUBZHGUOAKBUIUQNZAFUDZAUNKLZBHURUO
-      UTQAAKBUIURUQUTRSTAUNKCUJURHGUOUSUTAVACHURUOUTQZAAKCBUIURGUQUTAUNKCUHURHG
-      UOUPUTVBAAKCDUREUTRSUCSTUEUFUG $.
+      UTQAKBUIURUQUTRSTAUNKCUJURHGUOUSUTAVACHURUOUTQZAAKCBUIURGUQUTAUNKCUHURHGU
+      OUPUTVBAKCDUREUTRSUCSTUEUFUG $.
   $}
 
   ${
@@ -1952,18 +1955,18 @@ $)
   $}
 
   ${
-    $d y A $.  $d x y al $.
+    $d x y A $.  $d x y al $.
     ax9.1 $e |- A : al $.
-    $( Axiom of Equality.  Axiom scheme C8' in [Megill] p. 448 (p. 16 of the
-       preprint).  Also appears as Axiom C7 of [Monk2] p. 105.  (Contributed by
+    $( Axiom of Existence.  Axiom scheme C6 in [Megill] p. 444 (p. 11 of the
+       preprint).  Also appears as Axiom C6 of [Monk2] p. 105.  (Contributed by
        Mario Carneiro, 10-Oct-2014.) $)
     ax9 $p |- T. |= ( ~ ( ! \ x : al . ( ~ [ x : al = A ] ) ) ) $=
       ( vy tne tex tv kl kc tal kt wv hb ht wl ax-17 wtru wc wnot ke weqi 19.8a
       kbr wex ax-hbl1 hbc eqid eqtru eqcomi ax-inst notnot1 syl wal alnex mpbir
       id ceq2 ) FFGABABHZCUAUDZIZJZJZJZFKABFUTJZIZJZJLLVBVDABEVBVBCUTLABUTAUSCA
-      BMDUBZUCAANOZNBVAAEHZGLAUEZANBUTVHPZAEMZAVINOBGVJVKVMQAANBUTVJVHVMUFUGANB
-      LVJRVMQNVBUTVHVINGVAVKVLSZUHNLUTUTRUTUTUTVHUQUIUJUKVBVNULUMNNVGVCFLTVINKV
-      FAUNANBVENNFUTTVHSPSABUTVHUOURUP $.
+      BMDUBZUCAANOZNBVAAEHZGLAUEZANBUTVHPZAEMZAVINOBGVJVKVMQANBUTVJVHVMUFUGANBL
+      VJRVMQNVBUTVHVINGVAVKVLSZUHNLUTUTRUTUTUTVHUQUIUJUKVBVNULUMNNVGVCFLTVINKVF
+      AUNANBVENNFUTTVHSPSABUTVHUOURUP $.
   $}
 
   ${
@@ -2053,7 +2056,7 @@ $)
   $}
 
   ${
-    $d x y A $.  $d x y B $.  $d x y al $.
+    $d x y al $.  $d x y A $.  $d x y B $.
     axext.1 $e |- A : ( al -> bool ) $.
     axext.2 $e |- B : ( al -> bool ) $.
     $( Axiom of Extensionality.  An axiom of Zermelo-Fraenkel set theory.  It
@@ -2063,40 +2066,128 @@ $)
     axext $p |- T. |=
       [ ( ! \ x : al . [ ( A x : al ) = ( B x : al ) ] ) ==> [ A = B ] ] $=
       ( vy kt tal tv kc ke kbr kl hb ht wv wc wl eta weqi ax4 wal ax-17 ax-hbl1
-      hbc leqf ax-cb1 a1i 3eqtr3i wtru adantl ex ) HIABCABJZKZDUNKZLMZNZKZCDLMZ
-      USHUTAOPZABUONZABUPNZUSCDAOBUOAOCUNEABQZRZSAOBGUOUPUSVEABUQOUOUPVEAODUNFV
-      DRUAZUBAVAOBURAGJZIHAUCZAOBUQVFSAGQZAVAOPBIVGVHVIUDAAOBUQVGVFVIUEUFUGZVBC
-      LMUSVBVCLMUSVJUHZAOBCETUIVCDLMUSVKAOBDFTUIUJUKULUM $.
+      hbc leqf a1i 3eqtr3i wtru adantl ex ) HIABCABJZKZDUMKZLMZNZKZCDLMZURHUSAO
+      PZABUNNZABUONZURCDAOBUNAOCUMEABQZRZSAOBGUNUOURVDABUPOUNUOVDAODUMFVCRUAZUB
+      AUTOBUQAGJZIHAUCZAOBUPVESZAGQZAUTOPBIVFVGVIUDAOBUPVFVEVIUEUFUGVACLMURUTOI
+      UQVGVHRZAOBCETUHVBDLMURVJAOBDFTUHUIUJUKUL $.
   $}
 
   ${
-    $d f A $.  $d f y B $.  $d f y al $.  $d f x y be $.  $d f y z be $.
+    $d p f x al $.  $d p f A $.  $d f x B $.
+    axsepw.1 $e |- A : bool $.
+    axsepw.2 $e |- B : bool $.
+    axsepw.3 $e |- [ p : al = x : al ] |= [ B = A ] $.
+    $( Weak form of ~ axsep not requiring ~ ax-eta , sufficient to prove
+       ~ axnul .  (Contributed by BJ, 30-Dec-2026.) $)
+    axsepw $p |- T. |= ( ? \ f : ( al -> bool ) .
+                    ( ! \ x : al . [ ( f : ( al -> bool ) x : al ) = A ] ) ) $=
+      ( kt tal ke kbr kl kc hb tv wv wc weqi tex ht wtru eqid axgen wal wl ceq1
+      weq id cl a1i eqtri oveq1 leq ceq2 cla4ev syl ) JKABEELMZNZOZUAAPUBZCKABV
+      BCQZABQZOZELMZNZOZNOABUSPEJUCGUDUEVBCVHADFNZVAVBPKVGAUFZAPBVFPVEEAPVCVDVB
+      CRZABRZSZGTZUGZSAPDFHUGZVBPVGUTKVCVILMZVJVOAPBVFUSVQVNPPPVEEELVQPUIVMGPVE
+      VIVDOZEVQVMAPVDVCVQVIVKVLVQVBVCVIVKVPTZUJUHVRELMVQVSAPDFEVDHVLIUKULUMUNUO
+      UPUQUR $.
+    $( $j usage 'axsepw' avoids 'ax-eta'; $)
+  $}
+
+  ${
+    $d p f x al $.
+    $( Typed form of the axiom of the empty set: every type has an empty
+       subset, namely, ` \ x : al . F. ` .  (Contributed by BJ,
+       30-Dec-2026.) $)
+    axnul $p |- T. |= ( ? \ f : ( al -> bool ) .
+                      ( ! \ x : al . ( ~ ( f : ( al -> bool ) x : al ) ) ) ) $=
+      ( vp tex hb ht tal tv kc tfal ke kbr kl tne kt wfal wv wc wl weqi wex wal
+      eqid axsepw wnot notval2 leq ceq2 mpbir ) EAFGZCHABUKCIZABIZJZKLMZNZJZNZJ
+      EUKCHABOUNJZNZJZNZJPABCDKKQQFKADIZUMLMAVCUMADRABRZUAQUDUEUKFGFVBUREPUKUBU
+      KFCVAUKFHUTAUCZAFBUSFFOUNUFAFULUMUKCRVDSZSZTZSZTUKFCVAUQPVIUKFUTUPHPVEVHA
+      FBUSUOPVGUNVFUGUHUIUHUIUJ $.
+    $( $j usage 'axnul' avoids 'ax-eta'; $)
+  $}
+
+  ${
+    $d f g x al $.  $d f g A $.
+    axsep.1 $e |- A : bool $.
+    $( Axiom of Separation.  Extracted from Mario Carneiro's proof of ~ axrep .
+       (Contributed by BJ, 30-Dec-2026.) $)
+    axsep $p |- T. |= ( ? \ f : ( al -> bool ) .
+                    ( ! \ x : al . [ ( f : ( al -> bool ) x : al ) = A ] ) ) $=
+      ( vg kt hb ht tal tv kc ke kbr kl wv wc weqi wl weq tex wtru axgen wal id
+      eqid ceq1 beta a1i eqtri oveq1 ax-17 ax-hbl1 hbov leqf ceq2 cl mpbir ax4e
+      syl ) GAHIZCJABVACKZABKZLZDMNZOZLZOZABDOZLZUAVHLJABDDMNZOZLZVJGABVKHDGUBE
+      UFUCVAHCVGVMVIVAHJVFAUDZAHBVEHVDDAHVBVCVACPZABPZQZERZSZQZAHBDESZVAHVFVLJV
+      BVIMNZVNVSAHBFVEVKWBVRHHHVDDDMWBHTZVQEHVDVIVCLZDWBVQAHVCVBWBVIVOVPWBVAVBV
+      IVOWARZUEUGWDDMNWBWEAHBDEUHUIUJUKAVAVAHBVBAFKZVIMGVATVOAFPZWAAHHHIIBMWFWC
+      WGULAVABVBWFVOWGULAHBDWFEWGUMUNUOUPUQURVAVIVHVAHCVGVTSWAUSUT $.
+  $}
+
+  ${
+    $d f A $.  $d f B $.  $d f al $.  $d f x $.  $d f z be $.
     axrep.1 $e |- A : bool $.
     axrep.2 $e |- B : ( al -> bool ) $.
-    $( Axiom of Replacement.  An axiom scheme of Zermelo-Fraenkel set theory.
-       Axiom 5 of [TakeutiZaring] p. 19.  (Contributed by Mario Carneiro,
-       10-Oct-2014.) $)
-    axrep $p |- T. |= [ ( ! \ x : al . ( ? \ y : be . ( ! \ z : be .
-      [ ( ! \ y : be . A ) ==> [ z : be = y : be ] ] ) ) ) ==>
-      ( ? \ y : ( be -> bool ) .
-        ( ! \ z : be . [ ( y : ( be -> bool ) z : be ) =
-          ( ? \ x : al . [ ( B x : al ) /\ ( ! \ y : be . A ) ] ) ] ) ) ] $=
-      ( kt tal tex kl kc ke kbr hb ht wl wc vf hga tim tan wal wex wim weqi wov
-      tv wv wtru wan eqid alrimiv a1i ax-cb1 weq id ceq1 beta eqtri oveq1 ax-17
-      ax-hbl1 hbov leqf ceq2 hbl1 hbc hbl clf mpbir ax4e syl adantl ex ) JKACLB
-      DKBEKBDFMZNZBEUJZBDUJZOPZUCPZMZNZMZNZMZNZLBQRZDKBEWJDUJZVTNZLACGACUJZNZVS
-      UDPZMZNZOPZMZNZMZNZWIJXBWIXABEWQMZNZXBKBEWQWQOPZMZNZXDWIXGWIAQRZQKWHAUEAQ
-      CWGWJQLWFBUFZBQDWEWJQKWDBUEZBQEWCQQQVSWBUCUGWJQKVRXJBQDFHSZTZBVTWABEUKZBD
-      UKUHUISTSTSTBEXEJQWQJULXHQLWPAUFZAQCWOQQQWNVSUDUMAQGWMIACUKTZXLUIZSZTZUNU
-      OUPZXDXGOPWIXGWIXSUQWJQDUAWTXGXCWJQKWSXJBQEWRQWLWQBQWKVTWJDUKZXMTZXRUHZSZ
-      TZBQEWQXRSZWJQWSXFKWKXCOPZXJYCBQEUAWRXEYFYBQQQWLWQWQOYFQURZYAXRQWLXCVTNZW
-      QYFYABQVTWKYFXCXTXMYFWJWKXCXTYEUHZUSUTYHWQOPYFYIBQEWQXRVAUPVBVCBWJWJQEWKB
-      UAUJZXCOJWJURXTBUAUKZYEBQQQRRZEOYJYGYKVDBWJEWKYJXTYKVDBBQEWQYJXRYKVEVFVGV
-      HWJWJQDXFWJUAUJZKJXJBQEXEQWQWQXRXRUHZSWJUAUKZWJWJQRZDKYMXJYOVDZWJBQDEXEYM
-      JYNYOWJQQQDWQYMWQOJYGXRYOXRWJUBUBQRRDOYMUBURYOVDWJXHQDWPYMLJXNXQYOWJYPDLY
-      MXIYOVDWJAQDCWOYMJXPYOWJQQQDWNYMVSUDJUMXOYOXLWJYLDUDYMUMYOVDWJQDWNYMXOYOV
-      DWJWJQDVRYMKJXJXKYOYQWJBQDFYMJHYOULVIVJVFVKVJZYRVFVKVJWJBQDEWQYMJXRYOYRVK
-      VLUPVMWJXCXAWJQDWTYDSYEVNVOULVPVQ $.
+    $( A bounded form of the axiom of replacement: the image of ` B ` under
+       ` A ` is a set.  It is necessarily "bounded" in the sense that the set
+       whose existence is asserted has to be cut out from a given type (here,
+       ` f ` cuts out elements of type ` be ` ).  There is therefore no need
+       for the proposition ` A ` to yield a functional relation (see ~ axrep0
+       for that condition).  The axiom of replacement is an axiom scheme of
+       Zermelo-Fraenkel set theory, Axiom 5 of [TakeutiZaring] p. 19.
+       (Contributed by Mario Carneiro, 10-Oct-2014.)  Adapt to the fix of
+       ~ ax-hbl1 and remove antecedent.  (Revised by BJ, 30-Dec-2026.) $)
+    axrep $p |- T. |= ( ? \ f : ( be -> bool ) . ( ! \ z : be .
+                         [ ( f : ( be -> bool ) z : be ) =
+                                ( ? \ x : al . [ ( B x : al ) /\ A ] ) ] ) ) $=
+      ( tex tv kc tan kbr kl hb ht wex wan wc wv wov wl axsep ) BDEJACGACKZLZFM
+      NZOZLAPQPJUHARAPCUGPPPUFFMSAPGUEIACUATHUBUCTUD $.
+
+    $( Form of ~ axrep with the usual antecedent (asserting when ` y ` is
+       disjoint from ` x , z , A ` that the proposition ` A ` yields a
+       functional relation), as in standard formulations of the axiom of
+       replacement.  That antecedent is unnecessary, see comment of ~ axrep .
+       (Contributed by Mario Carneiro, 10-Oct-2014.)  Prove from ~ axrep and
+       adapt comment.  (Revised by BJ, 30-Dec-2026.) $)
+    axrep0 $p |- T. |= [ ( ! \ x : al . ( ? \ y : be . ( ! \ z : be .
+      [ A ==> [ z : be = y : be ] ] ) ) ) ==>
+      ( ? \ f : ( be -> bool ) .
+        ( ! \ z : be . [ ( f : ( be -> bool ) z : be ) =
+          ( ? \ x : al . [ ( B x : al ) /\ A ] ) ] ) ) ] $=
+      ( kt tal tex tv kbr kl kc hb wl wc ke tim ht tan axrep wal wex wim wv wov
+      weqi adantr ex ) KLACMBDLBEGBENZBDNZUAOZUBOZPZQZPZQZPZQZMBRUCZFLBEVDFNUNQ
+      MACHACNQGUDOPQUAOPQPQZKVCVEABCEFGHIJUEARUCRLVBAUFARCVAVDRMUTBUGBRDUSVDRLU
+      RBUFBREUQRRRGUPUBUHIBUNUOBEUIBDUIUKUJSTSTSTULUM $.
+  $}
+
+  ${
+    $d p f x z be $.  $d p f A $.  $d p f z B $.  $d p f z al $.  $d f z C $.
+    axrepw.1 $e |- A : bool $.
+    axrepw.2 $e |- B : ( al -> bool ) $.
+    axrepw.3 $e |- C : bool $.
+    axrepw.4 $e |- [ p : be = z : be ] |= [ C = A ] $.
+    $( Weak form of ~ axrep not requiring ~ ax-eta , sufficient to prove
+       ~ axrep2 .  (Contributed by BJ, 30-Dec-2026.) $)
+    axrepw $p |- T. |= ( ? \ f : ( be -> bool ) .
+      ( ! \ z : be . [ ( f : ( be -> bool ) z : be ) =
+        ( ? \ x : al . [ ( B x : al ) /\ A ] ) ] ) ) $=
+      ( tex tv kc tan kbr hb wan kl ht wex wv wc wov wl oveq2 leq ceq2 axsepw
+      ke ) BDEFNACHACOZPZGQRZUAZPNACUNIQRZUAZPASUBZSNUPAUCZASCUOSSSUNGQTASHUMKA
+      CUDUEZJUFUGUEUSSNURUTASCUQSSSUNIQTVALUFZUGZUEUSSURUPNBFOBDOULRZUTVCASCUQU
+      OVDVBSSSUNIQVDGTVALMUHUIUJUK $.
+    $( $j usage 'axrepw' avoids 'ax-eta'; $)
+  $}
+
+  ${
+    $d p f x z be $.  $d p f z A $.  $d p f z B $.  $d p f z al $.
+    axrep2.1 $e |- A : ( al -> ( be -> bool ) ) $.
+    axrep2.2 $e |- B : ( al -> bool ) $.
+    $( Form of ~ axrep where ` A ` is given as a binary relation, not requiring
+       ~ ax-eta .  (Contributed by BJ, 30-Dec-2026.) $)
+    axrep2 $p |- T. |= ( ? \ f : ( be -> bool ) .
+      ( ! \ z : be . [ ( f : ( be -> bool ) z : be ) =
+        ( ? \ x : al . [ ( B x : al ) /\ ( ( A x : al ) z : be ) ] ) ] ) ) $=
+      ( vp tv kc hb ht wv wc ke kbr weqi id ceq2 axrepw ) ABCDEJFACKZLZBDKZLGUD
+      BJKZLBMUDUEABMNFUCHACOPZBDOZPIBMUDUFUGBJOZPBMUFUEUDUFUEQRZUGUIUJBUFUEUIUH
+      STUAUB $.
+    $( $j usage 'axrep2' avoids 'ax-eta'; $)
   $}
 
   ${
@@ -2110,17 +2201,36 @@ $)
             [ ( z : ( al -> bool ) x : al ) ==> ( A x : al ) ] ) ==>
           ( y : ( ( al -> bool ) -> bool ) z : ( al -> bool ) ) ] ) ) $=
       ( vp kt tal hb tv kc tim kbr kl wtru wim wv wc wl ht tex wal wov simpl ex
-      alrimiv ke weqi id ceq1 eqid cl a1i eqtri oveq2 leq ceq2 cla4ev syl ) HIA
-      JUAZDIABVADKZABKZLZEVCLZMNZOZLZHMNZOZLZUBVAJUAZCIVADVHVLCKZVBLZMNZOZLZOLV
-      ADVIHHVHHHVHPVAJIVGAUCAJBVFJJJVDVEMQAJVBVCVADRZABRZSAJEVCFVSSUDTSZUEUFUGV
-      LCVQVAGHOZVKVLJIVPVAUCZVAJDVOJJJVHVNMQVTVAJVMVBVLCRZVRSZUDZTZSVAJGHPTZVLJ
-      VPVJIVMWAUHNZWBWFVAJDVOVIWHWEJJJVHVNMWHHQVTWDJVNWAVBLZHWHWDVAJVBVMWHWAWCV
-      RWHVLVMWAWCWGUIZUJUKWIHUHNWHWJVAJGHHVBPVRJHVAGKZVBUHNVAWKVBVAGRVRUIPULUMU
-      NUOUPUQURUSUT $.
+      axgen ke weqi id ceq1 a17i eqtri oveq2 leq ceq2 cla4ev syl ) HIAJUAZDIABU
+      SDKZABKZLZEVALZMNZOZLZHMNZOZLZUBUSJUAZCIUSDVFVJCKZUTLZMNZOZLZOLUSDVGHVFHH
+      VFPUSJIVEAUCAJBVDJJJVBVCMQAJUTVAUSDRZABRZSAJEVAFVQSUDTSZUEUFUGVJCVOUSGHOZ
+      VIVJJIVNUSUCZUSJDVMJJJVFVLMQVRUSJVKUTVJCRZVPSZUDZTZSUSJGHPTZVJJVNVHIVKVSU
+      HNZVTWDUSJDVMVGWFWCJJJVFVLMWFHQVRWBJVLVSUTLHWFWBUSJUTVKWFVSWAVPWFVJVKVSWA
+      WEUIZUJUKUSJGHUTWFPVPWGULUMUNUOUPUQUR $.
+    $( $j usage 'axpow' avoids 'ax-eta'; $)
   $}
 
   ${
-    $d x y $.  $d p y z $.  $d y A $.  $d y z al $.  $d p y z al $.
+    $d p x y z al $.  $d p y z A $.
+    axpow2.1 $e |- A : bool $.
+    $( Strengthening of ~ axpow asserting existence of the powerset of the set
+       defined by ` A ` .  Substitute ` ( B x : al ) ` for ` A ` , where
+       ` B : ( al -> bool ) ` , to obtain a "function form" closer to set
+       theories.  (Contributed by BJ, 31-Dec-2026.) $)
+    axpow2 $p |- T. |=
+              ( ? \ y : ( ( al -> bool ) -> bool ) . ( ! \ z : ( al -> bool ) .
+              [ ( y : ( ( al -> bool ) -> bool ) z : ( al -> bool ) ) =
+              ( ! \ x : al . [ ( z : ( al -> bool ) x : al ) ==> A ] ) ] ) ) $=
+      ( vp hb ht tal tv kc tim kbr kl wim wv wc wov wl wal ke weqi id oveq1 leq
+      ceq1 ceq2 axsepw ) AHIZDCGJABUJDKZABKZLZEMNZOZLJABUJGKZULLZEMNZOZLUJHJUOA
+      UAZAHBUNHHHUMEMPAHUKULUJDQZABQZRFSTRUJHJUSUTAHBURHHHUQEMPAHUPULUJGQZVBRZF
+      SZTZRUJHUSUOJUPUKUBNZUTVFAHBURUNVGVEHHHUQEUMMVGPVDFAHULUPVGUKVCVBVGUJUPUK
+      VCVAUCUDUGUEUFUHUI $.
+    $( $j usage 'axpow2' avoids 'ax-eta'; $)
+  $}
+
+  ${
+    $d x y $.  $d y A $.  $d p y z al $.
     axun.1 $e |- A : ( ( al -> bool ) -> bool ) $.
     $( Axiom of Union.  An axiom of Zermelo-Fraenkel set theory.  (Contributed
        by Mario Carneiro, 10-Oct-2014.) $)
@@ -2128,13 +2238,32 @@ $)
       ( ? \ y : ( al -> bool ) . ( ! \ z : al . [ ( ? \ x : ( al -> bool ) .
         [ ( x : ( al -> bool ) z : al ) /\ ( A x : ( al -> bool ) ) ] ) ==>
           ( y : ( al -> bool ) z : al ) ] ) ) $=
-      ( vp kt tal tex hb tv kc kbr kl tim wtru wv wc wl tan kct wex wan wov wct
-      ht trud ex alrimiv wal wim ke weqi id ceq1 a17i eqtri leq ceq2 cla4ev syl
-      oveq2 ) HIADJAKUGZBVDBLZADLZMZEVEMZUANZOZMZHPNZOZMZJVDCIADVKVDCLZVFMZPNZO
-      ZMZOMADVLHHVKHHVKUBHVKQVDKUGKJVJVDUCVDKBVIKKKVGVHUAUDAKVEVFVDBRZADRZSVDKE
-      VEFVTSUETSZUFUHUIUJVDCVSAGHOZVNVDKIVRAUKZAKDVQKKKVKVPPULWBAKVOVFVDCRZWASZ
-      UEZTZSAKGHQTZVDKVRVMIVOWCUMNZWDWHAKDVQVLWJWGKKKVKVPPWJHULWBWFKVPWCVFMHWJW
-      FAKVFVOWJWCWEWAWJVDVOWCWEWIUNZUOUPAKGHVFWJQWAWKUQURVCUSUTVAVB $.
+      ( vp kt tal tex hb tv kc kbr kl tim wtru wv wc wl ht tan wex wan simpl ex
+      wov axgen wal wim ke weqi id ceq1 a17i eqtri oveq2 leq ceq2 cla4ev syl )
+      HIADJAKUAZBVBBLZADLZMZEVCMZUBNZOZMZHPNZOZMZJVBCIADVIVBCLZVDMZPNZOZMZOMADV
+      JHVIHHVIQVBKUAKJVHVBUCVBKBVGKKKVEVFUBUDAKVCVDVBBRZADRZSVBKEVCFVRSUGTSZUEU
+      FUHVBCVQAGHOZVLVBKIVPAUIZAKDVOKKKVIVNPUJVTAKVMVDVBCRZVSSZUGZTZSAKGHQTZVBK
+      VPVKIVMWAUKNZWBWFAKDVOVJWHWEKKKVIVNPWHHUJVTWDKVNWAVDMHWHWDAKVDVMWHWAWCVSW
+      HVBVMWAWCWGULZUMUNAKGHVDWHQVSWIUOUPUQURUSUTVA $.
+    $( $j usage 'axun' avoids 'ax-eta'; $)
+  $}
+
+  ${
+    $d p x y z al $.  $d p y z A $.
+    axun2.1 $e |- A : bool $.
+    $( Strengthening of ~ axun asserting existence of the union of the set of
+       sets defined by ` A ` .  Substitute ` ( B x : ( al -> bool ) ) ` for
+       ` A ` , where ` B : ( ( al -> bool ) -> bool ) ` , to obtain a "function
+       form" closer to set theories.  (Contributed by BJ, 31-Dec-2026.) $)
+    axun2 $p |- T. |= ( ? \ y : ( al -> bool ) . ( ! \ z : al .
+              [ ( y : ( al -> bool ) z : al ) = ( ? \ x : ( al -> bool ) .
+                              [ ( x : ( al -> bool ) z : al ) /\ A ] ) ] ) ) $=
+      ( vp tex hb ht tv kc tan kbr kl wan wv wc wov wl wex ke weqi id oveq1 leq
+      ceq2 axsepw ) ADCGHAIJZBUIBKZADKZLZEMNZOZLHUIBUJAGKZLZEMNZOZLUIIJZIHUNUIU
+      AZUIIBUMIIIULEMPAIUJUKUIBQZADQZRFSTRUSIHURUTUIIBUQIIIUPEMPAIUJUOVAAGQZRZF
+      SZTZRUSIURUNHUOUKUBNZUTVFUIIBUQUMVGVEIIIUPEULMVGPVDFAIUOUKUJVGVAVCVGAUOUK
+      VCVBUCUDUGUEUFUGUH $.
+    $( $j usage 'axun2' avoids 'ax-eta'; $)
   $}
 
   $( ax-reg, ax-inf, and ax-ac are "true" in the broad strokes in HOL, but
