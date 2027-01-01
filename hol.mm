@@ -2056,7 +2056,7 @@ $)
   $}
 
   ${
-    $d x y A $.  $d x y B $.  $d x y al $.
+    $d x y al $.  $d x y A $.  $d x y B $.
     axext.1 $e |- A : ( al -> bool ) $.
     axext.2 $e |- B : ( al -> bool ) $.
     $( Axiom of Extensionality.  An axiom of Zermelo-Fraenkel set theory.  It
@@ -2066,14 +2066,47 @@ $)
     axext $p |- T. |=
       [ ( ! \ x : al . [ ( A x : al ) = ( B x : al ) ] ) ==> [ A = B ] ] $=
       ( vy kt tal tv kc ke kbr kl hb ht wv wc wl eta weqi ax4 wal ax-17 ax-hbl1
-      hbc leqf ax-cb1 a1i 3eqtr3i wtru adantl ex ) HIABCABJZKZDUNKZLMZNZKZCDLMZ
-      USHUTAOPZABUONZABUPNZUSCDAOBUOAOCUNEABQZRZSAOBGUOUPUSVEABUQOUOUPVEAODUNFV
-      DRUAZUBAVAOBURAGJZIHAUCZAOBUQVFSAGQZAVAOPBIVGVHVIUDAOBUQVGVFVIUEUFUGZVBCL
-      MUSVBVCLMUSVJUHZAOBCETUIVCDLMUSVKAOBDFTUIUJUKULUM $.
+      hbc leqf a1i 3eqtr3i wtru adantl ex ) HIABCABJZKZDUMKZLMZNZKZCDLMZURHUSAO
+      PZABUNNZABUONZURCDAOBUNAOCUMEABQZRZSAOBGUNUOURVDABUPOUNUOVDAODUMFVCRUAZUB
+      AUTOBUQAGJZIHAUCZAOBUPVESZAGQZAUTOPBIVFVGVIUDAOBUPVFVEVIUEUFUGVACLMURUTOI
+      UQVGVHRZAOBCETUHVBDLMURVJAOBDFTUHUIUJUKUL $.
   $}
 
   ${
-    $d g f x al $.  $d f A $.  $d g A $.
+    $d p f x al $.  $d p f A $.  $d f x B $.
+    axsepw.1 $e |- A : bool $.
+    axsepw.2 $e |- B : bool $.
+    axsepw.3 $e |- [ p : al = x : al ] |= [ B = A ] $.
+    $( Weak form of ~ axsep not requiring ~ ax-eta , sufficient to prove
+       ~ axnul .  (Contributed by BJ, 30-Dec-2026.) $)
+    axsepw $p |- T. |= ( ? \ f : ( al -> bool ) .
+                    ( ! \ x : al . [ ( f : ( al -> bool ) x : al ) = A ] ) ) $=
+      ( kt tal ke kbr kl kc hb tv wv wc weqi tex ht wtru eqid axgen wal wl ceq1
+      weq id cl a1i eqtri oveq1 leq ceq2 cla4ev syl ) JKABEELMZNZOZUAAPUBZCKABV
+      BCQZABQZOZELMZNZOZNOABUSPEJUCGUDUEVBCVHADFNZVAVBPKVGAUFZAPBVFPVEEAPVCVDVB
+      CRZABRZSZGTZUGZSAPDFHUGZVBPVGUTKVCVILMZVJVOAPBVFUSVQVNPPPVEEELVQPUIVMGPVE
+      VIVDOZEVQVMAPVDVCVQVIVKVLVQVBVCVIVKVPTZUJUHVRELMVQVSAPDFEVDHVLIUKULUMUNUO
+      UPUQUR $.
+    $( $j usage 'axsepw' avoids 'ax-eta'; $)
+  $}
+
+  ${
+    $d p f x al $.
+    $( Typed form of the axiom of the empty set: every type has an empty
+       subset, namely, ` \ x : al . F. ` .  (Contributed by BJ,
+       30-Dec-2026.) $)
+    axnul $p |- T. |= ( ? \ f : ( al -> bool ) .
+                      ( ! \ x : al . ( ~ ( f : ( al -> bool ) x : al ) ) ) ) $=
+      ( vp tex hb ht tal tv kc tfal ke kbr kl tne kt wfal wv wc wl weqi wex wal
+      eqid axsepw wnot notval2 leq ceq2 mpbir ) EAFGZCHABUKCIZABIZJZKLMZNZJZNZJ
+      EUKCHABOUNJZNZJZNZJPABCDKKQQFKADIZUMLMAVCUMADRABRZUAQUDUEUKFGFVBUREPUKUBU
+      KFCVAUKFHUTAUCZAFBUSFFOUNUFAFULUMUKCRVDSZSZTZSZTUKFCVAUQPVIUKFUTUPHPVEVHA
+      FBUSUOPVGUNVFUGUHUIUHUIUJ $.
+    $( $j usage 'axnul' avoids 'ax-eta'; $)
+  $}
+
+  ${
+    $d f g x al $.  $d f g A $.
     axsep.1 $e |- A : bool $.
     $( Axiom of Separation.  Extracted from Mario Carneiro's proof of ~ axrep .
        (Contributed by BJ, 30-Dec-2026.) $)
@@ -2125,6 +2158,39 @@ $)
   $}
 
   ${
+    $d p f x z be $.  $d p f A $.  $d p f z B $.  $d p f z al $.  $d f z C $.
+    axrepw.1 $e |- A : bool $.
+    axrepw.2 $e |- B : ( al -> bool ) $.
+    axrepw.3 $e |- C : bool $.
+    axrepw.4 $e |- [ p : be = z : be ] |= [ C = A ] $.
+    $( Weak form of ~ axrep not requiring ~ ax-eta , sufficient to prove
+       ~ axrep2 .  (Contributed by BJ, 30-Dec-2026.) $)
+    axrepw $p |- T. |= ( ? \ f : ( be -> bool ) .
+      ( ! \ z : be . [ ( f : ( be -> bool ) z : be ) =
+        ( ? \ x : al . [ ( B x : al ) /\ A ] ) ] ) ) $=
+      ( tex tv kc tan kbr hb wan kl ht wex wv wc wov wl oveq2 leq ceq2 axsepw
+      ke ) BDEFNACHACOZPZGQRZUAZPNACUNIQRZUAZPASUBZSNUPAUCZASCUOSSSUNGQTASHUMKA
+      CUDUEZJUFUGUEUSSNURUTASCUQSSSUNIQTVALUFZUGZUEUSSURUPNBFOBDOULRZUTVCASCUQU
+      OVDVBSSSUNIQVDGTVALMUHUIUJUK $.
+    $( $j usage 'axrepw' avoids 'ax-eta'; $)
+  $}
+
+  ${
+    $d p f x z be $.  $d p f z A $.  $d p f z B $.  $d p f z al $.
+    axrep2.1 $e |- A : ( al -> ( be -> bool ) ) $.
+    axrep2.2 $e |- B : ( al -> bool ) $.
+    $( Form of ~ axrep where ` A ` is given as a binary relation, not requiring
+       ~ ax-eta .  (Contributed by BJ, 30-Dec-2026.) $)
+    axrep2 $p |- T. |= ( ? \ f : ( be -> bool ) .
+      ( ! \ z : be . [ ( f : ( be -> bool ) z : be ) =
+        ( ? \ x : al . [ ( B x : al ) /\ ( ( A x : al ) z : be ) ] ) ] ) ) $=
+      ( vp tv kc hb ht wv wc ke kbr weqi id ceq2 axrepw ) ABCDEJFACKZLZBDKZLGUD
+      BJKZLBMUDUEABMNFUCHACOPZBDOZPIBMUDUFUGBJOZPBMUFUEUDUFUEQRZUGUIUJBUFUEUIUH
+      STUAUB $.
+    $( $j usage 'axrep2' avoids 'ax-eta'; $)
+  $}
+
+  ${
     $d x y $.  $d y A $.  $d p y z al $.
     axpow.1 $e |- A : ( al -> bool ) $.
     $( Axiom of Power Sets.  An axiom of Zermelo-Fraenkel set theory.
@@ -2135,17 +2201,36 @@ $)
             [ ( z : ( al -> bool ) x : al ) ==> ( A x : al ) ] ) ==>
           ( y : ( ( al -> bool ) -> bool ) z : ( al -> bool ) ) ] ) ) $=
       ( vp kt tal hb tv kc tim kbr kl wtru wim wv wc wl ht tex wal wov simpl ex
-      alrimiv ke weqi id ceq1 eqid cl a1i eqtri oveq2 leq ceq2 cla4ev syl ) HIA
-      JUAZDIABVADKZABKZLZEVCLZMNZOZLZHMNZOZLZUBVAJUAZCIVADVHVLCKZVBLZMNZOZLZOLV
-      ADVIHHVHHHVHPVAJIVGAUCAJBVFJJJVDVEMQAJVBVCVADRZABRZSAJEVCFVSSUDTSZUEUFUGV
-      LCVQVAGHOZVKVLJIVPVAUCZVAJDVOJJJVHVNMQVTVAJVMVBVLCRZVRSZUDZTZSVAJGHPTZVLJ
-      VPVJIVMWAUHNZWBWFVAJDVOVIWHWEJJJVHVNMWHHQVTWDJVNWAVBLZHWHWDVAJVBVMWHWAWCV
-      RWHVLVMWAWCWGUIZUJUKWIHUHNWHWJVAJGHHVBPVRJHVAGKZVBUHNVAWKVBVAGRVRUIPULUMU
-      NUOUPUQURUSUT $.
+      axgen ke weqi id ceq1 a17i eqtri oveq2 leq ceq2 cla4ev syl ) HIAJUAZDIABU
+      SDKZABKZLZEVALZMNZOZLZHMNZOZLZUBUSJUAZCIUSDVFVJCKZUTLZMNZOZLZOLUSDVGHVFHH
+      VFPUSJIVEAUCAJBVDJJJVBVCMQAJUTVAUSDRZABRZSAJEVAFVQSUDTSZUEUFUGVJCVOUSGHOZ
+      VIVJJIVNUSUCZUSJDVMJJJVFVLMQVRUSJVKUTVJCRZVPSZUDZTZSUSJGHPTZVJJVNVHIVKVSU
+      HNZVTWDUSJDVMVGWFWCJJJVFVLMWFHQVRWBJVLVSUTLHWFWBUSJUTVKWFVSWAVPWFVJVKVSWA
+      WEUIZUJUKUSJGHUTWFPVPWGULUMUNUOUPUQUR $.
+    $( $j usage 'axpow' avoids 'ax-eta'; $)
   $}
 
   ${
-    $d x y $.  $d p y z $.  $d y A $.  $d y z al $.  $d p y z al $.
+    $d p x y z al $.  $d p y z A $.
+    axpow2.1 $e |- A : bool $.
+    $( Strengthening of ~ axpow asserting existence of the powerset of the set
+       defined by ` A ` .  Substitute ` ( B x : al ) ` for ` A ` , where
+       ` B : ( al -> bool ) ` , to obtain a "function form" closer to set
+       theories.  (Contributed by BJ, 31-Dec-2026.) $)
+    axpow2 $p |- T. |=
+              ( ? \ y : ( ( al -> bool ) -> bool ) . ( ! \ z : ( al -> bool ) .
+              [ ( y : ( ( al -> bool ) -> bool ) z : ( al -> bool ) ) =
+              ( ! \ x : al . [ ( z : ( al -> bool ) x : al ) ==> A ] ) ] ) ) $=
+      ( vp hb ht tal tv kc tim kbr kl wim wv wc wov wl wal ke weqi id oveq1 leq
+      ceq1 ceq2 axsepw ) AHIZDCGJABUJDKZABKZLZEMNZOZLJABUJGKZULLZEMNZOZLUJHJUOA
+      UAZAHBUNHHHUMEMPAHUKULUJDQZABQZRFSTRUJHJUSUTAHBURHHHUQEMPAHUPULUJGQZVBRZF
+      SZTZRUJHUSUOJUPUKUBNZUTVFAHBURUNVGVEHHHUQEUMMVGPVDFAHULUPVGUKVCVBVGUJUPUK
+      VCVAUCUDUGUEUFUHUI $.
+    $( $j usage 'axpow2' avoids 'ax-eta'; $)
+  $}
+
+  ${
+    $d x y $.  $d y A $.  $d p y z al $.
     axun.1 $e |- A : ( ( al -> bool ) -> bool ) $.
     $( Axiom of Union.  An axiom of Zermelo-Fraenkel set theory.  (Contributed
        by Mario Carneiro, 10-Oct-2014.) $)
@@ -2153,13 +2238,32 @@ $)
       ( ? \ y : ( al -> bool ) . ( ! \ z : al . [ ( ? \ x : ( al -> bool ) .
         [ ( x : ( al -> bool ) z : al ) /\ ( A x : ( al -> bool ) ) ] ) ==>
           ( y : ( al -> bool ) z : al ) ] ) ) $=
-      ( vp kt tal tex hb tv kc kbr kl tim wtru wv wc wl tan kct wex wan wov wct
-      ht trud ex alrimiv wal wim ke weqi id ceq1 a17i eqtri leq ceq2 cla4ev syl
-      oveq2 ) HIADJAKUGZBVDBLZADLZMZEVEMZUANZOZMZHPNZOZMZJVDCIADVKVDCLZVFMZPNZO
-      ZMZOMADVLHHVKHHVKUBHVKQVDKUGKJVJVDUCVDKBVIKKKVGVHUAUDAKVEVFVDBRZADRZSVDKE
-      VEFVTSUETSZUFUHUIUJVDCVSAGHOZVNVDKIVRAUKZAKDVQKKKVKVPPULWBAKVOVFVDCRZWASZ
-      UEZTZSAKGHQTZVDKVRVMIVOWCUMNZWDWHAKDVQVLWJWGKKKVKVPPWJHULWBWFKVPWCVFMHWJW
-      FAKVFVOWJWCWEWAWJVDVOWCWEWIUNZUOUPAKGHVFWJQWAWKUQURVCUSUTVAVB $.
+      ( vp kt tal tex hb tv kc kbr kl tim wtru wv wc wl ht tan wex wan simpl ex
+      wov axgen wal wim ke weqi id ceq1 a17i eqtri oveq2 leq ceq2 cla4ev syl )
+      HIADJAKUAZBVBBLZADLZMZEVCMZUBNZOZMZHPNZOZMZJVBCIADVIVBCLZVDMZPNZOZMZOMADV
+      JHVIHHVIQVBKUAKJVHVBUCVBKBVGKKKVEVFUBUDAKVCVDVBBRZADRZSVBKEVCFVRSUGTSZUEU
+      FUHVBCVQAGHOZVLVBKIVPAUIZAKDVOKKKVIVNPUJVTAKVMVDVBCRZVSSZUGZTZSAKGHQTZVBK
+      VPVKIVMWAUKNZWBWFAKDVOVJWHWEKKKVIVNPWHHUJVTWDKVNWAVDMHWHWDAKVDVMWHWAWCVSW
+      HVBVMWAWCWGULZUMUNAKGHVDWHQVSWIUOUPUQURUSUTVA $.
+    $( $j usage 'axun' avoids 'ax-eta'; $)
+  $}
+
+  ${
+    $d p x y z al $.  $d p y z A $.
+    axun2.1 $e |- A : bool $.
+    $( Strengthening of ~ axun asserting existence of the union of the set of
+       sets defined by ` A ` .  Substitute ` ( B x : ( al -> bool ) ) ` for
+       ` A ` , where ` B : ( ( al -> bool ) -> bool ) ` , to obtain a "function
+       form" closer to set theories.  (Contributed by BJ, 31-Dec-2026.) $)
+    axun2 $p |- T. |= ( ? \ y : ( al -> bool ) . ( ! \ z : al .
+              [ ( y : ( al -> bool ) z : al ) = ( ? \ x : ( al -> bool ) .
+                              [ ( x : ( al -> bool ) z : al ) /\ A ] ) ] ) ) $=
+      ( vp tex hb ht tv kc tan kbr kl wan wv wc wov wl wex ke weqi id oveq1 leq
+      ceq2 axsepw ) ADCGHAIJZBUIBKZADKZLZEMNZOZLHUIBUJAGKZLZEMNZOZLUIIJZIHUNUIU
+      AZUIIBUMIIIULEMPAIUJUKUIBQZADQZRFSTRUSIHURUTUIIBUQIIIUPEMPAIUJUOVAAGQZRZF
+      SZTZRUSIURUNHUOUKUBNZUTVFUIIBUQUMVGVEIIIUPEULMVGPVDFAIUOUKUJVGVAVCVGAUOUK
+      VCVBUCUDUGUEUFUGUH $.
+    $( $j usage 'axun2' avoids 'ax-eta'; $)
   $}
 
   $( ax-reg, ax-inf, and ax-ac are "true" in the broad strokes in HOL, but
