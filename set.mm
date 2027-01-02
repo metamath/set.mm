@@ -7217,10 +7217,9 @@ $( Relation of conjunction to biconditional. $)
 
   $( Introduce one conjunct as equivalent to the other.  "abab" stands for
      "and, biconditional, and, biconditional".  (Contributed by Wolf Lammen,
-     4-Jun-2026.) $)
+     4-Jun-2026.)  (Proof shortened by TalShiYar, 31-Dec-2026.) $)
   abab $p |- ( ( ph /\ ps ) <-> ( ph /\ ( ph <-> ps ) ) ) $=
-    ( wa wb simpl pm5.1 jca wi biimp anim2i abai sylibr impbii ) ABCZAABDZCZNAO
-    ABEABFGPAABHZCNOQAABIJABKLM $.
+    ( wb pm5.501 pm5.32i ) ABABCABDE $.
 
   $( Conjunction with implication.  Compare Theorem *4.45 of [WhiteheadRussell]
      p. 119.  (Contributed by NM, 17-May-1998.) $)
@@ -8452,12 +8451,12 @@ $)
     $( A lemma for not-or-not elimination, in deduction form.  (Contributed by
        Giovanni Mascellani, 15-Sep-2017.) $)
     orsild $p |- ( ph -> -. ps ) $=
-      ( wn wo wa ioran sylib simpld ) ABEZCEZABCFEKLGDBCHIJ $.
+      ( wo animorrl mtand ) ABBCEDABCFG $.
 
     $( A lemma for not-or-not elimination, in deduction form.  (Contributed by
        Giovanni Mascellani, 15-Sep-2017.) $)
     orsird $p |- ( ph -> -. ch ) $=
-      ( wn wo wa ioran sylib simprd ) ABEZCEZABCFEKLGDBCHIJ $.
+      ( wo animorr mtand ) ACBCEDACBFG $.
   $}
 
   $( Theorem *4.79 of [WhiteheadRussell] p. 121.  (Contributed by NM,
