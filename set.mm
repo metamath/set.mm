@@ -520671,8 +520671,8 @@ $)
        ` R ` , ` P ` and ` Q ` ( ~ morlemfix3 ), the rotations by twice the
        angles compose to the identity ( ~ morlemid ), which forces the linear
        relation of ~ morlemlin , and that relation says the triangle with
-       vertices ` P ` , ` Q ` , ` R ` is equilateral ( ~ morlemeqi ).
-       (Contributed by JAG, 13-Oct-2026.) $)
+       vertices ` P ` , ` Q ` , ` R ` is equilateral ( ~ morlemeqi ).  This is
+       Metamath 100 proof #84.  (Contributed by JAG, 13-Oct-2026.) $)
     morleyConnes $p |- ( ph
         -> ( ( abs ` ( R - P ) ) = ( abs ` ( P - Q ) ) /\ ( abs ` ( Q - R ) )
         = ( abs ` ( P - Q ) ) ) ) $=
