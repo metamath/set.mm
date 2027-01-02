@@ -36006,7 +36006,7 @@ $)
      on ~ df-sb for proofs involving ~ df-sbc .  (Contributed by NM,
      31-Dec-2016.)  (Proof modification is discouraged.) $)
   sbsbc $p |- ( [ y / x ] ph <-> [. y / x ]. ph ) $=
-    ( weq wsb cv wsbc wb eqid dfsbcq2 ax-mp ) CCDABCEABCFZGHLIABCLJK $.
+    ( weq wsb cv wsbc wb equid dfsbcq2 ax-mp ) CCDABCEABCFZGHCIABCLJK $.
 
   ${
     sbceq1d.1 $e |- ( ph -> A = B ) $.
@@ -49310,8 +49310,7 @@ $)
     $( Equivalent wff's yield equal class abstractions.  (Contributed by NM,
        15-May-1995.) $)
     opabbii $p |- { <. x , y >. | ph } = { <. x , y >. | ps } $=
-      ( vz cv wceq copab eqid wb a1i opabbidv ax-mp ) FGZOHZACDIBCDIHOJPABCDABK
-      PELMN $.
+      ( copab wceq wtru wb a1i opabbidv mptru ) ACDFBCDFGHABCDABIHEJKL $.
   $}
 
   ${
@@ -54349,26 +54348,14 @@ $)
     isso2i.2 $e |- ( ( x e. A /\ y e. A /\ z e. A ) ->
                      ( ( x R y /\ y R z ) -> x R z ) ) $.
     $( Deduce strict ordering from its properties.  (Contributed by NM,
-       29-Jan-1996.)  (Revised by Mario Carneiro, 9-Jul-2014.)  Avoid ~ ax-12 .
-       (Revised by OpenAI, 30-Dec-2026.) $)
+       29-Jan-1996.)  (Revised by Mario Carneiro, 9-Jul-2014.) $)
     isso2i $p |- R Or A $=
-      ( cv wcel wbr wn wa weq wo eqid orci wb wi eleq1 anbi2d breq1 breq2 mpbii
-      equequ2 orbi12d notbid bibi12d imbi12d con2bid chvarvv anidms w3o biimprd
-      orrd 3orass sylibr issoi ) ABCDEAHZDIZURUREJZKZUSUSLZAAMZUTNZVAVCUTUROPUS
-      BHZDIZLZABMZVEUREJZNZURVEEJZKZQZRVBVDVAQZRBABAMZVGVBVMVNVOVFUSUSVEURDSTVO
-      VJVDVLVAVOVHVCVIUTBAAUDVEURUREUAUEVOVKUTVEURUREUBUFUGUHVGVKVJFUIZUJUCUKGV
-      GVKVJNVKVHVIULVGVKVJVGVJVLVPUMUNVKVHVIUOUPUQ $.
-
-    $( Obsolete version of ~ isso2i as of 30-Dec-2026.  (Contributed by NM,
-       29-Jan-1996.)  (Revised by Mario Carneiro, 9-Jul-2014.)
-       (New usage is discouraged.)  (Proof modification is discouraged.) $)
-    isso2iOLD $p |- R Or A $=
-      ( cv wcel wbr wn wa weq wo equid orci wb wi nfv eleq1w anbi2d breq1 breq2
-      equequ2 orbi12d notbid bibi12d imbi12d con2bid chvarfv anidms w3o biimprd
-      mpbii orrd 3orass sylibr issoi ) ABCDEAHZDIZUSUSEJZKZUTUTLZAAMZVANZVBVDVA
-      AOPUTBHZDIZLZABMZVFUSEJZNZUSVFEJZKZQZRVCVEVBQZRZBAVPBSBAMZVHVCVNVOVQVGUTU
-      TBADTUAVQVKVEVMVBVQVIVDVJVABAAUDVFUSUSEUBUEVQVLVAVFUSUSEUCUFUGUHVHVLVKFUI
-      ZUJUNUKGVHVLVKNVLVIVJULVHVLVKVHVKVMVRUMUOVLVIVJUPUQUR $.
+      ( cv wcel wbr wn wa weq wo equid orci wb wi eleq1w anbi2d equequ2 orbi12d
+      breq1 breq2 notbid bibi12d imbi12d con2bid chvarvv mpbii w3o biimprd orrd
+      anidms 3orass sylibr issoi ) ABCDEAHZDIZURUREJZKZUSUSLZAAMZUTNZVAVCUTAOPU
+      SBHZDIZLZABMZVEUREJZNZURVEEJZKZQZRVBVDVAQZRBABAMZVGVBVMVNVOVFUSUSBADSTVOV
+      JVDVLVAVOVHVCVIUTBAAUAVEURUREUCUBVOVKUTVEURUREUDUEUFUGVGVKVJFUHZUIUJUNGVG
+      VKVJNVKVHVIUKVGVKVJVGVJVLVPULUMVKVHVIUOUPUQ $.
   $}
 
   ${
@@ -72728,8 +72715,8 @@ $)
     $( Equivalent wff's yield equal restricted iotas (inference form).
        ( ~ rabbiia analog.)  (Contributed by NM, 16-Jan-2012.) $)
     riotabiia $p |- ( iota_ x e. A ph ) = ( iota_ x e. A ps ) $=
-      ( cvv wceq crio eqid cv wcel wb adantl riotabidva ax-mp ) FFGZACDHBCDHGFI
-      PABCDCJDKABLPEMNO $.
+      ( crio wceq wtru cv wcel wb adantl riotabidva mptru ) ACDFBCDFGHABCDCIDJA
+      BKHELMN $.
   $}
 
   ${
@@ -73695,8 +73682,7 @@ $)
        by NM, 28-May-1995.)  (Revised by David Abernethy, 19-Jun-2012.) $)
     oprabbii $p |- { <. <. x , y >. , z >. | ph }
                  = { <. <. x , y >. , z >. | ps } $=
-      ( vw cv wceq coprab eqid wb a1i oprabbidv ax-mp ) GHZPIZACDEJBCDEJIPKQABC
-      DEABLQFMNO $.
+      ( coprab wceq wtru wb a1i oprabbidv mptru ) ACDEGBCDEGHIABCDEABJIFKLM $.
   $}
 
   ${
@@ -78976,8 +78962,8 @@ $)
        we need.  The last two are the basis and the induction step.  Theorem
        Schema 22 of [Suppes] p. 136.  (Contributed by NM, 22-Mar-2006.) $)
     finds1 $p |- ( x e. _om -> ph ) $=
-      ( cv com wcel c0 wceq eqid a1i wi a1d finds2 mpi ) ELMNOOPZAOQABCDUCEFGHI
-      BUCJRFLMNCDSUCKTUAUB $.
+      ( cv com wcel wtru tru a1i wi a1d finds2 mpi ) ELMNOAPABCDOEFGHIBOJQFLMNC
+      DROKSTUA $.
   $}
 
   ${
