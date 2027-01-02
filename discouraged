@@ -6522,6 +6522,8 @@
 "funop" is used by "funsndifnop".
 "funopsn" is used by "funop".
 "funopsn" is used by "funop1".
+"gcdmultipleOLD" is used by "rpmulgcdOLD".
+"gcdmultiplezOLD" is used by "gcdmultipleOLD".
 "gen11" is used by "ax6e2eqVD".
 "gen11" is used by "ax6e2ndeqVD".
 "gen11" is used by "csbfv12gALTVD".
@@ -15909,6 +15911,7 @@ New usage of "crngocom" is discouraged (4 uses).
 New usage of "crngohomfo" is discouraged (0 uses).
 New usage of "crngorngo" is discouraged (11 uses).
 New usage of "csbcnvOLD" is discouraged (0 uses).
+New usage of "csbcnvOLDOLD" is discouraged (0 uses).
 New usage of "csbcnvgALTOLD" is discouraged (0 uses).
 New usage of "csbco" is discouraged (0 uses).
 New usage of "csbco3g" is discouraged (0 uses).
@@ -16304,8 +16307,6 @@ New usage of "dmadjop" is discouraged (10 uses).
 New usage of "dmadjrn" is discouraged (7 uses).
 New usage of "dmadjrnb" is discouraged (2 uses).
 New usage of "dmadjss" is discouraged (1 uses).
-New usage of "dmcossOLD" is discouraged (0 uses).
-New usage of "dmcosseqOLD" is discouraged (0 uses).
 New usage of "dmctOLD" is discouraged (0 uses).
 New usage of "dmdbr" is discouraged (5 uses).
 New usage of "dmdbr2" is discouraged (3 uses).
@@ -16615,7 +16616,6 @@ New usage of "elimph" is discouraged (3 uses).
 New usage of "elimphu" is discouraged (3 uses).
 New usage of "elirrvALT" is discouraged (0 uses).
 New usage of "elirrvOLD" is discouraged (0 uses).
-New usage of "elirrvOLDOLD" is discouraged (0 uses).
 New usage of "ellaz" is discouraged (7 uses).
 New usage of "ellazim" is discouraged (6 uses).
 New usage of "ellnfn" is discouraged (5 uses).
@@ -16781,6 +16781,7 @@ New usage of "f1omoALT" is discouraged (0 uses).
 New usage of "f1oweALT" is discouraged (0 uses).
 New usage of "f1oweOLD" is discouraged (0 uses).
 New usage of "f1relOLD" is discouraged (0 uses).
+New usage of "f1ssf1OLD" is discouraged (0 uses).
 New usage of "falseral0OLD" is discouraged (0 uses).
 New usage of "festinoALT" is discouraged (0 uses).
 New usage of "ffunOLD" is discouraged (0 uses).
@@ -16849,6 +16850,9 @@ New usage of "funopsnOLD" is discouraged (0 uses).
 New usage of "fununfunOLD" is discouraged (0 uses).
 New usage of "fvimacnvALT" is discouraged (0 uses).
 New usage of "fvprcALT" is discouraged (0 uses).
+New usage of "gcdmultipleOLD" is discouraged (1 uses).
+New usage of "gcdmultipledOLD" is discouraged (0 uses).
+New usage of "gcdmultiplezOLD" is discouraged (1 uses).
 New usage of "gen11" is discouraged (19 uses).
 New usage of "gen11nv" is discouraged (5 uses).
 New usage of "gen12" is discouraged (7 uses).
@@ -17601,6 +17605,7 @@ New usage of "issh" is discouraged (3 uses).
 New usage of "issh2" is discouraged (10 uses).
 New usage of "issh3" is discouraged (1 uses).
 New usage of "issmgrpOLD" is discouraged (3 uses).
+New usage of "isso2iOLD" is discouraged (0 uses).
 New usage of "isssp" is discouraged (8 uses).
 New usage of "isst" is discouraged (4 uses).
 New usage of "issubgoilem" is discouraged (0 uses).
@@ -18082,7 +18087,6 @@ New usage of "nd2" is discouraged (4 uses).
 New usage of "nd4" is discouraged (1 uses).
 New usage of "negexsr" is discouraged (0 uses).
 New usage of "nelaneqOLD" is discouraged (0 uses).
-New usage of "nelaneqOLDOLD" is discouraged (0 uses).
 New usage of "nf5diOLD" is discouraged (0 uses).
 New usage of "nfa1-o" is discouraged (4 uses).
 New usage of "nfaba1g" is discouraged (0 uses).
@@ -18267,6 +18271,7 @@ New usage of "nnadjuALT" is discouraged (0 uses).
 New usage of "nnexALT" is discouraged (3 uses).
 New usage of "nnindALT" is discouraged (0 uses).
 New usage of "nnne0ALT" is discouraged (0 uses).
+New usage of "nnnodescOLD" is discouraged (0 uses).
 New usage of "noelOLD" is discouraged (0 uses).
 New usage of "nonbooli" is discouraged (0 uses).
 New usage of "norm-i" is discouraged (13 uses).
@@ -18476,7 +18481,6 @@ New usage of "opsqrlem3" is discouraged (2 uses).
 New usage of "opsqrlem4" is discouraged (2 uses).
 New usage of "opsqrlem5" is discouraged (1 uses).
 New usage of "opsqrlem6" is discouraged (0 uses).
-New usage of "optoclOLD" is discouraged (0 uses).
 New usage of "orbi1r" is discouraged (0 uses).
 New usage of "orbi1rVD" is discouraged (0 uses).
 New usage of "orbi2iALT" is discouraged (0 uses).
@@ -18922,6 +18926,7 @@ New usage of "retbwax4" is discouraged (0 uses).
 New usage of "reutruALT" is discouraged (0 uses).
 New usage of "rexbidvALT" is discouraged (0 uses).
 New usage of "rexbidvaALT" is discouraged (0 uses).
+New usage of "rexlimddv2OLD" is discouraged (0 uses).
 New usage of "rexlimddvcbv" is discouraged (0 uses).
 New usage of "rexor" is discouraged (0 uses).
 New usage of "rexrnmpt" is discouraged (0 uses).
@@ -19401,7 +19406,6 @@ New usage of "submnd0OLD" is discouraged (0 uses).
 New usage of "sucidALT" is discouraged (0 uses).
 New usage of "sucidALTVD" is discouraged (0 uses).
 New usage of "sucidVD" is discouraged (0 uses).
-New usage of "sucprcregOLD" is discouraged (0 uses).
 New usage of "suctrALT" is discouraged (0 uses).
 New usage of "suctrALT2" is discouraged (0 uses).
 New usage of "suctrALT2VD" is discouraged (0 uses).
@@ -19651,7 +19655,6 @@ New usage of "zfcndrep" is discouraged (0 uses).
 New usage of "zfcndun" is discouraged (0 uses).
 New usage of "zfinf" is discouraged (2 uses).
 New usage of "zfpair" is discouraged (1 uses).
-New usage of "zfregclOLD" is discouraged (0 uses).
 New usage of "zfregs2VD" is discouraged (0 uses).
 New usage of "zfrep6OLD" is discouraged (0 uses).
 New usage of "zfun" is discouraged (1 uses).
@@ -20197,7 +20200,8 @@ Proof modification of "crngm4" is discouraged (236 steps).
 Proof modification of "crngocom" is discouraged (112 steps).
 Proof modification of "crngohomfo" is discouraged (327 steps).
 Proof modification of "crngorngo" is discouraged (12 steps).
-Proof modification of "csbcnvOLD" is discouraged (70 steps).
+Proof modification of "csbcnvOLD" is discouraged (104 steps).
+Proof modification of "csbcnvOLDOLD" is discouraged (70 steps).
 Proof modification of "csbcnvgALTOLD" is discouraged (112 steps).
 Proof modification of "csbeq2gVD" is discouraged (61 steps).
 Proof modification of "csbfv12gALTVD" is discouraged (322 steps).
@@ -20252,8 +20256,6 @@ Proof modification of "dju1p1e2" is discouraged (72 steps).
 Proof modification of "dju1p1e2ALT" is discouraged (34 steps).
 Proof modification of "djuexALT" is discouraged (51 steps).
 Proof modification of "dm0rn0OLD" is discouraged (121 steps).
-Proof modification of "dmcossOLD" is discouraged (89 steps).
-Proof modification of "dmcosseqOLD" is discouraged (196 steps).
 Proof modification of "dmctOLD" is discouraged (139 steps).
 Proof modification of "dmfexALT" is discouraged (25 steps).
 Proof modification of "dmncan1" is discouraged (305 steps).
@@ -20463,7 +20465,6 @@ Proof modification of "eliminable3a" is discouraged (7 steps).
 Proof modification of "eliminable3b" is discouraged (8 steps).
 Proof modification of "elirrvALT" is discouraged (13 steps).
 Proof modification of "elirrvOLD" is discouraged (220 steps).
-Proof modification of "elirrvOLDOLD" is discouraged (123 steps).
 Proof modification of "elmaprdOLD" is discouraged (22 steps).
 Proof modification of "elpreimaOLD" is discouraged (86 steps).
 Proof modification of "elpwgded" is discouraged (23 steps).
@@ -20537,11 +20538,12 @@ Proof modification of "ezsubrgOLD" is discouraged (105 steps).
 Proof modification of "f1cofveqaeqALT" is discouraged (124 steps).
 Proof modification of "f1funOLD" is discouraged (17 steps).
 Proof modification of "f1odmOLD" is discouraged (19 steps).
-Proof modification of "f1oiOLD" is discouraged (30 steps).
+Proof modification of "f1oiOLD" is discouraged (42 steps).
 Proof modification of "f1omoALT" is discouraged (39 steps).
 Proof modification of "f1oweALT" is discouraged (805 steps).
 Proof modification of "f1oweOLD" is discouraged (116 steps).
 Proof modification of "f1relOLD" is discouraged (17 steps).
+Proof modification of "f1ssf1OLD" is discouraged (60 steps).
 Proof modification of "falimfal" is discouraged (6 steps).
 Proof modification of "falimtru" is discouraged (6 steps).
 Proof modification of "falseral0OLD" is discouraged (76 steps).
@@ -20739,6 +20741,9 @@ Proof modification of "fununfunOLD" is discouraged (114 steps).
 Proof modification of "fvilbdRP" is discouraged (27 steps).
 Proof modification of "fvimacnvALT" is discouraged (102 steps).
 Proof modification of "fvprcALT" is discouraged (26 steps).
+Proof modification of "gcdmultipleOLD" is discouraged (24 steps).
+Proof modification of "gcdmultipledOLD" is discouraged (75 steps).
+Proof modification of "gcdmultiplezOLD" is discouraged (64 steps).
 Proof modification of "gen11" is discouraged (27 steps).
 Proof modification of "gen11nv" is discouraged (14 steps).
 Proof modification of "gen12" is discouraged (16 steps).
@@ -20915,6 +20920,7 @@ Proof modification of "isrngohom" is discouraged (260 steps).
 Proof modification of "isrngoiso" is discouraged (63 steps).
 Proof modification of "issgrpALT" is discouraged (53 steps).
 Proof modification of "issmgrpOLD" is discouraged (85 steps).
+Proof modification of "isso2iOLD" is discouraged (138 steps).
 Proof modification of "istrkg2d" is discouraged (439 steps).
 Proof modification of "isvcOLD" is discouraged (170 steps).
 Proof modification of "isvciOLD" is discouraged (178 steps).
@@ -21033,7 +21039,6 @@ Proof modification of "naecoms-o" is discouraged (19 steps).
 Proof modification of "nalsetOLD" is discouraged (100 steps).
 Proof modification of "nbbnOLD" is discouraged (25 steps).
 Proof modification of "nelaneqOLD" is discouraged (31 steps).
-Proof modification of "nelaneqOLDOLD" is discouraged (41 steps).
 Proof modification of "nf5diOLD" is discouraged (13 steps).
 Proof modification of "nfa1-o" is discouraged (8 steps).
 Proof modification of "nfcrALT" is discouraged (20 steps).
@@ -21079,6 +21084,7 @@ Proof modification of "nnadjuALT" is discouraged (62 steps).
 Proof modification of "nnexALT" is discouraged (34 steps).
 Proof modification of "nnindALT" is discouraged (15 steps).
 Proof modification of "nnne0ALT" is discouraged (19 steps).
+Proof modification of "nnnodescOLD" is discouraged (213 steps).
 Proof modification of "noelOLD" is discouraged (59 steps).
 Proof modification of "normlem7tALT" is discouraged (177 steps).
 Proof modification of "notnotrALT" is discouraged (12 steps).
@@ -21112,7 +21118,6 @@ Proof modification of "opidonOLD" is discouraged (198 steps).
 Proof modification of "opnmblALT" is discouraged (332 steps).
 Proof modification of "oppcthinendcALT" is discouraged (457 steps).
 Proof modification of "opreu2reuALT" is discouraged (590 steps).
-Proof modification of "optoclOLD" is discouraged (65 steps).
 Proof modification of "orbi1r" is discouraged (9 steps).
 Proof modification of "orbi1rVD" is discouraged (101 steps).
 Proof modification of "orbi2iALT" is discouraged (30 steps).
@@ -21242,6 +21247,7 @@ Proof modification of "retbwax4" is discouraged (13 steps).
 Proof modification of "reutruALT" is discouraged (45 steps).
 Proof modification of "rexbidvALT" is discouraged (10 steps).
 Proof modification of "rexbidvaALT" is discouraged (10 steps).
+Proof modification of "rexlimddv2OLD" is discouraged (16 steps).
 Proof modification of "rexxfr3dALT" is discouraged (133 steps).
 Proof modification of "rgen2a" is discouraged (81 steps).
 Proof modification of "risc" is discouraged (27 steps).
@@ -21429,7 +21435,6 @@ Proof modification of "submnd0OLD" is discouraged (182 steps).
 Proof modification of "sucidALT" is discouraged (28 steps).
 Proof modification of "sucidALTVD" is discouraged (28 steps).
 Proof modification of "sucidVD" is discouraged (24 steps).
-Proof modification of "sucprcregOLD" is discouraged (58 steps).
 Proof modification of "suctrALT" is discouraged (153 steps).
 Proof modification of "suctrALT2" is discouraged (134 steps).
 Proof modification of "suctrALT2VD" is discouraged (173 steps).
@@ -21619,7 +21624,6 @@ Proof modification of "zfcndpow" is discouraged (145 steps).
 Proof modification of "zfcndreg" is discouraged (29 steps).
 Proof modification of "zfcndrep" is discouraged (258 steps).
 Proof modification of "zfcndun" is discouraged (72 steps).
-Proof modification of "zfregclOLD" is discouraged (122 steps).
 Proof modification of "zfregs2VD" is discouraged (128 steps).
 Proof modification of "zfrep6OLD" is discouraged (269 steps).
 Proof modification of "zrdivrng" is discouraged (103 steps).
