@@ -93,6 +93,44 @@ make a github issue.)
 
 DONE:
 Date      Old         New         Notes
+28-Dec-26 ---         ---         Moved section "Fermat's Last Theorem for
+                                  N = 3 (FLT3)" from AV's mathbox to main
+                                  set.mm
+28-Dec-26 fltgcdagcdc [same]      Moved from AV's mathbox to main set.mm
+28-Dec-26 fltgcdbgcdc [same]      Moved from AV's mathbox to main set.mm
+28-Dec-26 fltoddsum   [same]      Moved from AV's mathbox to main set.mm
+28-Dec-26 fltcoprm    [same]      Moved from AV's mathbox to main set.mm
+28-Dec-26 fltcoprmoddsum [same]   Moved from AV's mathbox to main set.mm
+28-Dec-26 addsubeq0   [same]      Moved from AV's mathbox to main set.mm
+28-Dec-26 2cubesfac   [same]      Moved from AV's mathbox to main set.mm
+28-Dec-26 difpar      [same]      Moved from AV's mathbox to main set.mm
+28-Dec-26 divcoprmndiv [same]     Moved from AV's mathbox to main set.mm
+28-Dec-26 3sumcprm1o2difpar [same] Moved from AV's mathbox to main set.mm
+28-Dec-26 3sumcprm1e2o [same]     Moved from AV's mathbox to main set.mm
+28-Dec-26 rpmulexpgcd [same]      Moved from AV's mathbox to main set.mm
+28-Dec-26 rpmulexpdiv [same]      Moved from AV's mathbox to main set.mm
+28-Dec-26 3rt2irr     [same]      Moved from AV's mathbox to main set.mm
+28-Dec-26 3rt2nqz     [same]      Moved from AV's mathbox to main set.mm
+28-Dec-26 cuqn2       [same]      Moved from AV's mathbox to main set.mm
+28-Dec-26 ---         ---         Moved section "Eisenstein integers form a
+                                  principal ideal domain" from AV's mathbox to
+                                  main set.mm
+28-Dec-26 ---         ---         Moved section ""Eisenstein integers: norm,
+                                  division and approximation""  from AV's
+                                  mathbox to main set.mm
+28-Dec-26 ---         ---         Moved section "Eisenstein integers - basic
+                                  theorems"  from AV's mathbox to main set.mm
+28-Dec-26 cnfldsrngbas [same]     Moved from AV's mathbox to main set.mm
+28-Dec-26 cnfldsrngadd [same]     Moved from AV's mathbox to main set.mm
+28-Dec-26 cnfldsrngmul [same]     Moved from AV's mathbox to main set.mm
+28-Dec-26 ---         ---         Moved section "Subrings of the complex
+                                  numbers" from AV's mathbox to main set.mm
+28-Dec-26 ---         ---         Moved section "Adjunction of a complex number
+                                  to the ring of integers" from AV's mathbox
+                                  to main set.mm
+28-Dec-26 linplyfv    [same]      Moved from AV's mathbox to main set.mm
+28-Dec-26 linply2cfv  [same]      Moved from AV's mathbox to main set.mm
+28-Dec-26 linply      [same]      Moved from AV's mathbox to main set.mm
 23-Dec-26 f1ssf1      funcnvss    Functionality antecedent removed
 22-Dec-26 r19.29af    rexlimddv2f
 22-Dec-26 r19.29af2   rexlimddv2f2
